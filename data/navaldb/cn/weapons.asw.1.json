@@ -1,0 +1,2647 @@
+{
+  "country": "CN",
+  "category": "weapons.asw",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_TORP_YU6",
+      "country": "CN",
+      "category": "TORPEDO_HEAVY",
+      "designation": "Yu-6 (鱼-6); reported PLA designation H/YZQ-006",
+      "nato_name": null,
+      "display_name": "Yu-6 heavyweight torpedo",
+      "export_name": null,
+      "variant_modelled": "Yu-6 baseline as carried by PLAN conventional and nuclear submarines since 2005.",
+      "variants_note": "Thermal (Otto fuel II) dual-purpose heavyweight torpedo, the first Chinese weapon to combine wire guidance, active/passive acoustic homing and wake homing in one body. The Yu-9 is described as its electrically propelled counterpart and the Yu-10 as a newer weapon (see CN_TORP_YU9). No export version is known. Sub-variant designations (for example a \"Yu-6A\") appear in Chinese enthusiast writing but were not found in any source opened for this file.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": 45,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu6-torpedo"
+        ],
+        "note": "Wikipedia gives 45 km in the infobox and \"maximum > 45 km (at cruise speed)\" in its specification list; the figure is unsourced on the page and descends from Chinese-internet / Sinodefence reporting, not from any official or manufacturer statement. It is suspiciously close to open-source figures for the US Mk 48, which the Yu-6 is said to imitate. Range at the 65 kn attack speed would be much shorter; no figure for that is public. Treat as a claimed maximum at low speed."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_kn": {
+        "value": 65,
+        "unit": "kn",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu6-torpedo"
+        ],
+        "note": "Wikipedia: 65 kt \"maximum for attack\". Unsourced on the page; a Chinese-internet claim, not a declared figure. No cruise/search speed is public."
+      },
+      "max_depth_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure. Wikipedia says only that the Yu-6 has a greater operating depth than earlier Chinese torpedoes; GlobalMil says it was designed to engage deep-diving submarines."
+      },
+      "guidance": {
+        "type": "wire + active/passive acoustic + wake_homing",
+        "wire": true,
+        "terminal": "Active/passive acoustic homing against submarines; wake homing available against surface ships. Guidance can be switched between wire and autonomous homing; if the wire is cut the torpedo continues on stored target data.",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Three guidance modes (wire, acoustic homing, wake following) are stated consistently by English and Chinese Wikipedia and GlobalMil; the US Congressional Research Service states generically that PLAN submarines carry \"wire-guided and wake-homing torpedoes\". The seeker processor is reported as Intel 80486-class (Chinese Wikipedia, GlobalMil); the wake-homing function may draw on Russian technology (GlobalMil)."
+      },
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure for the Yu-6 warhead mass."
+      },
+      "warhead_type": "High explosive, contact or proximity fuzed",
+      "diameter_mm": {
+        "value": 533,
+        "unit": "mm",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-yu6-torpedo",
+          "wiki-zh-yu6",
+          "globalmil-yu6"
+        ],
+        "note": "Figure itself is not in dispute; confidence is capped because only reliability-C sources that were opened in this session state it."
+      },
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure. Chinese Wikipedia says the body was based on the Russian Type 53-65 (7.2 m) while imitating the Mk 48 in function; unverified."
+      },
+      "propulsion": "Otto fuel II thermal engine (Wikipedia; Chinese Wikipedia designation \"thermal-power\")",
+      "ioc_year": {
+        "value": 2005,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-yu6-torpedo",
+          "wiki-zh-yu6",
+          "globalmil-yu6"
+        ],
+        "note": "All three sources give 2005 for service entry; Wikipedia cites an August 2007 China Daily report (not opened here; the link returned HTTP 404) that the weapon had reached batch production. Chief designer Dong Chunpeng received the 2006 State Science and Technology Prize (announced February 2007). Figure itself is not in dispute; confidence is capped because only reliability-C sources that were opened in this session state it."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_SSK_039",
+        "CN_SSP_039A",
+        "CN_SSP_039C",
+        "CN_SSN_093",
+        "CN_SSN_093A",
+        "CN_SSGN_093B",
+        "CN_SSBN_094",
+        "CN_SSN_091"
+      ],
+      "carried_by_note": "Type 039 Song and Type 039A Yuan are named by GlobalMil and Chinese Wikipedia, which add Type 093 and Type 094 (\"may also be carried\" in GlobalMil). English Wikipedia lists Yu-6 for the Type 039A family and the Type 093 (citing Jane's Fighting Ships). CMSI China Maritime Report 30 says the modernised Type 091 hulls 403-405 received \"Yu-3BG and possibly Yu-6 torpedoes\". 039C, 093A and 093B are included as members of those families; nothing public breaks the fit down by sub-variant. All of these boats fire it from 533 mm bow tubes (six on Song, Yuan and Shang).",
+      "notes": "China's standard modern heavyweight torpedo and the main anti-submarine and anti-ship weapon of every PLAN submarine built since the early 2000s. Developed by the 705th Institute (Xi'an Precision Machinery Research Institute) of CSIC: a first attempt in the 1980s to reverse-engineer a US Mk 48 said to have been recovered by Chinese fishermen in the late 1970s or early 1980s was shelved, although work on Otto fuel II and wire guidance was finished; the programme was restarted in 1995 because separate anti-ship and anti-submarine torpedoes (the Yu-4 / Yu-5 generation) were judged unsuited to modern naval warfare, and the weapon entered service in 2005. It is described as China's first torpedo with modular construction and open-architecture software. Employment: wire guidance with active/passive homing for submarine targets; wake homing for surface ships. CRS notes that wake-homing torpedoes \"can be very difficult for surface ships to decoy\" - towed and expendable acoustic decoys do not seduce a wake follower, so a simulator should treat the wake-homing mode as largely immune to acoustic soft-kill and defeated mainly by manoeuvre, hard-kill anti-torpedo weapons or killing the firing submarine. Caution on performance: the 45 km / 65 kn figures in circulation are unsourced Chinese-internet claims that mirror Mk 48-class numbers; no official, manufacturer or Western intelligence figure for range, speed, depth or warhead is public. The 2023 CMSI undersea-warfare conference judged that \"a new heavyweight torpedo, roughly comparable to the MK48 ADCAP\" was in development - wording which implies that the in-service weapon of the 2000s and 2010s (the Yu-6) is not regarded as fully ADCAP-class. Load-out: no PLAN torpedo magazine mix is public. Wikipedia (unsourced) gives 18 torpedoes or 36 mines for the Song; mines, torpedoes and tube-launched YJ-82/YJ-18 missiles compete for the same reload space, so any Yu-6 count per boat is an analyst assumption.",
+      "sources": [
+        "wiki-yu6-torpedo",
+        "wiki-zh-yu6",
+        "globalmil-yu6",
+        "crs-rl33153-2025",
+        "cmsi-undersea-quicklook-2023",
+        "cmsi-cmr30-fulltext",
+        "wiki-type-039a",
+        "wiki-type039",
+        "wiki-type093"
+      ]
+    },
+    {
+      "id": "CN_TORP_YU9",
+      "country": "CN",
+      "category": "TORPEDO_HEAVY",
+      "designation": "Yu-9 (鱼-9) and Yu-10 (鱼-10)",
+      "nato_name": null,
+      "display_name": "Yu-9 / Yu-10 heavyweight torpedo",
+      "export_name": null,
+      "variant_modelled": "Composite placeholder for the PLAN heavyweight torpedoes that follow the Yu-6. Almost nothing quantitative is public for either weapon; all performance fields are null.",
+      "variants_note": "Two distinct weapons share this roster id. Yu-9: described by Wikipedia as the electrically powered counterpart of the Otto-fuel Yu-6, sharing many components apart from propulsion, and \"fully operational\" in 2012 (thinly sourced to Chinese web pages). Yu-10: a newer heavyweight torpedo, featured in PLAN publicity in 2024 (Wikipedia's Type 039A page lists it, citing a South China Morning Post article headed \"Power of China's secret Yu-10 torpedo hailed as video marks 70 years of submarine force\" - the SCMP page itself could not be opened in this session). The CMSI assessment of a \"new heavyweight torpedo, roughly comparable to the MK48 ADCAP and the European Blackshark\" probably refers to this weapon but does not name it.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure for Yu-9 or Yu-10. Do not reuse the Yu-6 claim by default."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_kn": {
+        "value": null,
+        "unit": "kn",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure for Yu-9 or Yu-10."
+      },
+      "max_depth_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "guidance": {
+        "type": "wire + active/passive acoustic (wake_homing probable but unconfirmed)",
+        "wire": true,
+        "terminal": "Not publicly described. By family resemblance to the Yu-6 (shared components per Wikipedia) wire guidance with active/passive homing is assumed; whether a wake-homing mode is retained is not stated in any source opened.",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Assumption by analogy with the Yu-6; no source opened describes Yu-9 or Yu-10 guidance directly."
+      },
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure. English Wikipedia repeats a Chinese-web claim that the Yu-9 has an exotic sodium-hydride warhead; this is unsupported by any reliable source and should be disregarded."
+      },
+      "warhead_type": "High explosive (details not public)",
+      "diameter_mm": {
+        "value": 533,
+        "unit": "mm",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu6-torpedo",
+          "wiki-type-039a"
+        ],
+        "note": "Wikipedia groups the Yu-9 with the 533 mm torpedoes and lists the Yu-10 as a weapon of the six 533 mm tubes of the Type 039A family; no source states the calibre directly, but all PLAN submarine tubes are 533 mm."
+      },
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "propulsion": "Yu-9: electric (per Wikipedia). Yu-10: not publicly confirmed.",
+      "ioc_year": {
+        "value": 2012,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu6-torpedo"
+        ],
+        "note": "Yu-9 only: Wikipedia says it \"finally became fully operational in 2012\" (weakly sourced). Yu-10 service entry is not public; it featured in PLAN publicity in 2024, and CMSI described a new heavyweight torpedo as in development in 2023."
+      },
+      "status": "operational",
+      "status_note": "Yu-9: reported operational since 2012. Yu-10: shown in official PLAN video in 2024, which implies it is in service or close to it; treat as limited service.",
+      "carried_by": [
+        "CN_SSP_039A",
+        "CN_SSP_039C"
+      ],
+      "carried_by_note": "Only the Type 039A/B/C family is named for the Yu-10 (Wikipedia infobox, relaying SCMP 2024). It is reasonable to assume that current nuclear boats (Type 093A/093B) and future Type 095/096 would carry the newest heavyweight torpedo, and other files in this database make that assumption, but no source opened for this file confirms it.",
+      "notes": "This entry exists because the roster names it; a wargame should not expect hard data. What can be said: (1) the PLAN fields at least one heavyweight torpedo newer than the Yu-6; (2) the US Naval War College's 2023 undersea-warfare conference and Andrew Erickson's March 2026 testimony both judge that the new torpedo is \"roughly comparable to the MK48 ADCAP\" (2026 adds \"and the European Blackshark\") and that, together with improved sonar, it \"could pose a difficult challenge for U.S. submarines, despite enduring acoustic disparities\"; (3) ONI's March 2026 testimony anticipates \"more sophisticated torpedoes\" on future Chinese undersea platforms. A designer who needs numbers should therefore model the Yu-10 as a notional ADCAP/Black Shark-class weapon and label that as an analyst assumption, not as data from this database. The Yu-9, if electric, would be quieter at launch and in the run than the thermal Yu-6 but probably slower; no figures are public. Chinese industry context: the 705th Institute (Xi'an Precision Machinery Research Institute, with branches in Kunming and Shanghai) claims to be China's only institute capable of overall design of underwater weapons and matched launchers and to have developed more than ten types of torpedoes and launchers for the PLAN (CMSI China Maritime Report 31).",
+      "sources": [
+        "wiki-yu6-torpedo",
+        "wiki-type-039a",
+        "cmsi-undersea-quicklook-2023",
+        "uscc-erickson-2026",
+        "oni-brookes-uscc-2026",
+        "cmsi-cmr31-fulltext"
+      ]
+    },
+    {
+      "id": "CN_TORP_YU3",
+      "country": "CN",
+      "category": "TORPEDO_HEAVY",
+      "designation": "Yu-3 (鱼-3) and Yu-4 (鱼-4: Yu-4A / Yu-4B)",
+      "nato_name": null,
+      "display_name": "Yu-3 / Yu-4 legacy heavyweight torpedoes",
+      "export_name": "ET31 (export Yu-4B)",
+      "variant_modelled": "Top-level figures are the Yu-4B (active/passive anti-ship electric torpedo, 1987) because it is the only one of the pair with published numbers. The Yu-3 (deep-water acoustic homing torpedo for the Type 091 SSN; upgraded Yu-3BG) is described in notes and under related_systems.",
+      "variants_note": "Two unrelated legacy weapons share this roster id. Yu-3: China's first indigenously developed homing torpedo, started in 1965 for the Type 091 nuclear submarine and shorter than the Yu-1/Yu-4 so as to fit that class's shorter tubes; final design approved 1984, deep-water test firings from May 1988, warshots reaching the SSN force by 1989; later Yu-3BG upgrade. Yu-4: electric (silver-zinc battery) anti-surface homing torpedo developed from the Soviet SAET-50; Yu-4A passive homing (series production December 1982), Yu-4B active/passive (accepted March 1987). A third legacy weapon, the Yu-5 (wire-guided, Otto fuel, anti-submarine, in service 1989), is not in the roster and is summarised under related_systems.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": 15,
+        "unit": "km",
+        "min": 6,
+        "max": 15,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu4-torpedo"
+        ],
+        "note": "Yu-4. Wikipedia (citing Friedman): 6 km at 30 kn as originally fielded; upgraded weapons 15 km at 40 kn. Use 6 km / 30 kn for an early Yu-4A and 15 km / 40 kn for the upgraded Yu-4B. No published range for the Yu-3."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_kn": {
+        "value": 40,
+        "unit": "kn",
+        "min": 30,
+        "max": 40,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu4-torpedo"
+        ],
+        "note": "Yu-4: 30 kn original, 40 kn upgraded (Wikipedia, citing Friedman). No published speed for the Yu-3."
+      },
+      "max_depth_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Yu-4 is an anti-surface weapon (Wikipedia lists depth as not applicable). The Yu-3 was required to be launched down to the Type 091's 300 m maximum operating depth (CMSI CMR 30), but its own running or attack depth is not published."
+      },
+      "guidance": {
+        "type": "active/passive acoustic (no wire)",
+        "wire": false,
+        "terminal": "Yu-4A passive acoustic homing; Yu-4B active/passive acoustic homing. Yu-3: acoustic homing.",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Neither weapon is wire-guided; they are fire-and-forget straight-runners with terminal homing, so they give the firing submarine no ability to re-attack or to steer around decoys."
+      },
+      "warhead_kg": {
+        "value": 309,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-yu4-torpedo"
+        ],
+        "note": "Yu-4 (Wikipedia, citing Friedman). No published figure for the Yu-3."
+      },
+      "warhead_type": "High explosive",
+      "diameter_mm": {
+        "value": 533,
+        "unit": "mm",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-yu4-torpedo",
+          "wiki-yu3-torpedo"
+        ],
+        "note": "Figure itself is not in dispute; confidence is capped because only reliability-C sources that were opened in this session state it."
+      },
+      "launch_weight_kg": {
+        "value": 1775,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-yu4-torpedo"
+        ],
+        "note": "Yu-4; 1,628 kg for the training round (Wikipedia, citing Friedman)."
+      },
+      "length_m": {
+        "value": 7.7,
+        "unit": "m",
+        "min": 7.7,
+        "max": 7.75,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "cmsi-cmr30-fulltext",
+          "wiki-yu4-torpedo"
+        ],
+        "note": "Yu-4. CMSI CMR 30 (citing Lewis and Xue) gives the Yu-4 series as 7.7 m and the Yu-1 as 7.5 m; Wikipedia gives 7.75 m. The Yu-3 is shorter than both - the Type 091's hydraulic deep-launch system required shorter tubes that precluded the Yu-1 and Yu-4 - but its exact length is not published."
+      },
+      "propulsion": "Yu-4: electric, silver-zinc battery. Yu-3: not stated in the sources opened.",
+      "ioc_year": {
+        "value": 1982,
+        "unit": "year",
+        "min": 1982,
+        "max": 1989,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-yu4-torpedo",
+          "wiki-yu3-torpedo",
+          "cmsi-cmr30-fulltext"
+        ],
+        "note": "Yu-4A series production December 1982; Yu-4B accepted March 1987 (Wikipedia). Yu-3: Wikipedia says it entered service in 1984, whereas CMSI CMR 30 says the final design was approved in 1984, deep-water firings began in May 1988 and SSNs only received warshot torpedoes by 1989 - 23 years after the programme began and 15 years after the first Type 091 commissioned."
+      },
+      "status": "limited service",
+      "status_note": "Legacy weapons, displaced by the Yu-6 from 2005. They remain plausible war-reserve and training stocks for older boats (Type 039 Song, remaining Type 091) and as bodies for self-propelled mines; current stock levels are not public.",
+      "carried_by": [
+        "CN_SSN_091",
+        "CN_SSK_039",
+        "CN_SSN_093",
+        "CN_SSP_039A"
+      ],
+      "carried_by_note": "Yu-3 / Yu-3BG: Type 091 Han (CMSI CMR 30). Yu-4: described by Wikipedia as the primary weapon of the Type 039 Song. Wikipedia (citing Jane's Fighting Ships) also lists Yu-3 and Yu-4 for the Type 093 and says the Type 039A tubes can launch \"the Yu-3, Yu-4 and the Yu-6\". In practice modern boats would load the Yu-6 first.",
+      "related_systems": [
+        {
+          "name": "Yu-3 / Yu-3BG",
+          "description": "Deep-water acoustic homing torpedo for the Type 091 SSN. English Wikipedia describes it as fired \"against surface targets\", but CMSI CMR 30 describes the Type 091 as an \"anti-submarine torpedo nuclear submarine\" whose priority requirement was to shoot torpedoes at deep depth; the Yu-3 is therefore best read as the PLAN's first submarine-launched ASW-capable homing torpedo, of modest performance. The Yu-3BG upgrade went to modernised hulls 403-405.",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No reliable public figure."
+          },
+          "speed_kn": {
+            "value": null,
+            "unit": "kn",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No reliable public figure."
+          },
+          "sources": [
+            "cmsi-cmr30-fulltext",
+            "wiki-yu3-torpedo"
+          ]
+        },
+        {
+          "name": "Yu-5 (not in roster)",
+          "description": "First Chinese wire-guided anti-submarine torpedo for diesel submarines: Otto fuel II, wire guidance with active/passive terminal homing, accepted 1989, series production from 1990; later modified for anti-ship use. Its export electric derivatives are the ET34 and ET36. Bridges the gap between the Yu-3/Yu-4 and the Yu-6 on Ming and Song class boats.",
+          "range_km": {
+            "value": 30,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-yu5-torpedo"
+            ],
+            "note": "Wikipedia (citing Friedman): up to 30 km at 50 kn."
+          },
+          "speed_kn": {
+            "value": 50,
+            "unit": "kn",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-yu5-torpedo"
+            ],
+            "note": "Wikipedia (citing Friedman)."
+          },
+          "max_depth_m": {
+            "value": 400,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-yu5-torpedo"
+            ],
+            "note": "Wikipedia: \"more than 400 m\"."
+          },
+          "warhead_kg": {
+            "value": 400,
+            "unit": "kg",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-yu5-torpedo"
+            ],
+            "note": "Wikipedia (citing Friedman)."
+          },
+          "length_m": {
+            "value": 7.8,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-yu5-torpedo"
+            ],
+            "note": "Wikipedia."
+          },
+          "sources": [
+            "wiki-yu5-torpedo"
+          ]
+        }
+      ],
+      "notes": "For a simulator these are second-line weapons: short-ranged (6-15 km), slow (30-40 kn), not wire-guided, and with 1970s-80s homing logic that should be easy to decoy. Their main modern relevance is threefold. (1) Older or reserve boats: a Song or a surviving Han may still fire Yu-4s at merchant ships or auxiliaries to conserve Yu-6s. (2) History of the SSN force: CMSI records that the Type 091s were \"essentially toothless\" for years because the Yu-3 was not ready until 1988-89. (3) Mines: the CMSI mine-warfare study notes that Chinese self-propelled (\"self-navigating\") mines such as the EM-56 are \"typically derived from obsolete torpedoes (e.g., earlier models of China's Yu series)\", and Wikipedia records Yu-4 conversions into CAPTOR-type mine systems - see CN_MINE_NAVAL. The Yu-4 was also exported (Bangladesh, North Korea per Wikipedia).",
+      "sources": [
+        "wiki-yu4-torpedo",
+        "wiki-yu3-torpedo",
+        "wiki-yu5-torpedo",
+        "cmsi-cmr30-fulltext",
+        "cmsi-cms3-mine-warfare-2009",
+        "wiki-type039",
+        "wiki-type093",
+        "wiki-type-039a"
+      ]
+    },
+    {
+      "id": "CN_TORP_YU7",
+      "country": "CN",
+      "category": "TORPEDO_LIGHT",
+      "designation": "Yu-7 (鱼-7); improved Yu-7B (鱼-7乙) and Yu-7C (鱼-7丙)",
+      "nato_name": null,
+      "display_name": "Yu-7 lightweight torpedo",
+      "export_name": "ET-52 / ET-52C (electric, single-propeller export relative)",
+      "variant_modelled": "Improved in-service Yu-7 (Yu-7B standard, late 1990s onward) as fired from Type 7424 triple 324 mm tubes and dropped by PLAN aircraft. Baseline 1994 figures are given as the minimum of each range.",
+      "variants_note": "Standard PLAN 324 mm ASW torpedo since 1994, derived from the US Mk 46 Mod 2 (two examples recovered off Hainan in 1978-79, plus a 1985 contract for four torpedoes and documentation) with seeker technology from the Italian A244/S (about 40 bought in 1987). Otto fuel II with contra-rotating propellers. Yu-7B: comprehensive improvement of the late 1990s that replaced the original in service; Yu-7C: later version using some technology from the next-generation torpedo. ET-52: export relative with electric single-propeller drive and much lower performance (about 6 km at 30 kn, 34 kg warhead per WeaponSystems.net), used by Pakistan and Bangladesh. The Yu-11 (CN_TORP_YU11) is the successor.",
+      "launch_platforms": [
+        "surface",
+        "air"
+      ],
+      "range_km": {
+        "value": 14.1,
+        "unit": "km",
+        "min": 9.5,
+        "max": 14.1,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-yu7-torpedo",
+          "thepaper-yu7-2015",
+          "weaponsystems-yu7"
+        ],
+        "note": "Wikipedia (citing Jane's 2017): effective firing range 14.1 km. The Paper (2015): baseline Yu-7 maximum range 9,500 m; improved variants \"above 14,000 m\". WeaponSystems.net: 10 km. Use about 9.5-10 km for the 1994 baseline and about 14 km for the improved weapon now in service. Chinese-media and reference-book figures, not an official release."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. PLAN-affiliated authors note a minimum distance needed for an air-dropped torpedo to arm (CMSI CMR 38) but give no figure."
+      },
+      "speed_kn": {
+        "value": 45,
+        "unit": "kn",
+        "min": 40,
+        "max": 45,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-yu7-torpedo",
+          "thepaper-yu7-2015",
+          "weaponsystems-yu7"
+        ],
+        "note": "Wikipedia (citing Jane's 2017): more than 45 kn. The Paper: baseline 40 kn, improved variants above 45 kn. WeaponSystems.net: 42-43 kn."
+      },
+      "max_depth_m": {
+        "value": 400,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu7-torpedo",
+          "weaponsystems-yu7"
+        ],
+        "note": "Wikipedia: maximum depth 400 m; WeaponSystems.net: 6 to 400 m. Comparable to the Mk 46 Mod 2 it copies; marginal against a deep-diving modern SSN."
+      },
+      "guidance": {
+        "type": "active/passive acoustic (no wire)",
+        "wire": false,
+        "terminal": "Active/passive acoustic homing; seeker reported as CIACIO-S derived (A244/S technology on a Mk 46-pattern body).",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "The Paper quotes a 90 % target-capture probability \"under typical conditions\" - a developer claim. Design-certification firings in 1989-93 reportedly scored 11 hits in 13 shots."
+      },
+      "warhead_kg": {
+        "value": 45,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-yu7-torpedo",
+          "thepaper-yu7-2015",
+          "weaponsystems-yu7"
+        ],
+        "note": "All three sources agree on 45 kg; Wikipedia and WeaponSystems.net describe a shaped charge, The Paper a high-explosive warhead."
+      },
+      "warhead_type": "High-explosive shaped charge",
+      "diameter_mm": {
+        "value": 324,
+        "unit": "mm",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-yu7-torpedo",
+          "weaponsystems-yu7",
+          "navaltech-jiangwei"
+        ],
+        "note": "Wikipedia and WeaponSystems.net: 324 mm. Naval Technology gives the tubes on Chinese frigates as 12.75 inch (324 mm)."
+      },
+      "launch_weight_kg": {
+        "value": 235,
+        "unit": "kg",
+        "min": 230,
+        "max": 235,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-yu7-torpedo",
+          "weaponsystems-yu7",
+          "thepaper-yu7-2015",
+          "wiki-zh-yu7"
+        ],
+        "note": "Wikipedia (both languages) and WeaponSystems.net: 235 kg; The Paper: 230 kg."
+      },
+      "length_m": {
+        "value": 2.7,
+        "unit": "m",
+        "min": 2.6,
+        "max": 2.86,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-yu7-torpedo",
+          "wiki-zh-yu7",
+          "weaponsystems-yu7",
+          "thepaper-yu7-2015"
+        ],
+        "note": "Wikipedia: 2.7 m; WeaponSystems.net: 2.6 m; The Paper: 2.86 m (possibly with air-drop pack)."
+      },
+      "propulsion": "Otto fuel II thermal engine, contra-rotating propellers",
+      "ioc_year": {
+        "value": 1994,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "thepaper-yu7-2015",
+          "weaponsystems-yu7",
+          "wiki-zh-yu7"
+        ],
+        "note": "Entered service 1994 with the Type 052 destroyer Harbin as first ship (The Paper; Chinese Wikipedia); WeaponSystems.net also gives 1994. English Wikipedia says \"early 1990s\"."
+      },
+      "status": "operational",
+      "launcher": "Type 7424 triple 324 mm torpedo tubes (derivative of the Italian WASS B515 / ILAS-3), normally two triple mounts per ship; air-dropped from helicopters and the KQ-200 internal bays.",
+      "carried_by": [
+        "CN_CG_055",
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_DDG_052C",
+        "CN_DDG_051C",
+        "CN_DDG_052B",
+        "CN_DDG_SOVREMENNY",
+        "CN_FFG_054A",
+        "CN_FFG_054B",
+        "CN_FSG_056A",
+        "CN_HELO_Z9C",
+        "CN_HELO_Z18F",
+        "CN_HELO_Z20F",
+        "CN_MPA_KQ200"
+      ],
+      "carried_by_note": "Directly sourced here: DoD CMPR 2024 (\"certain PLAN surface ships are equipped with the short-range, anti-submarine YU-7 torpedoes\"); Type 054A two triple launchers (Wikipedia); Type 056/056A two triple launchers which \"may carry\" Yu-7 (Wikipedia, citing Jane's); Type 055 two triple tubes with Yu-7 (Naval Technology; Wikipedia citing CMSI); Type 052D two sets of ASW torpedo tubes (Wikipedia). Aircraft: Z-9C one or two, Z-18F reportedly up to four but observed with at most two, KQ-200 reportedly up to ten in its weapons bays (CMSI CMR 38; The Paper). The remaining classes (052C, 051C, 052B, modernised Project 956, 054B) and the Z-20F follow the platform files of this database and WeaponSystems.net's statement that the Yu-7 \"is used on the majority of Chinese surface combatants\"; newer hulls may in fact carry the Yu-11, which fits the same tubes. PLAN Ka-28s use the Russian APR-3E rather than the Yu-7 (The Paper).",
+      "notes": "The PLAN's universal short-range ASW weapon: every destroyer, frigate and corvette carries two triple tube mounts, and it is the standard air-dropped torpedo of the Z-9C, Z-18F and KQ-200 and (per Chinese media) the payload of the Yu-8 rocket-assisted torpedo. DoD calls it \"short-range\". Performance is Mk 46 Mod 2-class with A244/S-derived homing: roughly 14 km and 45 kn in the improved versions, 400 m depth, 45 kg shaped charge. That makes it adequate against diesel boats in shallow water but marginal against a fast, deep nuclear submarine (a 45 kn torpedo has little overtake on a 30+ kn SSN, and 400 m is above the operating depth of several classes), and the 1970s-origin seeker should be vulnerable to modern countermeasures. WeaponSystems.net judges it outdated. Employment notes from CMSI CMR 38: the Z-9C can lift only one or two torpedoes and trades them against sensors and fuel; the Z-18F has been seen with a maximum of two; KQ-200 live torpedo drops appear to be rare (a June 2023 drop was the tactical commander's first), whereas depth-charge training is frequent; PLAN authors advocate attacking from ahead of the target along its assessed course so the torpedo is inside maximum effective range but outside its arming distance. Ship-launched use is a close-in self-defence shot at ranges where the ship is already inside submarine torpedo range, which is why the Yu-8 and helicopters carry the real ASW reach.",
+      "sources": [
+        "wiki-yu7-torpedo",
+        "wiki-zh-yu7",
+        "weaponsystems-yu7",
+        "weaponsystems-et52",
+        "thepaper-yu7-2015",
+        "dod-cmpr-2024",
+        "cmsi-cmr38-fulltext",
+        "navaltech-jiangwei",
+        "navaltech-type055",
+        "wiki-type-054a",
+        "wiki-type-056",
+        "wiki-type055",
+        "wiki-type052d"
+      ]
+    },
+    {
+      "id": "CN_TORP_YU11",
+      "country": "CN",
+      "category": "TORPEDO_LIGHT",
+      "designation": "Yu-11 (鱼-11)",
+      "nato_name": null,
+      "display_name": "Yu-11 lightweight torpedo",
+      "export_name": "Yu-11E / ET-81 (reported, unveiled 2022)",
+      "variant_modelled": "Yu-11 as believed fielded from the mid-2010s; almost all performance is unpublished.",
+      "variants_note": "Successor to the Yu-7: a 324 mm lightweight torpedo with pump-jet propulsor (the main visible change), about 3 m long and heavier than the Yu-7, first publicly identified in July 2015 and said by Wikipedia to be similar in capability to the US Mk 50. An export version, Yu-11E / ET-81, was reported in 2022.",
+      "launch_platforms": [
+        "surface",
+        "air"
+      ],
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure. Expect at least Yu-7B performance (about 14 km); anything more is an analyst assumption."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_kn": {
+        "value": null,
+        "unit": "kn",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure. A Mk 50-class weapon would exceed 50 kn, but that is an inference from Wikipedia's comparison, not data."
+      },
+      "max_depth_m": {
+        "value": 600,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu11-torpedo",
+          "wiki-yu7-torpedo"
+        ],
+        "note": "Wikipedia lists \"> 600 metres?\" with its own question mark, and its Yu-7 page says the Yu-11 \"possibly\" operates below 600 m. Unconfirmed."
+      },
+      "guidance": {
+        "type": "active/passive acoustic (no wire)",
+        "wire": false,
+        "terminal": "Active/passive acoustic homing (Wikipedia). No detail on seeker generation is public.",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": ""
+      },
+      "warhead_kg": {
+        "value": 45,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu11-torpedo"
+        ],
+        "note": "Wikipedia: 45 kg shaped charge (same as Yu-7). Single reliability-C source."
+      },
+      "warhead_type": "High-explosive shaped charge",
+      "diameter_mm": {
+        "value": 324,
+        "unit": "mm",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-yu11-torpedo"
+        ],
+        "note": "Figure itself is not in dispute; confidence is capped because only reliability-C sources that were opened in this session state it."
+      },
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published; described only as heavier than the 235 kg Yu-7 (Wikipedia) and \"larger\" (CMSI CMR 38)."
+      },
+      "length_m": {
+        "value": 3,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu11-torpedo",
+          "wiki-yu7-torpedo"
+        ],
+        "note": "Wikipedia: 3 m."
+      },
+      "propulsion": "Pump-jet propulsor; Wikipedia states a Rankine-cycle (closed-cycle thermal) engine. CMSI CMR 38 confirms only that it is pump jet-propelled.",
+      "ioc_year": {
+        "value": 2015,
+        "unit": "year",
+        "min": 2012,
+        "max": 2015,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu11-torpedo"
+        ],
+        "note": "Wikipedia: \"may have started equipping modern PLAN warships since 2012\"; first publicly identified in July 2015."
+      },
+      "status": "operational",
+      "status_note": "Assessed in service on newer surface combatants; air-launched use not officially confirmed as of 2024 (CMSI CMR 38).",
+      "launcher": "Fits the same Type 7424-pattern triple 324 mm tubes as the Yu-7; candidate payload for the Yu-8 rocket-assisted torpedo and for the KQ-200 weapons bays.",
+      "carried_by": [
+        "CN_MPA_KQ200"
+      ],
+      "carried_by_note": "Class-by-class fit is not publicly documented. Wikipedia says the Yu-11 may have been equipping modern PLAN warships since 2012 and lists surface ships (including rocket delivery) and helicopters as platforms, but every ship-specific source opened for this file still names the Yu-7. CMSI CMR 38 (2024): \"no pump jet torpedoes have yet been observed on PLAN helicopters\"; the KQ-200 is \"likely better equipped than helicopters to accommodate the larger pump jet-propelled Yu-11\", and in June 2023 PLA media showed a Southern Theater KQ-200 dropping an unidentified torpedo \"that may have featured a pump jet\". The KQ-200 is therefore the only platform listed, and even that is unconfirmed. A simulator may reasonably substitute Yu-11 for Yu-7 in the tubes of ships commissioned since about 2015 (Type 055, late Type 052D/DL, Type 054B) as an analyst assumption.",
+      "notes": "The Yu-11 matters because it should close the Yu-7's main gaps - speed and depth against nuclear submarines and seeker age - but none of that is documented in open sources: range and speed are unpublished and the 600 m depth figure carries a question mark even on Wikipedia. Model it as a generational improvement over the Yu-7 (pump-jet = quieter approach and better high-speed efficiency) and flag every number as assumed. Its larger size limits helicopter carriage: CMSI notes that the small Z-9C struggles even with Yu-7s, which is one reason the Z-20F and KQ-200 are the natural air platforms.",
+      "sources": [
+        "wiki-yu11-torpedo",
+        "wiki-yu7-torpedo",
+        "cmsi-cmr38-fulltext",
+        "weaponsystems-yu7"
+      ]
+    },
+    {
+      "id": "CN_TORP_5365KE",
+      "country": "CN",
+      "category": "TORPEDO_HEAVY",
+      "designation": "53-65KE (wake-homing anti-ship) and TEST-71ME / TEST-71MKE (wire-guided ASW) - Russian export torpedoes supplied with PLAN Kilo-class submarines",
+      "nato_name": null,
+      "display_name": "53-65KE and TEST-71MKE torpedoes (PLAN Kilo)",
+      "export_name": "53-65KE; TEST-71MKE",
+      "variant_modelled": "Top-level figures are the 53-65KE wake-homing anti-ship torpedo (export 53-65K). The TEST-71 family ASW torpedo is given under related_systems.",
+      "variants_note": "The PLAN's twelve Russian-built Kilos (two Project 877EKM, two Project 636, eight Project 636M) came with Russian weapons: the 53-65KE oxygen-kerosene turbine wake-homer for surface targets and the electric, wire-guided TEST-71 series for submarines, later joined on the eight 636M boats by the 3M-54E Klub-S missile (see CN_ASM_3M54E). Which exact TEST-71 sub-variant China holds (TEST-71ME, TEST-71MKE or both) is not established by the sources opened; the roster's \"TEST-71MKE\" is retained.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": 19,
+        "unit": "km",
+        "min": 18,
+        "max": 22,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torpedoes-postwar",
+          "wiki-type53-torpedo"
+        ],
+        "note": "53-65K: 19,000 m at 45 kn (NavWeaps and Wikipedia agree); the earlier 53-65 was 18,000 m and the 53-65M 22,000 m at 44 kn. The 53-65KE is the export 53-65K; published Russian-origin figure rather than an intelligence estimate."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_kn": {
+        "value": 45,
+        "unit": "kn",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torpedoes-postwar",
+          "wiki-type53-torpedo"
+        ],
+        "note": "53-65K: 45 kn (NavWeaps; Wikipedia)."
+      },
+      "max_depth_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Anti-surface weapon that runs shallow under the target wake; no target-depth capability. Not usable against submerged submarines."
+      },
+      "guidance": {
+        "type": "wake_homing (no wire)",
+        "wire": false,
+        "terminal": "Acoustic wake-following homing: the torpedo detects the ship's wake and weaves along it to the stern.",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Fire-and-forget. Wake homers ignore noisemaker and towed acoustic decoys; CRS notes they \"can be very difficult for surface ships to decoy\"."
+      },
+      "warhead_kg": {
+        "value": 300,
+        "unit": "kg",
+        "min": 300,
+        "max": 307.6,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torpedoes-postwar",
+          "wiki-type53-torpedo"
+        ],
+        "note": "NavWeaps: 300 kg explosive charge; Wikipedia: 307.6 kg."
+      },
+      "warhead_type": "High explosive",
+      "diameter_mm": {
+        "value": 533,
+        "unit": "mm",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-type53-torpedo",
+          "wiki-kilo-class"
+        ],
+        "note": "Wikipedia: 533 mm; fired from the Kilo's six 533 mm tubes. Figure itself is not in dispute; confidence is capped because only reliability-C sources that were opened in this session state it."
+      },
+      "launch_weight_kg": {
+        "value": 2070,
+        "unit": "kg",
+        "min": 2070,
+        "max": 2300,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torpedoes-postwar",
+          "wiki-type53-torpedo"
+        ],
+        "note": "NavWeaps: 2,070 to 2,100 kg; Wikipedia: 2,070-2,300 kg across the family."
+      },
+      "length_m": {
+        "value": 7.2,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torpedoes-postwar",
+          "wiki-type53-torpedo"
+        ],
+        "note": "NavWeaps and Wikipedia: 7.2 m."
+      },
+      "propulsion": "Kerosene-oxygen turbine (53-65K); the earlier 53-65 and 53-65M used kerosene-hydrogen peroxide.",
+      "ioc_year": {
+        "value": 1969,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torpedoes-postwar",
+          "wiki-type53-torpedo"
+        ],
+        "note": "Soviet service entry of the 53-65K. PLAN service dates from the first Kilo deliveries: hulls 364 and 365 (Project 877EKM) commissioned in November 1994 and August 1995 (Wikipedia). Wikipedia states China received \"an unknown number of 53-65KE torpedoes\" after buying four Kilos in the 1990s."
+      },
+      "status": "operational",
+      "status_note": "In service with the ten remaining Project 636/636M boats; DoD CMPR 2024 records that the first two Kilos (both non-ASCM boats bought in the 1990s) were retired in late 2021. Stock levels and whether Chinese torpedoes (Yu-6) have been integrated on the Kilos are not public.",
+      "carried_by": [
+        "CN_SSK_KILO"
+      ],
+      "magazine": {
+        "torpedoes": {
+          "value": 18,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kilo-class"
+          ],
+          "note": "Wikipedia: six 533 mm tubes with 18 torpedoes (53-65 anti-ship or TEST-71/76 ASW) or 24 mines; boats with Klub/Kalibr carry four missiles launched through two of the six tubes."
+        },
+        "mines_alternative": {
+          "value": 24,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "cmsi-cms3-mine-warfare-2009",
+            "wiki-kilo-class"
+          ],
+          "note": "CMSI mine-warfare study: the Kilos \"can carry twenty-four mines\"; Wikipedia: 24 DM-1 mines in place of torpedoes."
+        }
+      },
+      "related_systems": [
+        {
+          "name": "TEST-71 series (TEST-71ME / TEST-71MKE)",
+          "description": "Electric (silver-zinc battery) wire-guided anti-submarine torpedo with active/passive acoustic homing; the Kilo's ASW weapon.",
+          "range_km": {
+            "value": 15,
+            "unit": "km",
+            "min": 15,
+            "max": 25,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "navweaps-ru-torpedoes-postwar"
+            ],
+            "note": "NavWeaps lists 15,000 m at 40 kn and 25,000 m at 35 kn in a shared TEST-71 entry without making clear which sub-variant each applies to; treat 15 km / 40 kn as the baseline and 25 km / 35 kn as the best case for a later model."
+          },
+          "speed_kn": {
+            "value": 40,
+            "unit": "kn",
+            "min": 35,
+            "max": 40,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "navweaps-ru-torpedoes-postwar"
+            ],
+            "note": "NavWeaps: 40 kn (15 km) or 35 kn (25 km)."
+          },
+          "max_depth_m": {
+            "value": 400,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navweaps-ru-torpedoes-postwar"
+            ],
+            "note": "NavWeaps: can operate to about 1,300 ft (400 m)."
+          },
+          "seeker_range_km": {
+            "value": 0.8,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navweaps-ru-torpedoes-postwar"
+            ],
+            "note": "NavWeaps: homing range 880 yards (800 m) for the baseline TEST-71."
+          },
+          "warhead_kg": {
+            "value": 205,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navweaps-ru-torpedoes-postwar"
+            ],
+            "note": "NavWeaps: 205 kg explosive charge."
+          },
+          "launch_weight_kg": {
+            "value": 1820,
+            "unit": "kg",
+            "min": 1750,
+            "max": 1820,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navweaps-ru-torpedoes-postwar"
+            ],
+            "note": "NavWeaps: TEST-71 1,750 kg; TEST-71MKE 1,820 kg."
+          },
+          "length_m": {
+            "value": 7.9,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navweaps-ru-torpedoes-postwar"
+            ],
+            "note": "NavWeaps: 7.9 m."
+          },
+          "guidance": "wire + active/passive acoustic",
+          "ioc_year": {
+            "value": 1971,
+            "unit": "year",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navweaps-ru-torpedoes-postwar",
+              "wiki-yu5-torpedo"
+            ],
+            "note": "Soviet service entry of the baseline TEST-71; Wikipedia's Yu-5 page dates the TEST-71MKE to 1977 and says China did not buy the type until 1993."
+          },
+          "sources": [
+            "navweaps-ru-torpedoes-postwar",
+            "wiki-kilo-class",
+            "wiki-type53-torpedo",
+            "wiki-yu5-torpedo"
+          ]
+        }
+      ],
+      "notes": "These are the Russian torpedoes behind the US government's standing observation that PLAN submarines carry \"wire-guided and wake-homing torpedoes\". The 53-65KE is a 1960s design but remains dangerous to surface ships: 19 km at 45 kn with a 300 kg warhead, fire-and-forget, and resistant to acoustic decoys because it homes on the wake rather than on ship noise; its weaknesses are a noisy thermal power plant, no wire, no re-attack logic beyond wake following, and uselessness against submarines. The TEST-71 is the complementary ASW round - slow (35-40 kn), short seeker range (about 800 m), wire-guided, good to about 400 m - adequate against diesel boats but outpaced by any SSN at speed. Employment: a Kilo on an anti-surface patrol would load mostly 53-65KE plus (on the eight 636M boats) four Klub-S; a full mine load (24) replaces the 18-torpedo outfit. The CMSI mine-warfare study records Russian PMK-1 and PMK-2 rocket/torpedo rising mines in the PLAN inventory, which the Kilos can lay. Chinese acquisition of these weapons also fed domestic development: GlobalMil suggests the Yu-6's wake-homing function may draw on Russian technology, and CMSI notes China has \"modified proven Russian submarine technology in ... torpedoes to meet its needs\".",
+      "sources": [
+        "navweaps-ru-torpedoes-postwar",
+        "wiki-type53-torpedo",
+        "wiki-kilo-class",
+        "wiki-yu5-torpedo",
+        "dod-cmpr-2024",
+        "crs-rl33153-2025",
+        "cmsi-cms3-mine-warfare-2009",
+        "cmsi-undersea-quicklook-2023",
+        "globalmil-yu6"
+      ]
+    },
+    {
+      "id": "CN_ASW_YU8",
+      "country": "CN",
+      "category": "ASW_MISSILE",
+      "designation": "Yu-8 (鱼-8) rocket-assisted torpedo; development name Changying-2 (长缨-2, CY-2); related export name ET-80 / Yu-8E",
+      "nato_name": null,
+      "display_name": "Yu-8 rocket-assisted torpedo",
+      "export_name": "ET-80 / Yu-8E (reported)",
+      "variant_modelled": "Vertically launched Yu-8 as carried in the H/AKJ-16 VLS of the Type 054A frigate (shared with HHQ-16) and, per the US DoD, also fired from Type 052D and Type 055 vertical launchers.",
+      "variants_note": "The PLAN's ASROC-type weapon: a solid-rocket vehicle that flies a lightweight torpedo to the datum. Chinese media trace it to the Changying-1 (CY-1, about 18 km, cancelled in the 1990s) and say its successor Changying-2 was re-designated Yu-8 in 2002. The industry/export \"CY\" names (CY-2, CY-3, CY-4, CY-5) overlap confusingly with it - see CN_ASW_CY5, which this database uses for the round attributed to the 052D/055 universal VLS. The Yu-8 designation was first revealed in March 2014 and confirmed by CCTV-7 footage of a VLS launch in August 2015. An inclined-canister version is reported for the Type 056A, fired from the YJ-83 launch canisters (Chinese media; unconfirmed).",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 30,
+        "unit": "km",
+        "min": 30,
+        "max": 50,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "dod-cmpr-2024",
+          "wiki-yu8",
+          "thepaper-yu7-2015"
+        ],
+        "note": "DoD CMPR 2024: \"Ships like the JIANGKAI II FFG are equipped with a torpedo-carrying missile with a range of 30 km ... which can be fired from the LUYANG III DDGs and RENHAI CGs\" - a US government assessment that does not name the weapon. Wikipedia gives 30 km as the reported range of the CY-5. The Paper (2015) says the Changying-2 was targeted at about 50 km against 18 km for Changying-1. Use 30 km; 50 km is the upper bound of Chinese-media claims."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. Western ASROC-type weapons have minimum ranges of a few kilometres because of the boost and parachute-descent phases; no Chinese figure is public."
+      },
+      "speed_cruise_mach": {
+        "value": 1.5,
+        "unit": "mach",
+        "min": 0.7,
+        "max": 1.5,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "thepaper-yu7-2015"
+        ],
+        "note": "The Paper: maximum speed above Mach 1.5, with a terminal speed of about Mach 0.7 before torpedo release. Chinese-media figure, single source."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Not a pure ballistic lob: The Paper describes a glide-type trajectory under radio command, with the torpedo separating near the end of flight and descending by parachute. Time of flight to 30 km at the quoted speeds is of the order of one to two minutes (derived, not sourced), which is the weapon's main virtue - a helicopter takes far longer to reach the same datum."
+      },
+      "guidance": {
+        "midcourse": "Inertial with radio command updates from the ship (one-way data link)",
+        "terminal": "Payload torpedo's own active/passive acoustic seeker after water entry",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": true,
+        "note": "The Paper: radio command guidance in flight, torpedo seeker after splash. Wikipedia notes that the Chinese government mentioned a data link in 2015. The data link lets the ship refine the splash point from sonar or helicopter contact data while the round is in flight."
+      },
+      "payload": "Lightweight 324 mm torpedo. Chinese media describe the Yu-8 as \"another launch form of the Yu-7\"; Wikipedia records that official sources had not named the payload as of 2016 and that many analysts suspected the Russian APR-3E; the export ET-80 is described with an ET-52C/ET-60 payload, and the Yu-11 is a plausible payload for later production.",
+      "payload_id": "CN_TORP_YU7",
+      "warhead_kg": {
+        "value": 45,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "thepaper-yu7-2015",
+          "wiki-yu7-torpedo"
+        ],
+        "note": "Warhead of the Yu-7 payload torpedo, if that is the payload."
+      },
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "ioc_year": {
+        "value": 2006,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "thepaper-yu7-2015",
+          "wiki-yu8"
+        ],
+        "note": "The Paper: re-designated Yu-8 in 2002 and entered service in 2006 alongside the Type 054A; Wikipedia: programme (705th Institute, Kunming) began 2002 and completed 2006. Operational availability follows the commissioning of the Type 054A class."
+      },
+      "status": "operational",
+      "launcher": "H/AKJ-16 32-cell VLS (four 8-cell modules) on the Type 054A, shared with HHQ-16 SAMs; 64-cell universal VLS on Type 052D/052DL and 112-cell universal VLS on Type 055 per DoD.",
+      "cells_per_round": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-zh-054a"
+        ],
+        "note": "One round per cell is implied by the Type 054A cell description (32 cells holding HHQ-16 and Yu-8); not stated explicitly."
+      },
+      "carried_by": [
+        "CN_FFG_054A",
+        "CN_FFG_054B",
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_CG_055"
+      ],
+      "carried_by_note": "Sourced here: Type 054A (DoD CMPR 2024; Wikipedia; Chinese Wikipedia); Type 052D and stretched 052D \"64-cell multipurpose VLS capable of launching cruise missiles, SAMs, and anti-submarine missiles\" and Type 055 (DoD CMPR 2024; The War Zone; Naval Technology). Type 054B is included as the 054A's successor with the same VLS family (not confirmed by a source opened here). Other platform files in this database also fit the Yu-8 to the modernised Project 956E/EM destroyers and the Type 052B after their VLS refits; that was not verified from sources opened for this file. On the destroyers and cruiser this id and CN_ASW_CY5 describe the same capability - do not count both.",
+      "loadout_note": "How many of a ship's cells hold Yu-8 is not public. Every Yu-8 on a Type 054A displaces an HHQ-16 from the 32 cells; any split (for example 24 SAM / 8 ASW) is an analyst assumption.",
+      "notes": "DoD calls the 30 km torpedo-carrying missile \"a significant ASW capacity enhancement\": it gives PLAN escorts a quick-reaction weapon that reaches beyond the Yu-7's tube-launched range and beyond the weapon range of older submarine torpedoes, without waiting for a helicopter. Its effectiveness is bounded by three things a simulator should model. (1) Targeting: 30 km is well beyond reliable hull-sonar range in most conditions, so it depends on the towed array / variable-depth sonar of the launching ship, another ship, or a helicopter or KQ-200 holding contact; DoD still judges that the PLAN \"continues to lack a robust deep-water ASW capability\". (2) Payload: a Yu-7-class torpedo with about 400 m depth and 45 kn is marginal against a fast, deep SSN; search begins from an imprecise splash point. (3) Magazine: cells are shared with SAMs. History: the Navy proposed a rocket-thrown Yu-7 as early as 1979; the first-generation Changying-1 was abandoned in the 1990s; the second attempt produced the Yu-8, first seen publicly in 2014-15 (Goldstein 2016, relayed by Wikipedia).",
+      "sources": [
+        "dod-cmpr-2024",
+        "wiki-yu8",
+        "thepaper-yu7-2015",
+        "wiki-type-054a",
+        "wiki-zh-054a",
+        "twz-type055-detailed-look",
+        "navaltech-type055",
+        "wiki-yu7-torpedo"
+      ]
+    },
+    {
+      "id": "CN_ASW_CY5",
+      "country": "CN",
+      "category": "ASW_MISSILE",
+      "designation": "CY-5 (Changying-5, 长缨-5); roster alias \"Yu-8A\" not found in any source opened",
+      "nato_name": null,
+      "display_name": "CY-5 vertically launched anti-submarine missile",
+      "export_name": "CY-5 (industry / export designation); ET-80 / Yu-8E is the related export round",
+      "variant_modelled": "CY-5 as the anti-submarine missile attributed to the universal VLS of the Type 052D and Type 055. Treated as the same weapon class as the Yu-8 (CN_ASW_YU8) under an industry designation.",
+      "variants_note": "The \"CY\" (Changying, \"long tassel\") names are industry and export designations for the Chinese rocket-assisted torpedo family, as relayed by Wikipedia: CY-1 (tube/canister launched, about 18-20 km, roughly 0.6 t; never fielded in numbers); CY-2; CY-3 (CY-2 modified to carry the Russian APR-3E, with a one-way data link; service status unclear); CY-4 (modified CY-1, also offered for the Z-9, operational late 2009 per Wikipedia); CY-5 (vertical-launch version of the CY-4 with folding control surfaces, reported range 30 km, first officially shown in 2012 with a Type 054A in Hong Kong and reportedly deployed on the Type 052D). The PLAN service designation for its vertically launched weapon is Yu-8. Whether \"CY-5\" and \"Yu-8\" are one missile under two names, or the CY-5 is the cold/hot universal-VLS sibling of the H/AKJ-16-launched Yu-8, cannot be resolved from open sources.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 30,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-yu8",
+          "dod-cmpr-2024"
+        ],
+        "note": "Wikipedia: CY-5 range \"reported to be 30 km\". DoD CMPR 2024 credits the PLAN's (unnamed) torpedo-carrying missile with 30 km and says it can be fired from Luyang III destroyers and Renhai cruisers."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No CY-5-specific figure. Wikipedia's infobox for the CY-1 says supersonic; see CN_ASW_YU8 for the Chinese-media figure of about Mach 1.5 maximum."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Rocket-boosted flight to the datum, parachute-retarded torpedo release; see CN_ASW_YU8."
+      },
+      "guidance": {
+        "midcourse": "Inertial, with command data link (reported for the CY-3 onward)",
+        "terminal": "Payload torpedo's acoustic seeker after water entry",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": true,
+        "note": "By analogy with the Yu-8; Wikipedia records a one-way data link added on the CY-3."
+      },
+      "payload": "Lightweight torpedo (Yu-7 class; APR-3E reported for the CY-3/CY-4).",
+      "payload_id": "CN_TORP_YU7",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "ioc_year": {
+        "value": 2012,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yu8"
+        ],
+        "note": "Year the CY-5 was first officially shown (Wikipedia: 2012, with a Type 054A in Hong Kong). Wikipedia says it is \"reportedly deployed\" on the Type 052D; no source opened dates its service entry."
+      },
+      "status": "operational",
+      "launcher": "GJB 5860-2006 universal VLS (64 cells on Type 052D/052DL, 112 on Type 055).",
+      "carried_by": [
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_CG_055"
+      ],
+      "carried_by_note": "Wikipedia's Type 052D page lists the CY-5 as the anti-submarine missile its VLS can fire; DoD CMPR 2024 says both the standard and stretched Luyang III have a 64-cell VLS capable of launching anti-submarine missiles and that the Renhai's 112 cells can hold \"anti-submarine weapons\". The War Zone and Naval Technology name the same Type 055 capability as the Yu-8.",
+      "loadout_note": "Number of cells given to ASW missiles is not public; any figure is an analyst assumption.",
+      "notes": "For simulation purposes treat CY-5 and Yu-8 as aliases of one capability: a roughly 30 km vertically launched rocket-assisted lightweight torpedo. A ship should be given one or the other, never both stacked. The separate roster id is kept because the Type 052D/055 literature uses \"CY-5\" while the Type 054A literature uses \"Yu-8\". All performance caveats in CN_ASW_YU8 apply. The roster's \"Yu-8A\" could not be found in any source opened in this session and may be an enthusiast label for the universal-VLS round.",
+      "sources": [
+        "wiki-yu8",
+        "dod-cmpr-2024",
+        "wiki-type052d",
+        "twz-type055-detailed-look",
+        "navaltech-type055"
+      ]
+    },
+    {
+      "id": "CN_ASW_TYPE87",
+      "country": "CN",
+      "category": "ASW_ROCKET",
+      "designation": "Type 87 six-tube anti-submarine rocket launcher (also listed as Type 3200 / 3200A six-tube ASW rocket depth-charge launcher)",
+      "nato_name": null,
+      "display_name": "Type 87 / Type 3200 six-tube ASW rocket launcher",
+      "export_name": null,
+      "variant_modelled": "Two six-tube trainable launchers on the forecastle of the Type 054A frigate.",
+      "variants_note": "English-language references call the launcher on the Type 053H3 (Jiangwei II) and Type 054A the \"Type 87\"; Chinese Wikipedia lists the Type 054A mounts as \"3200A-type six-tube ASW rocket depth-charge launchers\" and English Wikipedia lists \"Type 3200\" for the 053H3. These appear to be two names for the same six-tube family; the precise relationship is not documented in the sources opened. It descends from the Soviet RBU-1200 five-tube 250 mm launcher that the PLAN copied for its earlier destroyers and frigates.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No source opened in this session states the range of the Type 87 / 3200 rocket. The \"3200\" designation is commonly read as a 3,200 m nominal range, but that reading is unverified here. For scale, the parent RBU-1200's RGB-12 rocket has a range of 400-1,200 m (Wikipedia)."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "calibre_mm": {
+        "value": 240,
+        "unit": "mm",
+        "min": 240,
+        "max": 252,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-type-054a",
+          "ir-ia-054ap-2021",
+          "wiki-rbu1200"
+        ],
+        "note": "Wikipedia and International Review describe the Type 054A/P mounts as \"Type 87 240 mm\". The parent RBU-1200 fires a 251.7 mm projectile (Wikipedia) and Chinese rockets of this family are usually described as 250 mm, so 240-252 mm brackets the reporting."
+      },
+      "barrels": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-jiangwei",
+          "wiki-type-054a",
+          "wiki-zh-054a",
+          "wiki-type053h3"
+        ],
+        "note": "Six tubes per launcher; two launchers per ship (Naval Technology: \"two Type 87 six-round anti-submarine rocket launchers\")."
+      },
+      "rounds_per_ship": {
+        "value": 36,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-type053h3"
+        ],
+        "note": "Wikipedia gives 36 rockets for the two six-tube launchers of the Type 053H3 (12 ready plus reloads); assumed similar on the Type 054A. Unsourced on the page."
+      },
+      "payload": "Unguided rocket-propelled depth charge (contact / depth fuzed); also usable as a last-ditch anti-torpedo and anti-diver barrage.",
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published for the Chinese rocket. The parent RBU-1200 RGB-12 round weighs 73 kg with a 30 kg warhead and sinks at 6.25 m/s to a maximum of about 350 m (Wikipedia)."
+      },
+      "max_depth_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published for the Chinese rocket; RBU-1200 parent: up to about 350 m (Wikipedia)."
+      },
+      "ioc_year": {
+        "value": 1987,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "navaltech-jiangwei"
+        ],
+        "note": "Inferred from the \"Type 87\" designation (Chinese type numbers normally give the year of design certification); no source opened states a service date."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_FFG_054A"
+      ],
+      "carried_by_note": "Type 054A: two six-tube launchers (Wikipedia; Chinese Wikipedia; International Review for the Pakistani 054A/P; Wikipedia Tughril class). Also fitted to the Type 053H3 Jiangwei II (Naval Technology), which is not in the roster. English Wikipedia describes the Type 054 (Jiangkai I) rocket launchers only as \"possibly ASW rockets or decoy rockets\". Another platform file in this database fits the Type 87 to the Type 052B; that could not be verified from sources opened here. No ASW rocket launcher is reported for the Type 052C/052D/055 or (in sources opened) the 054B; on the Type 055 the Type 726-series decoy launchers can reportedly fire small anti-submarine depth-charge rockets (The War Zone) - see CN_DECOY_726.",
+      "notes": "A legacy close-in weapon. With an unguided depth-charge rocket of at most a few kilometres' reach it cannot threaten a submarine that fires heavyweight torpedoes from 10 km or more; its realistic uses are (1) a reaction barrage against a very close contact in shallow, cluttered littoral water where homing torpedoes perform poorly, (2) a hard-kill barrage laid in the path of an incoming torpedo, and (3) deterrence of divers and swimmer delivery vehicles at anchor. Its retention on the 40-plus Type 054A hulls (DoD counted the 40th commissioned by the end of 2023) while being omitted from newer destroyer designs suggests the PLAN regards it as obsolescent. Rate of fire, reload arrangement (the RBU-1200 is manually reloaded per Wikipedia) and lethal radius are not published; a simulator should give it a low single-salvo kill probability and treat it mainly as an anti-torpedo last resort.",
+      "sources": [
+        "wiki-type-054a",
+        "wiki-zh-054a",
+        "wiki-type053h3",
+        "navaltech-jiangwei",
+        "ir-ia-054ap-2021",
+        "wiki-tughril",
+        "wiki-rbu1200",
+        "twz-type055-detailed-look",
+        "dod-cmpr-2024"
+      ]
+    },
+    {
+      "id": "CN_MINE_NAVAL",
+      "country": "CN",
+      "category": "MINE",
+      "designation": "PLAN sea-mine inventory: EM-52 rocket rising mine (modelled), EM-55, EM-56 self-propelled mine, EM-57 remote-control bottom mine, Chen (C) bottom, Mao (M) moored, Piao drifting, Te remote-control and T-5 mobile series, plus Russian PMK-1 / PMK-2",
+      "nato_name": null,
+      "display_name": "PLAN naval mines (EM-52 rising mine and family)",
+      "export_name": "EM-series designations (EM-11, EM-31/32, EM-52, EM-53, EM-55, EM-56, EM-57) are the export-catalogue names",
+      "variant_modelled": "EM-52 rocket-propelled straight-rising mine for the top-level figures; other types in the \"types\" list.",
+      "variants_note": "China is credited with \"over 30 varieties\" of contact, magnetic, acoustic, pressure and combined-influence mines, remote-control mines, rocket rising mines and mobile mines. The detailed open-source order of battle is the 2009 US Naval War College study (Table 1), itself compiled from Chinese articles and Jane's; nothing comparably detailed has been published since, though CMSI in 2023 and 2026 still describes \"a large, diverse inventory of sea mines including advanced variants\".",
+      "launch_platforms": [
+        "submarine",
+        "surface",
+        "air",
+        "civilian_vessel"
+      ],
+      "inventory": {
+        "value": 50000,
+        "unit": "count",
+        "min": 50000,
+        "max": 100000,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cmsi-cms3-mine-warfare-2009"
+        ],
+        "note": "CMSI 2009: \"Published, unclassified inventory estimates range from fifty thousand to a hundred thousand individual weapons\"; a PRC article claims \"over fifty thousand mines\" of more than 30 varieties. The authors warn that mine stocks are easily hidden and the estimates \"must be treated with considerable caution\". No newer public count; much of the stock is 1970s-80s shallow-water types."
+      },
+      "max_laying_depth_m": {
+        "value": 200,
+        "unit": "m",
+        "min": 200,
+        "max": 500,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "cmsi-cms3-mine-warfare-2009"
+        ],
+        "note": "EM-52: case depth 2-200 m in Table 1; \"reportedly has an operating depth of at least two hundred meters\"; improvements to raise laying depth (goal 500 m) reported ongoing since 1994. Moored and bottom mines generally are limited to about 200 m; the Russian PMK-2 is said to be layable in water as deep as 2,000 m (anchor depth 100-1,000 m in Table 1)."
+      },
+      "attack_speed_ms": {
+        "value": 80,
+        "unit": "m/s",
+        "min": 40,
+        "max": 80,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cmsi-cms3-mine-warfare-2009"
+        ],
+        "note": "Chinese source quoted by CMSI: a directional rocket rising mine's attack speed \"can reach approximately 80 meters per second\"; Russian rocket mines such as the PMK-1 are said to close at 50 m/s. For the EM-52 Table 1 gives \"5 seconds to surface at maximum planned depth of 200 M\" (about 40 m/s average)."
+      },
+      "kill_probability_claimed": {
+        "value": 0.8,
+        "unit": "fraction",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cmsi-cms3-mine-warfare-2009"
+        ],
+        "note": "Table 1: EM-52 \"80% strike probability against ships in range\" - a marketing/developer claim, not a tested figure."
+      },
+      "guidance": {
+        "type": "influence fuzed; rocket-propelled straight rise (EM-52)",
+        "terminal": "EM-52: acoustic (ultrasonic) and magnetic-induction target detection with three fuze stages (on duty, combat action - acoustic, explode - water pressure); the unguided rocket body rises vertically at the target passing overhead.",
+        "note": "Later Chinese work is reported on directional rocket mines, rocket rising guided-missile mines and rocket-assisted propulsion mines; a 705 Institute researcher advocated a CAPTOR-style encapsulated torpedo mine."
+      },
+      "warhead_kg": {
+        "value": 140,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "cmsi-cms3-mine-warfare-2009"
+        ],
+        "note": "EM-52: 140 kg charge (Table 1)."
+      },
+      "warhead_type": "High explosive",
+      "launch_weight_kg": {
+        "value": 629,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "cmsi-cms3-mine-warfare-2009"
+        ],
+        "note": "EM-52: 629 kg (Table 1)."
+      },
+      "length_m": {
+        "value": 3.7,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "cmsi-cms3-mine-warfare-2009"
+        ],
+        "note": "EM-52: \"short, thick torpedo shape, length 3.7 M\" (Table 1)."
+      },
+      "diameter_m": {
+        "value": 0.45,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "cmsi-cms3-mine-warfare-2009"
+        ],
+        "note": "EM-52: 0.45 m (Table 1)."
+      },
+      "ioc_year": {
+        "value": 1989,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "cmsi-cms3-mine-warfare-2009"
+        ],
+        "note": "EM-52: development initiated 1981, tests and prototype revision completed 1987, \"succeeded 1989\" (Table 1). Iran bought an unknown number in 1994."
+      },
+      "status": "operational",
+      "types": [
+        {
+          "name": "EM-52",
+          "kind": "rocket-propelled straight-rising mine (moored)",
+          "laid_by": "surface ships (Table 1); PLAN training reportedly used Romeo/Ming submarines to lay EM-52s in enemy ports",
+          "case_depth_m": "2-200",
+          "charge_kg": {
+            "value": 140,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "cmsi-cms3-mine-warfare-2009"
+            ]
+          },
+          "note": "Anti-submarine and anti-surface. One-year service life in the water. Exported to Iran (1994)."
+        },
+        {
+          "name": "EM-55",
+          "kind": "rocket rising mine",
+          "note": "Listed in Table 1 as a \"more advanced version of EM-52\", active/passive acoustic fuzing, marketed by China. No further figures."
+        },
+        {
+          "name": "EM-56",
+          "kind": "self-propelled (mobile) mine launched from submarine torpedo tubes",
+          "laid_by": "submarines; possible shore-based launch",
+          "case_depth_m": "45 maximum",
+          "standoff_km": {
+            "value": 13,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "cmsi-cms3-mine-warfare-2009"
+            ],
+            "note": "Table 1: \"13 km start-off capability\". Elsewhere the study quotes a Chinese report that a boat 10-15 km outside a harbour in about 40 m of water can launch a mobile mine to penetrate the port."
+          },
+          "note": "Acoustic / seismic / pressure fuzes; anti-surface. A torpedo body carrying a mine payload that runs a programmed course, shuts down and sinks to act as a bottom mine. Table 1 associates \"380 kg\" with this row; the table layout does not make clear whether that is charge or total mass."
+        },
+        {
+          "name": "EM-57",
+          "kind": "remote-controlled bottom influence mine",
+          "laid_by": "aircraft and surface ships",
+          "case_depth_m": "6-100",
+          "note": "Acoustic and magnetic fuzes; can be switched off and on by coded acoustic signal (as can the EM-53) to let friendly ships pass - suited to defensive fields. Table 1 appears to give 300 kg and 700 kg charges for 500 kg and 1,000 kg versions, but the extracted layout is ambiguous between this row and the Type 500/1000 mines."
+        },
+        {
+          "name": "EM-53",
+          "kind": "remote-controlled bottom influence mine",
+          "case_depth_m": "6-60",
+          "note": "Development initiated 1978, prototype to the military 1986; three states (deactivated / combat / detonate). For defending mine arrays and blockading bays, straits and channels."
+        },
+        {
+          "name": "EM-31 / EM-32",
+          "kind": "moored mines",
+          "note": "Limited by mooring cable to waters shallower than 200 m; relatively easy to sweep once found."
+        },
+        {
+          "name": "EM-11",
+          "kind": "bottom influence mine",
+          "note": "Named by CMSI with the EM-53 as significantly harder to detect and remove than moored mines."
+        },
+        {
+          "name": "Chen-1 to Chen-6 (C-1 ... C-6)",
+          "kind": "bottom influence mines (500 kg and 1,000 kg classes, 533 mm diameter)",
+          "laid_by": "surface ships, submarines (through torpedo tubes), aircraft",
+          "case_depth_m": "5-100 by type (C-3B: 200 m)",
+          "note": "C-1: 495 kg with 300 kg charge or 1,080 kg with 700 kg charge, active service 1965. Later types add magnetic, infrasonic and pressure fuzes. Chen-1, -2, -3 and -6 are the influence mines submarines are said to use just outside harbour mouths."
+        },
+        {
+          "name": "Mao-1 to Mao-5 (M-1 ... M-5)",
+          "kind": "moored contact / acoustic mines; M-5 (Mao-5) is a Chinese rocket rising mine",
+          "case_depth_m": "M-1 12-263; M-3 12-430; M-4 200",
+          "note": "M-1 to M-3 are copies of Soviet moored contact mines (1962-65), later given non-contact fuzes. Mao-5 with the PMK-1 is described as appropriate \"for waters up to 15 kilometers outside a port\"."
+        },
+        {
+          "name": "Type 500 / Type 1000",
+          "kind": "air-laid bottom mines",
+          "note": "Assessed to have ship counters that can let up to 15 signatures pass, arming delays of up to 250 days and self-destruct timers of up to 500 days."
+        },
+        {
+          "name": "Piao-1 / -2 / -3",
+          "kind": "drifting mines",
+          "case_depth_m": "2-8",
+          "note": "Small automatic depth-keeping drifting mines that can be laid by hand from small boats and fishing vessels (Piao-1: in service 1974, laying depth 2-25 m, two-year life, blast radius about 10 m); Piao-3 oscillates at 2-7 m and can be laid by submarines."
+        },
+        {
+          "name": "T-5",
+          "kind": "self-navigating (mobile) mine",
+          "note": "Used by submarines for port channels and sea areas immediately outside a port."
+        },
+        {
+          "name": "PMK-1 (Russian)",
+          "kind": "rocket-propelled rising mine",
+          "laid_by": "surface ships, submarines",
+          "case_depth_m": "200-400 (1,000 m anchor depth)",
+          "note": "Imported; Chinese analysts regard Russian rocket mines as ideal against US nuclear submarines, attacking too fast for countermeasures."
+        },
+        {
+          "name": "PMK-2 (Russian)",
+          "kind": "encapsulated-torpedo rising mine",
+          "laid_by": "aircraft, submarines, surface ships",
+          "case_depth_m": "400 (anchor depth 100-1,000 m)",
+          "note": "Imported anti-submarine mine with passive/active acoustic sensing; photographed being loaded onto a Song-class submarine at Qingdao; said to be layable in waters as deep as 2,000 m."
+        }
+      ],
+      "delivery": {
+        "submarines": "All PLAN submarines can lay mines through their torpedo tubes, at the cost of torpedoes and missiles. Capacities given by CMSI (2009): Song \"as many as thirty\", Kilo 24, Yuan \"probably up to thirty\", Han 28, Ming up to 32, Romeo 28. External mine belts (conformal containers) were assessed as \"very probably\" developed. Chinese analysts judge submarines the best platform for covert offensive mining at long range (for example pre-laying timed mines in enemy ports one to ten days before a blockade is declared).",
+        "aircraft": "H-6 bombers can each carry twelve to eighteen 500 kg mines; JH-7/7A can carry mines in place of up to twenty 250 kg bombs; the Chen and Mao series and the PMK-2 are air-layable. Aerial mining is fast and can reseed fields but needs air superiority.",
+        "surface_ships": "CMSI (2009): many surface ships are equipped to lay mines - the four Sovremenny destroyers up to 40 each, Luda destroyers 38, Jianghu frigates up to 60, older gunboats, minesweepers and torpedo boats a handful each, and the dedicated Type 918 minelayer (hull 814) reportedly up to 300. The same study judges that China \"would not use its most advanced frigate (Jiangkai II) or destroyer (Luyang II/Luzhou) classes to lay mines, and indeed they do not seem to be equipped for that mission\". Surface laying suits defensive fields in Chinese-controlled water.",
+        "civilian_vessels": "Maritime militia and requisitioned fishing vessels are an explicit part of doctrine: one Chinese article credits \"30,000 iron-hulled mechanized fishing trawlers (each vessel can carry 10 mines)\" plus 50,000 sail-fishing craft (2-5 mines each); the 2006 Science of Campaigns says privately owned boats can assume minelaying missions.",
+        "unmanned": "ONI (March 2026) assesses the AJX002 extra-large UUV as having a \"potential mining role\" and says China has revealed extra-large UUV concepts for missions including mine placement; see CN_UUV_HSU001."
+      },
+      "carried_by": [
+        "CN_SSK_039",
+        "CN_SSP_039A",
+        "CN_SSP_039C",
+        "CN_SSK_KILO",
+        "CN_SSN_091",
+        "CN_SSN_093",
+        "CN_SSN_093A",
+        "CN_SSGN_093B",
+        "CN_BMR_H6K",
+        "CN_BMR_H6J",
+        "CN_STK_JH7A",
+        "CN_MM_TRAWLER"
+      ],
+      "carried_by_note": "Submarine classes per the CMSI statement that all PLAN submarines can carry mines (figures above are 2009 estimates for Song, Yuan, Kilo and Han; 039C, 093, 093A and 093B are included by extension). H-6 and JH-7 mining capacity is stated for the H-6 and JH-7/7A fleets of 2009; the current H-6K/H-6J are included as their successors. CN_MM_TRAWLER reflects the militia minelaying role. The KQ-200 is not listed: no source opened attributes a mining role to it.",
+      "notes": "Mines are the PLAN's cheapest sea-denial weapon and the one area of undersea warfare where US Naval War College analysts have long rated it \"an assassin's mace\": a very large, mixed stockpile (50,000-100,000 by 2009 estimates), every submarine and bomber able to lay them, an explicit doctrine of using thousands of civilian hulls, and frequent minelaying training. CMSI's 2023 conference and Erickson's 2026 testimony repeat that the PLAN has \"a comprehensive, sophisticated sea mine program\", \"a large, diverse inventory of sea mines including advanced variants and trains extensively in minelaying\", while lagging in mine countermeasures. What matters for a wargame: (1) Depth. Most of the stock - moored and bottom influence mines - is confined to water of about 200 m or less, i.e. the Taiwan Strait, the Yellow and East China Sea shelves, port approaches and straits. Deep water (the Luzon Strait, the Ryukyu gaps beyond the shelf) needs rising mines: EM-52/EM-55, Mao-5, and the Russian PMK-1/PMK-2, which exist in unknown but certainly much smaller numbers. (2) Target sets. Rising and encapsulated-torpedo mines are aimed at submarines (PMK-2 \"specifically designed to target U.S. submarines\"); bottom influence mines with ship counters and delayed arming are for blockade of Taiwanese and regional ports; remote-control mines (EM-53/57) protect China's own approaches. (3) Covert offensive laying. Self-propelled mines (EM-56, T-5) let a submarine mine a harbour from 10-15 km out; timed arming lets fields be laid days before hostilities. (4) Sweep resistance. Multi-influence fuzing (magnetic + acoustic + pressure in sequence), ship counters, and arming delays up to 250 days make clearance slow; one study quotes the view that such mines are \"virtually impossible to sweep\". (5) Costs to the layer: submarine mining trades away torpedoes and takes a slow boat off patrol; air mining needs air superiority; militia laying is imprecise and observable. (6) Mines are also the PLAN's \"poor man's\" ASW: Chinese campaign literature calls for \"anti-submarine mine zones\" using rising mines such as the PMK-2 and indigenous variants. (7) The newest element is unmanned delivery - large and extra-large UUVs assessed by ONI for mine placement. Data caution: the per-type figures are export-catalogue and secondary data from the 1990s-2000s; the extracted text of Table 1 is ambiguous for some rows (flagged above). No inventory breakdown by type has ever been published.",
+      "sources": [
+        "cmsi-cms3-mine-warfare-2009",
+        "cmsi-undersea-quicklook-2023",
+        "uscc-erickson-2026",
+        "oni-brookes-uscc-2026",
+        "crs-rl33153-2025",
+        "wiki-kilo-class"
+      ]
+    },
+    {
+      "id": "CN_SONOBUOY",
+      "country": "CN",
+      "category": "SONOBUOY",
+      "designation": "AVIC SQ-4 and SQ-5 sonobuoys (KQ-200, Z-18F); legacy RGB-16 with the Ka-28 Izumrud system",
+      "nato_name": null,
+      "display_name": "PLAN sonobuoys (SQ-4 / SQ-5)",
+      "export_name": null,
+      "variant_modelled": "SQ-4 / SQ-5 as carried by the KQ-200 maritime patrol aircraft (100 buoys in four rotary launch cabinets).",
+      "variants_note": "The only Chinese sonobuoy models publicly identified are AVIC's SQ-4 and SQ-5. Images show the two are of similar diameter, the SQ-5 slightly taller and labelled a bathythermograph buoy (dropped first to measure the water column and plan the search pattern); the SQ-4 is therefore presumably the acoustic search buoy, but whether it is passive omnidirectional, directional (DIFAR-type) or active is not published. Legacy holdings: RGB-16 passive omnidirectional buoys (2-5 kHz per a Ukrspecexport catalogue) for the Izumrud system of the Ka-28s bought from Russia - it is \"not clear\" whether buoys came with the helicopters - and five French Thomson Sintra LAMPARO processing systems bought in the mid-1980s, compatible with French and US buoys. AVIC's Luoyang Electro-optical Equipment Research Institute has recent patents on buoy bodies, buoy management, passive omnidirectional LOFIX positioning and buoy-to-aircraft communications, which implies newer models are in development.",
+      "technology": "Air-dropped expendable acoustic buoys with VHF/UHF radio uplink; passive and active operating modes are both referred to in PLA literature.",
+      "mode": "both",
+      "frequency": "Not published for SQ-4/SQ-5; RGB-16 2-5 kHz (passive omnidirectional)",
+      "detection_range_km": {
+        "value": 2,
+        "unit": "km",
+        "min": 1,
+        "max": 10,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cmsi-cmr38-fulltext"
+        ],
+        "note": "There are no published performance figures for the SQ-4/SQ-5. CMSI extracts the following from PLA academic papers, which are modelling assumptions rather than measured data: a PLAN Command College model assumed a 2 km sonar range per buoy; a second paper credits an unspecified buoy with detection \"as far as 10 km in passive mode\"; a Naval Aviation University / Unit 91388 study of passive buoys in shallow seas found optimal ranges of about 1 to 1.7 km. Use about 2 km against a quiet submarine in shelf water and treat 10 km as a best case against a noisy target in good conditions."
+      },
+      "endurance_h": {
+        "value": 2,
+        "unit": "h",
+        "min": 2,
+        "max": 8,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cmsi-cmr38-fulltext"
+        ],
+        "note": "PLA papers quoted by CMSI: one assumes a 2 hour operating limit; another gives 6-8 hours in passive mode or 2-3 hours in active mode for an unspecified model."
+      },
+      "datalink_range_km": {
+        "value": 60,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cmsi-cmr38-fulltext"
+        ],
+        "note": "PLAN Command College modelling assumption: 60 km buoy-to-aircraft communications range."
+      },
+      "loads": [
+        {
+          "platform_id": "CN_MPA_KQ200",
+          "count": {
+            "value": 100,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": true,
+            "sources": [
+              "cmsi-cmr38-fulltext",
+              "wiki-kq200"
+            ],
+            "note": "CMSI: the KQ-200 \"is widely reported to hold 100 of these sonobuoys, which it deploys from four rotary cabinets through corresponding openings in its fuselage\". Reported, not officially confirmed."
+          },
+          "note": "JHU/APL notes blade antennas probably used to communicate with sonobuoys."
+        },
+        {
+          "platform_id": "CN_HELO_Z18F",
+          "count": {
+            "value": 32,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": true,
+            "sources": [
+              "navaltech-asw-helos-2019",
+              "wiki-changhe-z18"
+            ],
+            "note": "Naval Technology: \"can carry up to 32 sonobuoys\"; Wikipedia the same, citing Jane's (2014). CMSI confirms the Z-18F has sonobuoy tubes and reportedly uses SQ-4/SQ-5."
+          },
+          "note": ""
+        },
+        {
+          "platform_id": "CN_HELO_KA28",
+          "count": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not stated in the sources opened; uses RGB-16 buoys with the Izumrud system."
+          },
+          "note": "Ka-28s are operated only in the Eastern Theater Command (CMSI)."
+        },
+        {
+          "platform_id": "CN_HELO_Z20F",
+          "count": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "CMSI's 2024 table marks Z-20 naval-variant sonobuoy capability with a question mark (variant not then fielded)."
+          },
+          "note": "Unconfirmed."
+        }
+      ],
+      "carried_by": [
+        "CN_MPA_KQ200",
+        "CN_HELO_Z18F",
+        "CN_HELO_KA28",
+        "CN_HELO_Z20F"
+      ],
+      "carried_by_note": "KQ-200, Z-18F and Ka-28 are confirmed sonobuoy users (CMSI CMR 38). The Z-9C/Z-9DF does not carry sonobuoys. The Z-20F is included because other files in this database give it a sonobuoy fit; CMSI had not confirmed that as of 2024.",
+      "ioc_year": {
+        "value": 2017,
+        "unit": "year",
+        "min": 2015,
+        "max": 2017,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cmsi-cmr38-fulltext",
+          "jhuapl-dahm-sma-2020"
+        ],
+        "note": "Date for the SQ-4/SQ-5 is not published; tied here to KQ-200 service entry, which CMSI gives as 2017 (JHU/APL: first aircraft received 2015)."
+      },
+      "status": "operational",
+      "notes": "Sonobuoys are the KQ-200's primary search sensor and the PLAN's main means of wide-area airborne ASW; the fixed-wing force was assessed at over 20 aircraft across all three theatre navies by early 2023 (CMSI). Usable facts for a simulator: (1) Stores. 100 buoys per KQ-200; 32 per Z-18F; none on the numerous Z-9C. CMSI notes PLAN authors prefer dipping sonar for helicopter escort work \"due to buoy stores limitations on the small number of PLAN helicopters equipped with sonobuoys\". (2) Patterns. PLA papers describe closed square, circular and triangular fields (squares in multiples of four buoys, triangles in multiples of three; 12 buoys per array around a datum), linear barrier lines ahead of a surface group, and a bathythermograph buoy dropped first. One published scheme uses 86 buoys - \"the majority of the sonobuoy stores on a KQ-200\" - to cover 2,318 square nautical miles in a five-hour search, after which the aircraft orbits in a figure-of-eight to monitor the field and localise with MAD. In other words one KQ-200 sortie can lay roughly one large field. (3) Per-buoy performance is unknown; PLA modelling assumes about 2 km detection radius, 2-8 hours of life and 60 km radio range, which implies dense fields and short persistence compared with Western practice. (4) Operator workload. A 2022 AVIC patent says the existing buoy management system cannot automatically track which buoys are on the rack or launched, so operators enter this by hand. (5) Training. PLAN ASW aviation has acknowledged limitations and is working to make training more realistic; DoD still judges that the PLAN lacks \"a robust deep-water ASW capability\". Beyond aircraft: Erickson (2026) notes the maritime militia is \"involved in the emplacement and monitoring of sonobuoys and other sea-based sensors\", and PLA papers discuss sonobuoy cooperation between aircraft, surface ships and unmanned surface vehicles.",
+      "sources": [
+        "cmsi-cmr38-fulltext",
+        "jhuapl-dahm-sma-2020",
+        "wiki-kq200",
+        "wiki-changhe-z18",
+        "navaltech-asw-helos-2019",
+        "uscc-erickson-2026",
+        "dod-cmpr-2024"
+      ]
+    },
+    {
+      "id": "CN_UUV_HSU001",
+      "country": "CN",
+      "category": "UUV",
+      "designation": "HSU-001 (HSU001) large-displacement UUV; AJX002 and HSU100 extra-large UUVs; unnamed extra-extra-large prototypes",
+      "nato_name": null,
+      "display_name": "HSU-001 / AJX002 large unmanned underwater vehicles",
+      "export_name": "UUV-300 family (Poly Technologies export XLUUV) is a separate, related export design",
+      "variant_modelled": "HSU-001 large-displacement UUV for the top-level figures; AJX002, HSU100, the extra-extra-large prototypes and the export UUV-300 are described under \"variants\".",
+      "variants_note": "China's publicly shown military UUVs fall into three size tiers. (1) HSU-001: a roughly 5 m LDUUV unveiled at the 1 October 2019 National Day parade (two vehicles on trucks) and shown again on 3 September 2025. (2) Extra-large UUVs shown at the September 2025 parade: AJX002 (about 18-20 m long, only 1.1-1.2 m in diameter, assessed as a minelayer) and a second, fatter type of similar length with X-form rudders and masts; US testimony names the two programmes as AJX-002 and HSU-100. (3) At least two much larger (about 40-45 m) \"XXLUUV\" prototypes on trials in the South China Sea. H I Sutton counts at least five distinct XLUUV designs tested since 2022, most never publicly shown. The schema has no UUV category; \"UUV\" is used here.",
+      "launch_platforms": [
+        "shore",
+        "surface"
+      ],
+      "role": "HSU-001: intelligence, surveillance and reconnaissance, with possible seabed-warfare, mine-countermeasures or small-payload delivery tasks. AJX002: minelaying (assessed). Larger designs: reconnaissance, mine placement, torpedo attack and one-way attack are all cited by ONI as intended XLUUV missions.",
+      "length_m": {
+        "value": 5,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "hisutton-chinese-xluuvs-2025",
+          "wiki-hsu001"
+        ],
+        "note": "HSU-001. Covert Shores (2025): \"the 5-meter long HSU001\"; Wikipedia (relaying Chinese media): 5 m long. Estimates from parade imagery and Chinese reporting; no official specification. JHU/APL and The War Zone describe it as similar in size to the US Snakehead LDUUV / Boeing Echo Seeker."
+      },
+      "diameter_m": {
+        "value": 1,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-hsu001"
+        ],
+        "note": "HSU-001: Wikipedia (relaying Chinese media): 1 m diameter."
+      },
+      "launch_weight_kg": {
+        "value": 3000,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-hsu001"
+        ],
+        "note": "HSU-001: Wikipedia (relaying Chinese media): 3 tons. Single reliability-C source."
+      },
+      "speed_kn": {
+        "value": null,
+        "unit": "kn",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. The twin-screw arrangement suggests optimisation for slow cruising rather than speed (Covert Shores)."
+      },
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. Wikipedia describes HSU-001 endurance as limited; DoD's 2024 report refers to China \"publicly revealing a long-range system in 2019\", which is evidently this vehicle."
+      },
+      "max_depth_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. Covert Shores judges the propulsion layout suited to slow cruising near the surface rather than deep diving."
+      },
+      "propulsion": "HSU-001: twin screws at the stern, plus vertical and horizontal tunnel thrusters fore and aft (Covert Shores; The War Zone). Power source not published.",
+      "sensors": "HSU-001: two collapsible sensor/communications masts (The War Zone); external hard points on each side of the hull for payloads (Covert Shores). Sonar fit not published.",
+      "payload": "HSU-001: not specified - possibly smaller UUVs, sensors or mines (Covert Shores); The War Zone suggests it \"could eventually evolve to carry new sensor payloads or even compact weapons\". No evidence that the HSU-001 itself is armed.",
+      "ioc_year": {
+        "value": 2019,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "twz-parade-2019",
+          "hisutton-hsu001-lduuv-2019",
+          "uscc-erickson-2026",
+          "jhuapl-dahm-sma-2020"
+        ],
+        "note": "Year of public unveiling (1 October 2019 parade). Erickson (2026) notes that systems China parades have usually reached the equivalent of initial operational capability; JHU/APL (2020) found no other public indication that the HSU001 was then operational with the PLAN."
+      },
+      "status": "limited service",
+      "status_note": "HSU-001: assessed in at least limited PLAN service (paraded 2019 and 2025). AJX002 / HSU100: paraded September 2025, so probably at or near initial service. XXLUUV prototypes: in trials. CMSI (2023): the PLAN \"either has or is poised to integrate ... UUVs into its operational force\".",
+      "variants": [
+        {
+          "name": "AJX002",
+          "kind": "XLUUV, assessed minelayer",
+          "length_m": {
+            "value": 19,
+            "unit": "m",
+            "min": 18,
+            "max": 20,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "hisutton-ajx002-2025"
+            ],
+            "note": "Covert Shores estimate from the TA4410 transporter in parade-rehearsal imagery: \"around 18-20 meters long but just 1.1-1.2m in diameter\"."
+          },
+          "diameter_m": {
+            "value": 1.15,
+            "unit": "m",
+            "min": 1.1,
+            "max": 1.2,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "hisutton-ajx002-2025"
+            ],
+            "note": "Covert Shores estimate, 1.1-1.2 m (length-to-beam about 16:1)."
+          },
+          "number_seen": {
+            "value": 5,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "hisutton-ajx002-2025"
+            ],
+            "note": "Five vehicles in the August 2025 parade rehearsals, \"possibly one is the spare\"."
+          },
+          "description": "Very slender torpedo-like body with cruciform rudders, no visible forward hydroplanes or thrusters and no substantial masts; lifting-lug layout suggests it splits into a propulsion section and a forward payload section. Sutton judges it \"almost certainly weaponised\" and unsuited to ISR: possibly itself a mobile mine or a self-deploying torpedo-armed mine, or a carrier for a heavyweight torpedo or cruise missile in the forward section; his October 2025 guide captions it a \"minelaying XLUUV\". ONI (March 2026): \"AJX002 (potential mining role)\". No sign of nuclear power.",
+          "sources": [
+            "hisutton-ajx002-2025",
+            "hisutton-chinese-xluuvs-2025",
+            "oni-brookes-uscc-2026"
+          ]
+        },
+        {
+          "name": "HSU100 (second XLUUV type at the September 2025 parade)",
+          "kind": "XLUUV, general purpose (assessed)",
+          "length_m": {
+            "value": null,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Covert Shores: overall length \"similar\" to the AJX002 (about 18-20 m) with a larger-diameter body; no figures."
+          },
+          "description": "Pump-jet, X-form rudders and at least two masts; read by Sutton as a more general-purpose design than the AJX002 (his August 2025 article did not yet know its designation). Dr Michael Horowitz told the USCC in March 2026 that China's programmes include \"the AJX-002, and the HSU-100\", each somewhat smaller than the US Orca, and that \"at least one of them appears to have ... the ability to launch torpedoes\". Identification of the second parade type with the name HSU100 rests on that testimony and is not confirmed by a source opened here.",
+          "sources": [
+            "hisutton-ajx002-2025",
+            "uscc-hearing-transcript-2026"
+          ]
+        },
+        {
+          "name": "Extra-extra-large UUV prototypes (XXLUUV)",
+          "kind": "very large uncrewed submarine prototypes",
+          "length_m": {
+            "value": 45,
+            "unit": "m",
+            "min": 40,
+            "max": 45,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "hisutton-chinese-xluuvs-2025",
+              "uscc-hearing-transcript-2026"
+            ],
+            "note": "Covert Shores (October 2025): \"at least two 45-meter long XXLUUV prototypes\" in sea trials in the South China Sea. Horowitz (USCC, March 2026): two designs \"about 40 meters, with a diameter of 2 to 3 meters\"."
+          },
+          "range_km": {
+            "value": 15000,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "uscc-hearing-transcript-2026"
+            ],
+            "note": "Horowitz: \"public reporting suggests a potential range over 15,000 kilometers\". Unverified press-derived figure."
+          },
+          "description": "No other navy has an equivalent (Sutton). Assessed as able to lay mines and potentially launch torpedoes or other strike weapons. Horowitz's statement that these were shown at the September 2025 parade conflicts with Covert Shores, which places them on trials; treat the parade attribution as an error.",
+          "sources": [
+            "hisutton-chinese-xluuvs-2025",
+            "uscc-hearing-transcript-2026"
+          ]
+        },
+        {
+          "name": "UUV-300 (UUV-300CB / CD) - export design, Poly Technologies",
+          "kind": "armed export XLUUV (model shown at DSA 2024, Kuala Lumpur)",
+          "length_m": {
+            "value": 11.5,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "hisutton-uuv300-2024"
+            ],
+            "note": "Brochure figure for the UUV-300CB as reported by Covert Shores; hull diameter 1.6 m, 2 m overall width."
+          },
+          "displacement_t": {
+            "value": 50,
+            "unit": "t",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "hisutton-uuv300-2024"
+            ],
+            "note": "Brochure \"weight in air\"."
+          },
+          "max_depth_m": {
+            "value": 300,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "hisutton-uuv300-2024"
+            ],
+            "note": "Brochure operating depth."
+          },
+          "speed_kn": {
+            "value": 12,
+            "unit": "kn",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "hisutton-uuv300-2024"
+            ],
+            "note": "Brochure maximum speed."
+          },
+          "range_nm": {
+            "value": 450,
+            "unit": "nm",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "hisutton-uuv300-2024"
+            ],
+            "note": "Brochure: 450 nautical miles at 5 knots."
+          },
+          "description": "Carries lightweight torpedoes (possibly four) in swing-out sealed tubes, EM-12 bottom mines, smaller AUVs, and \"possibly\" missiles; two tubes can be exchanged for flank-array sonar. Transportable in an ISO container. Not known to be in PLAN service - possibly derived from a design the PLAN did not select - but ONI cites the \"UUV300\" concept as illustrating the modular payloads (sensors, mines, torpedoes, missiles, deployable small UUVs) China envisages.",
+          "sources": [
+            "hisutton-uuv300-2024",
+            "oni-brookes-uscc-2026"
+          ]
+        }
+      ],
+      "carried_by": [],
+      "carried_by_note": "No host platform is established. The HSU-001 has lifting points for crane launch and recovery (Covert Shores) and is small enough for ship or pier launch; JHU/APL notes its resemblance to the submarine-launched US Snakehead but there is no evidence of submarine carriage. The XLUUVs are pier- or ship-launched independent vehicles. Covert Shores has separately reported purpose-built Chinese uncrewed-submarine motherships (article titles seen on the site index; the articles were not opened for this file).",
+      "notes": "Treat these as an emerging capability, not a mature one. What is established: China paraded an LDUUV in 2019 and two XLUUV types in September 2025; ONI testified in March 2026 that China \"is pursuing large AUVs such as the HSU001 (likely ISR-configurable) and AJX002 (potential mining role)\", has \"revealed extra-large UUV concepts able to perform missions ranging from reconnaissance and mine placement to one-way attacks\", and envisages UUVs \"operating independently or in swarms alongside manned platforms to control key undersea areas and potentially target submarines as they depart port\", as well as long-range mine countermeasures beyond the first island chain. CMSI notes a 2018 disclosure of a \"Project 912\" XLUUV effort for missions \"from reconnaissance to mine placement to even suicide attacks\", with deployment in the 2020s, and a heavily armed XLUUV image attributed to the 705th Institute (the torpedo maker) at NAVDEX 2023; PLAN Submarine Academy authors have published on autonomous torpedo-attack decision-making for weaponised UUVs, including pre-deploying UUVs near chokepoints for ambush (CMSI Translation 3). What is not established: any performance figure (speed, endurance, depth, sensor fit) for the PLAN vehicles, whether any is armed in service, numbers procured, and command-and-control arrangements. PLAN experts themselves \"generally assume\" Chinese autonomous naval platforms lag US ones (CMSI 2023). Suggested wargame treatment: HSU-001 as a slow, short-endurance, unarmed ISR / seabed-survey asset working from a pier or tender inside the first island chain; AJX002 as a covert minelayer able to seed a small field (payload unknown - a few mines at most given its 1.1-1.2 m diameter) at ranges a crewed submarine would not be risked for; larger types as experimental. Any torpedo armament should be flagged as speculative for 2026.",
+      "sources": [
+        "hisutton-hsu001-lduuv-2019",
+        "hisutton-ajx002-2025",
+        "hisutton-chinese-xluuvs-2025",
+        "hisutton-uuv300-2024",
+        "hisutton-world-xluuvs-2024",
+        "twz-parade-2019",
+        "wiki-hsu001",
+        "jhuapl-dahm-sma-2020",
+        "oni-brookes-uscc-2026",
+        "uscc-erickson-2026",
+        "uscc-hearing-transcript-2026",
+        "cmsi-undersea-quicklook-2023",
+        "cmsi-cmr31-fulltext",
+        "cmsi-translation3-post-2024",
+        "dod-cmpr-2024"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dod-cmpr-2024",
+      "title": "Military and Security Developments Involving the People's Republic of China 2024 (Annual Report to Congress)",
+      "publisher": "US Department of Defense (full-text copy hosted by andrewerickson.com; the media.defense.gov original returned HTTP 403 to the fetch tool)",
+      "url": "https://www.andrewerickson.com/wp-content/uploads/2024/12/DoD_China-Report_2024.pdf",
+      "published": "2024-12-18",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "oni-brookes-uscc-2026",
+      "title": "Testimony of RADM Mike Brookes, Commander, Office of Naval Intelligence, to the U.S.-China Economic and Security Review Commission hearing 'Part of Your World: U.S.-China Competition Under the Sea'",
+      "publisher": "Office of Naval Intelligence (via USCC)",
+      "url": "https://www.uscc.gov/sites/default/files/2026-03/RADM_Brookes_Testimony.pdf",
+      "published": "2026-03-02",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "uscc-hearing-transcript-2026",
+      "title": "Hearing transcript: Part of Your World: U.S.-China Competition Under the Sea (March 2, 2026)",
+      "publisher": "U.S.-China Economic and Security Review Commission",
+      "url": "https://www.uscc.gov/sites/default/files/2026-03/March%202%2C%202026%20Hearing%20Transcript.pdf",
+      "published": "2026-03-02",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A",
+      "note": "Witness statements. The remarks on AJX-002, HSU-100 and 40 m extra-extra-large UUVs used in this file are by Dr Michael Horowitz (University of Pennsylvania), an academic witness, not a government assessment."
+    },
+    {
+      "id": "crs-rl33153-2025",
+      "title": "China Naval Modernization: Implications for U.S. Navy Capabilities - Background and Issues for Congress (RL33153, version of 24 April 2025)",
+      "publisher": "Congressional Research Service",
+      "url": "https://www.everycrsreport.com/files/2025-04-24_RL33153_e7d0d9c799c5e97e4cb6e661498b2bed09b722c6.html",
+      "published": "2025-04-24",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A",
+      "note": "Only the first 100,000 characters of the HTML were read in this session."
+    },
+    {
+      "id": "cmsi-cms3-mine-warfare-2009",
+      "title": "Chinese Mine Warfare: A PLA Navy 'Assassin's Mace' Capability (China Maritime Study No. 3), Erickson, Goldstein and Murray",
+      "publisher": "US Naval War College China Maritime Studies Institute (PDF copy hosted by andrewerickson.com; the digital-commons.usnwc.edu PDF returned HTTP 403)",
+      "url": "http://www.andrewerickson.com/wp-content/uploads/2017/09/China-Maritime-Study-3_Chinese-Mine-Warfare_Erickson-Goldstein-Murray_200906.pdf",
+      "published": "2009-06",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A",
+      "note": "Table 1 (PRC Sea Mine Order of Battle) is compiled by the authors from Chinese-language articles, Jane's Underwater Warfare Systems and other secondary sources; data are as of 2009."
+    },
+    {
+      "id": "cmsi-cmr38-fulltext",
+      "title": "China Maritime Report No. 38: PLAN Anti-Submarine Warfare Aircraft - Sensors, Weapons, and Operational Concepts (Tirk and Salisbury) - full text",
+      "publisher": "US Naval War College China Maritime Studies Institute (PDF copy hosted by andrewerickson.com; the digital-commons.usnwc.edu PDF returned HTTP 403)",
+      "url": "http://www.andrewerickson.com/wp-content/uploads/2024/05/CMSI_China-Maritime-Report_38_PLAN-Anti-Submarine-Warfare-Aircraft_Sensors-Weapons-Operational-Concepts_Tirk-Salisbury_202405.pdf",
+      "published": "2024-05-07",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "cmsi-cmr30-fulltext",
+      "title": "China Maritime Report No. 30: A Brief Technical History of PLAN Nuclear Submarines (Carlson and Wang) - full text",
+      "publisher": "US Naval War College China Maritime Studies Institute (PDF copy hosted by andrewerickson.com)",
+      "url": "http://www.andrewerickson.com/wp-content/uploads/2023/08/CMSI_China-Maritime-Report_30_A-Brief-Technical-History-of-PLAN-Nuclear-Submarines_Carlson-Wang_202308.pdf",
+      "published": "2023-08-17",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "cmsi-cmr31-fulltext",
+      "title": "China Maritime Report No. 31: China's Submarine Industrial Base: State-Led Innovation with Chinese Characteristics (Kirchberger) - full text",
+      "publisher": "US Naval War College China Maritime Studies Institute (PDF copy hosted by andrewerickson.com)",
+      "url": "http://www.andrewerickson.com/wp-content/uploads/2023/09/CMSI_China-Maritime-Report_31_Chinas-Submarine-Industrial-Base_State-Led-Innovation-with-Chinese-Characteristics_Kirchberger_202309.pdf",
+      "published": "2023-09-29",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "cmsi-undersea-quicklook-2023",
+      "title": "Quick Look Report: Chinese Undersea Warfare: Development, Capabilities, Trends (conference of 11-13 April 2023)",
+      "publisher": "U.S. Naval War College, China Maritime Studies Institute",
+      "url": "https://usnwc.edu/_images/portals/0/NWCDepartments/China-Maritime-Studies-Institute/Naval-War-College_China-Maritime-Studies-Institute_CHINESE-UNDERSEA-WARFARE_CONFERENCE-SUMMARY_20230505cb9e.pdf",
+      "published": "2023-05-05",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "uscc-erickson-2026",
+      "title": "Andrew S. Erickson, Statement for the Record, USCC hearing \"Part of Your World: U.S.-China Competition Under the Sea\"",
+      "publisher": "U.S.-China Economic and Security Review Commission (author: Naval War College China Maritime Studies Institute, personal views)",
+      "url": "https://www.uscc.gov/sites/default/files/2026-03/Andrew_Erickson_Statement_for_the_Record.pdf",
+      "published": "2026-03-02",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "cmsi-translation3-post-2024",
+      "title": "CMSI Translation #3: \"Discussion on the Requirements and Methods of Intelligent Decision-Making in Torpedo Attacks by Unmanned Underwater Vehicles\" (summary post)",
+      "publisher": "andrewerickson.com (summary of a US Naval War College CMSI translation of a PLAN Submarine Academy article)",
+      "url": "https://www.andrewerickson.com/2024/05/cmsi-translation-3-discussion-on-the-requirements-and-methods-of-intelligent-decision-making-in-torpedo-attacks-by-unmanned-underwater-vehicles/",
+      "published": "2024-05-14",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "jhuapl-dahm-sma-2020",
+      "title": "Special Mission Aircraft and Unmanned Systems (South China Sea Military Capability Series), J. Michael Dahm",
+      "publisher": "Johns Hopkins University Applied Physics Laboratory",
+      "url": "https://www.jhuapl.edu/sites/default/files/2022-12/SpecialMissionAircraftandUnmannedSystems.pdf",
+      "published": "2020",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "hisutton-hsu001-lduuv-2019",
+      "title": "Chinese HSU-001 LDUUV: Large Displacement Unmanned Underwater Vehicle",
+      "publisher": "Covert Shores (H I Sutton)",
+      "url": "http://www.hisutton.com/Chinese_LDUUV.html",
+      "published": "2019-10-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "hisutton-ajx002-2025",
+      "title": "China Is About To Go Public On Its Massive XLUUV Programme",
+      "publisher": "Covert Shores (H I Sutton)",
+      "url": "http://www.hisutton.com/Chinese-XLUUV-AJX002-202508.html",
+      "published": "2025-08-24",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "hisutton-chinese-xluuvs-2025",
+      "title": "Chinese Navy (PLAN) Extra-Large & Extra-Extra-Large Underwater Vehicles",
+      "publisher": "Covert Shores (H I Sutton)",
+      "url": "http://www.hisutton.com/Chinese-XLUUVs.html",
+      "published": "2025-10-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "hisutton-uuv300-2024",
+      "title": "China Reveals Another New Armed XLUUV: UUV-300",
+      "publisher": "Covert Shores (H I Sutton)",
+      "url": "http://www.hisutton.com/China-UUV-300.html",
+      "published": "2024-05-09",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "hisutton-world-xluuvs-2024",
+      "title": "World Guide To Large Underwater Drones",
+      "publisher": "Covert Shores (H I Sutton)",
+      "url": "http://www.hisutton.com/World-XLUUVs.html",
+      "published": "2024-04-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-parade-2019",
+      "title": "Four Of The Biggest Revelations From China's Massive 70th Anniversary Military Parade",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/30119/four-of-the-biggest-revelations-from-chinas-massive-70th-anniversary-military-parade",
+      "published": "2019-10-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-type055-detailed-look",
+      "title": "Our Most Detailed Look Yet At China's Type 055 Super Destroyer",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/our-most-detailed-look-yet-at-chinas-type-055-super-destroyer",
+      "published": "2022-08-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "thepaper-yu7-2015",
+      "title": "铸剑 | 揭秘中国鱼-7系列反潜鱼雷 [Casting a Sword: Revealing China's Yu-7 series anti-submarine torpedoes]",
+      "publisher": "The Paper (澎湃新闻), Shanghai",
+      "url": "https://www.thepaper.cn/newsDetail_forward_1359942",
+      "published": "2015-08-03",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B",
+      "note": "Chinese state-owned news outlet's defence column; not an official PLA release. Cited as a source by CMSI China Maritime Report 38. Read in machine translation."
+    },
+    {
+      "id": "navweaps-ru-torpedoes-postwar",
+      "title": "Post-World War II Torpedoes of Russia/USSR",
+      "publisher": "NavWeaps",
+      "url": "http://www.navweaps.com/Weapons/WTRussian_post-WWII.php",
+      "published": "2021-04-23",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type055",
+      "title": "Type 055 Class Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/type-055-class-destroyers/",
+      "published": "2020-09-11",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-jiangwei",
+      "title": "Type 053H3 / Jiangwei II Class Frigates",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/jiangwei-class/",
+      "published": "2011-07-24",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-asw-helos-2019",
+      "title": "The world's ten best anti-submarine warfare (ASW) helicopters",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/features/feature-the-worlds-best-anti-submarine-warfare-asw-helicopters-4153353/",
+      "published": "2019-06-01",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "weaponsystems-yu7",
+      "title": "Yu-7",
+      "publisher": "WeaponSystems.net",
+      "url": "https://weaponsystems.net/system/448-Yu-7",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "weaponsystems-et52",
+      "title": "ET-52",
+      "publisher": "WeaponSystems.net",
+      "url": "https://weaponsystems.net/system/447-HH14%20-%20ET-52",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "globalmil-yu6",
+      "title": "Yu-6 Torpedo",
+      "publisher": "GlobalMil (reposts Sinodefence-lineage text)",
+      "url": "http://www.globalmil.com/military/navy/china/systems/torpedoes/2010/0325/184.html",
+      "published": "2010-03-25",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "ir-ia-054ap-2021",
+      "title": "Pakistan Navy inducts most advanced Type 054A/P Frigate",
+      "publisher": "International Review (ir-ia.com)",
+      "url": "https://www.ir-ia.com/news/pakistan-navy-inducts-most-advanced-type-054a-p-frigate/",
+      "published": "2021-11-11",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-yu6-torpedo",
+      "title": "Yu-6 torpedo (includes Yu-9 section)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yu-6_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zh-yu6",
+      "title": "鱼-6鱼雷 [Yu-6 torpedo]",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/鱼-6鱼雷",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-yu7-torpedo",
+      "title": "Yu-7 torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yu-7_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Infobox figures are cited on the page to Jane's, \"Undersea dragon: Chinese ASW capabilities advance\" (2017); the Jane's PDF itself returned HTTP 404 in this session."
+    },
+    {
+      "id": "wiki-zh-yu7",
+      "title": "鱼-7鱼雷 [Yu-7 torpedo]",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/鱼-7鱼雷",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-yu8",
+      "title": "Yu-8 (also covers CY-1 to CY-5 and ET-80)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yu-8",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Relays Goldstein, \"It's a Missile. It's a Torpedo. It's China's New Anti-Submarine Weapon\" (The National Interest, 2016), which returned HTTP 403 in this session."
+    },
+    {
+      "id": "wiki-yu11-torpedo",
+      "title": "Yu-11 torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yu-11_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-yu3-torpedo",
+      "title": "Yu-3 torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yu-3_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-yu4-torpedo",
+      "title": "Yu-4 torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yu-4_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Figures cited on the page to Friedman, The Naval Institute Guide to World Naval Weapon Systems."
+    },
+    {
+      "id": "wiki-yu5-torpedo",
+      "title": "Yu-5 torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yu-5_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type53-torpedo",
+      "title": "Type 53 torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_53_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kilo-class",
+      "title": "Kilo-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kilo-class_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-039a",
+      "title": "Type 039A submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_039A_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Infobox lists Yu-10, citing an SCMP article of 2024 (\"Power of China's secret Yu-10 torpedo hailed as video marks 70 years of submarine force\"); the SCMP page itself returned HTTP 403 in this session."
+    },
+    {
+      "id": "wiki-type039",
+      "title": "Type 039 submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_039_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type093",
+      "title": "Type 093 submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_093_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-054a",
+      "title": "Type 054A frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_054A_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zh-054a",
+      "title": "054A型导弹护卫舰 [Type 054A guided-missile frigate]",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/054A型导弹护卫舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type053h3",
+      "title": "Type 053H3 frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_053H3_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-tughril",
+      "title": "Tughril-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tughril-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-rbu1200",
+      "title": "RBU-1200",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RBU-1200",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type052d",
+      "title": "Type 052D destroyer",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_052D_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type055",
+      "title": "Type 055 destroyer",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_055_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-056",
+      "title": "Type 056 corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_056_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kq200",
+      "title": "Shaanxi KQ-200",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_KQ-200",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-changhe-z18",
+      "title": "Changhe Z-18",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Changhe_Z-18",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-hsu001",
+      "title": "HSU-001",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HSU-001",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

@@ -1,0 +1,1688 @@
+{
+  "country": "US",
+  "category": "sensors",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "US_RADAR_APY9",
+      "country": "US",
+      "category": "RADAR_AEW",
+      "designation": "AN/APY-9",
+      "nato_name": null,
+      "display_name": "AN/APY-9 UHF airborne early warning radar (E-2D)",
+      "manufacturer": "Lockheed Martin (radar); Northrop Grumman (E-2D airframe and integration)",
+      "technology": "UHF pulse-Doppler radar with an electronically scanned array (described by Wikipedia as an AESA) of horizontally polarised Yagi elements in a mechanically rotating 24 ft rotodome; solid-state transmitters; space-time adaptive processing (STAP). Mechanical rotation gives 360-degree search; electronic steering adds sector illumination / precision tracking on top of the rotation.",
+      "band": "UHF",
+      "role": "Carrier air wing airborne early warning and battle management; long-range air and surface surveillance over water, littoral and land; the elevated sensor and network node for NIFC-CA (cueing SM-6 and fighter-launched weapons beyond the shooter's own radar horizon).",
+      "modes": [
+        "360-degree mechanically rotated surveillance",
+        "Electronically steered sector scan / augmented tracking in a sector (Wikipedia: 90-degree sectors) while continuing to rotate or with the antenna slewed"
+      ],
+      "modes_note": "The three mode names commonly reported in the trade press (Advanced AEW Surveillance, Enhanced Sector Scan, Enhanced Tracking Sector) and the antenna designation ADS-18 could not be confirmed on a page opened during this task (Lockheed Martin and USNI pages returned HTTP 403); treat those names as unverified here.",
+      "instrumented_range_km": {
+        "value": 650,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "radartutorial-an-apy-9",
+          "wiki-an-apy-9"
+        ],
+        "note": "Radartutorial lists an instrumented range of 350 NM (about 650 km); Wikipedia gives \"approximately 350 nmi\" and cites the same card, so this is effectively a single-source figure. No official Navy or manufacturer range was seen. Target size and altitude are not stated. Against low-flying targets the limit is the radar horizon from the E-2D's operating altitude, not this figure."
+      },
+      "range_vs_targets": [
+        {
+          "target": "unspecified air target (headline search range, RCS and altitude not stated)",
+          "range_km": {
+            "value": 650,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "radartutorial-an-apy-9",
+              "wiki-an-apy-9"
+            ],
+            "note": "Same 350 NM headline figure; no source opened ties it to a target size."
+          }
+        },
+        {
+          "target": "low-observable (stealth) fighter",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No public figure. Wikipedia reports the UHF APY-9 is \"suspected\" of being able to detect fifth-generation fighters and that the makers say STAP overcomes the traditional resolution/clutter problems of UHF; no range is given anywhere."
+          }
+        },
+        {
+          "target": "sea-skimming cruise missile",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No public figure; bounded by radar horizon from operating altitude. A 2009 test had an E-2D cue an SM-6 engagement of an overland cruise missile target via CEC (Wikipedia)."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 3000,
+        "unit": "count",
+        "min": 3000,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "ng-e2d-advanced-hawkeye"
+        ],
+        "note": "Northrop Grumman: simultaneous air and ground tracking of \"more than 3,000 targets in all radar modes\". Manufacturer marketing figure and a lower bound; no official Navy figure seen."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable in the usual sense: the APY-9 is a surveillance/cueing sensor. Through CEC it can supply fire-control-quality tracks to Aegis ships (NIFC-CA) and it can provide guidance updates to munitions launched by other platforms over Link 16 (Wikipedia); no public figure for how many engagements it can support at once."
+      },
+      "scan_rate_rpm": {
+        "value": 6,
+        "unit": "rpm",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "radartutorial-an-apy-9",
+          "wiki-an-apy-9"
+        ],
+        "note": "Rotodome rotation 6 rpm, i.e. a 10-second revisit in pure mechanical scan; electronic sector modes revisit a chosen sector faster (rate not published)."
+      },
+      "antenna_diameter_m": {
+        "value": 7.3,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "radartutorial-an-apy-9",
+          "wiki-e2-hawkeye"
+        ],
+        "note": "24 ft rotodome."
+      },
+      "ioc_year": {
+        "value": 2014,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "breakingdefense-e2d-ioc-2014",
+          "wiki-e2-hawkeye"
+        ],
+        "note": "E-2D initial operational capability declared October 2014; the first five-aircraft squadron was then planned to deploy in 2015 aboard USS Theodore Roosevelt."
+      },
+      "fitted_to": [
+        "US_AEW_E2D"
+      ],
+      "notes": "What it is: the only UHF-band airborne early warning radar in US service, carried solely by the E-2D. UHF gives long range and (reportedly) better returns from fighter-sized low-observable shapes than higher bands, at the cost of coarse angular resolution; the makers claim STAP and electronic scanning recover enough precision for the track to be passed over CEC as fire-control-quality data. Breaking Defense quotes the E-2D training officer that it detects \"very small contacts, air and surface, over land, over water\" and that the E-2D's place in NIFC-CA rests on that precision. Employment: one E-2D is normally the central node of the carrier strike group air picture; five E-2Ds per carrier replaced four E-2Cs (2014 plan). Breaking Defense (2014) gives about five hours aloft on internal fuel; Wikipedia says aerial refuelling (first delivered 2019, standard from the 46th aircraft, earlier aircraft to be retrofitted) doubles time on station to five hours and stretches total mission time from four to seven hours. Numbers: Navy plan of record was 75 aircraft in 2014; Wikipedia lists 88 E-2Ds built (all customers) and Northrop Grumman says about 70 are supporting operations. Limitations a designer should model: (1) it is a single, non-stealthy, high-value turboprop that must stay well back from the threat and is the obvious first target of a long-range counter-air shot; (2) coverage is horizon-limited against sea-skimmers and depends on the orbit position relative to the threat axis; (3) the 6 rpm rotation gives a 10 s revisit outside the electronically scanned sector; (4) everything it contributes to distant shooters travels over CEC / Link 16 / TTNT, so its value degrades with datalink jamming or emission control; (5) no ECCM detail is public beyond the statement that STAP is used to suppress jamming, clutter and interference. No combat-performance data for the radar is public.",
+      "sources": [
+        "wiki-an-apy-9",
+        "radartutorial-an-apy-9",
+        "ng-e2d-advanced-hawkeye",
+        "wiki-e2-hawkeye",
+        "breakingdefense-e2d-ioc-2014"
+      ]
+    },
+    {
+      "id": "US_RADAR_APY10",
+      "country": "US",
+      "category": "RADAR_AIRBORNE",
+      "designation": "AN/APY-10 (with AN/APS-154 Advanced Airborne Sensor on some aircraft)",
+      "nato_name": null,
+      "display_name": "AN/APY-10 maritime surveillance radar and AN/APS-154 AAS (P-8A)",
+      "manufacturer": "Raytheon (RTX)",
+      "technology": "APY-10: mechanically scanned nose-mounted multi-mode maritime/littoral/overland surveillance radar, a development of the AN/APS-137 family (redesignated from APS-137D(V)5 in June 2006). APS-154 AAS: separate double-sided active electronically scanned array (AESA), externally attached to selected P-8As, successor to the classified AN/APS-149 LSRS carried by a few P-3Cs.",
+      "band": "X (stated by Wikipedia for the APS-137 predecessor; the APY-10's own band is not stated in the sources opened). APS-154 band not public.",
+      "role": "Primary surface-search, periscope-detection, imaging and navigation/weather radar of the P-8A. The APS-154 adds wide-area moving-target indication and SAR/ISAR imaging on both sides of the aircraft for littoral surveillance and stand-off weapon targeting.",
+      "modes": [
+        "Surface search with high-scan-speed, high-PRF periscope detection mode and sea-clutter rejection",
+        "Synthetic aperture radar (SAR), strip-map and spot",
+        "Inverse synthetic aperture radar (ISAR) for classifying ships, surfaced submarines and small fast craft",
+        "Colour weather",
+        "Navigation"
+      ],
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No range figure for the APY-10 appears in any source opened during this task. (Wikipedia gives figures only for much older family members, e.g. a 15.5 nm periscope-detection range for the 1970s APS-116, which should not be applied to the APY-10.) Surface detection from patrol altitude is in practice radar-horizon limited."
+      },
+      "range_vs_targets": [
+        {
+          "target": "large surface ship",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No public figure in sources opened; horizon-limited from patrol altitude."
+          }
+        },
+        {
+          "target": "submarine periscope / mast",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No public figure for the APY-10. Dedicated periscope-detection mode is confirmed (Naval Technology, Wikipedia) but its range and sea-state limits are not published."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No track-capacity figure in sources opened."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable: search/targeting radar. It provides targeting for the aircraft's own anti-ship weapons and, with the AAS, for third-party networked weapons."
+      },
+      "imaging_resolution_m": {
+        "value": 0.9,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-apy-10"
+        ],
+        "note": "Wikipedia gives 0.9 m (3.0 ft) SAR/ISAR resolution for the predecessor AN/APS-137, not for the APY-10 itself; the APY-10 is described only as offering \"several resolutions\". Treat as an indicative floor for the family, not an APY-10 specification."
+      },
+      "associated_systems": [
+        {
+          "designation": "AN/APS-154 Advanced Airborne Sensor (AAS)",
+          "technology": "Double-sided AESA looking to port and starboard",
+          "role": "Concurrent moving-target indication (detect, classify, track targets on land and at sea) and SAR/ISAR imaging of inland and ocean areas, day/night and all-weather; after classifying a hostile vessel the P-8 can hand targeting data to another shooter or guide a networked weapon over a datalink (Wikipedia lists Tomahawk, SLAM-ER, JASSM, LRASM and SDB II as examples).",
+          "instrumented_range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Classified; no public figure."
+          },
+          "aircraft_equipped": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Number of AAS pods / wired aircraft not public."
+          },
+          "note": "Wikipedia (citing a 2020 Forbes piece that could not be opened in this task) reports speculation that the AAS \"may be able to track submerged submarines\" from surface wake effects; this is unconfirmed and should not be modelled as a reliable capability. Only a subset of P-8As carries the AAS at any time.",
+          "sources": [
+            "wiki-an-aps-154",
+            "wiki-p8-poseidon"
+          ]
+        },
+        {
+          "designation": "AN/ALQ-240 electronic support measures suite",
+          "role": "P-8A passive emitter detection and geolocation; listed in the P-8A avionics fit alongside the APY-10. No performance figures public.",
+          "sources": [
+            "wiki-p8-poseidon"
+          ]
+        },
+        {
+          "designation": "MX-20HD electro-optical/infra-red turret (L3 Wescam)",
+          "role": "Gyro-stabilised turret with infra-red, CCD TV, image intensifier, laser rangefinder and laser illuminator for visual classification.",
+          "sources": [
+            "navaltech-p8a-poseidon"
+          ]
+        }
+      ],
+      "fitted_to": [
+        "US_MPA_P8A"
+      ],
+      "notes": "Employment: the APY-10 is the P-8A's everyday sensor for building the surface picture, classifying contacts by ISAR at stand-off range, and snap detection of exposed periscopes/masts during ASW prosecution; it is not an air-search radar. Compared with the APS-137 it replaced it is smaller, lighter and uses less power (Wikipedia). US Navy P-8As (unlike the Indian P-8I) carry no magnetic anomaly detector, the requirement having been dropped to save weight, so radar, acoustics (sonobuoys, with multi-static active coherent processing planned for Increment 2), ESM and EO/IR carry the ASW search; a hydrocarbon sensor is also fitted (Wikipedia). Note that Naval Technology's page lists a CAE MAD, which applies to the export P-8I rather than the US aircraft. Fleet: 136 P-8As delivered to the US Navy with 3 on order as of October 2025 (Wikipedia). AAS: the programme is highly classified; public description is limited to its double-sided AESA, concurrent MTI and imaging, and its role as a targeting node for long-range networked weapons, which makes an AAS-equipped P-8A a maritime strike enabler well beyond its own weapons load. Limitations: mechanically scanned main radar; any active radar search is detectable by ESM at ranges beyond its own detection range, so P-8 crews trade emission control against search rate; no public data on performance in high sea states or against low-RCS craft. The roster pairs APY-10 and APS-154 in one id; they are physically separate radars and the AAS is carried by only part of the fleet.",
+      "sources": [
+        "wiki-an-apy-10",
+        "navaltech-p8a-poseidon",
+        "wiki-an-aps-154",
+        "wiki-p8-poseidon"
+      ]
+    },
+    {
+      "id": "US_RADAR_APS153",
+      "country": "US",
+      "category": "RADAR_AIRBORNE",
+      "designation": "AN/APS-153(V)",
+      "nato_name": null,
+      "display_name": "AN/APS-153(V) multi-mode radar (MH-60R)",
+      "manufacturer": "Telephonics, now part of TTM Technologies",
+      "technology": "Lightweight, low-prime-power multi-mode maritime surveillance radar with ISAR imaging, Automatic Radar Periscope Detection and Discrimination (ARPDD) and an IFF interrogator (Mark XII modes 1, 2, 3A, 4) integrated inside the radar unit. Successor to, and mid-life replacement for, the AN/APS-147.",
+      "band": null,
+      "band_note": "Operating band is not stated in the manufacturer page, brochure or other sources opened during this task.",
+      "role": "Surface search, small-target and periscope detection, ISAR classification, navigation and return-to-ship for the MH-60R; shares its radar picture with the parent ship over the helicopter's C-band datalink.",
+      "modes": [
+        "Long- and short-range surface search (maritime surveillance)",
+        "ISAR imaging (long-range, high-resolution classification of moving ships)",
+        "Small target / periscope detection, with ARPDD automatic detection and discrimination of periscopes in high sea states",
+        "Short-range SAR",
+        "Navigation",
+        "Return to ship",
+        "IFF interrogation (Mark XII modes 1, 2, 3A, 4)"
+      ],
+      "modes_note": "The manufacturer brochure lists Low Probability of Intercept (LPI), ISAR automatic classification aids, additional SAR, Mode 5 / Mode S IFF and weather only as \"potential mode enhancements\", i.e. not confirmed as fielded.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No range figure published by the manufacturer or in other sources opened. From helicopter search altitudes the surface-search range is radar-horizon limited."
+      },
+      "range_vs_targets": [
+        {
+          "target": "surface ship",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No public figure in sources opened."
+          }
+        },
+        {
+          "target": "submarine periscope / mast",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No public figure. ARPDD is advertised for \"detection and discrimination of periscopes in high-sea states\" without ranges or exposure-time requirements."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable: search and targeting radar for the helicopter's own Hellfire-class weapons and for over-the-horizon targeting on behalf of the ship."
+      },
+      "fitted_to": [
+        "US_HELO_MH60R"
+      ],
+      "notes": "Employment: the MH-60R is the surface combatant's organic over-the-horizon eye. The radar is fully integrated into the Lockheed Martin Common Cockpit mission system and its picture is relayed to the ship over the C-band datalink (SRQ-4 Hawklink on the ship, ARQ-59 on the aircraft per Wikipedia), so \"shipboard personnel have virtually the same radar picture as the flight crew\" (manufacturer brochure). In practice this lets a destroyer or cruiser see and target surface contacts beyond its own radar horizon without radiating its own radars. ISAR lets the crew classify ships at night or in poor visibility from outside visual and weapon range. ARPDD is the feature that distinguishes the APS-153 from the APS-147: automatic detection and discrimination of periscopes in high sea states; it works alongside the AN/AQS-22 ALFS dipping sonar, sonobuoys, AN/ALQ-210 ESM and AN/AAS-44 FLIR/laser in the ASW/ASuW suite. Status: the APS-147 was the original MH-60R radar and the APS-153 replaces it as a mid-life upgrade (Wikipedia); the split of the current fleet between the two is not public. Naval Technology still describes the type with the APS-147. Limitations: single helicopter-altitude sensor with a short radar horizon compared with fixed-wing platforms; no air-search role; active search is detectable by hostile ESM and LPI operation is only listed as a potential enhancement; no published performance figures at all, so ranges in a simulation must be derived from horizon geometry rather than from this database.",
+      "sources": [
+        "ttm-an-aps-153-page",
+        "ttm-an-aps-153-brochure",
+        "wiki-sh60-seahawk",
+        "navaltech-mh60r-seahawk"
+      ]
+    },
+    {
+      "id": "US_RADAR_ZPY3",
+      "country": "US",
+      "category": "RADAR_AIRBORNE",
+      "designation": "AN/ZPY-3 Multi-Function Active Sensor (MFAS)",
+      "nato_name": null,
+      "display_name": "AN/ZPY-3 MFAS maritime surveillance radar (MQ-4C Triton)",
+      "manufacturer": "Northrop Grumman",
+      "technology": "Active electronically scanned array (AESA) with a 360-degree field of regard; maritime surface search plus inverse-SAR imaging for all-weather classification.",
+      "band": "X",
+      "role": "Persistent wide-area maritime surveillance and targeting from high altitude: detecting, tracking and classifying surface shipping across very large ocean areas and cueing other sensors and platforms (P-8A, surface forces, strike aircraft).",
+      "modes": [
+        "Maritime surface search (360-degree)",
+        "Inverse synthetic aperture radar (ISAR) for all-weather target identification",
+        "Surveillance of shoreline and land areas as well as open sea"
+      ],
+      "field_of_regard_deg": {
+        "value": 360,
+        "unit": "deg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-mq4c-triton",
+          "navaltech-mq4c-triton"
+        ],
+        "note": "Wikipedia: 360-degree field of regard; Naval Technology describes the payload as 360-degree field-of-regard sensors."
+      },
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No radar range figure is public. Coverage is normally expressed as area per day (see area_coverage_km2_per_24h). From above 50,000 ft the radar horizon to the sea surface is very long, so the published area figure rather than a range ring is the better modelling handle."
+      },
+      "area_coverage_km2_per_24h": {
+        "value": 7000000,
+        "unit": "km2",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-mq4c-triton"
+        ],
+        "note": "Wikipedia (citing a 2014 Foxtrot Alpha article): can survey 2,700,000 sq mi (7,000,000 km2) of sea, shoreline or land in a 24-hour period. Single secondary source; not confirmed by the manufacturer page opened."
+      },
+      "area_coverage_km2_per_sweep": {
+        "value": 5200,
+        "unit": "km2",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-mq4c-triton"
+        ],
+        "note": "Wikipedia: 2,000 sq mi (5,200 km2) \"in a single sweep\". Same single secondary source."
+      },
+      "range_vs_targets": [
+        {
+          "target": "surface ship",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No public figure."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure. Onboard AIS and recognition software classify radar returns without operator intervention (Wikipedia), implying large automated track capacity, but no number is published."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable: unarmed surveillance and targeting platform."
+      },
+      "associated_systems": [
+        {
+          "designation": "MTS-B multi-spectral targeting system (Raytheon EO/IR)",
+          "role": "EO/IR full-motion video, auto-tracking of contacts the MFAS detects; laser designator/pointer/rangefinder for lower-altitude work.",
+          "sources": [
+            "wiki-mq4c-triton",
+            "navaltech-mq4c-triton"
+          ]
+        },
+        {
+          "designation": "AN/ZLQ-1 electronic support measures",
+          "role": "Passive detection, classification and geolocation of radar emitters using specific emitter identification; suite described as similar to that of the EP-3.",
+          "sources": [
+            "navaltech-mq4c-triton",
+            "wiki-mq4c-triton"
+          ]
+        },
+        {
+          "designation": "AIS receiver, communications relay and Link 16",
+          "role": "Correlates radar contacts with AIS; relays communications; shares tracks on Link 16.",
+          "sources": [
+            "navaltech-mq4c-triton"
+          ]
+        },
+        {
+          "designation": "IFC-4 multi-intelligence configuration (SIGINT low/high-band receivers)",
+          "role": "Integrated Functional Capability 4 aircraft carry a more capable multi-INT suite intended to replace the EP-3E and supplement the P-8A; IFC-3 was the baseline radar/EO/ESM configuration.",
+          "sources": [
+            "seapower-triton-sites-2023",
+            "wiki-mq4c-triton"
+          ]
+        }
+      ],
+      "platform_context": {
+        "operating_altitude_ft": {
+          "value": 50000,
+          "unit": "ft",
+          "min": 50000,
+          "max": 60000,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "ng-mq4c-triton",
+            "navaltech-mq4c-triton",
+            "wiki-mq4c-triton"
+          ],
+          "note": "Northrop Grumman: operates above 50,000 ft; Naval Technology: more than 50,000 ft, maximum 60,000 ft; Wikipedia: more than 30 hours at 55,000 ft, service ceiling 56,000 ft."
+        },
+        "endurance_h": {
+          "value": 24,
+          "unit": "h",
+          "min": 24,
+          "max": 30,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "ng-mq4c-triton",
+            "navaltech-mq4c-triton",
+            "wiki-mq4c-triton"
+          ],
+          "note": "Manufacturer and Naval Technology say 24-plus hours; Wikipedia gives 30 hours."
+        },
+        "range_nm": {
+          "value": 7400,
+          "unit": "nm",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "ng-mq4c-triton",
+            "navaltech-mq4c-triton"
+          ],
+          "note": "Operational range 7,400 nm (manufacturer; Naval Technology, which also lists a 9,950 nm maximum unrefuelled range)."
+        },
+        "aircraft_per_orbit": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "seapower-triton-sites-2023"
+          ],
+          "note": "Four aircraft per deployable orbit give continuous 24/7 on-station coverage."
+        },
+        "orbits_planned": {
+          "value": 3,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "seapower-triton-sites-2023"
+          ],
+          "note": "Cut from five to three orbits in 2023; the Navy did not say which three of Jacksonville, Whidbey Island, Sigonella, Guam and a CENTCOM site remain. Guam (7th Fleet, Task Force 72) was the first orbit."
+        },
+        "program_of_record": {
+          "value": 27,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "seapower-triton-sites-2023",
+            "wiki-mq4c-triton"
+          ],
+          "note": "Programme of record reduced from 70 to 27 aircraft in 2023: 12 for three orbits plus 15 for attrition, training and depot maintenance."
+        }
+      },
+      "fitted_to": [
+        "US_UAV_MQ4C"
+      ],
+      "notes": "Employment: Triton flies long land-based orbits above 50,000 ft and uses the MFAS to maintain a surface picture over a very large ocean area; the MTS-B turret automatically tracks what the MFAS detects and its laser functions support lower-altitude work. Radar contacts are automatically correlated with AIS; ESM adds passive emitter geolocation. It is the wide-area cueing layer for P-8A prosecution and for over-the-horizon targeting of surface and air-launched anti-ship weapons; the manufacturer markets \"survivable standoff targeting\". Status: early-operational IFC-3 aircraft deployed to Guam from January 2020 (VUP-19); IOC was declared in 2023 with IFC-4 multi-INT aircraft, though Wikipedia notes a Pentagon Inspector General audit finding that IOC was declared before initial operational test and evaluation was complete. Programme cut to 27 aircraft and three orbits. Limitations for modelling: large, slow, non-stealthy, unarmed HALE aircraft with no meaningful self-defence, tied to a small number of land bases and satellite control links; persistent but thin coverage, three orbits world-wide; no public figures for radar range, small-target performance or sea-state limits. The 7,000,000 km2 per day figure is a search rate under favourable conditions, not a guarantee of continuous custody of every contact in that area.",
+      "sources": [
+        "wiki-mq4c-triton",
+        "navaltech-mq4c-triton",
+        "ng-mq4c-triton",
+        "seapower-triton-sites-2023"
+      ]
+    },
+    {
+      "id": "US_ESM_ALQ218",
+      "country": "US",
+      "category": "ESM",
+      "designation": "AN/ALQ-218(V)2 tactical jamming receiver, with AN/ALQ-99 and AN/ALQ-249 Next Generation Jammer pods and AN/ALQ-227 communications countermeasures set",
+      "nato_name": null,
+      "display_name": "EA-18G Growler airborne electronic attack suite (ALQ-218 / ALQ-99 / NGJ)",
+      "manufacturer": "Northrop Grumman (ALQ-218); EDO Corporation named by Naval Technology as ALQ-99 supplier; Raytheon/RTX (ALQ-249 NGJ-MB, ALQ-227); L3Harris (NGJ-LB, in development)",
+      "technology": "Passive wideband RF receiver (radar warning / ESM / ELINT) with antennas in wingtip pods, on the nose sides, engine bays and aft of the cockpit for 360-degree azimuth cover, processing on a pallet in the former gun bay; cues podded high-power stand-off jammers (legacy ALQ-99 with ram-air turbines; ALQ-249 with multiple AESA arrays).",
+      "band": "ALQ-218 frequency coverage not public. ALQ-99 jams roughly 64 MHz to 20 GHz across ten bands; NGJ-MB reportedly 2-6 GHz; NGJ-LB (in development) expected to cover the low band below about 2 GHz.",
+      "role": "Detect, identify, precisely locate and target radar and communications emitters, then suppress them by stand-off, escort or modified-escort jamming and by cueing anti-radiation missiles; the US joint force's only dedicated tactical airborne electronic attack capability.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public detection or geolocation range for the ALQ-218. Passive intercept range depends on emitter power and is line-of-sight limited."
+      },
+      "range_vs_targets": [
+        {
+          "target": "air-defence radar emitter (passive detection/geolocation)",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No public figure."
+          }
+        },
+        {
+          "target": "effective jamming range, ALQ-99 or ALQ-249",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No public figure. Navy and RTX say only that NGJ-MB works at \"significantly enhanced ranges\" with \"drastic increases in power\" over the ALQ-99. GAO describes the NGJ's primary role as suppressing enemy air defences from outside the range of known surface-to-air missiles."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure for emitters tracked."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure. NGJ-MB is stated to attack multiple targets simultaneously using electronically steered beams; the number of simultaneous jamming assignments is not published."
+      },
+      "jammers": [
+        {
+          "designation": "AN/ALQ-99 Tactical Jamming System",
+          "status": "In service since the early 1970s (ALQ-99A 1972; Janes gives original IOC 1971); being replaced band by band. The low-band pod remains on the Growler centreline; mid-band pods are being displaced by NGJ-MB.",
+          "frequency_min_mhz": {
+            "value": 64,
+            "unit": "MHz",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-an-alq-99",
+              "wiki-next-generation-jammer"
+            ],
+            "note": "Wikipedia: capable of jamming from 64 MHz to 20 GHz in ten bands (Band 1 = 64-150 MHz, Band 10 = 11-20 GHz). Wikipedia-only figure. A given pod covers only the band(s) its transmitter modules are fitted for."
+          },
+          "frequency_max_mhz": {
+            "value": 20000,
+            "unit": "MHz",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-an-alq-99",
+              "wiki-next-generation-jammer"
+            ],
+            "note": "See frequency_min_mhz."
+          },
+          "transmitter_power_kw": {
+            "value": 6.8,
+            "unit": "kW",
+            "min": 6.8,
+            "max": 10.8,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-an-alq-99"
+            ],
+            "note": "Wikipedia: maximum output 10.8 kW in older versions and 6.8 kW in newer versions; not stated whether per pod or per transmitter, and effective radiated power is not given. FAS says only \"very high effective radiated power\"."
+          },
+          "pods_max": {
+            "value": 5,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "janes-ngj-feature-2025",
+              "wiki-ea18g-growler"
+            ],
+            "note": "Up to five pods: two under each wing and one on the centreline."
+          },
+          "pods_typical": {
+            "value": 3,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "janes-ngj-feature-2025",
+              "twz-ngj-three-pods-2018",
+              "navaltech-ea18g-growler"
+            ],
+            "note": "Typical outload is three pods: two underwing (high/mid-band) and one centreline (low-band)."
+          },
+          "note": "Each pod has its own ram-air turbine generator, two selectable transmitter modules with antennas and a universal exciter (FAS). Known problems: poor reliability and frequent built-in-test failures that let crews fly with undetected faults; interference with the aircraft's own AESA radar; drag that reduces top speed; high workload for the two-person crew. Janes: performance has degraded against advanced threat radars and spares support is shrinking; a low-band transmitter change to address Band 4 (0.5-1 GHz) threats was due to roll out in 2025.",
+          "sources": [
+            "wiki-an-alq-99",
+            "fas-an-alq-99",
+            "janes-ngj-feature-2025",
+            "twz-ngj-three-pods-2018",
+            "wiki-ea18g-growler"
+          ]
+        },
+        {
+          "designation": "AN/ALQ-249(V)1 Next Generation Jammer Mid-Band (NGJ-MB)",
+          "status": "Operational. First production pods delivered July 2023; first deployment and first combat use in 2024 with VAQ-133 (CVW-9, USS Abraham Lincoln) against Houthi targets in the Red Sea area; IOC declared December 2024.",
+          "frequency_min_mhz": {
+            "value": 2000,
+            "unit": "MHz",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "aviationist-ngj-mb-ioc-2025",
+              "wiki-next-generation-jammer"
+            ],
+            "note": "Reported, not officially stated: NGJ-MB \"reportedly operates from 2-6 GHz\". RTX says only that the arrays \"radiate in the mid-band frequency range\". A funded engineering change (September 2024) and an NGJ-MB Extended contract are to stretch coverage upward against an emergent higher-frequency threat."
+          },
+          "frequency_max_mhz": {
+            "value": 6000,
+            "unit": "MHz",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "aviationist-ngj-mb-ioc-2025",
+              "wiki-next-generation-jammer"
+            ],
+            "note": "See frequency_min_mhz."
+          },
+          "pods_per_aircraft": {
+            "value": 2,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "rtx-ngj-mb-contract-2025",
+              "aviationist-ngj-mb-ioc-2025"
+            ],
+            "note": "RTX: the system consists of two pods; carried one under each wing, with an ALQ-99 low-band pod retained on the centreline."
+          },
+          "ioc_year": {
+            "value": 2024,
+            "unit": "year",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "defensescoop-ngj-ioc-2025",
+              "aviationist-ngj-mb-ioc-2025",
+              "janes-ngj-feature-2025"
+            ],
+            "note": "IOC declared December 2024 (announced January 2025). Wikipedia's lead gives 2021, which is contradicted by its own history section and by the trade press."
+          },
+          "note": "Each pod carries multiple AESA arrays (two at each end) fed by a ram-air power generator; fully digital, software-defined, modular open architecture. Advertised against advanced radars, communications, datalinks and non-traditional RF targets, with simultaneous multi-target attack and ELINT collection. DOT&E (as reported by The War Zone) found reliability a clear challenge in FY2024, early problems being mainly hardware and the remainder mainly software, with data still insufficient for a full reliability assessment; the pod deployed before operational testing was complete. Cooperative programme with the Royal Australian Air Force.",
+          "sources": [
+            "rtx-ngj-mb-contract-2025",
+            "aviationist-ngj-mb-ioc-2025",
+            "defensescoop-ngj-ioc-2025",
+            "twz-ngj-first-cruise-2025",
+            "janes-ngj-feature-2025",
+            "wiki-next-generation-jammer"
+          ]
+        },
+        {
+          "designation": "Next Generation Jammer Low Band (NGJ-LB)",
+          "status": "In development; not fielded as of this entry. L3Harris selected December 2020, award annulled after protest, re-awarded August 2024. Will replace the centreline ALQ-99 low-band pod.",
+          "frequency_min_mhz": {
+            "value": 100,
+            "unit": "MHz",
+            "min": 100,
+            "max": 509,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-next-generation-jammer"
+            ],
+            "note": "Wikipedia: \"expected to operate from 0.1-2 GHz\". The Aviationist instead gives 509 MHz to 18 GHz for the NGJ family as a whole. Neither is an official figure."
+          },
+          "frequency_max_mhz": {
+            "value": 2000,
+            "unit": "MHz",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-next-generation-jammer"
+            ],
+            "note": "See frequency_min_mhz."
+          },
+          "note": "Low band is the part of the spectrum used by long-range early-warning and counter-stealth radars; until NGJ-LB arrives that mission rests on the ageing ALQ-99 low-band pod.",
+          "sources": [
+            "wiki-next-generation-jammer",
+            "defensescoop-ngj-ioc-2025",
+            "janes-ngj-feature-2025",
+            "twz-ngj-three-pods-2018",
+            "aviationist-ngj-mb-ioc-2025"
+          ]
+        },
+        {
+          "designation": "Next Generation Jammer High Band (NGJ-HB)",
+          "status": "Not funded: no budget line since at least fiscal 2020; may be superseded by extending NGJ-MB upward. Wikipedia gives an expected 6-18 GHz.",
+          "sources": [
+            "defensescoop-ngj-ioc-2025",
+            "aviationist-ngj-mb-ioc-2025",
+            "wiki-next-generation-jammer"
+          ]
+        },
+        {
+          "designation": "AN/ALQ-227(V)1 Communications Countermeasures Set",
+          "status": "Operational; internal (former gun bay). Intercepts, geolocates and jams communications frequencies. INCANS interference cancellation lets the crew use voice radio while jamming.",
+          "sources": [
+            "janes-ngj-feature-2025",
+            "navaltech-ea18g-growler",
+            "wiki-ea18g-growler"
+          ]
+        }
+      ],
+      "fitted_to": [
+        "US_EW_EA18G"
+      ],
+      "notes": "How the pieces fit: the ALQ-218(V)2 is the Growler's ears. It is a development of the EA-6B ICAP III receiver, repackaged into the Super Hornet's wingtip pods (replacing the AIM-9 rails) and gun bay. It detects, identifies and geolocates emitters accurately enough to assign jammers selectively and to target anti-radiation missiles (AGM-88 HARM / AGM-88E AARGM are the weapons named in the sources opened). The jamming itself comes from pods: historically three ALQ-99s (two wing, one centreline); from 2024 two ALQ-249 NGJ-MB pods on the wings plus an ALQ-99 low-band pod on the centreline. A Growler with both pod types can be loaded as the mission requires. Upgrades: the AEA Systems Enhancement and Growler Block II bring a digital receiver, a Next Generation Electronic Attack Unit with machine-learning reactive jamming, and (Phase 2) a multifunction array in the inboard leading-edge flaps to augment the ALQ-218. Fleet: EA-18G IOC September 2009; Wikipedia lists 153 in US Navy service. Combat record: Libya 2011 (first EA-18G combat use, with five aircraft redeployed from Iraq) and the 2023-25 Red Sea campaign, where a Growler destroyed a Houthi Mi-24 on the ground with an AGM-88E and scored the type's first air-to-air kill against a drone, and where NGJ-MB first went to war. Modelling notes: (1) no jamming ranges, powers (ERP) or burn-through figures are public for any of these systems, so effects must be abstracted; (2) treat ALQ-99 as band-limited by pod loadout, unreliable and a drag penalty; (3) NGJ-MB gives more power, agile AESA beams and multiple simultaneous targets but only in the mid band; low-band (early-warning / counter-stealth radar) jamming still depends on the old centreline pod until NGJ-LB is fielded; (4) a radiating jammer is itself a beacon for passive sensors and home-on-jam weapons; (5) the roster files this suite under an ESM id, but most of its combat effect is ECM.",
+      "sources": [
+        "wiki-an-alq-218",
+        "navaltech-ea18g-growler",
+        "janes-ngj-feature-2025",
+        "wiki-ea18g-growler",
+        "wiki-an-alq-99",
+        "fas-an-alq-99",
+        "wiki-next-generation-jammer",
+        "twz-ngj-first-cruise-2025",
+        "twz-ngj-three-pods-2018",
+        "aviationist-ngj-mb-ioc-2025",
+        "defensescoop-ngj-ioc-2025",
+        "rtx-ngj-mb-contract-2025",
+        "gao-13-642"
+      ]
+    },
+    {
+      "id": "US_DATALINK_CEC",
+      "country": "US",
+      "category": "DATALINK",
+      "designation": "Cooperative Engagement Capability (AN/USG-2(V) Cooperative Engagement Transmission Processing Set and airborne equivalents); Naval Integrated Fire Control - Counter Air (NIFC-CA); Link 16 (JTIDS / MIDS); Tactical Targeting Network Technology (TTNT)",
+      "nato_name": null,
+      "display_name": "CEC sensor network, NIFC-CA kill chain, Link 16 and TTNT",
+      "technology": "CEC: each unit has a Cooperative Engagement Processor (CEP) and a Data Distribution System (DDS) using a phased-array antenna, high-power transmitter, encrypted spread-spectrum waveform and precise (cesium-clock) timing to exchange unfiltered radar measurements over directional, point-to-point line-of-sight microwave links, with automatic relay around broken paths. Link 16: omnidirectional L-band TDMA, frequency-hopping, jam-resistant tactical data link carrying J-series track messages. TTNT: a higher-capacity airborne networking waveform used between E-2Ds (no technical description or performance figures found in the sources opened). NIFC-CA is not a piece of hardware but the integrated kill chain built on these links.",
+      "band": "CEC DDS: C-band (FAS). Link 16: L-band, 960-1,215 MHz. MADL (F-35 input to the network): Ku-band. TTNT: band not stated in sources opened.",
+      "role": "Fuses raw radar and IFF measurements from every CEC unit into one identical, fire-control-quality composite track picture; lets a ship launch and guide a missile at a target it cannot see using another unit's data (engagement on remote); with the E-2D, Aegis Baseline 9 and SM-6 forms NIFC-CA, extending fleet air defence beyond the firing ship's radar horizon. Link 16 carries the lower-fidelity common tactical picture and command and control for the whole joint force.",
+      "functions": [
+        "Composite tracking and identification: measurements (range, bearing, elevation, Doppler) from all units combined, weighted by each sensor's accuracy, into one track held identically by every unit; a track persists if any one radar still sees the target",
+        "Precision cueing: a unit that does not hold a composite track is cued to acquire it with a single high-power dwell (phased array) or a localised sensitivity increase (rotating radar), greatly extending local acquisition range",
+        "Coordinated cooperative engagement: cued self-defence engagements and engagement on remote data, with real-time status of every missile engagement in the net and optional automated engagement recommendations"
+      ],
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No published range. CEC and Link 16 are line-of-sight systems; CEC routes automatically through intermediate units (\"direct or indirect line-of-sight\") and an airborne unit such as the E-2D acts as the relay that ties widely separated ships together. Link 16 beyond line of sight relies on relay or satellite/JREAP gateways."
+      },
+      "range_vs_targets": [],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No published track capacity for CEC. The 1995 APL description says each CEP has processing capacity \"comparable to the combat systems of an entire battle force\"."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No published limit; engagement capacity is set by the firing units' weapons and illuminators (or by active-seeker missiles such as SM-6), not by the network."
+      },
+      "cec_parameters": {
+        "dds_array_elements": {
+          "value": 1000,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "jhuapl-cec-1995"
+          ],
+          "note": "Early shipboard DDS array (USS Cape St. George, 1995): cylinder with \"about 1,000 array elements\", steerable in azimuth and elevation. Later antennas differ; no current figure found."
+        },
+        "dds_array_diameter_m": {
+          "value": 1.12,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "jhuapl-cec-1995"
+          ],
+          "note": "44 in diameter by 14 in high cylindrical array on the 1995 installation; converted from inches."
+        },
+        "time_sync": "Clocks synchronised across the net \"to within microseconds\" (APL 1995).",
+        "ioc_year": {
+          "value": 1996,
+          "unit": "year",
+          "min": 1996,
+          "max": 2000,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "jhuapl-cec-1995"
+          ],
+          "note": "The 1995 APL article gives IOC \"scheduled for 1996\" after a 1994-95 Mediterranean trial deployment; FAS, written later, says production installations began operational tests in early 1998 with operational evaluation expected in 2000. No after-the-fact IOC date was confirmed in the sources opened, so treat real fleet capability as dating from about 2000 rather than 1996."
+        }
+      },
+      "link16_parameters": {
+        "frequency_min_mhz": {
+          "value": 960,
+          "unit": "MHz",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-link-16",
+            "wiki-jtids"
+          ],
+          "note": "Band 960-1,215 MHz; hops over 51 centre frequencies between 969 and 1,206 MHz. Two Wikipedia articles agree, but no official document was opened, so confidence is capped at low by the source rules."
+        },
+        "frequency_max_mhz": {
+          "value": 1215,
+          "unit": "MHz",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-link-16",
+            "wiki-jtids"
+          ],
+          "note": "See frequency_min_mhz."
+        },
+        "hop_frequencies": {
+          "value": 51,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-jtids"
+          ]
+        },
+        "time_slots_per_second": {
+          "value": 128,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-jtids"
+          ],
+          "note": "1,536 slots per 12-second frame, 7.8125 ms each."
+        },
+        "data_rate_kbps": {
+          "value": 115.2,
+          "unit": "kbit/s",
+          "min": 31.6,
+          "max": 115.2,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-link-16"
+          ],
+          "note": "Typical information rates 31.6, 57.6 or 115.2 kbit/s; the waveform is said to be capable of over 1 Mbit/s."
+        },
+        "range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No range figure appears in the sources opened; line-of-sight between terminals, extended by airborne relay."
+        }
+      },
+      "ttnt_parameters": {
+        "data_rate_kbps": {
+          "value": null,
+          "unit": "kbit/s",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No figure found in a source opened during this task (the Collins and BAE Systems product pages and the Wikipedia article were unavailable)."
+        },
+        "range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No figure found in a source opened during this task."
+        },
+        "note": "Wikipedia's CEC article states that E-2Ds are connected to each other by the TTNT waveform while other aircraft join via Link 16."
+      },
+      "nifc_ca": {
+        "description": "Naval Integrated Fire Control - Counter Air links ships, fighters and E-2D radar aircraft into one network with CEC as its foundation; any unit can fire on a threat detected by any member, so engagements start earlier and farther from the fleet. The E-2D is the central node; other aircraft connect via Link 16; an Aegis Baseline 9 ship can take F-35 targeting data via MADL.",
+        "related_weapons": [
+          "US_SAM_SM6",
+          "US_SAM_SM2"
+        ],
+        "milestones": [
+          "May 2009: an E-2D used CEC to cue an SM-6, fired from another platform, against an overland cruise-missile target",
+          "18-20 June 2014: USS John Paul Jones fired four SM-6; event NIFC-CA AS-02A was the then-longest surface-to-air engagement in naval history (range not released)",
+          "October 2014: USS Chancellorsville twice destroyed targets (a GQM-163A and a BQM-74E) with SM-6 using only data from USS Sampson, the first engage-on-remote with a surface-ship spotter; the shooter's own radar saw the target only for a fraction of a second at the end and the missile finished on its active seeker",
+          "January 2016: SM-6 over-the-horizon engage-on-remote shots supported by CEC set new maximum down-range and cross-range intercepts; record broken again in September 2016",
+          "September 2016: F-35 targeting data relayed over MADL through a ground station to an Aegis system for an SM-6 launch",
+          "November 2022: Japanese destroyers Maya and Haguro, both CEC-fitted, conducted a CEC engage-on-remote during US-Japan tests"
+        ],
+        "sources": [
+          "breakingdefense-sm6-remote-2014",
+          "wiki-rim-174",
+          "wiki-cec",
+          "wiki-e2-hawkeye",
+          "wiki-madl",
+          "defensenews-japan-cec-2022",
+          "breakingdefense-e2d-ioc-2014"
+        ]
+      },
+      "fitted_to": [
+        "US_CG_TICONDEROGA",
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III",
+        "US_CVN_NIMITZ",
+        "US_CVN_FORD",
+        "US_LHD_WASP",
+        "US_LHA_AMERICA",
+        "US_AEW_E2D"
+      ],
+      "fitted_to_note": "The sources opened name platform classes generically: Aegis cruisers and destroyers, aircraft carriers, large-deck amphibious ships and the E-2 (APL 1995; FAS lists early installs on CVN-69, LHD-1 and Aegis cruisers; Wikipedia for the E-2D and Aegis ships). Per-hull CEC fit, especially for unmodernised Flight I/II destroyers, was not verified, and other ship classes may also carry CEC. Link 16 is fitted far more widely (essentially every US combatant and combat aircraft) and is not listed per platform here.",
+      "notes": "Why it matters for a simulation: CEC is what turns a US strike group from a set of ships each fighting its own radar picture into one distributed sensor. Because it shares raw measurements rather than processed tracks, every unit builds the same composite track, a target masked from one ship by horizon, terrain, jamming or fade stays in track as long as any unit sees it, and a shooter can fire on that track without ever acquiring the target itself. With SM-2 the remote data supports midcourse guidance and even pointing of the terminal illuminator (APL 1995); with the active-seeker SM-6 the shooter needs no illumination at all, which is the basis of over-the-horizon NIFC-CA shots cued by an E-2D or F-35. CEC is distinct from, and far more capable than, Link 16: the APL description claims performance \"several orders of magnitude\" better than conventional tactical data links in capacity, cycle time, update rate, error rate, jam resistance and fade margin. Link 16 remains the joint and allied common picture and command net, at tens to about a hundred kbit/s and track (not measurement) fidelity; it is jam-resistant but omnidirectional and therefore detectable. Limitations and failure modes to model: (1) line of sight: without an airborne CEC node the net shrinks to ships within mutual horizon, so the loss or absence of the airborne E-2D node collapses the over-the-horizon engagement envelope back to each ship's own radar horizon; (2) emissions: CEC links are directional and hard to intercept but not silent, and the contributing radars must radiate, so a force in strict emission control gets little from it; (3) electronic attack: the designers describe the CEC link as extremely jam resistant (high radiated power, wide spread-spectrum bandwidth, directional beams), but no public data exists on its performance against modern electronic attack, and the whole NIFC-CA concept depends on the links working; (4) composite tracking does not create detections: a target no unit can see is not in the picture; (5) engage-on-remote needs a compatible combat-system baseline (Wikipedia names Aegis Baseline 9 ships as able to take F-35 targeting data via MADL) and published tests are few and scripted; ranges were never released. No public figures exist for CEC data rate, latency, track capacity or range, and none are stored here. Roster note: this id bundles four different things (a sensor-netting system, a kill-chain concept and two tactical data links); they are described together but should probably be separate ids.",
+      "sources": [
+        "jhuapl-cec-1995",
+        "fas-cec",
+        "wiki-cec",
+        "breakingdefense-sm6-remote-2014",
+        "breakingdefense-e2d-ioc-2014",
+        "wiki-rim-174",
+        "wiki-link-16",
+        "wiki-jtids",
+        "wiki-madl",
+        "wiki-e2-hawkeye",
+        "defensenews-japan-cec-2022"
+      ]
+    },
+    {
+      "id": "US_SAT_ISR",
+      "country": "US",
+      "category": "SATELLITE_TARGETING",
+      "designation": "US national and commercial space-based maritime ISR (NRO ELINT, imaging and radar satellites; NRO proliferated architecture; commercial RF, SAR and imagery providers)",
+      "nato_name": null,
+      "display_name": "US space-based maritime ISR (reference only)",
+      "technology": "A mix of classified national systems and commercial constellations: (a) ELINT ocean surveillance satellites locating ship radars and radios by time difference of arrival; (b) large electro-optical imaging satellites; (c) synthetic aperture radar imaging satellites; (d) a proliferated low-orbit NRO constellation of hundreds of small imaging/sensing satellites; (e) commercial RF-geolocation, SAR and optical constellations bought as a service; (f) proliferated communications layers that can carry Link 16 from orbit.",
+      "band": "various (passive RF, visible/IR, radar)",
+      "role": "Wide-area cueing: finding and roughly locating surface forces over ocean areas that aircraft and ships cannot cover, and tipping higher-fidelity sensors (MQ-4C, P-8A, E-2D, submarines) onto them. Reference only: almost nothing about capability, revisit or timeliness is public.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable (orbital sensors); coverage is global but intermittent."
+      },
+      "range_vs_targets": [],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable."
+      },
+      "revisit_time_h": {
+        "value": null,
+        "unit": "h",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure for how often a given ocean area or ship is re-observed, or for the delay between collection and delivery of a targetable position to a shooter. Any value used in the simulation is a game abstraction."
+      },
+      "components": [
+        {
+          "name": "Naval Ocean Surveillance System (NOSS / \"Intruder\", earlier White Cloud / Parcae)",
+          "type": "ELINT ocean surveillance",
+          "description": "Detects radar and other electronic transmissions from ships at sea and locates them by time difference of arrival between co-orbiting satellites. First generation flew in triplets, third generation (2001-2017, eight launches) in pairs; the fourth generation (from 2022) appears to use single-satellite launches. Recent launches listed by Wikipedia: NROL-85 (April 2022), NROL-69 (March 2025), NROL-77 (December 2025), NROL-95 (July 2026).",
+          "orbit_altitude_km": {
+            "value": 1100,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-noss"
+            ],
+            "note": "About 1,100 x 1,100 km (first generation 1,050 x 1,150 km), from amateur satellite tracking as compiled by Wikipedia."
+          },
+          "orbit_inclination_deg": {
+            "value": 63.4,
+            "unit": "deg",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-noss"
+            ],
+            "note": "About 63-64 degrees."
+          },
+          "limitation": "Passive: only locates ships that are radiating. A force in emission control is invisible to it.",
+          "sources": [
+            "wiki-noss"
+          ]
+        },
+        {
+          "name": "KH-11 KENNEN-series electro-optical imaging satellites",
+          "type": "Optical imaging",
+          "description": "Large digital imaging satellites in sun-synchronous orbits; the constellation is described as two primary and two secondary satellites in two orbital planes, with ground tracks repeating every four days for the primaries. Latest launches listed: NROL-71 (January 2019), NROL-82 (April 2021), NROL-91 (September 2022).",
+          "mirror_diameter_m": {
+            "value": 2.4,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-kh11"
+            ],
+            "note": "Block V primary mirror 2.4 m per Wikipedia."
+          },
+          "theoretical_ground_resolution_m": {
+            "value": 0.06,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-kh11"
+            ],
+            "note": "Diffraction-limited ground sample distance of about 6 cm from 250 km for a perfect 2.4 m mirror; operational resolution is worse because of the atmosphere. A calculation, not a declared figure."
+          },
+          "limitation": "A few satellites on predictable repeating ground tracks; by the nature of high-resolution optical imaging they are suited to confirming and identifying ships at known or cued locations rather than to open-ocean search. No revisit figure is published.",
+          "sources": [
+            "wiki-kh11"
+          ]
+        },
+        {
+          "name": "Topaz (Future Imagery Architecture radar) satellites, successor to Lacrosse/Onyx",
+          "type": "Synthetic aperture radar imaging",
+          "description": "Five launched 2010-2018 (NROL-41, -25, -39, -45, -47), all listed as still in orbit. The five Lacrosse/Onyx radar satellites (1988-2005) are all retired.",
+          "satellites_launched": {
+            "value": 5,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-fia"
+            ],
+            "note": "Launch list compiled from open tracking; mission is inferred from the orbit, not officially confirmed."
+          },
+          "orbit_altitude_km": {
+            "value": 1100,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-fia"
+            ],
+            "note": "About 1,050-1,110 km."
+          },
+          "orbit_inclination_deg": {
+            "value": 123,
+            "unit": "deg",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-fia"
+            ],
+            "note": "First four in 123-degree retrograde orbits; the fifth at 106 degrees."
+          },
+          "limitation": "Radar imaging is independent of daylight and cloud, but swath, resolution and any moving-target capability of these satellites are not public.",
+          "sources": [
+            "wiki-fia",
+            "wiki-lacrosse"
+          ]
+        },
+        {
+          "name": "NRO proliferated architecture (SpaceX Starshield-built, with Northrop Grumman)",
+          "type": "Proliferated low-orbit imaging / sensing",
+          "description": "Classified 2021 contract (reported value $1.8 billion) for hundreds of satellites with imaging capability for near-continuous monitoring of targets world-wide. First dedicated launch NROL-146 in May 2024; Wikipedia lists about fifteen NRO launches through November 2026, most carrying around 20 satellites each, and the NRO says it has \"hundreds of satellites in orbit\".",
+          "satellites_on_orbit": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No official count; \"hundreds\" per the NRO. Summing Wikipedia's launch table gives roughly 250 by late 2026, which is an unofficial tally."
+          },
+          "limitation": "Sensor types, resolution, and whether the constellation provides moving-target indication over water are not public. This is the element most likely to change the open-ocean custody problem, and the least documented.",
+          "sources": [
+            "wiki-starshield"
+          ]
+        },
+        {
+          "name": "Commercial RF geolocation (HawkEye 360)",
+          "type": "Commercial ELINT / RF mapping",
+          "description": "Clusters of three satellites trilaterate RF emitters, including ship navigation radars and radios, and match emissions to vessel identities to expose ships that have switched off AIS. NRO study contract awarded December 2019; a US Foreign Military Sale of HawkEye 360 technology for Indo-Pacific maritime domain awareness was approved in May 2025.",
+          "satellites_on_orbit": {
+            "value": 45,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-hawkeye-360"
+            ],
+            "note": "Wikipedia, as of November 2026: 16 clusters launched, 45 satellites in orbit."
+          },
+          "orbit_altitude_km": {
+            "value": 500,
+            "unit": "km",
+            "min": 400,
+            "max": 600,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-hawkeye-360"
+            ],
+            "note": "Clusters orbit at 400-600 km."
+          },
+          "limitation": "Passive; unclassified product intended for maritime domain awareness rather than weapon-quality targeting.",
+          "sources": [
+            "wiki-hawkeye-360"
+          ]
+        },
+        {
+          "name": "Commercial SAR and optical imagery (e.g. Capella Space)",
+          "type": "Commercial imaging",
+          "description": "Small-satellite radar imaging; Capella has an NRO study contract (2019), a research agreement with NGA and a Navy contract.",
+          "best_resolution_m": {
+            "value": 0.25,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-capella-space"
+            ],
+            "note": "Capella advertises a 0.25 m high-resolution SAR product."
+          },
+          "limitation": "Commercial tasked imaging; revisit and delivery latency are not stated in the source opened.",
+          "sources": [
+            "wiki-capella-space"
+          ]
+        },
+        {
+          "name": "Space Development Agency Proliferated Warfighter Space Architecture (Transport Layer)",
+          "type": "Data transport / Link 16 from orbit (communications, not a sensor)",
+          "description": "Low-orbit transport satellites able to relay Link 16 beyond line of sight; Link 16 connectivity from Tranche 0 satellites was demonstrated in November 2023. Tranche 1 (more than 150 satellites including 126 transport) began launching in 2025.",
+          "limitation": "Extends the reach of the tactical data link rather than finding targets; maturity as of late 2026 is not documented in the sources opened.",
+          "sources": [
+            "wiki-sda"
+          ]
+        }
+      ],
+      "fitted_to": [],
+      "notes": "Reference entry only; do not treat any number here as a performance specification. What can honestly be said from open sources: the United States has (1) a long-standing ELINT ocean-surveillance constellation that geolocates radiating ships, (2) a handful of exquisite optical and radar imaging satellites with predictable orbits, (3) since 2024 a rapidly growing proliferated NRO constellation whose purpose is described as near-continuous monitoring of targets world-wide, and (4) commercial RF, SAR and optical services it buys for maritime domain awareness. What is not public: revisit rates over open ocean, whether any system provides maritime moving-target indication, how quickly a detection becomes a position usable by a weapon, and how the data reaches a ship or aircraft (the PWSA transport layer and Link 16 from space are the visible parts of that path). Sensible modelling consequences, offered as design guidance rather than fact: space ISR should produce intermittent, time-late area cues with large position uncertainty against moving ships, much better against radiating ships than silent ones and much better against ships in or near port than in open ocean; it should cue Triton, P-8A, E-2D and submarines rather than directly supply weapon-quality tracks; and it should be degradable by emission control, weather (for optical), deception and counter-space action. All orbital parameters in this entry come from amateur tracking compiled on Wikipedia and are low confidence. All sources for this entry are Wikipedia (reliability C) because no government or think-tank page on this subject could be retrieved during this task.",
+      "sources": [
+        "wiki-noss",
+        "wiki-kh11",
+        "wiki-fia",
+        "wiki-lacrosse",
+        "wiki-starshield",
+        "wiki-hawkeye-360",
+        "wiki-capella-space",
+        "wiki-sda"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-an-apy-9",
+      "title": "AN/APY-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/APY-9",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "radartutorial-an-apy-9",
+      "title": "AN/APY-9 (radar card)",
+      "publisher": "Radartutorial.eu (Christian Wolff)",
+      "url": "https://www.radartutorial.eu/19.kartei/08.airborne/karte083.en.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "ng-e2d-advanced-hawkeye",
+      "title": "E-2D Advanced Hawkeye",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/air/e-2d-advanced-hawkeye",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "wiki-e2-hawkeye",
+      "title": "Northrop Grumman E-2 Hawkeye",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "breakingdefense-e2d-ioc-2014",
+      "title": "E-2D Hits IOC; Navy Hawkeye Gets Larger, Lethal Role",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2014/10/e-2d-hits-ioc-navy-hawkeyes-larger-more-lethal-role/",
+      "published": "2014-10-17",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-an-apy-10",
+      "title": "AN/APY-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/APY-10",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-p8a-poseidon",
+      "title": "P-8A Poseidon Maritime Surveillance Aircraft, USA",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/mma/",
+      "published": "2023-08-25",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-an-aps-154",
+      "title": "AN/APS-154 Advanced Airborne Sensor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/APS-154",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-p8-poseidon",
+      "title": "Boeing P-8 Poseidon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_P-8_Poseidon",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "ttm-an-aps-153-page",
+      "title": "AN/APS-147 & AN/APS-153(V)",
+      "publisher": "TTM Technologies (formerly Telephonics)",
+      "url": "https://www.ttm.com/en/solutions/mission-systems/radar-systems/an-aps-147-and-an-aps-153v",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "ttm-an-aps-153-brochure",
+      "title": "AN/APS-153(V) Multi-Mode Radar: Premier Surveillance Radar for Maritime Helicopters (brochure TTM-00169)",
+      "publisher": "TTM Technologies (formerly Telephonics)",
+      "url": "https://www.ttm.com/sites/default/files/files/documents/TTM-00169%20AN%20APS-153%28V%29%20Brochure.pdf",
+      "published": "2025",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "wiki-sh60-seahawk",
+      "title": "Sikorsky SH-60 Seahawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_SH-60_Seahawk",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-mh60r-seahawk",
+      "title": "MH-60R Seahawk Multi-Mission Naval Helicopter, US",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/mh-60r-seahawk/",
+      "published": "2026-05-12",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-mq4c-triton",
+      "title": "Northrop Grumman MQ-4C Triton",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_MQ-4C_Triton",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-mq4c-triton",
+      "title": "MQ-4C Triton BAMS UAS, US",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/mq-4c-triton-bams-uas-us/",
+      "published": "2026-09-14",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "ng-mq4c-triton",
+      "title": "Triton",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/aircraft/triton",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "seapower-triton-sites-2023",
+      "title": "Navy Scaling Back Planned Triton Deployable Sites from Five to Three",
+      "publisher": "Seapower Magazine (Navy League)",
+      "url": "https://seapowermagazine.org/navy-scaling-back-planned-triton-deployable-sites-from-five-to-three/",
+      "published": "2023-05-24",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-an-alq-218",
+      "title": "AN/ALQ-218",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/ALQ-218",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-an-alq-99",
+      "title": "AN/ALQ-99",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/ALQ-99",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-next-generation-jammer",
+      "title": "Next Generation Jammer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Next_Generation_Jammer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ea18g-growler",
+      "title": "Boeing EA-18G Growler",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_EA-18G_Growler",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-ea18g-growler",
+      "title": "EA-18G Growler Electronic Attack Aircraft, US",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/ea-18g-growler/",
+      "published": "2022-04-12",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-ngj-feature-2025",
+      "title": "Feature: USN's Next Generation Jammer aims to field digital-era electronic attack",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-and-national-security-analysis/usns-next-generation-jammer-aims-to-field-digital-era-electronic-attack",
+      "published": "2025-02-13",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-ngj-first-cruise-2025",
+      "title": "How The EA-18G Growler's Next-Generation Jamming Pod Went To War On Its First Cruise",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/navy-growlers-next-generation-jamming-pod-went-to-war-on-its-first-cruise",
+      "published": "2025-02-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-ngj-three-pods-2018",
+      "title": "Navy's Next Gen Jammer Is Three Pods, Not One, And Competition For One Of Them Just Heated Up",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/24475/navys-next-gen-jammer-is-three-pods-not-one-and-competition-for-one-of-them-just-heated-up",
+      "published": "2018-10-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-ngj-mb-ioc-2025",
+      "title": "Next Generation Jammer Mid-Band Achieves Initial Operational Capability",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/01/07/ngj-mb-initial-operational-capability/",
+      "published": "2025-01-07",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "defensescoop-ngj-ioc-2025",
+      "title": "Navy's Next Generation Jammer reaches critical milestone",
+      "publisher": "DefenseScoop",
+      "url": "https://defensescoop.com/2025/01/09/navy-next-generation-jammer-mid-band-pod-reaches-critical-milestone-ioc/",
+      "published": "2025-01-09",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "rtx-ngj-mb-contract-2025",
+      "title": "RTX's Raytheon awarded $580 million production contract for Next Generation Jammer Mid-Band",
+      "publisher": "RTX (Raytheon)",
+      "url": "https://www.rtx.com/news/news-center/2025/05/16/rtxs-raytheon-awarded-580-million-production-contract-for-next-generation-jamme",
+      "published": "2025-05-16",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "fas-an-alq-99",
+      "title": "AN/ALQ-99 Tactical Jamming System (TJS)",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ac/equip/an-alq-99.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "gao-13-642",
+      "title": "Next Generation Jammer: DOD Should Continue to Assess Potential Duplication and Overlap As Program Moves Forward (GAO-13-642)",
+      "publisher": "U.S. Government Accountability Office",
+      "url": "https://www.gao.gov/products/gao-13-642",
+      "published": "2013-08-20",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "wiki-cec",
+      "title": "Cooperative Engagement Capability",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cooperative_Engagement_Capability",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-cec",
+      "title": "Cooperative Engagement Capability (CEC) / AN/USG-2(V) Cooperative Engagement Transmission Processing Set",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/cec.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "jhuapl-cec-1995",
+      "title": "The Cooperative Engagement Capability (Johns Hopkins APL Technical Digest, Vol. 16, No. 4, 1995)",
+      "publisher": "Johns Hopkins University Applied Physics Laboratory",
+      "url": "https://secwww.jhuapl.edu/techdigest/Content/techdigest/pdf/V16-N04/16-04-APLteam.pdf",
+      "published": "1995",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "A"
+    },
+    {
+      "id": "breakingdefense-sm6-remote-2014",
+      "title": "You Spot, I Shoot: Aegis Ships Share Data To Destroy Cruise Missiles",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2014/10/you-spot-i-shoot-2-navy-aegis-ships-with-sm-6-kill-target-together/",
+      "published": "2014-10-24",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-link-16",
+      "title": "Link 16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Link_16",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-jtids",
+      "title": "Joint Tactical Information Distribution System",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Joint_Tactical_Information_Distribution_System",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-madl",
+      "title": "Multifunction Advanced Data Link",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Multifunction_Advanced_Data_Link",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-rim-174",
+      "title": "RIM-174 Standard ERAM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RIM-174_Standard_ERAM",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "defensenews-japan-cec-2022",
+      "title": "Japanese destroyers intercept ballistic missiles in tests with US Navy",
+      "publisher": "Defense News",
+      "url": "https://www.defensenews.com/battlefield-tech/2022/11/22/japanese-destroyers-intercept-ballistic-missiles-in-tests-with-us-navy/",
+      "published": "2022-11-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-noss",
+      "title": "Naval Ocean Surveillance System",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Naval_Ocean_Surveillance_System",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kh11",
+      "title": "KH-11 KENNEN",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/KH-11_KENNEN",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-fia",
+      "title": "Future Imagery Architecture",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Future_Imagery_Architecture",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-lacrosse",
+      "title": "Lacrosse (satellite)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lacrosse_(satellite)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-starshield",
+      "title": "SpaceX Starshield",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SpaceX_Starshield",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-hawkeye-360",
+      "title": "HawkEye 360",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HawkEye_360",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-capella-space",
+      "title": "Capella Space",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Capella_Space",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sda",
+      "title": "Space Development Agency",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Space_Development_Agency",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

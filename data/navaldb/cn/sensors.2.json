@@ -1,0 +1,1629 @@
+{
+  "country": "CN",
+  "category": "sensors",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_RADAR_30N6",
+      "country": "CN",
+      "category": "RADAR_FIRE_CONTROL",
+      "designation": "30N6E1 (shipboard installation supplied with the Rif-M / S-300FM export system)",
+      "nato_name": "Tomb Stone",
+      "display_name": "30N6E1 Tomb Stone engagement radar (Type 051C)",
+      "origin": "Russia (Almaz-Antey family); imported with the two Rif-M systems China bought in 2002",
+      "technology": "Passive phased array of the Flap Lid / Tomb Stone family (space-fed, transmissive phase shifters), one array face on a trainable mount",
+      "band": "X (NATO I/J). English Wikipedia lists H-J for the 30N6E(1) and I/J for the 30N6E2; Air Power Australia does not state the band.",
+      "role": "Sole engagement radar for the S-300FM (Rif-M) long-range SAM on the Type 051C: target tracking, missile tracking and uplink (track-via-missile guidance of the 48N6-series missile), with a limited autonomous sector-search capability.",
+      "status": "As built on both Type 051C destroyers (2006-2007). Reported removed from Shenyang (115) in a 2026 refit; status on Shijiazhuang (116) not confirmed. Treat as an obsolescent, disappearing system at the reference date.",
+      "instrumented_range_km": {
+        "value": 200,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-s300"
+        ],
+        "note": "English Wikipedia radar table gives 200 km detection range for the 30N6E(1) and 30N6E2 Flap Lid B / Tomb Stone engagement radars (land-based S-300PMU-1/-2). No figure specific to the shipboard installation was found; the target size behind the 200 km figure is not stated. Wikipedia-only, so low confidence."
+      },
+      "range_vs_targets": [
+        {
+          "target": "very small target, 0.02 m2 RCS (manufacturer claim of ability to engage; range unspecified)",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Air Power Australia: the manufacturer claims the 30N6E1 can engage targets with an RCS as low as 0.02 m2 \"at an unspecified range\". No range is published."
+          }
+        },
+        {
+          "target": "aerodynamic target inside the S-300FM missile envelope (limit set by the missile, not the radar)",
+          "range_km": {
+            "value": 150,
+            "unit": "km",
+            "min": 5,
+            "max": 150,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navtech-type-051c",
+              "wiki-s300",
+              "wiki-type-051c"
+            ],
+            "note": "Naval Technology and Wikipedia both give the S-300FM / 48N6 engagement envelope as 5-150 km (altitude 10 m to 27 km per Wikipedia). Export-system figure, not a measured PLAN figure. Wikipedia attributes 195 km to the later 48N6E2 on the land-based S-300PMU-2; whether the PLAN ships ever carried 48N6E2 is not established in the sources opened."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-s300"
+        ],
+        "note": "Wikipedia radar table: 30N6E(1) tracks 6 targets and engages 6. This is the engagement-channel count; the number of targets the array can hold in search/track-while-scan is not published."
+      },
+      "simultaneous_engagements": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-type-051c",
+          "wiki-type-051c",
+          "wiki-s300"
+        ],
+        "note": "Naval Technology and Wikipedia: the Tomb Stone radar can direct 12 missiles against 6 targets simultaneously (two missiles per target). Export-brochure-derived figure. All six channels must lie inside the one array's field of view."
+      },
+      "missiles_in_flight": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-type-051c",
+          "wiki-type-051c"
+        ],
+        "note": "Up to 12 missiles guided at once, two per target."
+      },
+      "associated_weapons": [
+        "CN_SAM_RIF"
+      ],
+      "fitted_to": [
+        "CN_DDG_051C"
+      ],
+      "notes": "WHAT IT IS: the Russian 30N6E1 Tomb Stone, the engagement radar of the S-300PMU-1 family, mounted as a single large flat array on the aft deckhouse of the two Type 051C (Luzhou) destroyers to control their 48 S-300FM (Rif-M, SA-N-20) missiles in six 8-round revolver launchers. Air Power Australia describes the Tomb Stone as an incremental upgrade of the Flap Lid (a space-fed passive phased array comparable in concept to the US MPQ-53) that added an autonomous search capability and guidance of the 48N6 missile; Chinese Wikipedia describes the shipboard set as a single-face rotating (trainable) phased array. GUIDANCE MODEL: the 48N6 is track-via-missile / radar-command guided through this radar for the whole flight, so the ship cannot engage anything the array is not pointed at and tracking; there is no second director. Quoted capacity is six targets with twelve missiles. Air search for cueing comes from the separate Fregat-MAE-5 (Top Plate) 3D radar on the aft mast (Naval Technology: up to 40 tracks, aircraft to about 120 km, sea-skimmers to about 50 km). LIMITATIONS FOR A SIM: (1) single point of failure - one array, one arc at a time; English Wikipedia (uncited) says the installation leaves a blind gap in the forward quadrant, and whatever the true geometry the array has to be trained toward the threat axis, so a multi-axis raid is engaged one sector at a time; (2) X-band engagement radar horizon against sea-skimmers is short and the S-300FM minimum range is about 5 km with a 10 m minimum altitude, while the ship as built has no medium- or short-range SAM layer underneath (only two Type 730 CIWS); (3) emissions are distinctive and the ship must radiate continuously to guide - no fire-and-forget. STATUS: Asia Times (October 2026, citing a South China Morning Post report based on sea-trial imagery) says a Type 051C has been refitted with the Russian S-300FM launchers and \"heavy rotating tracking radars\" stripped out in favour of indigenous launch cells, Chinese phased-array radars and new EW; an Indonesian outlet (January 2026) claims both ships are being rebuilt around HHQ-9B and a domestic AESA. These accounts are unofficial and differ in detail. Recommended modelling: use this radar and the six-channel limit for any scenario to 2025; from late 2026 assume it is gone from Shenyang and of doubtful availability on Shijiazhuang. Chinese Wikipedia expects the two hulls to retire around 2031-2032. No combat use.",
+      "sources": [
+        "navtech-type-051c",
+        "wiki-type-051c",
+        "wiki-s300",
+        "apa-engagement-radars",
+        "seaforces-type-051c",
+        "zhwiki-051c",
+        "asiatimes-051c-refit-2026",
+        "indomiliter-051c-2026"
+      ]
+    },
+    {
+      "id": "CN_RADAR_054B",
+      "country": "CN",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "Not published (new-type S-band dual-face rotating active phased array on the Type 054B forward integrated mast)",
+      "nato_name": null,
+      "display_name": "Type 054B dual-face rotating AESA",
+      "technology": "AESA, two back-to-back array faces on a rotating mount atop the forward integrated mast",
+      "band": "S (per Army Recognition and Chinese Wikipedia; not officially stated - The War Zone and Janes give no band)",
+      "role": "Primary 3D air and surface surveillance and target-tracking radar of the Type 054B frigate; replaces the Russian-derived Type 382 (Top Plate family) of the Type 054A and, apparently together with a smaller X-band rotating AESA, the four MR-90 Front Dome illuminators.",
+      "status": "In service on the two Type 054B frigates commissioned in 2025 (Luohe 545, Qinzhou 555); second-batch hulls fitting out in 2026.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No range figure has been published by the PLAN, the manufacturer or any reliable analyst source opened in this research pass. Do not borrow Type 346A figures: this is a much smaller rotating array."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-size aircraft",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published."
+          }
+        },
+        {
+          "target": "sea-skimming anti-ship missile",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published; physically limited by radar horizon from the mast-top position."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. The ship carries no dedicated HHQ-16 illuminators, so the Type 054A limit of four illuminator channels does not obviously apply; how many semi-active or active missiles the rotating arrays can support at once is unknown."
+      },
+      "companion_sensors": [
+        {
+          "sensor_id": "CN_RADAR_368",
+          "note": "H/LJQ-368 X-band dual-face rotating AESA, named by Army Recognition and Chinese Wikipedia (the latter citing GlobalSecurity); not confirmed by Janes or The War Zone. Likely horizon search, surface search and fire-control support."
+        }
+      ],
+      "associated_weapons": [
+        "CN_SAM_HHQ16"
+      ],
+      "fitted_to": [
+        "CN_FFG_054B"
+      ],
+      "notes": "WHAT IS KNOWN: every reliable description agrees only on the configuration - The War Zone (2023 and 2025) calls it a prominent double-sided, rotating AESA on the main mast and says the 054B sensor fit is \"entirely new\", moving away from the Russian technology base behind the Type 382 and Type 366 radars of the Type 054A. Army Recognition (March 2025, relaying PRC media) and Chinese Wikipedia call it an S-band dual-face rotating AESA and add a second, X-band dual-face rotating AESA designated H/LJQ-368, plus the H/RJZ-726 EW system and two 24-tube decoy launchers. No designation, power, range or track capacity has been released. HOW IT WORKS FOR A SIM: two back-to-back faces on a rotating mount give 360-degree coverage with twice the revisit rate of a single-face rotator at a given rotation speed, plus electronic beam steering within each face for track confirmation and dedicated track beams - conceptually the same class as other navies' dual-face rotating S-band arrays. It is a rotating, not fixed-face, system, so it does not offer the continuous staring coverage of the four-face Type 346 family on the destroyers. FIRE CONTROL - THE KEY UNKNOWN: The War Zone (citing analyst Alex Luck) notes the class \"seems to do away with the dedicated illumination radars\" used for HQ-16 guidance on the Type 054A and that it is not clear how missile integration has changed; an improved HQ-16 variant is speculated but unconfirmed. Treat the number of simultaneous SAM engagements as an explicit scenario assumption rather than a sourced value. OTHER POINTS: Janes (March 2026, relaying CCTV) describes improved sensor integration, a \"flattened\" command architecture with AI decision aids, and trials of Qinzhou as an ASW \"protective escort\" for Type 055 / 052D destroyers and amphibious assault ships. DoD's 2025 report says only that the Type 054B is larger than the 054A with enhanced firepower. The same stern has fittings for a variable-depth sonar and a towed array (types not public). LIMITATIONS: single mast-top antenna group - a hit or failure there removes both air search and missile guidance support; a frigate-size rotating array will have materially less power-aperture than the destroyers' fixed arrays, so expect shorter detection ranges against low-RCS targets (qualitative inference, not a sourced figure). No combat use.",
+      "sources": [
+        "twz-054b-2023",
+        "twz-054b-2025",
+        "armyrec-054b-luohe-2025",
+        "zhwiki-054b",
+        "wiki-type-054b",
+        "janes-054b-sensors-2026",
+        "dod-cmpr-2025"
+      ]
+    },
+    {
+      "id": "CN_RADAR_FUJIAN",
+      "country": "CN",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "Not officially published; Chinese Wikipedia lists a Type 346A-family C/S-band active phased array plus an X-band phased array",
+      "nato_name": null,
+      "display_name": "Fujian (Type 003) island fixed-face AESA suite",
+      "technology": "AESA, fixed array faces integrated into the island and its integrated electronic mast (S-band volume-search arrays plus X-band arrays)",
+      "band": "S (C/S per Chinese Wikipedia) and X",
+      "role": "Air and surface surveillance, track and air-picture compilation for the carrier, fighter and air-traffic control support, and cueing of the ship's point-defence weapons (HHQ-10, Type 1130); the mast also houses electronic reconnaissance and jamming antennas.",
+      "status": "In service; Fujian commissioned 5 November 2025 and was still working up through 2026.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No figure published for Fujian's arrays. For orientation only: English Wikipedia (citing the US Naval War College CMSI Type 055 study) reports about 400 km for the destroyer-mounted Type 346A; whether Fujian's arrays are 346A-standard, 346B-size or a new design is not established, so that figure is NOT recorded as the value here."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-size aircraft, high altitude",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published."
+          }
+        },
+        {
+          "target": "sea-skimming missile",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published; horizon-limited. The island-top array height on a carrier is greater than on a destroyer, which helps against low fliers, but no figure is sourced."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable in the area-defence sense: the ship carries no area SAM. HHQ-10 and Type 1130 CIWS are autonomous point-defence systems that are cued, not illuminated, by the radar suite."
+      },
+      "array_count": {
+        "value": 32,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "idsa-fujian-issue-brief-2025"
+        ],
+        "note": "MP-IDSA issue brief (relaying PRC media): the ship has \"32 phased-array radars, including S-band and X-band fire-control radars\", all active arrays. The number evidently counts every array face/antenna of every size on the island and mast, not 32 independent radars; it is not a count of main search faces (four fixed faces is the usual arrangement for 360-degree coverage, but that is not stated in a source opened here)."
+      },
+      "fitted_to": [
+        "CN_CV_FUJIAN"
+      ],
+      "notes": "WHAT IS KNOWN: Fujian has a single compact island whose upper works form an integrated electronic mast. MP-IDSA (December 2025, from PRC media) describes a \"multifunctional integrated electronic mast\" that combines the antennas spread over several masts on Liaoning and Shandong and performs air and sea search, tracking and guidance, missile-defence fire control, electronic reconnaissance, and jamming/deception; it says all the arrays are active (each radiator with its own transmit/receive module) and include S-band and X-band sets. Chinese Wikipedia's infobox lists a Type 346A C/S-band active phased array and an X-band phased array (uncited). No official designation, range or track figure exists in the open sources opened here; the US DoD 2025 report describes the ship and its intended air wing (J-35, J-15T, J-15D, Z-20, KJ-600, UAVs) but not its sensors. COMPARISON: the suite is the carrier counterpart of the dual-band (S + X) integrated-mast arrangement on the Type 055 cruiser, and replaces the Type 346 / 346A arrays plus rotating Type 382 recorded for Liaoning and Shandong in the sibling platform file (not re-verified here); analysts therefore commonly assume S-band performance at least equal to the Type 346A/346B family, but that is inference. HOW TO USE IT IN A SIM: (1) treat it as a long-range, 360-degree, fixed-face volume-search and track radar of the same class as the Type 055's main arrays, with X-band arrays for horizon search, precision tracking and aircraft approach/marshalling support; (2) it does not control any area SAM - Fujian depends on Type 055 / 052D escorts and its own fighters for area air defence, and on the KJ-600 for over-the-horizon air and surface surveillance (NIDS judges the KJ-600 still short of the E-2D in operational reach); (3) the ship is a very high-value emitter - radiating the main arrays locates the carrier, so realistic doctrine has the carrier in restricted emissions with the picture supplied by escorts, KJ-600 and datalink; (4) all major sensors are concentrated in one island structure, so island damage degrades the whole suite at once. STATUS CAVEAT: commissioned 5 November 2025; CRS and other observers expected regular deployments to take time, so through 2026 model the ship as working up. No combat use.",
+      "sources": [
+        "idsa-fujian-issue-brief-2025",
+        "zhwiki-fujian",
+        "wiki-cv-fujian",
+        "dod-cmpr-2025",
+        "csis-chinapower-fujian",
+        "nids-commentary-400-fujian",
+        "wiki-type346-radar",
+        "crs-rl33153",
+        "wiki-type055"
+      ]
+    },
+    {
+      "id": "CN_RADAR_JY27",
+      "country": "CN",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "JY-27 / JY-27A (CETC metre-wave long-range air surveillance and guidance radar), YLC-8 / YLC-8B, and related shore-based counter-stealth and coastal surveillance sets",
+      "nato_name": "Wide Mat (JY-27)",
+      "display_name": "Shore-based counter-stealth and coastal surveillance radars (JY-27A, YLC-8B)",
+      "technology": "Ground-based low-frequency (VHF / metre-wave) long-range surveillance radars; the JY-27A is described by Global Times as a long-range air surveillance and guidance radar; PRC designers also describe a metre-wave sparse-array synthetic impulse and aperture radar (SIAR). Coastal chain also includes higher-band gap-fillers (e.g. YLC-6, E/F-band) and HF surface-wave over-the-horizon radars.",
+      "band": "VHF / metre-wave for the JY-27 family and YLC-8/8A (Air Power Australia; Global Times). The band of the YLC-8B is not confirmed on a page opened in this pass (it is commonly described elsewhere as UHF).",
+      "role": "Long-range early warning against aircraft including low-observable types, cueing of long-range SAMs and fighters; coastal and island-outpost air and surface surveillance in the East and South China Seas.",
+      "status": "In service. US DoD reports a new counter-stealth radar built on Triton Island (Paracels) in 2024 with similar systems at Subi Reef (Spratlys) and on Hainan.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No manufacturer or official range figure for the JY-27A or YLC-8B was found on a page that could be opened in this research pass (the CASI study of China's air-defence radar industry and GlobalSecurity pages were inaccessible). Trade-press range claims exist but were not verified here, so no value is recorded."
+      },
+      "range_vs_targets": [
+        {
+          "target": "low-observable (stealth) fighter - JY-27A / YLC-8B",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "PRC designers claim detection and even missile-guidance quality tracking of stealth aircraft (Global Times, 2019) but give no range. Earlier analysts quoted in the same article said metre-wave radars had low resolution and accuracy and could only give warning."
+          }
+        },
+        {
+          "target": "high-flying aircraft - YLC-6 coastal E/F-band gap-filler (a different, shorter-range radar in the same coastal chain)",
+          "range_km": {
+            "value": 150,
+            "unit": "km",
+            "min": 3,
+            "max": 180,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "apa-pla-iads-radars"
+            ],
+            "note": "Air Power Australia: YLC-6 coverage 3-150 km, with a maximum instrumented range of 180 km against a high-flying aircraft; deployed in considerable numbers along the coast facing Taiwan as a second line of air surveillance. Brochure-derived figure for the YLC-6, not for the JY-27A."
+          }
+        },
+        {
+          "target": "surface ships and low-altitude aircraft beyond the horizon - HF surface-wave OTH radar (coastal)",
+          "range_km": {
+            "value": 300,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "apa-pla-iads-radars",
+              "amti-cuarteron-2016"
+            ],
+            "note": "Air Power Australia: surface-wave OTH radars detect activity beyond the visible horizon \"out to about 300 km\" depending on conditions, with a suspected site in Zhejiang. AMTI's 2016 map of the probable HF radar on Cuarteron Reef likewise uses an illustrative 300 km circle (not a measured range). Analyst estimate."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published in sources opened."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable: surveillance and cueing radars. PRC claims of direct missile guidance from metre-wave radar are unverified."
+      },
+      "fitted_to": [],
+      "deployment": "Mainland coast (dense coverage opposite Taiwan), Hainan, Paracels (Triton Island, 2024), Spratly outposts (Subi Reef counter-stealth radar; probable HF radar on Cuarteron Reef; radar towers on Gaven, Hughes and Johnson South reefs).",
+      "notes": "SCOPE: a composite entry for the land-based sensors that give PLA naval and air forces their coastal air picture and their claimed counter-stealth capability. It is not one radar. COMPONENTS SEEN IN SOURCES: (1) JY-27 \"Wide Mat\" - listed by Air Power Australia as a VHF-band long-range 2D surveillance radar; its successor JY-27A was exhibited at Airshow China 2018 and captioned by Global Times as a long-range air surveillance and guidance radar. (2) YLC-8/8A - listed by Air Power Australia as a VHF-band long-range 2D surveillance radar; the YLC-8B named in the roster is a later 3D development whose parameters could not be verified here. (3) Metre-wave SIAR - CETC designer Wu Jianqi told a PRC naval magazine (Global Times, May 2019) that China had fielded \"the world's first practical meter wave sparse array synthetic impulse and aperture radar\", using many transmit and receive antennas tens of metres high spread over tens to hundreds of metres, and claimed it \"not only detects advanced stealth aircraft, but also guides missiles to destroy them\"; PRC commentators add that such radars can be vehicle-, land- or ship-mounted. (4) Island outposts - the US DoD 2025 China report states that in 2024 the PLA upgraded Triton Island with a new counter-stealth radar system, that similar systems exist at Subi Reef and on Hainan, and that Triton (135 nm east of Vietnam) will improve detection of air activity; English Wikipedia (citing The Guardian) describes the Triton installation as a radar for tracking stealth aircraft. AMTI (2016) identified a probable high-frequency radar on Cuarteron Reef that would significantly bolster monitoring of surface and air traffic in the southern South China Sea, and probable radar towers on other reefs. (5) DoD also notes two new long-range radars unveiled in November 2024, the \"780 target designator radar\" and the \"610A intelligence radar system\". (6) Coastal gap-fillers such as the YLC-6 and HF surface-wave OTH radars (see range entries). PHYSICS FOR A SIM (general radar principles, not PRC data): low-frequency (VHF/UHF) radars reduce the benefit of fighter-size stealth shaping because the wavelength approaches the size of airframe features, so they are credible for early warning and coarse tracking of low-observable aircraft at ranges well beyond what S/X-band sets achieve against the same target; the trade-offs are large, soft, semi-fixed antennas that are easy to find and target, coarse angular resolution (especially in elevation for 2D sets), and susceptibility to clutter and jamming. Whether the newest AESA and SIAR designs deliver weapons-quality tracks is a PRC claim that is not independently verified - model them as cueing sensors that hand off to engagement radars (AMTI relays a 2018 CNBC report of HQ-9B batteries on the Spratly outposts) or to fighters and AEW aircraft, not as fire-control sensors. EMPLOYMENT: networked into theatre air-defence and joint operations command systems over the fibre links DoD describes between the mainland and the South China Sea outposts. VULNERABILITY: fixed sites with known coordinates; priority targets for anti-radiation and stand-off weapons in the opening phase of any conflict. No reliable public account of performance in combat was found in this pass. GAPS: numeric performance for JY-27A and YLC-8B is deliberately left null.",
+      "sources": [
+        "apa-pla-iads-radars",
+        "globaltimes-meterwave-2019",
+        "dod-cmpr-2025",
+        "amti-cuarteron-2016",
+        "wiki-triton-island",
+        "amti-accounting-spratly-2018"
+      ]
+    },
+    {
+      "id": "CN_SONAR_SJD9",
+      "country": "CN",
+      "category": "SONAR_HULL",
+      "designation": "H/SJD-9",
+      "nato_name": null,
+      "display_name": "H/SJD-9 hull-mounted (bow) sonar",
+      "technology": "Hull/bow-mounted active/passive search and attack sonar; described by Wikipedia as a Chinese development of the French DUBV-23/43 hull-mounted / variable-depth sonar family with added noise reduction",
+      "frequency": "medium (exact band not published)",
+      "mode": "both",
+      "role": "Primary hull sonar of PLAN destroyers: active search and attack, passive listening, torpedo warning, fire-control data for ship-launched torpedoes and rocket-assisted torpedoes.",
+      "detection_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure for the SJD-9. For orientation only: English Wikipedia's (uncited) sonar list gives an \"official\" 20 km hull-mounted and 50 km variable-depth figure for the ESS-1/ESS-2 export sonars of the same DUBV-23/43 lineage - these are brochure-type best-case figures for a related system, not SJD-9 data, and real ranges depend entirely on water conditions, target and own-ship speed. Expect direct-path active detection of a submarine of the order of single-digit to low-tens of km in good conditions (qualitative; not a sourced value)."
+      },
+      "fitted_to": [
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_DDG_052C",
+        "CN_DDG_051C",
+        "CN_CG_055"
+      ],
+      "fitted_to_note": "Type 052D: SJD-9 named by English Wikipedia (citing Naval News, 2022), Seaforces and Chinese Wikipedia. Type 051C: named by Seaforces and Chinese Wikipedia. Type 055: sources opened say only \"hull-mounted sonar\" / a bow sonar likely housed in the large bulbous bow (CMSI, via Wikipedia) - the SJD-9 label for the Type 055 is the roster's assumption and a larger, newer bow array is plausible. Type 052C and 052DL: carried over from the sibling platform files and the 052D family lineage; not independently verified in this pass. Type 054A: Chinese Wikipedia and Seaforces also list H/SJD-9 on the Type 054A, conflicting with English Wikipedia's MGK-335 (see CN_SONAR_MGK335).",
+      "notes": "IDENTITY AND CONFLICTS: the standard hull sonar designation attached to modern PLAN destroyers in reference lists. English Wikipedia (citing Naval News) and Seaforces give the Type 052D an \"SJD-9 hull mounted sonar\"; Naval Technology instead lists an \"MGK-335MS-E hull-mounted sonar\" for the same class. The two labels probably reflect uncertainty among outside observers rather than two different fits; no official PLAN statement exists. Wikipedia's unsourced equipment list describes SJD-9 as a Chinese development of the French DUBV-23/43 and oddly says it was for steam-powered warships, so the designation may have been stretched over more than one generation of hardware. No frequency, source level or range has been published. EMPLOYMENT: medium-frequency hull sonars are close-in sensors - useful for prosecuting a contact handed over by the towed array, VDS or a helicopter, for torpedo warning and for mine/obstacle avoidance, but limited by own-ship noise above moderate speeds and by surface-duct propagation in the shallow East China and Yellow Seas. In PLAN destroyers the long-range ASW search is done by the H/SJG-311 VDS / towed array and by embarked Z-9C / Z-20F helicopters; the hull sonar is the last layer. ASSESSMENT: the US DoD, quoted by CRS, says the PLAN is improving ASW \"but continues to lack a robust deep-water ASW capability\", and the 2023 CMSI undersea-warfare conference judged PLAN oceanographic knowledge to lag the US Navy's significantly - a wargame should give PLAN surface-ship hull-sonar ASW a clear disadvantage against quiet nuclear submarines. No combat record.",
+      "sources": [
+        "wiki-type052d",
+        "seaforces-type052d",
+        "zhwiki-052d",
+        "navaltech-type052d",
+        "seaforces-type-051c",
+        "zhwiki-051c",
+        "wiki-type055",
+        "navaltech-type055",
+        "wiki-plan-naval-weaponry",
+        "zhwiki-054a",
+        "seaforces-type-054a",
+        "crs-rl33153",
+        "cmsi-undersea-quicklook-2023"
+      ]
+    },
+    {
+      "id": "CN_SONAR_MGK335",
+      "country": "CN",
+      "category": "SONAR_HULL",
+      "designation": "MGK-335 (Russian-origin medium-frequency hull sonar system; \"MGK-335MS-E\" in some lists)",
+      "nato_name": null,
+      "display_name": "MGK-335 medium-frequency hull sonar (Type 054A)",
+      "origin": "Russia (design family); status of Chinese licence or derivative production not documented in sources opened",
+      "technology": "Hull-mounted medium-frequency active/passive sonar system",
+      "frequency": "medium",
+      "mode": "both",
+      "role": "Hull sonar of the Type 054A frigate (per English Wikipedia and Seaforces): active/passive search and attack, fire-control data for Yu-8 rocket-assisted torpedoes and 324 mm tubes.",
+      "detection_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure was found on a page that could be opened (the Rosoboronexport catalogue page for the MGK-335EM-03 export system could not be loaded). Performance is environment-dependent; as a medium-frequency hull set it is a short-range sensor compared with the ship's towed array and VDS."
+      },
+      "fitted_to": [
+        "CN_FFG_054A",
+        "CN_DDG_SOVREMENNY"
+      ],
+      "fitted_to_note": "Type 054A: English Wikipedia infobox (\"MGK-335 medium frequency active/passive sonar system\") and Seaforces. Project 956E/EM: assigned in the sibling platform file as the Russian-built ships' original hull sonar family; Naval Technology's Sovremenny page says only \"active and passive under-keel sonar\" without a designation, so that attribution is not verified here.",
+      "notes": "IDENTITY PROBLEM (important): outside sources do not agree on what hull sonar the Type 054A actually carries. English Wikipedia's infobox gives \"MGK-335 medium frequency active/passive sonar system\"; Seaforces lists BOTH \"MGK-335 medium frequency active/passive sonar system\" and \"H/SJD-9 active/passive hull sonar\"; Chinese Wikipedia lists only the H/SJD-9. Naval Technology attaches the label \"MGK-335MS-E hull-mounted sonar\" to the Type 052D destroyer instead. The roster wording \"MGK-335 derivative\" is therefore a reasonable hedge: treat this entry as \"the Type 054A's medium-frequency hull sonar, reported to be of Russian MGK-335 origin or a Chinese derivative, possibly identical with or replaced by the H/SJD-9\". Nothing official has been published and no frequency, power or range figures could be sourced. HOW TO MODEL: same performance class as CN_SONAR_SJD9 - a medium-frequency bow/hull set useful for close-in prosecution, torpedo warning and attack solutions, degraded by own-ship noise at speed and by shallow-water reverberation. The Type 054A's real ASW search capability comes from its towed sensors: the first 16 ships carry the H/SJG-206 towed array and later ships (from the 17th hull) the H/SJG-311 active/passive VDS-towed-array system (see those entries), plus one Z-9C or Z-20F helicopter. LIMITATIONS: US DoD (via CRS) assesses that the PLAN \"continues to lack a robust deep-water ASW capability\". With 46 Type 054A active (Wikipedia infobox, 2026) this is numerically the most common hull sonar in the PLAN escort force. No combat record.",
+      "sources": [
+        "wiki-type-054a",
+        "seaforces-type-054a",
+        "zhwiki-054a",
+        "navaltech-type052d",
+        "crs-rl33153"
+      ]
+    },
+    {
+      "id": "CN_SONAR_SJG206",
+      "country": "CN",
+      "category": "SONAR_TOWED",
+      "designation": "H/SJG-206",
+      "nato_name": null,
+      "display_name": "H/SJG-206 towed line-array sonar",
+      "technology": "Low-frequency towed line array (China's first operational towed-array sonar)",
+      "frequency": "low",
+      "mode": "passive (assessed: sources describe it only as a low-frequency towed line array, in contrast to the later \"active/passive\" H/SJG-311; not explicitly stated)",
+      "role": "Long-range passive detection and bearing of submarines and surface ships from frigates and destroyers; cueing for helicopters and rocket-assisted torpedoes.",
+      "detection_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure. For orientation only: English Wikipedia's (uncited) list gives \"up to 45 km\", five simultaneous tracks and 4-degree bearing accuracy for the smaller Chinese TLAS-1 passive towed array intended for smaller combatants - a different system. Passive towed-array range against a modern quiet SSN is far shorter than against a noisy diesel boat snorkelling or a surface ship, and depends on tow speed and water conditions."
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "fitted_to": [
+        "CN_FFG_054A",
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_CG_055"
+      ],
+      "fitted_to_note": "Type 054A: English Wikipedia infobox and Seaforces (\"H/SJG-206 towed line array sonar (Flight 1+2)\"); Chinese Wikipedia says 16 ships carry the H/SJG-206, after which the H/SJG-311 replaced it from the 17th hull. Type 052D / 052DL / 055: these classes are documented as carrying both a linear towed array and a VDS (Wikipedia citing Janes, 2017; Naval Technology), but the passive array's designation is not confirmed - Seaforces and Chinese Wikipedia name only the H/SJG-311 for the 052D. Listing the SJG-206 on destroyers follows the roster and sibling platform files and is an assumption. Type 056A corvettes are stated by CRS/DoD to carry a towed-array sonar (type not named); they are not listed here.",
+      "notes": "WHAT IT IS: per English Wikipedia's equipment list, the SJG-206 is a low-frequency towed array developed by China Shipbuilding Industry Corporation, China's first towed sonar, fitted to \"many\" primary surface combatants, and winner of a second-place National Science and Technology Advancement Award in 2003. On the Type 054A it equips the first 16 ships (Chinese Wikipedia). No array length, frequency band or range has been published. EMPLOYMENT: a passive line array is the PLAN escort's only means of detecting a submarine beyond the reach of hull sonar without radiating. It works best at low tow speed (typically well under 15 kn - general towed-array practice, not a sourced PLAN figure), suffers left-right bearing ambiguity that must be resolved by manoeuvre, and is of little use while the ship sprints. Contacts are prosecuted by the ship's helicopter or by Yu-8 rocket-assisted torpedoes. From the 17th Type 054A onward the PLAN replaced it with the H/SJG-311 active/passive system, which implies that passive-only performance against modern quiet submarines was judged insufficient. ASSESSMENT FOR A SIM: adequate against older diesel-electric boats when they snorkel and against surface traffic; poor against modern SSNs at patrol-quiet speeds. The 2023 CMSI undersea-warfare conference concluded that none of the PLAN's ASW technologies \"is likely to shift the undersea balance in the near term\". No combat record.",
+      "sources": [
+        "wiki-plan-naval-weaponry",
+        "wiki-type-054a",
+        "seaforces-type-054a",
+        "zhwiki-054a",
+        "wiki-type052d",
+        "seaforces-type052d",
+        "zhwiki-052d",
+        "navaltech-type052d",
+        "navaltech-type055",
+        "crs-rl33153",
+        "cmsi-undersea-quicklook-2023"
+      ]
+    },
+    {
+      "id": "CN_SONAR_SJG311",
+      "country": "CN",
+      "category": "SONAR_VDS",
+      "designation": "H/SJG-311",
+      "nato_name": null,
+      "display_name": "H/SJG-311 variable-depth sonar / active-passive towed array",
+      "technology": "Towed active/passive sonar system: a towed variable-depth active body lowered through a hinged transom door, working with a towed line array as receiver",
+      "frequency": "low (active low-frequency VDS class; exact band not published)",
+      "mode": "both",
+      "role": "Primary long-range submarine search sensor of current PLAN destroyers and later Type 054A frigates: active low-frequency transmission below the surface layer with passive/active reception on the towed array.",
+      "detection_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure. Low-frequency active VDS of this class is designed to reach first-convergence-zone or multi-tens-of-km ranges in deep water and to get below the thermal layer in shallow seas, but no sourced PLAN figure exists; treat any number as a scenario assumption."
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "fitted_to": [
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_CG_055",
+        "CN_FFG_054A"
+      ],
+      "fitted_to_note": "Type 052D: English Wikipedia infobox \"SJG-311 variable depth sonar\" (citing Naval News 2022 and Janes 2017); Seaforces and Chinese Wikipedia call it the \"H/SJG-311 active/passive towed line array sonar\". Type 054A: Chinese Wikipedia says the 311 system replaced the 206 from the 17th hull and lists 24 ships with it; English Wikipedia says ships from the 17th unit (Huanggang) were built with variable-depth and towed-array sonar; Seaforces lists it for \"Flight 3+4\". Type 055: sources confirm a deployment port for variable-depth and towed-array sonar (CMSI via Wikipedia; Naval Technology) but give no designation - SJG-311 there is the roster's assumption. Type 054B has stern fittings for a VDS and towed array of unconfirmed type. Type 056A corvettes carry towed sonar (CRS/DoD) but the type is not named in sources opened.",
+      "notes": "NAMING AMBIGUITY: sources use \"H/SJG-311\" for two overlapping things - English Wikipedia labels it the variable-depth sonar; Chinese Wikipedia and Seaforces label it an active/passive towed line-array system and describe the stern fit of later Type 054As as a dual-use towed-array/variable-depth sonar. The most consistent reading is that the 311 is the whole active/passive towed suite (active VDS body plus receive line array), which superseded the SJG-206 from the 17th Type 054A and equips the Type 052D family. PHYSICAL DESCRIPTION (Wikipedia citing Kelvin Wong, Janes, 2017): on the Type 052D the VDS is lowered through a hinged opening in the transom by a hydraulic lifting mechanism; the towed body is a streamlined fairing with Y-shaped vanes for towing stability, and a separate linear towed array is also carried. WHY IT MATTERS: Wikipedia's survey of PLAN weaponry credits the introduction of variable-depth sonar on surface ships with improving PLAN ASW, and in this entry's judgement it is the most important shipborne ASW sensor the PLAN has. An active low-frequency source at depth is independent of how quiet the target is, so it is the PLAN's best shipborne tool against modern nuclear and AIP submarines, and it can operate bistatically/multistatically with other ships' arrays and helicopter dipping sonars (multistatic operation is a general capability of the class, not a sourced PLAN claim). COSTS: active pinging advertises the task group's presence and bearing to every submarine within a much larger radius than the detection range; the ship is speed- and manoeuvre-limited while the body and array are streamed, and both are vulnerable to loss. ASSESSMENT: DoD (via CRS) credits recent classes with significantly upgrading PLAN ASW but still judges the PLAN to \"lack a robust deep-water ASW capability\"; the 2023 CMSI conference noted significant PLAN lag in oceanography and environmental prediction, which directly limits VDS depth and mode selection. Give this sensor good detection probability inside its range but penalise PLAN classification, tracking continuity and prosecution. No combat record.",
+      "sources": [
+        "wiki-type052d",
+        "seaforces-type052d",
+        "zhwiki-052d",
+        "wiki-type-054a",
+        "zhwiki-054a",
+        "seaforces-type-054a",
+        "wiki-type055",
+        "navaltech-type055",
+        "navaltech-type052d",
+        "twz-054b-2023",
+        "crs-rl33153",
+        "cmsi-undersea-quicklook-2023",
+        "wiki-plan-naval-weaponry"
+      ]
+    },
+    {
+      "id": "CN_SONAR_SUB",
+      "country": "CN",
+      "category": "SONAR_HULL",
+      "designation": "Composite: bow array (SQZ-262 family / TSM-2233-derived), H/SQG-207 flank arrays, H/SQG-04 (SQG-4) passive ranging arrays, towed arrays on Type 093A/093B and Type 039C",
+      "nato_name": null,
+      "display_name": "PLAN submarine sonar suites",
+      "technology": "Integrated digital submarine sonar suites: medium-frequency active/passive bow array, low-frequency passive flank arrays, passive ranging/intercept arrays, and (newest boats) a thin-line towed array",
+      "frequency": "medium (bow array); low (flank and towed arrays)",
+      "mode": "both",
+      "role": "Search, classification and fire control for PLAN nuclear and conventional submarines; the principal use in PLAN doctrine remains anti-surface warfare targeting for torpedoes and YJ-18 / YJ-82 missiles.",
+      "components": [
+        {
+          "name": "Bow sonar",
+          "category": "SONAR_HULL",
+          "mode": "both",
+          "frequency": "medium",
+          "note": "Type 039 Song: medium-frequency active/passive bow sonar, a Chinese development of the French Thomson-CSF TSM-2233, also giving underwater communications and torpedo warning; tracks 4-12 targets depending on function (Naval Technology; Wikipedia). Type 093 Shang: bow-mounted medium-frequency active/passive search and attack sonar, designation printed by Naval Technology as \"H/SQ2-262\" (almost certainly the SQZ-262 integrated sonar family; Wikipedia lists SQZ-262B on Han/Xia). The roster's \"H/SQC-1\" was a passive set of the first-generation nuclear boats that Wikipedia lists as no longer in service, replaced by SQZ-262B."
+        },
+        {
+          "name": "H/SQG-207 flank array",
+          "category": "SONAR_FLANK",
+          "mode": "passive",
+          "frequency": "low",
+          "note": "Line arrays along the hull flanks. Naval Technology: the Shang carries six H/SQG-207 flank arrays, three per side (Seaforces prints the designation as H/SQC-207). Wikipedia: developed by the 715th Research Institute, first fitted to a nuclear submarine and later to conventional boats in refit; the Type 039B Yuan introduced a flank array low on the hull, retrofitted to earlier Yuans. On the Song the flank sonar is of French TSM-2255 design."
+        },
+        {
+          "name": "H/SQG-04 (SQG-4) passive ranging sonar",
+          "category": "SONAR_FLANK",
+          "mode": "passive",
+          "frequency": "not published",
+          "note": "Domestic passive ranging sonar using French DUUX-5 technology, three arrays per side (Wikipedia; Seaforces). Gives range by wavefront curvature without transmitting."
+        },
+        {
+          "name": "Towed array",
+          "category": "SONAR_TOWED",
+          "mode": "passive",
+          "frequency": "low",
+          "note": "Type 093A: stern towed-array deployment tube; the hump behind the sail is likely the handling gear (CMSI Report 30 via Wikipedia). RUSI notes the externally mounted array housing probably adds flow noise. Type 039C Yuan (angled sail): integral towed array with a reel under the lengthened aft casing fed out through the upper rudder - the PLAN's first conventional submarine so equipped (CMSI 2023; H I Sutton). No towed array is reported for earlier Yuans (Sutton: it \"appeared to be missing on earlier versions\"), the Song or the original Type 093."
+        }
+      ],
+      "detection_range_km": {
+        "value": 30,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "navaltech-song",
+          "wiki-type039"
+        ],
+        "note": "The only published figure found: the Type 039 Song's low-frequency flank arrays (French TSM-2255 design) track four targets at up to / in excess of 30 km (Naval Technology; Wikipedia). Passive, target type and conditions unstated - read it as a best-case figure against a noisy surface ship or snorkelling submarine, NOT against a quiet SSN. No figures exist for the Shang/Yuan suites or for the towed arrays; newer boats should be better, by an unquantified margin."
+      },
+      "simultaneous_tracks": {
+        "value": 12,
+        "unit": "count",
+        "min": 4,
+        "max": 12,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "navaltech-song",
+          "wiki-type039"
+        ],
+        "note": "Type 039 Song bow sonar: 4 to 12 targets simultaneously depending on function; flank arrays track four. Figures for later classes not published."
+      },
+      "fitted_to": [
+        "CN_SSN_093",
+        "CN_SSN_093A",
+        "CN_SSGN_093B",
+        "CN_SSN_091",
+        "CN_SSBN_094",
+        "CN_SSK_039",
+        "CN_SSP_039A",
+        "CN_SSP_039C",
+        "CN_SSN_095",
+        "CN_SSBN_096"
+      ],
+      "fitted_to_note": "A generic suite id shared by all indigenous PLAN submarines in the sibling platform files. Component fit varies by class as described in \"components\". The Russian-built Kilos carry Russian sonars (a Russian sensor id in the sibling platform file) and are excluded. For the projected Type 095/096 nothing specific is public.",
+      "notes": "LINEAGE: PLAN submarine sonar grew from French technology imported in the 1980s and early 1990s (Thomson-CSF TSM-2233 bow sonar, TSM-2255 flank array, DUUX-5 passive ranging - Wikipedia and Seaforces) and from access to Russian sets through the Kilo purchase (MGK-500 \"Shark Gill\" and MG-519 \"Mouse Roar\", as named by Wikipedia and Seaforces). Domestic integration produced the SQZ-262 digital suite and the H/SQG-207 flank array. CMSI's 2023 conference summary says China has since modified Russian technology in towed arrays (among other areas) and that \"improved sonar systems for its submarine force could pose a difficult challenge for US submarines, despite enduring acoustic disparities\". BY CLASS (for scenario building): Type 039 Song - bow + flank + passive ranging, no towed array; Type 039A/B Yuan - adds/retrofits low-mounted flank arrays, no towed array; Type 039C - adds an integral towed array; Type 093 - bow + six flank arrays; Type 093A/093B - adds a towed array (external hump); Type 094 - not described in sources opened, assume as Type 093; Type 091 - obsolete suite. Type 095/096 are projected by CMSI to approach Russian Improved Akula / Dolgorukiy-class standards in sensors, and RUSI notes the larger Type 095 hull can host a towed array without the 093A's compromises. THE REAL LIMIT IS SELF-NOISE: sonar performance cannot be separated from platform noise. RUSI (October 2025) records that the JMSDF detected a Type 093A by its narrowband tonals in 2018, that the 093A lacked a horizontal floating raft, and that even newer Chinese SSNs \"may well fall short\" of Russian and Western quieting; CMSI cites enduring weaknesses in propulsion and quieting; PLAN officers writing in 2023 (via CIMSEC) admitted a \"fairly high probability\" that PRC submarines are detected and intercepted. Chinese diesel/AIP boats on battery are quiet and are the more dangerous sensor platforms inside the first island chain. HOW TO MODEL: give PLAN SSNs a clear passive-detection disadvantage against US/Japanese SSNs (shorter own detection range and longer counter-detection range); give Yuan-class boats on battery near parity in counter-detection but short passive range and low search rate; treat 039C/093A/093B towed arrays as a meaningful improvement in passive range at low speed. Anti-surface targeting is the suite's main job in PLAN practice (CMSI: anti-surface warfare remains the primary operational and tactical objective), and long-range missile shots normally need third-party targeting. No combat record.",
+      "sources": [
+        "navaltech-song",
+        "navaltech-shang",
+        "seaforces-type039",
+        "seaforces-type093",
+        "seaforces-type039a",
+        "wiki-type039",
+        "wiki-type-039a",
+        "wiki-type093",
+        "wiki-plan-naval-weaponry",
+        "hisutton-039c-2021",
+        "cmsi-undersea-quicklook-2023",
+        "cmsi-cmr30",
+        "rusi-sub-warfare-2025",
+        "cimsec-exposed-undersea-2025"
+      ]
+    },
+    {
+      "id": "CN_SONAR_DIP",
+      "country": "CN",
+      "category": "SONAR_DIPPING",
+      "designation": "Type 605 dipping sonar (Z-9C); French HS-12 (Z-8 family); newer low-frequency dipping sonars of unpublished designation (Z-18F, Z-20F, late Z-9C)",
+      "nato_name": null,
+      "display_name": "PLAN helicopter dipping sonars (Z-9C, Z-18F, Z-20F)",
+      "technology": "Helicopter-lowered active/passive sonar on a cable; older medium/high-frequency sets (Type 605, HS-12 lineage) and newer low-frequency active sets broadly comparable in layout to the US AN/AQS-22 ALFS",
+      "frequency": "older sets: medium/high (not published); Z-18F / Z-20F sets: low (described only as \"LF\")",
+      "mode": "both",
+      "role": "Localisation, classification and attack-quality tracking of submarines detected by ship sonars or sonobuoys; close screen for carrier, amphibious and destroyer groups.",
+      "detection_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public range, depth or cable-length figure exists for any PLAN dipping sonar. The CMSI study of PLAN ASW aircraft (China Maritime Report 38) could be reached only as an abstract. Do not record a number; treat any value used in a sim as an assumption (and give the newer LF sets a clearly longer range than the Z-9C's Type 605)."
+      },
+      "variants": [
+        {
+          "platform_id": "CN_HELO_Z9C",
+          "sonar": "Type 605 dipping sonar",
+          "note": "Huitong (Chinese Military Aviation): Z-9C carries the Type 605 dipping sonar and KLC-1 surface-search radar; no MAD or sonobuoys have been seen, and a second Z-9C may be needed to supply target coordinates before torpedo release. In March 2015 a Z-9C was seen with a low-frequency dipping sonar \"similar to American AN/AQS-22 ALFS\". Chinese Wikipedia (uncited) gives a combat radius under 200 km, falling to about 50 km with an ASW load. The Z-9D variant is an anti-ship missile carrier without a dipping sonar."
+        },
+        {
+          "platform_id": "CN_HELO_Z18F",
+          "sonar": "new low-frequency dipping sonar (designation unpublished)",
+          "note": "Huitong: believed to carry a new LF dipping sonar lowered through a round opening in the fuselage bottom, a large surface-search radar under the nose and 30 sonobuoy openings on the rear ramp; Naval Technology gives up to 32 sonobuoys, four Yu-7 torpedoes, 13.8 t maximum take-off weight and 900 km range. Huitong reports it aboard Liaoning, the Type 075 Hainan and (October 2025) Fujian - a carrier and large-deck amphibious ship helicopter."
+        },
+        {
+          "platform_id": "CN_HELO_Z20F",
+          "sonar": "dipping sonar (designation unpublished)",
+          "note": "Huitong and Wikipedia: dipping sonar lowered from a round belly opening, chin-mounted surface-search radar, 25-round sonobuoy launcher on the port side, EO turret, ESM antennas, SATCOM and an integrated RF/fibre-optic avionics network; torpedoes and YJ-9 missiles. Chinese Wikipedia adds a tail MAD and reports (unverified) about 5 hours endurance and a 200 km ASW radius. Seen aboard Fujian (November 2025) and a Type 075 (March 2026); expected (Huitong) aboard Type 054AG frigates, Type 052DG destroyers and Type 055, replacing the Z-9C."
+        },
+        {
+          "platform": "Z-8J/S/JH (legacy)",
+          "sonar": "French HS-12 dipping sonar",
+          "note": "Huitong: the older Z-8 ASW variants carried the French HS-12 dipping sonar and A244S / ET52 torpedoes. Largely superseded."
+        }
+      ],
+      "sonobuoys_carried": [
+        {
+          "platform_id": "CN_HELO_Z18F",
+          "count": {
+            "value": 32,
+            "unit": "count",
+            "min": 30,
+            "max": 32,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navaltech-asw-helos-2019",
+              "huitong-helicopters-3"
+            ],
+            "note": "Naval Technology: up to 32 sonobuoys. Huitong counts 30 small openings on the rear loading ramp."
+          }
+        },
+        {
+          "platform_id": "CN_HELO_Z20F",
+          "count": {
+            "value": 25,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "huitong-helicopters-3"
+            ],
+            "note": "Huitong: a 25-round sonobuoy box launcher on the port side of the fuselage. Single enthusiast source based on imagery."
+          }
+        },
+        {
+          "platform_id": "CN_HELO_Z9C",
+          "count": {
+            "value": 0,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "huitong-helicopters-1"
+            ],
+            "note": "Huitong: no MAD or sonobuoys have been seen on the Z-9C."
+          }
+        }
+      ],
+      "fitted_to": [
+        "CN_HELO_Z9C",
+        "CN_HELO_Z18F",
+        "CN_HELO_Z20F"
+      ],
+      "notes": "SCOPE: one id for three generations of dipping sonar. The Ka-28 Helix uses its own Russian dipping sonar and is covered by a Russian sensor id in the platform file. GENERATIONS: (1) Z-9C with the Type 605 - a small, short-endurance helicopter (ASW radius of the order of 50 km per Chinese Wikipedia) carrying a dipping sonar and up to two light torpedoes but no sonobuoys or MAD, so it is a pouncer that depends on the ship or a second aircraft to hold the contact while it dips; Wikipedia lists it as the helicopter of the Type 054A frigate and Type 056 corvette. (2) Z-18F - a 13.8 t helicopter with a low-frequency dipping sonar, about 30 sonobuoys, a large search radar and four torpedoes; the first PLAN helicopter able to run an independent search-localise-attack sequence, and so far seen only on carriers and large amphibious ships. (3) Z-20F - a Seahawk-class helicopter with dipping sonar, a 25-round sonobuoy launcher, search radar, EO turret, ESM and datalink/SATCOM, sized for destroyer and frigate hangars; it is entering service through 2025-2026 (seen on Fujian and a Type 075) and is the type that makes PLAN escort ASW helicopters broadly comparable in equipment to the SH-60/MH-60R concept. NO PERFORMANCE DATA: no frequency, source level, depth or range has been published for any of these sonars; the only descriptive clue is the ALFS-like layout of the newer low-frequency sets. HOW TO MODEL: dip cycle (transit, hover, lower, ping, raise) limits search rate; a low-frequency dipper below the layer is the PLAN's most reliable way to re-acquire and attack a submarine once cued, and it can work with the ships' H/SJG-311 VDS. The limiting factors are numbers (one or two helicopters per escort, Z-9C endurance), crew proficiency and environmental knowledge - the 2023 CMSI conference listed dipping sonar among PLAN ASW investments and judged that none \"is likely to shift the undersea balance in the near term\", and CMSI Report 38 describes continuing PLAN efforts to field better sensors on rotary- and fixed-wing ASW aircraft. No combat record.",
+      "sources": [
+        "huitong-helicopters-1",
+        "huitong-helicopters-3",
+        "navaltech-asw-helos-2019",
+        "wiki-harbin-z20",
+        "wiki-harbin-z9",
+        "wiki-zh-z20",
+        "wiki-zh-z18",
+        "wiki-zh-z9",
+        "cmsi-cmr38",
+        "cmsi-undersea-quicklook-2023"
+      ]
+    },
+    {
+      "id": "CN_RADAR_J15",
+      "country": "CN",
+      "category": "RADAR_AIRBORNE",
+      "designation": "Type 1493 pulse-Doppler radar (J-15 / J-15S; also J-11B / BH); unnamed 607 Institute AESA derived from the J-11D radar (J-15T, J-15D / DT)",
+      "nato_name": null,
+      "display_name": "J-15 fire-control radar (Type 1493 PD; AESA on J-15T)",
+      "technology": "Baseline J-15: mechanically scanned multifunction pulse-Doppler radar. J-15T / J-15DT: AESA.",
+      "band": "X (assumed for a fighter fire-control radar; not stated in sources opened)",
+      "role": "Air-to-air search, track and missile guidance (PL-12 on the baseline aircraft; PL-15 and PL-10 on the AESA aircraft) and air-to-surface / sea-search modes for YJ-83K, KD-88 and YJ-91 employment.",
+      "status": "Both versions in service. IISS Military Balance 2026 (via Wikipedia) lists 60 J-15, 50+ J-15T and 6 J-15D with the PLAN; the Huitong blog estimates at least 89 J-15T delivered by late 2026.",
+      "instrumented_range_km": {
+        "value": 150,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cma-fighters-ii"
+        ],
+        "note": "Huitong (Chinese Military Aviation) gives the J-11B's Chinese multifunction PD radar, \"possibly Type 1493\", as \"search >150km, track 6-8, engage 4 simultaneously\" with no target RCS stated. The J-15 radar is described as based on the Type 1493 with enhanced air-to-sea capability (Rupprecht / RAeS; Huitong), so the figure is applied here by analogy. Enthusiast-source estimate for the mechanically scanned baseline set only. No figure is published for the J-15T AESA, which should be materially better."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-size aircraft (RCS not stated) - baseline Type 1493 PD radar",
+          "range_km": {
+            "value": 150,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "cma-fighters-ii"
+            ],
+            "note": "Search range \">150 km\" quoted for the J-11B radar; target size unspecified."
+          }
+        },
+        {
+          "target": "fighter-size aircraft - J-15T AESA",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published."
+          }
+        },
+        {
+          "target": "large surface ship - sea-search mode",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published; the radar is described only as having \"enhanced air-to-sea capabilities\"."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 8,
+        "unit": "count",
+        "min": 6,
+        "max": 8,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cma-fighters-ii"
+        ],
+        "note": "Baseline PD radar: \"track 6-8\" per Huitong (figure quoted for the J-11B radar). AESA figure not published."
+      },
+      "simultaneous_engagements": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cma-fighters-ii"
+        ],
+        "note": "Baseline PD radar: \"engage 4 simultaneously\" per Huitong (J-11B radar; presumably with active-homing PL-12). AESA figure not published."
+      },
+      "variants": [
+        {
+          "name": "Type 1493 PD (J-15, J-15S, J-11BH/BSH)",
+          "note": "RAeS (Rupprecht, 2023): the J-15 took the J-11B's avionics including the \"Type 1493 PD radar with enhanced air-to-sea capabilities\". Weapons per Huitong: PL-8, PL-12, YJ-83K, KD-88/88A, YJ-91; PL-15 not listed for the baseline aircraft. An indigenous IRST/laser-ranger sits ahead of the windshield."
+        },
+        {
+          "name": "AESA (J-15T, J-15D/DT)",
+          "note": "The War Zone (November 2024): the J-15T's revised, canted, pitot-less grey radome \"is understood to house a new active electronically scanned array (AESA) radar\", probably the same type as the abandoned J-11D's, compatible with PL-10 and PL-15 and a range of precision air-to-surface weapons. Huitong attributes the radar to the 607 Institute. Wikipedia (citing TWZ) says the J-15D and J-15T have an unspecified AESA. No designation or performance published. Some land-based J-11B were also upgraded with an AESA from about 2019 (grey radome)."
+        }
+      ],
+      "fitted_to": [
+        "CN_FTR_J15",
+        "CN_FTR_J15T",
+        "CN_FTR_J11BH"
+      ],
+      "notes": "TWO RADARS UNDER ONE ID: the sibling aircraft file points the ski-jump J-15, the catapult J-15T and the land-based J-11BH at this entry, so a simulation should branch on airframe. (1) Baseline J-15 / J-15S / J-11BH: Type 1493 mechanically scanned pulse-Doppler radar, the J-11B set with added maritime modes. Enthusiast figures are search beyond 150 km, 6-8 tracks and 4 simultaneous engagements; it supports the PL-12 active-radar AAM and stand-off anti-ship and anti-radiation weapons but not (as far as sources show) the PL-15. As a mechanically scanned set it is single-task at any instant, has slow volume revisit and is comparatively easy to jam - a clear generation behind the AESA radars of US and Japanese fighters it would meet. (2) J-15T and the J-15D/DT electronic-attack aircraft: an AESA derived from the J-11D programme, with PL-15 long-range and PL-10 short-range AAM integration, a wide-angle holographic HUD and a dorsal SATCOM/datalink antenna (Huitong). No performance has been released; assume detection, multi-target tracking and electronic protection of the same generation as the J-16's AESA, which RAeS reports is \"said to be much more capable and reliable\" than the Su-35's Irbis-E. FLEET MIX AT THE REFERENCE DATE: Liaoning and Shandong air wings still contain baseline J-15s alongside growing numbers of J-15T; Fujian operates J-15T only (catapult-capable). COMBAT / INCIDENT RECORD: on 6 December 2025 two J-15s from Liaoning, operating south of Okinawa with three destroyers, directed fire-control radar at Japanese Self-Defence Force aircraft in two separate incidents over international waters; Japan protested the illumination as dangerous, and the PLAN said the Japanese aircraft had repeatedly approached and disrupted its training (Al Jazeera). This is the only publicly documented hostile use of the radar; no shots were fired. LIMITATIONS: a ski-jump J-15 launches with restricted fuel/weapon loads, so its radar/weapon system is rarely used at full reach from Liaoning or Shandong; with no organic fixed-wing AEW on those ships the fighters' own radars carry much of the search burden, which gives away position - on Fujian the KJ-600 changes this.",
+      "sources": [
+        "wiki-shenyang-j15",
+        "raes-rupprecht-red-dragon-flankers-2023",
+        "cma-fighters-ii",
+        "twz-j15t-unveiled-2024",
+        "aviationist-j15t-unveiled-2024",
+        "wiki-shenyang-j11",
+        "aljazeera-j15-radar-lock-2025"
+      ]
+    },
+    {
+      "id": "CN_RADAR_J35",
+      "country": "CN",
+      "category": "RADAR_AIRBORNE",
+      "designation": "Not published (AESA fire-control radar of the Shenyang J-35 / J-35A)",
+      "nato_name": null,
+      "display_name": "J-35 AESA radar and sensor suite",
+      "technology": "AESA fire-control radar, integrated with a chin-mounted electro-optical targeting system (EOTS) and a distributed-aperture infrared system (EODAS)",
+      "band": "X (assumed for a fighter fire-control radar; not stated in sources opened)",
+      "role": "Air-to-air search/track and guidance of PL-15 / PL-10 missiles, air-to-surface targeting (YJ-15 and other anti-ship weapons carried externally), low-probability-of-intercept operation and passive sensing as part of a networked kill chain.",
+      "status": "In service in small numbers. PLAN announced CATOBAR certification on 22 September 2025; believed in service aboard Fujian from 2025 (Huitong). RUSI (January 2026) describes the J-35 as in low-rate initial production as of late 2025.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No designation or performance figure has been published for the production J-35 radar. The NRIET KLJ-7A advertised for the FC-31 export prototype was claimed (Wikipedia, citing a 2016 Janes report) to be similar in performance to the AN/APG-81, which is a marketing comparison, not data, and the production radar may be a different set."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-size aircraft",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published."
+          }
+        },
+        {
+          "target": "large surface ship",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. Internal bay capacity reported for the FC-31 family is up to six AAMs (Huitong), which bounds a stealth-configuration salvo."
+      },
+      "companion_sensors": [
+        {
+          "name": "EOTS",
+          "note": "Chin-mounted electro-optical targeting system under the nose, \"apparently equivalent to the EOTS found on the F-35\" (The War Zone, 2024); Huitong describes a 360-degree field of view underneath the nose."
+        },
+        {
+          "name": "EODAS / DAS",
+          "note": "Small polygonal distributed-aperture windows around the fuselage; Wikipedia (citing Janes 2024) says the DAS serves as optical missile-warning and as an IRST."
+        },
+        {
+          "name": "Datalinks",
+          "note": "Huitong: diamond-shaped directional (MADL-like) antennas behind the forward EODAS windows and conformal dorsal datalink/SATCOM antennas. PRC descriptions cast the aircraft as a node in a networked kill chain."
+        },
+        {
+          "name": "Radar reflector",
+          "note": "A Luneburg-lens reflector under the fuselage (retractable on the J-35A, bolted on J-35 prototypes) masks the true signature in peacetime."
+        }
+      ],
+      "fitted_to": [
+        "CN_FTR_J35"
+      ],
+      "notes": "WHAT IS KNOWN: only the architecture. Wikipedia and the Huitong blog agree the FC-31 / J-35 family carries an AESA radar; the prototype radar offered for export was the NRIET KLJ-7A, but nothing identifies the production PLAN set. Visible evidence is limited to the larger radome of the naval J-35 and the removal of the nose pitot on later prototypes (Huitong), plus The War Zone's reading of serial 3506 as a production-standard aircraft whose radome likely houses a radar. RUSI (Bronk, January 2026) notes that China has made a wholesale switch to AESA radars across the J-10C, J-16, J-20 and J-35, that the J-35 will probably draw avionics and weapons technology from the J-20A/S, and that the PL-15 (and PL-16/PL-17) have AESA seekers and out-range US and European AAMs. No range, track or mode data exists in the open sources opened here. HOW TO MODEL: treat as a modern fifth-generation sensor suite - AESA with multi-target track-while-scan and low-probability-of-intercept modes, passive IR search via EODAS/EOTS, and off-board cueing from KJ-600 and other J-35s by directional datalink - with performance parity to other current AESA fighter radars as a working assumption, explicitly flagged as an assumption. The aircraft's practical edge is that it can keep its own radar silent and launch PL-15s on a KJ-600 or wingman track. WEAPON CARRIAGE (Huitong): PL-10 and PL-15 AAMs, YJ-15 anti-ship missiles and drop tanks, with six external hardpoints (external carriage costs stealth); the FC-31 family's internal bay is described as holding up to six AAMs; no gun - the J-35 relies solely on missiles. NUMBERS: Wikipedia (citing an October 2025 Hong Kong report) gives 57+ airframes of the J-35/J-35A family built; Huitong estimates at least 30 naval J-35s produced by mid-2026. Fujian was still working up through 2026, so embarked J-35 numbers and crew proficiency are limited at the reference date. UNKNOWNS: actual low-observable performance (AVIC claims stealth against L- and Ku-band radars), engine standard (WS-21 / WS-19), sensor-fusion maturity. No combat use.",
+      "sources": [
+        "wiki-shenyang-j35",
+        "cma-fighters-stealth",
+        "twz-j35a-breaks-cover-2024",
+        "twz-j35-set-for-service-2025",
+        "twz-naval-stealth-fighter-flown-2021",
+        "rusi-bronk-air-power-threats-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "aljazeera-j15-radar-lock-2025",
+      "title": "Japan accuses Chinese jets of directing fire-control radar at its aircraft",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2025/12/7/japan-accuses-chinese-jets-of-directing-fire-control-radar-at-its-aircraft",
+      "published": "2025-12-07",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "amti-accounting-spratly-2018",
+      "title": "An Accounting of China's Deployments to the Spratly Islands",
+      "publisher": "CSIS Asia Maritime Transparency Initiative",
+      "url": "https://amti.csis.org/accounting-chinas-deployments-spratly-islands/",
+      "published": "2018-05-09",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "amti-cuarteron-2016",
+      "title": "Another Piece of the Puzzle (probable high-frequency radar on Cuarteron Reef and radar towers on other Spratly outposts)",
+      "publisher": "CSIS Asia Maritime Transparency Initiative",
+      "url": "https://amti.csis.org/another-piece-of-the-puzzle/",
+      "published": "2016-02-22",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "apa-engagement-radars",
+      "title": "Engagement and Fire Control Radars (S-band, X-band) - Technical Report APA-TR-2009-0102 (Carlo Kopp)",
+      "publisher": "Air Power Australia",
+      "url": "https://www.ausairpower.net/APA-Engagement-Fire-Control.html",
+      "published": "2009-01",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "apa-pla-iads-radars",
+      "title": "PLA Air Defence Radars - Technical Report APA-TR-2009-0103 (John C. Wise; last revised April 2012)",
+      "publisher": "Air Power Australia",
+      "url": "https://www.ausairpower.net/APA-PLA-IADS-Radars.html",
+      "published": "2009-01",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-054b-luohe-2025",
+      "title": "China deploys new Type 054B frigate Luohe in Yellow Sea for full-scale combat exercises",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-news-navy-2025/china-deploys-new-type-054b-frigate-luohe-in-yellow-sea-for-full-scale-combat-exercises",
+      "published": "2025-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asiatimes-051c-refit-2026",
+      "title": "China bets refitted destroyers can hold line in US numbers race",
+      "publisher": "Asia Times",
+      "url": "https://asiatimes.com/2026/10/china-bets-refitted-destroyers-can-hold-line-in-us-numbers-race/",
+      "published": "2026-10-24",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-j15t-unveiled-2024",
+      "title": "A Breakdown of the PLA Navy's Catapult-Launched J-15T Unveiled ahead of Zhuhai Air Show",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2024/11/08/pla-navy-catapult-launched-j-15t-unveiled/",
+      "published": "2024-11-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "cimsec-exposed-undersea-2025",
+      "title": "Exposed Undersea: PLA Navy Officer Reflections on China's Not-So-Silent Service",
+      "publisher": "Center for International Maritime Security (CIMSEC)",
+      "url": "https://cimsec.org/exposed-undersea-pla-navy-officer-reflections-on-chinas-not-so-silent-service/",
+      "published": "2025-06-24",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "cma-fighters-ii",
+      "title": "Chinese Military Aviation - Fighters II (J-10 family, J-11B/BS/BG, J-15, J-15DH/DT, J-15T sections; sections last updated Feb-Dec 2026)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "https://chinese-military-aviation.blogspot.com/p/fighters-ii.html",
+      "published": "2026-12-01",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "cma-fighters-stealth",
+      "title": "Chinese Military Aviation - front page (J-20, J-20A, J-20S, J-35/FC-31 sections; J-35 section last updated 4 Dec 2026)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "https://chinese-military-aviation.blogspot.com/",
+      "published": "2026-12-04",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "cmsi-cmr30",
+      "title": "China Maritime Report No. 30: A Brief Technical History of PLAN Nuclear Submarines (Carlson and Wang) - abstract page",
+      "publisher": "US Naval War College China Maritime Studies Institute",
+      "url": "https://digital-commons.usnwc.edu/cmsi-maritime-reports/30/",
+      "published": "2023-08",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A",
+      "note": "Only the abstract page could be opened (PDF returned HTTP 403); figures cited are those stated in the abstract."
+    },
+    {
+      "id": "cmsi-cmr38",
+      "title": "China Maritime Report No. 38: PLAN Anti-Submarine Warfare Aircraft - Sensors, Weapons, and Operational Concepts (Tirk and Salisbury) - repository landing page and abstract",
+      "publisher": "US Naval War College China Maritime Studies Institute",
+      "url": "https://digital-commons.usnwc.edu/cmsi-maritime-reports/38/",
+      "published": "2024-05",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "cmsi-undersea-quicklook-2023",
+      "title": "Quick Look Report: Chinese Undersea Warfare: Development, Capabilities, Trends (conference of 11-13 April 2023)",
+      "publisher": "U.S. Naval War College, China Maritime Studies Institute",
+      "url": "https://usnwc.edu/_images/portals/0/NWCDepartments/China-Maritime-Studies-Institute/Naval-War-College_China-Maritime-Studies-Institute_CHINESE-UNDERSEA-WARFARE_CONFERENCE-SUMMARY_20230505cb9e.pdf",
+      "published": "2023-05-05",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-rl33153",
+      "title": "China Naval Modernization: Implications for U.S. Navy Capabilities - Background and Issues for Congress (RL33153, version updated 24 April 2025)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/RL33153.html",
+      "published": "2025-04-24",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-chinapower-fujian",
+      "title": "How Advanced Is China's Third Aircraft Carrier?",
+      "publisher": "CSIS ChinaPower",
+      "url": "https://chinapower.csis.org/china-type-003-fujian-aircraft-carrier/",
+      "published": "2025-11-07",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "dod-cmpr-2025",
+      "title": "Annual Report to Congress: Military and Security Developments Involving the People's Republic of China 2025",
+      "publisher": "US Department of War / Department of Defense (copy hosted by andrewerickson.com)",
+      "url": "https://www.andrewerickson.com/wp-content/uploads/2025/12/China-Military-Power-Report_20251223.pdf",
+      "published": "2025-12-23",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "globaltimes-meterwave-2019",
+      "title": "China's meter wave anti-stealth radar capable of guiding missiles to destroy stealth aircraft: senior designer (Liu Xuanzun)",
+      "publisher": "Global Times",
+      "url": "https://www.globaltimes.cn/content/1151216.shtml",
+      "published": "2019-05-23",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "hisutton-039c-2021",
+      "title": "Submarine Guide: Chinese Navy's Latest Type-039C Yuan Class",
+      "publisher": "Covert Shores (H I Sutton)",
+      "url": "https://www.hisutton.com/Chinese-Type-039C-Yuan-Class-Submarine.html",
+      "published": "2021-07-08",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "huitong-helicopters-1",
+      "title": "Chinese Military Aviation - Helicopters I (Z-8 and Z-9 families)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "http://chinese-military-aviation.blogspot.com/p/helicopters-i.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "huitong-helicopters-3",
+      "title": "Chinese Military Aviation - Helicopters III (Z-18 and Z-20 families)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "http://chinese-military-aviation.blogspot.com/p/helicopters-iii.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "idsa-fujian-issue-brief-2025",
+      "title": "China's Fujian Aircraft Carrier: A Technological Leap in Shipbuilding (Issue Brief)",
+      "publisher": "Manohar Parrikar Institute for Defence Studies and Analyses (MP-IDSA)",
+      "url": "https://idsa.in/publisher/issuebrief/chinas-fujian-aircraft-carrier-a-technological-leap-in-shipbuilding",
+      "published": "2025-12-17",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B",
+      "note": "Figures are drawn mainly from PRC state and commercial media; treated as claims."
+    },
+    {
+      "id": "indomiliter-051c-2026",
+      "title": "Modernisasi Destroyer Type 051C Luzhou Class: Cina Tinggalkan Teknologi Rusia demi Rudal Domestik",
+      "publisher": "Indomiliter",
+      "url": "https://www.indomiliter.com/modernisasi-destroyer-type-051c-luzhou-class-cina-tinggalkan-teknologi-rusia-demi-rudal-domestik/",
+      "published": "2026-01-28",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "janes-054b-sensors-2026",
+      "title": "China reveals enhanced sensors, ASW role for Type 054B frigate",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/sea/china-reveals-enhanced-sensors-asw-role-for-type-054b-frigate",
+      "published": "2026-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-asw-helos-2019",
+      "title": "The world's ten best anti-submarine warfare (ASW) helicopters",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/features/feature-the-worlds-best-anti-submarine-warfare-asw-helicopters-4153353/",
+      "published": "2019-06-01",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-shang",
+      "title": "Shang Class Nuclear-Powered Attack Submarines, China",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/shang-class-nuclear-powered-attack-submarines-china/",
+      "published": "2023-02-17",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-song",
+      "title": "Type 039 / Song Class attack submarine (project page)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/song/",
+      "published": "2010-04-15",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type052d",
+      "title": "Luyang-III Class / Type 052D Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/luyang-052d-destroyers/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type055",
+      "title": "Type 055 Class Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/type-055-class-destroyers/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-type-051c",
+      "title": "Type 051C / Luzhou Class Guided Missile Destroyer",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/type051cluzhoclassgu/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "nids-commentary-400-fujian",
+      "title": "China's Aircraft Carrier Fujian: Milestone Achieved, Challenges Ahead in Carrier Aviation (NIDS Commentary No. 400)",
+      "publisher": "National Institute for Defense Studies, Japan Ministry of Defense",
+      "url": "https://www.nids.mod.go.jp/english/publication/commentary/pdf/commentary400e.pdf",
+      "published": "2025-10-03",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "raes-rupprecht-red-dragon-flankers-2023",
+      "title": "Red Dragon Flankers (Andreas Rupprecht)",
+      "publisher": "Royal Aeronautical Society",
+      "url": "https://www.aerosociety.com/news/red-dragon-flankers/",
+      "published": "2023-10-20",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "rusi-bronk-air-power-threats-2026",
+      "title": "The Evolution of Russian and Chinese Air Power Threats (Justin Bronk)",
+      "publisher": "Royal United Services Institute (RUSI)",
+      "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/evolution-russian-and-chinese-air-power-threats",
+      "published": "2026-01-08",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "rusi-sub-warfare-2025",
+      "title": "Chinese Submarine Warfare - A Natural Evolution or Game Changing Revolution?",
+      "publisher": "Royal United Services Institute",
+      "url": "https://rusi.org/explore-our-research/publications/commentary/chinese-submarine-warfare-natural-evolution-or-game-changing-revolution",
+      "published": "2025-10-16",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "seaforces-type-051c",
+      "title": "Type 051C Luzhou class Guided Missile Destroyer",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-051C-Luzhou-class-DDG.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type-054a",
+      "title": "Type 054A Jiangkai II class Guided Missile Frigate",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Frigates/Type-054A-Jiangkai-II-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type039",
+      "title": "Type 039 Song class attack submarine",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Submarines/Type-039-Song-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type039a",
+      "title": "Type 039A Yuan class submarine (SSK / AIP)",
+      "publisher": "seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Submarines/Type-039A-Yuan-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type052d",
+      "title": "Type 052D Luyang III class Guided Missile Destroyer",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-052D-Luyang-III-class-DDG.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C",
+      "note": "Ship list is stale for Batch 4 (shows 2025-26 commissionings as pending)."
+    },
+    {
+      "id": "seaforces-type093",
+      "title": "Type 093 Shang class attack submarine",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Submarines/Type-093-Shang-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-054b-2023",
+      "title": "This Is China's New Type 054B Frigate, Could Become Backbone Of Navy (Thomas Newdick)",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/this-is-chinas-new-type-054b-frigate-could-become-backbone-of-navy",
+      "published": "2023-08-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-054b-2025",
+      "title": "Chinese Navy Commissions First Type 054B Frigate",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/news-features/chinese-navy-commissions-first-type-054b-frigate",
+      "published": "2025-01-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j15t-unveiled-2024",
+      "title": "China's J-15T Enhanced Carrier-Based Flanker Officially Unveiled",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/chinas-j-15t-enhanced-carrier-based-flanker-officially-unveiled",
+      "published": "2024-11-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j35-set-for-service-2025",
+      "title": "China's J-35 Naval Stealth Fighter Looks Set For Service",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/chinas-j-35-naval-stealth-fighter-looks-set-for-service",
+      "published": "2025-07-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j35a-breaks-cover-2024",
+      "title": "China's J-35A Stealth Fighter Officially Breaks Cover",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/chinas-j-35a-stealth-fighter-officially-breaks-cover",
+      "published": "2024-11-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-naval-stealth-fighter-flown-2021",
+      "title": "China's Carrier-Capable Naval Stealth Fighter Has Flown",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/42920/chinas-carrier-capable-stealth-fighter-has-flown",
+      "published": "2021-10-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-cv-fujian",
+      "title": "Chinese aircraft carrier Fujian",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Fujian",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-harbin-z20",
+      "title": "Harbin Z-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_Z-20",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-harbin-z9",
+      "title": "Harbin Z-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_Z-9",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-plan-naval-weaponry",
+      "title": "Naval weaponry of the People's Liberation Army Navy (Sonars and Radars sections; largely without inline citations)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Naval_weaponry_of_the_People%27s_Liberation_Army_Navy",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-s300",
+      "title": "S-300 missile system (naval S-300F / S-300FM sections)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/S-300_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-shenyang-j11",
+      "title": "Shenyang J-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-11",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-shenyang-j15",
+      "title": "Shenyang J-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-15",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-shenyang-j35",
+      "title": "Shenyang J-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-35",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-triton-island",
+      "title": "Triton Island",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Triton_Island",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-039a",
+      "title": "Type 039A submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_039A_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-051c",
+      "title": "Type 051C destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_051C_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-054a",
+      "title": "Type 054A frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_054A_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-054b",
+      "title": "Type 054B frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_054B_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type039",
+      "title": "Type 039 submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_039_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type052d",
+      "title": "Type 052D destroyer",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_052D_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type055",
+      "title": "Type 055 destroyer",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_055_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type093",
+      "title": "Type 093 submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_093_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Used chiefly as a relay for page-cited findings of Carlson & Wang, 'A Brief Technical History of PLAN Nuclear Submarines', CMSI China Maritime Report 30 (August 2023), whose PDF returned HTTP 403, and for Jane's Fighting Ships hull data."
+    },
+    {
+      "id": "wiki-type346-radar",
+      "title": "Type 346 radar",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_346_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zh-z18",
+      "title": "直-18 (Changhe Z-18), Chinese-language article",
+      "publisher": "Wikipedia (zh)",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-18",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zh-z20",
+      "title": "直-20 (Harbin Z-20), Chinese-language article",
+      "publisher": "Wikipedia (zh)",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-20",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zh-z9",
+      "title": "直-9 (Harbin Z-9), Chinese-language article",
+      "publisher": "Wikipedia (zh)",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-9",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-051c",
+      "title": "051C型驱逐舰",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/051C型驱逐舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-052d",
+      "title": "052D型导弹驱逐舰 (Type 052D destroyer), Chinese-language article",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/052D型导弹驱逐舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-054a",
+      "title": "054A型导弹护卫舰 (Type 054A frigate)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/054A型导弹护卫舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-054b",
+      "title": "054B型导弹护卫舰",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/054B型导弹护卫舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-fujian",
+      "title": "福建号航空母舰 (Aircraft carrier Fujian)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/福建号航空母舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

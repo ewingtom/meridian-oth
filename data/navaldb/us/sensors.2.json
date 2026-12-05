@@ -1,0 +1,1795 @@
+{
+  "country": "US",
+  "category": "sensors",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "US_SONAR_TB37",
+      "country": "US",
+      "category": "SONAR_TOWED",
+      "designation": "TB-37/U Multi-Function Towed Array (MFTA)",
+      "nato_name": null,
+      "display_name": "TB-37/U Multi-Function Towed Array (MFTA)",
+      "technology": "Long, 3-inch-diameter towed line array on a tow cable with drogue; described by the contract reporting as a \"next-generation passive and active sonar receiver\" (it listens passively and receives the returns of active transmissions). Processed by the AN/SQQ-89A(V)15 undersea-warfare combat system.",
+      "frequency": "low to medium (numeric band not published in the sources opened)",
+      "mode": "both",
+      "role": "Surface-combatant towed array: long-range passive search and tracking of submarines below and beyond the layer, and the receive array for active (hull-sonar) transmissions; feeds the SQQ-89A(V)15 suite, which also handles sonobuoy processing and torpedo alerts.",
+      "status": "In service. Replaces the AN/SQR-19 TACTAS; built into new Arleigh Burke destroyers from DDG-113 and backfitted to earlier destroyers and to cruisers with the SQQ-89A(V)15 upgrade. Also exported to Japan (27 per cent of the 2016 order was a Japanese FMS buy).",
+      "detection_range_km": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public detection-range figure for the TB-37/U. Range depends on target radiated noise, own-ship speed and the sound-speed profile. The only quantitative statement found for its predecessor is that the AN/SQR-19 array is towed about a mile astern (FAS). Do not treat generic \"hundreds of kilometres\" towed-array claims as a TB-37 figure."
+      },
+      "array_diameter_mm": {
+        "value": 76,
+        "unit": "mm",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "milaero-mfta-2016",
+          "milaero-mfta-2017"
+        ],
+        "note": "Reported as a \"long 3-inch-diameter array\" (3 in = 76 mm). Array length is not published in the sources opened."
+      },
+      "array_length_m": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Array and tow-cable lengths are not published in the sources opened this session."
+      },
+      "fitted_to": [
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III",
+        "US_CG_TICONDEROGA",
+        "US_DDG_ZUMWALT",
+        "US_FFG_CONSTELLATION"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "US_DDG_BURKE_IIA",
+          "note": "New-construction fit from DDG-113 (\"TB-37U MFTA, DDG-113 onward\"); backfitted to earlier hulls with the SQQ-89A(V)15 upgrade. Many Flight IIA ships were built with no towed array at all, so not every hull has one — check per ship."
+        },
+        {
+          "platform_id": "US_DDG_BURKE_I",
+          "note": "Flight I/II ships were built with AN/SQR-19 TACTAS; TB-37/U replaces it as ships receive SQQ-89A(V)15. Western-Pacific-homeported destroyers were prioritised."
+        },
+        {
+          "platform_id": "US_CG_TICONDEROGA",
+          "note": "Fitted under cruiser modernisation (\"SQQ-89A(V)15 sonar with a multifunction towed array\"); five cruisers remained active as of September 2026 per Wikipedia."
+        },
+        {
+          "platform_id": "US_DDG_ZUMWALT",
+          "note": "Naval Technology lists the Zumwalt towed array as \"AN/SQR-20 multifunction towed array\" within the AN/SQQ-90 suite; the contract reporting lists Zumwalt among TB-37/U platforms. Treat SQR-20 and TB-37/U MFTA as the same family."
+        },
+        {
+          "platform_id": "US_FFG_CONSTELLATION",
+          "note": "Planned fit alongside the CAPTAS-4 variable depth sonar under AN/SQQ-89(V)16; the class has no hull sonar. No ship delivered yet (programme truncated to two hulls in November 2025)."
+        }
+      ],
+      "notes": "What it is: the standard towed array of US cruisers and destroyers since the mid-2010s, replacing the 1980s-era AN/SQR-19 TACTAS with \"greater coverage, increased capability and reliability, and reduced obsolescence\". It can be streamed at different depths to look for submarines hiding under temperature/salinity layers, and it works both passively and as a receiver for active pings. Lockheed Martin (Liverpool, NY) builds it with L3 Chesapeake Sciences (Millersville, MD). How to model it: (1) it is the long-range passive sensor of an Aegis ship — the bow AN/SQS-53 is the active/attack sonar; (2) a towed array constrains the ship: it is useful at moderate tow speeds and beam-forming is lost while the ship manoeuvres (FAS notes up to 50 per cent array down-time from manoeuvring for older arrays), and a single line array has a left/right bearing ambiguity that needs a course change to resolve (general sonar principle, not a sourced TB-37 statement); (3) ships without a towed array (many Flight IIA hulls as built) depend on the hull sonar and the MH-60R. LCS: 2016-17 contract reports list the Littoral Combat Ship as an intended TB-37/U platform (ASW mission package). No source opened this session confirms an operational LCS fit, so LCS is deliberately left out of fitted_to. Hard performance numbers (array length, number of hydrophones, frequency band, detection range) are not public; anything a simulation uses is a game assumption.",
+      "sources": [
+        "milaero-mfta-2016",
+        "milaero-mfta-2017",
+        "milaero-sqq89-2022",
+        "milaero-sqq89-2025",
+        "wiki-arleigh-burke-class",
+        "wiki-ticonderoga-class",
+        "navaltech-zumwalt",
+        "fas-sqr19",
+        "fas-tb23",
+        "wiki-constellation-class"
+      ]
+    },
+    {
+      "id": "US_SONAR_CAPTAS4",
+      "country": "US",
+      "category": "SONAR_VDS",
+      "designation": "Thales CAPTAS-4 (UMS 4249) low-frequency variable depth sonar; roster designation AN/SQS-62 (US designation not confirmed in the sources opened this session)",
+      "nato_name": null,
+      "display_name": "CAPTAS-4 variable depth sonar (Constellation class)",
+      "technology": "Low-frequency active/passive variable depth sonar: an independently towed body carrying four ceramic ring transducers (the active source), plus a separate towed linear hydrophone array for reception, passive listening and torpedo warning. The receive array resolves left/right ambiguity.",
+      "frequency": "very low / low frequency active (described as VLF/\"ultra-low-frequency\"; numeric band not published in the sources opened)",
+      "mode": "both",
+      "role": "Primary ASW sensor of the Constellation-class frigate (which has no hull-mounted sonar): long-range active detection below the layer, integrated with the AN/SQQ-89(V)16 undersea-warfare system and the TB-37 towed array.",
+      "status": "Not yet at sea in US service. Selected in spring 2022 after the Raytheon DART variable depth sonar failed to meet expectations (poor reliability, tow-body instability, a transducer problem). Produced for the US through Advanced Acoustic Concepts (Thales US subsidiary). First shipset delivered to Fincantieri Marinette Marine on 29 February 2024; two systems on order at that date. The host class was cut to two ships in November 2025; lead ship delivery estimated April 2029.",
+      "detection_range_km": {
+        "value": 150,
+        "unit": "km",
+        "max": 150,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "opex360-captas4-2024",
+          "wiki-captas-4",
+          "wiki-fr-captas-4"
+        ],
+        "note": "Press/encyclopaedia figure \"up to 150 km\" for submarine detection, traceable to Thales marketing; stated to depend on water temperature and salinity. Treat as a best-case (deep water, favourable propagation, convergence-zone conditions) ceiling, not a routine detection range. No US Navy figure is public."
+      },
+      "max_operating_depth_m": {
+        "value": 300,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "meretmarine-captas4-2022",
+          "wiki-captas-4"
+        ],
+        "note": "Towed body can be lowered to about 300 m, letting the source be placed below the thermocline."
+      },
+      "active_transducer_rings": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "meretmarine-captas4-2022",
+          "wiki-captas-4"
+        ],
+        "note": "Four ceramic rings in the UMS 4249 towed body."
+      },
+      "system_weight_t": {
+        "value": null,
+        "unit": "t",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [],
+        "note": "Wikipedia (Towed array sonar), citing a Thales datasheet that could not be opened this session, gives 20-34 t for CAPTAS-4 depending on configuration; a \"CAPTAS-4 Compact\" is about 20 per cent lighter. Not stored as a value because the primary datasheet was not seen."
+      },
+      "systems_ordered_us": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "opex360-captas4-2024"
+        ],
+        "note": "Two CAPTAS-4 systems ordered for the US Navy as of March 2024; Thales said it could supply up to eight more under the programme as then planned. With the class cut to two ships, further orders are unlikely."
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "fitted_to": [
+        "US_FFG_CONSTELLATION"
+      ],
+      "notes": "Why it matters: this is the first modern low-frequency VDS in the US surface fleet, and the same sonar that equips French/Italian FREMMs and (as Sonar 2087) British Type 23 frigates. The 2023 DOT&E report (quoted by CRS) says the programme has sufficient access to Thales technical data to integrate CAPTAS-4 with AN/SQQ-89(V)16. Modelling (general ASW principles, not sourced performance claims): an active VDS gives long detection ranges against quiet diesel and nuclear boats that passive arrays miss, at the price of advertising the frigate's presence at far greater range than it detects; the body can be put below the layer, which a hull sonar cannot do; streaming/recovery takes time and limits ship speed and manoeuvre. The frigate has no bow sonar, so with the VDS and towed array recovered it is acoustically blind except for its helicopter and sonobuoys. Status caveat for scenario builders: as of December 2026 no Constellation-class ship has been delivered (lead ship about 12 per cent complete in November 2025; four of six procured ships cancelled; successor FF(X) announced December 2025). Any scenario before about 2029-30 should not include this sensor in the US order of battle. Designation: the roster calls this AN/SQS-62. None of the pages opened this session (CRS R44972, Mer et Marine, Opex360, Wikipedia) uses that designation, so it is recorded as unverified rather than asserted.",
+      "sources": [
+        "crs-r44972-2026",
+        "meretmarine-captas4-2022",
+        "opex360-captas4-2024",
+        "wiki-captas-4",
+        "wiki-fr-captas-4",
+        "wiki-constellation-class",
+        "wiki-towed-array-sonar"
+      ]
+    },
+    {
+      "id": "US_SONAR_BQQ10",
+      "country": "US",
+      "category": "SONAR_BOW_SPHERE",
+      "designation": "AN/BQQ-10(V) Acoustic Rapid COTS Insertion (A-RCI) submarine sonar suite",
+      "nato_name": null,
+      "display_name": "AN/BQQ-10 A-RCI sonar suite (bow array, wide aperture flank arrays, HF arrays, towed arrays)",
+      "technology": "Open-architecture commercial-off-the-shelf sonar processing system that takes the inputs of every array on the boat — bow sphere or Large Aperture Bow array, hull/flank arrays, wide aperture arrays, high-frequency arrays and towed arrays — and is refreshed by periodic Technology Insertions (TI) and software builds. The designation covers the processing; the arrays differ by class.",
+      "frequency": "low to high (multi-array: low-frequency passive towed arrays, low/medium-frequency bow array passive and active, high-frequency chin and sail arrays)",
+      "mode": "both",
+      "role": "Primary sonar suite of every US attack and missile submarine: passive search, classification and tracking; active ranging; mine and ice avoidance (HF arrays); fire-control solution feed to the AN/BYG-1 combat system.",
+      "status": "In service fleet-wide. Began in November 1997 as a four-phase conversion of the legacy AN/BSY-1, AN/BQQ-5 and AN/BQQ-6 systems and is now the common sonar system; Lockheed Martin (Manassas, VA) is developer and manufacturer.",
+      "arrays": [
+        "Bow: spherical active/passive array on Los Angeles, Seawolf and Virginia Block I-II; from Virginia Block III (SSN-784) a horseshoe-shaped, water-backed Large Aperture Bow (LAB) array with a passive array and a medium-frequency active array replaces the air-backed sphere",
+        "Flank: wide aperture passive arrays — on Virginia a lightweight fibre-optic wide aperture array (LWWAA) of three flat panels low on each side; AN/BQG-5 wide aperture flank array on late Los Angeles boats; wide aperture array on Seawolf",
+        "High-frequency: chin-mounted and sail-mounted HF active arrays (Virginia), HF sail/keel arrays for mine and ice avoidance, AN/BQS-15 / MIDAS on 688I",
+        "Towed: one fat-line tactical array (TB-16, being replaced by TB-34A) and one thin-line long-range search array (TB-23 / TB-29 / TB-29A / TB-29C / TB-33) — see US_SONAR_TB29"
+      ],
+      "detection_range_km": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public detection-range figures exist for US submarine sonar. Passive range is a function of the target's radiated noise, own-boat speed and self-noise, array gain and the propagation path; published sources give only qualitative statements. Any range a simulation uses is a game assumption."
+      },
+      "flank_array_panels_per_side": {
+        "value": 3,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navaltech-nssn-virginia",
+          "wiki-virginia-class-submarine"
+        ],
+        "note": "Virginia class LWWAA: three large fibre-optic array panels on each side of the hull (six in all)."
+      },
+      "first_lab_hull": {
+        "value": 784,
+        "unit": "hull number",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-virginia-class-submarine"
+        ],
+        "note": "Large Aperture Bow array standard from SSN-784 (first Block III boat) onward; about 40 per cent of the bow was redesigned. Single (Wikipedia) source for the hull number."
+      },
+      "programme_start_year": {
+        "value": 1997,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-bqq10",
+          "fas-dod101-ssn688"
+        ],
+        "note": "A-RCI Phase I (towed-array processing) began November 1997; Phase II (towed and hull arrays) FY1999; Phase III (spherical array, replacing the DIMUS beamformer) FY2000; Phase IV (HF sonar on 688I) FY2000."
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "fitted_to": [
+        "US_SSN_VIRGINIA",
+        "US_SSN_VIRGINIA_V",
+        "US_SSN_LA",
+        "US_SSN_SEAWOLF",
+        "US_SSGN_OHIO",
+        "US_SSBN_OHIO"
+      ],
+      "notes": "The key idea for a simulation: US submarine sonar advantage since the late 1990s has come less from new wet-end hardware than from processing. A-RCI put commercial processors behind the existing arrays (FAS: a single A-RCI multi-purpose processor has as much computing power as the entire 688/688I fleet combined had) and allowed regular algorithm and hardware refresh, restoring a detection advantage against quieter submarines that the closed AN/BSY-1/BSY-2 systems could not exploit. All classes therefore share essentially the same processing; what differs is aperture: Seawolf and Virginia have larger/wider arrays (wide aperture flank arrays are the passive-ranging aperture — a general sonar principle, not a sourced performance claim) than the Los Angeles class; Virginia Block III+ uses the LAB array instead of a sphere. Naval Technology gives the fitted standard as AN/BQQ-10(V4) on Los Angeles, Seawolf and Virginia. Arrays and arcs: the bow array is blind astern (the \"baffles\"); towed arrays cover that arc and provide the longest-range low-frequency passive detection but need steady course and moderate speed; flank arrays give rapid passive range; HF chin/sail arrays are short-range active sets for mines, ice and close-quarters navigation. Active transmission from the bow array is available but gives the boat away. Fit: Military & Aerospace Electronics lists A-RCI for Virginia, Seawolf and Los Angeles SSNs and Ohio SSBN/SSGNs. Columbia-class fit is not stated in the sources opened, so US_SSBN_COLUMBIA is not listed. Roster note: \"Large Aperture Bow array\" applies only to Virginia Block III and later; earlier boats keep the spherical array.",
+      "sources": [
+        "fas-bqq10",
+        "fas-bqq5",
+        "fas-dod101-ssn688",
+        "fas-dod101-nssn",
+        "milaero-arci-2015",
+        "milaero-tb34a-2026",
+        "milaero-virginia-eo-sonar-2024",
+        "navaltech-nssn-virginia",
+        "navaltech-los-angeles",
+        "navaltech-seawolf",
+        "wiki-virginia-class-submarine",
+        "wiki-los-angeles-class-submarine",
+        "kopp-towed-array-2009"
+      ]
+    },
+    {
+      "id": "US_SONAR_BQQ5",
+      "country": "US",
+      "category": "SONAR_BOW_SPHERE",
+      "designation": "AN/BQQ-5 (A-E) sonar suite with AN/BQS-13 bow spherical array",
+      "nato_name": null,
+      "display_name": "AN/BQQ-5 bow spherical array sonar (Los Angeles class)",
+      "technology": "Bow-mounted spherical transducer array (AN/BQS-13) with low-frequency passive and active search-and-attack modes, plus conformal passive hull hydrophones and two towed arrays; original digital (DIMUS) beamforming on AN/UYK-series computers. Supplied by IBM.",
+      "frequency": "low (FAS: \"low frequency passive and active search and attack sonar\"); numeric band not published",
+      "mode": "both",
+      "role": "Original integrated sonar suite of the Los Angeles class (and, earlier, the Sturgeon class): passive search and tracking, active attack sonar, input to the fire-control system.",
+      "status": "Legacy designation. The BQQ-5 processing has been replaced by AN/BQQ-10 A-RCI on surviving Los Angeles-class boats (Wikipedia: \"The AN/BQQ-5 system was replaced by the AN/BQQ-10 system\"; Naval Technology: boats upgraded to AN/BQQ-10(V4)). The wet end — the bow sphere and hull arrays — remains in the boats. Use US_SONAR_BQQ10 for the current configuration.",
+      "detection_range_km": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure. FAS and Wikipedia give only qualitative statements (the sphere sits in the bow, as far as possible from own-ship noise; the BQQ-5 hull array \"doubled the performance of its predecessors\")."
+      },
+      "spherical_array_transducers": {
+        "value": 1241,
+        "unit": "count",
+        "min": 1000,
+        "max": 1241,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-los-angeles-class-submarine",
+          "fas-dod101-ssn688"
+        ],
+        "note": "Wikipedia: the BQS-11/12/13 spherical arrays have 1,241 transducers. FAS independently describes the sphere as \"an array of over 1,000 hydrophones\". Sphere diameter is not given in the sources opened."
+      },
+      "conformal_hull_array_hydrophones": {
+        "value": 156,
+        "unit": "count",
+        "min": 104,
+        "max": 156,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-los-angeles-class-submarine"
+        ],
+        "note": "Wikipedia gives \"a conformal hull array with 104 to 156 hydrophones\" depending on variant; the upper figure is stored. Single encyclopaedia source."
+      },
+      "variants_count": {
+        "value": 5,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-los-angeles-class-submarine",
+          "navaltech-los-angeles"
+        ],
+        "note": "Five versions, BQQ-5A to BQQ-5E. Naval Technology lists BQQ-5D/E on the class; the 688I boats (SSN-751 on) had AN/BSY-1 with the BQQ-5E sensor system; BQQ-5E with TB-29 and CCS Mk 2 (the \"QE-2\" system) completed OPEVAL in FY1998."
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "fitted_to": [
+        "US_SSN_LA"
+      ],
+      "notes": "Treat this as the historical baseline for the 688 class rather than a separate modern sensor. Components per the sources: AN/BQS-13 bow sphere (active/passive); passive conformal hull hydrophones with AN/BQR-24 processing; narrowband frequency-line tracking; AN/BQS-15 close-range HF active sonar (also ice detection) and, on 688I, the MIDAS mine and ice avoidance sonar; AN/BQG-5 wide aperture flank array on some late boats; towed arrays TB-16 (fat line) and TB-23 or TB-29 (thin line). The BSY-1 combat system built around BQQ-5E on the 688I boats was a notoriously troubled programme; A-RCI replaced its closed processing from 1997 (Phase III replaced the spherical-array DIMUS beamformer in FY2000). For scenarios set before about 2000-2005 a Los Angeles boat should use BQQ-5-era performance (pre-A-RCI processing; how much poorer is not public); for 2026 use the BQQ-10 entry. Remaining class size is shrinking: Wikipedia's Los Angeles-class article is internally inconsistent (18 active in the infobox/table versus \"23 in commission, 4 inactive\" in the lead, as of 2026) — see the platform file for the count. Roster note: the roster names this \"AN/BQQ-5 spherical array (Los Angeles)\"; strictly the sphere is the AN/BQS-13 and BQQ-5 is the (now superseded) suite designation.",
+      "sources": [
+        "fas-bqq5",
+        "fas-bqq10",
+        "fas-dod101-ssn688",
+        "navaltech-los-angeles",
+        "wiki-los-angeles-class-submarine"
+      ]
+    },
+    {
+      "id": "US_SONAR_TB29",
+      "country": "US",
+      "category": "SONAR_TOWED",
+      "designation": "TB-29 / TB-29A / TB-29A CTA / TB-29C thin-line and TB-16 / TB-34A fat-line submarine towed arrays",
+      "nato_name": null,
+      "display_name": "TB-29A / TB-29C thin-line and TB-34A fat-line submarine towed arrays",
+      "technology": "Passive towed line arrays of hydrophones streamed on a tow cable. US submarines carry two: a \"fat-line\" tactical array (TB-16, being replaced by TB-34A) and a \"thin-line\" long-range search array (TB-23, then TB-29 / TB-29A / TB-29A CTA / TB-29C; a TB-33 thin line is also cited for Virginia). US boats stow towed arrays in an outboard tube along the hull and stream them from the tip of the starboard horizontal tail surface. Telemetry has moved from twisted pair to coaxial to commercial/compact (CTA) and fibre-optic.",
+      "frequency": "very low to low (thin-line TB-29 \"optimized for very-low-frequency long-range detection\"); fat line covers low to medium frequencies at shorter range",
+      "mode": "passive",
+      "role": "Longest-range passive search sensor of US submarines and coverage of the stern arc that the bow array cannot hear; fat-line array for tactical tracking, contact avoidance and shallow-water work at low speed; data processed by AN/BQQ-10 A-RCI.",
+      "status": "In service. TB-29A is the COTS-telemetry production version of the mid-1990s TB-29; TB-29A CTA (compact towed array telemetry) ordered for Virginia class from 2015; TB-29C (416 channels, same form factor and acoustic performance as TB-29A, better reliability) ordered from L3Harris in January 2026 for delivery by September 2028; TB-34A fat line ordered January 2026 (work complete July 2028) to replace TB-16.",
+      "detection_range_km": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public detection-range figure for any US submarine towed array. Kopp (2009) says generically that a good towed array can detect propeller noise \"from distances of up to hundreds of kilometres\" under favourable propagation, and that US trials in 1964-65 detected a snorkelling submarine at 60 nautical miles — historical context, not TB-29 data. Against a modern quiet SSK on battery the range collapses to a small fraction of that."
+      },
+      "tb29_length_m": {
+        "value": 825,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "milaero-tb34a-2026"
+        ],
+        "note": "TB-29 thin-line array \"about 825 meters long\" (acoustic section; excludes tow cable). Single trade-press source."
+      },
+      "tb29_diameter_mm": {
+        "value": 38,
+        "unit": "mm",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "milaero-tb34a-2026"
+        ],
+        "note": "TB-29 diameter 3.8 cm."
+      },
+      "tb29c_channels": {
+        "value": 416,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "milaero-tb29c-2026"
+        ],
+        "note": "\"The TB-29C is a 416 channel thin line towed array\" with acoustic performance equivalent to the TB-29A."
+      },
+      "tb34a_length_m": {
+        "value": 75,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "milaero-tb34a-2026"
+        ],
+        "note": "TB-34A fat-line tactical array: 75 m long."
+      },
+      "tb34a_diameter_mm": {
+        "value": 75,
+        "unit": "mm",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "milaero-tb34a-2026"
+        ],
+        "note": "TB-34A diameter 7.5 cm."
+      },
+      "tb16_length_m": {
+        "value": 73,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-tb16"
+        ],
+        "note": "FAS: TB-16 acoustic array 240 ft long (73 m), about 3.5 in (89 mm) in diameter, 1,400 lb."
+      },
+      "tb16_tow_cable_m": {
+        "value": 732,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-tb16"
+        ],
+        "note": "FAS: TB-16 towed on a 2,400 ft (732 m) cable, 0.37 in diameter, weighing 450 lb."
+      },
+      "tow_cable_length_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [],
+        "note": "Thin-line tow-cable length is not stated for TB-29. FAS says Navy coaxial tow cables of this generation (TB-23, TB-29, SQR-19) are \"one to two kilometers in length\"."
+      },
+      "fitted_to": [
+        "US_SSN_VIRGINIA",
+        "US_SSN_VIRGINIA_V",
+        "US_SSN_LA",
+        "US_SSN_SEAWOLF",
+        "US_SSGN_OHIO",
+        "US_SSBN_OHIO"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "US_SSN_VIRGINIA",
+          "note": "TB-16 or TB-34 fat line plus TB-29(A)/TB-29A CTA/TB-29C or TB-33 thin line (Naval Technology: TB-16 and \"Lockheed Martin TB-29A thin line towed array\")."
+        },
+        {
+          "platform_id": "US_SSN_LA",
+          "note": "TB-16 fat line (replaced TB-12) plus TB-23 or TB-29/TB-29A thin line; TB-34A replaces TB-16."
+        },
+        {
+          "platform_id": "US_SSN_SEAWOLF",
+          "note": "TB-16 \"surveillance\" and TB-29 \"tactical\" towed arrays per Naval Technology; TB-34A replaces TB-16."
+        },
+        {
+          "platform_id": "US_SSBN_OHIO",
+          "note": "FAS: BQQ-5E with TB-29 and CCS Mk 2 (QE-2) was specified as functionally equivalent for the Los Angeles and Ohio classes; the TB-29A CTA architecture is described as usable on attack, cruise-missile and ballistic-missile submarines. Exact current array per hull not published."
+        }
+      ],
+      "notes": "Employment a simulation should capture: (1) the thin-line array is the submarine's long-range, low-frequency passive ear — optimised for very low frequencies and usable at higher tow speeds than the fat line; (2) the fat-line array is the tactical array, designed for ASW and contact avoidance in shallow coastal water at low towing speed; (3) arrays must be streamed before use and constrain manoeuvre; (4) a single line array has a left/right bearing ambiguity that needs a course change to resolve (general sonar principle), and FAS notes beam-forming is unavailable while manoeuvring (down-time up to 50 per cent for older arrays); (5) towed arrays are the only sensor covering the baffles astern. Lineage (Kopp): TB-16 from the 1970s across the fleet, TB-23 thin line in the mid-1980s, TB-29 in the mid-1990s, TB-29A as a COTS upgrade for 688I and Virginia. TB-29 \"is longer than the thin-line TB-23 and has a sensor location system\" (FAS). Builders: L3Harris Maritime (formerly L-3 Chesapeake Sciences, Millersville, MD) and Lockheed Martin RMS (Liverpool, NY). A twin-line TB-29A array is also the receive array of the SURTASS ocean-surveillance ships (see US_SOSUS_IUSS). The later versions are about reliability and cost rather than acoustics: TB-29A CTA is described as \"a reliability improvement array\" with lower sensor power, smaller internal components, tighter bend radius and lower production cost, and TB-29C keeps TB-29A acoustic performance with better reliability and less obsolescence. Roster note: the roster names \"TB-29A / TB-34\"; the current production designations are TB-29C (thin line) and TB-34A (fat line), with TB-16 still in service.",
+      "sources": [
+        "fas-tb29",
+        "fas-tb23",
+        "fas-tb16",
+        "fas-bqq5",
+        "milaero-tb29a-cta-2017",
+        "milaero-tb29c-2026",
+        "milaero-tb34a-2026",
+        "milaero-icp-2023",
+        "kopp-towed-array-2009",
+        "navaltech-nssn-virginia",
+        "navaltech-los-angeles",
+        "navaltech-seawolf",
+        "wiki-virginia-class-submarine",
+        "wiki-los-angeles-class-submarine",
+        "wiki-towed-array-sonar"
+      ]
+    },
+    {
+      "id": "US_SONAR_AQS22",
+      "country": "US",
+      "category": "SONAR_DIPPING",
+      "designation": "AN/AQS-22 Airborne Low Frequency Sonar (ALFS)",
+      "nato_name": null,
+      "display_name": "AN/AQS-22 ALFS dipping sonar",
+      "technology": "Helicopter dipping (dunking) sonar: a transducer array lowered on a cable from a hovering helicopter, with active and passive modes at low frequency. Raytheon is the US prime; developed jointly with Thales.",
+      "frequency": "low (numeric band not published in the sources opened)",
+      "mode": "both",
+      "role": "Primary localisation and attack sonar of the MH-60R: rapid active re-detection and tracking of a submarine datum generated by ship sonar, towed array, sonobuoys or maritime patrol aircraft, at depths chosen to suit the day's sound-speed profile.",
+      "status": "In service on the MH-60R Seahawk (US Navy and export customers).",
+      "detection_range_km": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No detection-range figure was found in the sources opened this session (Airforce Technology and Wikipedia give none). Manufacturer and Navy fact-sheet figures exist but could not be opened; left null rather than quoted from memory."
+      },
+      "max_operating_depth_m": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Cable length / maximum transducer depth not stated in the sources opened this session."
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "fitted_to": [
+        "US_HELO_MH60R"
+      ],
+      "notes": "Qualitative points that are safe to model (general ASW principles rather than sourced AQS-22 data): a dipping sonar is used from the hover, so the helicopter alternates dip-listen/ping-sprint cycles; because the transducer is lowered on a cable it can be placed above or below the layer (\"deployable to depths appropriate to daily conditions\"), unlike a hull sonar; being off-board and mobile it is immune to own-ship noise and unpredictable to the submarine, which cannot counter-detect the helicopter itself; active pings are, however, counter-detectable by the target. The MH-60R combines ALFS with a sonobuoy launcher, the APS-147/153 radar (automatic periscope detection) and ALQ-210 ESM. Data gap: frequency band, source level, cable depth and detection range are not recorded here because no page stating them could be opened during this task (web search was unavailable; RTX, Thales, Navy and NAVAIR pages returned errors). Wikipedia describes it only as \"a more advanced AN/AQS-22 advanced airborne low-frequency sonar (ALFS) jointly developed by Raytheon & Thales\", citing Airforce Technology.",
+      "sources": [
+        "aft-mh60r",
+        "wiki-sh60"
+      ]
+    },
+    {
+      "id": "US_SOSUS_IUSS",
+      "country": "US",
+      "category": "SONAR_TOWED",
+      "subcategory": "Wide-area undersea surveillance: fixed seabed hydrophone arrays (SOSUS / Fixed Distributed System), mobile SURTASS towed arrays on T-AGOS ships, and the SURTASS LFA low-frequency active source. The schema has no fixed-array category; SONAR_TOWED is used for the mobile element.",
+      "designation": "Integrated Undersea Surveillance System (IUSS): SOSUS / FDS fixed arrays, SURTASS, SURTASS LFA / CLFA",
+      "nato_name": null,
+      "display_name": "IUSS - SOSUS, SURTASS and SURTASS LFA",
+      "technology": "Passive low-frequency hydrophone arrays on the seabed in the deep sound channel, cabled to shore processing facilities (SOSUS; later the Fixed Distributed System), plus long passive towed arrays streamed from slow, quiet ocean-surveillance ships (SURTASS; twin-line TB-29A array on current ships), plus a vertical line array of low-frequency active projectors (LFA / Compact LFA) for bistatic active detection of quiet submarines. Common shore/ship processing via the Integrated Common Processor.",
+      "frequency": "low (passive narrowband LOFAR historically about 100-150 Hz; LFA active source 100-500 Hz)",
+      "mode": "both",
+      "role": "Ocean-basin-scale cueing: detect, classify and coarsely localise submarines (and surface ships) at very long range and hand the datum to maritime patrol aircraft, submarines and surface ASW forces for localisation and attack. It is a theatre cueing network, not a targeting sensor.",
+      "status": "In service, reduced from Cold War scale. Fixed arrays were consolidated in the 1990s (several placed in standby; processing concentrated at Naval Ocean Processing Facilities Dam Neck, Virginia and Whidbey Island, Washington). Mobile leg: five SURTASS ships — four Victorious class (T-AGOS 19-22) and USNS Impeccable (T-AGOS 23) — to be replaced by up to seven T-AGOS 25 Explorer-class ships (Austal USA; none delivered as of the sources opened).",
+      "detection_range_km": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No current figure is public. Historical open-source statements: SOSUS could detect sources of \"less than a single watt\" at ranges of \"several hundred kilometres\" in deep-sound-channel conditions (Wikipedia); a 1978 press report had two Yankee-class boats held about 1,200 miles out in the Atlantic. These are Cold War figures against noisy boats; against modern quiet submarines passive range is far shorter, which is why LFA active exists. Bearing accuracy from a single array was 2-5 degrees of beam width, so fixes need crossing bearings."
+      },
+      "surtass_array_length_m": {
+        "value": 1500,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-surtass"
+        ],
+        "note": "SURTASS passive towed array length 1,500 m (4,900 ft). Wikipedia only; refers to the single-line array — current ships use a twin-line TB-29A array whose dimensions are not public."
+      },
+      "surtass_array_depth_m": {
+        "value": 460,
+        "unit": "m",
+        "min": 150,
+        "max": 460,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-surtass"
+        ],
+        "note": "Operational array depth 150-460 m (500-1,500 ft); the upper bound is stored."
+      },
+      "surtass_min_tow_speed_kn": {
+        "value": 3.2,
+        "unit": "kn",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-surtass"
+        ],
+        "note": "Minimum tow speed about 6 km/h (3.2 kn) through the water to keep the array horizontal. Surveillance patrols are run at very low speed."
+      },
+      "lfa_frequency_hz": {
+        "value": null,
+        "unit": "Hz",
+        "min": 100,
+        "max": 500,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-surtass"
+        ],
+        "note": "LFA source frequency \"between 100 and 500 Hz\" with about 30 Hz signal bandwidth (Wikipedia). No single operating frequency is published, so only the range is stored."
+      },
+      "lfa_source_level_db": {
+        "value": 215,
+        "unit": "dB re 1 uPa at 1 m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-surtass"
+        ],
+        "note": "About 215 dB per projector (Wikipedia, citing the Navy/NOAA LFA final report, which could not be opened). The combined array level is higher."
+      },
+      "lfa_projectors": {
+        "value": 18,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-surtass"
+        ],
+        "note": "Vertical line array of up to 18 source projectors suspended below the ship, array centre at about 120 m depth. Ping length 6-100 s, typically every 6-15 minutes, duty cycle 7.5-10 per cent."
+      },
+      "lfa_system_weight_t": {
+        "value": 155,
+        "unit": "t",
+        "min": 64,
+        "max": 155,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-surtass"
+        ],
+        "note": "Original LFA on USNS Impeccable weighs 155 t; the Compact LFA (CLFA) for the smaller Victorious class weighs 64 t (installed on Able 2008, Effective 2011, Victorious 2012)."
+      },
+      "surtass_ships_in_service": {
+        "value": 5,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-tagos25",
+          "wiki-surtass"
+        ],
+        "note": "Four Victorious-class SWATH ships (T-AGOS 19-22, in service 1991-93) and USNS Impeccable (T-AGOS 23, in service 2000), per Naval Technology (May 2023). Not re-verified against the 2026 MSC inventory (site blocked)."
+      },
+      "tagos25_planned": {
+        "value": 7,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-tagos25",
+          "wiki-explorer-class-tagos"
+        ],
+        "note": "Up to seven T-AGOS 25 Explorer-class ships under a contract worth about US$3.2 bn with options (Austal USA, awarded May 2023); lead ship estimated at US$789.6 m. First two named USNS Don Walsh (T-AGOS 25) and USNS Victor Vescovo (T-AGOS 26) in January 2025. Wikipedia lists none building or completed; Naval Technology's 2023 expectation of lead-ship delivery in 2025 has clearly slipped."
+      },
+      "surveillance_ship_speed_kn": {
+        "value": 9.6,
+        "unit": "kn",
+        "min": 9.6,
+        "max": 20,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-victorious-class",
+          "wiki-usns-impeccable",
+          "navaltech-tagos25"
+        ],
+        "note": "Maximum speed: Victorious class 9.6 kn (Wikipedia), Impeccable 12 kn (Wikipedia), T-AGOS 25 design 20 kn (Naval Technology). Speed while towing is far lower."
+      },
+      "first_operational_array_year": {
+        "value": 1952,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-sosus"
+        ],
+        "note": "First full operational SOSUS array (1,000 ft, 40 hydrophones) laid off Eleuthera, Bahamas, January 1952; later production arrays 1,800 ft. Renamed IUSS in the mid-1980s when SURTASS joined the fixed system; mission declassified 1991."
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "fitted_to": [],
+      "notes": "How it works for a wargame: IUSS provides the \"something is out there, roughly here\" cue. Fixed arrays (SOSUS, and the later Fixed Distributed System, IOC 1996) sit at choke points and along ocean-basin margins; data go by cable to shore, where analysts and automated processing produce contact reports (LOFAR-gram narrowband analysis). Positions are areas of probability, not fire-control solutions — a P-8A, SSN or surface group must be sent to re-detect and localise, and there is a delay between detection and a usable cue (size of the area and length of the delay are not public; any values are game assumptions). SURTASS ships are slow Military Sealift Command vessels (towing at a few knots; 10-12 kn maximum for the existing hulls) that tow a long passive array (now a twin-line TB-29A array) and relay data by satellite to shore; four of the five also carry a low-frequency active source (LFA on Impeccable, Compact LFA on three Victorious-class ships), giving active detection of quiet diesel submarines at ranges no tactical sonar can match, but announcing the ship's presence over a very wide area. They are vulnerable to harassment: in March 2009 Chinese vessels shadowed USNS Impeccable about 75 miles south of Hainan, blocked her path and tried to snag the towed array with a grappling hook; a destroyer was sent to escort her. History relevant to credibility: SOSUS tracked the first Soviet nuclear submarine through the GIUK gap in July 1962 and helped locate Thresher and Scorpion; its effectiveness was badly compromised when the Walker spy ring passed operational details to the USSR. Post-Cold War the fixed system was drawn down (Bermuda, Adak, Keflavik closed; others put in standby) and emphasis moved to FDS, deployable arrays and SURTASS. The current state of the fixed arrays in the Western Pacific is not public. Modelling suggestion: represent IUSS as a theatre-level probabilistic cueing layer with coarse position error and time delay, strongest in deep water along known barrier lines, weakest in shallow marginal seas; represent SURTASS LFA ships as discrete, slow, high-value units. Roster note: the id says SOSUS but the system has been formally called IUSS since the 1980s; \"SOSUS\" survives as the name of the fixed element.",
+      "sources": [
+        "wiki-sosus",
+        "wiki-surtass",
+        "fas-irp-sosus",
+        "fas-irp-surtass",
+        "milaero-icp-2023",
+        "navaltech-tagos25",
+        "wiki-explorer-class-tagos",
+        "wiki-usns-impeccable",
+        "wiki-victorious-class"
+      ]
+    },
+    {
+      "id": "US_ESM_SLQ32",
+      "country": "US",
+      "category": "ESM",
+      "designation": "AN/SLQ-32(V)6 electronic support (SEWIP Block 1B2 / 1B3 / Block 2) - receive side",
+      "nato_name": null,
+      "display_name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+      "technology": "Passive radar-band intercept, direction-finding and identification system. SEWIP Block 2 (Lockheed Martin) replaces the legacy SLQ-32 receive arrays with a new unified receive array and upgraded antennas, giving interferometric geolocation and far better identification and classification of emitters, with an open combat-system interface. (V)6 = Block 1B2 (specific emitter identification) + Block 1B3 (high-gain high-sensitivity adjunct) + Block 2 (electronic support).",
+      "band": "Radar bands; numeric frequency coverage not published in the sources opened",
+      "role": "Shipboard electronic support: early warning, identification and bearing of radar emitters — above all anti-ship missile seekers and targeting radars — to cue soft-kill (Nulka, chaff, jamming) and hard-kill defences and to contribute to the surface picture without radiating.",
+      "status": "In service and the fleet standard. Block 2 first went to sea on an Arleigh Burke destroyer in 2014 (also tested on USS Freedom in December 2014) and is in full-rate production. The (V)7 (SEWIP Block 3, Northrop Grumman) adds an AESA electronic-attack subsystem on top of the same Block 2 receive side — see weapon entry US_ECM_SLQ32.",
+      "instrumented_range_km": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Passive system: no instrumented range. It detects an emitter when it has line of sight to it and the emitter is radiating, so against sea-skimming missiles the practical limit is the radar horizon between the antenna and the missile; against high-altitude or high-power emitters it can intercept well beyond the ship's own radar range. FAS says of the legacy system only that it detects \"high-altitude threats and missile threats at the radar horizon\"."
+      },
+      "range_vs_targets": [
+        {
+          "target": "sea-skimming anti-ship missile with active radar seeker",
+          "range_km": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Radar-horizon limited; no published figure. Depends on antenna height and missile altitude and on when the seeker switches on."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "bearing_accuracy_deg": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published; the Block 2 unified array uses interferometry for geolocation, which implies finer bearing accuracy than the legacy SLQ-32 (inference, not a published figure)."
+      },
+      "fitted_to": [
+        "US_CVN_FORD",
+        "US_CVN_NIMITZ",
+        "US_CG_TICONDEROGA",
+        "US_DDG_ZUMWALT",
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III",
+        "US_LPD_SANANTONIO",
+        "US_FFG_CONSTELLATION",
+        "US_LCS_INDEPENDENCE"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "US_DDG_BURKE_III",
+          "note": "USS Jack H. Lucas (first Flight III) was delivered with SEWIP Block 2, i.e. (V)6, not Block 3."
+        },
+        {
+          "platform_id": "US_DDG_BURKE_IIA",
+          "note": "(V)6 on many hulls (first seen on USS Carney, Flight I, in 2018 reporting; USS Gridley shown with the Block 2 enclosure and no jammers). (V)7 so far on USS Pinckney (DDG-91, fielded September 2023) with DDG-91/93/95/97 as the lead DDG MOD 2.0 ships and about 20 Flight IIA ships planned."
+        },
+        {
+          "platform_id": "US_LCS_INDEPENDENCE",
+          "note": "Scaled \"SEWIP Lite\" AN/SLQ-32C(V)6 with somewhat reduced capability; Freedom-variant LCS use a different ESM suite."
+        },
+        {
+          "platform_id": "US_FFG_CONSTELLATION",
+          "note": "Planned fit; no ship delivered."
+        }
+      ],
+      "associated_systems": [
+        {
+          "weapon_id": "US_ECM_SLQ32",
+          "note": "Electronic-attack side: legacy (V)3/(V)4 jammers retained with Block 2 on (V)6 ships that had them; SEWIP Block 3 AESA jammer on (V)7."
+        },
+        {
+          "weapon_id": "US_DECOY_NULKA",
+          "note": "Block 2 back end ties into the decoy control system."
+        },
+        {
+          "weapon_id": "US_DECOY_SRBOC",
+          "note": "All SLQ-32 variants except (V)4 work with the Mk 36 decoy launching system."
+        }
+      ],
+      "notes": "Background: the original AN/SLQ-32 (1970s, Raytheon) came as (V)1 (ES, one band), (V)2 (wider ES — early warning, identification, direction-finding of targeting radars), (V)3 (adds jamming of targeting and missile-seeker radars), (V)4 (two (V)3s for carriers) and (V)5 ((V)2 plus the \"Sidekick\" jammer after the 1987 Stark incident). SEWIP is the incremental replacement: Block 1 (displays, processing, specific emitter ID, HGHS), Block 2 (new receiver/antenna = this entry), Block 3 (new AESA electronic attack; 16 AESAs, four per quadrant, also capable of some ESM, communications and simple radar functions), with a Block 4 electro-optic/infrared element proposed. What Block 2 buys in a simulation: earlier and more reliable detection, identification and geolocation of emitters — \"see the enemy before being seen\" in Lockheed Martin's words — and automatic hand-off to decoys. It is entirely passive and is the main way a ship operating under emission control builds a picture. It cannot detect a missile whose seeker is off, an imaging-infrared or passive anti-radiation missile, or anything below the radar horizon. Jamming caveat: (V)6 does not by itself add a new jammer. By inference from the reporting (USS Gridley is shown with the Block 2 enclosure and no jammers), ships that had (V)2 (ES only) remain ES-only with Block 2; ships with (V)3/(V)4 keep their legacy electronic attack until they receive Block 3 ((V)7) or the planned Scaled Onboard Electronic Attack (new start FY2024, procurement after development completes in FY2026). Fit list is from The War Zone (April 2024): Block 2 on Ford and Nimitz carriers, Ticonderoga cruisers, Zumwalt and Arleigh Burke destroyers and San Antonio LPDs, planned for Constellation, and a version on Coast Guard Legend-class cutters. Wasp/America-class amphibious ships are not in that list and are therefore not in fitted_to (the Wasp class carried (V)3 per the 1998 FAS table); verify against the platform files.",
+      "sources": [
+        "wiki-slq32",
+        "fas-slq32",
+        "twz-sewip-b2-carney-2018",
+        "twz-sewip-b3-2021",
+        "twz-pinckney-sewip-2023",
+        "twz-soea-2024",
+        "navaltech-burke",
+        "wiki-arleigh-burke-class"
+      ]
+    },
+    {
+      "id": "US_ESM_BLQ10",
+      "country": "US",
+      "category": "ESM",
+      "designation": "AN/BLQ-10(V) submarine electronic warfare support system",
+      "nato_name": null,
+      "display_name": "AN/BLQ-10 submarine ESM",
+      "technology": "Passive, mast-mounted radar- and communications-band intercept system (Lockheed Martin, Syracuse NY). Open-architecture COTS processing refreshed by Technology Insertions every two years; processes signals collected by the imaging/photonics mast or periscope antennas at periscope depth. Includes a low-probability-of-intercept radar intercept subsystem (added 2008) and the Improved Communications Acquisition and Direction Finding (ICADF) system (added 2010).",
+      "band": "Radar and communications bands; numeric frequency coverage not published",
+      "role": "Automatic detection, classification, localisation and identification of radar and communications emitters: threat warning to avoid counter-detection and collision at periscope depth, target counting/localisation for prosecution, and intelligence, surveillance and reconnaissance collection for the fleet.",
+      "status": "In service. Standard on Virginia, Los Angeles and Seawolf SSNs and Ohio SSGNs; planned for Columbia-class SSBNs; not fitted to the existing Ohio-class SSBNs. Under a potential US$970.1 million ten-year contract (February 2019) covering TI-20, TI-22 and TI-24.",
+      "instrumented_range_km": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Passive system; no published range. Usable only with a mast above the surface (periscope depth), so intercept range against surface and airborne radars is line-of-sight from a mast a few metres above the sea — typically well beyond the range at which that radar can detect the mast."
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "technology_insertion_interval_years": {
+        "value": 2,
+        "unit": "years",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "milaero-blq10-2024a",
+          "milaero-blq10-2024b"
+        ],
+        "note": "Hardware and software technology insertions every two years: TI-20 (Virginia/Columbia new construction and in-service Virginia), TI-22 (in-service Los Angeles, Seawolf and Ohio SSGN), TI-24 (Virginia/Columbia new construction and Virginia modernisation)."
+      },
+      "fitted_to": [
+        "US_SSN_VIRGINIA",
+        "US_SSN_VIRGINIA_V",
+        "US_SSN_LA",
+        "US_SSN_SEAWOLF",
+        "US_SSGN_OHIO",
+        "US_SSBN_COLUMBIA"
+      ],
+      "notes": "In a simulation this is the sensor that tells a submarine at periscope depth (a) whether a radar is illuminating its mast strongly enough to detect it — the counter-detection warning that decides when to pull the mast down — and (b) who is out there: it classifies and bearing-locates radars and communications, allowing a submarine to build a surface and air picture and to contribute to targeting (bearings-only, refined by sonar or periscope) without radiating. Naval Technology describes the Virginia fit as providing \"full spectrum radar processing, automatic threat warning and situation assessment\"; on Virginia an ESM array is integrated in the AN/BVS-1 photonics masts and a dedicated EW mast is carried. Limits: no use below periscope depth; exposing a mast is itself a detection risk against periscope-detection radars (P-8, MH-60R APS-153 types); bearings only from a single platform. The legacy Los Angeles-class ESM fit (BRD-7 direction finder, WLR-8(V)2 and WLR-10 receivers, per Naval Technology) is superseded: the contract reporting lists BLQ-10 (TI-22) for in-service Los Angeles-class boats. Columbia is listed because the sources name it as a planned recipient; the class is not yet in service.",
+      "sources": [
+        "milaero-blq10-2024a",
+        "milaero-blq10-2024b",
+        "navaltech-nssn-virginia",
+        "navaltech-los-angeles",
+        "wiki-virginia-class-submarine",
+        "milaero-virginia-eo-sonar-2024"
+      ]
+    },
+    {
+      "id": "US_EO_MK20",
+      "country": "US",
+      "category": "EO_IR",
+      "designation": "Mk 20 Mod 0 / Mod 1 Electro-Optical Sensor System (EOSS); Shipboard Panoramic Electro-Optic/Infrared (SPEIR, in development); AN/BVS-1 photonics mast (submarines)",
+      "nato_name": null,
+      "display_name": "Mk 20 EOSS, SPEIR and AN/BVS-1 photonics mast",
+      "technology": "Three different electro-optical systems grouped by the roster. (1) Mk 20 EOSS: stabilised (fibre-optic gyro) above-deck director with daylight/visual imager, thermal imager and a separate eye-safe diode-pumped laser rangefinder, built by L3Harris KEO (Northampton, MA) as the successor to the Kollmorgen Mk 46 optical sight. (2) SPEIR: developmental 360-degree passive infrared search-and-track / situational-awareness system with wide- and narrow-field-of-view sensors (L3Harris prime, with Lockheed Martin and BAE Systems). (3) AN/BVS-1: non-hull-penetrating photonics mast with colour, high-resolution monochrome/low-light and infrared cameras, an infrared laser rangefinder and an integrated ESM array, signals carried by optical fibre to the control room.",
+      "band": "visible, infrared (thermal), laser rangefinder",
+      "role": "Mk 20: check sight and targeting sensor of the Mk 34 gun weapon system (5-inch gun) for anti-surface, anti-air and naval gunfire support, plus visual identification, kill assessment, navigation and passive night surveillance. SPEIR: passive detection and cueing against anti-ship cruise missiles, fast attack craft, fast inshore attack craft and UAVs. AN/BVS-1: the submarine's \"periscope\" — visual/IR search, identification, ranging and ESM at periscope depth.",
+      "status": "Mk 20 EOSS: in service — L-3 KEO has built EOSS since winning the Ticonderoga cruiser modernisation contract in 2005; Mk 20 Mod 0 on cruisers and destroyers, lighter Mod 1 replacing the Mk 46 Mod 1 on some Arleigh Burke destroyers and listed for Flight III; also on Coast Guard cutters. SPEIR: in development under a 2022 contract worth up to US$593.1 million through March 2031; not yet a fleet standard. AN/BVS-1: in service on every Virginia-class boat (two per boat) since 2004.",
+      "instrumented_range_km": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No range figures are released for any of the three. L3Harris declined to give Mk 20 performance; the stated intent is to detect and track small targets \"beyond the range of the deck gun in most conditions\" (The War Zone notes the 5-inch gun reaches nearly 15 miles). All are optical systems limited by the horizon, weather, haze and sea state."
+      },
+      "range_vs_targets": [
+        {
+          "target": "small surface craft, Mk 20 EOSS, clear conditions",
+          "range_km": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Qualitative only: beyond deck-gun range in most conditions; horizon-limited."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. The Mk 20 is a single-line-of-sight director (one target at a time); SPEIR is intended for automatic multi-target panoramic detection and tracking."
+      },
+      "photonics_masts_per_submarine": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navaltech-nssn-virginia",
+          "fas-dod101-nssn",
+          "wiki-virginia-class-submarine"
+        ],
+        "note": "Two AN/BVS-1 photonics masts on each Virginia-class submarine in place of optical periscopes."
+      },
+      "mk20_gun_consoles_served": {
+        "value": 3,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "milaero-mk20-2021",
+          "milaero-mk20-2022"
+        ],
+        "note": "The Mk 20 interface electronics unit connects to as many as two gun computers and three gun consoles, passing video, target bearing and range and status."
+      },
+      "fitted_to": [
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III",
+        "US_CG_TICONDEROGA",
+        "US_SSN_VIRGINIA",
+        "US_SSN_VIRGINIA_V"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "US_DDG_BURKE_III",
+          "note": "Wikipedia's class infobox lists \"Mk 20 electro-optical sight system (Flight III)\"."
+        },
+        {
+          "platform_id": "US_DDG_BURKE_IIA",
+          "note": "Earlier Burkes were built with the Kollmorgen Mk 46 Mod 0/1 optical sight; \"some\" are being refitted with Mk 20 Mod 1. Per-hull status is not public, and Flight I/II ships may also be affected."
+        },
+        {
+          "platform_id": "US_CG_TICONDEROGA",
+          "note": "Mk 20 EOSS fitted under the cruiser modernisation programme (contract 2005)."
+        },
+        {
+          "platform_id": "US_SSN_VIRGINIA",
+          "note": "AN/BVS-1 photonics masts (Kollmorgen, now L3Harris KEO, on the Universal Modular Mast); to be replaced over time by low-profile photonics masts that look more like a conventional periscope."
+        }
+      ],
+      "notes": "Mk 20 EOSS in a game: it is not a search sensor. It is slewed onto a contact cued by radar or lookout, confirms identity (visual plus thermal), provides a laser range so the 5-inch gun can achieve first-round accuracy, and then confirms damage. It also lets a ship in emission control watch surface traffic at night with no radar transmitting, and fix its own position by lasing landmarks. Mod 1 has a wider field of view and better resolution, weighs less than half as much as earlier systems, holds boresight after shock, and its sensor modules can be swapped at sea. Stowed, the head faces aft and down. The War Zone (2019) expected the Littoral Combat Ship to be the next platform and Wikipedia lists LCS and Legend-class cutters as users, but no better source was opened, so LCS is not in fitted_to. SPEIR: intended to give surface ships a passive, all-round infrared watch that can detect sea-skimming missiles and small boats without radiating, initially for Arleigh Burke destroyers, Ticonderoga cruisers and Constellation frigates and eventually carriers and amphibious ships. Treat as not operationally fielded in 2026 unless a scenario explicitly adds it; no performance data are public. AN/BVS-1: because the mast does not penetrate the pressure hull, the Virginia control room is not under the sail. The current masts have a distinctive shape, which is why low-profile replacements are planned. The sources opened describe photonics masts only for the Virginia class; older classes were built with optical periscopes and are not covered by this entry. Roster note: this id bundles a surface gun director, a developmental IRST and a submarine mast; a simulation should treat them as three separate sensors.",
+      "sources": [
+        "milaero-mk20-2021",
+        "milaero-mk20-2022",
+        "twz-mk20-oss-2019",
+        "wiki-mk34-gws",
+        "milaero-speir-2024",
+        "wiki-arleigh-burke-class",
+        "navaltech-nssn-virginia",
+        "fas-dod101-nssn",
+        "wiki-virginia-class-submarine",
+        "wiki-photonics-mast",
+        "milaero-virginia-eo-sonar-2024",
+        "navaltech-burke"
+      ]
+    },
+    {
+      "id": "US_RADAR_APG79",
+      "country": "US",
+      "category": "RADAR_AIRBORNE",
+      "designation": "AN/APG-79 (and AN/APG-79(V)4)",
+      "nato_name": null,
+      "display_name": "AN/APG-79 AESA radar (Super Hornet / Growler)",
+      "technology": "AESA (fixed array of gallium-arsenide transmit/receive modules; the smaller (V)4 for legacy Hornets uses gallium-nitride modules)",
+      "band": "X",
+      "role": "Multi-mode fire-control radar of the F/A-18E/F Block II/III and EA-18G: long-range air-to-air search and multi-target track, high-resolution synthetic-aperture ground mapping and sea-surface search, with air-to-air and air-to-surface modes interleaved near-simultaneously.",
+      "status": "In service. Low-rate production from September 2003, new-build aircraft from 2005, operational evaluation from July 2006, first squadron (VFA-213) safe-for-flight October 2006, operationally deployed 2008. Fitted to all Block II/III Super Hornets and EA-18Gs and retrofitted to 135 Block I aircraft. Raytheon had delivered 100 by July 2008 and 250 by April 2011 against orders for more than 400.",
+      "instrumented_range_km": {
+        "value": 150,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "radartutorial-apg79",
+          "wiki-apg79"
+        ],
+        "note": "Radartutorial gives an instrumented range of 80 NM (about 150 km); Wikipedia says \"a range of up to 150 km ... tracking multiple targets simultaneously\". Both are secondary sources; Raytheon and the Navy publish no figure. Widely believed to be conservative."
+      },
+      "range_vs_targets": [
+        {
+          "target": "air target, 1 m2 (0 dBsm)",
+          "range_km": {
+            "value": 150,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "radartutorial-apg79"
+            ],
+            "note": "Radartutorial: \"The detection range against a target of 1 m2 (0 dBsm) is about 150 km.\" Secondary-source estimate, not an official figure; larger targets (bombers, AEW, large ships) would be detected further out and low-observable targets far closer."
+          }
+        },
+        {
+          "target": "large surface warship, sea-surface search mode",
+          "range_km": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published; limited in practice by radar horizon from the aircraft's altitude."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published in the sources opened (\"multiple targets simultaneously\")."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. AIM-120 is active-homing, so engagements are limited by missiles carried and datalink updates rather than by illuminator channels."
+      },
+      "tr_modules": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Transmit/receive module count is not stated in the sources opened this session."
+      },
+      "radars_ordered": {
+        "value": 400,
+        "unit": "count",
+        "min": 400,
+        "max": 537,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "compoundsemi-apg79-2007",
+          "wiki-apg79"
+        ],
+        "note": "Raytheon contracted for \"more than 400\" APG-79 radars as of 2007 at four to six per month; Wikipedia records 100 delivered by July 2008 with a contract for 437 more, and the 250th delivered April 2011. Current total not found."
+      },
+      "fitted_to": [
+        "US_FTR_FA18E",
+        "US_EW_EA18G"
+      ],
+      "notes": "What the AESA changes compared with the mechanically scanned APG-73 it replaced: electronic beam steering allows simultaneous air-to-air and air-to-ground operation; longer detection and tracking range, including against small targets such as cruise missiles; tracking of air targets beyond the reach of the aircraft's own missiles; and graceful degradation as individual modules fail. Reliability: DOT&E repeatedly criticised the radar in testing — the FY2013 report (as cited by Wikipedia) recorded \"poor reliability\" in operational testing, traced to software instability. A simulation should give early-2010s APG-79 a meaningful failure/degradation rate; the current reliability record was not found in the sources opened. Maritime use (modelling assumption, not a sourced statement): the radar's surface-search and mapping modes can target ships within the radar horizon, but long-range anti-ship targeting normally comes from E-2D, P-8A and other third-party tracks. The radar is complemented from 2025 by the podded ASG-34 IRST Block II (operational January 2025). AN/APG-79(V)4 is a scaled, GaN-based derivative chosen in December 2020 for US Navy and Marine Corps F/A-18C/D Hornets (and Canadian CF-18s); it is not Super Hornet equipment.",
+      "sources": [
+        "wiki-apg79",
+        "radartutorial-apg79",
+        "compoundsemi-apg79-2007",
+        "aft-fa18ef",
+        "wiki-fa18ef"
+      ]
+    },
+    {
+      "id": "US_RADAR_APG81",
+      "country": "US",
+      "category": "RADAR_AIRBORNE",
+      "designation": "AN/APG-81 radar with AN/AAQ-40 EOTS and AN/AAQ-37 DAS (F-35 sensor suite)",
+      "nato_name": null,
+      "display_name": "AN/APG-81 AESA radar, EOTS and DAS (F-35)",
+      "technology": "AESA (solid-state, no moving parts; array canted for low observability), fused with an internal electro-optical targeting system (FLIR, long-range IRST and laser designation behind a faceted low-observable window under the nose) and a six-sensor distributed-aperture infrared system giving spherical coverage",
+      "band": "X (widely reported; the band is not stated on the pages opened this session)",
+      "role": "Primary sensor of the F-35B/C: long-range active and passive air-to-air search and track-while-scan, ultra-high-resolution SAR mapping, ground and maritime moving-target modes, and use of the array as an electronic-warfare aperture (electronic support, electronic attack, electronic protection). EOTS provides passive IRST and laser targeting; DAS provides all-round missile warning, IR situational awareness and helmet imagery. All are fused with the ASQ-239 EW suite and shared over MADL.",
+      "status": "In service on all F-35 variants. Northrop Grumman (Linthicum, MD) had delivered more than 1,000 radars by December 2022. To be succeeded by the AN/APG-85 on Block 4 aircraft; DAS production passed from Northrop Grumman to Raytheon from Lot 15 (2023). Block 4 and its TR-3 computing refresh are late: first TR-3 aircraft accepted July 2024 with limited software, and many Block 4 capabilities slip into the 2030s.",
+      "instrumented_range_km": {
+        "value": 150,
+        "unit": "km",
+        "min": 150,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-f35",
+          "wiki-apg81"
+        ],
+        "note": "Wikipedia: \"multiple target track-while-scan at ranges in excess of 80 nmi (150 km)\"; the APG-81 article infobox gives \"> 150 km\" tagged citation-needed and names no target size. A floor, not a measured maximum; no official figure is public."
+      },
+      "range_vs_targets": [
+        {
+          "target": "unspecified air target (track-while-scan)",
+          "range_km": {
+            "value": 150,
+            "unit": "km",
+            "min": 150,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-f35"
+            ],
+            "note": "In excess of 80 nmi (150 km); target size not specified. Encyclopaedia-only figure."
+          }
+        },
+        {
+          "target": "ballistic missile in boost / rocket launch, AN/AAQ-37 DAS (infrared)",
+          "range_km": {
+            "value": 1300,
+            "unit": "km",
+            "min": 1300,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-aaq37-das"
+            ],
+            "note": "Northrop Grumman demonstrations (2010-2012 era) tracked ballistic missiles at ranges exceeding 800 miles (1,300 km); a very bright IR target at altitude, not representative of aircraft or cruise-missile detection."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published; AIM-120 is active-homing so there is no illuminator-channel limit."
+      },
+      "tr_modules": {
+        "value": 1676,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-apg81"
+        ],
+        "note": "Wikipedia: antenna \"composed of 1,676 transceivers\". Single encyclopaedia source."
+      },
+      "das_sensors": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-f35",
+          "wiki-aaq37-das"
+        ],
+        "note": "Six high-resolution infrared sensors giving unobstructed spherical (4 pi steradian) coverage. Well established but only encyclopaedia pages could be opened this session."
+      },
+      "radars_delivered": {
+        "value": 1000,
+        "unit": "count",
+        "min": 1000,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "ng-apg81"
+        ],
+        "note": "Northrop Grumman: more than 1,000 APG-81 radars produced and delivered as of December 2022; over 3,000 expected over the programme (Wikipedia)."
+      },
+      "fitted_to": [
+        "US_FTR_F35C",
+        "US_FTR_F35B"
+      ],
+      "notes": "How to model the F-35 sensor suite: the aircraft is designed to find and track targets while emitting little or nothing. Northrop Grumman credits the APG-81 with long-range active and passive air-to-air and air-to-ground modes and stealth features; EOTS gives a passive infrared search-and-track and laser designation capability; DAS warns of approaching missiles and tracks targets all round the aircraft, acting as a situational-awareness IRST; the ASQ-239 EW system (ten RF antennas in the wing and tail edges) geolocates emitters. Fusion presents a single track picture, and MADL lets a flight share it covertly, so one aircraft can radiate while others stay silent, or none need radiate if E-2D/ship data arrive via Link 16. Northrop Grumman describes the radar as giving \"first look, first shot\" air-to-air capability, an all-weather precision targeting capability with ground and maritime modes, and use as an electronic-attack aperture against air-defence radars (the team won a 2010 DoD award for an electronic-protection improvement against jammers). Naval relevance: an F-35C/B forward of the fleet is a stealthy sensor node — its radar and passive sensors can supply tracks to the force over MADL and Link 16 as well as to its own weapons (use of F-35 tracks for ship-launched SM-6 engagements under NIFC-CA has been reported elsewhere but was not verified this session). Northrop Grumman states that the radar has ground and maritime modes. Reliability and status: Northrop Grumman claims greater than 99 per cent operational readiness for the array and flight-line repair in under 30 minutes. The wider mission-systems software has been the programme's hardest problem; CRS reports TR-3 and Block 4 delays, deliveries halted from July 2023 to July 2024 over TR-3 software, and Block 4 content deferred into the 2030s. APG-85 is planned for Block 4 aircraft and is said by the JPO to be compatible with all three variants; retrofit plans are unclear. For a 2026 scenario model fleet F-35B/C with APG-81. All numeric performance figures here rest on encyclopaedia or demonstration claims; treat radar range as a floor and derive game values accordingly.",
+      "sources": [
+        "ng-apg81",
+        "wiki-apg81",
+        "wiki-f35",
+        "wiki-aaq37-das",
+        "crs-r48304"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "milaero-mfta-2017",
+      "title": "Lockheed Martin to build anti-submarine warfare (ASW) towed-array sonar systems for surface warships",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "http://www.militaryaerospace.com/articles/2017/06/towed-array-sonar-surface-warships-anti-submarine-warfare-asw.html",
+      "published": "2017-06-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-mfta-2016",
+      "title": "Navy asks Lockheed Martin to build towed-array sonar systems for Navy surface warships",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "http://www.militaryaerospace.com/articles/2016/05/towed-array-sonar-surface-warships.html",
+      "published": "2016-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-sqq89-2022",
+      "title": "Lockheed to build AN/SQQ-89A(V)15 anti-submarine warfare (ASW) and anti-torpedo systems for surface warships",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/14234194/anti-submarine-warfare-asw-surface-warships-anti-torpedo",
+      "published": "2022-02-18",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-sqq89-2025",
+      "title": "Navy asks Lockheed Martin to provide counter-mine and anti-torpedo AN/SQQ-89A(V)15 undersea warfare system",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/55304818/lockheed-martin-counter-mine-and-anti-submarine-undersea-warfare",
+      "published": "2025-07-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-arleigh-burke-class",
+      "title": "Arleigh Burke-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ticonderoga-class",
+      "title": "Ticonderoga-class cruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-zumwalt",
+      "title": "Zumwalt-class (DDG 1000) destroyer project profile",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/dd21/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-burke",
+      "title": "Arleigh Burke-class (Aegis) destroyer project profile",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/burke/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-sqr19",
+      "title": "AN/SQR-19 Tactical Towed Array SONAR (TACTAS)",
+      "publisher": "Federation of American Scientists (DOD 101)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-sqr-19.htm",
+      "published": "1998-12-12",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-constellation-class",
+      "title": "Constellation-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Constellation-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "crs-r44972-2026",
+      "title": "Navy Constellation (FFG-62) and FF(X) Class Frigate Programs: Background and Issues for Congress (R44972, updated 20 January 2026)",
+      "publisher": "Congressional Research Service (via EveryCRSReport)",
+      "url": "https://www.everycrsreport.com/reports/R44972.html",
+      "published": "2026-01-20",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "wiki-captas-4",
+      "title": "CAPTAS-4",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CAPTAS-4",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-fr-captas-4",
+      "title": "CAPTAS-4 (French-language article)",
+      "publisher": "Wikipedia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/CAPTAS-4",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "opex360-captas4-2024",
+      "title": "Thales a livre un premier sonar CAPTAS-4 destine a la marine americaine \"avant la date contractuelle\"",
+      "publisher": "Zone Militaire / Opex360",
+      "url": "https://www.opex360.com/2024/03/01/thales-a-livre-un-premier-sonar-captas-4-destine-a-la-marine-americaine-avant-la-date-contractuelle/",
+      "published": "2024-03-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "meretmarine-captas4-2022",
+      "title": "L'US Navy retient le sonar remorque Captas-4 pour ses futures fregates",
+      "publisher": "Mer et Marine",
+      "url": "https://www.meretmarine.com/fr/defense/l-us-navy-retient-le-sonar-remorque-captas-4-pour-ses-futures-fregates",
+      "published": "2022-04-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-towed-array-sonar",
+      "title": "Towed array sonar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Towed_array_sonar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-bqq10",
+      "title": "AN/BQQ-10 A-RCI Acoustic Rapid COTS Insertion",
+      "publisher": "Federation of American Scientists (DOD 101)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-bqq-10.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-bqq5",
+      "title": "AN/BQQ-5 Sonar",
+      "publisher": "Federation of American Scientists (DOD 101)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-bqq-5.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-dod101-ssn688",
+      "title": "SSN-688 Los Angeles-class (DOD 101)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ship/ssn-688.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-dod101-nssn",
+      "title": "NSSN Virginia-class New Attack Submarine (DOD 101)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ship/nssn.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-arci-2015",
+      "title": "Navy asks Lockheed Martin for COTS-based sonar electronics for nation's submarine fleet",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "http://www.militaryaerospace.com/articles/2015/12/cots-submarine-sonar.html",
+      "published": "2015-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-nssn-virginia",
+      "title": "NSSN Virginia-Class Attack Submarine",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/nssn/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-los-angeles",
+      "title": "SSN Los Angeles Class Attack Submarine",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/la/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-seawolf",
+      "title": "SSN Seawolf Class Attack Submarine",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/seawolf/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-virginia-class-submarine",
+      "title": "Virginia-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Virginia-class_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-los-angeles-class-submarine",
+      "title": "Los Angeles-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles-class_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "milaero-virginia-eo-sonar-2024",
+      "title": "Submarine electro-optics and sonar (Virginia-class long-lead order report)",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/computers/article/14303949/submarines-electro-optics-sonar",
+      "published": "2024-01-24",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-tb29",
+      "title": "TB-29 Thin Line Towed Array",
+      "publisher": "Federation of American Scientists (DOD 101)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/tb-29.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-tb23",
+      "title": "TB-23 Thin Line Towed Array",
+      "publisher": "Federation of American Scientists (DOD 101)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/tb-23.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-tb16",
+      "title": "TB-16 Fat Line Towed Array",
+      "publisher": "Federation of American Scientists (DOD 101)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/tb-16.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-tb29a-cta-2017",
+      "title": "L-3 to build six more TB-29A CTA towed array sonar systems for Virginia-class submarines",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "http://www.militaryaerospace.com/articles/2017/05/towed-array-sonar-submarines.html",
+      "published": "2017-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-tb29c-2026",
+      "title": "Navy asks L3Harris for submarine-based long-range towed-array sonar to detect quiet enemy submarines",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/55344179/l3harris-technologies-navy-asks-l3harris-for-submarine-based-long-range-towed-array-sonar-to-detect-quiet-enemy-submarines",
+      "published": "2026-01-20",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-tb34a-2026",
+      "title": "Navy asks L3Harris to build fat-line towed-array passive sonar systems for fast attack submarines",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/55353423/l3harris-technologies-navy-asks-l3harris-to-build-fat-line-towed-array-passive-sonar-systems-for-fast-attack-submarines",
+      "published": "2026-01-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "kopp-towed-array-2009",
+      "title": "Identification underwater with towed array sonar (Dr Carlo Kopp, Defence Today, December 2009)",
+      "publisher": "Defence Today / Air Power Australia",
+      "url": "http://www.ausairpower.net/SP/DT-TAS-Dec-2009.pdf",
+      "published": "2009-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aft-mh60r",
+      "title": "MH-60R Seahawk Multimission Naval Helicopter",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/mh60rseahawk/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-sh60",
+      "title": "Sikorsky SH-60 Seahawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_SH-60_Seahawk",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sosus",
+      "title": "SOSUS",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SOSUS",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-surtass",
+      "title": "Surveillance Towed Array Sensor System",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Surveillance_Towed_Array_Sensor_System",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-irp-sosus",
+      "title": "Sound Surveillance System (SOSUS)",
+      "publisher": "Federation of American Scientists (Intelligence Resource Program)",
+      "url": "https://irp.fas.org/program/collect/sosus.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-irp-surtass",
+      "title": "Surveillance Towed-Array Sensor System (SURTASS)",
+      "publisher": "Federation of American Scientists (Intelligence Resource Program)",
+      "url": "https://irp.fas.org/program/collect/surtass.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-icp-2023",
+      "title": "Navy asks Lockheed Martin to provide sonar signal processing for undersea warfare surveillance system",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/14291847/undersea-warfare-sonar-signal-processing",
+      "published": "2023-04-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-explorer-class-tagos",
+      "title": "Explorer-class ocean surveillance ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Explorer-class_ocean_surveillance_ship",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-tagos25",
+      "title": "T-AGOS 25 Class Ocean Surveillance Ships, USA",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/tagos-25-class-ocean-surveillance-ships-usa/",
+      "published": "2023-05-23",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-usns-impeccable",
+      "title": "USNS Impeccable (T-AGOS-23)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USNS_Impeccable_(T-AGOS-23)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-victorious-class",
+      "title": "Victorious-class ocean surveillance ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Victorious-class_ocean_surveillance_ship",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-slq32",
+      "title": "AN/SLQ-32 Electronic Warfare Suite",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SLQ-32_Electronic_Warfare_Suite",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-slq32",
+      "title": "AN/SLQ-32 Electronic Warfare (EW) system",
+      "publisher": "Federation of American Scientists (DOD 101)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-slq-32.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-sewip-b2-carney-2018",
+      "title": "American Destroyer Packed New Electronic Warfare System During Black Sea Mission",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/19012/american-destroyer-packed-new-electronic-warfare-system-during-black-sea-mission",
+      "published": "2018-03-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-sewip-b3-2021",
+      "title": "This Is What The Navy's New Shipboard Electronic Warfare System Can Actually Do",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/41829/this-is-what-the-navys-new-shipboard-electronic-warfare-system-can-actually-do",
+      "published": "2021-08-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-pinckney-sewip-2023",
+      "title": "Navy Destroyer Looks Significantly Different After Major Upgrade",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/the-war-zone/navy-destroyer-looks-significantly-different-after-major-upgrade",
+      "published": "2023-09-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-soea-2024",
+      "title": "Rush Is On To Give Smaller And Older Navy Ships Advanced Electronic Attack Capability",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/news-features/rush-is-on-to-give-smaller-and-older-navy-ships-advanced-electronic-attack-capability",
+      "published": "2024-04-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-blq10-2024a",
+      "title": "Navy asks Lockheed Martin for submarine electronic warfare (EW) systems to detect enemy radar emissions",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/14303475/lockheed-martin-electronic-warfare-ew-submarine-radar",
+      "published": "2024-01-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-blq10-2024b",
+      "title": "Navy asks Lockheed Martin for electronic warfare (EW) systems to help submarines detect hostile radar",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/55238722/lockheed-martin-electronic-warfare-ew-submarine-hostile-radar",
+      "published": "2024-10-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-mk20-2021",
+      "title": "L3Harris electro-optical gun sights for Navy destroyers, cruisers and Coast Guard ships (MK 20 EOSS order)",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/14211646/electrooptical-gun-sights-navy-destroyers",
+      "published": "2021-10-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-mk20-2022",
+      "title": "Navy asks L3Harris to provide shipboard electro-optical targeting sensors to help warships hit their targets",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/14287370/electro-optical-targeting-sensors",
+      "published": "2022-12-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-mk20-oss-2019",
+      "title": "U.S. Warships Have This Seldom Discussed But Very Powerful Optical Targeting System",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/the-war-zone/30057/u-s-warships-have-this-seldom-discussed-but-very-powerful-optical-targeting-system",
+      "published": "2019",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-mk34-gws",
+      "title": "Mark 34 Gun Weapon System",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_34_Gun_Weapon_System",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "milaero-speir-2024",
+      "title": "L3Harris to continue developing electro-optical UAV- and missile-defense system for Navy surface warships",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/55138224/l3harris-technologies-electro-optical-missile-defense-surface-warships",
+      "published": "2024-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-photonics-mast",
+      "title": "Photonics mast",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Photonics_mast",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-apg79",
+      "title": "AN/APG-79",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/APG-79",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "radartutorial-apg79",
+      "title": "AN/APG-79 (radar data card)",
+      "publisher": "Radartutorial.eu",
+      "url": "https://www.radartutorial.eu/19.kartei/08.airborne/karte014.en.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "compoundsemi-apg79-2007",
+      "title": "GaAs radar adds grunt to Growler",
+      "publisher": "Compound Semiconductor",
+      "url": "https://compoundsemiconductor.net/article/84637/GaAs_radar_adds_grunt_to_Growler",
+      "published": "2007-07-26",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aft-fa18ef",
+      "title": "F/A-18E/F Super Hornet Maritime Strike Attack Aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/fa18/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-fa18ef",
+      "title": "Boeing F/A-18E/F Super Hornet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-apg81",
+      "title": "AN/APG-81",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/APG-81",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "ng-apg81",
+      "title": "AN/APG-81 Active Electronically Scanned Array (AESA) Fire Control Radar",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/air/an-apg-81-active-electronically-scanned-array-aesa-fire-control-radar",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "wiki-f35",
+      "title": "Lockheed Martin F-35 Lightning II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-aaq37-das",
+      "title": "AN/AAQ-37 Distributed Aperture System",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/AAQ-37_Distributed_Aperture_System",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "crs-r48304",
+      "title": "F-35 Lightning II: Background and Issues for Congress (R48304)",
+      "publisher": "Congressional Research Service",
+      "url": "https://www.congress.gov/crs_external_products/R/PDF/R48304/R48304.4.pdf",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    }
+  ]
+}
