@@ -796,10 +796,10 @@ for (const [id, e] of db.byId) {
   const link = (ids) => ids.map(x => ({ id: x, n: db.byId.get(x)?.display_name || x }));
   if (e.carried_by) entry.carried = link(names(e.carried_by));
   if (e.fitted_to) entry.fitted = link(names(e.fitted_to));
-  if (e.armament) entry.arm = e.armament.map(a => ({ id: a.weapon_id, n: db.byId.get(a.weapon_id)?.display_name || a.weapon_id, l: a.launcher || undefined, r: isDatum(a.rounds) ? fmtDatum(a.rounds) : undefined, note: a.note || undefined }));
-  if (e.sensors) entry.sens = e.sensors.map(a => ({ id: a.sensor_id, n: db.byId.get(a.sensor_id)?.display_name || a.sensor_id, note: a.note || undefined }));
+  if (Array.isArray(e.armament)) entry.arm = e.armament.map(a => ({ id: a.weapon_id, n: db.byId.get(a.weapon_id)?.display_name || a.weapon_id, l: a.launcher || undefined, r: isDatum(a.rounds) ? fmtDatum(a.rounds) : undefined, note: a.note || undefined }));
+  if (Array.isArray(e.sensors)) entry.sens = e.sensors.map(a => ({ id: a.sensor_id, n: db.byId.get(a.sensor_id)?.display_name || a.sensor_id, note: a.note || undefined }));
   if (e.vls) entry.vls = { type: e.vls.type, split: e.vls.split, note: e.vls.typical_loadout_note, compat: link(names(e.vls.compatible)) };
-  if (e.loadouts) entry.loads = e.loadouts.map(l => ({ n: l.name, basis: l.basis, w: (l.weapons || []).map(x => `${x.count}× ${db.byId.get(x.weapon_id)?.display_name || x.weapon_id}`).join(', ') }));
+  if (Array.isArray(e.loadouts)) entry.loads = e.loadouts.map(l => ({ n: l.name, basis: l.basis, w: (l.weapons || []).map(x => `${x.count}× ${db.byId.get(x.weapon_id)?.display_name || x.weapon_id}`).join(', ') }));
   if (e.signature) entry.sig = e.signature;
   const vis = db.visual.get(id);
   if (vis) entry.vis = { sil: vis.silhouette, feat: vis.distinguishing_features, paint: vis.paint ? [vis.paint.hull, vis.paint.deck, vis.paint.pennant_style].filter(Boolean).join(' · ') : undefined };

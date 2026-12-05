@@ -788,6 +788,201 @@ export const GEN_WEAPONS = {
     "cyclesToFire": 0.2,
     "blurb": "Soft-kill by rocket decoy is the last layer of every Russian surface ship and, on the small missile ships, often the main defence against anti-ship missiles. 5-6 km out on the threat bearing before or during the missile seeker search, creating false targets; they need warning time and correct bearing, so their value depends on the ESM suite (the ASOR automatic emitter-detection link is part of PK-10, and Naval Technology lists TK-25E-5 / ASOR-11356 alongside the launchers)."
   },
+  "RU_TORP_5365": {
+    "id": "RU_TORP_5365",
+    "name": "53-65K wake-homing torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_TORP_5365",
+    "range": 19000,
+    "speed": 23.1,
+    "warhead": 300,
+    "seekerRange": 5000,
+    "pkTerminal": 0.72,
+    "wakeHoming": true,
+    "cyclesToFire": 2,
+    "blurb": "The standard Russian anti-surface-ship torpedo for more than fifty years and still, per Russian-language Wikipedia, in service. It is a turbine-driven (noisy) weapon, un-guided until it crosses the wake, with a single speed and no wire - but it is simple, long-proven and immune to acoustic decoys."
+  },
+  "RU_TORP_6576": {
+    "id": "RU_TORP_6576",
+    "name": "65-76A Kit 650 mm torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_TORP_6576",
+    "range": 50000,
+    "speed": 25.7,
+    "warhead": 450,
+    "seekerRange": 5000,
+    "pkTerminal": 0.72,
+    "wakeHoming": true,
+    "cyclesToFire": 2,
+    "blurb": "The \"carrier killer\" torpedo: by far the heaviest conventional torpedo fielded, designed to break the back of a carrier or large auxiliary from outside the escort screen - Gidropribor's head of advanced planning claimed on Russian television in 2018 that one 65-76A can sink a carrier and that nothing comparable exists abroad (RIA). Wake homing makes it immune to acoustic decoys, and 100 km of slow-speed reach lets a boat fire from beyond the ASW screen, although at such ranges the shot depends on predicting where the wake will be an hour later."
+  },
+  "RU_TORP_USET80": {
+    "id": "RU_TORP_USET80",
+    "name": "USET-80 electric homing torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_TORP_USET80",
+    "range": 18000,
+    "speed": 23.1,
+    "warhead": 300,
+    "seekerRange": 4000,
+    "pkTerminal": 0.77,
+    "cyclesToFire": 2,
+    "blurb": "For three decades the default heavyweight ASW torpedo of Russian nuclear and diesel submarines, and still the bulk of the inventory on unmodernised third-generation boats. Russian reporting treats it as obsolescent: TASS (2016) says the UGST Fizik \"was meant to replace the obsolete USET-80\", and a 2017 Russian article says even the new Severodvinsk initially went to sea with USET-80s, whose characteristics it calls unsatisfactory."
+  },
+  "RU_TORP_UGST": {
+    "id": "RU_TORP_UGST",
+    "name": "UGST Fizik / Futlyar heavyweight torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_TORP_UGST",
+    "range": 50000,
+    "speed": 25.7,
+    "warhead": 300,
+    "seekerRange": 4000,
+    "pkTerminal": 0.87,
+    "wireGuided": true,
+    "cyclesToFire": 2,
+    "blurb": "Russia's only modern wire-guided heavyweight and the intended replacement for USET-80 across the fleet. Thermal propulsion with a pump-jet gives it roughly Mk 48-class speed and more than twice the USET-80's reach; wire guidance lets the firing boat use its own sonar picture, re-attack, and steer around countermeasures."
+  },
+  "RU_TORP_TEST71": {
+    "id": "RU_TORP_TEST71",
+    "name": "TEST-71M wire-guided torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_TORP_TEST71",
+    "range": 15000,
+    "speed": 20.6,
+    "warhead": 205,
+    "seekerRange": 4000,
+    "pkTerminal": 0.72,
+    "wireGuided": true,
+    "cyclesToFire": 2,
+    "blurb": "The Soviet Navy's first-line wire-guided ASW torpedo of the 1970s-80s and, until UGST arrived, the main wire-guided weapon available to Russian submarines. It is slow (35-40 kn - no overtake margin at all on a modern SSN, so it only works against a slow, unalerted or cornered target), short-ranged, and its homing head acquires at only about 800 m, but the wire lets the firing unit drive it onto a contact held on its own sonar and counter decoys by operator judgement."
+  },
+  "RU_TORP_PAKETNK": {
+    "id": "RU_TORP_PAKETNK",
+    "name": "Paket-NK (MTT torpedo / M-15 anti-torpedo)",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_TORP_PAKETNK",
+    "range": 20000,
+    "speed": 25.7,
+    "warhead": 60,
+    "seekerRange": 2200,
+    "pkTerminal": 0.6,
+    "shipTube": true,
+    "cyclesToFire": 1,
+    "blurb": "info), also specified for modernised cruisers. It does two jobs: (1) short-range ASW with the MTT, a fast 324 mm thermal torpedo roughly in the class of Western 324 mm lightweights, and (2) hard-kill torpedo defence with the M-15 anti-torpedo, which is the system's distinctive feature - a hard-kill interceptor works against wake-homing torpedoes that acoustic decoys cannot seduce."
+  },
+  "RU_TORP_APR3": {
+    "id": "RU_TORP_APR3",
+    "name": "APR-3 / APR-3M air-dropped ASW missile-torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_TORP_APR3",
+    "range": 3000,
+    "speed": 33.4,
+    "warhead": 74,
+    "seekerRange": 2200,
+    "pkTerminal": 0.55,
+    "airDropped": true,
+    "cyclesToFire": 1,
+    "blurb": "The Russian alternative to a conventional air-dropped lightweight torpedo: instead of a propeller-driven torpedo that searches under power for several minutes (UMGT-1), the APR sinks silently in a spiral while listening, then lights a rocket-fed water-jet and covers the last kilometre or two at 60-70 kn. Total time from splash to hit is quoted as one to two minutes."
+  },
+  "RU_TORP_UMGT1": {
+    "id": "RU_TORP_UMGT1",
+    "name": "UMGT-1 lightweight torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_TORP_UMGT1",
+    "range": 8000,
+    "speed": 21.1,
+    "warhead": 60,
+    "seekerRange": 2200,
+    "pkTerminal": 0.55,
+    "airDropped": true,
+    "cyclesToFire": 1,
+    "blurb": "The Soviet 400 mm lightweight ASW torpedo of the 1980s and still the baseline airborne and missile-delivered torpedo: dropped by Ka-27 helicopters (one torpedo - English Wikipedia lists \"UMGT-1 Orlan\" among the Ka-27 stores) and by Tu-142 / Il-38 patrol aircraft, and carried as the payload of the 85RU Rastrub-B (SS-N-14) and RPK-6 Vodopad missiles (NavWeaps; Russian Wikipedia also names Veter). 5 km, so the drop or missile delivery has to be accurate - which is exactly why the Russians fielded the APR rocket-torpedoes alongside it for fast, deep targets."
+  },
+  "RU_ASW_RPK6": {
+    "id": "RU_ASW_RPK6",
+    "name": "RPK-6 Vodopad (SS-N-16, 533 mm)",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_ASW_RPK6",
+    "nato": "SS-N-16 Stallion",
+    "range": 50000,
+    "speed": 300,
+    "warhead": 60,
+    "seekerRange": 2200,
+    "pkTerminal": 0.55,
+    "rocketThrown": true,
+    "cyclesToFire": 1,
+    "blurb": "The Soviet answer to SUBROC / ASROC for third-generation submarines and the last generation of Soviet surface combatants: a stand-off ASW weapon fired from an ordinary torpedo tube so that a submarine could attack an enemy boat detected at convergence-zone-type ranges faster than any torpedo could get there. 5 km of the target at the end of the missile's flight - workable against a contact held in firm track by Skat-3 or a helicopter, marginal otherwise."
+  },
+  "RU_ASW_RPK7": {
+    "id": "RU_ASW_RPK7",
+    "name": "RPK-7 Veter (SS-N-16, 650 mm)",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_ASW_RPK7",
+    "nato": "SS-N-16 Stallion",
+    "range": 100000,
+    "speed": 300,
+    "warhead": 60,
+    "seekerRange": 2200,
+    "pkTerminal": 0.55,
+    "rocketThrown": true,
+    "cyclesToFire": 1,
+    "blurb": "info). It was built to let a submarine kill another submarine, or a surface group's ASW pickets, at ranges where only a nuclear charge compensates for stale targeting."
+  },
+  "RU_ASW_91R": {
+    "id": "RU_ASW_91R",
+    "name": "91R1 / 91RT2 Kalibr ASW missile (Otvet)",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_ASW_91R",
+    "range": 50000,
+    "speed": 825,
+    "warhead": 74,
+    "seekerRange": 2200,
+    "pkTerminal": 0.65,
+    "rocketThrown": true,
+    "cyclesToFire": 1,
+    "vls": true,
+    "blurb": "Role: the Russian equivalent of VL-ASROC, and the replacement for both the Rastrub-B (SS-N-14) box-launched missile on surface ships and the Vodopad / Veter tube-launched weapons - Novator developed it from the 86R Vodopad. Unlike Rastrub-B it shares the universal 3S14 cell with Kalibr, Oniks and Zircon, so every ASW round displaces a strike missile; cell mixes are not public and any split is an analyst assumption."
+  },
+  "RU_ASW_RASTRUB": {
+    "id": "RU_ASW_RASTRUB",
+    "name": "URK-5 Rastrub-B (SS-N-14 Silex)",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "RU",
+    "ref": "RU_ASW_RASTRUB",
+    "nato": "SS-N-14 Silex",
+    "range": 55000,
+    "speed": 314,
+    "warhead": 185,
+    "seekerRange": 2200,
+    "pkTerminal": 0.55,
+    "rocketThrown": true,
+    "cyclesToFire": 1,
+    "blurb": "Role: the Cold War stand-off ASW weapon of Soviet large anti-submarine ships, and - after the 85RU upgrade - their only anti-ship missile, and a weak one (subsonic, command guided, 185 kg charge, IR terminal homing). 5 km radius."
+  },
   "CN_ASM_YJ18": {
     "id": "CN_ASM_YJ18",
     "name": "YJ-18 / YJ-18A / YJ-18B anti-ship cruise missile",
@@ -1026,6 +1221,440 @@ export const GEN_WEAPONS = {
     "discriminates": true,
     "cyclesToFire": 2,
     "blurb": "ROLE: the PLA's standard medium stand-off precision air-to-surface missile for tactical aircraft, used by both the Air Force and Naval Aviation; roughly the Chinese counterpart of SLAM / AGM-84E in concept (a turbojet anti-ship airframe given an electro-optical seeker). CARRIERS: Wikipedia lists JH-7A, J-10C, J-16 and J-15, with the J-11 family also named; Janes published CCTV imagery in November 2019 of carrier-capable J-15s at Huangdicun armed with KD-88 (one aircraft) and YJ-91 (another), the first such release."
+  },
+  "CN_SAM_HHQ9": {
+    "id": "CN_SAM_HHQ9",
+    "name": "HHQ-9 long-range naval SAM (Type 052C)",
+    "category": "SAM",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_SAM_HHQ9",
+    "range": 100000,
+    "speed": 1344,
+    "seekerRange": 30000,
+    "rcs": 0.12,
+    "pkSingle": 0.68,
+    "maxAlt": 30000,
+    "needsIllum": true,
+    "guidance": "TVM",
+    "cyclesToFire": 1,
+    "vls": true,
+    "blurb": "ROLE: the PLAN's first indigenous area-defence missile; with the Type 346 'Dragon Eye' phased array it made the Type 052C the first Chinese surface combatant with real fleet air defence (Wertheim). Six ships, 48 rounds each (Naval Technology; Wikipedia)."
+  },
+  "CN_SAM_HHQ9B": {
+    "id": "CN_SAM_HHQ9B",
+    "name": "HHQ-9B extended-range naval SAM (Type 052D / Type 055)",
+    "category": "SAM",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_SAM_HHQ9B",
+    "range": 200000,
+    "speed": 1920,
+    "seekerRange": 30000,
+    "rcs": 0.12,
+    "pkSingle": 0.79,
+    "maxAlt": 50000,
+    "fireAndForget": true,
+    "guidance": "ARH",
+    "cyclesToFire": 1,
+    "vls": true,
+    "blurb": "ROLE: the PLAN's standard long-range area-defence missile and the main reason the Type 052D and Type 055 are treated as Aegis-type escorts. LOAD-OUT: the split of the 64 / 112 universal cells between HHQ-9B, YJ-18, land-attack and anti-submarine missiles is not public; any mix is an analyst assumption."
+  },
+  "CN_SAM_HHQ16": {
+    "id": "CN_SAM_HHQ16",
+    "name": "HHQ-16 medium-range naval SAM",
+    "category": "SAM",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_SAM_HHQ16",
+    "range": 40000,
+    "speed": 960,
+    "seekerRange": 20000,
+    "rcs": 0.05,
+    "pkSingle": 0.68,
+    "minAlt": 15,
+    "maxAlt": 18000,
+    "needsIllum": true,
+    "guidance": "SARH",
+    "cyclesToFire": 1,
+    "vls": true,
+    "blurb": "ROLE: the PLAN's standard medium-range SAM, 'the operational analogue of ESSM' (Naval News), arming the 40-plus Type 054A frigates, the Type 054B, and - by retrofit - the Type 051B, Type 052B and all four Sovremenny-class destroyers, where it replaced Russian Shtil arm launchers. It is also in Pakistani service on the Type 054A/P as LY-80N."
+  },
+  "CN_SAM_HHQ10": {
+    "id": "CN_SAM_HHQ10",
+    "name": "HHQ-10 (FL-3000N) point-defence missile",
+    "category": "SAM",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_SAM_HHQ10",
+    "range": 9000,
+    "speed": 800,
+    "seekerRange": 9000,
+    "rcs": 0.05,
+    "pkSingle": 0.71,
+    "minAlt": 2,
+    "maxAlt": 6000,
+    "fireAndForget": true,
+    "guidance": "RF_IR",
+    "cyclesToFire": 0.5,
+    "blurb": "ROLE: inner-layer hard-kill defence against anti-ship missiles, the Chinese counterpart of RIM-116 RAM in concept, launcher and guidance (Naval News; GlobalSecurity). The most widely fitted missile in the PLAN, from corvettes to carriers."
+  },
+  "CN_SAM_HHQ7": {
+    "id": "CN_SAM_HHQ7",
+    "name": "HHQ-7 short-range naval SAM",
+    "category": "SAM",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_SAM_HHQ7",
+    "nato": "CSA-4",
+    "range": 12000,
+    "speed": 736,
+    "seekerRange": 12000,
+    "rcs": 0.05,
+    "pkSingle": 0.6,
+    "minAlt": 15,
+    "maxAlt": 6000,
+    "needsIllum": true,
+    "guidance": "CMD",
+    "cyclesToFire": 0.5,
+    "blurb": "STATUS (corrects the roster): by December 2026 the HHQ-7 is a residual system, absent from every platform in this database's roster. It was removed from the Type 051B Shenzhen (replaced by a 32-cell HHQ-16 VLS in the 2014-2016 refit), from the two Type 054 frigates (replaced by a 24-round HQ-10 launcher before 2020) and, per Wikipedia, from PLAN Type 053H3 Jiangwei II frigates in a mid-life upgrade seen from 2015 (HQ-10 in its place; that passage is tagged 'citation needed')."
+  },
+  "CN_SAM_RIF": {
+    "id": "CN_SAM_RIF",
+    "name": "S-300FM Rif-M long-range SAM (Type 051C)",
+    "category": "SAM",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_SAM_RIF",
+    "nato": "SA-N-20 Gargoyle",
+    "range": 150000,
+    "speed": 1920,
+    "seekerRange": 30000,
+    "rcs": 0.12,
+    "pkSingle": 0.68,
+    "minAlt": 10,
+    "maxAlt": 27000,
+    "needsIllum": true,
+    "guidance": "TVM",
+    "cyclesToFire": 1,
+    "vls": true,
+    "blurb": "ROLE: stop-gap area defence bought from Russia while the HHQ-9 / Type 346 combination matured; it gave the PLAN its longest-ranged naval SAM of the 2000s. Bussert (2007) judged the Type 051C's air defence less advanced than the Type 052C's but said it filled the need for large fleet air-defence ships."
+  },
+  "CN_SAM_SHTIL": {
+    "id": "CN_SAM_SHTIL",
+    "name": "Shtil / Shtil-1 medium-range SAM (Project 956, Type 052B)",
+    "category": "SAM",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_SAM_SHTIL",
+    "nato": "SA-N-7 Gadfly",
+    "range": 32000,
+    "speed": 1152,
+    "seekerRange": 20000,
+    "rcs": 0.05,
+    "pkSingle": 0.68,
+    "minAlt": 10,
+    "maxAlt": 15000,
+    "needsIllum": true,
+    "guidance": "SARH",
+    "cyclesToFire": 1,
+    "blurb": "STATUS (corrects the roster): the Shtil family has been progressively removed from the PLAN and should be treated as out of service at the reference date. Naval News (September 2025) lists the HQ-16 in the H/AKJ-16 VLS as present on the modernised Type 051B, Type 052B and Sovremenny-class ships; Wikipedia's Type 052B article says the HQ-16 VLS was installed during modernisation; the Project 956E pair were having their 3S90 launchers replaced by VLS when photographed in refit by April 2016 (Navy Recognition) and now carry a 32-cell VLS; and the Project 956EM Taizhou was shown on 24 April 2026 with all Russian weapons replaced (48-cell VLS, HQ-10, two H/PJ-11), with Army Recognition describing all four ships as upgraded and active."
+  },
+  "CN_AAM_PL15": {
+    "id": "CN_AAM_PL15",
+    "name": "PL-15 long-range air-to-air missile",
+    "category": "SAM",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_AAM_PL15",
+    "nato": "CH-AA-10",
+    "range": 200000,
+    "speed": 1600,
+    "seekerRange": 30000,
+    "rcs": 0.12,
+    "pkSingle": 0.79,
+    "maxAlt": 25000,
+    "fireAndForget": true,
+    "guidance": "ARH",
+    "cyclesToFire": 1,
+    "blurb": "The standard Chinese beyond-visual-range missile and the weapon that most worries Western air forces: RUSI assesses that it out-ranges the AIM-120C/D and gives an \"absolute range advantage\" over them, with an AESA seeker that is hard to jam. It needs no illumination; the launching fighter can turn away once the seeker is active, and Wikipedia states that midcourse updates can be supplied by AEW&C aircraft."
+  },
+  "CN_AAM_PL12": {
+    "id": "CN_AAM_PL12",
+    "name": "PL-12 medium-range air-to-air missile",
+    "category": "SAM",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_AAM_PL12",
+    "nato": "CH-AA-7A",
+    "range": 70000,
+    "speed": 1280,
+    "seekerRange": 20000,
+    "rcs": 0.05,
+    "pkSingle": 0.71,
+    "maxAlt": 15000,
+    "fireAndForget": true,
+    "guidance": "ARH",
+    "cyclesToFire": 1,
+    "blurb": "China's first indigenous active-radar missile, broadly an AIM-120A/B-to-C-5 class weapon. It remains the main BVR armament of the baseline J-15 on Liaoning and Shandong and of the land-based J-11BH, and RUSI places its range between the AIM-120B and AIM-120C-5, so those aircraft are out-ranged by opponents carrying the latest AMRAAM versions (inference); it is being replaced across the force by the PL-15."
+  },
+  "CN_AAM_PL10": {
+    "id": "CN_AAM_PL10",
+    "name": "PL-10 short-range air-to-air missile",
+    "category": "SAM",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_AAM_PL10",
+    "range": 20000,
+    "speed": 900,
+    "seekerRange": 12000,
+    "rcs": 0.05,
+    "pkSingle": 0.79,
+    "maxAlt": 6000,
+    "fireAndForget": true,
+    "guidance": "IR",
+    "cyclesToFire": 0.5,
+    "blurb": "China's current within-visual-range missile, in the AIM-9X / ASRAAM / IRIS-T class. RUSI rates it comparable to ASRAAM and IRIS-T with kinematic performance superior to the AIM-9X, and a seeker highly resistant to flares; it is fired off-boresight with a helmet sight, so in a close fight any Chinese fighter carrying it can shoot without pointing its nose."
+  },
+  "CN_AAM_PL8": {
+    "id": "CN_AAM_PL8",
+    "name": "PL-8 short-range air-to-air missile",
+    "category": "SAM",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_AAM_PL8",
+    "range": 20000,
+    "speed": 1120,
+    "seekerRange": 12000,
+    "rcs": 0.05,
+    "pkSingle": 0.63,
+    "minAlt": 500,
+    "maxAlt": 21000,
+    "fireAndForget": true,
+    "guidance": "IR",
+    "cyclesToFire": 0.5,
+    "blurb": "Legacy short-range dogfight missile, a licence-built Israeli Python 3 (the \"Number 8 Project\" began in September 1983). The PL-8B version is still the wingtip weapon of the ski-jump J-15 on Liaoning and Shandong and of older land-based naval fighters, so it matters for any scenario involving those air wings."
+  },
+  "CN_CIWS_1130": {
+    "id": "CN_CIWS_1130",
+    "name": "Type 1130 (H/PJ-11) 30 mm CIWS",
+    "category": "CIWS",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_CIWS_1130",
+    "range": 2000,
+    "rate": 166.7,
+    "pkSingle": 0.56,
+    "cyclesToFire": 0.2,
+    "blurb": "FIT: carriers Liaoning, Shandong and Fujian; one mount forward of the bridge on the Type 055 and on later Type 052D / all stretched 052DL (Chinese Wikipedia: from the second batch, starting with Nanjing; Navy Recognition 2016 estimated from the ninth Jiangnan and third Dalian hull); two on Type 054A frigates from the 17th ship, Huanggang, onward (Wertheim via Wikipedia); one on the Type 054B; two on the Type 075; three on the Type 076; two on the refitted Project 956EM destroyers Taizhou and Ningbo; two on the refitted Type 051B. Exported to Pakistan."
+  },
+  "CN_CIWS_730": {
+    "id": "CN_CIWS_730",
+    "name": "Type 730 (H/PJ-12) 30 mm CIWS",
+    "category": "CIWS",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_CIWS_730",
+    "range": 2000,
+    "rate": 96.7,
+    "pkSingle": 0.5,
+    "cyclesToFire": 0.2,
+    "blurb": "FIT: two mounts on the Type 052B, Type 052C and Type 051C destroyers and on the first 16 Type 054A frigates; one mount forward of the bridge on early Type 052D destroyers (the first four ships at least; Navy Recognition estimated in 2016 that the Type 1130 would take over from the ninth Jiangnan-built and third Dalian-built hull). Also retrofitted to the Type 052 Luhu class in its 2010-11 refit, and exported (for example Pakistan's F-22P frigates and Algeria's C28A corvettes)."
+  },
+  "CN_CIWS_AK630": {
+    "id": "CN_CIWS_AK630",
+    "name": "AK-630 / H/PJ-13 six-barrel 30 mm gun",
+    "category": "CIWS",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_CIWS_AK630",
+    "range": 2000,
+    "rate": 83.3,
+    "pkSingle": 0.5,
+    "cyclesToFire": 0.2,
+    "blurb": "FIT (per ship): Project 956E Hangzhou and Fuzhou - four AK-630M (Wikipedia; the 956EM pair had Kashtan instead, since replaced by Type 1130); Type 022 Houbei missile boat - one mount on the foredeck in a stealthy turret; Type 071 LPD - four; Type 901 fast combat support ship - four H/PJ-13; the two Type 054 frigates - four; refitted Type 053H3 frigates - two 'Type 630' in place of twin 37 mm guns; also the Type 818 coast guard cutters (Chinese Wikipedia). ROLE: on auxiliaries, amphibious ships and missile boats it is the only hard-kill air defence and is as much an anti-surface / anti-small-craft weapon as an anti-missile one."
+  },
+  "CN_GUN_PJ38": {
+    "id": "CN_GUN_PJ38",
+    "name": "H/PJ-38 (H/PJ-45) 130 mm naval gun",
+    "category": "GUN",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_GUN_PJ38",
+    "range": 29600,
+    "rate": 0.4,
+    "shellSpeed": 850,
+    "pkSingle": 0.2,
+    "blurb": "ROLE: main gun of every Type 052D / 052DL destroyer and Type 055 cruiser - one mount forward. Primarily an anti-surface and naval gunfire support weapon (Naval News stresses the PLAN's land-attack requirement in a Taiwan contingency and the cost advantage of shells over missiles for sustained fire support), with a secondary anti-air role against slow or crossing targets; it should not be counted as a meaningful anti-missile layer."
+  },
+  "CN_GUN_PJ87": {
+    "id": "CN_GUN_PJ87",
+    "name": "H/PJ-87 100 mm naval gun",
+    "category": "GUN",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_GUN_PJ87",
+    "range": 12000,
+    "rate": 1.5,
+    "shellSpeed": 870,
+    "pkSingle": 0.2,
+    "blurb": "Fully automatic, unmanned single 100 mm dual-purpose gun designed by the 713 Institute, a Chinese adaptation of the French 100 mm Compact (NavWeaps says only that the PRC \"uses designs copied from this weapon\"; English Wikipedia calls it a Chinese modification of the Compact). Naval Technology describes it as able to engage surface targets and aircraft and low-speed missiles at up to 90 rounds/min."
+  },
+  "CN_GUN_PJ26": {
+    "id": "CN_GUN_PJ26",
+    "name": "H/PJ-26 76 mm naval gun",
+    "category": "GUN",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_GUN_PJ26",
+    "range": 10000,
+    "rate": 2,
+    "shellSpeed": 980,
+    "pkSingle": 0.2,
+    "blurb": "Standard PLAN medium gun of the Type 054A frigate, Type 056 corvette and Type 071 amphibious ship generation, made by Zhengzhou Electrical Engineering. It is a dual-purpose gun with a very high burst rate for its calibre, intended mainly for surface action against small craft, shore bombardment at short range and a secondary anti-air / anti-missile role with proximity-fuzed rounds."
+  },
+  "CN_DECOY_726": {
+    "id": "CN_DECOY_726",
+    "name": "Type 726-series decoy launchers",
+    "category": "DECOY",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_DECOY_726",
+    "seduceChance": 0.36,
+    "cyclesToFire": 0.2,
+    "range": 4000,
+    "blurb": "The standard PLAN multi-tube soft-kill launcher, fitted in pairs or fours on virtually every modern major surface ship. The War Zone reports that the 24-cell version can be loaded with infrared flares, chaff cartridges, active decoys carrying small radio-frequency jammers, and anti-submarine rockets with small depth charges for use against torpedoes, submarines and divers; a Chinese broadcast has shown one firing a decoy or anti-submarine rocket."
+  },
+  "CN_TORP_YU6": {
+    "id": "CN_TORP_YU6",
+    "name": "Yu-6 heavyweight torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_TORP_YU6",
+    "range": 45000,
+    "speed": 33.4,
+    "warhead": 250,
+    "seekerRange": 4000,
+    "pkTerminal": 0.82,
+    "wireGuided": true,
+    "cyclesToFire": 2,
+    "blurb": "China's standard modern heavyweight torpedo and the main anti-submarine and anti-ship weapon of every PLAN submarine built since the early 2000s. Developed by the 705th Institute (Xi'an Precision Machinery Research Institute) of CSIC: a first attempt in the 1980s to reverse-engineer a US Mk 48 said to have been recovered by Chinese fishermen in the late 1970s or early 1980s was shelved, although work on Otto fuel II and wire guidance was finished; the programme was restarted in 1995 because separate anti-ship and anti-submarine torpedoes (the Yu-4 / Yu-5 generation) were judged unsuited to modern naval warfare, and the weapon entered service in 2005."
+  },
+  "CN_TORP_YU9": {
+    "id": "CN_TORP_YU9",
+    "name": "Yu-9 / Yu-10 heavyweight torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_TORP_YU9",
+    "range": 45000,
+    "speed": 22,
+    "warhead": 250,
+    "seekerRange": 4000,
+    "pkTerminal": 0.87,
+    "wireGuided": true,
+    "cyclesToFire": 2,
+    "blurb": "This entry exists because the roster names it; a wargame should not expect hard data. S."
+  },
+  "CN_TORP_YU3": {
+    "id": "CN_TORP_YU3",
+    "name": "Yu-3 / Yu-4 legacy heavyweight torpedoes",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_TORP_YU3",
+    "range": 15000,
+    "speed": 20.6,
+    "warhead": 309,
+    "seekerRange": 4000,
+    "pkTerminal": 0.77,
+    "cyclesToFire": 2,
+    "blurb": "For a simulator these are second-line weapons: short-ranged (6-15 km), slow (30-40 kn), not wire-guided, and with 1970s-80s homing logic that should be easy to decoy. Their main modern relevance is threefold."
+  },
+  "CN_TORP_5365KE": {
+    "id": "CN_TORP_5365KE",
+    "name": "53-65KE and TEST-71MKE torpedoes (PLAN Kilo)",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_TORP_5365KE",
+    "range": 19000,
+    "speed": 23.1,
+    "warhead": 300,
+    "seekerRange": 5000,
+    "pkTerminal": 0.72,
+    "wakeHoming": true,
+    "cyclesToFire": 2,
+    "blurb": "These are the Russian torpedoes behind the US government's standing observation that PLAN submarines carry \"wire-guided and wake-homing torpedoes\". The 53-65KE is a 1960s design but remains dangerous to surface ships: 19 km at 45 kn with a 300 kg warhead, fire-and-forget, and resistant to acoustic decoys because it homes on the wake rather than on ship noise; its weaknesses are a noisy thermal power plant, no wire, no re-attack logic beyond wake following, and uselessness against submarines."
+  },
+  "CN_TORP_YU7": {
+    "id": "CN_TORP_YU7",
+    "name": "Yu-7 lightweight torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_TORP_YU7",
+    "range": 14100,
+    "speed": 23.1,
+    "warhead": 45,
+    "seekerRange": 2200,
+    "pkTerminal": 0.55,
+    "airDropped": true,
+    "shipTube": true,
+    "cyclesToFire": 1,
+    "blurb": "The PLAN's universal short-range ASW weapon: every destroyer, frigate and corvette carries two triple tube mounts, and it is the standard air-dropped torpedo of the Z-9C, Z-18F and KQ-200 and (per Chinese media) the payload of the Yu-8 rocket-assisted torpedo. DoD calls it \"short-range\"."
+  },
+  "CN_TORP_YU11": {
+    "id": "CN_TORP_YU11",
+    "name": "Yu-11 lightweight torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_TORP_YU11",
+    "range": 14100,
+    "speed": 22,
+    "warhead": 45,
+    "seekerRange": 2200,
+    "pkTerminal": 0.65,
+    "airDropped": true,
+    "shipTube": true,
+    "cyclesToFire": 1,
+    "blurb": "The Yu-11 matters because it should close the Yu-7's main gaps - speed and depth against nuclear submarines and seeker age - but none of that is documented in open sources: range and speed are unpublished and the 600 m depth figure carries a question mark even on Wikipedia. Model it as a generational improvement over the Yu-7 (pump-jet = quieter approach and better high-speed efficiency) and flag every number as assumed."
+  },
+  "CN_ASW_YU8": {
+    "id": "CN_ASW_YU8",
+    "name": "Yu-8 rocket-assisted torpedo",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_ASW_YU8",
+    "range": 30000,
+    "speed": 300,
+    "warhead": 45,
+    "seekerRange": 2200,
+    "pkTerminal": 0.6,
+    "rocketThrown": true,
+    "cyclesToFire": 1,
+    "vls": true,
+    "blurb": "DoD calls the 30 km torpedo-carrying missile \"a significant ASW capacity enhancement\": it gives PLAN escorts a quick-reaction weapon that reaches beyond the Yu-7's tube-launched range and beyond the weapon range of older submarine torpedoes, without waiting for a helicopter. Its effectiveness is bounded by three things a simulator should model."
+  },
+  "CN_ASW_CY5": {
+    "id": "CN_ASW_CY5",
+    "name": "CY-5 vertically launched anti-submarine missile",
+    "category": "TORPEDO",
+    "side": "RED",
+    "nation": "CN",
+    "ref": "CN_ASW_CY5",
+    "range": 30000,
+    "speed": 300,
+    "warhead": 45,
+    "seekerRange": 2200,
+    "pkTerminal": 0.65,
+    "rocketThrown": true,
+    "cyclesToFire": 1,
+    "vls": true,
+    "blurb": "For simulation purposes treat CY-5 and Yu-8 as aliases of one capability: a roughly 30 km vertically launched rocket-assisted lightweight torpedo. A ship should be given one or the other, never both stacked."
   }
 };
 
@@ -1145,7 +1774,16 @@ export const GEN_PLATFORMS = {
     "hp": 189,
     "accelTime": 107,
     "turnRate": 0.034,
-    "model": "enemy_destroyer",
+    "model": "ru_cgn_kirov",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 251.1
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -1200,6 +1838,11 @@ export const GEN_PLATFORMS = {
         "launcher": "16 x 3S95 eight-round rotary cold-launch modules"
       },
       {
+        "id": "RU_ASW_RPK6",
+        "count": 20,
+        "launcher": "10 x 533 mm tubes"
+      },
+      {
         "id": "RU_CIWS_KASHTAN",
         "count": 6,
         "launcher": "6 x 3M87 Kortik/Kashtan combat modules with two "
@@ -1240,7 +1883,16 @@ export const GEN_PLATFORMS = {
     "hp": 196,
     "accelTime": 108,
     "turnRate": 0.034,
-    "model": "enemy_destroyer",
+    "model": "ru_cgn_kirov",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 251.1
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -1287,6 +1939,11 @@ export const GEN_PLATFORMS = {
       {
         "id": "RU_ASM_3M54",
         "count": 16,
+        "launcher": "3S14 UKSK"
+      },
+      {
+        "id": "RU_ASW_91R",
+        "count": 8,
         "launcher": "3S14 UKSK"
       },
       {
@@ -1423,7 +2080,16 @@ export const GEN_PLATFORMS = {
     "hp": 92,
     "accelTime": 88,
     "turnRate": 0.055,
-    "model": "enemy_destroyer",
+    "model": "ru_ddg_sovremenny",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 156.5
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -1468,6 +2134,11 @@ export const GEN_PLATFORMS = {
         "launcher": "2 x single-arm 3S90"
       },
       {
+        "id": "RU_TORP_5365",
+        "count": 4,
+        "launcher": "2 x twin 533 mm DTA-53-956 tube mounts"
+      },
+      {
         "id": "RU_CIWS_AK630",
         "count": 4,
         "launcher": "4 x AK-630M"
@@ -1508,7 +2179,16 @@ export const GEN_PLATFORMS = {
     "hp": 89,
     "accelTime": 88,
     "turnRate": 0.053,
-    "model": "enemy_destroyer",
+    "model": "ru_ddg_udaloy",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 163
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -1546,6 +2226,16 @@ export const GEN_PLATFORMS = {
         "id": "RU_SAM_KINZHAL",
         "count": 64,
         "launcher": "8 x 3S95 eight-round rotary cold-launch modules"
+      },
+      {
+        "id": "RU_ASW_RASTRUB",
+        "count": 8,
+        "launcher": "2 x quadruple KT-100 fixed box launchers beneath"
+      },
+      {
+        "id": "RU_TORP_5365",
+        "count": 8,
+        "launcher": "2 x quadruple 533 mm CHTA-53-1155 tube mounts am"
       },
       {
         "id": "RU_CIWS_AK630",
@@ -1587,7 +2277,16 @@ export const GEN_PLATFORMS = {
     "hp": 89,
     "accelTime": 88,
     "turnRate": 0.053,
-    "model": "enemy_destroyer",
+    "model": "ru_ddg_udaloy",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 163
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -1642,6 +2341,16 @@ export const GEN_PLATFORMS = {
         "launcher": "8 x 3S95 eight-round rotary cold-launch modules"
       },
       {
+        "id": "RU_ASW_91R",
+        "count": 4,
+        "launcher": "3S14 UKSK"
+      },
+      {
+        "id": "RU_TORP_5365",
+        "count": 8,
+        "launcher": "2 x quadruple 533 mm tube mounts"
+      },
+      {
         "id": "RU_CIWS_AK630",
         "count": 4,
         "launcher": "4 x AK-630M"
@@ -1681,7 +2390,16 @@ export const GEN_PLATFORMS = {
     "hp": 73,
     "accelTime": 83,
     "turnRate": 0.064,
-    "model": "escort_hull",
+    "model": "ru_ffg_gorshkov",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 135
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -1731,6 +2449,16 @@ export const GEN_PLATFORMS = {
         "launcher": "3S97 Redut VLS"
       },
       {
+        "id": "RU_ASW_91R",
+        "count": 4,
+        "launcher": "3S14 UKSK universal VLS"
+      },
+      {
+        "id": "RU_TORP_PAKETNK",
+        "count": 8,
+        "launcher": "2 x 4 SM-588 324/330 mm launchers"
+      },
+      {
         "id": "RU_CIWS_PALMA",
         "count": 2,
         "launcher": "2 x 3M89 Palash mounts flanking the hangar"
@@ -1765,7 +2493,16 @@ export const GEN_PLATFORMS = {
     "hp": 60,
     "accelTime": 79,
     "turnRate": 0.069,
-    "model": "escort_hull",
+    "model": "ru_ffg_grigorovich",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 124.8
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -1818,6 +2555,11 @@ export const GEN_PLATFORMS = {
         "id": "RU_SAM_IGLA_GIBKA",
         "count": 8,
         "launcher": "8 x shoulder-launched Igla-S / Verba"
+      },
+      {
+        "id": "RU_TORP_5365",
+        "count": 4,
+        "launcher": "2 x 2 DTA-53-11356 533 mm torpedo tubes"
       },
       {
         "id": "RU_CIWS_AK630",
@@ -1899,6 +2641,11 @@ export const GEN_PLATFORMS = {
         "launcher": "4 x 8-round rotary VLS modules on the forecastle"
       },
       {
+        "id": "RU_ASW_RPK6",
+        "count": 6,
+        "launcher": "6 x fixed 533 mm tubes in two triple groups"
+      },
+      {
         "id": "RU_CIWS_KASHTAN",
         "count": 2,
         "launcher": "2 x 3M87 Kortik modules abreast the hangar"
@@ -1973,6 +2720,16 @@ export const GEN_PLATFORMS = {
         "launcher": "2 x twin ZIF-122 retractable launchers"
       },
       {
+        "id": "RU_ASW_RASTRUB",
+        "count": 4,
+        "launcher": "1 x 4 box launcher on the forecastle"
+      },
+      {
+        "id": "RU_TORP_5365",
+        "count": 8,
+        "launcher": "2 x 4 ChTA-53-1135 533 mm torpedo tubes amidship"
+      },
+      {
         "id": "RU_DECOY_PK10",
         "count": 5,
         "launcher": "PK-16 decoy system: 4 x KL-101 launchers"
@@ -2002,7 +2759,16 @@ export const GEN_PLATFORMS = {
     "hp": 43,
     "accelTime": 73,
     "turnRate": 0.08,
-    "model": "escort_hull",
+    "model": "ru_fsg_steregushchiy",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 104.5
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -2047,6 +2813,11 @@ export const GEN_PLATFORMS = {
         "launcher": "shoulder-launched Igla"
       },
       {
+        "id": "RU_TORP_PAKETNK",
+        "count": 8,
+        "launcher": "2 x 4 SM-588 324/330 mm launchers behind shell d"
+      },
+      {
         "id": "RU_CIWS_AK630",
         "count": 2,
         "launcher": "2 x AK-630M six-barrel 30 mm mounts aft"
@@ -2081,7 +2852,16 @@ export const GEN_PLATFORMS = {
     "hp": 46,
     "accelTime": 74,
     "turnRate": 0.08,
-    "model": "escort_hull",
+    "model": "ru_fsg_steregushchiy",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 104.5
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -2129,6 +2909,11 @@ export const GEN_PLATFORMS = {
         "id": "RU_SAM_REDUT_9M96",
         "count": 16,
         "launcher": "16-cell Redut VLS on the forecastle"
+      },
+      {
+        "id": "RU_TORP_PAKETNK",
+        "count": 8,
+        "launcher": "2 x 4 SM-588 324 mm launchers"
       },
       {
         "id": "RU_CIWS_AK630",
@@ -2556,6 +3341,16 @@ export const GEN_PLATFORMS = {
         "launcher": "Strela-3 / Igla on a twin or quad pedestal"
       },
       {
+        "id": "RU_TORP_5365",
+        "count": 4,
+        "launcher": "2 x twin DTA-53-1124 533 mm tubes"
+      },
+      {
+        "id": "RU_TORP_TEST71",
+        "count": 4,
+        "launcher": "2 x twin DTA-53-1124 533 mm torpedo tubes"
+      },
+      {
         "id": "RU_CIWS_AK630",
         "count": 1,
         "launcher": "1 x AK-630M 30 mm six-barrel mount"
@@ -2847,6 +3642,11 @@ export const GEN_PLATFORMS = {
         "id": "RU_ASM_3M54",
         "count": 8,
         "launcher": "SM-346"
+      },
+      {
+        "id": "RU_TORP_UGST",
+        "count": 20,
+        "launcher": "10 x 533 mm torpedo tubes"
       }
     ],
     "fireControlChannels": 4
@@ -2918,6 +3718,11 @@ export const GEN_PLATFORMS = {
         "id": "RU_ASM_3M54",
         "count": 16,
         "launcher": "SM-346"
+      },
+      {
+        "id": "RU_TORP_UGST",
+        "count": 20,
+        "launcher": "10 x 533 mm torpedo tubes"
       }
     ],
     "fireControlChannels": 4
@@ -2984,6 +3789,16 @@ export const GEN_PLATFORMS = {
         "id": "RU_ASM_P700",
         "count": 24,
         "launcher": "24 x SM-225A inclined launch tubes"
+      },
+      {
+        "id": "RU_TORP_6576",
+        "count": 8,
+        "launcher": "2 x 650 mm tubes"
+      },
+      {
+        "id": "RU_TORP_USET80",
+        "count": 16,
+        "launcher": "4 x 533 mm tubes"
       }
     ],
     "fireControlChannels": 4
@@ -3013,7 +3828,16 @@ export const GEN_PLATFORMS = {
     "hp": 73,
     "accelTime": 129,
     "turnRate": 0.051,
-    "model": "enemy_submarine",
+    "model": "ru_ssn_akula",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 110.3
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -3045,7 +3869,23 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "RU_TORP_6576",
+        "count": 8,
+        "launcher": "4 x 650 mm tubes"
+      },
+      {
+        "id": "RU_ASW_RPK6",
+        "count": 4,
+        "launcher": "4 x 533 mm tubes"
+      },
+      {
+        "id": "RU_TORP_USET80",
+        "count": 24,
+        "launcher": "4 x 533 mm tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "RU_SSN_SIERRA": {
@@ -3105,7 +3945,18 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "RU_ASW_RPK6",
+        "count": 4,
+        "launcher": "6 x 533 mm tubes"
+      },
+      {
+        "id": "RU_TORP_USET80",
+        "count": 28,
+        "launcher": "6 x 533 mm tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "RU_SSN_VICTOR3": {
@@ -3165,7 +4016,23 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "RU_TORP_6576",
+        "count": 6,
+        "launcher": "2 x 650 mm tubes"
+      },
+      {
+        "id": "RU_TORP_5365",
+        "count": 6,
+        "launcher": "4 x 533 mm tubes"
+      },
+      {
+        "id": "RU_TORP_USET80",
+        "count": 12,
+        "launcher": "4 x 533 mm tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "RU_SSBN_BOREI": {
@@ -3226,7 +4093,13 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "RU_TORP_UGST",
+        "count": 12,
+        "launcher": "533 mm bow torpedo tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "RU_SSBN_DELTA4": {
@@ -3287,7 +4160,13 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "RU_TORP_5365",
+        "count": 12,
+        "launcher": "533 mm bow torpedo tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "RU_SSK_KILO": {
@@ -3352,6 +4231,16 @@ export const GEN_PLATFORMS = {
         "id": "RU_SAM_IGLA_GIBKA",
         "count": 8,
         "launcher": "Shoulder-launched MANPADS fired by a crewman fro"
+      },
+      {
+        "id": "RU_TORP_5365",
+        "count": 10,
+        "launcher": "533 mm bow torpedo tubes"
+      },
+      {
+        "id": "RU_TORP_TEST71",
+        "count": 8,
+        "launcher": "533 mm bow torpedo tubes"
       }
     ],
     "fireControlChannels": 4
@@ -3423,6 +4312,16 @@ export const GEN_PLATFORMS = {
         "id": "RU_SAM_IGLA_GIBKA",
         "count": 8,
         "launcher": "Shoulder-launched MANPADS fired from the fin whe"
+      },
+      {
+        "id": "RU_TORP_UGST",
+        "count": 8,
+        "launcher": "533 mm bow torpedo tubes"
+      },
+      {
+        "id": "RU_TORP_5365",
+        "count": 6,
+        "launcher": "533 mm bow torpedo tubes"
       }
     ],
     "fireControlChannels": 4
@@ -3494,6 +4393,16 @@ export const GEN_PLATFORMS = {
         "id": "RU_SAM_IGLA_GIBKA",
         "count": 8,
         "launcher": "Shoulder-launched MANPADS fired from the fin whe"
+      },
+      {
+        "id": "RU_TORP_UGST",
+        "count": 8,
+        "launcher": "533 mm bow torpedo tubes"
+      },
+      {
+        "id": "RU_TORP_USET80",
+        "count": 6,
+        "launcher": "533 mm bow torpedo tubes"
       }
     ],
     "fireControlChannels": 4
@@ -3543,8 +4452,19 @@ export const GEN_PLATFORMS = {
         ]
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "RU_TORP_UMGT1",
+        "count": 3,
+        "launcher": "pylon"
+      },
+      {
+        "id": "RU_TORP_APR3",
+        "count": 3,
+        "launcher": "pylon"
+      }
+    ],
+    "fireControlChannels": 1
   },
   "RU_MPA_IL38N": {
     "id": "RU_MPA_IL38N",
@@ -4255,8 +5175,14 @@ export const GEN_PLATFORMS = {
         ]
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "RU_TORP_UMGT1",
+        "count": 1,
+        "launcher": "pylon"
+      }
+    ],
+    "fireControlChannels": 1
   },
   "RU_HELO_KA31": {
     "id": "RU_HELO_KA31",
@@ -4340,11 +5266,49 @@ export const GEN_PLATFORMS = {
     "hvu": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "346",
+        "name": "Type 346 Dragon Eye AESA (Type 052C, Liaoning)",
+        "ref": "CN_RADAR_346",
+        "height": 55,
+        "refRange": 400000,
+        "refAir": 352000,
+        "emitPower": 1.22,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJG-346 DRAGON EYE"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "382",
+        "name": "Type 382 3D air search radar",
+        "ref": "CN_RADAR_382",
+        "height": 64,
+        "refRange": 300000,
+        "refAir": 200000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-382 TOP PLATE (WESTERN WRITERS REUSE THE REPORTING NAME OF THE RUSSIAN FREGAT PARENT)"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM2",
         "name": "ESM intercept",
         "height": 59,
         "sensitivity": 0.9,
@@ -4359,7 +5323,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO3",
         "name": "Lookouts / optical directors",
         "height": 47,
         "refRange": 26000,
@@ -4370,8 +5334,24 @@ export const GEN_PLATFORMS = {
         ]
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "CN_SAM_HHQ10",
+        "count": 54,
+        "launcher": "3 x 18-cell HHQ-10"
+      },
+      {
+        "id": "CN_CIWS_1130",
+        "count": 3,
+        "launcher": "3 x H/PJ-11 Type 1130 11-barrel 30 mm mounts"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 16,
+        "launcher": "24-tube decoy launchers"
+      }
+    ],
+    "fireControlChannels": 2
   },
   "CN_CV_SHANDONG": {
     "id": "CN_CV_SHANDONG",
@@ -4405,11 +5385,49 @@ export const GEN_PLATFORMS = {
     "hvu": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "346A",
+        "name": "Type 346A Dragon Eye AESA (Type 052D, Shandong)",
+        "ref": "CN_RADAR_346A",
+        "height": 55,
+        "refRange": 400000,
+        "refAir": 352000,
+        "emitPower": 1.22,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJG-346A DRAGON EYE"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "382",
+        "name": "Type 382 3D air search radar",
+        "ref": "CN_RADAR_382",
+        "height": 64,
+        "refRange": 300000,
+        "refAir": 200000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-382 TOP PLATE (WESTERN WRITERS REUSE THE REPORTING NAME OF THE RUSSIAN FREGAT PARENT)"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM2",
         "name": "ESM intercept",
         "height": 59,
         "sensitivity": 0.9,
@@ -4424,7 +5442,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO3",
         "name": "Lookouts / optical directors",
         "height": 47,
         "refRange": 26000,
@@ -4435,8 +5453,24 @@ export const GEN_PLATFORMS = {
         ]
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "CN_SAM_HHQ10",
+        "count": 54,
+        "launcher": "3 x 18-cell HHQ-10 launchers"
+      },
+      {
+        "id": "CN_CIWS_1130",
+        "count": 3,
+        "launcher": "3 x H/PJ-11 Type 1130 11-barrel 30 mm mounts"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 16,
+        "launcher": "multi-tube decoy launchers"
+      }
+    ],
+    "fireControlChannels": 2
   },
   "CN_CV_FUJIAN": {
     "id": "CN_CV_FUJIAN",
@@ -4470,11 +5504,30 @@ export const GEN_PLATFORMS = {
     "hvu": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "FUJIAN",
+        "name": "Fujian (Type 003) island fixed-face AESA suite",
+        "ref": "CN_RADAR_FUJIAN",
+        "height": 57,
+        "refRange": 250000,
+        "refAir": 220000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "NOT OFFICIALLY PUBLISHED; CHINESE WIKIPEDIA LISTS A TYPE 346A-FAMILY C/S-BAND ACTIVE PHASED ARRAY PLUS AN X-BAND PHASED ARRAY"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM intercept",
         "height": 62,
         "sensitivity": 0.9,
@@ -4489,7 +5542,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Lookouts / optical directors",
         "height": 49,
         "refRange": 26000,
@@ -4500,8 +5553,24 @@ export const GEN_PLATFORMS = {
         ]
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "CN_SAM_HHQ10",
+        "count": 96,
+        "launcher": "4 x 24-cell HHQ-10 launchers"
+      },
+      {
+        "id": "CN_CIWS_1130",
+        "count": 4,
+        "launcher": "4 x H/PJ-11 Type 1130 11-barrel 30 mm mounts"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 16,
+        "launcher": "24/32-cell 122 mm multi-purpose rocket"
+      }
+    ],
+    "fireControlChannels": 2
   },
   "CN_CG_055": {
     "id": "CN_CG_055",
@@ -4528,11 +5597,49 @@ export const GEN_PLATFORMS = {
     "model": "enemy_destroyer",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "346B",
+        "name": "Type 346B Dragon Eye AESA (Type 055)",
+        "ref": "CN_RADAR_346B",
+        "height": 33,
+        "refRange": 400000,
+        "refAir": 352000,
+        "emitPower": 1.22,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJG-346B DRAGON EYE"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "XBAND_055",
+        "name": "Type 055 integrated-mast X-band AESA",
+        "ref": "CN_RADAR_XBAND_055",
+        "height": 33,
+        "refRange": 250000,
+        "refAir": 220000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "DESIGNATION NOT PUBLIC (X-BAND MULTIFUNCTION RADAR OF THE TYPE 055 DUAL-BAND SYSTEM)"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM5",
         "name": "ESM intercept",
         "height": 35,
         "sensitivity": 0.9,
@@ -4543,11 +5650,53 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJD9",
+        "name": "H/SJD-9 hull-mounted (bow) sonar",
+        "ref": "CN_SONAR_SJD9",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJG311",
+        "name": "H/SJG-311 variable-depth sonar / active-passive towed array",
+        "ref": "CN_SONAR_SJG311",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 42000,
+        "activeRange": 40000,
+        "emitPower": 1.6,
+        "towed": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJG206",
+        "name": "H/SJG-206 towed line-array sonar",
+        "ref": "CN_SONAR_SJG206",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 54000,
+        "towed": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO6",
         "name": "Lookouts / optical directors",
         "height": 28,
         "refRange": 26000,
@@ -4568,6 +5717,41 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ18",
         "count": 24,
         "launcher": "GJB 5860-2006 universal VLS"
+      },
+      {
+        "id": "CN_SAM_HHQ9B",
+        "count": 64,
+        "launcher": "GJB 5860-2006 universal VLS"
+      },
+      {
+        "id": "CN_SAM_HHQ10",
+        "count": 24,
+        "launcher": "1 x 24-cell launcher on the hangar roof"
+      },
+      {
+        "id": "CN_ASW_YU8",
+        "count": 8,
+        "launcher": "GJB 5860-2006 universal VLS"
+      },
+      {
+        "id": "CN_TORP_YU7",
+        "count": 6,
+        "launcher": "2 x triple 324 mm torpedo tubes"
+      },
+      {
+        "id": "CN_CIWS_1130",
+        "count": 1,
+        "launcher": "1 x H/PJ-11 Type 1130 11-barrel 30 mm"
+      },
+      {
+        "id": "CN_GUN_PJ38",
+        "count": 1,
+        "launcher": "1 x 130 mm single mount forward"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 4,
+        "launcher": "4 x 24-tube Type 726-series launchers"
       }
     ],
     "fireControlChannels": 12
@@ -4597,11 +5781,104 @@ export const GEN_PLATFORMS = {
     "model": "enemy_destroyer",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "346A",
+        "name": "Type 346A Dragon Eye AESA (Type 052D, Shandong)",
+        "ref": "CN_RADAR_346A",
+        "height": 29,
+        "refRange": 400000,
+        "refAir": 352000,
+        "emitPower": 1.22,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJG-346A DRAGON EYE"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "518",
+        "name": "Type 518 Hai Ying L-band long-range air search radar",
+        "ref": "CN_RADAR_518",
+        "height": 33,
+        "refRange": 250000,
+        "refAir": 220000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 518 (EXPORT REL-2; CHINESE NAME HAI YING, \"SEA EAGLE\")"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "366",
+        "name": "Type 366 over-the-horizon targeting radar (Band Stand)",
+        "ref": "CN_RADAR_366",
+        "height": 25,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-366 BAND STAND"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "364",
+        "name": "Type 364 Seagull-C low-altitude air / surface search radar",
+        "ref": "CN_RADAR_364",
+        "height": 33,
+        "refRange": 75000,
+        "refAir": 75000,
+        "emitPower": 0.38,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "344",
+        "name": "Type 344 gun / missile fire-control radar",
+        "ref": "CN_RADAR_344",
+        "height": 27,
+        "refRange": 25000,
+        "refAir": 22000,
+        "emitPower": 0.18,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "H/LJP-344 (TYPE 344); EXPORT MR34; LATER 344A"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM8",
         "name": "ESM intercept",
         "height": 31,
         "sensitivity": 0.9,
@@ -4612,11 +5889,53 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJD9",
+        "name": "H/SJD-9 hull-mounted (bow) sonar",
+        "ref": "CN_SONAR_SJD9",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJG311",
+        "name": "H/SJG-311 variable-depth sonar / active-passive towed array",
+        "ref": "CN_SONAR_SJG311",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 42000,
+        "activeRange": 40000,
+        "emitPower": 1.6,
+        "towed": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJG206",
+        "name": "H/SJG-206 towed line-array sonar",
+        "ref": "CN_SONAR_SJG206",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 54000,
+        "towed": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO9",
         "name": "Lookouts / optical directors",
         "height": 25,
         "refRange": 25000,
@@ -4632,6 +5951,41 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ18",
         "count": 16,
         "launcher": "GJB 5860-2006 universal VLS"
+      },
+      {
+        "id": "CN_SAM_HHQ9B",
+        "count": 40,
+        "launcher": "GJB 5860-2006 universal VLS"
+      },
+      {
+        "id": "CN_SAM_HHQ10",
+        "count": 24,
+        "launcher": "1 x 24-cell launcher on the hangar roof"
+      },
+      {
+        "id": "CN_ASW_YU8",
+        "count": 6,
+        "launcher": "GJB 5860-2006 universal VLS: square cells with 8"
+      },
+      {
+        "id": "CN_TORP_YU7",
+        "count": 6,
+        "launcher": "2 x Type 7424B triple 324 mm torpedo tubes"
+      },
+      {
+        "id": "CN_CIWS_1130",
+        "count": 1,
+        "launcher": "1 x H/PJ-11 Type 1130 11-barrel 30 mm forward of"
+      },
+      {
+        "id": "CN_GUN_PJ38",
+        "count": 1,
+        "launcher": "1 x 130 mm single mount forward"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 4,
+        "launcher": "4 x 18-tube Type 726-4 decoy launchers"
       }
     ],
     "fireControlChannels": 8
@@ -4661,11 +6015,85 @@ export const GEN_PLATFORMS = {
     "model": "enemy_destroyer",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "346A",
+        "name": "Type 346A Dragon Eye AESA (Type 052D, Shandong)",
+        "ref": "CN_RADAR_346A",
+        "height": 29,
+        "refRange": 400000,
+        "refAir": 352000,
+        "emitPower": 1.22,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJG-346A DRAGON EYE"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "366",
+        "name": "Type 366 over-the-horizon targeting radar (Band Stand)",
+        "ref": "CN_RADAR_366",
+        "height": 25,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-366 BAND STAND"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "364",
+        "name": "Type 364 Seagull-C low-altitude air / surface search radar",
+        "ref": "CN_RADAR_364",
+        "height": 33,
+        "refRange": 75000,
+        "refAir": 75000,
+        "emitPower": 0.38,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "344",
+        "name": "Type 344 gun / missile fire-control radar",
+        "ref": "CN_RADAR_344",
+        "height": 27,
+        "refRange": 25000,
+        "refAir": 22000,
+        "emitPower": 0.18,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "H/LJP-344 (TYPE 344); EXPORT MR34; LATER 344A"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM7",
         "name": "ESM intercept",
         "height": 31,
         "sensitivity": 0.9,
@@ -4676,11 +6104,53 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJD9",
+        "name": "H/SJD-9 hull-mounted (bow) sonar",
+        "ref": "CN_SONAR_SJD9",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJG311",
+        "name": "H/SJG-311 variable-depth sonar / active-passive towed array",
+        "ref": "CN_SONAR_SJG311",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 42000,
+        "activeRange": 40000,
+        "emitPower": 1.6,
+        "towed": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJG206",
+        "name": "H/SJG-206 towed line-array sonar",
+        "ref": "CN_SONAR_SJG206",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 54000,
+        "towed": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO8",
         "name": "Lookouts / optical directors",
         "height": 25,
         "refRange": 25000,
@@ -4696,6 +6166,41 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ18",
         "count": 16,
         "launcher": "GJB 5860-2006 universal VLS"
+      },
+      {
+        "id": "CN_SAM_HHQ9B",
+        "count": 40,
+        "launcher": "GJB 5860-2006 universal VLS"
+      },
+      {
+        "id": "CN_SAM_HHQ10",
+        "count": 24,
+        "launcher": "1 x 24-cell launcher on the hangar roof"
+      },
+      {
+        "id": "CN_ASW_YU8",
+        "count": 6,
+        "launcher": "GJB 5860-2006 universal VLS: square cells with 8"
+      },
+      {
+        "id": "CN_TORP_YU7",
+        "count": 6,
+        "launcher": "2 x Type 7424B triple 324 mm torpedo tubes"
+      },
+      {
+        "id": "CN_CIWS_1130",
+        "count": 1,
+        "launcher": "1 x H/PJ-11 Type 1130 11-barrel 30 mm forward of"
+      },
+      {
+        "id": "CN_GUN_PJ38",
+        "count": 1,
+        "launcher": "1 x 130 mm single mount forward"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 4,
+        "launcher": "4 x 18-tube Type 726-4 decoy launchers"
       }
     ],
     "fireControlChannels": 8
@@ -4725,11 +6230,104 @@ export const GEN_PLATFORMS = {
     "model": "enemy_destroyer",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "346",
+        "name": "Type 346 Dragon Eye AESA (Type 052C, Liaoning)",
+        "ref": "CN_RADAR_346",
+        "height": 28,
+        "refRange": 400000,
+        "refAir": 352000,
+        "emitPower": 1.22,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJG-346 DRAGON EYE"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "517",
+        "name": "Type 517 VHF long-range air search radar (Knife Rest)",
+        "ref": "CN_RADAR_517",
+        "height": 32,
+        "refRange": 350000,
+        "refAir": 350000,
+        "emitPower": 1.11,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE KNIFE REST"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "366",
+        "name": "Type 366 over-the-horizon targeting radar (Band Stand)",
+        "ref": "CN_RADAR_366",
+        "height": 24,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-366 BAND STAND"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "364",
+        "name": "Type 364 Seagull-C low-altitude air / surface search radar",
+        "ref": "CN_RADAR_364",
+        "height": 32,
+        "refRange": 75000,
+        "refAir": 75000,
+        "emitPower": 0.38,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "344",
+        "name": "Type 344 gun / missile fire-control radar",
+        "ref": "CN_RADAR_344",
+        "height": 26,
+        "refRange": 25000,
+        "refAir": 22000,
+        "emitPower": 0.18,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "H/LJP-344 (TYPE 344); EXPORT MR34; LATER 344A"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM6",
         "name": "ESM intercept",
         "height": 30,
         "sensitivity": 0.9,
@@ -4740,11 +6338,25 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJD9",
+        "name": "H/SJD-9 hull-mounted (bow) sonar",
+        "ref": "CN_SONAR_SJD9",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO7",
         "name": "Lookouts / optical directors",
         "height": 24,
         "refRange": 25000,
@@ -4760,6 +6372,31 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ62",
         "count": 8,
         "launcher": "2 x quad canister launchers forward of the hanga"
+      },
+      {
+        "id": "CN_SAM_HHQ9",
+        "count": 48,
+        "launcher": "8 x six-round cold-launch revolver VLS modules"
+      },
+      {
+        "id": "CN_TORP_YU7",
+        "count": 6,
+        "launcher": "2 x triple 324 mm torpedo tubes"
+      },
+      {
+        "id": "CN_CIWS_730",
+        "count": 2,
+        "launcher": "2 x H/PJ-12 Type 730 7-barrel 30 mm"
+      },
+      {
+        "id": "CN_GUN_PJ87",
+        "count": 1,
+        "launcher": "1 x 100 mm single mount forward"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 4,
+        "launcher": "4 x 18-tube H/RJZ-726-4A decoy launchers"
       }
     ],
     "fireControlChannels": 6
@@ -4789,11 +6426,66 @@ export const GEN_PLATFORMS = {
     "model": "enemy_destroyer",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "366",
+        "name": "Type 366 over-the-horizon targeting radar (Band Stand)",
+        "ref": "CN_RADAR_366",
+        "height": 24,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-366 BAND STAND"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "364",
+        "name": "Type 364 Seagull-C low-altitude air / surface search radar",
+        "ref": "CN_RADAR_364",
+        "height": 32,
+        "refRange": 75000,
+        "refAir": 75000,
+        "emitPower": 0.38,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "30N6",
+        "name": "30N6E1 Tomb Stone engagement radar (Type 051C)",
+        "ref": "CN_RADAR_30N6",
+        "height": 26,
+        "refRange": 200000,
+        "refAir": 176000,
+        "emitPower": 0.75,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "30N6E1 TOMB STONE"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM4",
         "name": "ESM intercept",
         "height": 30,
         "sensitivity": 0.9,
@@ -4804,11 +6496,25 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJD9",
+        "name": "H/SJD-9 hull-mounted (bow) sonar",
+        "ref": "CN_SONAR_SJD9",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO5",
         "name": "Lookouts / optical directors",
         "height": 24,
         "refRange": 25000,
@@ -4824,6 +6530,31 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ83",
         "count": 8,
         "launcher": "2 x quadruple canister launchers amidships"
+      },
+      {
+        "id": "CN_SAM_RIF",
+        "count": 48,
+        "launcher": "6 x 8-round revolver-type vertical launchers"
+      },
+      {
+        "id": "CN_TORP_YU7",
+        "count": 6,
+        "launcher": "2 x triple 324 mm torpedo tubes"
+      },
+      {
+        "id": "CN_CIWS_730",
+        "count": 2,
+        "launcher": "2 x Type 730 seven-barrel 30 mm mounts"
+      },
+      {
+        "id": "CN_GUN_PJ87",
+        "count": 1,
+        "launcher": "1 x single 100 mm mount forward"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 10,
+        "launcher": "2 x 18-tube Type 726-4 decoy launchers"
       }
     ],
     "fireControlChannels": 6
@@ -4853,11 +6584,85 @@ export const GEN_PLATFORMS = {
     "model": "enemy_destroyer",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "366",
+        "name": "Type 366 over-the-horizon targeting radar (Band Stand)",
+        "ref": "CN_RADAR_366",
+        "height": 24,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-366 BAND STAND"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "364",
+        "name": "Type 364 Seagull-C low-altitude air / surface search radar",
+        "ref": "CN_RADAR_364",
+        "height": 32,
+        "refRange": 75000,
+        "refAir": 75000,
+        "emitPower": 0.38,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR90",
+        "name": "MR-90 Orekh (Front Dome) SAM illuminator",
+        "ref": "CN_RADAR_MR90",
+        "height": 26,
+        "refRange": 30000,
+        "refAir": 30000,
+        "emitPower": 0.2,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "MR-90 FRONT DOME"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "344",
+        "name": "Type 344 gun / missile fire-control radar",
+        "ref": "CN_RADAR_344",
+        "height": 26,
+        "refRange": 25000,
+        "refAir": 22000,
+        "emitPower": 0.18,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "H/LJP-344 (TYPE 344); EXPORT MR34; LATER 344A"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM4",
         "name": "ESM intercept",
         "height": 30,
         "sensitivity": 0.9,
@@ -4872,7 +6677,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO5",
         "name": "Lookouts / optical directors",
         "height": 24,
         "refRange": 25000,
@@ -4888,6 +6693,31 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ83",
         "count": 16,
         "launcher": "4 x quadruple canister launchers amidships"
+      },
+      {
+        "id": "CN_SAM_SHTIL",
+        "count": 48,
+        "launcher": "2 x single-arm launchers"
+      },
+      {
+        "id": "CN_TORP_YU7",
+        "count": 6,
+        "launcher": "2 x triple 324 mm B515 torpedo tubes"
+      },
+      {
+        "id": "CN_CIWS_730",
+        "count": 2,
+        "launcher": "2 x Type 730"
+      },
+      {
+        "id": "CN_GUN_PJ87",
+        "count": 1,
+        "launcher": "1 x single 100 mm mount forward"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 9,
+        "launcher": "4 x 18-tube Type 726-4 decoy launchers"
       }
     ],
     "fireControlChannels": 4
@@ -4914,14 +6744,78 @@ export const GEN_PLATFORMS = {
     "hp": 92,
     "accelTime": 88,
     "turnRate": 0.055,
-    "model": "enemy_destroyer",
+    "model": "ru_ddg_sovremenny",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 156.5
+    },
     "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "382",
+        "name": "Type 382 3D air search radar",
+        "ref": "CN_RADAR_382",
+        "height": 32,
+        "refRange": 300000,
+        "refAir": 200000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-382 TOP PLATE (WESTERN WRITERS REUSE THE REPORTING NAME OF THE RUSSIAN FREGAT PARENT)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "366",
+        "name": "Type 366 over-the-horizon targeting radar (Band Stand)",
+        "ref": "CN_RADAR_366",
+        "height": 24,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-366 BAND STAND"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR90",
+        "name": "MR-90 Orekh (Front Dome) SAM illuminator",
+        "ref": "CN_RADAR_MR90",
+        "height": 26,
+        "refRange": 30000,
+        "refAir": 30000,
+        "emitPower": 0.2,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "MR-90 FRONT DOME"
+      },
       {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM4",
         "name": "ESM intercept",
         "height": 30,
         "sensitivity": 0.9,
@@ -4932,11 +6826,25 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "MGK335",
+        "name": "MGK-335 medium-frequency hull sonar (Type 054A)",
+        "ref": "CN_SONAR_MGK335",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 16000,
+        "activeRange": 24000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO5",
         "name": "Lookouts / optical directors",
         "height": 24,
         "refRange": 25000,
@@ -4952,6 +6860,31 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ12",
         "count": 8,
         "launcher": "2 x quadruple inclined launchers abreast the bri"
+      },
+      {
+        "id": "CN_SAM_HHQ16",
+        "count": 32,
+        "launcher": "H/AKJ-16 VLS"
+      },
+      {
+        "id": "CN_SAM_HHQ10",
+        "count": 24,
+        "launcher": "1 x 24-cell launcher"
+      },
+      {
+        "id": "CN_TORP_YU7",
+        "count": 6,
+        "launcher": "2 x triple 324 mm torpedo tubes"
+      },
+      {
+        "id": "CN_CIWS_1130",
+        "count": 2,
+        "launcher": "2 x H/PJ-11 eleven-barrel 30 mm mounts"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 11,
+        "launcher": "H/RJZ-726-4A 24-tube decoy launchers"
       }
     ],
     "fireControlChannels": 4
@@ -4981,11 +6914,85 @@ export const GEN_PLATFORMS = {
     "model": "escort_hull",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "382",
+        "name": "Type 382 3D air search radar",
+        "ref": "CN_RADAR_382",
+        "height": 28,
+        "refRange": 300000,
+        "refAir": 200000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-382 TOP PLATE (WESTERN WRITERS REUSE THE REPORTING NAME OF THE RUSSIAN FREGAT PARENT)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "366",
+        "name": "Type 366 over-the-horizon targeting radar (Band Stand)",
+        "ref": "CN_RADAR_366",
+        "height": 20,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-366 BAND STAND"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "364",
+        "name": "Type 364 Seagull-C low-altitude air / surface search radar",
+        "ref": "CN_RADAR_364",
+        "height": 28,
+        "refRange": 75000,
+        "refAir": 75000,
+        "emitPower": 0.38,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR90",
+        "name": "MR-90 Orekh (Front Dome) SAM illuminator",
+        "ref": "CN_RADAR_MR90",
+        "height": 22,
+        "refRange": 30000,
+        "refAir": 30000,
+        "emitPower": 0.2,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "MR-90 FRONT DOME"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM7",
         "name": "ESM intercept",
         "height": 26,
         "sensitivity": 0.9,
@@ -4996,11 +7003,53 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "MGK335",
+        "name": "MGK-335 medium-frequency hull sonar (Type 054A)",
+        "ref": "CN_SONAR_MGK335",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 16000,
+        "activeRange": 24000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJG206",
+        "name": "H/SJG-206 towed line-array sonar",
+        "ref": "CN_SONAR_SJG206",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 54000,
+        "towed": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SJG311",
+        "name": "H/SJG-311 variable-depth sonar / active-passive towed array",
+        "ref": "CN_SONAR_SJG311",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 42000,
+        "activeRange": 40000,
+        "emitPower": 1.6,
+        "towed": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO8",
         "name": "Lookouts / optical directors",
         "height": 20,
         "refRange": 23000,
@@ -5016,6 +7065,36 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ83",
         "count": 8,
         "launcher": "2 x quadruple canister launchers amidships"
+      },
+      {
+        "id": "CN_SAM_HHQ16",
+        "count": 24,
+        "launcher": "H/AKJ-16 32-cell VLS forward of the bridge"
+      },
+      {
+        "id": "CN_ASW_YU8",
+        "count": 8,
+        "launcher": "H/AKJ-16 VLS"
+      },
+      {
+        "id": "CN_TORP_YU7",
+        "count": 6,
+        "launcher": "2 x triple 324 mm torpedo tubes"
+      },
+      {
+        "id": "CN_CIWS_1130",
+        "count": 2,
+        "launcher": "2 x H/PJ-11 eleven-barrel 30 mm mounts"
+      },
+      {
+        "id": "CN_GUN_PJ26",
+        "count": 1,
+        "launcher": "1 x single 76 mm mount forward"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 6,
+        "launcher": "2 x 18-tube Type 726-4 decoy launchers"
       }
     ],
     "fireControlChannels": 4
@@ -5045,11 +7124,30 @@ export const GEN_PLATFORMS = {
     "model": "escort_hull",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "054B",
+        "name": "Type 054B dual-face rotating AESA",
+        "ref": "CN_RADAR_054B",
+        "height": 26,
+        "refRange": 250000,
+        "refAir": 220000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "NOT PUBLISHED (NEW-TYPE S-BAND DUAL-FACE ROTATING ACTIVE PHASED ARRAY ON THE TYPE 054B FORWARD INTEGRATED MAST)"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM intercept",
         "height": 28,
         "sensitivity": 0.9,
@@ -5064,7 +7162,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Lookouts / optical directors",
         "height": 22,
         "refRange": 24000,
@@ -5080,6 +7178,41 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ83",
         "count": 8,
         "launcher": "2 x quadruple box launchers amidships"
+      },
+      {
+        "id": "CN_SAM_HHQ16",
+        "count": 24,
+        "launcher": "H/AKJ-16 32-cell VLS forward"
+      },
+      {
+        "id": "CN_SAM_HHQ10",
+        "count": 24,
+        "launcher": "1 x HHQ-10 launcher"
+      },
+      {
+        "id": "CN_ASW_YU8",
+        "count": 8,
+        "launcher": "H/AKJ-16 VLS"
+      },
+      {
+        "id": "CN_TORP_YU7",
+        "count": 6,
+        "launcher": "2 x triple 324 mm torpedo launchers"
+      },
+      {
+        "id": "CN_CIWS_1130",
+        "count": 1,
+        "launcher": "1 x H/PJ-11 eleven-barrel 30 mm mount"
+      },
+      {
+        "id": "CN_GUN_PJ87",
+        "count": 1,
+        "launcher": "1 x single 100 mm mount forward"
+      },
+      {
+        "id": "CN_DECOY_726",
+        "count": 8,
+        "launcher": "2 x 24-cell Type 726-series launchers aft"
       }
     ],
     "fireControlChannels": 6
@@ -5144,6 +7277,21 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ83",
         "count": 4,
         "launcher": "2 x twin canister launchers amidships"
+      },
+      {
+        "id": "CN_SAM_HHQ10",
+        "count": 8,
+        "launcher": "1 x 8-cell HHQ-10 launcher"
+      },
+      {
+        "id": "CN_TORP_YU7",
+        "count": 6,
+        "launcher": "2 x triple 324 mm torpedo tubes"
+      },
+      {
+        "id": "CN_GUN_PJ26",
+        "count": 1,
+        "launcher": "1 x single 76 mm mount forward"
       }
     ],
     "fireControlChannels": 2
@@ -5208,6 +7356,11 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ83",
         "count": 8,
         "launcher": "2 x quadruple launcher bins aft"
+      },
+      {
+        "id": "CN_CIWS_AK630",
+        "count": 1,
+        "launcher": "1 x six-barrel 30 mm mount on the foredeck"
       }
     ],
     "fireControlChannels": 0
@@ -5238,11 +7391,49 @@ export const GEN_PLATFORMS = {
     "hvu": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "382",
+        "name": "Type 382 3D air search radar",
+        "ref": "CN_RADAR_382",
+        "height": 48,
+        "refRange": 300000,
+        "refAir": 200000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-382 TOP PLATE (WESTERN WRITERS REUSE THE REPORTING NAME OF THE RUSSIAN FREGAT PARENT)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "364",
+        "name": "Type 364 Seagull-C low-altitude air / surface search radar",
+        "ref": "CN_RADAR_364",
+        "height": 48,
+        "refRange": 75000,
+        "refAir": 75000,
+        "emitPower": 0.38,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM2",
         "name": "ESM intercept",
         "height": 45,
         "sensitivity": 0.9,
@@ -5257,7 +7448,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO3",
         "name": "Lookouts / optical directors",
         "height": 36,
         "refRange": 26000,
@@ -5268,7 +7459,13 @@ export const GEN_PLATFORMS = {
         ]
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "CN_DECOY_726",
+        "count": 16,
+        "launcher": "Type 726 24-barrel decoy launchers"
+      }
+    ],
     "fireControlChannels": 0
   },
   "CN_LPD_071": {
@@ -5297,11 +7494,49 @@ export const GEN_PLATFORMS = {
     "hvu": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "364",
+        "name": "Type 364 Seagull-C low-altitude air / surface search radar",
+        "ref": "CN_RADAR_364",
+        "height": 44,
+        "refRange": 75000,
+        "refAir": 75000,
+        "emitPower": 0.38,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "344",
+        "name": "Type 344 gun / missile fire-control radar",
+        "ref": "CN_RADAR_344",
+        "height": 35,
+        "refRange": 25000,
+        "refAir": 22000,
+        "emitPower": 0.18,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "H/LJP-344 (TYPE 344); EXPORT MR34; LATER 344A"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM2",
         "name": "ESM intercept",
         "height": 40,
         "sensitivity": 0.9,
@@ -5316,7 +7551,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO3",
         "name": "Lookouts / optical directors",
         "height": 32,
         "refRange": 26000,
@@ -5327,7 +7562,13 @@ export const GEN_PLATFORMS = {
         ]
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "CN_DECOY_726",
+        "count": 16,
+        "launcher": "4 x 18-tube Type 726-4 decoy/chaff launchers"
+      }
+    ],
     "fireControlChannels": 0
   },
   "CN_AOE_901": {
@@ -5480,7 +7721,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM mast",
         "height": 6,
         "sensitivity": 0.95,
@@ -5491,11 +7732,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SUB",
+        "name": "PLAN submarine sonar suites",
+        "ref": "CN_SONAR_SUB",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -5505,7 +7761,18 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "CN_ASM_YJ82",
+        "count": 6,
+        "launcher": "533 mm bow torpedo tubes"
+      },
+      {
+        "id": "CN_TORP_YU6",
+        "count": 14,
+        "launcher": "533 mm bow torpedo tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "CN_SSN_093A": {
@@ -5540,7 +7807,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM mast",
         "height": 6,
         "sensitivity": 0.95,
@@ -5551,11 +7818,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SUB",
+        "name": "PLAN submarine sonar suites",
+        "ref": "CN_SONAR_SUB",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -5565,7 +7847,18 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "CN_ASM_YJ18",
+        "count": 8,
+        "launcher": "533 mm bow torpedo tubes"
+      },
+      {
+        "id": "CN_TORP_YU6",
+        "count": 12,
+        "launcher": "533 mm bow torpedo tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "CN_SSGN_093B": {
@@ -5600,7 +7893,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM mast",
         "height": 6,
         "sensitivity": 0.95,
@@ -5611,11 +7904,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SUB",
+        "name": "PLAN submarine sonar suites",
+        "ref": "CN_SONAR_SUB",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -5625,7 +7933,18 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "CN_ASM_YJ18",
+        "count": 16,
+        "launcher": "VLS and/or 533 mm torpedo tubes"
+      },
+      {
+        "id": "CN_TORP_YU6",
+        "count": 16,
+        "launcher": "533 mm bow torpedo tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "CN_SSN_091": {
@@ -5660,7 +7979,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM mast",
         "height": 6,
         "sensitivity": 0.95,
@@ -5671,11 +7990,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SUB",
+        "name": "PLAN submarine sonar suites",
+        "ref": "CN_SONAR_SUB",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -5685,7 +8019,18 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "CN_ASM_YJ82",
+        "count": 6,
+        "launcher": "533 mm bow torpedo tubes"
+      },
+      {
+        "id": "CN_TORP_YU3",
+        "count": 12,
+        "launcher": "533 mm bow torpedo tubes"
+      }
+    ],
     "fireControlChannels": 4,
     "outOfService": true
   },
@@ -5722,7 +8067,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM mast",
         "height": 6,
         "sensitivity": 0.95,
@@ -5733,11 +8078,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SUB",
+        "name": "PLAN submarine sonar suites",
+        "ref": "CN_SONAR_SUB",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -5747,7 +8107,13 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "CN_TORP_YU6",
+        "count": 12,
+        "launcher": "533 mm bow torpedo tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "CN_SSK_039": {
@@ -5782,7 +8148,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM mast",
         "height": 6,
         "sensitivity": 0.95,
@@ -5793,11 +8159,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SUB",
+        "name": "PLAN submarine sonar suites",
+        "ref": "CN_SONAR_SUB",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -5807,7 +8188,18 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "CN_ASM_YJ82",
+        "count": 6,
+        "launcher": "533 mm bow torpedo tubes"
+      },
+      {
+        "id": "CN_TORP_YU6",
+        "count": 12,
+        "launcher": "533 mm bow torpedo tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "CN_SSP_039A": {
@@ -5842,7 +8234,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM mast",
         "height": 6,
         "sensitivity": 0.95,
@@ -5853,11 +8245,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SUB",
+        "name": "PLAN submarine sonar suites",
+        "ref": "CN_SONAR_SUB",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -5867,7 +8274,18 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "CN_ASM_YJ18",
+        "count": 6,
+        "launcher": "533 mm torpedo tubes"
+      },
+      {
+        "id": "CN_TORP_YU6",
+        "count": 12,
+        "launcher": "533 mm torpedo tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "CN_SSP_039C": {
@@ -5902,7 +8320,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM mast",
         "height": 6,
         "sensitivity": 0.95,
@@ -5913,11 +8331,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SUB",
+        "name": "PLAN submarine sonar suites",
+        "ref": "CN_SONAR_SUB",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -5927,7 +8360,18 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       }
     ],
-    "weapons": [],
+    "weapons": [
+      {
+        "id": "CN_ASM_YJ18",
+        "count": 6,
+        "launcher": "533 mm torpedo tubes"
+      },
+      {
+        "id": "CN_TORP_YU6",
+        "count": 12,
+        "launcher": "533 mm torpedo tubes"
+      }
+    ],
     "fireControlChannels": 4
   },
   "CN_SSK_KILO": {
@@ -5992,6 +8436,11 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_3M54E",
         "count": 4,
         "launcher": "533 mm torpedo tubes"
+      },
+      {
+        "id": "CN_TORP_5365KE",
+        "count": 14,
+        "launcher": "533 mm torpedo tubes"
       }
     ],
     "fireControlChannels": 4
@@ -6040,8 +8489,14 @@ export const GEN_PLATFORMS = {
         ]
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "CN_TORP_YU7",
+        "count": 10,
+        "launcher": "pylon"
+      }
+    ],
+    "fireControlChannels": 1
   },
   "CN_BMR_H6J": {
     "id": "CN_BMR_H6J",
@@ -6246,9 +8701,14 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ83",
         "count": 4,
         "launcher": "pylon"
+      },
+      {
+        "id": "CN_AAM_PL8",
+        "count": 2,
+        "launcher": "pylon"
       }
     ],
-    "fireControlChannels": 1
+    "fireControlChannels": 2
   },
   "CN_FTR_J16": {
     "id": "CN_FTR_J16",
@@ -6300,9 +8760,19 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ83",
         "count": 4,
         "launcher": "pylon"
+      },
+      {
+        "id": "CN_AAM_PL15",
+        "count": 2,
+        "launcher": "pylon"
+      },
+      {
+        "id": "CN_AAM_PL10",
+        "count": 2,
+        "launcher": "pylon"
       }
     ],
-    "fireControlChannels": 1
+    "fireControlChannels": 2
   },
   "CN_FTR_J15": {
     "id": "CN_FTR_J15",
@@ -6334,11 +8804,31 @@ export const GEN_PLATFORMS = {
     "strike": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "J15",
+        "name": "J-15 fire-control radar (Type 1493 PD; AESA on J-15T)",
+        "ref": "CN_RADAR_J15",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 150000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 1493 PULSE-DOPPLER RADAR (J-15 / J-15S; ALSO J-11B / BH); UNNAMED 607 INSTITUTE AESA DERIVED FROM THE J-11D RADAR (J-15T, J-15D / DT)",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -6354,9 +8844,19 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ83",
         "count": 2,
         "launcher": "pylon"
+      },
+      {
+        "id": "CN_AAM_PL12",
+        "count": 2,
+        "launcher": "pylon"
+      },
+      {
+        "id": "CN_AAM_PL8",
+        "count": 2,
+        "launcher": "pylon"
       }
     ],
-    "fireControlChannels": 1
+    "fireControlChannels": 2
   },
   "CN_FTR_J15T": {
     "id": "CN_FTR_J15T",
@@ -6388,11 +8888,31 @@ export const GEN_PLATFORMS = {
     "strike": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "J15",
+        "name": "J-15 fire-control radar (Type 1493 PD; AESA on J-15T)",
+        "ref": "CN_RADAR_J15",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 150000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 1493 PULSE-DOPPLER RADAR (J-15 / J-15S; ALSO J-11B / BH); UNNAMED 607 INSTITUTE AESA DERIVED FROM THE J-11D RADAR (J-15T, J-15D / DT)",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -6408,9 +8928,14 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ83",
         "count": 4,
         "launcher": "pylon"
+      },
+      {
+        "id": "CN_AAM_PL10",
+        "count": 2,
+        "launcher": "pylon"
       }
     ],
-    "fireControlChannels": 1
+    "fireControlChannels": 2
   },
   "CN_FTR_J35": {
     "id": "CN_FTR_J35",
@@ -6440,11 +8965,30 @@ export const GEN_PLATFORMS = {
     "model": "aircraft_fa18",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "J35",
+        "name": "J-35 AESA radar and sensor suite",
+        "ref": "CN_RADAR_J35",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 132000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "NOT PUBLISHED (AESA FIRE-CONTROL RADAR OF THE SHENYANG J-35 / J-35A)"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -6455,8 +8999,14 @@ export const GEN_PLATFORMS = {
         ]
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "CN_AAM_PL15",
+        "count": 6,
+        "launcher": "pylon"
+      }
+    ],
+    "fireControlChannels": 2
   },
   "CN_FTR_J20": {
     "id": "CN_FTR_J20",
@@ -6502,8 +9052,19 @@ export const GEN_PLATFORMS = {
         ]
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "CN_AAM_PL15",
+        "count": 4,
+        "launcher": "pylon"
+      },
+      {
+        "id": "CN_AAM_PL10",
+        "count": 2,
+        "launcher": "pylon"
+      }
+    ],
+    "fireControlChannels": 2
   },
   "CN_FTR_J11BH": {
     "id": "CN_FTR_J11BH",
@@ -6534,11 +9095,30 @@ export const GEN_PLATFORMS = {
     "model": "aircraft_fa18",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "J15",
+        "name": "J-15 fire-control radar (Type 1493 PD; AESA on J-15T)",
+        "ref": "CN_RADAR_J15",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 150000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 1493 PULSE-DOPPLER RADAR (J-15 / J-15S; ALSO J-11B / BH); UNNAMED 607 INSTITUTE AESA DERIVED FROM THE J-11D RADAR (J-15T, J-15D / DT)"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -6549,8 +9129,19 @@ export const GEN_PLATFORMS = {
         ]
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "CN_AAM_PL12",
+        "count": 4,
+        "launcher": "pylon"
+      },
+      {
+        "id": "CN_AAM_PL8",
+        "count": 2,
+        "launcher": "pylon"
+      }
+    ],
+    "fireControlChannels": 2
   },
   "CN_FTR_J10": {
     "id": "CN_FTR_J10",
@@ -6601,9 +9192,14 @@ export const GEN_PLATFORMS = {
         "id": "CN_ASM_YJ83",
         "count": 2,
         "launcher": "pylon"
+      },
+      {
+        "id": "CN_AAM_PL10",
+        "count": 2,
+        "launcher": "pylon"
       }
     ],
-    "fireControlChannels": 1
+    "fireControlChannels": 2
   },
   "CN_AEW_KJ500": {
     "id": "CN_AEW_KJ500",
@@ -6780,7 +9376,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -6789,10 +9385,31 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "DIP",
+        "name": "PLAN helicopter dipping sonars (Z-9C, Z-18F, Z-20F)",
+        "ref": "CN_SONAR_DIP",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 12000,
+        "activeRange": 16000,
+        "emitPower": 1,
+        "dipping": true
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "CN_TORP_YU7",
+        "count": 2,
+        "launcher": "pylon"
+      }
+    ],
+    "fireControlChannels": 1
   },
   "CN_HELO_Z20F": {
     "id": "CN_HELO_Z20F",
@@ -6827,7 +9444,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -6836,10 +9453,31 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "DIP",
+        "name": "PLAN helicopter dipping sonars (Z-9C, Z-18F, Z-20F)",
+        "ref": "CN_SONAR_DIP",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 12000,
+        "activeRange": 16000,
+        "emitPower": 1,
+        "dipping": true
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "CN_TORP_YU7",
+        "count": 2,
+        "launcher": "pylon"
+      }
+    ],
+    "fireControlChannels": 1
   },
   "CN_HELO_Z18F": {
     "id": "CN_HELO_Z18F",
@@ -6874,7 +9512,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -6883,10 +9521,31 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "DIP",
+        "name": "PLAN helicopter dipping sonars (Z-9C, Z-18F, Z-20F)",
+        "ref": "CN_SONAR_DIP",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 12000,
+        "activeRange": 16000,
+        "emitPower": 1,
+        "dipping": true
       }
     ],
-    "weapons": [],
-    "fireControlChannels": 0
+    "weapons": [
+      {
+        "id": "CN_TORP_YU7",
+        "count": 2,
+        "launcher": "pylon"
+      }
+    ],
+    "fireControlChannels": 1
   }
 };
 

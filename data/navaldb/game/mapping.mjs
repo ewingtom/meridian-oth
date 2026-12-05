@@ -123,11 +123,13 @@ gun(CN, 'CN_GUN_AK130');
 decoy(CN, 'CN_DECOY_726');
 // China — under water
 torp(CN, 'CN_TORP_YU6', { wireGuided: true });
-torp(CN, 'CN_TORP_YU9', { wireGuided: true });
+torp(CN, 'CN_TORP_YU9', { wireGuided: true,
+  set: { range: 45000 }, why: { range: 'no reliable public range for the Yu-9/Yu-10; the game gives it the Yu-6 figure it replaces, and no more' } });
 torp(CN, 'CN_TORP_YU3');
 torp(CN, 'CN_TORP_5365KE', { wakeHoming: true });
 torp(CN, 'CN_TORP_YU7', { light: true, shipTube: true, airDropped: true });
-torp(CN, 'CN_TORP_YU11', { light: true, shipTube: true, airDropped: true });
+torp(CN, 'CN_TORP_YU11', { light: true, shipTube: true, airDropped: true,
+  set: { range: 14100 }, why: { range: 'no reliable public range for the Yu-11; the database notes it should at least match the Yu-7 (about 14 km), which is the figure used' } });
 torp(CN, 'CN_ASW_YU8', { light: true, rocketThrown: true, vls: true });
 torp(CN, 'CN_ASW_CY5', { light: true, rocketThrown: true, vls: true });
 
@@ -346,15 +348,25 @@ plat('CN_AOE_901', 'AOE', AUX, { auxiliary: true, softHvu: true });
 plat('CN_AOR_903A', 'AOR', AUX, { auxiliary: true, softHvu: true });
 
 // China — submarines
-plat('CN_SSN_093', 'SSN', SUBM);
-plat('CN_SSN_093A', 'SSN', SUBM);
-plat('CN_SSGN_093B', 'SSGN', SUBM);
-plat('CN_SSN_091', 'SSN', SUBM);
-plat('CN_SSBN_094', 'SSBN', SUBM, { hvu: true });
-plat('CN_SSK_039', 'SSK', SUBM);
-plat('CN_SSP_039A', 'SSP', SUBM);
-plat('CN_SSP_039C', 'SSP', SUBM);
-plat('CN_SSK_KILO', 'SSK', SUBM);
+plat('CN_SSN_093', 'SSN', SUBM, {
+  counts: { CN_TORP_YU6: TUBES(14, 20), CN_ASM_YJ82: TUBES(6, 20) } });
+plat('CN_SSN_093A', 'SSN', SUBM, {
+  counts: { CN_TORP_YU6: TUBES(12, 20), CN_ASM_YJ18: TUBES(8, 20) } });
+plat('CN_SSGN_093B', 'SSGN', SUBM, {
+  vls: { CN_ASM_YJ18: 16, why: 'load-out of the 24 vertical tubes is not public; sixteen anti-ship YJ-18 here, the rest land-attack missiles the game does not model' },
+  counts: { CN_TORP_YU6: [16, 'torpedo-room capacity is not published for the Type 093B; taken as the Type 093A allowance of 20, with 16 of them torpedoes'] } });
+plat('CN_SSN_091', 'SSN', SUBM, {
+  counts: { CN_TORP_YU3: [12, 'torpedo-room capacity is not published for the Type 091; 18 weapons assumed, 12 of them torpedoes'], CN_ASM_YJ82: [6, 'six of an assumed 18 weapons'] } });
+plat('CN_SSBN_094', 'SSBN', SUBM, { hvu: true,
+  counts: { CN_TORP_YU6: [12, 'torpedo-room capacity is not published for the Type 094; 12 assumed, a self-defence outfit'] } });
+plat('CN_SSK_039', 'SSK', SUBM, {
+  counts: { CN_TORP_YU6: TUBES(12, 18), CN_ASM_YJ82: TUBES(6, 18) } });
+plat('CN_SSP_039A', 'SSP', SUBM, {
+  counts: { CN_TORP_YU6: TUBES(12, 18), CN_ASM_YJ18: TUBES(6, 18) } });
+plat('CN_SSP_039C', 'SSP', SUBM, {
+  counts: { CN_TORP_YU6: TUBES(12, 18), CN_ASM_YJ18: TUBES(6, 18) } });
+plat('CN_SSK_KILO', 'SSK', SUBM, {
+  counts: { CN_TORP_5365KE: TUBES(14, 18) } });
 
 // China — aircraft
 plat('CN_MPA_KQ200', 'MPA', 'aircraft_p8', { relay: true,
