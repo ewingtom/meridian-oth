@@ -293,11 +293,21 @@ class Ship:
         # sonar dome under the forefoot
         sd = H.get('sonar_dome')
         if sd:
-            t0 = sd.get('t', 0.9)
+            # The underwater bow is drawn back by the stem rake and the forefoot cut, so the
+            # dome is placed on the keel as actually built: its nose stands just proud of the
+            # stem at its own depth, wherever the spec's t would have put it.
+            r = sd.get('r', 2.2)
+            t0 = min(sd.get('t', 0.9), 0.93)
             keel = self.section(t0)[0][1]
-            fr = self.frame(t0, 0, keel + sd.get('r', 2.2) * sd.get('proud', 0.25))
-            self.dome(fr, (0, 0, 0), sd.get('r', 2.2), 'Keel_Antifoul', n=12, rings=4, hemi=False, squash=0.8)
-            self.cyl(fr, (-sd.get('len', 8.0), 0, 0), (0, 0, 0), sd.get('r', 2.2) * 0.8, sd.get('r', 2.2), 12, 'Keel_Antifoul')
+            zc = keel + r * sd.get('proud', 0.25)
+            wb = smooth(0.62, 1.0, t0)
+            ds = -rake_b * wb * wb - cut * min(1.0, -zc / self.T) * wb * wb
+            # where the stem is at the dome's depth
+            stem = self.L * 0.9992 - rake_b - cut * min(1.0, -zc / self.T)
+            nose = min(t0 * self.L + ds, stem - r * 0.2)
+            fr = self.frame(0.0, 0, zc)
+            self.dome(fr, (nose, 0, 0), r, 'Keel_Antifoul', n=12, rings=4, hemi=False, squash=0.8)
+            self.cyl(fr, (nose - sd.get('len', 8.0), 0, 0), (nose, 0, 0), r * 0.8, r, 12, 'Keel_Antifoul')
         # bulwark / bow anchor: left to fittings
 
     def half_beam_at(self, t, z=None):
@@ -935,6 +945,32 @@ class Ship:
         return ob
 
 
+def bake_ao(ob):
+    """Bake ambient occlusion into vertex colours (COLOR_0). The renderer multiplies it in, softened,
+    so fittings sit ON the deck instead of floating over it and recesses read as recesses."""
+    try:
+        sc = bpy.context.scene
+        sc.render.engine = 'CYCLES'
+        sc.cycles.device = 'CPU'
+        sc.cycles.samples = 48
+        if sc.world is None:
+            sc.world = bpy.data.worlds.new('BakeWorld')
+        sc.world.light_settings.distance = 9.0
+        me = ob.data
+        attr = me.color_attributes.new('Col', 'BYTE_COLOR', 'CORNER')
+        me.color_attributes.active_color = attr
+        me.color_attributes.render_color_index = me.color_attributes.find('Col')
+        bpy.ops.object.select_all(action='DESELECT')
+        ob.select_set(True)
+        bpy.context.view_layer.objects.active = ob
+        sc.render.bake.target = 'VERTEX_COLORS'
+        bpy.ops.object.bake(type='AO')
+        return True
+    except Exception as e:
+        print('shipgen: AO bake skipped:', e)
+        return False
+
+
 def main():
     # empty scene
     bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -957,8 +993,10 @@ def main():
     bpy.ops.object.select_all(action='DESELECT')
     ob.select_set(True)
     bpy.context.view_layer.objects.active = ob
+    baked = bake_ao(ob)
+    kw = dict(export_vertex_color='ACTIVE', export_active_vertex_color_when_no_material=True) if baked else {}
     bpy.ops.export_scene.gltf(filepath=OUT_PATH, export_format='GLB', use_selection=True, export_apply=True,
-                              export_yup=True, export_materials='EXPORT', export_normals=True, export_texcoords=False)
+                              export_yup=True, export_materials='EXPORT', export_normals=True, export_texcoords=False, **kw)
 
     if PREVIEW:
         render_preview(ob, PREVIEW, ship)

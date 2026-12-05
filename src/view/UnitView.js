@@ -841,6 +841,13 @@ export class UnitView {
             }
             if (micro?.roughnessMap && !c.roughnessMap) c.roughnessMap = micro.roughnessMap;
           }
+          // Generated hulls (tools/models/shipgen.py) carry no textures but do
+          // carry baked occlusion in COLOR_0. Opt in, at the same tempered
+          // strength as the textured assets, so a gun mount sits ON the deck.
+          if (o.geometry?.attributes?.color && !/glass|navlight/.test(n)) {
+            c.vertexColors = true;
+            _tempVertexAO(c);
+          }
           seen.set(key, c);
         }
         if (Array.isArray(o.material)) o.material[i] = c; else o.material = c;
