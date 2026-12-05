@@ -10,6 +10,7 @@ import { Hud, fmt } from './ui/Hud.js';
 import { GameAudio } from './audio/GameAudio.js';
 import { buildScenario, defaultSpec, Mission } from './sim/Scenario.js';
 import { SCENARIOS, scenarioById } from './sim/scenarios.db.js';
+import { availableOpfor, opfor, fmt as fill } from './sim/opfor.js';
 import { serialise, deserialise, listSaves, writeSave, deleteSave } from './sim/Save.js';
 import { SetupScreen } from './ui/SetupScreen.js';
 import { Encyclopedia } from './ui/Encyclopedia.js';
@@ -92,6 +93,11 @@ class Game {
     this.missionId = restore ? restore.scenario
       : handoff ? (handoff.spec.scenario || 'NORTH_ANCHOR')
         : (q.get('mission') || 'NORTH_ANCHOR');
+    // Which navy is on the other side. A saved watch or an edited engagement
+    // carries its own; otherwise ?opfor=CN, then whatever was fought last.
+    let lastOpfor = null;
+    try { lastOpfor = localStorage.getItem('oth.opfor'); } catch (e) { /* private mode */ }
+    this.nation = opfor(handoff ? handoff.spec.red?.nation : (q.get('opfor') || lastOpfor)).id;
 
     if (restore) {
       // A saved watch rebuilds its own world and mission together — the state
@@ -106,12 +112,13 @@ class Game {
       this.world = buildScenario(
         handoff ? handoff.spec
           : (seedParam ? (parseInt(seedParam, 10) | 0) : undefined),
-        this.missionId,
+        this.missionId, this.nation,
       );
       this.mission = new Mission(this.world);
     }
     this._handoff = handoff;
     this.world.mission = this.mission;
+    this.nation = this.world.scenario.nation || this.nation;
 
     this.view = new SceneView(this.pipeline, this.cam, this.world);
     // Warm the model cache while the player is still on the menu or the brief.
@@ -1142,6 +1149,40 @@ class Game {
       b.onclick = () => { this.selectMission(d.id); };
       host.appendChild(b);
     }
+    this._buildOpforPicker();
+  }
+
+  /**
+   * Who you are fighting.
+   *
+   * The same five missions against either navy, because the two fleets pose
+   * different problems with the same tasking: the Northern Fleet has fewer
+   * hulls carrying very large supersonic missiles and a bomber force behind
+   * them; the PLA Navy has more hulls, deeper magazines and a long-range
+   * missile on almost everything. The choice is remembered between sessions.
+   */
+  _buildOpforPicker() {
+    const host = $('opfor-pick');
+    if (!host) return;
+    host.innerHTML = '';
+    const navies = availableOpfor();
+    if (navies.length < 2) { host.style.display = 'none'; return; }
+    for (const o of navies) {
+      const b = document.createElement('button');
+      b.className = `mcard opfor${o.id === this.nation ? ' on' : ''}`;
+      b.innerHTML = `<div class="mg">Opposing force</div><div class="mt">${o.label}</div><div class="mb">${o.blurb}</div>`;
+      b.onclick = () => { this.selectOpfor(o.id); };
+      host.appendChild(b);
+    }
+  }
+
+  selectOpfor(id) {
+    this.nation = opfor(id).id;
+    try { localStorage.setItem('oth.opfor', this.nation); } catch (e) { /* private mode */ }
+    this._editSpec = null;
+    this.setup = null;
+    this._buildOpforPicker();
+    this.audio.ui('click');
   }
 
   /**
@@ -1165,7 +1206,7 @@ class Game {
 
   /** True when the built world is not the mission the player has chosen. */
   get _missionStale() {
-    return this.world.scenario.id !== this.missionId;
+    return this.world.scenario.id !== this.missionId || this.world.scenario.nation !== this.nation;
   }
 
   /** Commit to a mission by handing it through a reload, as the editor does. */
@@ -1184,7 +1225,7 @@ class Game {
     $('btn-setup').onclick = () => {
       this.audio.unlock();
       if (!this.setup) {
-        this.setup = new SetupScreen(this._editSpec || (this._editSpec = defaultSpec(undefined, this.missionId)), {
+        this.setup = new SetupScreen(this._editSpec || (this._editSpec = defaultSpec(undefined, this.missionId, this.nation)), {
           onBegin: (spec) => {
             try {
               sessionStorage.setItem('oth.setup', JSON.stringify({ spec, autostart: true }));
@@ -1196,7 +1237,7 @@ class Game {
             // A fresh draw of everything the generator decides — enemy bearing,
             // range and course — with the player's composition left alone,
             // because they did not ask to have their ships taken away.
-            const fresh = defaultSpec(undefined, this.missionId);
+            const fresh = defaultSpec(undefined, this.missionId, this.nation);
             const keep = this._editSpec;
             // Keep what the player composed; redraw only what the generator
             // decides — the enemy's bearing, range and course. Randomise should
@@ -1207,12 +1248,30 @@ class Game {
             fresh.red.subs = keep.red.subs;
             fresh.red.mpa = keep.red.mpa;
             fresh.red.bombers = keep.red.bombers;
+            fresh.red.subCls = keep.red.subCls; fresh.red.mpaCls = keep.red.mpaCls;
+            fresh.red.bomberCls = keep.red.bomberCls;
             fresh.neutral = keep.neutral;
             fresh.posture = keep.posture;
             this._editSpec = fresh;
             this.setup.setSpec(fresh);
           },
+          onNation: (id) => {
+            // A different navy is a different order of battle: redraw the whole
+            // opposing force from its own classes, and leave the player's ships,
+            // the traffic and the posture exactly as they set them.
+            this.selectOpfor(id);
+            const fresh = defaultSpec(undefined, this.missionId, this.nation);
+            const keep = this.setup.spec;
+            fresh.blue = keep.blue;
+            fresh.neutral = keep.neutral;
+            fresh.posture = keep.posture;
+            this._editSpec = fresh;
+            // selectOpfor drops the editor so the menu rebuilds it; this one is live.
+            this.setup = setupScreen;
+            setupScreen.setSpec(fresh);
+          },
         });
+        const setupScreen = this.setup;
         window.addEventListener('resize', () => {
           if (!$('screen-setup').classList.contains('gone')) this.setup.resize();
         });
@@ -1224,7 +1283,7 @@ class Game {
 
     $('btn-start').onclick = () => {
       this.audio.unlock();
-      if (this._missionStale) { this._launchMission(defaultSpec(undefined, this.missionId)); return; }
+      if (this._missionStale) { this._launchMission(defaultSpec(undefined, this.missionId, this.nation)); return; }
       this._hideScreen('screen-menu');
       this._fillBrief();
       this._wireScroll('brief-body');
@@ -1296,8 +1355,8 @@ class Game {
       <h3 style="margin-top:22px">ORDER OF BATTLE</h3>
       <div style="font-size:11px;line-height:1.9;color:var(--txt)">${oob}</div>
       <h3 style="margin-top:22px">COMMANDER'S INTENT</h3>
-      ${(def.intent || []).map(p => `<p>${p}</p>`).join('')}
-      ${def.caution ? `<p style="color:var(--dim);font-size:11px">${def.caution}</p>` : ''}
+      ${(def.intent || []).map(p => `<p>${fill(p, s.lex)}</p>`).join('')}
+      ${def.caution ? `<p style="color:var(--dim);font-size:11px">${fill(def.caution, s.lex)}</p>` : ''}
     `;
   }
 

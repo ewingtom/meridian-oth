@@ -44,7 +44,8 @@ export class Ordnance {
     this.seekerActivateRange = opts.seekerActivateRange ?? (this.def.seekerRange || 20000);
     this.seekerActive = false;
     this.acquired = false;
-    this.passiveSeeker = this.weaponId === 'NSM';
+    // A seeker that never radiates gives the target's ESM nothing to hear.
+    this.passiveSeeker = !!this.def.passive || this.weaponId === 'NSM';
     this.midcourseUpdates = 0;
     this.lastMidcourse = 0;
     this.phase = 'BOOST';

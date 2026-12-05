@@ -33,7 +33,7 @@ import { GENERATORS, Signal } from './Signals.js';
  *   Aircraft trails and particle effects. Cosmetic, and they rebuild in seconds.
  */
 
-const VERSION = 3;
+const VERSION = 4;   // 4: opposing force is a real navy; class ids changed
 const KEY = 'oth.saves';
 const MAX_SLOTS = 6;
 

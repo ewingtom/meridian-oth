@@ -1,10 +1,12 @@
 import { SIDE, EMCON, ROE, IDENT, DOMAIN, NM, KNOT, AO_HALF, Rng, D2R, WEAPONS_QUALITY_TQ } from './constants.js';
 import { World } from './World.js';
 import { weapon } from './weapons.db.js';
+import { platform } from './platforms.db.js';
 import {
   HULL_NAMES, MERCHANT_NAMES, TRAWLER_NAMES,
-  BLUE_CATALOGUE, RED_CATALOGUE, posture, layoutBlue, layoutRed,
+  BLUE_CATALOGUE, posture, layoutBlue, layoutRed,
 } from './forces.db.js';
+import { opfor, lexicon, fmt, DEFAULT_OPFOR } from './opfor.js';
 import { SCENARIOS, scenarioById, missionContext, KESTREL } from './scenarios.db.js';
 
 /*
@@ -25,7 +27,6 @@ import { SCENARIOS, scenarioById, missionContext, KESTREL } from './scenarios.db
  *   He shoots back with forty rounds arriving together. -> (saturation, layers)
  */
 
-const RED_SHIP_NAMES = ['VOLNA', 'GROMKIY', 'BESSTRASHNY', 'SMETLIVY', 'ZORKIY'];
 // Two pools, because a fishing vessel is an FV and a freighter is an MV.
 //
 // There was one list of ten for twelve hulls, and the last two wrapped — so the
@@ -60,12 +61,18 @@ const RED_SHIP_NAMES = ['VOLNA', 'GROMKIY', 'BESSTRASHNY', 'SMETLIVY', 'ZORKIY']
  * is the question that makes one mission different from another. The seed
  * feeds a private stream so the same seed replays the same sortie.
  */
-export function defaultSpec(seed = (Math.random() * 0x7fffffff) | 0, scenarioId = 'NORTH_ANCHOR') {
+export function defaultSpec(seed = (Math.random() * 0x7fffffff) | 0, scenarioId = 'NORTH_ANCHOR', nation = DEFAULT_OPFOR) {
   const rng = new Rng(seed);
   const def = scenarioById(scenarioId);
-  const spec = def.spec(seed, rng);
+  // The scenario asks for roles; the navy says which real class fills each.
+  const of = opfor(nation);
+  const spec = def.spec(seed, rng, of.roles);
   spec.seed = seed;
   spec.scenario = def.id;
+  spec.red.nation = of.id;
+  spec.red.subCls = of.roles.SUB;
+  spec.red.mpaCls = of.roles.MPA;
+  spec.red.bomberCls = of.roles.BOMBER;
   return spec;
 }
 
@@ -77,15 +84,21 @@ export function defaultSpec(seed = (Math.random() * 0x7fffffff) | 0, scenarioId 
  * either the generator or the player can produce, and this function does not
  * care which one handed it over.
  */
-export function buildScenario(specOrSeed, scenarioId) {
+export function buildScenario(specOrSeed, scenarioId, nation) {
   const spec = (specOrSeed && typeof specOrSeed === 'object')
     ? specOrSeed
-    : defaultSpec(specOrSeed === undefined ? undefined : specOrSeed, scenarioId);
+    : defaultSpec(specOrSeed === undefined ? undefined : specOrSeed, scenarioId, nation);
   const seed = spec.seed ?? 1;
   const rng = new Rng(seed);
   const def = scenarioById(spec.scenario || scenarioId);
   const OBJ = def.objectivePoint;
   const redX = spec.red.sag.x, redZ = spec.red.sag.z, redCourse = spec.red.sag.course;
+  // Which navy this is, and the words for it. Everything the player reads —
+  // briefing, objectives, signals, debrief — is filled in from this, so the text
+  // names the fleet and the classes that are actually in the water.
+  const of = opfor(spec.red.nation);
+  spec.red.nation = of.id;
+  const lex = lexicon(of.id, spec.red);
 
   // The world's own record of the mission it is. Everything scenario-specific
   // comes from the definition; everything about the sea is shared, because it
@@ -94,8 +107,10 @@ export function buildScenario(specOrSeed, scenarioId) {
     seed,
     id: def.id,
     name: def.name,
-    subtitle: `${def.subtitle} · ${def.name.replace(/^OPERATION /, '')}`,
-    briefing: def.briefing,
+    subtitle: `${fmt(def.subtitle, lex)} · ${def.name.replace(/^OPERATION /, '')}`,
+    briefing: def.briefing.map(p => fmt(p, lex)),
+    nation: of.id,
+    lex,
     startTime: def.startTime,
     timeLimit: def.timeLimit,
     objectivePoint: def.objectivePoint,
@@ -104,8 +119,8 @@ export function buildScenario(specOrSeed, scenarioId) {
     windDir: 210 * D2R,
     datum: KESTREL.datum,
     islands: KESTREL.islands,
-    redAirbase: KESTREL.redAirbase,
-    blueAirbase: KESTREL.blueAirbase,
+    redAirbase: { ...KESTREL.redAirbase, name: of.airbase },
+    blueAirbase: { ...KESTREL.blueAirbase, name: of.blueAirbase },
     redTruth: { x: redX, z: redZ, course: redCourse },
     // What INTELLIGENCE thinks, which is not the same thing. Deliberately a
     // vast box that does not start centred on the truth: the enemy commander
@@ -185,10 +200,28 @@ function roster(list, catalogue) {
 
 /** Pull the next unused name for a class. */
 function nameFor(cls, used) {
-  const pool = HULL_NAMES[cls] || [['UNNAMED', null]];
   const n = (used[cls] = (used[cls] || 0) + 1) - 1;
+  // A class the database has no ship names for is called by its class and a
+  // serial, the way a plot labels a hull nobody has identified by name.
+  if (!HULL_NAMES[cls]) {
+    const p = platform(cls);
+    const word = String(p.display).replace(/\s*\(.*$/, '').replace(/-class.*$/, '').toUpperCase();
+    return { name: `${word} ${n + 1}`, hullNo: null };
+  }
+  const pool = HULL_NAMES[cls];
   const [name, hull] = pool[n % pool.length];
   return { name: n < pool.length ? name : `${name} (${n + 1})`, hullNo: hull };
+}
+
+/**
+ * What the plot calls a hostile aircraft. Nobody knows the tail number of the
+ * bomber on the scope; the watch calls it by its reporting name and a serial —
+ * BACKFIRE 3, BEAR 1 — which is also how a real air picture reads.
+ */
+function callsign(cls, i) {
+  const p = platform(cls);
+  const word = (p.nato || p.short || p.display).split(/[\s-]/)[0].toUpperCase();
+  return `${word} ${i + 1}`;
 }
 
 function spawnBlue(world, spec, scenario) {
@@ -305,21 +338,28 @@ function spawnRed(world, spec, scenario, rng) {
   const r = spec.red;
   const used = {};
   const sag = [];
+  const roles = opfor(r.nation).roles;
+  const subCls = r.subCls || roles.SUB, mpaCls = r.mpaCls || roles.MPA, bomberCls = r.bomberCls || roles.BOMBER;
   (r.sag.units || []).forEach((h, i) => {
     const nm = nameFor(h.cls, used);
     sag.push(world.spawn({
-      className: h.cls, side: SIDE.RED, id: `RED-S${i}`, name: nm.name,
+      className: h.cls, side: SIDE.RED, id: `RED-S${i}`, name: nm.name, hullNo: nm.hullNo,
       x: h.x, z: h.z, heading: r.sag.course, speed: 15 * KNOT,
       emcon: EMCON.PASSIVE, roe: ROE.FREE,
     }));
   });
+  // The flagship is the biggest hull in the group. Objectives that say "sink
+  // the flagship" test this flag rather than a class name, so they stay true
+  // whichever navy — and whichever cruiser — the player chose to fight.
+  const lead = [...sag].sort((a, b) => (b.cls.displacement || 0) - (a.cls.displacement || 0))[0];
+  if (lead) lead.sagLead = true;
 
   for (let i = 0; i < (r.subs || 0); i++) {
     // Its own bearing, independent of the surface group — a submarine that
     // always sat in the same box was the one contact nobody had to search for.
     const sub = world.spawn({
-      className: 'SSGN_AKULA', side: SIDE.RED, id: `RED-SS${i}`,
-      name: nameFor('SSGN_AKULA', used).name,
+      className: subCls, side: SIDE.RED, id: `RED-SS${i}`,
+      name: nameFor(subCls, used).name,
       // A scenario may say where the boat is hunting; otherwise it takes its own
       // bearing about the objective, independent of the surface group — a
       // submarine that always sat in the same box was the one contact nobody
@@ -335,8 +375,8 @@ function spawnRed(world, spec, scenario, rng) {
 
   for (let i = 0; i < (r.mpa || 0); i++) {
     world.spawn({
-      className: 'MPA_BEAR', side: SIDE.RED, id: `RED-MPA${i}`,
-      name: nameFor('MPA_BEAR', used).name,
+      className: mpaCls, side: SIDE.RED, id: `RED-MPA${i}`,
+      name: callsign(mpaCls, i),
       x: r.sag.x + rng.range(-120000, 120000), z: r.sag.z + rng.range(50000, 130000),
       heading: Math.PI, alt: 7000, emcon: EMCON.FULL, roe: ROE.TIGHT,
     });
@@ -344,8 +384,8 @@ function spawnRed(world, spec, scenario, rng) {
 
   for (let i = 0; i < (r.bombers || 0); i++) {
     const b = world.spawn({
-      className: 'BOMBER_BACKFIRE', side: SIDE.RED, id: `RED-BMR${i}`,
-      name: nameFor('BOMBER_BACKFIRE', used).name,
+      className: bomberCls, side: SIDE.RED, id: `RED-BMR${i}`,
+      name: callsign(bomberCls, i),
       x: scenario.redAirbase.x + i * 3000, z: scenario.redAirbase.z,
       heading: Math.PI, alt: 10500, emcon: EMCON.SILENT, roe: ROE.TIGHT, speed: 260,
     });
@@ -485,7 +525,7 @@ function applyPosture(world, spec, scenario) {
 
   if (p.opening === 'SHADOWED') {
     // Put the Bear where a shadower would be: overhead, and already radiating.
-    const bear = world.units.find(u => u.alive && u.className === 'MPA_BEAR');
+    const bear = world.units.find(u => u.alive && u.side === SIDE.RED && u.type === 'MPA');
     if (bear) {
       bear.x = world.blueGuide.x + 60000;
       bear.z = world.blueGuide.z + 40000;
@@ -509,7 +549,10 @@ export class Mission {
     // Objectives come from the scenario and carry their own tests. They used to
     // be six literals indexed by number in step(), which is why there was only
     // ever one mission.
-    this.objectives = this.def.objectives.map(o => ({ ...o, done: false }));
+    const lex = world.scenario.lex;
+    this.objectives = this.def.objectives.map(o => ({
+      ...o, text: fmt(o.text, lex), detail: fmt(o.detail, lex), done: false,
+    }));
     this.failReason = null;
     this.hints = [];
     this._hintsShown = new Set();
@@ -649,7 +692,7 @@ export class Mission {
     const redMpa = table.list.find(t => !t.faded && t.identity === 'HOSTILE' && t.domain === 'AIR');
     if (redMpa) {
       this.hint('RED_MPA',
-        'Airborne emitter to the north — that is a Volsk maritime patrol aircraft and he is looking for us. His radar reaches a hundred and fifty miles. We hear him long before he sees us, but we cannot shoot him without going active ourselves.',
+        `Airborne emitter to the north — that is a ${w.scenario.lex.ADJ} ${w.scenario.lex.MPA} and he is looking for us. His radar reaches a hundred and fifty miles. We hear him long before he sees us, but we cannot shoot him without going active ourselves.`,
         { priority: 'PRIORITY' });
     }
 

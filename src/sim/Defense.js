@@ -109,6 +109,9 @@ export class DefenseSystem {
       if (channels <= 0) break;
       const truth = th.t.truthRef;
       if (!truth || !truth.alive) continue;
+      // Nobody spends an interceptor on an interceptor: a surface-to-air or
+      // air-to-air round in flight is not something a missile battery engages.
+      if (truth.category && truth.category !== 'ASM') continue;
       const assign = u._samAssign.get(truth.id);
       const already = assign ? assign.rounds : 0;
       // Doctrine: two rounds per leaker while the magazine allows it, one when
@@ -222,15 +225,18 @@ export class DefenseSystem {
   }
 
   _softKill(u, dt, now) {
-    if (!u.hasWeapon('NULKA') || u.ammo('NULKA') <= 0) return;
-    const def = weapon('NULKA');
+    // Whatever this navy fires to pull a seeker off: Nulka and SRBOC, PK-10 and
+    // PK-2, Type 726. The ship carries one decoy line; find it by what it is.
+    const line = (u.cls.weapons || []).find(x => weapon(x.id).category === 'DECOY' && u.ammo(x.id) > 0);
+    if (!line) return;
+    const def = weapon(line.id);
     for (const o of this.world.weapons) {
       if (!o.alive || o.side === u.side || o.category !== 'ASM') continue;
       if (o.decoyed) continue;
       const r = Math.hypot(o.x - u.x, o.z - u.z);
       if (r > 8500 || r < 900) continue;
       if (now - (u._lastDecoy || -99) < 22) continue;
-      u.mags.NULKA--;
+      u.mags[line.id]--;
       u._lastDecoy = now;
       // Put the false target off the disengaged beam and turn away from it —
       // the decoy only works if the ship gives the seeker a better option.
@@ -247,9 +253,18 @@ export class DefenseSystem {
 
   _asw(u, table, dt, now) {
     if (u.ordered.roe !== ROE.FREE) return;
-    const hasVla = u.ammo('VLA') > 0;
-    const hasTorp = u.ammo('MK54') > 0;
-    if (!hasVla && !hasTorp) return;
+    // A ship answers a submarine contact with a rocket-thrown weapon if it has
+    // one in reach (ASROC, Vodopad, 91R, Yu-8) and with its own tubes if not.
+    // Chosen by what the weapon is, so every navy's escorts fight this way.
+    const torps = (u.cls.weapons || []).map(x => weapon(x.id))
+      .filter(x => x.category === 'TORPEDO' && u.ammo(x.id) > 0 && !x.wakeHoming);
+    const standoff = torps.filter(x => x.rocketThrown).sort((a, b) => b.range - a.range)[0] || null;
+    // Submarines fight their own torpedo war in AI.js; this is the surface
+    // ship's and the helicopter's reflex.
+    if (u.isSub) return;
+    const tube = torps.filter(x => !x.rocketThrown && (x.airDropped || x.shipTube))
+      .sort((a, b) => a.range - b.range)[0] || null;
+    if (!standoff && !tube) return;
     for (const t of table.list) {
       if (t.faded || t.domain !== DOMAIN.SUBSURFACE) continue;
       if (t.identity !== IDENT.HOSTILE) continue;
@@ -257,8 +272,8 @@ export class DefenseSystem {
       if (now - t.lastUpdate > 45) continue;
       if (now - (u._lastAsw || -999) < 60) continue;
       const r = Math.hypot(t.x - u.x, t.z - u.z);
-      const wid = hasVla && r < weapon('VLA').range * 0.9 ? 'VLA'
-        : (hasTorp && r < weapon('MK54').range * 0.9 ? 'MK54' : null);
+      const wid = standoff && r < standoff.range * 0.9 ? standoff.id
+        : (tube && r < tube.range * 0.9 ? tube.id : null);
       if (!wid) continue;
       const o = this.world.ordnance.fire(u, wid, t, { aim: { x: t.x, z: t.z } });
       if (o) {

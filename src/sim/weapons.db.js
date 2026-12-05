@@ -5,9 +5,9 @@
  * systems they evoke, because the whole point of the game is that the geometry of
  * modern naval combat is a consequence of those numbers: a 550 km missile fired by
  * a ship whose own radar horizon is 40 km is, by definition, shooting on somebody
- * else's picture. Blue systems use their real designations; the opposing Volsk
- * Federation is fictional, with systems modelled on the well-known Soviet/Russian
- * families they are drawn from.
+ * else's picture. Every system here is a real one under its real designation.
+ * The United States entries below were written by hand; the Russian and Chinese
+ * ones are generated from the sourced database in data/navaldb/.
  *
  * Key fields:
  *   range        max kinematic range, metres
@@ -20,8 +20,10 @@
  *   pkTerminal   base probability the warhead achieves a kill given it acquires
  */
 
-export const WEAPONS = {
-  // ───────────────────────── BLUE ─────────────────────────
+import { GEN_WEAPONS } from './navaldb.gen.js';
+
+const BASE = {
+  // ───────────────────────── UNITED STATES ─────────────────────────
   LRASM: {
     id: 'LRASM', name: 'AGM-158C LRASM', category: 'ASM', side: 'BLUE',
     vls: true,
@@ -115,73 +117,17 @@ export const WEAPONS = {
     passiveRange: 14000, activeRange: 9000, life: 2400,
     blurb: 'A disposable hydrophone on a parachute. Lay a barrier across the threat axis and wait.',
   },
-
-  // ───────────────────────── RED (Volsk Federation) ─────────────────────────
-  VULKAN: {
-    id: 'VULKAN', name: 'P-1000 VULKAN', category: 'ASM', side: 'RED',
-    range: 550000, speed: 780, terminalSpeed: 830, seekerRange: 75000, seekerWidth: 30000,
-    rcs: 1.6, cruiseAlt: 12000, terminalAlt: 60, pkTerminal: 0.86, warhead: 950,
-    stealth: 1.6, datalink: true, discriminates: true, cyclesToFire: 4,
-    blurb: 'A three-tonne supersonic high-diver. It cruises at 12 km where your radar sees it early — and then there is nothing you can do about the closing rate.',
-  },
-  KALIBR: {
-    id: 'KALIBR', name: '3M-54 KALIBR-NK', category: 'ASM', side: 'RED',
-    vls: true,
-    range: 420000, speed: 240, terminalSpeed: 950, seekerRange: 45000, seekerWidth: 16000,
-    rcs: 0.25, cruiseAlt: 40, terminalAlt: 10, pkTerminal: 0.78, warhead: 400,
-    stealth: 0.6, datalink: true, cyclesToFire: 3,
-    blurb: 'Subsonic all the way in, then a supersonic terminal sprint inside the last 20 km — designed specifically to beat the reaction time of a point-defence system.',
-  },
-  URAN: {
-    id: 'URAN', name: 'Kh-35U URAN', category: 'ASM', side: 'RED',
-    range: 260000, speed: 260, terminalSpeed: 260, seekerRange: 22000, seekerWidth: 8000,
-    rcs: 0.3, cruiseAlt: 12, terminalAlt: 4, pkTerminal: 0.62, warhead: 145,
-    // A modern seeker rejects a return an order of magnitude off what it was
-    // told to expect. Without this the Kh-35 happily flew into whichever hull in
-    // the basket was biggest, which in a shipping lane is always a container
-    // ship — the opposing commander was sinking most of the neutral traffic in
-    // the box every run and burning his magazines doing it.
-    stealth: 0.8, datalink: false, discriminates: true, cyclesToFire: 2,
-    blurb: 'Small, cheap, sea-skimming. Individually survivable; forty of them is a different problem.',
-  },
-  KH32: {
-    id: 'KH32', name: 'Kh-32 (air-launched)', category: 'ASM', side: 'RED',
-    range: 600000, speed: 1300, terminalSpeed: 1300, seekerRange: 60000, seekerWidth: 24000,
-    rcs: 0.9, cruiseAlt: 22000, terminalAlt: 400, pkTerminal: 0.8, warhead: 500,
-    stealth: 1.2, datalink: false, cyclesToFire: 3,
-    blurb: 'Launched from a bomber at the edge of the ocean and dropped on you from the stratosphere at Mach 4. The reason a task force cares very much where the enemy MPA is.',
-  },
-  FORT: {
-    id: 'FORT', name: 'S-300F FORT', category: 'SAM', side: 'RED',
-    vls: true,
-    range: 90000, speed: 1500, seekerRange: 25000, rcs: 0.15, pkSingle: 0.66,
-    minAlt: 25, maxAlt: 25000, needsIllum: true, cyclesToFire: 1,
-    blurb: 'Long-reach area SAM, but semi-active — it needs a continuous illuminator, and there are only so many channels.',
-  },
-  KINZHAL_SAM: {
-    id: 'KINZHAL_SAM', name: '3K95 KINZHAL', category: 'SAM', side: 'RED',
-    vls: true,
-    range: 12000, speed: 850, seekerRange: 12000, pkSingle: 0.6, rcs: 0.05,
-    minAlt: 5, maxAlt: 6000, cyclesToFire: 0.5,
-    blurb: 'Short-range point defence. Radar-directed, so it competes for the same fire-control channels as the long-range battery.',
-  },
-  KASHTAN: {
-    id: 'KASHTAN', name: 'CIWS gun/missile mount', category: 'CIWS', side: 'RED',
-    range: 2000, rate: 70, pkSingle: 0.5, cyclesToFire: 0.2,
-    blurb: 'Combined gun and missile close-in mount.',
-  },
-  TORP65: {
-    id: 'TORP65', name: '65-76 wake-homing torpedo', category: 'TORPEDO', side: 'RED',
-    range: 50000, speed: 26, seekerRange: 5000, pkTerminal: 0.85, warhead: 450,
-    wakeHoming: true, cyclesToFire: 2,
-    blurb: 'Follows the wake instead of the hull. Decoys that fool an acoustic homer do nothing to it — you have to turn.',
-  },
-  GUN130: {
-    id: 'GUN130', name: 'AK-130 130 mm', category: 'GUN', side: 'RED',
-    range: 23000, rate: 0.5, pkSingle: 0.22, shellSpeed: 850,
-    blurb: 'Twin 130 mm mount.',
-  },
 };
+
+for (const w of Object.values(BASE)) if (!w.nation) w.nation = 'US';
+
+/*
+ * Russian and Chinese weapons — and the American ones added with the database —
+ * are generated from data/navaldb/ by scripts/navaldb-build.mjs. Their ranges,
+ * speeds, flight profiles and warheads are converted from sourced figures; see
+ * data/navaldb/game/DERIVATION.md for where each number came from.
+ */
+export const WEAPONS = { ...BASE, ...GEN_WEAPONS };
 
 export function weapon(id) {
   const w = WEAPONS[id];

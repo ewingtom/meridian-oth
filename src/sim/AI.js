@@ -167,7 +167,7 @@ export class RedCommander {
       this.say(policy === EMCON.FULL ? 'Hostile SAG has gone active — all radars radiating.' : 'Hostile SAG has gone quiet.', now);
     }
     for (const u of red) {
-      if (u.type === 'MPA' || u.type === 'BOMBER') continue;
+      if (u.isAir) continue;
       if (u.isSub) continue;
       u.setEmcon(policy);
       u.ordered.roe = ROE.FREE;
@@ -277,7 +277,9 @@ export class RedCommander {
   }
 
   _runBombers(red, now, best) {
-    const bombers = red.filter(u => u.type === 'BOMBER');
+    // Anything that flies and is there to deliver anti-ship missiles: a Backfire
+    // or H-6 regiment, or a squadron of Su-34s or JH-7s doing the same job closer in.
+    const bombers = red.filter(u => u.isAir && (u.type === 'BOMBER' || u.cls.strike));
     if (!bombers.length) return;
     for (const u of bombers) {
       if (u._committed) continue;
@@ -285,7 +287,7 @@ export class RedCommander {
       u._committed = true;
       u.ordered.roe = ROE.FREE;
       u.setEmcon(EMCON.PASSIVE);
-      u.orderWaypoint(best.x, best.z, { speed: u.cls.maxSpeed * 0.8, alt: 11000 });
+      u.orderWaypoint(best.x, best.z, { speed: u.cls.maxSpeed * 0.8, alt: Math.min(11000, u.cls.maxAlt || 11000) });
       this.say('Bomber regiment has been vectored on your task force.', now);
     }
     for (const u of bombers) {

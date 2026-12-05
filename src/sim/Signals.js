@@ -371,7 +371,7 @@ export class SignalSystem {
       this.demerit += 1;
       this.push({
         kind: 'EMCON_JUDGE', from: 'CTF-40', priority: 'PRIORITY',
-        text: 'Your radiators were up inside the quiet window. The collection pass is a write-off and the Volsk ESM operators had a free look at you.',
+        text: 'Your radiators were up inside the quiet window. The collection pass is a write-off and the opposing ESM operators had a free look at you.',
       });
     } else {
       this.credit += 1;
@@ -392,7 +392,7 @@ export class SignalSystem {
         };
         this.push({
           kind: 'INTEL_CUE', from: 'CTF-40 INTEL', priority: 'FLASH',
-          text: 'Cued datum on the plot. Emitter consistent with a Volna-class fire control set, thirty-four kilometre uncertainty, good for the next forty-five minutes.',
+          text: `Cued datum on the plot. Emitter consistent with a ${w.scenario.lex?.LEAD || 'hostile cruiser'} fire control set, thirty-four kilometre uncertainty, good for the next forty-five minutes.`,
           pin: { x: this.standing.intelBox.x, z: this.standing.intelBox.z },
         });
       }
@@ -773,7 +773,7 @@ export const GENERATORS = [
         kind: 'EMCON_WINDOW', from: 'CTF-40', priority: 'FLASH', opened: now,
         subject: 'FRAGO 01 — EMISSION CONTROL WINDOW',
         text: 'A national asset is on task over your operating area for the next twenty minutes. All units EMCON ALPHA for the duration. If you light up you will burn the pass.',
-        detail: 'Comply and Intel will cue you a datum on the SAG. Radiate anyway and you get nothing, and the Volsk ESM operators get a bearing.',
+        detail: 'Comply and Intel will cue you a datum on the SAG. Radiate anyway and you get nothing, and the opposing ESM operators get a bearing.',
         window: 200,
         choices: [
           {
@@ -814,7 +814,7 @@ export const GENERATORS = [
       return new Signal({
         kind: 'SHADOWER', from: 'TF-44 TAO', unit: bear, priority: 'FLASH', opened: now,
         subject: 'HOSTILE MARITIME PATROL AIRCRAFT SHADOWING',
-        text: `A Volsk maritime patrol aircraft is holding station ${nm} miles off our starboard quarter. He is not here to look at the weather — he is a targeting cue for a cruiser we have not found yet.`,
+        text: `A ${w.scenario.lex.ADJ} ${w.scenario.lex.MPA} is holding station ${nm} miles off our starboard quarter. He is not here to look at the weather — he is a targeting cue for a cruiser we have not found yet.`,
         detail: 'Killing him means going active with fire control, which tells the SAG exactly where you are. Leaving him means the SAG shoots first.',
         window: 240,
         pin: { x: bear.x, z: bear.z },

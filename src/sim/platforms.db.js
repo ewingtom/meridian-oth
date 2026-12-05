@@ -14,6 +14,7 @@
  */
 
 import { DOMAIN } from './constants.js';
+import { GEN_PLATFORMS } from './navaldb.gen.js';
 
 const S = DOMAIN.SURFACE, U = DOMAIN.SUBSURFACE, A = DOMAIN.AIR, M = DOMAIN.MISSILE;
 
@@ -23,7 +24,7 @@ const esm = (o) => ({ mode: 'PASSIVE', type: 'ESM', emits: false, scan: 1, ...o 
 const sonar = (o) => ({ type: 'SONAR', scan: 6, ...o });
 const eo = (o) => ({ mode: 'PASSIVE', type: 'VISUAL', emits: false, scan: 2, ...o });
 
-export const PLATFORMS = {
+const BASE = {
   // ══════════════════════════ BLUE — Task Force 44 ══════════════════════════
   DDG_FLIGHT_IIA: {
     id: 'DDG_FLIGHT_IIA', type: 'DDG', domain: S,
@@ -278,135 +279,6 @@ export const PLATFORMS = {
     fireControlChannels: 1,
   },
 
-  // ═══════════════════ RED — Volsk Federation Northern Fleet ═══════════════════
-  CG_SLAVA: {
-    id: 'CG_SLAVA', type: 'CG', domain: S,
-    display: 'Volna-class guided missile cruiser',
-    role: 'The centrepiece of the hostile surface action group. Sixteen supersonic heavy anti-ship missiles with a reach of three hundred miles.',
-    length: 186, beam: 21, mastHeight: 42, draft: 8.4, displacement: 11500,
-    rcs: 15000, acoustic: 1.9, model: 'enemy_destroyer',
-    maxSpeed: 16.5, accelTime: 120, turnRate: 0.04,
-    hp: 130, crew: 480,
-    sensors: [
-      radar({ id: 'FREGAT', name: 'MR-800 FREGAT-MA 3D', height: 38, refRange: 300000, refAir: 260000, emitPower: 1.2, domains: [S, A, M], fingerprint: 'MR-800 FREGAT-MA' }),
-      radar({ id: 'TOPPAIR', name: 'MR-600 long-range air search', height: 36, refRange: 340000, refAir: 380000, emitPower: 1.35, domains: [A, S], fingerprint: 'MR-600 TOP PAIR' }),
-      radar({ id: 'FRONTDOME', name: '3R41 fire control illuminator', height: 30, refRange: 100000, emitPower: 0.9, domains: [A, M], fireControl: true, fingerprint: '3R41 FRONT DOME' }),
-      esm({ id: 'RUM', name: 'MP-401 ESM suite', height: 34, sensitivity: 1.0, domains: [S, A, M] }),
-      sonar({ id: 'PLATINA', name: 'MGK-335 hull sonar', mode: 'DUAL', passiveRange: 18000, activeRange: 26000, emitPower: 1.3, domains: [U] }),
-      eo({ id: 'LOOKOUT', name: 'Optical directors', height: 30, refRange: 24000, domains: [S, A, M] }),
-    ],
-    weapons: [
-      { id: 'VULKAN', count: 16, launcher: 'SM-248 deck launcher' },
-      { id: 'FORT', count: 64, launcher: 'B-204 revolver VLS' },
-      { id: 'KASHTAN', count: 6, launcher: 'CIWS mount' },
-      { id: 'GUN130', count: 1, launcher: 'AK-130' },
-    ],
-    fireControlChannels: 6,
-  },
-
-  DDG_UDALOY: {
-    id: 'DDG_UDALOY', type: 'DDG', domain: S,
-    display: 'Gromkiy-class destroyer',
-    role: 'Escort and anti-submarine picket for the hostile SAG.',
-    length: 163, beam: 19, mastHeight: 36, draft: 6.2, displacement: 7900,
-    rcs: 6800, acoustic: 1.5, model: 'enemy_destroyer',
-    maxSpeed: 15.4, accelTime: 100, turnRate: 0.05,
-    hp: 85, crew: 300,
-    sensors: [
-      radar({ id: 'FREGAT2', name: 'MR-760 FREGAT-MA 3D', height: 33, refRange: 260000, refAir: 230000, emitPower: 1.0, domains: [S, A, M], fingerprint: 'MR-760 FREGAT' }),
-      esm({ id: 'RUM2', name: 'MP-401S ESM', height: 30, sensitivity: 0.95, domains: [S, A, M] }),
-      sonar({ id: 'POLINOM', name: 'MGK-355 POLINOM', mode: 'DUAL', passiveRange: 34000, activeRange: 40000, emitPower: 1.7, domains: [U] }),
-      eo({ id: 'LOOKOUT', name: 'Optical directors', height: 28, refRange: 22000, domains: [S, A, M] }),
-    ],
-    weapons: [
-      { id: 'URAN', count: 8, launcher: 'KT-184 canister' },
-      { id: 'KINZHAL_SAM', count: 48, launcher: '3S95 VLS' },
-      { id: 'KASHTAN', count: 4, launcher: 'CIWS mount' },
-      { id: 'GUN130', count: 1, launcher: 'AK-100' },
-      { id: 'TORP65', count: 8, launcher: '533 mm tube' },
-    ],
-    fireControlChannels: 4,
-  },
-
-  FFG_STEREGUSHCHY: {
-    id: 'FFG_STEREGUSHCHY', type: 'FFG', domain: S,
-    display: 'Smetlivy-class corvette',
-    role: 'Light escort. Cheap, numerous, and carrying eight anti-ship missiles that will ruin an unescorted auxiliary.',
-    length: 105, beam: 13, mastHeight: 27, draft: 3.7, displacement: 2200,
-    rcs: 900, acoustic: 0.95, model: 'escort_hull',
-    maxSpeed: 14.4, accelTime: 70, turnRate: 0.075,
-    hp: 40, crew: 100,
-    sensors: [
-      radar({ id: 'FURKE', name: 'MR-352 FURKE-2', height: 24, refRange: 150000, refAir: 120000, emitPower: 0.6, domains: [S, A, M], fingerprint: 'MR-352 FURKE' }),
-      esm({ id: 'RUM3', name: 'ESM suite', height: 22, sensitivity: 0.85, domains: [S, A, M] }),
-      sonar({ id: 'ZARYA', name: 'Zarya-M hull sonar', mode: 'DUAL', passiveRange: 16000, activeRange: 20000, emitPower: 1.0, domains: [U] }),
-      eo({ id: 'LOOKOUT', name: 'Optical director', height: 21, refRange: 18000, domains: [S, A, M] }),
-    ],
-    weapons: [
-      { id: 'URAN', count: 8, launcher: 'KT-184 canister' },
-      { id: 'KINZHAL_SAM', count: 12, launcher: 'VLS' },
-      { id: 'KASHTAN', count: 2, launcher: 'CIWS mount' },
-    ],
-    fireControlChannels: 2,
-  },
-
-  SSGN_AKULA: {
-    id: 'SSGN_AKULA', type: 'SSGN', domain: U,
-    display: 'Bars-class nuclear attack submarine',
-    role: 'Hostile submarine. Quiet enough that you will hear her when she shoots, and not before, unless you work for it.',
-    length: 110, beam: 14, mastHeight: 0, draft: 10, displacement: 12800,
-    rcs: 100, acoustic: 0.24, model: 'enemy_submarine',
-    maxSpeed: 16.5, accelTime: 140, turnRate: 0.03,
-    hp: 60, crew: 73, sub: true,
-    maxDepth: 500, periscopeDepth: 18,
-    sensors: [
-      sonar({ id: 'SKAT', name: 'MGK-540 SKAT-3 array', mode: 'PASSIVE', passiveRange: 62000, domains: [U, S], towed: true }),
-      sonar({ id: 'SKATA', name: 'MGK-540 active', mode: 'ACTIVE', activeRange: 24000, emitPower: 1.2, domains: [U, S] }),
-      esm({ id: 'RIM', name: 'Mast ESM', height: 6, sensitivity: 0.95, domains: [S, A], needsShallow: true }),
-    ],
-    weapons: [
-      { id: 'TORP65', count: 18, launcher: '650 mm tube' },
-      { id: 'KALIBR', count: 8, launcher: '533 mm tube' },
-    ],
-    fireControlChannels: 4,
-  },
-
-  MPA_BEAR: {
-    id: 'MPA_BEAR', type: 'MPA', domain: A,
-    display: 'Tu-142 MEDVED maritime patrol aircraft',
-    role: 'Hostile scout. If this aircraft finds your task force, a regiment of bombers gets your position an hour later.',
-    length: 53, beam: 50, mastHeight: 0, draft: 0,
-    rcs: 90, acoustic: 0, model: 'aircraft_bear', air: true,
-    maxSpeed: 240, cruiseSpeed: 175, cruiseAlt: 7000, maxAlt: 11000,
-    accelTime: 60, turnRate: 0.035,
-    hp: 30, crew: 11, endurance: 12 * 3600,
-    sensors: [
-      radar({ id: 'KORNM', name: 'Korshun-N search radar', height: 0, refRange: 340000, refAir: 90000, emitPower: 1.1, domains: [S, M], fingerprint: 'KORSHUN-N', isar: true }),
-      esm({ id: 'BEARESM', name: 'ESM/ELINT suite', height: 0, sensitivity: 1.25, domains: [S, A, M] }),
-      eo({ id: 'BEAREO', name: 'Observation blisters', height: 0, refRange: 30000, domains: [S], identifies: true }),
-    ],
-    weapons: [{ id: 'SONOBUOY', count: 60, launcher: 'bay' }],
-    fireControlChannels: 0,
-    relay: true,
-  },
-
-  BOMBER_BACKFIRE: {
-    id: 'BOMBER_BACKFIRE', type: 'BOMBER', domain: A,
-    display: 'Tu-22M RAIDER missile bomber',
-    role: 'Land-based anti-ship strike. Two Kh-32 apiece, launched from four hundred miles out. The regiment is the threat, not the aircraft.',
-    length: 42, beam: 34, mastHeight: 0, draft: 0,
-    rcs: 100, acoustic: 0, model: 'aircraft_backfire', air: true,
-    maxSpeed: 480, cruiseSpeed: 260, cruiseAlt: 11000, maxAlt: 13500,
-    accelTime: 50, turnRate: 0.04,
-    hp: 26, crew: 4, endurance: 5 * 3600,
-    sensors: [
-      radar({ id: 'PNA', name: 'PNA-D attack radar', height: 0, refRange: 260000, emitPower: 1.0, domains: [S], fingerprint: 'PNA-D DOWN BEAT' }),
-      esm({ id: 'BOMBESM', name: 'ESM warning receiver', height: 0, sensitivity: 0.8, domains: [S, A] }),
-    ],
-    weapons: [{ id: 'KH32', count: 2, launcher: 'fuselage/wing' }],
-    fireControlChannels: 1,
-  },
-
   // ══════════════════════════ NEUTRAL ══════════════════════════
   MERCHANT: {
     id: 'MERCHANT', type: 'MERCHANT', domain: S,
@@ -441,6 +313,26 @@ export const PLATFORMS = {
     alwaysRadiates: true,
   },
 };
+
+/*
+ * THE REAL FLEETS.
+ *
+ * Everything above is the United States task force and the neutral shipping,
+ * written by hand before the sourced database existed. Every Russian and
+ * Chinese class — and the additional American ones — is generated from
+ * data/navaldb/ by scripts/navaldb-build.mjs and merged in here, so the sim,
+ * the editor and the recognition manual all see one table.
+ *
+ * `side` and `nation` are stamped on the hand-written entries so nothing has to
+ * keep a separate list of which classes belong to whom.
+ */
+for (const p of Object.values(BASE)) {
+  if (p.side) continue;
+  p.side = p.neutral ? 'NEUTRAL' : 'BLUE';
+  p.nation = p.neutral ? null : 'US';
+}
+
+export const PLATFORMS = { ...BASE, ...GEN_PLATFORMS };
 
 export function platform(id) {
   const p = PLATFORMS[id];

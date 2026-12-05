@@ -437,7 +437,7 @@ export class World {
           t: now, from: 'TF-44 OPS', priority: 'FLASH',
           text: ours
             ? `NEUTRAL VESSEL ${u.name} DESTROYED BY OUR ORDNANCE. Log the position. There will be an inquiry.`
-            : `${u.name} has been sunk by a Volsk anti-ship missile. She was a merchant on a declared route. Their seekers are taking the biggest return in the basket and they do not appear to care.`,
+            : `${u.name} has been sunk by a ${this.scenario.lex.ADJ} anti-ship missile. She was a merchant on a declared route. Their seekers are taking the biggest return in the basket and they do not appear to care.`,
         });
       }
     }
