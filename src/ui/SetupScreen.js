@@ -1,8 +1,10 @@
 import { AO_HALF } from '../sim/constants.js';
 import {
-  BLUE_CATALOGUE, RED_CATALOGUE, RED_OTHER, POSTURES,
+  BLUE_CATALOGUE, redCatalogue, redOther, POSTURES,
   layoutBlue, layoutRed, countsOf,
 } from '../sim/forces.db.js';
+import { PLATFORMS } from '../sim/platforms.db.js';
+import { availableOpfor, opfor } from '../sim/opfor.js';
 
 /**
  * The pre-mission setup screen.
@@ -34,11 +36,12 @@ import {
 const HANDLE = 46;      // course handle distance, px
 
 export class SetupScreen {
-  constructor(spec, { onBegin, onBack, onRandomise }) {
+  constructor(spec, { onBegin, onBack, onRandomise, onNation }) {
     this.spec = spec;
     this.onBegin = onBegin;
     this.onBack = onBack;
     this.onRandomise = onRandomise;
+    this.onNation = onNation;
     this.canvas = document.getElementById('setup-map');
     this.ctx = this.canvas.getContext('2d');
     this.drag = null;
@@ -168,6 +171,7 @@ export class SetupScreen {
     l.append(nm, h);
     row.append(l, stepper);
     parent.appendChild(row);
+    return row;
   }
 
   _columns() {
@@ -194,10 +198,29 @@ export class SetupScreen {
       'Working a bank on your track, with gear in the water. Slow, small, and exactly where you do not want them.',
       this._stepper(() => this.spec.neutral.trawlers, (v) => { this.spec.neutral.trawlers = v; }, 0, 7));
 
+    // Which navy. Changing it redraws the whole opposing force from that
+    // navy's own classes — a Slava and a Type 055 are not interchangeable, so
+    // there is no sensible way to "convert" a group from one to the other.
+    const nation = opfor(this.spec.red.nation);
+    const navies = availableOpfor();
+    if (navies.length > 1) {
+      const pick = document.createElement('div');
+      pick.className = 'setup-nation';
+      for (const o of navies) {
+        const b = document.createElement('button');
+        b.className = o.id === nation.id ? 'on' : '';
+        b.textContent = o.navy;
+        b.title = o.blurb;
+        b.onclick = () => { if (o.id !== nation.id && this.onNation) this.onNation(o.id); };
+        pick.appendChild(b);
+      }
+      red.appendChild(pick);
+    }
+
     const rh = document.createElement('div');
-    rh.className = 'setup-sec red'; rh.textContent = 'Volsk surface action group';
+    rh.className = 'setup-sec red'; rh.textContent = `${nation.navy} — surface action group`;
     red.appendChild(rh);
-    for (const c of RED_CATALOGUE) {
+    for (const c of redCatalogue(nation.id)) {
       this._row(red, c.label, c.hint, this._stepper(
         () => countsOf(this.spec.red.sag.units).get(c.cls) || 0,
         (v) => this._setCount('red', c.cls, v), 0, c.max));
@@ -205,9 +228,22 @@ export class SetupScreen {
     const oh = document.createElement('div');
     oh.className = 'setup-sec red'; oh.textContent = 'Everything else they have';
     red.appendChild(oh);
-    for (const c of RED_OTHER) {
-      this._row(red, c.label, c.hint, this._stepper(
+    for (const c of redOther(nation.id)) {
+      const cls = this.spec.red[c.clsKey] || c.dflt;
+      const row = this._row(red, c.label(cls), c.hint(cls), this._stepper(
         () => this.spec.red[c.key] || 0, (v) => { this.spec.red[c.key] = v; }, 0, c.max));
+      // More than one class can fill the role: the name is a button that steps
+      // through them, because which submarine it is changes the whole problem.
+      if (c.options.length > 1) {
+        const nm = row.querySelector('.nm');
+        nm.classList.add('cycle');
+        nm.title = 'Click to change class';
+        nm.onclick = () => {
+          const i = c.options.indexOf(cls);
+          this.spec.red[c.clsKey] = c.options[(i + 1) % c.options.length];
+          this._columns();
+        };
+      }
     }
   }
 
@@ -336,7 +372,7 @@ export class SetupScreen {
       }
       if (hot || v.ppm > 0.0012) {
         g.fillStyle = hot ? '#ffffff' : `${h.colour}cc`;
-        g.fillText(SHORT[h.u.cls] || h.u.cls, p.px + r + 4, p.py + 3);
+        g.fillText(SHORT[h.u.cls] || PLATFORMS[h.u.cls]?.short || PLATFORMS[h.u.cls]?.type || h.u.cls, p.px + r + 4, p.py + 3);
       }
     }
 
@@ -472,7 +508,6 @@ function clampAO(v) {
 const SHORT = {
   DDG_FLIGHT_IIA: 'DDG', FFG_CONSTELLATION: 'FFG', CVN_FORD: 'CVN',
   LPD: 'LPD', AOE: 'AOE', SSN_VIRGINIA: 'SSN',
-  CG_SLAVA: 'CG', DDG_UDALOY: 'DD', FFG_STEREGUSHCHY: 'FF',
 };
 
 /** Drawn for orientation only — the real ones come from the scenario. */

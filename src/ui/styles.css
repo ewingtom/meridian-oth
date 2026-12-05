@@ -931,6 +931,17 @@ body.cheap-ui #topbar {
   padding: 10px 0 6px; border-bottom: 1px solid var(--line); margin-bottom: 6px;
 }
 .setup-sec.red { color: #ff8b84; }
+/* Which navy: a two-button switch at the head of the red column. */
+.setup-nation { display: flex; gap: 6px; margin: 0 0 12px; }
+.setup-nation button {
+  flex: 1; padding: 7px 8px; cursor: pointer;
+  font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--dim); background: rgba(255,255,255,0.03); border: 1px solid var(--line);
+}
+.setup-nation button:hover { color: var(--txt-hi); border-color: var(--line-hi); }
+.setup-nation button.on { color: #ffb3ad; border-color: #ff8b84; background: rgba(255,107,98,0.10); }
+.setup-row .nm.cycle { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.setup-row .nm.cycle:hover { color: #ffb3ad; }
 .setup-row {
   display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center;
   padding: 6px 0; border-bottom: 1px solid rgba(122,178,214,0.08);
@@ -994,6 +1005,14 @@ body.cheap-ui #topbar {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 8px; margin: 26px 0 22px; width: min(1020px, 92vw);
 }
+/* Who is on the other side. Two wide cards above the missions. */
+#opfor-pick {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 8px; margin: 22px 0 -14px; width: min(1020px, 92vw);
+}
+.mcard.opfor .mg { color: #ff8b84; margin-top: 0; margin-bottom: 3px; }
+.mcard.opfor.on { border-color: #ff8b84; background: rgba(255, 107, 98, 0.10); }
+.mcard.opfor.on .mt { color: #ffb3ad; }
 .mcard {
   text-align: left; padding: 11px 13px; cursor: pointer;
   border: 1px solid var(--line); background: rgba(8, 16, 24, 0.55);
@@ -1127,6 +1146,47 @@ body.cheap-ui #topbar {
 }
 .enc-line .lb { color: var(--accent); }
 .enc-line .sub { color: var(--dim); font-size: 10px; }
+.enc-tabs { flex-wrap: wrap; align-items: center; }
+.enc-tabs .enc-gap { flex: 1 1 24px; }
+.enc-tabs button.nat { padding: 6px 10px; }
+.enc-item.ref .n { color: var(--txt); }
+.enc-div {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--dimmer); padding: 12px 10px 5px; border-top: 1px solid var(--line); margin-top: 8px;
+}
+/* One sourced figure: label, value with its citations, how sure, and the caveat. */
+.enc-ref {
+  display: grid; grid-template-columns: minmax(150px, 0.9fr) minmax(150px, 1.2fr) auto;
+  gap: 2px 14px; align-items: baseline;
+  font-family: var(--mono); font-size: 11px; padding: 6px 0;
+  border-bottom: 1px solid rgba(122,178,214,0.08);
+}
+.enc-ref .k { color: var(--dim); }
+.enc-ref .v { color: var(--txt-hi); font-variant-numeric: tabular-nums; }
+.enc-ref .v sup { color: var(--accent); font-size: 8.5px; margin-left: 2px; }
+.enc-ref .c { white-space: nowrap; text-align: right; }
+.enc-ref .n { grid-column: 1 / -1; color: var(--dim); font-size: 10px; line-height: 1.55; }
+.conf {
+  display: inline-block; font-size: 8.5px; letter-spacing: .12em; text-transform: uppercase;
+  padding: 1px 6px; border: 1px solid var(--line); margin-left: 5px; color: var(--dim);
+}
+.conf.high { color: var(--good); border-color: rgba(95,220,139,0.4); }
+.conf.medium { color: var(--warn); border-color: rgba(255,192,70,0.4); }
+.conf.low { color: var(--danger); border-color: rgba(255,95,86,0.4); }
+.conf.est { color: var(--unknown); border-color: rgba(255,210,63,0.35); }
+.enc-refnote {
+  font-family: var(--mono); font-size: 10px; line-height: 1.6; color: var(--dim);
+  margin-bottom: 8px;
+}
+.enc-note { color: var(--txt); line-height: 1.65; }
+.enc-src {
+  display: grid; grid-template-columns: 22px 1fr; gap: 6px;
+  font-family: var(--mono); font-size: 10.5px; line-height: 1.55; padding: 3px 0; color: var(--txt);
+}
+.enc-src .num { color: var(--accent); text-align: right; }
+.enc-src a { color: var(--txt-hi); text-decoration: underline dotted; }
+.enc-src a:hover { color: var(--accent); }
+.enc-src .pub { color: var(--dim); }
 @media (max-width: 820px) {
   .enc-cols { grid-template-columns: 1fr; }
   .enc-list { border-right: 0; border-bottom: 1px solid var(--line); max-height: 30%; }

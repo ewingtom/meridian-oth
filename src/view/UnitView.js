@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { AIRCRAFT_BUILDERS, MATS } from './models.js';
+import { PLATFORMS } from '../sim/platforms.db.js';
 import { getSharedMicroDetailMaps, getSharedHullTextures, getSharedWakeFoamTexture } from '../utils/ProceduralTextures.js';
 import { TrailRibbon } from '../utils/TrailRibbon.js';
 import { SIDE, KNOT } from '../sim/constants.js';
@@ -35,15 +36,13 @@ const _hullCal = new Map();
 // here, so streaming a ship in is a scene-graph clone rather than a glTF parse
 // plus twenty shader compiles.
 const _prepared = new Map();
-/** Modelled airframes, by class. Anything absent falls back to the procedural build. */
-const AIRCRAFT_MODELS = {
-  FA18E: 'aircraft_fa18',
-  MPA_P8: 'aircraft_p8',
-  AEW_E2D: 'aircraft_e2d',
-  MH60R: 'aircraft_mh60',
-  MPA_BEAR: 'aircraft_bear',
-  BOMBER_BACKFIRE: 'aircraft_backfire',
-};
+/**
+ * The glTF an airframe uses, if it has one. Aircraft name their model in the
+ * platform table exactly as hulls do — which is what lets a Tu-142 from the
+ * generated database and a hand-written P-8 go through the same path. A class
+ * with no modelled airframe falls back to the procedural build.
+ */
+const airModel = (cls) => (cls && cls.air && cls.model) ? cls.model : null;
 /**
  * Warm the model cache for everything a scenario actually contains.
  *
@@ -58,11 +57,11 @@ export function preloadModels(units) {
   for (const u of units) {
     const cls = u.cls || u;
     if (!cls) continue;
-    const air = AIRCRAFT_MODELS[cls.id];
+    const air = airModel(cls);
     if (air) files.add(air);
     else if (cls.model) files.add(cls.model);
     for (const a of cls.aircraft || []) {
-      const m = AIRCRAFT_MODELS[a.type];
+      const m = airModel(PLATFORMS[a.type]);
       if (m) files.add(m);
     }
   }
@@ -122,7 +121,11 @@ function normalizeHull(inst, cls) {
     cal = {
       lenAxis: a.len, upAxis: a.up, beamAxis: a.beam,
       upSign: a.upSign ?? 1, lenSign: a.lenSign ?? 1,
-      length: size[a.len],
+      // A generated hull states its own length and is built around its own
+      // waterline (tools/models/shipgen.py), so neither has to be measured off
+      // the bounding box — where a jackstaff or a sonar dome would move them.
+      length: a.length || size[a.len],
+      waterline: !!a.waterline,
     };
     _hullCal.set(key, cal);
   }
@@ -246,7 +249,8 @@ function normalizeHull(inst, cls) {
   const b2 = new THREE.Box3().setFromObject(inst);
   const c2 = new THREE.Vector3(); b2.getCenter(c2);
   const draft = cls.sub ? (b2.max.y - b2.min.y) * 0.5 : (cls.draft || 7);
-  inst.position.set(-c2.x, -b2.min.y - draft, -c2.z);
+  if (cal.waterline) inst.position.set(0, 0, 0);
+  else inst.position.set(-c2.x, -b2.min.y - draft, -c2.z);
   return holder;
 }
 
@@ -254,11 +258,23 @@ function normalizeHull(inst, cls) {
 const MERCHANT_HULLS = [0x1d4f7a, 0x7a2b22, 0x1f5c46, 0x2b3742, 0x6b5320, 0x4a2f5c, 0x8a6a2c];
 const CONTAINER_COLORS = [0xa8402c, 0x2c5aa8, 0x2f7a4a, 0xa8862c, 0x8a3f7a, 0x37474f, 0xb05a20];
 
-/** Blue wears haze grey; Volsk ships wear a colder, darker northern-fleet grey. */
+/** Blue wears haze grey; the opposing fleet wears a colder, darker grey. */
 const SIDE_TINT = {
   [SIDE.BLUE]: new THREE.Color(0x6d7880),
   [SIDE.RED]: new THREE.Color(0x59605c),
   [SIDE.NEUTRAL]: new THREE.Color(0x8a7f72),
+};
+
+/**
+ * Navies do not paint their ships the same grey, and the difference is one of
+ * the first things a lookout reads. The US Navy's haze grey is a mid blue-grey;
+ * Russian ships wear a darker, colder grey over red-brown decks; the Chinese
+ * navy's is a noticeably paler grey.
+ */
+const NATION_TINT = {
+  US: new THREE.Color(0x6d7880),
+  RU: new THREE.Color(0x5c666c),
+  CN: new THREE.Color(0x8c969b),
 };
 
 /**
@@ -435,7 +451,7 @@ export class UnitView {
    */
   _buildAircraft() {
     const u = this.unit;
-    const file = AIRCRAFT_MODELS[u.className];
+    const file = airModel(u.cls);
     if (!file) { this._buildAircraftProcedural(); return; }
 
     const key = `air|${u.className}|${u.side}`;
@@ -597,8 +613,11 @@ export class UnitView {
   }
 
   _buildAircraftProcedural() {
-    const b = AIRCRAFT_BUILDERS[this.unit.className];
-    const g = b ? b() : AIRCRAFT_BUILDERS.MPA_P8();
+    // The procedural stand-in is chosen by which airframe the class says it
+    // looks like, so a generated class with no glTF of its own still gets the
+    // right silhouette family rather than everybody's Poseidon.
+    const b = AIRCRAFT_BUILDERS[this.unit.cls.model] || AIRCRAFT_BUILDERS[this.unit.cls.silhouette];
+    const g = b ? b() : AIRCRAFT_BUILDERS.aircraft_p8();
     this.model = g;
     this.group.add(g);
     this.spin = g.userData.props || [];
@@ -693,7 +712,7 @@ export class UnitView {
    * cloned before it is touched or one ship's paint becomes every ship's paint.
    */
   _polish(root, u) {
-    const tint = SIDE_TINT[u.side] || new THREE.Color(0x707070);
+    const tint = (!u.neutral && NATION_TINT[u.cls?.nation]) || SIDE_TINT[u.side] || new THREE.Color(0x707070);
     let micro = null;
     try { micro = getSharedMicroDetailMaps(); } catch (e) { /* optional */ }
 
@@ -770,6 +789,10 @@ export class UnitView {
             set(0x121619, 0.42, 0.04, 1.0);            // glossy black boot topping
           } else if (/keel|antifoul/.test(n)) {
             set(0x6b3026, 0.88, 0.02, 0.7);            // red anti-fouling below the waterline
+          } else if (/deckred/.test(n)) {
+            set(0x5e352a, 0.92, 0.03, 0.55);           // Russian weather decks: red-brown oxide paint
+          } else if (/deckgreen/.test(n)) {
+            set(0x3c5546, 0.92, 0.03, 0.55);           // green deck coating
           } else if (/nonskid/.test(n)) {
             set(0x353d44, 0.94, 0.03, 0.55);           // weather-deck non-skid, dead matte
           } else if (/radome|dome/.test(n)) {
