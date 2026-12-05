@@ -1,0 +1,2358 @@
+{
+  "country": "CN",
+  "category": "platforms.submarines",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_SSN_093",
+      "country": "CN",
+      "kind": "submarine",
+      "type": "SSN",
+      "class_name": "Type 093 (09III)",
+      "nato_name": "Shang I",
+      "display_name": "Type 093 Shang I-class nuclear attack submarine",
+      "variant_modelled": "Original Type 093 (two boats commissioned 2006-2007), as in service 2026",
+      "role": "China's second-generation nuclear-powered attack submarine, built to replace the Type 091 Han. Primarily an anti-surface platform (torpedo-tube-launched anti-ship missiles and heavyweight torpedoes) with a secondary ASW, escort and intelligence-gathering role; the two original boats are widely regarded as an interim, noisy design that proved the reactor and hull form later refined in the Type 093A and 093B.",
+      "status": {
+        "in_service": {
+          "value": 2,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153",
+            "oni-brookes-uscc-2026"
+          ],
+          "note": "DoD (2024 report, quoted by CRS): the PLAN built two SHANG I, four SHANG II and six JIN in the past 15 years and operates six SSNs. ONI (March 2026) still counts six SSNs plus a separate SSGN (Shang III) line."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153"
+          ],
+          "note": "Production moved to the Type 093A and then the 093B."
+        },
+        "first_commissioned": 2006,
+        "fleets": "Reported as North Sea Fleet / Northern Theater Navy boats (Jane's, relayed by Wikipedia). Shang-class boats have also been seen deployed to Hainan (FAS 2009). Individual basing is not officially published.",
+        "note": "Hull 407 laid down 1994, launched 24 December 2002, commissioned December 2006; hull 408 laid down 2000, launched December 2003, commissioned June 2007 (Jane's via Wikipedia). Naval Technology gives 2006 and 2007 for the two commissionings. Seaforces lists a third 'Type 093' (409, 2012), which other sources treat as the first 093A."
+      },
+      "hull_names": [
+        {
+          "name": "Changzheng 7",
+          "pennant": "407",
+          "note": "Name per Seaforces (unofficial); pennant per Jane's via Wikipedia. PLAN nuclear-submarine pennants are rarely displayed and should be treated as unconfirmed."
+        },
+        {
+          "name": "Changzheng 8",
+          "pennant": "408",
+          "note": "As above."
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 107,
+          "unit": "m",
+          "min": 107,
+          "max": 120,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-shang",
+            "seaforces-type093",
+            "defensenews-093b-2022",
+            "wiki-type093",
+            "armyrec-navyday-2025"
+          ],
+          "note": "Naval Technology 107 m; Wikipedia 108.5 m; Seaforces and Defense News about 110 m. PLA Navy Day 2025 posters, as relayed by Army Recognition, gave rounded official figures for 'Type 093' without naming a variant: about 120 m long, about 13 m beam, about 5,000 t surfaced / 8,000 t submerged, up to 28 kn, depth about 400 m. These are larger than every Western reference estimate (107-110 m, 11 m, 6,100-7,000 t) and may be rounded up or describe the later 093A/093B boats."
+        },
+        "beam_m": {
+          "value": 11,
+          "unit": "m",
+          "min": 11,
+          "max": 13,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-shang",
+            "seaforces-type093",
+            "wiki-type093",
+            "armyrec-navyday-2025"
+          ],
+          "note": "11 m in Naval Technology, Seaforces and Wikipedia; the 2025 PLAN poster says about 13 m. Wikipedia (citing Carlson & Wang) gives a 9 m pressure-hull width, the same as the Type 091."
+        },
+        "draft_m": {
+          "value": 7.5,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-shang",
+            "seaforces-type093"
+          ]
+        },
+        "displacement_full_t": {
+          "value": 7000,
+          "unit": "t",
+          "min": 6100,
+          "max": 8000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "navaltech-shang",
+            "seaforces-type093",
+            "defensenews-093b-2022",
+            "wiki-type093",
+            "armyrec-navyday-2025"
+          ],
+          "note": "Submerged displacement. Naval Technology and Seaforces 7,000 t; Wikipedia 6,675 t; Defense News about 6,100 t; 2025 PLAN poster about 8,000 t (and about 5,000 t surfaced). No authoritative figure has been published."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 28,
+          "unit": "kn",
+          "min": 28,
+          "max": 30,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-type093",
+            "armyrec-navyday-2025",
+            "navaltech-shang"
+          ],
+          "note": "Submerged. Wikipedia gives 28 kn for the original Type 093 and, citing Carlson & Wang, says the first two boats had unsatisfactory speed and missed the 30 kn design figure; the PLAN's 2025 poster says 'up to 28 knots'. Naval Technology and Seaforces quote 30 kn for the class."
+        },
+        "submerged_speed_kn": {
+          "value": 28,
+          "unit": "kn",
+          "min": 28,
+          "max": 30,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-type093",
+            "armyrec-navyday-2025",
+            "navaltech-shang"
+          ],
+          "note": "See max_speed_kn."
+        },
+        "surfaced_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for a tactical (quiet) speed."
+        },
+        "range_nm": {
+          "value": null,
+          "unit": "nm",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Nuclear-powered: range is effectively unlimited; patrol length is set by stores and crew endurance, for which no reliable public figure exists."
+        },
+        "test_depth_m": {
+          "value": 400,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "armyrec-navyday-2025"
+          ],
+          "note": "PLAN Navy Day 2025 poster: depth 'about 400 m' for 'Type 093' (variant not stated; not specified whether operating or test depth). No independent figure found."
+        },
+        "endurance_days": {
+          "value": null,
+          "unit": "days",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure; limited by stores."
+        },
+        "aip": null,
+        "propulsion": "Nuclear: pressurised-water reactor plant, single shaft, seven-blade propeller (Naval Technology). Reactor count is not officially disclosed; RUSI and Wikipedia (citing Carlson & Wang) describe two reactors of roughly 70-75 MW each.",
+        "torpedo_tubes": {
+          "count": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": true,
+            "sources": [
+              "navaltech-shang",
+              "seaforces-type093",
+              "wiki-type093"
+            ],
+            "note": "Six bow tubes, four above and two below (Naval Technology)."
+          },
+          "calibre_mm": 533,
+          "weapons_capacity": {
+            "value": 20,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "navaltech-shang"
+            ],
+            "note": "Naval Technology: basic load 20 torpedoes or 36 mines. Single secondary source; the split between torpedoes and tube-launched missiles is not public."
+          },
+          "note": "Calibre is 533 mm in Naval Technology and Wikipedia; Seaforces notes older reports of 650 mm tubes, which are not supported by recent sources."
+        }
+      },
+      "crew": {
+        "value": 100,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "navaltech-shang",
+          "seaforces-type093",
+          "wiki-type093"
+        ]
+      },
+      "signature": {
+        "rcs_class": "very_low",
+        "rcs_basis": "Submarine: radar signature is relevant only when surfaced or when masts/periscope are raised; no public measured figures.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "ONI's 2009 relative-noise chart, as summarised by FAS, rated China's newest nuclear submarines noisier than 1970s-era Soviet boats. Carlson & Wang (CMSI Report 30, relayed by Wikipedia) compare the two original boats to the Soviet Project 671 Victor I of the late 1960s, with a Chinese compound isolation system rather than a floating raft. IISS (2026) still describes Type 093-series boats as noisier and easier to track."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_SONAR_SUB",
+          "count": 1,
+          "note": "Naval Technology: bow-mounted medium-frequency sonar (given as 'H/SQ2-262'), six H/SQG-207 flank arrays (three per side), plus low-frequency passive ranging and intercept sonars. Naval Technology also lists a towed array for the class, but Wikipedia (citing Carlson & Wang) attributes the towed array only to the Type 093A, so treat the original two boats as having no towed array."
+        }
+      ],
+      "other_sensors_note": "Surface-search radar (Wikipedia: Type 359), radar-warning receiver and direction finder (Naval Technology). No roster ids exist for these.",
+      "armament": [
+        {
+          "weapon_id": "CN_TORP_YU6",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Share of the roughly 20-weapon load is not public."
+          },
+          "note": "Wire-guided/acoustic and wake-homing heavyweight torpedoes (Naval Technology; Wikipedia lists Yu-3, Yu-4 and Yu-6)."
+        },
+        {
+          "weapon_id": "CN_TORP_YU3",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Older Yu-3/Yu-4 listed by Wikipedia; probably superseded by Yu-6 in service."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ82",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Naval Technology and Wikipedia list the tube-launched YJ-82 for the class."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ18",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Naval Technology says the newest versions are expected to carry the YJ-18; CMSI (2023) reports PLAN adoption of submarine-launched YJ-18. Whether the two original boats have been refitted for it is not confirmed - treat as possible, not certain."
+        },
+        {
+          "weapon_id": "CN_MINE_NAVAL",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": 36,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "navaltech-shang"
+            ],
+            "note": "Alternative load: 36 mines in place of torpedoes."
+          },
+          "note": "Mines replace torpedoes."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "erickson-uscc-2026",
+            "wiki-type093"
+          ],
+          "note": "No vertical launchers. Erickson describes the later Type 093B as China's first-ever SSGN class; Wikipedia (citing Carlson & Wang) notes even the Type 093A's hump is towed-array gear, not VLS."
+        },
+        "type": "none",
+        "compatible": [],
+        "typical_loadout_note": "All weapons are launched from the six torpedo tubes."
+      },
+      "notes": "Employment: PLAN submarine doctrine remains centred on anti-surface warfare (CMSI 2023 conference summary), so model this class as a tube-launched ASCM and torpedo shooter against surface groups and as an escort/scout, not as a capable hunter of modern SSNs. Limitations: the two original boats were delayed (first laid down 1994, commissioned 2006 after roughly four years of trials), fell short of design speed and are assessed as roughly Victor I-level in radiated noise; one had its sail re-faired in 2013-2015 with little benefit (Carlson & Wang via Wikipedia). Russian design assistance is reported by Jane's. PLAN officers themselves write that their submarines face an 'extremely high' probability of detection when leaving port and a 'fairly high' probability of detection in the Near Seas (CIMSEC 2025). Incidents: Japan's JMSDF tracked a Type 093-family boat near the Senkaku Islands in 2018 (RUSI); an August 2023 rumour that a Type 093 was lost with all hands was unsubstantiated and denied by both Taipei and Beijing (Wikipedia). Data caveat: dimensions and displacement differ materially between Western references and the rounded figures on PLAN Navy Day 2025 posters; see the datum notes.",
+      "sources": [
+        "crs-rl33153",
+        "oni-brookes-uscc-2026",
+        "navaltech-shang",
+        "seaforces-type093",
+        "wiki-type093",
+        "armyrec-navyday-2025",
+        "defensenews-093b-2022",
+        "fas-subnoise-2009",
+        "cmsi-undersea-quicklook-2023",
+        "erickson-uscc-2026",
+        "rusi-sub-warfare-2025",
+        "cimsec-exposed-undersea-2025",
+        "breakingdefense-iiss-2026"
+      ]
+    },
+    {
+      "id": "CN_SSN_093A",
+      "country": "CN",
+      "kind": "submarine",
+      "type": "SSN",
+      "class_name": "Type 093A (09IIIA)",
+      "nato_name": "Shang II",
+      "display_name": "Type 093A Shang II-class nuclear attack submarine",
+      "variant_modelled": "Type 093A, four boats commissioned about 2015-2018",
+      "role": "Improved Type 093 nuclear attack submarine and, until the Type 093B arrived, the PLAN's most capable SSN: a longer, re-faired sail to reach design speed, Russian-derived quieting measures and the PLAN's first nuclear-boat towed array, housed in a distinctive hump behind the sail. Used for anti-surface strike with tube-launched cruise missiles, carrier-group and SSBN support, and far-seas presence.",
+      "status": {
+        "in_service": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153",
+            "oni-brookes-uscc-2026"
+          ],
+          "note": "DoD (2024 report, quoted by CRS) counts four SHANG II built; ONI (March 2026) counts six SSNs in all (two Shang I plus four Shang II)."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153"
+          ],
+          "note": "Succeeded in production by the Type 093B from 2022."
+        },
+        "first_commissioned": 2015,
+        "fleets": "Not officially published. StrategyPage (August 2023) placed four SSNs with the Northern Fleet and two with the Southern Fleet without saying which variants; treat as indicative only.",
+        "note": "Naval Technology: first Shang II launched 2012, commissioned 2015. Wikipedia (Jane's): hulls commissioned 2015, 2016, 2017 and 2018. Pennant numbers conflict between sources (Wikipedia/Jane's 409 and 410 for the first two; Seaforces 413-416), so none is listed here."
+      },
+      "hull_names": [],
+      "dimensions": {
+        "length_m": {
+          "value": 107,
+          "unit": "m",
+          "min": 107,
+          "max": 120,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-shang",
+            "seaforces-type093",
+            "defensenews-093b-2022",
+            "wiki-type093",
+            "armyrec-navyday-2025"
+          ],
+          "note": "No reliable source separates 093A hull length from the original boats: Naval Technology 107 m, Wikipedia 108.5 m for '093/A', Seaforces and Defense News about 110 m. Wikipedia (citing Carlson & Wang) says it was the sail, not the hull, that was lengthened by 2.5 m. PLA Navy Day 2025 posters, as relayed by Army Recognition, gave rounded official figures for 'Type 093' without naming a variant: about 120 m long, about 13 m beam, about 5,000 t surfaced / 8,000 t submerged, up to 28 kn, depth about 400 m. These are larger than every Western reference estimate (107-110 m, 11 m, 6,100-7,000 t) and may be rounded up or describe the later 093A/093B boats."
+        },
+        "beam_m": {
+          "value": 11,
+          "unit": "m",
+          "min": 11,
+          "max": 13,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-shang",
+            "seaforces-type093",
+            "wiki-type093",
+            "armyrec-navyday-2025"
+          ],
+          "note": "11 m in Western references; 2025 PLAN poster about 13 m."
+        },
+        "draft_m": {
+          "value": 7.5,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-shang",
+            "seaforces-type093"
+          ]
+        },
+        "displacement_full_t": {
+          "value": 7000,
+          "unit": "t",
+          "min": 6100,
+          "max": 8000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "navaltech-shang",
+            "seaforces-type093",
+            "defensenews-093b-2022",
+            "wiki-type093",
+            "armyrec-navyday-2025"
+          ],
+          "note": "Submerged. 7,000 t (Naval Technology, Seaforces); 6,675 t (Wikipedia, '093/A'); about 6,100 t (Defense News); about 8,000 t (2025 PLAN poster)."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 30,
+          "unit": "kn",
+          "min": 28,
+          "max": 30,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-shang",
+            "seaforces-type093",
+            "wiki-type093",
+            "rusi-sub-warfare-2025",
+            "armyrec-navyday-2025"
+          ],
+          "note": "Submerged. 30 kn in Naval Technology, Seaforces, RUSI ('about 30 knots') and Wikipedia, which (citing Carlson & Wang) says the lengthened sail was introduced to reach the 30 kn design speed. The PLAN's 2025 poster says 'up to 28 knots' for 'Type 093'."
+        },
+        "submerged_speed_kn": {
+          "value": 30,
+          "unit": "kn",
+          "min": 28,
+          "max": 30,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-shang",
+            "seaforces-type093",
+            "wiki-type093",
+            "rusi-sub-warfare-2025",
+            "armyrec-navyday-2025"
+          ],
+          "note": "See max_speed_kn."
+        },
+        "surfaced_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for a tactical (quiet) speed."
+        },
+        "range_nm": {
+          "value": null,
+          "unit": "nm",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Nuclear-powered: range is effectively unlimited; patrol length is set by stores and crew endurance, for which no reliable public figure exists."
+        },
+        "test_depth_m": {
+          "value": 400,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "armyrec-navyday-2025"
+          ],
+          "note": "PLAN Navy Day 2025 poster: depth 'about 400 m' for 'Type 093' (variant not stated)."
+        },
+        "endurance_days": {
+          "value": null,
+          "unit": "days",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure; limited by stores."
+        },
+        "aip": null,
+        "propulsion": "Nuclear: two pressurised-water reactors of about 75 MW each as described by RUSI (70-75 MW in Wikipedia), single shaft with a seven-blade propeller (Naval Technology class description); the pump-jet arrived only with the 093B.",
+        "torpedo_tubes": {
+          "count": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": true,
+            "sources": [
+              "navaltech-shang",
+              "seaforces-type093",
+              "wiki-type093"
+            ]
+          },
+          "calibre_mm": 533,
+          "weapons_capacity": {
+            "value": 20,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "navaltech-shang"
+            ],
+            "note": "Naval Technology quotes 20 torpedoes or 36 mines as the basic Type 093 load; no 093A-specific figure is public."
+          }
+        }
+      },
+      "crew": {
+        "value": 100,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "navaltech-shang",
+          "seaforces-type093",
+          "wiki-type093"
+        ]
+      },
+      "signature": {
+        "rcs_class": "very_low",
+        "rcs_basis": "Submarine: radar signature is relevant only when surfaced or when masts/periscope are raised; no public measured figures.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "Carlson & Wang (CMSI Report 30, relayed by Wikipedia): the first two 093A used Kilo-derived anechoic tiles and pneumatic mounts and are comparable to the early-1970s Victor II; the last two may use the later JYQN mount and approach an early Victor III, possibly China's 'first quiet submarine'. The CMSI 2023 conference summary likewise characterises the current force as 'an early Victor III-like platform'. RUSI adds that the 093A likely lacks a horizontal floating raft and that the external towed-array hump probably adds flow noise. In game terms: noisy, bordering on average for the last two hulls."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_SONAR_SUB",
+          "count": 1,
+          "note": "Bow sonar and H/SQG-207 flank arrays as on the Type 093 (Naval Technology), plus a thin-line towed array deployed from a stern tube; the hump behind the sail houses the towed-array handling gear and is not a VLS (Carlson & Wang via Wikipedia; RUSI). The hump differs by hull: box-shaped on the first boat, tall and faired on the second, low and faired on the third and fourth."
+        }
+      ],
+      "other_sensors_note": "Surface-search radar (Wikipedia: Type 359), radar-warning receiver and direction finder (Naval Technology). No roster ids exist for these.",
+      "armament": [
+        {
+          "weapon_id": "CN_ASM_YJ18",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "CMSI (2023) reports PLAN adoption of submarine-launched YJ-18 and CJ-10; Wikipedia says the Shang II 'may already' carry YJ-18 and Naval Technology expects it on the newest boats."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ82",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Legacy tube-launched anti-ship missile listed for the class; being displaced by YJ-18."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ19",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Possible future fit only: the YJ-19 was described at the March 2026 USCC hearing as a hypersonic missile designed for launch from Chinese torpedo tubes, and Erickson lists YJ-18, YJ-19 and CJ-10 as submarine-launched missiles being adopted. No source ties it specifically to the Type 093A."
+        },
+        {
+          "weapon_id": "CN_TORP_YU6",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Principal heavyweight torpedo (Wikipedia lists Yu-3, Yu-4, Yu-6). CMSI also reports a new heavyweight torpedo 'roughly comparable to the MK48 ADCAP' entering PLAN service without naming it."
+        },
+        {
+          "weapon_id": "CN_MINE_NAVAL",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": 36,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "navaltech-shang"
+            ],
+            "note": "Alternative load quoted for the basic Type 093: 36 mines in place of torpedoes."
+          },
+          "note": "Mines replace torpedoes."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-type093",
+            "rusi-sub-warfare-2025",
+            "erickson-uscc-2026"
+          ],
+          "note": "No VLS. The hump behind the sail was long speculated to be a VLS (and older references called a cruise-missile variant 'Type 093G'), but Carlson & Wang and RUSI identify it as towed-array stowage; the Type 093B is the first PLAN SSGN."
+        },
+        "type": "none",
+        "compatible": [],
+        "typical_loadout_note": "All weapons are launched from the six torpedo tubes."
+      },
+      "notes": "Employment: the backbone of the PLAN SSN force until the 093B matures; anti-surface warfare remains the primary mission (CMSI 2023), with tube-launched YJ-18 giving a stand-off anti-ship capability and the towed array a first real passive search capability for a Chinese nuclear boat. Limitations: quieting is at best early Victor III level, so against modern Western SSNs and fixed/towed surveillance arrays the boat should lose most detection contests; PLAN authors themselves rate detection on port departure as 'extremely high' and in the Near Seas as 'fairly high' (CIMSEC 2025). Missile salvo size is limited to what six tubes can launch and reload. Naming: 'Type 093G' appears in older sources for the same hump-backed boats; US government usage is SHANG II. A Type 093-family boat was tracked by the JMSDF near the Senkaku Islands in 2018 (RUSI).",
+      "sources": [
+        "crs-rl33153",
+        "oni-brookes-uscc-2026",
+        "navaltech-shang",
+        "seaforces-type093",
+        "wiki-type093",
+        "wiki-yj18",
+        "armyrec-navyday-2025",
+        "defensenews-093b-2022",
+        "rusi-sub-warfare-2025",
+        "cmsi-undersea-quicklook-2023",
+        "erickson-uscc-2026",
+        "uscc-hearing-transcript-2026",
+        "cimsec-exposed-undersea-2025",
+        "strategypage-subs-2023"
+      ]
+    },
+    {
+      "id": "CN_SSGN_093B",
+      "country": "CN",
+      "kind": "submarine",
+      "type": "SSGN",
+      "class_name": "Type 093B (09IIIB)",
+      "nato_name": "Shang III",
+      "display_name": "Type 093B Shang III-class nuclear guided-missile submarine",
+      "variant_modelled": "Type 093B with 24-cell VLS and ducted (pump-jet) propulsor, boats launched from 2022",
+      "role": "China's first nuclear-powered guided-missile submarine and, per ONI, the PLAN's most capable operational attack submarine. A Type 093 development with a vertical launch system abaft the sail for anti-ship and land-attack cruise missiles and a ducted propulsor for lower noise. Intended to carry anti-surface warfare far beyond the first island chain and to give the PLAN a covert land-attack option against bases such as Guam.",
+      "status": {
+        "in_service": {
+          "value": 6,
+          "unit": "count",
+          "min": 2,
+          "max": 8,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "oni-brookes-uscc-2026",
+            "usni-oni-subs-2026",
+            "navalnews-subpac-2025",
+            "crs-rl33153",
+            "wiki-type093",
+            "breakingdefense-iiss-2026"
+          ],
+          "note": "Sources conflict and use different thresholds. ONI (March 2026 testimony): 'at least two' SSGNs operational, and 'at least six of eight expected units have launched since 2022'. USNI News' report of the same testimony gives 'six to eight' Type 093B. A SUBPAC briefing reported by Naval News counted 8 Shang III 'entering service' in under four years. IISS (February 2026) counts nine launched 2022-early 2026. DoD's 2024 report said four were launched May 2022-January 2023 and up to three could be operational by 2025. Wikipedia (citing IISS) lists six active plus two possibly active. The value 6 is a mid-point judgement for December 2026; ONI's explicit floor is 2."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not resolvable from public sources: ONI expects eight units in total (at least six launched by March 2026), IISS counts nine launched by early 2026, and Wikipedia lists five building. A follow-on design (Type 09V / Type 095) appeared at Bohai in February 2026, suggesting 093B production is closing out."
+        },
+        "total_expected": {
+          "value": 8,
+          "unit": "count",
+          "min": 8,
+          "max": 9,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "oni-brookes-uscc-2026",
+            "breakingdefense-iiss-2026"
+          ],
+          "note": "ONI: 'eight expected units'. IISS, via Breaking Defense, counts nine launches between 2022 and 2026."
+        },
+        "first_commissioned": null,
+        "fleets": "Not published. Built at Bohai Shipbuilding Heavy Industry, Huludao.",
+        "note": "First hull seen on the Huludao drydock in April-May 2022 imagery (Defense News). DoD (2024, via CRS): four launched between May 2022 and January 2023, three possibly operational by 2025. No commissioning dates or pennants have been published; ONI projects up to six SSGNs added to the force by 2027."
+      },
+      "hull_names": [],
+      "dimensions": {
+        "length_m": {
+          "value": 110,
+          "unit": "m",
+          "min": 107,
+          "max": 120,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "defensenews-093b-2022",
+            "wiki-type093",
+            "armyrec-navyday-2025"
+          ],
+          "note": "Defense News (satellite imagery): hull length appears to match the Type 093's roughly 110 m, i.e. a development rather than a stretched new class; Wikipedia 110 m. The PLAN's 2025 poster gives about 120 m for 'Type 093' without naming a variant."
+        },
+        "beam_m": {
+          "value": 11,
+          "unit": "m",
+          "min": 11,
+          "max": 13,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type093",
+            "navaltech-shang",
+            "armyrec-navyday-2025"
+          ],
+          "note": "Class figure of 11 m carried over; 2025 PLAN poster about 13 m."
+        },
+        "draft_m": {
+          "value": 7.5,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type093",
+            "navaltech-shang"
+          ],
+          "note": "Class figure; nothing 093B-specific is public."
+        },
+        "displacement_full_t": {
+          "value": 7000,
+          "unit": "t",
+          "min": 6700,
+          "max": 8000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type093",
+            "armyrec-navyday-2025"
+          ],
+          "note": "Submerged. Wikipedia 6,700-7,000 t for the 093B; the 2025 PLAN poster gives about 8,000 t submerged (about 5,000 t surfaced) for 'Type 093'."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 30,
+          "unit": "kn",
+          "min": 28,
+          "max": 30,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type093",
+            "armyrec-navyday-2025"
+          ],
+          "note": "Submerged. Wikipedia 30 kn for 093A/B; PLAN 2025 poster 'up to 28 knots'. No measured figure for the pump-jet boats is public."
+        },
+        "submerged_speed_kn": {
+          "value": 30,
+          "unit": "kn",
+          "min": 28,
+          "max": 30,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type093",
+            "armyrec-navyday-2025"
+          ],
+          "note": "See max_speed_kn."
+        },
+        "surfaced_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for a tactical (quiet) speed."
+        },
+        "range_nm": {
+          "value": null,
+          "unit": "nm",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Nuclear-powered: range is effectively unlimited; patrol length is set by stores and crew endurance, for which no reliable public figure exists."
+        },
+        "test_depth_m": {
+          "value": 400,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "armyrec-navyday-2025"
+          ],
+          "note": "PLAN Navy Day 2025 poster: depth 'about 400 m' for 'Type 093' (variant not stated)."
+        },
+        "endurance_days": {
+          "value": null,
+          "unit": "days",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure; limited by stores."
+        },
+        "aip": null,
+        "propulsion": "Nuclear (pressurised-water reactors, reported as two of about 70-75 MW as on earlier Type 093s), single shaft with a ducted propulsor / pump-jet - the first on a Chinese submarine (ONI: 'ducted propulsors for reduced acoustic signature').",
+        "torpedo_tubes": {
+          "count": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "navaltech-shang",
+              "wiki-type093"
+            ],
+            "note": "Class figure (six 533 mm bow tubes); not separately confirmed for the 093B."
+          },
+          "calibre_mm": 533,
+          "weapons_capacity": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No 093B-specific figure. Naval Technology gives 20 torpedoes or 36 mines for the basic Type 093, which is a reasonable planning assumption."
+          }
+        }
+      },
+      "crew": {
+        "value": 100,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-type093",
+          "navaltech-shang"
+        ],
+        "note": "Class figure; nothing 093B-specific is public."
+      },
+      "signature": {
+        "rcs_class": "very_low",
+        "rcs_basis": "Submarine: radar signature is relevant only when surfaced or when masts/periscope are raised; no public measured figures.",
+        "acoustic_class": "average",
+        "acoustic_basis": "ONI (2026): ducted propulsor for reduced acoustic signature; COMSUBFOR: 'enhancements in stealth, propulsion, and armament'. RUSI: likely an airbag-isolated raft reducing narrowband signature. Carlson & Wang (via Wikipedia) judge it may reach the level of the Soviet Project 945 Sierra I (1983). Against that, IISS (2026) still rates Type 093-series boats noisier and easier to track than Western SSNs. Net: a clear step up from the 093A but about a generation behind current US/Russian boats - estimate, not measurement."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_SONAR_SUB",
+          "count": 1,
+          "note": "No 093B-specific sonar data is public. Assumed to retain the class bow sonar, H/SQG-207 flank arrays and a towed array (Naval Technology class description); a redesigned sail is noted by RUSI."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_ASM_YJ18",
+          "launcher": "VLS and/or 533 mm torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Load-out not public."
+          },
+          "note": "ONI: the VLS launches anti-ship and land-attack cruise missiles. The sub-launched YJ-18 is the anti-ship weapon most often attributed (Naval Technology; CMSI; Wikipedia lists a YJ-18B for submarine VLS)."
+        },
+        {
+          "weapon_id": "CN_LACM_CJ10",
+          "launcher": "VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Load-out not public."
+          },
+          "note": "Land-attack option: CMSI and Erickson cite submarine-launched CJ-10; COMSUBFOR says these SSGNs can launch 'a significant salvo of long-range land-attack cruise missiles' while submerged. DoD wording (via CRS) is conditional - 'if equipped with' LACMs."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ19",
+          "launcher": "533 mm torpedo tubes and/or VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Load-out not public."
+          },
+          "note": "IISS (via Breaking Defense) expects the VLS on new PLAN SSGNs to carry anti-ship missiles 'such as the YJ-19'; a March 2026 USCC witness described the YJ-19 as designed for torpedo-tube launch. Carriage on the 093B is assessed, not confirmed."
+        },
+        {
+          "weapon_id": "CN_TORP_YU6",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Class heavyweight torpedo. CMSI reports a newer heavyweight torpedo 'roughly comparable to the MK48 ADCAP' without naming it."
+        },
+        {
+          "weapon_id": "CN_MINE_NAVAL",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public for this variant."
+          },
+          "note": "Mines can replace torpedoes, as on earlier Type 093s."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 24,
+          "unit": "count",
+          "min": 12,
+          "max": 24,
+          "confidence": "high",
+          "estimate": true,
+          "sources": [
+            "oni-brookes-uscc-2026",
+            "usni-oni-subs-2026",
+            "navalnews-093b-image-2024",
+            "armyrec-093b-2025",
+            "defensenews-093b-2022"
+          ],
+          "note": "ONI (March 2026): '24-cell vertical launch system'. Earlier open-source imagery analysis differed: Naval News (October 2024) and a 2022 CSSC model described 18 cells in three rows of six; Army Recognition (February 2025) saw 'what appears to be 12 tubes' with hatches open and estimated 12-24. The ONI figure is the most recent and authoritative."
+        },
+        "type": "Vertical launch tubes in the hull abaft the sail (Chinese designation not public)",
+        "split": "Single block immediately abaft the sail (per satellite imagery reported by Defense News)",
+        "compatible": [
+          "CN_ASM_YJ18",
+          "CN_LACM_CJ10",
+          "CN_ASM_YJ19"
+        ],
+        "typical_loadout_note": "Load-out mix is not public; any anti-ship/land-attack split is an analyst assumption. Naval Technology (2023) also expected the Yu-8 rocket-assisted torpedo, and Army Recognition repeats unconfirmed reports of a submarine-launched YJ-21; neither is confirmed and neither is listed as compatible here."
+      },
+      "fire_control": {
+        "note": "No public data on salvo rate or number of missiles controllable at once. Designer inference (not a sourced statement): anti-ship shots beyond the boat's own sonar horizon would need off-board targeting."
+      },
+      "notes": "Employment: ONI calls the Shang III the PLAN's most capable operational attack submarine and says it 'significantly enhance[s] the PLA Navy's long-range precision strike capability'; Erickson notes that SSGNs produced at scale could conduct anti-surface warfare far from China and hold US installations 'from Guam to Honolulu' at risk, adding redundancy to PLARF shore-based missiles. IISS assesses the VLS is more likely to be filled with anti-ship than land-attack missiles, in contrast to US SSGN practice. Production: built at Huludao after the 2019-2022 yard expansion; China launched roughly 10 nuclear submarines in 2021-2025 versus seven for the US (IISS via Breaking Defense). Limitations: still a derivative of the 093 hull and reactor plant; quieting is improved (pump-jet, better rafting) but assessed around 1980s Soviet Sierra I level at best; long-range anti-ship shots presumably depend on off-board targeting (inference). Counting caveat: 'launched', 'in service' and 'operational' are used loosely across sources - see status.in_service. Successor: Type 095 / 09V SSGN, expected late 2020s-2030s (ONI).",
+      "sources": [
+        "oni-brookes-uscc-2026",
+        "usn-seif-uscc-2026",
+        "uscc-hearing-transcript-2026",
+        "crs-rl33153",
+        "erickson-uscc-2026",
+        "cmsi-undersea-quicklook-2023",
+        "rusi-sub-warfare-2025",
+        "breakingdefense-iiss-2026",
+        "defensenews-093b-2022",
+        "armyrec-093b-2025",
+        "armyrec-navyday-2025",
+        "navaltech-shang",
+        "navalnews-093b-image-2024",
+        "navalnews-subpac-2025",
+        "usni-oni-subs-2026",
+        "wiki-type093",
+        "wiki-yj18"
+      ]
+    },
+    {
+      "id": "CN_SSN_091",
+      "country": "CN",
+      "kind": "submarine",
+      "type": "SSN",
+      "class_name": "Type 091 (09I)",
+      "nato_name": "Han",
+      "display_name": "Type 091 Han-class nuclear attack submarine",
+      "variant_modelled": "Late-production lengthened boats (hulls 403-405) as last operated; class is retired or residual by 2026",
+      "role": "China's first-generation nuclear attack submarine (five built, commissioned 1974-1990). Slow, loud and poorly sensored by the standards of its day, it was useful mainly for anti-surface work and as the training ground for PLAN nuclear propulsion. Included for historical and legacy scenarios: it is no longer counted in US government tallies of the PLAN order of battle.",
+      "status": {
+        "in_service": {
+          "value": 0,
+          "unit": "count",
+          "min": 0,
+          "max": 3,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "oni-brookes-uscc-2026",
+            "crs-rl33153",
+            "wiki-type091",
+            "seaforces-type091"
+          ],
+          "note": "ONI (March 2026) and DoD (2024, via CRS) count six SSNs, which DoD identifies as two Shang I and four Shang II - leaving no Han in the operational force. Wikipedia (citing Jane's Fighting Ships 2023-24) and Seaforces still list hulls 403, 404 and 405 as active; these are probably residual/training or reserve listings."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-type091"
+          ],
+          "note": "Production ended with hull 405, launched 1990. Undisputed; rated low only because the source opened is reliability C."
+        },
+        "first_commissioned": 1974,
+        "fleets": "Historically North Sea Fleet; FAS (2009) lists Han-class boats as based at Jianggezhuang.",
+        "note": "401 commissioned 1 August 1974, decommissioned 2000 and preserved at the Chinese Navy Museum, Qingdao; 402 commissioned 30 December 1980, retired 2004-2005. For a 2026 scenario treat the class as retired unless the scenario explicitly reactivates it."
+      },
+      "hull_names": [
+        {
+          "name": "Changzheng 1",
+          "pennant": "401",
+          "note": "Commissioned 1974; decommissioned 2000; museum ship at Qingdao."
+        },
+        {
+          "name": "Changzheng 2",
+          "pennant": "402",
+          "note": "Commissioned 1980; retired 2004 (Wikipedia) or 2005 (Seaforces)."
+        },
+        {
+          "name": "Changzheng 3",
+          "pennant": "403",
+          "note": "Commissioned 1984."
+        },
+        {
+          "name": "Changzheng 4",
+          "pennant": "404",
+          "note": "Commissioned 1987 (Seaforces) or 1988 (Wikipedia)."
+        },
+        {
+          "name": "Changzheng 5",
+          "pennant": "405",
+          "note": "Launched 8 April 1990; commissioned about December 1990."
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 106,
+          "unit": "m",
+          "min": 98,
+          "max": 106,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type091",
+            "seaforces-type091"
+          ],
+          "note": "Wikipedia (citing Carlson & Wang, CMSI Report 30): 98 m for hulls 401-402 and 106 m for 403-405. Seaforces gives 98 m for the class."
+        },
+        "beam_m": {
+          "value": 10.6,
+          "unit": "m",
+          "min": 10,
+          "max": 10.6,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type091",
+            "seaforces-type091"
+          ],
+          "note": "10.6 m (Carlson & Wang via Wikipedia); Seaforces 10 m."
+        },
+        "draft_m": {
+          "value": 7.4,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "seaforces-type091"
+          ]
+        },
+        "displacement_full_t": {
+          "value": 5600,
+          "unit": "t",
+          "min": 5000,
+          "max": 5600,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type091",
+            "seaforces-type091"
+          ],
+          "note": "Submerged. Carlson & Wang via Wikipedia: 5,100 t (401-402), 5,600 t (403-405). Seaforces 5,000 t."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 25,
+          "unit": "kn",
+          "min": 24,
+          "max": 25,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type091",
+            "seaforces-type091"
+          ],
+          "note": "Submerged. 24 kn for 401-402 and 25 kn for 403-405 (Carlson & Wang via Wikipedia); Seaforces 25 kn."
+        },
+        "submerged_speed_kn": {
+          "value": 25,
+          "unit": "kn",
+          "min": 24,
+          "max": 25,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type091",
+            "seaforces-type091"
+          ],
+          "note": "See max_speed_kn."
+        },
+        "surfaced_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "range_nm": {
+          "value": null,
+          "unit": "nm",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Nuclear-powered: range is effectively unlimited; patrol length is set by stores and crew endurance, for which no reliable public figure exists."
+        },
+        "test_depth_m": {
+          "value": 300,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type091"
+          ],
+          "note": "Designed maximum depth of 300 m, first reached by hull 404 in April 1988 (Carlson & Wang via Wikipedia)."
+        },
+        "endurance_days": {
+          "value": null,
+          "unit": "days",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure; limited by stores."
+        },
+        "aip": null,
+        "propulsion": "Nuclear: one pressurised-water reactor (48 MW in hulls 401-402, 58 MW in 403-405 per Carlson & Wang via Wikipedia; Seaforces quotes 90 MW), two steam turbines of about 12,000 shp, single shaft.",
+        "torpedo_tubes": {
+          "count": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-type091",
+              "seaforces-type091"
+            ],
+            "note": "Six 533 mm bow tubes (Jane's via Wikipedia; Seaforces). Rated low only because both relaying sources are reliability C; the figure itself is undisputed."
+          },
+          "calibre_mm": 533,
+          "weapons_capacity": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No reliable figure found in the sources opened for this task."
+          }
+        }
+      },
+      "crew": {
+        "value": 75,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "seaforces-type091"
+        ]
+      },
+      "signature": {
+        "rcs_class": "very_low",
+        "rcs_basis": "Submarine: radar signature is relevant only when surfaced or when masts/periscope are raised; no public measured figures.",
+        "acoustic_class": "very_noisy",
+        "acoustic_basis": "Carlson & Wang (via Wikipedia): acoustically 'as loud as' Soviet nuclear submarines of the late 1950s and 1960s. FAS/ONI 2009 rate even the later Chinese nuclear classes as noisier than 1970s Soviet designs. Late boats received new sonars (see sensors), but no source opened suggests a meaningful quieting improvement."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_SONAR_SUB",
+          "count": 1,
+          "note": "Originally SQZ-3 / Type 603 active and SQC-1 / Type 604 passive sonars; later boats refitted with SQG-2B passive ranging (French DUUX-5 derived) and the SQZ-262 / H/SQ2-262B integrated bow sonar (Wikipedia citing AFCEA and Jane's; Seaforces). No towed array."
+        }
+      ],
+      "other_sensors_note": "Seaforces lists a Type 921A radar-warning receiver. No roster id.",
+      "armament": [
+        {
+          "weapon_id": "CN_TORP_YU3",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Yu-3 ASW torpedo, not fitted until 1989 (Carlson & Wang via Wikipedia); Jane's also credits the Yu-4."
+        },
+        {
+          "weapon_id": "CN_TORP_YU6",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Listed by Wikipedia and Seaforces for late-life boats."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ82",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Tube-launched anti-ship missile listed for the lengthened boats (Wikipedia, Seaforces)."
+        },
+        {
+          "weapon_id": "CN_MINE_NAVAL",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Mines in place of torpedoes (Seaforces)."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-type091",
+            "seaforces-type091"
+          ],
+          "note": "No vertical launchers; torpedo-tube armament only. Undisputed, but rated low because the sources opened are reliability C."
+        },
+        "type": "none",
+        "compatible": [],
+        "typical_loadout_note": "Torpedo tubes only."
+      },
+      "notes": "History and combat-relevant record: the first indigenously built nuclear attack submarine in Asia, designed and built without Soviet technical support (CMSI: China 'produced functional submarines, but not effective ones'). By 1970s standards the boats were slow, noisy and had poor sensors; early units suffered poor propulsion reliability and reported inadequate radiation shielding, and were suited mainly to the anti-surface role (Carlson & Wang via Wikipedia). In October 1994 a Han shadowed the USS Kitty Hawk group in the Yellow Sea, producing a stand-off; in November 2004 a Han entered Japanese territorial waters near Ishigaki, putting the JMSDF on alert for only the second time since WWII; China apologised and cited 'technical reasons'. Status: do not field in a current-day scenario by default - US official counts (six SSNs, all Shang) exclude it, though some reference books still carry the last three hulls. If used, model as trivially detectable by any modern passive sonar and limited to tube-launched YJ-82 and older torpedoes.",
+      "sources": [
+        "oni-brookes-uscc-2026",
+        "crs-rl33153",
+        "wiki-type091",
+        "seaforces-type091",
+        "fas-subnoise-2009",
+        "erickson-uscc-2026",
+        "cmsi-undersea-quicklook-2023"
+      ]
+    },
+    {
+      "id": "CN_SSBN_094",
+      "country": "CN",
+      "kind": "submarine",
+      "type": "SSBN",
+      "class_name": "Type 094 / 094A (09IV)",
+      "nato_name": "Jin",
+      "display_name": "Type 094 / 094A Jin-class ballistic missile submarine",
+      "variant_modelled": "Six-boat force as of 2026, armed with 12 JL-2 or JL-3 SLBMs each; later boats (popularly '094A') have a re-faired sail and fewer limber holes",
+      "role": "China's second-generation nuclear-powered ballistic missile submarine and, in DoD's words, its 'first credible sea-based nuclear deterrent'. Each boat carries twelve submarine-launched ballistic missiles and conducts deterrent patrols from Hainan, increasingly in protected 'bastion' waters of the South China Sea and Bohai Gulf now that the longer-ranged JL-3 is fielded. It is a strategic asset, not a tactical combatant: in a naval scenario it is a high-value unit to be protected or hunted.",
+      "status": {
+        "in_service": {
+          "value": 6,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153",
+            "oni-brookes-uscc-2026",
+            "bulletin-nn-china-2025"
+          ],
+          "note": "DoD 2024 (via CRS), ONI (March 2026) and the FAS Nuclear Notebook all count six operational."
+        },
+        "building_or_planned": {
+          "value": 2,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "breakingdefense-iiss-2026",
+            "oni-brookes-uscc-2026",
+            "wiki-type094"
+          ],
+          "note": "IISS (via Breaking Defense): a seventh and eighth Type 094 were launched in 2024 and 2025, although early-2026 imagery still showed six in total; ONI projects two SSBNs added by 2027. Not yet confirmed as commissioned."
+        },
+        "first_commissioned": 2007,
+        "fleets": "Southern Theater Navy; based at the Yalong naval base on Hainan (FAS Nuclear Notebook). IISS imagery in early 2026 also placed Type 094s at Huludao, the 1st Submarine Base at Jianggezhuang and the Xiaopingdao test facility.",
+        "note": "Six in commission by 2020 (CRS). China began near-continuous at-sea deterrent patrols in 2021 according to DoD (via the Nuclear Notebook). The 2025 DoD report omits SSBN discussion altogether (FAS), so the 2024 report remains the latest full official statement."
+      },
+      "hull_names": [
+        {
+          "name": "Changzheng 18",
+          "pennant": "421",
+          "note": "Commissioned 23 April 2021 - the only boat whose name, pennant and date agree across sources."
+        },
+        {
+          "name": "unconfirmed",
+          "pennant": "411",
+          "note": "First of class: launched 28 July 2004, commissioned March 2007. Listed as Changzheng 10 by Wikipedia and Changzheng 9 by Seaforces."
+        },
+        {
+          "name": "unconfirmed",
+          "pennant": "412 / 413 / 414 / 420",
+          "note": "Remaining four boats; names, pennants and commissioning years (about 2010-2020) conflict between Jane's-derived and enthusiast lists."
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 135,
+          "unit": "m",
+          "min": 135,
+          "max": 137,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "armyrec-navyday-2025",
+            "fas-nuke-type94",
+            "seaforces-type094",
+            "csis-chinapower-ssbn",
+            "wiki-type094"
+          ],
+          "note": "PLAN Navy Day 2025 poster: 'about 135 m' (rounded official figure); FAS guide and Seaforces also 135 m. CSIS ChinaPower (satellite imagery) and Wikipedia give about 137 m."
+        },
+        "beam_m": {
+          "value": 13,
+          "unit": "m",
+          "min": 12.5,
+          "max": 13,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-navyday-2025",
+            "wiki-type094",
+            "seaforces-type094"
+          ],
+          "note": "PLAN 2025 poster about 13 m; Wikipedia 13 m; Seaforces 12.5 m."
+        },
+        "draft_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "displacement_full_t": {
+          "value": 11000,
+          "unit": "t",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "armyrec-navyday-2025",
+            "seaforces-type094",
+            "wiki-type094"
+          ],
+          "note": "Submerged: about 11,000 t on the PLAN's 2025 poster, matching Seaforces and Wikipedia (SCMP)."
+        },
+        "displacement_surfaced_t": {
+          "value": 8000,
+          "unit": "t",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-navyday-2025",
+            "wiki-type094"
+          ],
+          "note": "PLAN 2025 poster: about 8,000 t surfaced."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 30,
+          "unit": "kn",
+          "min": 26,
+          "max": 30,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-navyday-2025",
+            "wiki-type094",
+            "seaforces-type094"
+          ],
+          "note": "Submerged. The PLAN's 2025 poster declares 'about 30 knots'; Seaforces gives '26+' kn. The declared figure is rounded and has no independent confirmation."
+        },
+        "submerged_speed_kn": {
+          "value": 30,
+          "unit": "kn",
+          "min": 26,
+          "max": 30,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-navyday-2025",
+            "wiki-type094",
+            "seaforces-type094"
+          ],
+          "note": "See max_speed_kn."
+        },
+        "surfaced_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for patrol speed."
+        },
+        "range_nm": {
+          "value": null,
+          "unit": "nm",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Nuclear-powered: range is effectively unlimited; patrol length is set by stores and crew endurance, for which no reliable public figure exists."
+        },
+        "test_depth_m": {
+          "value": 400,
+          "unit": "m",
+          "min": 300,
+          "max": 400,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-navyday-2025",
+            "wiki-type094",
+            "seaforces-type094"
+          ],
+          "note": "PLAN 2025 poster: depth 'about 400 m'; Seaforces '300+' m."
+        },
+        "endurance_days": {
+          "value": null,
+          "unit": "days",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure; limited by stores."
+        },
+        "aip": null,
+        "propulsion": "Nuclear: pressurised-water reactor plant, single shaft, seven-blade propeller (Seaforces; Jane's via Wikipedia). The design is believed to derive from the Type 093.",
+        "torpedo_tubes": {
+          "count": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": true,
+            "sources": [
+              "fas-nuke-type94",
+              "seaforces-type094",
+              "armyrec-navyday-2025"
+            ],
+            "note": "Six 533 mm bow tubes for self-defence."
+          },
+          "calibre_mm": 533,
+          "weapons_capacity": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No reliable public figure."
+          }
+        }
+      },
+      "crew": {
+        "value": 140,
+        "unit": "count",
+        "min": 120,
+        "max": 140,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-type094",
+          "armyrec-navyday-2025",
+          "seaforces-type094"
+        ],
+        "note": "140 per Jane's (via Wikipedia) and Army Recognition; Seaforces 120."
+      },
+      "signature": {
+        "rcs_class": "very_low",
+        "rcs_basis": "Submarine: radar signature is relevant only when surfaced or when masts/periscope are raised; no public measured figures.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "ONI 2009 relative-noise chart: the Jin is noisier than the Soviet Delta III of the 1970s (FAS) and the fourth most detectable of twelve Chinese and Russian classes compared (CSIS ChinaPower). The FAS Nuclear Notebook estimates the original Type 094 at about two orders of magnitude louder than the quietest US/Russian SSBNs, with the later '094A' boats probably quieter. The raised missile compartment and flood openings are cited as a sonar-signature liability (ChinaPower). RUSI and IISS still rate it noisier than Western equivalents."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_SONAR_SUB",
+          "count": 1,
+          "note": "No class-specific sonar data is public. Because the design derives from the Type 093, a similar bow sonar and flank-array suite is usually assumed - an assumption, not a sourced fit."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_SLBM_JL3",
+          "launcher": "12 vertical SLBM launch tubes abaft the sail",
+          "rounds": {
+            "value": 12,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "crs-rl33153",
+              "bulletin-nn-china-2025"
+            ],
+            "note": "Up to 12 missiles per boat, JL-2 or JL-3 (DoD via CRS); satellite imagery confirmed 12 tubes rather than 16 (Nuclear Notebook)."
+          },
+          "range_km": {
+            "value": 10000,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": true,
+            "sources": [
+              "crs-rl33153",
+              "erickson-uscc-2026",
+              "bulletin-nn-china-2025"
+            ],
+            "note": "CSS-N-20. DoD 2024: 5,400 nm (about 10,000 km); DoD 2025 again assesses roughly 10,000 km (Erickson). PRC sources claim more than 5,400 nm. 'Allegedly' multiple warheads - not confirmed by US intelligence (Nuclear Notebook)."
+          },
+          "note": "JL-3 is replacing JL-2 on a rotational basis during maintenance; lets a Jin reach parts of the continental US from Chinese littoral/bastion waters."
+        },
+        {
+          "weapon_id": "CN_SLBM_JL2",
+          "launcher": "12 vertical SLBM launch tubes abaft the sail",
+          "rounds": {
+            "value": 12,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "crs-rl33153",
+              "bulletin-nn-china-2025"
+            ],
+            "note": "Alternative fill of the same 12 tubes."
+          },
+          "range_km": {
+            "value": 7200,
+            "unit": "km",
+            "min": 7200,
+            "max": 9000,
+            "confidence": "medium",
+            "estimate": true,
+            "sources": [
+              "crs-rl33153",
+              "bulletin-nn-china-2025",
+              "csis-chinapower-ssbn",
+              "csis-mt-jl2"
+            ],
+            "note": "CSS-N-14. DoD: about 3,900 nm (7,200 km), also given by the Nuclear Notebook and ChinaPower; CSIS Missile Threat lists 8,000-9,000 km. Single warhead generally assumed (one to three per ChinaPower)."
+          },
+          "note": "Being replaced by JL-3; with JL-2 a Jin must reach the mid-Pacific to target the continental US."
+        },
+        {
+          "weapon_id": "CN_TORP_YU6",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Self-defence torpedoes; specific types are not published for this class and Yu-6 is assumed from the related Type 093."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 12,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153",
+            "bulletin-nn-china-2025",
+            "erickson-uscc-2026"
+          ],
+          "note": "Twelve SLBM launch tubes (not a tactical VLS)."
+        },
+        "type": "SLBM launch tubes in a raised missile compartment abaft the sail",
+        "compatible": [
+          "CN_SLBM_JL2",
+          "CN_SLBM_JL3"
+        ],
+        "typical_loadout_note": "All twelve tubes carry one SLBM type; which boats have converted from JL-2 to JL-3 is not public."
+      },
+      "notes": "Employment: strategic deterrent patrols from Hainan; DoD assesses the South China Sea and Bohai Gulf as the preferred bastions now that the JL-3 allows targeting of the continental US from Chinese littoral waters, and ONI stresses the same point. US officials have not explicitly confirmed that warheads are carried on patrol (Nuclear Notebook). ONI estimates at least five boats are needed for a continuous presence (ChinaPower). Vulnerability: the class is loud; PLAN officers themselves write that US undersea surveillance undermines the survivability of their sea-based deterrent and that boats are very likely to be detected leaving port (CIMSEC). Unexplained surfacings were reported near the Paracels in October 2017 and in the Taiwan Strait in 2020, 2021 and 2024 (Wikipedia). Variant detail: from the third boat the sail was re-faired, and the fifth and sixth reduced the limber holes to cut flow noise; '094A' is popular shorthand rather than an official PLAN designation (Carlson & Wang via Wikipedia; Nuclear Notebook). Recent events (Wikipedia, unverified here): JL-3 shown at the September 2025 parade; a PLAN SLBM test launch into the South Pacific on 6 July 2026. Successor: Type 096 with JL-4, expected late 2020s-early 2030s and to serve alongside the Jin (DoD via Erickson; ONI). In a tactical game, give it self-defence torpedoes only and treat it as an escorted high-value unit.",
+      "sources": [
+        "crs-rl33153",
+        "oni-brookes-uscc-2026",
+        "bulletin-nn-china-2025",
+        "erickson-uscc-2026",
+        "fas-cmpr-2025",
+        "fas-subnoise-2009",
+        "csis-chinapower-ssbn",
+        "csis-mt-jl2",
+        "rusi-sub-warfare-2025",
+        "breakingdefense-iiss-2026",
+        "cimsec-exposed-undersea-2025",
+        "armyrec-navyday-2025",
+        "fas-nuke-type94",
+        "seaforces-type094",
+        "wiki-type094",
+        "wiki-jl3"
+      ]
+    },
+    {
+      "id": "CN_SSK_039",
+      "country": "CN",
+      "kind": "submarine",
+      "type": "SSK",
+      "class_name": "Type 039 / 039G / 039G1",
+      "nato_name": "Song",
+      "display_name": "Type 039 / 039G Song-class diesel-electric submarine",
+      "variant_modelled": "Type 039G / 039G1 production boats (unstepped sail), no AIP",
+      "role": "China's first domestically built diesel-electric attack submarine with a teardrop hull, with German MTU diesels and French-derived sonars, able to launch YJ-8-family anti-ship missiles as well as torpedoes and mines from its six bow tubes. Thirteen were built between 1999 and 2006. It is a coastal and near-seas anti-surface and ASW boat, now the oldest Chinese-built type in front-line service and being displaced by the AIP-equipped Yuan family.",
+      "status": {
+        "in_service": {
+          "value": 13,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153",
+            "wiki-type039",
+            "seaforces-type039"
+          ],
+          "note": "DoD (2024 report, via CRS): 13 SONG delivered; Wikipedia (citing DoD 2023) and Seaforces list all 13 active. ONI (March 2026) says older Chinese- and Russian-built boats will retire as the force grows toward 2027, so some may leave service soon; no retirement had been reported in the sources opened."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153"
+          ],
+          "note": "Production ended in 2006; succeeded by the Type 039A Yuan."
+        },
+        "first_commissioned": 1999,
+        "fleets": "Jane's 2023-24 (via Wikipedia): North Sea Fleet 315, 316, 320-323, 327, 328; East Sea Fleet 314, 324, 325; South Sea Fleet 326, 329.",
+        "note": "Builders Wuchang (Wuhan) and Jiangnan (Shanghai). First boat 320 laid down 1991, launched May 1994, commissioned June 1999 after a prolonged trials period; in 2025 it was seen with mountings on the after casing, possibly for a container or vehicle, which may indicate a test or special-purpose role (Covert Shores via Wikipedia)."
+      },
+      "hull_names": [
+        {
+          "name": "Changcheng 320",
+          "pennant": "320",
+          "note": "Type 039 prototype with stepped sail; commissioned June 1999."
+        },
+        {
+          "name": "Changcheng 321-325",
+          "pennant": "321, 322, 323, 324, 325",
+          "note": "Type 039G; commissioned 2001-2004."
+        },
+        {
+          "name": "Changcheng 314-316",
+          "pennant": "314, 315, 316",
+          "note": "Type 039G1; commissioned about 2003-2005."
+        },
+        {
+          "name": "Changcheng 326-329",
+          "pennant": "326, 327, 328, 329",
+          "note": "Type 039G1; commissioned about 2005-2006."
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 74.9,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-song",
+            "seaforces-type039",
+            "wiki-type039"
+          ],
+          "note": "74.9 m (Seaforces, Wikipedia); Naval Technology rounds to 75 m. The PLAN's 2025 Navy Day poster for 'Type 039' (about 80 m, 10 m beam, 3,000/4,000 t, 400 m) appears to describe the later Yuan family and is not used here."
+        },
+        "beam_m": {
+          "value": 8.4,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-song",
+            "seaforces-type039",
+            "wiki-type039"
+          ]
+        },
+        "draft_m": {
+          "value": 5.3,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-song",
+            "seaforces-type039",
+            "wiki-type039"
+          ]
+        },
+        "displacement_full_t": {
+          "value": 2250,
+          "unit": "t",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-song",
+            "seaforces-type039",
+            "wiki-type039"
+          ],
+          "note": "Submerged (dived) displacement."
+        },
+        "displacement_surfaced_t": {
+          "value": 1700,
+          "unit": "t",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "seaforces-type039"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 22,
+          "unit": "kn",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-song",
+            "seaforces-type039",
+            "wiki-type039"
+          ],
+          "note": "Submerged burst speed on battery."
+        },
+        "submerged_speed_kn": {
+          "value": 22,
+          "unit": "kn",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-song",
+            "seaforces-type039",
+            "wiki-type039"
+          ]
+        },
+        "surfaced_speed_kn": {
+          "value": 15,
+          "unit": "kn",
+          "min": 12,
+          "max": 15,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-song"
+          ],
+          "note": "Naval Technology: 12-15 kn surfaced."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for snorkel transit or battery patrol speed."
+        },
+        "range_nm": {
+          "value": null,
+          "unit": "nm",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure found in the sources opened."
+        },
+        "test_depth_m": {
+          "value": 300,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-song",
+            "wiki-type039"
+          ],
+          "note": "Naval Technology: 300 m operational diving depth; Wikipedia lists 300 m as test depth."
+        },
+        "endurance_days": {
+          "value": null,
+          "unit": "days",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure found in the sources opened."
+        },
+        "aip": null,
+        "propulsion": "Diesel-electric, no AIP: three MTU 16V396 SE84 diesels (imported from Germany), four alternators, one electric motor, single shaft with a seven-blade skewed propeller.",
+        "torpedo_tubes": {
+          "count": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": true,
+            "sources": [
+              "navaltech-song",
+              "seaforces-type039",
+              "wiki-type039"
+            ],
+            "note": "Six 533 mm bow tubes."
+          },
+          "calibre_mm": 533,
+          "weapons_capacity": {
+            "value": 18,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-type039",
+              "armyrec-navyday-2025"
+            ],
+            "note": "18 torpedoes/missiles (Wikipedia; Army Recognition), or 24-36 mines instead (Naval Technology)."
+          }
+        }
+      },
+      "crew": {
+        "value": 60,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "navaltech-song",
+          "seaforces-type039",
+          "wiki-type039"
+        ]
+      },
+      "signature": {
+        "rcs_class": "very_low",
+        "rcs_basis": "Submarine: radar signature is relevant only when surfaced or when masts/periscope are raised; no public measured figures.",
+        "acoustic_class": "average",
+        "acoustic_basis": "Qualitative. Anechoic rubber tiles, shock-mounted machinery and a seven-blade skewed propeller; the prototype (320) had noise and handling problems that led to the 039G redesign with an unstepped sail (Naval Technology; Wikipedia). On battery it is far quieter than contemporary PLAN nuclear boats - a Song surfaced undetected within about 5 nm of USS Kitty Hawk in 2006 - but it has no AIP and so must snorkel to recharge, and ONI in 2009 judged only China's most modern diesel-electric boats comparable to Russian diesel-electric submarines (FAS)."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_SONAR_SUB",
+          "count": 1,
+          "note": "Bow medium-frequency active/passive sonar (Chinese development of Thomson-CSF TSM-2233; tracks 4-12 targets), passive low-frequency flank arrays (TSM-2255 derived; four targets tracked, quoted range over 30 km), and H/SQG-04 passive ranging/intercept sonar (Naval Technology; Seaforces; Wikipedia). No towed array."
+        }
+      ],
+      "other_sensors_note": "Small I-band surface-search radar and SRW209 radar-warning/ESM suite covering S to Ku bands (Naval Technology). No roster ids exist for these.",
+      "armament": [
+        {
+          "weapon_id": "CN_ASM_YJ82",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Share of the 18-weapon load is not public."
+          },
+          "note": "Naval Technology describes the missile as YJ-8 family: Mach 0.9, about 80 km, 165 kg warhead. Wikipedia states the YJ-18 'will replace' the YJ-82 aboard Song and Yuan boats; no confirmation that any Song has been converted."
+        },
+        {
+          "weapon_id": "CN_TORP_YU3",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Yu-4 anti-surface torpedo is the main type (Wikipedia: passive homing, about 40 kn, 15 km; Naval Technology quotes 30 kn and 6 km for the Yu-4 and also lists Yu-3)."
+        },
+        {
+          "weapon_id": "CN_TORP_YU6",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Wire-guided Yu-6 may be carried for anti-submarine use (Wikipedia; Seaforces)."
+        },
+        {
+          "weapon_id": "CN_MINE_NAVAL",
+          "launcher": "533 mm bow torpedo tubes",
+          "rounds": {
+            "value": 36,
+            "unit": "count",
+            "min": 24,
+            "max": 36,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "navaltech-song",
+              "wiki-type039"
+            ],
+            "note": "24 to 36 tube-laid mines in place of torpedoes."
+          },
+          "note": "Mines replace torpedoes."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navaltech-song",
+            "wiki-type039"
+          ],
+          "note": "No vertical launchers; torpedo-tube armament only."
+        },
+        "type": "none",
+        "compatible": [],
+        "typical_loadout_note": "Torpedo tubes only; a mix such as 4-6 missiles plus torpedoes is an analyst assumption."
+      },
+      "notes": "Employment: near-seas anti-surface warfare, ambush at straits and chokepoints, minelaying and training; anti-surface attack remains the PLAN submarine force's primary tactical focus (CMSI 2023). Combat-relevant record: on 26 October 2006 a Song surfaced within about 5 nm (9 km) of USS Kitty Hawk in the East China Sea, inside torpedo and missile range, before being detected. Limitations: no AIP, so indiscretion (snorkelling) is frequent; short-ranged subsonic YJ-82 needs the boat to close to roughly 80 km or less and gives a small salvo from six tubes; sonars are derivatives of older French Thomson-CSF designs; no towed array. A CY-1 ASW missile was reportedly test-fired from the class (18 km) but its service status is unclear and it is not listed as armament. Fleet trend: ONI says the PLAN is shifting to all-nuclear construction and retiring older conventional boats, so Song numbers should decline from 2027; PLAN officers rate their submarines' chance of detection on leaving port as 'extremely high' (CIMSEC). Offered unsuccessfully to Thailand in 2007.",
+      "sources": [
+        "crs-rl33153",
+        "oni-brookes-uscc-2026",
+        "navaltech-song",
+        "seaforces-type039",
+        "wiki-type039",
+        "wiki-yj18",
+        "armyrec-navyday-2025",
+        "fas-subnoise-2009",
+        "cmsi-undersea-quicklook-2023",
+        "cimsec-exposed-undersea-2025"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "oni-brookes-uscc-2026",
+      "title": "Testimony of RADM Mike Brookes, Commander, Office of Naval Intelligence, to the U.S.-China Economic and Security Review Commission hearing 'Part of Your World: U.S.-China Competition Under the Sea'",
+      "publisher": "Office of Naval Intelligence (via USCC)",
+      "url": "https://www.uscc.gov/sites/default/files/2026-03/RADM_Brookes_Testimony.pdf",
+      "published": "2026-03-02",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "usn-seif-uscc-2026",
+      "title": "Testimony of VADM Richard Seif, Commander, Submarine Forces, before the U.S.-China Economic and Security Review Commission",
+      "publisher": "U.S. Navy (via USCC)",
+      "url": "https://www.uscc.gov/sites/default/files/2026-03/VADM_Seif_Testimony.pdf",
+      "published": "2026-03-02",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "uscc-hearing-transcript-2026",
+      "title": "Hearing transcript: Part of Your World: U.S.-China Competition Under the Sea (March 2, 2026)",
+      "publisher": "U.S.-China Economic and Security Review Commission",
+      "url": "https://www.uscc.gov/sites/default/files/2026-03/March%202%2C%202026%20Hearing%20Transcript.pdf",
+      "published": "2026-03-02",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A",
+      "note": "Witness statements; the YJ-19 torpedo-tube remark is by Dr Michael Horowitz, not a government assessment."
+    },
+    {
+      "id": "crs-rl33153",
+      "title": "China Naval Modernization: Implications for U.S. Navy Capabilities - Background and Issues for Congress (RL33153), update of April 24, 2025",
+      "publisher": "Congressional Research Service (EveryCRSReport mirror)",
+      "url": "https://www.everycrsreport.com/reports/RL33153.html",
+      "published": "2025-04-24",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A",
+      "note": "Used here mainly for its verbatim quotations of the DoD 2024 China Military Power Report and ONI 2020 tables; the DoD PDF itself returned HTTP 403 to the fetch tool."
+    },
+    {
+      "id": "erickson-uscc-2026",
+      "title": "Statement for the Record, Andrew S. Erickson (U.S. Naval War College CMSI, personal views), USCC hearing 'Part of Your World: U.S.-China Competition Under the Sea'",
+      "publisher": "U.S.-China Economic and Security Review Commission",
+      "url": "https://www.uscc.gov/sites/default/files/2026-03/Andrew_Erickson_Statement_for_the_Record.pdf",
+      "published": "2026-03-02",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A",
+      "note": "Footnotes quote the DoD 2024 and 2025 China Military Power Reports on JIN/JL-3 and summarise Carlson & Wang, CMSI China Maritime Report 30."
+    },
+    {
+      "id": "cmsi-undersea-quicklook-2023",
+      "title": "Quick Look Report: Chinese Undersea Warfare: Development, Capabilities, Trends (conference of 11-13 April 2023)",
+      "publisher": "U.S. Naval War College, China Maritime Studies Institute",
+      "url": "https://usnwc.edu/_images/portals/0/NWCDepartments/China-Maritime-Studies-Institute/Naval-War-College_China-Maritime-Studies-Institute_CHINESE-UNDERSEA-WARFARE_CONFERENCE-SUMMARY_20230505cb9e.pdf",
+      "published": "2023-05-05",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "bulletin-nn-china-2025",
+      "title": "Chinese nuclear weapons, 2025 (Nuclear Notebook)",
+      "publisher": "Bulletin of the Atomic Scientists / Federation of American Scientists",
+      "url": "https://thebulletin.org/premium/2025-03/chinese-nuclear-weapons-2025/",
+      "published": "2025-03-12",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "fas-subnoise-2009",
+      "title": "China's Noisy Nuclear Submarines",
+      "publisher": "Federation of American Scientists",
+      "url": "https://fas.org/publication/subnoise/",
+      "published": "2009-11-21",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A",
+      "note": "Summarises the August 2009 ONI report's relative-noise chart; the ONI PDF itself could not be opened during this task."
+    },
+    {
+      "id": "fas-cmpr-2025",
+      "title": "The Pentagon's (Slimmed Down) 2025 China Military Power Report",
+      "publisher": "Federation of American Scientists",
+      "url": "https://fas.org/publication/the-pentagons-slimmed-down-2025-china-military-power-report/",
+      "published": "2026-01-09",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-chinapower-ssbn",
+      "title": "Does China Have an Effective Sea-based Nuclear Deterrent?",
+      "publisher": "CSIS ChinaPower",
+      "url": "https://chinapower.csis.org/ssbn/",
+      "published": "2020-08-26",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-jl2",
+      "title": "JL-2",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/jl-2/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "rusi-sub-warfare-2025",
+      "title": "Chinese Submarine Warfare - A Natural Evolution or Game Changing Revolution?",
+      "publisher": "Royal United Services Institute",
+      "url": "https://rusi.org/explore-our-research/publications/commentary/chinese-submarine-warfare-natural-evolution-or-game-changing-revolution",
+      "published": "2025-10-16",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "cimsec-exposed-undersea-2025",
+      "title": "Exposed Undersea: PLA Navy Officer Reflections on China's Not-So-Silent Service",
+      "publisher": "Center for International Maritime Security (CIMSEC)",
+      "url": "https://cimsec.org/exposed-undersea-pla-navy-officer-reflections-on-chinas-not-so-silent-service/",
+      "published": "2025-06-24",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-shang",
+      "title": "Shang Class Nuclear-Powered Attack Submarines, China",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/shang-class-nuclear-powered-attack-submarines-china/",
+      "published": "2023-02-17",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-song",
+      "title": "Type 039 / Song Class attack submarine (project page)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/song/",
+      "published": "2010-04-15",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-nuke-type94",
+      "title": "Type 094 Jin-class ballistic missile submarine",
+      "publisher": "Federation of American Scientists (nuke.fas.org guide)",
+      "url": "https://nuke.fas.org/guide/china/slbm/type_94.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-navyday-2025",
+      "title": "China reveals key capabilities of four major submarine classes during Navy Day",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-news-navy-2025/china-reveals-key-capabilities-of-four-major-submarine-classes-during-navy-day",
+      "published": "2025-04-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B",
+      "note": "Relays the rounded ('about') figures printed on PLA Navy Day 2025 posters for 'Type 093', 'Type 094', 'Type 039' and 'Type 636'; the article itself does not reconcile them with earlier Western estimates."
+    },
+    {
+      "id": "armyrec-093b-2025",
+      "title": "China to expand its nuclear submarine fleet as the production of Type 093B increases",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-news-navy-2025/china-to-expand-its-nuclear-submarine-fleet-as-the-production-of-type-093b-increases",
+      "published": "2025-02-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "defensenews-093b-2022",
+      "title": "Satellite photo shows possible new Chinese nuclear submarine able to launch cruise missiles",
+      "publisher": "Defense News",
+      "url": "https://www.defensenews.com/naval/2022/05/16/satellite-photos-show-possible-new-chinese-nuclear-submarine-able-to-launch-cruise-missiles/",
+      "published": "2022-05-16",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-iiss-2026",
+      "title": "China building more nuclear subs than America: IISS report",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/02/china-building-more-nuclear-subs-than-america-iiss-report/",
+      "published": "2026-02-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B",
+      "note": "Reports the IISS Military Balance blog 'Boomtime at Bohai: China ramps up submarine production' (Boyd and Waldwyn, 16 February 2026); the IISS page itself returned HTTP 403."
+    },
+    {
+      "id": "navalnews-093b-image-2024",
+      "title": "Chinese Type 09IIIB nuclear powered attack submarine surfaces in clearest image yet",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2024/10/chinese-type-09iiib-nuclear-powered-submarine-surfaces-in-image/",
+      "published": "2024-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B",
+      "note": "Page could not be opened during this task (HTTP 403 to the fetch tool); the figure cited was read from the search-engine result summary of this URL and should be re-verified."
+    },
+    {
+      "id": "navalnews-subpac-2025",
+      "title": "SUBPAC Commander Warns of Rapid Expansion in Chinese and Russian Submarine Fleets",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/?p=93519",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B",
+      "note": "Page could not be opened during this task (HTTP 403 to the fetch tool); the figure cited was read from the search-engine result summary of this URL and should be re-verified."
+    },
+    {
+      "id": "usni-oni-subs-2026",
+      "title": "Chinese Navy Expanding Nuclear Attack Boat Fleet and Missile Strike Capabilities, ONI Commander Says",
+      "publisher": "USNI News",
+      "url": "https://news.usni.org/2026/03/05/chinese-navy-expanding-nuclear-attack-boat-fleet-and-missile-strike-capabilities-oni-commander-says",
+      "published": "2026-03-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B",
+      "note": "Page could not be opened during this task (HTTP 403 to the fetch tool); the figure cited was read from the search-engine result summary of this URL and should be re-verified."
+    },
+    {
+      "id": "seaforces-type093",
+      "title": "Type 093 Shang class attack submarine",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Submarines/Type-093-Shang-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type094",
+      "title": "Type 094 Jin class ballistic missile submarine",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Submarines/Type-094-Jin-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type091",
+      "title": "Type 091 Han class attack submarine",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Submarines/Type-091-Han-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type039",
+      "title": "Type 039 Song class attack submarine",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Submarines/Type-039-Song-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "strategypage-subs-2023",
+      "title": "Submarines: Chinese SSNs and SSBNs Mature",
+      "publisher": "StrategyPage",
+      "url": "https://www.strategypage.com/htmw/htsub/20230831.aspx",
+      "published": "2023-08-31",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type093",
+      "title": "Type 093 submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_093_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Used chiefly as a relay for page-cited findings of Carlson & Wang, 'A Brief Technical History of PLAN Nuclear Submarines', CMSI China Maritime Report 30 (August 2023), whose PDF returned HTTP 403, and for Jane's Fighting Ships hull data."
+    },
+    {
+      "id": "wiki-type094",
+      "title": "Type 094 submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_094_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type091",
+      "title": "Type 091 submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_091_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Relays Carlson & Wang (CMSI China Maritime Report 30) dimensions by hull group and Jane's Fighting Ships data."
+    },
+    {
+      "id": "wiki-type039",
+      "title": "Type 039 submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_039_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-jl3",
+      "title": "JL-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/JL-3",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-yj18",
+      "title": "YJ-18",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/YJ-18",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

@@ -1,0 +1,3213 @@
+{
+  "country": "RU",
+  "category": "weapons.airdefence",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_SAM_S300F",
+      "country": "RU",
+      "category": "SAM_LONG",
+      "designation": "S-300F Fort (5V55RM missile; 48N6 on later installations)",
+      "nato_name": "SA-N-6 Grumble",
+      "display_name": "S-300F Fort",
+      "export_name": "Rif",
+      "variant_modelled": "S-300F with the 5V55RM missile and one 3R41 Volna (Top Dome) director, as on the Project 1164 Slava-class cruisers.",
+      "variants_note": "Original S-300F fires the 5V55RM (75-93 km class). The system can also fire the heavier 48N6, but Missilery.info states that although the 48N6 has a 150 km maximum range the Fort control system (as of 1993) allowed only 93 km. The S-300FM Fort-M with 48N6E2 and a different director is a separate entry (RU_SAM_S300FM). Export name Rif.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 75,
+        "unit": "km",
+        "min": 75,
+        "max": 93,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort",
+          "wiki-s300",
+          "csis-mt-s300"
+        ],
+        "note": "Russian-published reference figures, not an intelligence estimate. Missilery.info characteristics table: far boundary of the kill zone 75 km (its summary box says 93 km, the limit the Fort control system imposes on the 48N6). Wikipedia gives 7-90 km for the 5V55RM. CSIS gives 75 km for the land 5V55R on which the naval 5V55RM is based. Low-altitude engagements are limited by the radar horizon of the single director, not by the missile."
+      },
+      "min_range_km": {
+        "value": 5,
+        "unit": "km",
+        "min": 5,
+        "max": 7,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort",
+          "wiki-s300"
+        ],
+        "note": "Missilery.info: near boundary 5 km. Wikipedia: 7 km."
+      },
+      "max_altitude_m": {
+        "value": 25000,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort",
+          "wiki-s300"
+        ],
+        "note": "Both sources give 25 km; they probably share a Russian origin, so not counted as independent."
+      },
+      "min_altitude_m": {
+        "value": 25,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort",
+          "wiki-s300"
+        ],
+        "note": "Both sources give 25 m. A 25 m floor is marginal against sea-skimming missiles flying at 5-15 m."
+      },
+      "speed_mach": {
+        "value": 5.9,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort"
+        ],
+        "note": "Missilery.info: maximum missile speed 2,000 m/s, converted at 340 m/s. This is peak speed, not the average over the flyout."
+      },
+      "max_target_speed_ms": {
+        "value": 1300,
+        "unit": "m/s",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort",
+          "wiki-s300"
+        ],
+        "note": "Missilery.info: 1,300 m/s. Wikipedia: Mach 4."
+      },
+      "guidance": {
+        "midcourse": "radio command from the 3R41 Volna (Top Dome) phased-array director",
+        "terminal": "semi-active radar homing through the same director (command guidance with terminal SARH; the S-300-family track-via-missile type scheme) - the director must illuminate the target to intercept",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure for the semi-active seeker."
+        },
+        "datalink": true,
+        "salvo_cooperation": "none published",
+        "note": "Not fire-and-forget. Wikipedia: \"command guidance with a terminal semi-active radar homing mode\". Missilery.info: combined guidance - commands on the initial trajectory, then semi-active on-board radio direction finder in the final section."
+      },
+      "fire_control_radar": "RU_RADAR_3R41",
+      "engagement_channels": {
+        "targets_per_director": {
+          "value": 6,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-fort"
+          ],
+          "note": "Missilery.info: up to 6 targets fired upon simultaneously (up to 12 tracked)."
+        },
+        "missiles_per_director": {
+          "value": 12,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-fort"
+          ],
+          "note": "Missilery.info: 12 missiles guided simultaneously, i.e. two per target."
+        },
+        "sector_note": "The Missilery.info table gives a 60-degree azimuth sector for the director (machine-translated as \"azimuth review branch: 60\"). A Slava-class cruiser has one director, so the whole battery can only fight inside the sector that one antenna is facing; a Kirov has two."
+      },
+      "launch_interval_s": {
+        "value": 3,
+        "unit": "s",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort"
+        ],
+        "note": "Missilery.info: rate of fire 3 seconds."
+      },
+      "quad_packed": false,
+      "cells_per_round": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-fort",
+          "navtech-slava"
+        ],
+        "note": "One missile per tube; eight tubes per rotary drum."
+      },
+      "launcher": "Below-deck eight-round rotary drum launchers firing through a single hatch per drum: B-203A on Project 1144 (12 drums, 96 missiles), B-204 on Project 1164 (8 drums, 64 missiles). Missiles are ejected and the sustainer ignites at 20-25 m above the deck.",
+      "warhead_kg": {
+        "value": 133,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-s300"
+        ],
+        "note": "CSIS figure for the land-based 5V55 series (5V55K/5V55R); the naval 5V55RM is the shipboard equivalent of the 5V55R. The 48N6 warhead is 143 kg (CSIS)."
+      },
+      "warhead_type": "HE fragmentation, proximity and impact fuzes",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No figure for the 5V55RM was seen on any page opened. The 48N6 is about 1,800 kg (Missilery.info Fort-M page)."
+      },
+      "length_m": {
+        "value": 7.25,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-s300"
+        ],
+        "note": "CSIS figure for the land 5V55K/5V55R; 48N6 is 7.5 m."
+      },
+      "diameter_m": {
+        "value": 0.51,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-s300"
+        ],
+        "note": "CSIS figure for the land 5V55 series."
+      },
+      "ioc_year": {
+        "value": 1984,
+        "unit": "year",
+        "min": 1984,
+        "max": 1985,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-s300",
+          "missilery-fort"
+        ],
+        "note": "Wikipedia: introduced 1984. Missilery.info: adopted 1984 in the text, 1985 in its table. Prototype trials on the Project 1134B cruiser Azov from 1977; tests completed on Kirov in 1983."
+      },
+      "status": "operational",
+      "status_note": "In active Russian service only on the two remaining Slava-class cruisers (Marshal Ustinov, Varyag). Moskva was sunk in April 2022. Pyotr Velikiy, which carries one S-300F and one S-300FM, is listed as laid up with her modernisation cancelled (Wikipedia, Kirov class).",
+      "carried_by": [
+        "RU_CG_SLAVA",
+        "RU_CGN_KIROV"
+      ],
+      "magazine_note": "Slava class: 64 missiles in 8 drums. Kirov class as designed: 96 in 12 drums. Pyotr Velikiy: one S-300F system with 48 missiles plus one S-300FM with 46 (Missilery.info) or 48 (Wikipedia) 48N6E2. No reload at sea is described in the sources opened.",
+      "notes": "Fleet area-defence SAM of the 1980s and still the only long-range SAM on the Slava class. For a simulation the missile matters less than the fire control: one 3R41 Volna director handles six targets with two missiles each, and only within its own sector, so a Slava has a single six-target channel group and no all-round engagement capability - a raid from two widely separated bearings, or a seventh simultaneous target, saturates it. The missile is command-guided with semi-active terminal homing, so every engagement ties up the director until intercept. The 25 m minimum engagement altitude is a published limit and makes the system a poor defence against sea-skimming anti-ship missiles; on the ships that carry it the low-level job falls to Osa-MA and the AK-630s (compiler judgement). Rotary launchers give a slow launch rate compared with a cell-per-missile VLS (one round per 3 s per the Russian figure). Combat record: the Slava-class cruiser Moskva, armed with 64 S-300F, 40 Osa and six AK-630 (Wikipedia), was lost in April 2022; Ukraine states she was hit by Neptune anti-ship missiles, while the Russian Ministry of Defence initially reported a fire and munitions explosion. No source opened in this session documents whether her air defences engaged, so no performance conclusion is recorded here. Which missile (5V55RM or 48N6) the surviving Slavas carry today is not public.",
+      "sources": [
+        "missilery-fort",
+        "wiki-s300",
+        "csis-mt-s300",
+        "navtech-kirov",
+        "navtech-slava",
+        "wiki-kirov-class",
+        "wiki-moskva"
+      ]
+    },
+    {
+      "id": "RU_SAM_S300FM",
+      "country": "RU",
+      "category": "SAM_LONG",
+      "designation": "S-300FM Fort-M (48N6E2 missile)",
+      "nato_name": "SA-N-20 Gargoyle",
+      "display_name": "S-300FM Fort-M",
+      "export_name": "Rif-M",
+      "variant_modelled": "Fort-M with the 48N6E2 missile and a Tomb Stone-type (30N6E family) phased-array director, as on Pyotr Velikiy and as exported to China as Rif-M.",
+      "variants_note": "Missilery.info lists two missiles for Fort-M / Rif-M: 48N6E (120 km, 145 kg warhead) and 48N6E2 (150 km in its table, 200 km maximum flight range in its text, 180 kg warhead). ONI (2015) credits the export Rif-M with a 200 km maximum range. Reports that S-400-family missiles would be added on the rebuilt Admiral Nakhimov are unconfirmed (The War Zone, 2025).",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 200,
+        "unit": "km",
+        "min": 150,
+        "max": 200,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "oni-russian-navy-2015",
+          "missilery-fort-m",
+          "wiki-s300",
+          "wiki-s400"
+        ],
+        "note": "ONI (2015): Rif-M provides area defence \"out to a maximum range of 200 km (108 nm)\". Missilery.info: 48N6E2 150 km in the characteristics table and 200 km maximum flight range in the text; 48N6E 120 km. Wikipedia gives 5-150 km for the S-300FM on Pyotr Velikiy and 200 km for the 48N6E2 missile. These are Russian brochure-derived figures against high-altitude aerodynamic targets; against low fliers the radar horizon governs."
+      },
+      "min_range_km": {
+        "value": 6,
+        "unit": "km",
+        "min": 5,
+        "max": 7,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort-m",
+          "wiki-s300"
+        ],
+        "note": "Missilery.info: 6-7 km for 48N6E2 (8-9 km for 48N6E). Wikipedia: 5 km."
+      },
+      "max_altitude_m": {
+        "value": 27000,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "oni-russian-navy-2015",
+          "missilery-fort-m",
+          "wiki-s300"
+        ],
+        "note": "ONI: \"approximately 27,000 meters\". Missilery.info: 27 km for 48N6E2 (25 km for 48N6E)."
+      },
+      "min_altitude_m": {
+        "value": 10,
+        "unit": "m",
+        "min": 7,
+        "max": 10,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "oni-russian-navy-2015",
+          "missilery-fort-m",
+          "wiki-s300"
+        ],
+        "note": "ONI: minimum altitude of 10 meters. Missilery.info: 7 m for 48N6E2, 10 m for 48N6E."
+      },
+      "speed_mach": {
+        "value": 5.9,
+        "unit": "mach",
+        "min": 5.6,
+        "max": 6,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-s400",
+          "wiki-s300"
+        ],
+        "note": "Wikipedia only: 48N6E2 maximum velocity 2,000 m/s (S-400 article), 48N6 1,900 m/s / \"approximately Mach 6\" (S-300 article); converted at 340 m/s. No higher-grade source for missile speed was opened."
+      },
+      "max_target_speed_ms": {
+        "value": 2700,
+        "unit": "m/s",
+        "min": 1150,
+        "max": 2800,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "oni-russian-navy-2015",
+          "wiki-s300",
+          "missilery-fort-m"
+        ],
+        "note": "ONI: targets \"at speeds of up to 2,700 m/s\" (a ballistic-target figure). Wikipedia: 2,800 m/s. Missilery.info gives 1,150 m/s as the maximum speed of aerodynamic targets for 48N6E2."
+      },
+      "guidance": {
+        "midcourse": "radio command / uplink from the phased-array director",
+        "terminal": "semi-active radar homing via track-via-missile (TVM) through the Tomb Stone-type director - the director must illuminate the target to intercept",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "none published",
+        "note": "Wikipedia describes Fort-M guidance as track-via-missile with the Tomb Stone director replacing Top Dome. Missilery.info: \"tele-controlled, with semi-active homing on the final part of flight\". Not fire-and-forget."
+      },
+      "fire_control_radar": "RU_RADAR_30N6",
+      "engagement_channels": {
+        "targets_per_director": {
+          "value": 6,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "oni-russian-navy-2015",
+            "missilery-fort-m"
+          ],
+          "note": "ONI: \"can engage as many as six targets with up to twelve missiles\". Missilery.info: 6 targets engaged simultaneously."
+        },
+        "missiles_per_director": {
+          "value": 12,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "oni-russian-navy-2015",
+            "missilery-fort-m"
+          ],
+          "note": "ONI and Missilery.info agree on 12 missiles."
+        },
+        "sector_note": "Missilery.info: engagement sector +/-45 degrees in azimuth about the antenna axis and 0-70 degrees in elevation; all-round coverage only as the ship architecture and antenna slewing allow."
+      },
+      "launch_interval_s": {
+        "value": 4,
+        "unit": "s",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort-m"
+        ],
+        "note": "Missilery.info: minimum launch interval 4 s."
+      },
+      "reaction_time_s": {
+        "value": 8,
+        "unit": "s",
+        "min": 8,
+        "max": 10,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort-m"
+        ],
+        "note": "Missilery.info: 8-10 s."
+      },
+      "quad_packed": false,
+      "cells_per_round": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-fort-m"
+        ],
+        "note": "One missile per tube, eight tubes per drum."
+      },
+      "launcher": "B-203A-type below-deck eight-round rotary drum launchers on Pyotr Velikiy; the Chinese Type 051C carries six drums (16 missiles forward, 32 aft). Missilery.info also lists a four-missile non-rotary launch module for the 48N6E2 as an export option. The rebuilt Admiral Nakhimov is reported with a 96-cell Fort-M battery; the launcher type is not described in the sources opened.",
+      "warhead_kg": {
+        "value": 180,
+        "unit": "kg",
+        "min": 143,
+        "max": 180,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort-m",
+          "wiki-s400"
+        ],
+        "note": "48N6E2: 180 kg (Missilery.info, Wikipedia S-400 table). 48N6E: 145 kg (Missilery.info); CSIS gives 143 kg for the basic 48N6."
+      },
+      "warhead_type": "HE fragmentation",
+      "launch_weight_kg": {
+        "value": 1800,
+        "unit": "kg",
+        "min": 1800,
+        "max": 1835,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort-m",
+          "wiki-s400"
+        ],
+        "note": "Missilery.info: 1,800 kg (2,600 kg in its transport-launch container). Wikipedia S-400 table: 1,835 kg for 48N6E2."
+      },
+      "length_m": {
+        "value": 7.5,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-s300",
+          "wiki-s300"
+        ],
+        "note": "CSIS and Wikipedia give 7.5 m for the 48N6; the container is 7.8 m (Missilery.info)."
+      },
+      "diameter_m": {
+        "value": 0.51,
+        "unit": "m",
+        "min": 0.51,
+        "max": 0.519,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-s300",
+          "wiki-s300"
+        ],
+        "note": "CSIS 0.51 m; Wikipedia 519 mm."
+      },
+      "ioc_year": {
+        "value": 1998,
+        "unit": "year",
+        "min": 1990,
+        "max": 1998,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kirov-class",
+          "missilery-fort-m",
+          "wiki-s300"
+        ],
+        "note": "Sources disagree on the system date: Wikipedia (S-300 article) says 1990, Missilery.info lists 1995. The only Russian ship to carry it, Pyotr Velikiy, was commissioned on 9 April 1998 (Wikipedia, Kirov class), which is used here as the practical in-service date. Chinese Type 051C ships with Rif-M entered service 2006-2007."
+      },
+      "status": "limited service",
+      "status_note": "As of December 2026 no Russian ship carrying Fort-M is in active commission: Pyotr Velikiy is listed as laid up with her modernisation cancelled, and Admiral Nakhimov, rebuilt around a 96-cell Fort-M battery, entered the final phase of sea trials on 31 May 2026 with no commissioning date published in the sources opened. The export Rif-M serves on two Chinese Type 051C destroyers (see the CN entries).",
+      "carried_by": [
+        "RU_CGN_KIROV",
+        "RU_CGN_KIROV_MOD"
+      ],
+      "magazine_note": "Pyotr Velikiy: 46 (Missilery.info) or 48 (Wikipedia) 48N6E2 in the Fort-M system, plus 48 in the older S-300F system. Admiral Nakhimov (rebuilt): 96 long-range cells reported by Army Recognition and The War Zone; Wikipedia quotes an older plan of 94 anti-air tubes. Missile types loaded are not public.",
+      "notes": "The best long-range naval SAM Russia has fielded, but on very few hulls. The engagement arithmetic is the same as S-300F - six targets and twelve missiles per director - with a longer reach, a 10 m floor that at least nominally covers sea-skimmers, and a limited anti-ballistic capability (ONI lists ballistic missiles among its targets; Wikipedia credits it against short-range ballistic missiles). It remains a semi-active/TVM system: each engagement needs the director until intercept and the director covers a +/-45 degree sector, so Pyotr Velikiy, with one Fort-M director and one older S-300F director each serving its own battery, cannot bring both batteries to bear on every bearing. The quoted 150-200 km applies to high-altitude targets; a ship-mounted director sees a sea-skimmer only from the radar horizon. ONI (2015) treats the Rif-M sale to China as a significant jump in PLAN area air defence. The modernised Admiral Nakhimov is described only as having a \"96-cell Fort-M battery\" supplemented by six Pantsir-M; which missile (48N6E2, 48N6DM or S-400-family rounds) is loaded is unconfirmed, and The War Zone cautions that it is unclear how complete the refit is. Use the Nakhimov fit with low confidence.",
+      "sources": [
+        "oni-russian-navy-2015",
+        "missilery-fort-m",
+        "wiki-s300",
+        "wiki-s400",
+        "csis-mt-s300",
+        "wiki-kirov-class",
+        "armyrec-nakhimov-2026",
+        "twz-nakhimov-2025"
+      ]
+    },
+    {
+      "id": "RU_SAM_REDUT_9M96",
+      "country": "RU",
+      "category": "SAM_MEDIUM",
+      "designation": "3K96 Redut / Poliment-Redut - 9M96 and 9M96D missiles (export 9M96E / 9M96E2)",
+      "nato_name": "SA-NX-28 (ONI 2015, developmental designation)",
+      "display_name": "Redut (9M96 / 9M96D)",
+      "export_name": "Resurs (system); 9M96E / 9M96E2 (missiles)",
+      "variant_modelled": "Long-body 9M96D / 9M96E2 (120 km class) as carried by Project 22350 frigates with the Poliment radar; the short-body 9M96 / 9M96E (40 km class) on Project 20380 corvettes is covered by the min figures.",
+      "variants_note": "Two airframes. Short missile 9M96 (export 9M96E): 40 km, about 330 kg. Long missile 9M96D (export 9M96E2; also written 9M96M / 9M96DM / 9M96MD in Russian reporting): 120 km export figure, about 420 kg; TASS (2019) quotes \"open sources\" for a 150 km domestic range. The E-suffix names in the roster title are export designations. The quad-packed short-range 9M100 is a separate entry (RU_SAM_REDUT_9M100).",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 120,
+        "unit": "km",
+        "min": 40,
+        "max": 150,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "armyrec-poliment-redut-2017",
+          "tass-redut-trials-2019",
+          "wiki-s350",
+          "vpkname-vityaz"
+        ],
+        "note": "Russian-published / brochure figures. 9M96E2 (long missile): 120 km (Army Recognition citing TASS, Wikipedia, VPK.name; 30 km against ballistic targets per VPK.name). 9M96E (short missile): 40 km. TASS (February 2019) says the domestic long missile has a 150 km range capability \"per open sources\". Use 40 km for corvettes if they are assumed to carry only the short missile."
+      },
+      "min_range_km": {
+        "value": 1,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-s350",
+          "vpkname-vityaz"
+        ],
+        "note": "Only secondary sources (Wikipedia, VPK.name) give 1 km."
+      },
+      "max_altitude_m": {
+        "value": 30000,
+        "unit": "m",
+        "min": 20000,
+        "max": 30000,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "armyrec-poliment-redut-2017",
+          "wiki-s350",
+          "vpkname-vityaz"
+        ],
+        "note": "Army Recognition/TASS: \"5 meters to over 30 kilometers\". Long missile 30 km, short missile 20 km (Wikipedia, VPK.name)."
+      },
+      "min_altitude_m": {
+        "value": 5,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "armyrec-poliment-redut-2017",
+          "wiki-s350",
+          "vpkname-vityaz"
+        ],
+        "note": "All three sources give 5 m."
+      },
+      "speed_mach": {
+        "value": 2.9,
+        "unit": "mach",
+        "min": 2.6,
+        "max": 5.3,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-s400",
+          "vpkname-vityaz",
+          "wiki-s350"
+        ],
+        "note": "Sources differ widely and all are secondary: Wikipedia (S-400 table) 1,000 m/s for 9M96E2 and 900 m/s for 9M96E; VPK.name 900-1,000 m/s; Wikipedia (S-350 table) 1,800 m/s for 9M96E2. Converted at 340 m/s; the lower figures read like average speed, the higher like peak."
+      },
+      "guidance": {
+        "midcourse": "inertial with radio-command correction (uplink) from the ship radar",
+        "terminal": "active radar homing - no illuminator needed",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure for the active seeker acquisition range."
+        },
+        "datalink": true,
+        "salvo_cooperation": "none published",
+        "note": "Army Recognition/TASS: active homing heads plus inertial guidance, with gas-dynamic (side-thruster) control for high manoeuvrability. VPK.name: inertial control with radio correction and an active radar seeker. Fire-and-forget in the terminal phase, so the ship is limited by radar track and uplink capacity rather than by illuminator channels."
+      },
+      "fire_control_radar": "RU_RADAR_POLIMENT",
+      "engagement_channels": {
+        "targets_per_ship": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No channel figure for Poliment-Redut was stated on any page opened in this session; see the platform entry for the value adopted there."
+        },
+        "note": "Project 22350: four fixed Poliment faces give all-round coverage. Project 20380 corvettes have no Poliment; target data come from the Furke-2 (or, on later hulls and Project 20385, Zaslon) radar and the Puma fire-control system, which is widely regarded as the weak point of the corvette fit (compiler judgement, not quantified in the sources opened)."
+      },
+      "quad_packed": false,
+      "cells_per_round": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "russianships-22350",
+          "wiki-gorshkov-class"
+        ],
+        "note": "One 9M96-series missile per Redut cell (RussianShips.info: 4 x 8 cells, 32 9M96 missiles); only the 9M100 is quad-packed."
+      },
+      "launcher": "3S97 Redut vertical launcher: 32 cells (4 x 8) on Project 22350 (RussianShips.info), 12 on Project 20380 series ships (Wikipedia); the platform entry records 16 on Project 20385.",
+      "warhead_kg": {
+        "value": 24,
+        "unit": "kg",
+        "min": 24,
+        "max": 26,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-s350",
+          "wiki-s400",
+          "vpkname-vityaz"
+        ],
+        "note": "Wikipedia: 24 kg for both missiles. VPK.name: 24-26 kg. Secondary sources only. A small directed-fragmentation warhead relying on accurate terminal homing."
+      },
+      "warhead_type": "directed HE fragmentation with radar proximity and contact fuzes",
+      "launch_weight_kg": {
+        "value": 420,
+        "unit": "kg",
+        "min": 330,
+        "max": 420,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "armyrec-poliment-redut-2017",
+          "wiki-s350",
+          "vpkname-vityaz"
+        ],
+        "note": "Long missile 420 kg; short missile 330 kg (Army Recognition/TASS) or 333 kg (Wikipedia, VPK.name)."
+      },
+      "length_m": {
+        "value": 5.65,
+        "unit": "m",
+        "min": 4.75,
+        "max": 5.65,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-s350",
+          "vpkname-vityaz"
+        ],
+        "note": "Long missile 5.65 m; short missile 4.75 m. Secondary sources only."
+      },
+      "diameter_m": {
+        "value": 0.24,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-s350",
+          "vpkname-vityaz"
+        ],
+        "note": "Both secondary sources give 240 mm."
+      },
+      "ioc_year": {
+        "value": 2019,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "tass-redut-trials-2019",
+          "wiki-gorshkov-class"
+        ],
+        "note": "TASS, 11 February 2019: Navy commander-in-chief announced that state trials of Poliment-Redut had concluded, with acceptance expected in the first half of 2019 - after Admiral Gorshkov had already commissioned in July 2018. Redut launchers without Poliment had been at sea on Project 20380 corvettes for some years before that (ONI 2015 notes the Redut VLS in the class)."
+      },
+      "status": "operational",
+      "status_note": "In service on three Project 22350 frigates and on the Project 20380 / 20385 corvettes.",
+      "carried_by": [
+        "RU_FFG_GORSHKOV",
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FSG_GREMYASHCHIY"
+      ],
+      "magazine_note": "Cell counts are public (32 / 12 / 16); the split between 9M96, 9M96D and quad-packed 9M100 is not. Any mix is an analyst assumption.",
+      "notes": "The modern Russian medium/area SAM and the only one with active-radar terminal homing, which removes the illuminator bottleneck of every earlier Russian naval SAM: several targets on different bearings can be engaged at once, limited by radar tracks and uplinks. It is a navalised relative of the land S-350 (the two share missiles). Caveats for a simulation: (1) magazine depth is small - 32 cells on a frigate and 12-16 on a corvette, shared with any 9M100 load; (2) the 24 kg warhead depends on accurate end-game homing; (3) the programme was long troubled - Wikipedia notes development of the parent S-350 slowing around 2011, \"probably due to failed missile tests\", and state trials of Poliment-Redut only finished in February 2019, months after the lead frigate commissioned; (4) the corvettes lack the Poliment array and rely on lower-grade radar data, so their usable engagement range is probably well short of the missile figure (compiler judgement). The 120-150 km figures are against high-altitude aircraft; sea-skimmers are engaged from the radar horizon. No combat engagements by ship-borne Redut are documented in the sources opened.",
+      "sources": [
+        "armyrec-poliment-redut-2017",
+        "tass-redut-trials-2019",
+        "oni-russian-navy-2015",
+        "russianships-22350",
+        "armyrec-gorshkov-22350",
+        "wiki-s350",
+        "wiki-s400",
+        "vpkname-vityaz",
+        "wiki-gorshkov-class",
+        "wiki-steregushchiy-class"
+      ]
+    },
+    {
+      "id": "RU_SAM_REDUT_9M100",
+      "country": "RU",
+      "category": "SAM_SHORT",
+      "designation": "3K96 Redut - 9M100 short-range missile",
+      "nato_name": null,
+      "display_name": "Redut 9M100",
+      "export_name": null,
+      "variant_modelled": "9M100 quad-packed in Redut cells on Project 22350 frigates and Project 20380 / 20385 corvettes.",
+      "variants_note": "Short-range member of the S-350 / Redut missile family. Every performance figure below comes from secondary sources of unclear provenance; no manufacturer or official page for the 9M100 could be opened in this session.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 15,
+        "unit": "km",
+        "min": 10,
+        "max": 15,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-s350",
+          "vpkname-vityaz"
+        ],
+        "note": "Both secondary sources give \"10-15 km\". Treated as an unverified published figure."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No figure seen."
+      },
+      "max_altitude_m": {
+        "value": 8000,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-s350"
+        ],
+        "note": "Wikipedia only."
+      },
+      "min_altitude_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No figure seen."
+      },
+      "speed_mach": {
+        "value": 2.9,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-s350"
+        ],
+        "note": "Wikipedia only: 1,000 m/s, converted at 340 m/s."
+      },
+      "guidance": {
+        "midcourse": "inertial with radio correction from the ship radar",
+        "terminal": "passive infrared homing (lock-on after launch) - no illuminator needed",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "none published",
+        "note": "Wikipedia: infrared passive homing with aerodynamic control and thrust vectoring. VPK.name: inertial control with an IR seeker and radio correction in mid-course. Fire-and-forget once the seeker has locked."
+      },
+      "fire_control_radar": "RU_RADAR_POLIMENT",
+      "quad_packed": true,
+      "cells_per_round": {
+        "value": 0.25,
+        "unit": "cells",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-s350",
+          "wiki-gorshkov-class",
+          "armyrec-gorshkov-22350"
+        ],
+        "note": "Four 9M100 per Redut cell (\"9M100 can be quad packed in the naval version\"; Army Recognition describes the Redut cells as taking quad-packed missiles)."
+      },
+      "launcher": "3S97 Redut vertical launcher, four missiles per cell.",
+      "warhead_kg": {
+        "value": 14.5,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-s350"
+        ],
+        "note": "Wikipedia only."
+      },
+      "warhead_type": "HE fragmentation with contact and proximity fuzes",
+      "launch_weight_kg": {
+        "value": 70,
+        "unit": "kg",
+        "min": 70,
+        "max": 140,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "vpkname-vityaz",
+          "wiki-s350"
+        ],
+        "note": "Sources conflict: VPK.name 70 kg, Wikipedia 140 kg. 70 kg is stored as the value because it is the more consistent with the stated 125 mm diameter and 2.5 m length (compiler judgement); treat as unresolved."
+      },
+      "length_m": {
+        "value": 2.5,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-s350",
+          "vpkname-vityaz"
+        ],
+        "note": "Both secondary sources give 2.5 m."
+      },
+      "diameter_m": {
+        "value": 0.125,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-s350",
+          "vpkname-vityaz"
+        ],
+        "note": "Both secondary sources give 125 mm."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No source opened gives an in-service date for the 9M100 at sea. The Poliment-Redut system as a whole completed state trials in February 2019 (TASS)."
+      },
+      "status": "limited service",
+      "status_note": "Listed as part of the Redut armament of Project 22350 and Project 20380/20385 ships, but no source opened confirms how widely, or whether, 9M100 rounds are actually embarked. Loadouts are not public.",
+      "carried_by": [
+        "RU_FFG_GORSHKOV",
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FSG_GREMYASHCHIY"
+      ],
+      "magazine_note": "Each Redut cell given over to 9M100 holds four rounds in place of one 9M96-series missile. The mix is not public; any figure is an analyst assumption.",
+      "notes": "Intended inner layer of the Redut system: an IR-homing, thrust-vectoring short-range missile roughly comparable in role to quad-packed ESSM or CAMM, letting a 12-32 cell ship carry a much deeper self-defence magazine. Because it homes passively it does not load the ship fire-control radar in the end-game and suits salvo defence against a multi-axis raid, but an IR seeker is affected by weather and sea-surface clutter (general characteristic, not a sourced test result). The public record on the missile is thin and the figures here are low-confidence; a cautious scenario should treat the 9M100 load as optional and model Russian frigates with 9M96-series missiles plus the Palash gun mounts as the certain layers.",
+      "sources": [
+        "wiki-s350",
+        "vpkname-vityaz",
+        "wiki-gorshkov-class",
+        "armyrec-gorshkov-22350",
+        "wiki-steregushchiy-class",
+        "tass-redut-trials-2019"
+      ]
+    },
+    {
+      "id": "RU_SAM_SHTIL1",
+      "country": "RU",
+      "category": "SAM_MEDIUM",
+      "designation": "3S90M Shtil-1 (9M317M missile; export 3S90E.1 / 9M317ME)",
+      "nato_name": "SA-N-7C Gollum",
+      "display_name": "Shtil-1 (9M317M)",
+      "export_name": "Shtil-1 (9M317ME)",
+      "variant_modelled": "Vertical-launch Shtil-1 with the 9M317M missile in two 12-cell modules, as on the Project 11356R Admiral Grigorovich-class frigates.",
+      "variants_note": "Lineage: M-22 Uragan (9M38, single-arm launcher) -> Yozh / export Shtil (9M317 / 9M317E, single-arm launcher, variously reported as SA-N-7B or SA-N-12 Grizzly) -> Shtil-1 with the folding-fin 9M317M / 9M317ME in a vertical launcher. NATO naming in public sources is inconsistent. Older figures of 32 km belong to the single-arm launcher versions.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 50,
+        "unit": "km",
+        "min": 32,
+        "max": 50,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-shtil1",
+          "wiki-buk",
+          "oni-russian-navy-2015",
+          "navaltech-grigorovich"
+        ],
+        "note": "Brochure-derived. 9M317ME from the vertical launcher: 50 km (Missilery.info, Wikipedia). ONI (2015) gives Shtil-1 \"a maximum range of 45 km\". Naval Technology quotes 3.5-32 km, the single-arm-launcher figure. The Missilery.info table gives 32 km against aircraft above 1,000 m, 15-18 km below 1,000 m and 8-12 km against anti-ship missiles for the earlier missile. ONI notes engagement is possible out to the radar horizon provided enough illuminator energy is reflected into the seeker."
+      },
+      "min_range_km": {
+        "value": 3.5,
+        "unit": "km",
+        "min": 2.5,
+        "max": 3.5,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-grigorovich",
+          "wiki-buk"
+        ],
+        "note": "Naval Technology and Wikipedia table: 3.5 km; Wikipedia also quotes 2.5 km for one launcher version."
+      },
+      "max_altitude_m": {
+        "value": 15000,
+        "unit": "m",
+        "min": 10000,
+        "max": 15000,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-shtil1",
+          "wiki-buk"
+        ],
+        "note": "Against aircraft 15 km; against missiles 10 km."
+      },
+      "min_altitude_m": {
+        "value": 5,
+        "unit": "m",
+        "min": 5,
+        "max": 15,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "oni-russian-navy-2015",
+          "missilery-shtil1"
+        ],
+        "note": "ONI: \"effective to a minimum altitude of five meters\". Missilery.info: 5 m against anti-ship missiles, 15 m against aircraft. Wikipedia gives 10 m against missiles."
+      },
+      "speed_mach": {
+        "value": 4.5,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-shtil1",
+          "wiki-buk"
+        ],
+        "note": "Missilery.info: up to 1,550 m/s for the 9M317ME; Wikipedia: Mach 4.5."
+      },
+      "max_target_speed_ms": {
+        "value": 830,
+        "unit": "m/s",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-shtil1"
+        ],
+        "note": "Missilery.info: up to 830 m/s."
+      },
+      "guidance": {
+        "midcourse": "inertial with radio-command correction",
+        "terminal": "semi-active radar homing - an MR-90 Orekh (3R90, Front Dome) illuminator must light the target in the terminal phase",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "up to three missiles can be directed at one target (Wikipedia)",
+        "note": "Wikipedia: inertial guidance with radio mid-course update and terminal semi-active radar homing. Missilery.info describes a new semi-active Doppler seeker with inertial-corrected control (its summary box says \"active radar homing\", which contradicts its own text and every other source; SARH is recorded). The number of simultaneous engagements is set by the number of illuminators."
+      },
+      "fire_control_radar": "RU_RADAR_MR90",
+      "engagement_channels": {
+        "targets_per_ship": {
+          "value": 12,
+          "unit": "count",
+          "min": 2,
+          "max": 12,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-shtil1",
+            "navaltech-grigorovich",
+            "wiki-buk"
+          ],
+          "note": "System maximum: brochure figure is 2 to 12 simultaneous targets depending on the number of illuminators fitted (Naval Technology: \"up to 12 targets\"). One target per illuminator; the number actually fitted to Project 11356R is recorded in the platform entry and is far below 12."
+        },
+        "note": "Illuminator-limited SARH system."
+      },
+      "launch_interval_s": {
+        "value": 2,
+        "unit": "s",
+        "min": 1,
+        "max": 2,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-buk",
+          "missilery-shtil1"
+        ],
+        "note": "Wikipedia: 2 s (less than 2 s between launches). Missilery.info: one missile every 1-2 s, against 12 s for the single-arm Uragan launcher."
+      },
+      "reaction_time_s": {
+        "value": 5,
+        "unit": "s",
+        "min": 5,
+        "max": 10,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-buk"
+        ],
+        "note": "Wikipedia: 5-10 s for the vertical launcher (10-19 s for the single-arm launcher)."
+      },
+      "quad_packed": false,
+      "cells_per_round": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-shtil1",
+          "wiki-buk"
+        ],
+        "note": "One missile per cell; 12 cells per module."
+      },
+      "launcher": "3S90E.1 modular below-deck vertical launcher, 12 MS-487 launch containers per module; 12, 24 or 36 missiles depending on ship. Two modules (24 missiles) on Project 11356R per the platform entry. Vertical launch with gas-rudder turnover toward the target.",
+      "warhead_kg": {
+        "value": 62,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-shtil1",
+          "wiki-buk"
+        ],
+        "note": "Both give 62 kg blast-fragmentation."
+      },
+      "warhead_type": "HE blast-fragmentation with dual-mode radar proximity fuze and contact fuze",
+      "launch_weight_kg": {
+        "value": 581,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-shtil1",
+          "wiki-buk"
+        ],
+        "note": "Both give 581 kg (1,040 kg in its launch container)."
+      },
+      "length_m": {
+        "value": 5.18,
+        "unit": "m",
+        "min": 5.083,
+        "max": 5.18,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-buk",
+          "missilery-shtil1"
+        ],
+        "note": "Wikipedia 5.18 m; Missilery.info 5,083 mm."
+      },
+      "diameter_m": {
+        "value": 0.36,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-shtil1",
+          "wiki-buk"
+        ],
+        "note": "Both give 360 mm."
+      },
+      "ioc_year": {
+        "value": 2016,
+        "unit": "year",
+        "min": 2016,
+        "max": 2017,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-grigorovich",
+          "wiki-buk"
+        ],
+        "note": "Russian Navy service began with the Project 11356R frigates: Naval Technology gives Admiral Essen commissioned June 2016 and Admiral Makarov December 2017 (the lead ship date is not on that page). The 9M317M missile was first shown in 2004 and the system went first to export customers (Wikipedia)."
+      },
+      "status": "operational",
+      "status_note": "Russian Navy: Project 11356R frigates only. Export Shtil / Shtil-1 systems arm Indian Talwar-class frigates and Chinese Project 956E/EM and Type 052B destroyers (ONI 2015).",
+      "carried_by": [
+        "RU_FFG_GRIGOROVICH"
+      ],
+      "magazine_note": "24 missiles on Project 11356R (two 12-cell modules); no other weapon shares these cells.",
+      "notes": "Medium-range area/self-defence SAM, the navalised Buk-M2/M3 missile in a vertical launcher. The vertical launcher fixed the old Uragan bottleneck (one round per 12 s from a single arm) - a round can now leave every 1-2 s - but guidance is still semi-active, so the ship can only engage as many targets at once as it has Orekh illuminators bearing, and each illuminator is tied up until intercept. ONI (2015) describes Shtil-1 as engaging manoeuvring aircraft, helicopters and anti-ship missiles to 45 km, effective down to 5 m and in intensive jamming, and as the primary air-defence weapon of the Indian Talwar class, the Chinese Sovremennyy destroyers and the two Luyang I destroyers. Against sea-skimmers the practical engagement range is the radar horizon of the illuminators (roughly 8-12 km in the Russian table for the earlier missile). Published single-salvo kill probabilities for the family are manufacturer claims. No combat use of ship-borne Shtil-1 is documented in the sources opened; see the platform entry for the class wartime record.",
+      "sources": [
+        "oni-russian-navy-2015",
+        "missilery-shtil1",
+        "wiki-buk",
+        "navaltech-grigorovich"
+      ]
+    },
+    {
+      "id": "RU_SAM_URAGAN",
+      "country": "RU",
+      "category": "SAM_MEDIUM",
+      "designation": "M-22 Uragan (9M38 / 9M38M1 missile, MS-196 single-arm launcher)",
+      "nato_name": "SA-N-7 Gadfly",
+      "display_name": "M-22 Uragan",
+      "export_name": "Shtil",
+      "variant_modelled": "M-22 Uragan with the 9M38M1 missile on two MS-196 single-arm launchers, as on Project 956 Sovremenny-class destroyers.",
+      "variants_note": "Naval counterpart of the land Buk, sharing the 9M38 / 9M38M1 missile. A follow-on version, Yozh (export Shtil; reported as SA-N-7B / SA-N-12 Grizzly), uses the 9M317 missile. The vertical-launch successor Shtil-1 is a separate entry (RU_SAM_SHTIL1).",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 25,
+        "unit": "km",
+        "min": 25,
+        "max": 35,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-uragan",
+          "navtech-sovremenny",
+          "wiki-buk"
+        ],
+        "note": "Russian-published figures. 25 km against aircraft above 1,000 m (Missilery.info, Naval Technology); 18 km below 1,000 m (Naval Technology); 12 km against a target at 25 m (Missilery.info); 3.5-12 km against anti-ship missiles (Naval Technology). Wikipedia gives 3.5-25 (30) km for the 9M38 and 3.3-35 km for the land 9M38M1."
+      },
+      "min_range_km": {
+        "value": 3.5,
+        "unit": "km",
+        "min": 3.3,
+        "max": 3.5,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-sovremenny",
+          "wiki-buk"
+        ],
+        "note": "Naval Technology 3.5 km; Wikipedia 3.3-3.5 km."
+      },
+      "max_altitude_m": {
+        "value": 15000,
+        "unit": "m",
+        "min": 15000,
+        "max": 22000,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-uragan",
+          "wiki-buk"
+        ],
+        "note": "Missilery.info: 10-15,000 m for the naval system. Wikipedia gives 18,000 m (9M38) to 22,000 m (9M38M1) for the land missile."
+      },
+      "min_altitude_m": {
+        "value": 10,
+        "unit": "m",
+        "min": 10,
+        "max": 25,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-uragan",
+          "wiki-buk"
+        ],
+        "note": "Missilery.info: 10 m. Wikipedia: 25 m for the 9M38, 15 m for the 9M38M1."
+      },
+      "speed_mach": {
+        "value": 3,
+        "unit": "mach",
+        "min": 3,
+        "max": 3.5,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-buk",
+          "missilery-uragan"
+        ],
+        "note": "Wikipedia: Mach 3. Missilery.info: up to 1,200 m/s (about Mach 3.5 at 340 m/s), average 1,000 m/s."
+      },
+      "max_target_speed_ms": {
+        "value": 830,
+        "unit": "m/s",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-uragan",
+          "navtech-sovremenny"
+        ],
+        "note": "Both give 830 m/s."
+      },
+      "guidance": {
+        "midcourse": "autopilot with radio-correction line",
+        "terminal": "semi-active radar homing with proportional navigation - continuous illumination by an MR-90 Orekh (3R90, Front Dome) illuminator is required",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "up to three missiles can be aimed at one target (Naval Technology)",
+        "note": "There is no dedicated tracking radar: targets are designated from the ship three-dimensional search radar (Fregat) and lit by the Orekh illuminators. Wikipedia credits the 3R90 illuminator with about 30 km range."
+      },
+      "fire_control_radar": "RU_RADAR_MR90",
+      "engagement_channels": {
+        "targets_per_ship": {
+          "value": 6,
+          "unit": "count",
+          "min": 2,
+          "max": 12,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-uragan",
+            "navtech-sovremenny"
+          ],
+          "note": "Missilery.info: theoretically 24 targets tracked and 19 engaged, in practice 12 tracked and 6 engaged. Naval Technology: 2 to 12 simultaneous targets depending on version. One target per illuminator."
+        },
+        "note": "Illuminator-limited SARH system; the launcher, not the fire control, is the usual bottleneck."
+      },
+      "launch_interval_s": {
+        "value": 12,
+        "unit": "s",
+        "min": 3,
+        "max": 12,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-buk",
+          "missilery-uragan",
+          "navtech-sovremenny"
+        ],
+        "note": "Wikipedia: reloading the single arm takes 12 s. Missilery.info and Naval Technology: one missile every 3 to 12 s depending on mode and modification (the short figure implies both launchers firing alternately)."
+      },
+      "reaction_time_s": {
+        "value": 16,
+        "unit": "s",
+        "min": 16,
+        "max": 19,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-uragan"
+        ],
+        "note": "Missilery.info: 16-19 s from standby."
+      },
+      "quad_packed": false,
+      "cells_per_round": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not a cell launcher: single-arm trainable launcher over a 24-round drum magazine."
+      },
+      "launcher": "MS-196 single-arm trainable deck launcher (one launch rail) loaded vertically from a below-deck drum magazine of 24 missiles; two launchers (forward and aft) on Project 956, 48 missiles in all.",
+      "warhead_kg": {
+        "value": 70,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-uragan",
+          "wiki-buk"
+        ],
+        "note": "Both give 70 kg."
+      },
+      "warhead_type": "HE fragmentation, radar proximity fuze (contact fuze for surface targets)",
+      "launch_weight_kg": {
+        "value": 685,
+        "unit": "kg",
+        "min": 685,
+        "max": 690,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-uragan",
+          "wiki-buk"
+        ],
+        "note": "Missilery.info 685 kg; Wikipedia 690 kg."
+      },
+      "length_m": {
+        "value": 5.5,
+        "unit": "m",
+        "min": 5.5,
+        "max": 5.55,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-uragan",
+          "wiki-buk"
+        ],
+        "note": "Missilery.info 5,500 mm; Wikipedia 5,550 mm."
+      },
+      "diameter_m": {
+        "value": 0.4,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-uragan"
+        ],
+        "note": "Missilery.info: 400 mm body diameter."
+      },
+      "ioc_year": {
+        "value": 1983,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-uragan",
+          "wiki-buk"
+        ],
+        "note": "Officially adopted in 1983; trials began in 1974 aboard the destroyer Provorny and the first Project 956 ship commissioned in 1980."
+      },
+      "status": "retired",
+      "status_note": "In Russian service the system lived and died with the Project 956 Sovremenny class, which this database treats as retired for a 2026 order of battle (see RU_DDG_SOVREMENNY; the formal status of the last hulls is unclear). Keep it for scenarios up to about 2022. Export Shtil versions remain on Chinese and Indian ships.",
+      "carried_by": [
+        "RU_DDG_SOVREMENNY"
+      ],
+      "magazine_note": "48 missiles per ship (24 per launcher). Missilery.info table gives 24-96 for the system generally.",
+      "notes": "First-generation naval Buk. Semi-active homing with one target per Front Dome illuminator; the Russian reference credits the system with six targets engaged in practice (the platform entry records six illuminators on Project 956), but the two single-arm launchers throttle the battery to roughly one round every 12 s per launcher (by arithmetic, ten rounds a minute at the very best), which is the real saturation limit against a dense raid. Engagement of sea-skimmers is restricted to about 12 km. The Russian reference gives two-missile-salvo kill probabilities of 0.81-0.96 against aircraft and 0.43-0.86 against anti-ship missiles; these are designer claims, not test results, and the low end against missiles is itself an admission of weakness. No combat use is documented in the sources opened.",
+      "sources": [
+        "missilery-uragan",
+        "wiki-buk",
+        "navtech-sovremenny"
+      ]
+    },
+    {
+      "id": "RU_SAM_KINZHAL",
+      "country": "RU",
+      "category": "SAM_SHORT",
+      "designation": "3K95 Kinzhal (9M330-2 missile)",
+      "nato_name": "SA-N-9 Gauntlet",
+      "display_name": "3K95 Kinzhal",
+      "export_name": "Klinok",
+      "variant_modelled": "3K95 Kinzhal with the 9M330-2 missile, eight-round rotary launch modules and the K-12-1 / 3R95 (Cross Sword) director, as on Project 1155 destroyers.",
+      "variants_note": "Naval version of the land Tor, sharing the 9M330 missile family. Export name Klinok (\"Blade\"). A naval version of Tor-M1 was called Yozh (Wikipedia). The containerised Tor-M2KM modules lashed to some ships since 2016-2024 are a different installation and are not covered here.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 12,
+        "unit": "km",
+        "min": 12,
+        "max": 15,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-kinzhal",
+          "wiki-tor",
+          "navtech-udaloy"
+        ],
+        "note": "Missilery.info 1.5-12 km; Wikipedia 12 km; Naval Technology (Udaloy) 12 km. Naval Technology Kuznetsov and Neustrashimy pages say \"12 km to 15 km\"."
+      },
+      "min_range_km": {
+        "value": 1.5,
+        "unit": "km",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-kinzhal",
+          "wiki-tor"
+        ],
+        "note": "Both give 1.5 km."
+      },
+      "max_altitude_m": {
+        "value": 6000,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-kinzhal",
+          "wiki-tor",
+          "navaltech-neustrashimy"
+        ],
+        "note": "All give 6,000 m."
+      },
+      "min_altitude_m": {
+        "value": 10,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-kinzhal",
+          "wiki-tor"
+        ],
+        "note": "Both give 10 m."
+      },
+      "speed_mach": {
+        "value": 2.5,
+        "unit": "mach",
+        "min": 2.5,
+        "max": 2.8,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-tor"
+        ],
+        "note": "Wikipedia only: 850 m/s (Mach 2.5) in the infobox, about Mach 2.8 peak in the text. Missilery.info gives no missile speed."
+      },
+      "max_target_speed_ms": {
+        "value": 700,
+        "unit": "m/s",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-kinzhal",
+          "navaltech-neustrashimy"
+        ],
+        "note": "Both give 700 m/s."
+      },
+      "guidance": {
+        "midcourse": "radio command",
+        "terminal": "radio command all the way (no seeker): the director tracks target and missile and steers the missile; radar proximity fuze. Backup TV-optical tracking channel.",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "The missile has no seeker."
+        },
+        "datalink": true,
+        "salvo_cooperation": "8 missile channels for 4 target channels, i.e. two missiles per target",
+        "note": "Command guidance: every engagement occupies a target channel of the director until intercept. Missile is cold-launched vertically by catapult and turned toward the target by gas-dynamic thrusters in under a second, so all-round launch coverage is immediate but the director must be pointing at the threat sector."
+      },
+      "fire_control_radar": "RU_RADAR_MR360",
+      "engagement_channels": {
+        "targets_per_director": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "missilery-kinzhal",
+            "wiki-tor",
+            "navtech-kuznetsov"
+          ],
+          "note": "Four targets simultaneously per director, within a 60 x 60 degree sector (Naval Technology; Wikipedia gives a 60-degree field of view for the engagement array)."
+        },
+        "missiles_per_director": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "missilery-kinzhal",
+            "wiki-tor"
+          ],
+          "note": "Eight missiles guided simultaneously."
+        },
+        "own_search_range_km": {
+          "value": 45,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-kinzhal",
+            "wiki-tor"
+          ],
+          "note": "The director carries its own search antennas: detection out to 45 km (Missilery.info: against a target at 3.5 km altitude)."
+        },
+        "sector_note": "One director per group of launchers; director counts per class are in the platform entries (one on Project 11540, more on the larger ships). Each director can only engage inside its own 60-degree sector at a time."
+      },
+      "launch_interval_s": {
+        "value": 3,
+        "unit": "s",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-kinzhal",
+          "navtech-kuznetsov"
+        ],
+        "note": "One missile every 3 s."
+      },
+      "reaction_time_s": {
+        "value": 8,
+        "unit": "s",
+        "min": 8,
+        "max": 24,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-kinzhal"
+        ],
+        "note": "Missilery.info: 8 s against a low-flying target, 8-24 s depending on radar mode; 15 s readiness from standby."
+      },
+      "quad_packed": false,
+      "cells_per_round": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-kinzhal",
+          "wiki-tor"
+        ],
+        "note": "One missile per launch tube, eight tubes per rotary module; one round is indexed under the single hatch at a time."
+      },
+      "launcher": "Below-deck rotary (revolver) launch modules of eight containerised missiles each, cold vertical launch through one hatch per module; grouped three to six modules per launcher. Totals: 32 missiles on Project 11540, 64 on Project 1155, 192 on Admiral Kuznetsov (Wikipedia; Naval Technology).",
+      "warhead_kg": {
+        "value": 15,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-tor",
+          "navaltech-neustrashimy"
+        ],
+        "note": "Both give 15 kg fragmentation."
+      },
+      "warhead_type": "HE fragmentation with radio proximity fuze",
+      "launch_weight_kg": {
+        "value": 165,
+        "unit": "kg",
+        "min": 165,
+        "max": 167,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-kinzhal",
+          "wiki-tor"
+        ],
+        "note": "Missilery.info: 165 kg in the table, 167 kg at launch for the 9M330E; Wikipedia 167 kg."
+      },
+      "length_m": {
+        "value": 2.9,
+        "unit": "m",
+        "min": 2.9,
+        "max": 3,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-tor"
+        ],
+        "note": "Wikipedia only: 2,900 mm in the infobox, 3,000 mm in the text."
+      },
+      "diameter_m": {
+        "value": 0.235,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-tor"
+        ],
+        "note": "Wikipedia only."
+      },
+      "ioc_year": {
+        "value": 1989,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-kinzhal",
+          "wiki-tor"
+        ],
+        "note": "Officially accepted in 1989 after trials from 1982 on a Project 1124 corvette. Early Project 1155 ships received only part of the fit (one complex instead of two)."
+      },
+      "status": "operational",
+      "status_note": "Active on the Project 1155 / 1155M destroyers and the two Project 11540 frigates. Also fitted to Admiral Kuznetsov and Pyotr Velikiy, neither of which is operational.",
+      "carried_by": [
+        "RU_DDG_UDALOY",
+        "RU_DDG_UDALOY_MOD",
+        "RU_FFG_NEUSTRASHIMY",
+        "RU_CV_KUZNETSOV",
+        "RU_CGN_KIROV"
+      ],
+      "magazine_note": "Deep magazines for a point-defence system (64 on a destroyer, 192 on the carrier); no at-sea reload described.",
+      "notes": "Short-range, command-guided point-defence missile designed in the 1980s to kill sea-skimming anti-ship missiles and aircraft at 1.5-12 km. Strengths for a simulation: vertical cold launch with instant all-round turnover, a fast 3 s launch cycle, four targets and eight missiles per director, an autonomous search radar on each director (45 km), and a 10 m floor. Weaknesses: range is self-defence only, so a ship armed solely with Kinzhal (all Udaloys) cannot protect a consort and cannot touch a stand-off launch platform; each director sees a 60-degree sector, so the number and siting of directors fixes how many axes can be defended - the platform entry gives a Neustrashimy only one. In trials in 1986 four target cruise missiles were shot down by four missiles (Wikipedia says P-5, Missilery.info P-35 targets). The director can also control the ship 30 mm guns. No wartime engagements are documented in the sources opened.",
+      "sources": [
+        "missilery-kinzhal",
+        "wiki-tor",
+        "navtech-udaloy",
+        "navtech-kuznetsov",
+        "navaltech-neustrashimy"
+      ]
+    },
+    {
+      "id": "RU_SAM_OSAMA",
+      "country": "RU",
+      "category": "SAM_SHORT",
+      "designation": "Osa-MA (4K33 Osa-M family; 9M33M-series missile, ZIF-122 launcher)",
+      "nato_name": "SA-N-4 Gecko",
+      "display_name": "Osa-MA",
+      "export_name": "Osa-M / Osa-MA (exported under the same names)",
+      "variant_modelled": "Osa-MA (1979 standard, 25 m minimum target altitude) on a ZIF-122 retractable twin-arm launcher with a 20-round magazine.",
+      "variants_note": "Osa-M adopted 1973 (minimum target altitude 60 m); Osa-MA adopted 1979 (25 m); Osa-MA2 of the early 1980s is credited with engaging targets at 5 m over the wave tops. Which standard each surviving ship carries is not public. 4K33 is the designation of the Osa-M system (Wikipedia).",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 10,
+        "unit": "km",
+        "min": 9,
+        "max": 15,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-kirov",
+          "missilery-osam",
+          "wiki-osa"
+        ],
+        "note": "Naval Technology (Osa-MA on the Kirov class): 1.2 to 10 km. Missilery.info: 2-9 km. Wikipedia quotes 15 km for the later land 9M33M3 missile, which is not confirmed for the naval system."
+      },
+      "min_range_km": {
+        "value": 1.2,
+        "unit": "km",
+        "min": 1.2,
+        "max": 2,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-kirov",
+          "missilery-osam"
+        ],
+        "note": "Naval Technology 1.2 km; Missilery.info 2 km."
+      },
+      "max_altitude_m": {
+        "value": 5000,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navtech-kirov",
+          "missilery-osam"
+        ],
+        "note": "Both give 5,000 m."
+      },
+      "min_altitude_m": {
+        "value": 25,
+        "unit": "m",
+        "min": 5,
+        "max": 60,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-kirov",
+          "missilery-osam"
+        ],
+        "note": "Osa-MA: 25 m (both sources). Original Osa-M: 60 m. Osa-MA2: said to engage targets at 5 m (Missilery.info)."
+      },
+      "speed_mach": {
+        "value": 1.5,
+        "unit": "mach",
+        "min": 1.5,
+        "max": 3,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-osam",
+          "wiki-osa"
+        ],
+        "note": "Missilery.info: flight speed 500 m/s for the 9M33 (about Mach 1.5). Wikipedia infobox gives a 1,020 m/s maximum for the later land 9M33M3."
+      },
+      "max_target_speed_ms": {
+        "value": 420,
+        "unit": "m/s",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-osam"
+        ],
+        "note": "Missilery.info: up to 420 m/s - i.e. roughly Mach 1.2; supersonic sea-skimmers are outside the stated envelope."
+      },
+      "guidance": {
+        "midcourse": "radio command",
+        "terminal": "radio command to line of sight all the way (no seeker), from the system own tracking/guidance radar; operators in the loop",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "The missile has no seeker."
+        },
+        "datalink": true,
+        "salvo_cooperation": "two-missile salvo from the twin-arm launcher at one target",
+        "note": "Missilery.info: radio command guidance (\"three-point\" or \"half-lead\" methods), three-operator console; the system radar detects a target at 3.5-4 km altitude at 25-30 km, or it takes designation from the ship search radar. Secondary anti-surface mode."
+      },
+      "fire_control_radar": "RU_RADAR_4R33",
+      "engagement_channels": {
+        "targets_per_launcher": {
+          "value": 1,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "missilery-osam"
+          ],
+          "note": "Compiler inference, not a quoted figure: each launcher has one command-guidance radar and the reference gives 12 s to shift fire to another target, i.e. one target at a time per launcher."
+        },
+        "note": "Two launchers (and so two channels) on the Slava class (Naval Technology: 2 x 2 Osa-M); launcher counts for the smaller classes are in the platform entries."
+      },
+      "rate_of_fire_launches_per_min": {
+        "value": 2,
+        "unit": "launches/min",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-osam"
+        ],
+        "note": "Missilery.info: 2 launches per minute against air targets (2.8 against surface targets); reload 16-21 s; 12 s to transfer fire to a new target."
+      },
+      "quad_packed": false,
+      "cells_per_round": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not a cell launcher: twin-arm pop-up launcher."
+      },
+      "launcher": "ZIF-122 retractable twin-arm launcher that stows below deck above a magazine of four drums with five missiles each (20 rounds); it must be raised and reloaded between salvos.",
+      "warhead_kg": {
+        "value": 15,
+        "unit": "kg",
+        "min": 15,
+        "max": 19,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-osam",
+          "wiki-osa"
+        ],
+        "note": "Missilery.info 15 kg; Wikipedia infobox 15 kg but its text says 19 kg for the 9M33/M2."
+      },
+      "warhead_type": "HE fragmentation with radio proximity fuze (15 m maximum fuze range)",
+      "launch_weight_kg": {
+        "value": 128,
+        "unit": "kg",
+        "min": 126,
+        "max": 128,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-osam",
+          "wiki-osa"
+        ],
+        "note": "Missilery.info 128 kg; Wikipedia 126 kg."
+      },
+      "length_m": {
+        "value": 3.158,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-osam",
+          "wiki-osa"
+        ],
+        "note": "Both give 3.158 m."
+      },
+      "diameter_m": {
+        "value": 0.206,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-osam"
+        ],
+        "note": "Missilery.info: 206 mm."
+      },
+      "ioc_year": {
+        "value": 1979,
+        "unit": "year",
+        "min": 1972,
+        "max": 1979,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-osam",
+          "wiki-osa"
+        ],
+        "note": "Osa-MA adopted 1979. The original Osa-M was adopted in 1973 (Missilery.info) or introduced 1972 (Wikipedia)."
+      },
+      "status": "operational",
+      "status_note": "Obsolescent but still the only SAM on the surviving Project 1135 frigates, Project 1124 corvettes and Project 1234.1 missile ships, and the inner layer on the Slava-class cruisers.",
+      "carried_by": [
+        "RU_CG_SLAVA",
+        "RU_FFG_KRIVAK",
+        "RU_FSG_NANUCHKA",
+        "RU_FF_GRISHA",
+        "RU_CGN_KIROV"
+      ],
+      "magazine_note": "20 missiles per launcher: 40 on a two-launcher ship (Slava; Kirov class as designed), 20 on single-launcher ships. Sources conflict on Pyotr Velikiy: Naval Technology lists two Osa-MA launchers with 40 missiles, Wikipedia states Osa was not fitted to her.",
+      "notes": "A 1960s-design, single-channel, command-guided point-defence missile. For a simulation its limits are severe: one target per launcher; a slow pop-up twin-arm launcher that fires two rounds then needs 16-21 s to reload (about two launches a minute); a subsonic-class missile (about 500 m/s) with a stated maximum target speed of 420 m/s; and a minimum target altitude of 25 m for the Osa-MA, so a modern sea-skimmer at 5-10 m is below the envelope unless the ship has the later MA2 standard. The Russian reference quotes a single-shot hit probability of 0.35-0.85. It is credible against helicopters, maritime patrol aircraft, subsonic non-sea-skimming missiles and - in its surface mode - small craft, and little else (compiler judgement from the published envelope). The cruiser Moskva carried 40 Osa missiles when she was lost in April 2022 (Wikipedia); the sources opened do not record whether the system engaged.",
+      "sources": [
+        "missilery-osam",
+        "wiki-osa",
+        "navtech-kirov",
+        "navtech-slava",
+        "wiki-kirov-class",
+        "wiki-moskva"
+      ]
+    },
+    {
+      "id": "RU_SAM_PANTSIRM",
+      "country": "RU",
+      "category": "CIWS",
+      "designation": "Pantsir-M (3M87-1F module; 57E6-series missiles and 2 x GSh-6-30K / AO-18KD guns)",
+      "nato_name": null,
+      "display_name": "Pantsir-M",
+      "export_name": "Pantsir-ME",
+      "variant_modelled": "Pantsir-M combat module as fitted to Project 22800 Karakurt corvettes from the third hull: 8 ready missiles, below-deck reloads, two six-barrel 30 mm guns, phased-array tracking radar and electro-optics.",
+      "variants_note": "Naval gun/missile system from KBP Tula, derived from the land Pantsir-S1 but using two six-barrel rotary cannons (as on Kashtan-M) instead of the land system twin-barrel guns. Export version Pantsir-ME. A Hermes-K surface-to-surface missile is advertised as an alternative round. The roster id uses the SAM prefix; functionally this is a combined gun/missile close-in system and is categorised CIWS.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 20,
+        "unit": "km",
+        "min": 16,
+        "max": 20,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-pantsir-me-2017",
+          "wiki-pantsir-m",
+          "twz-pantsir-me-2017"
+        ],
+        "note": "Missile engagement range; manufacturer (Rostec/KBP) figure, not an independent estimate. Naval Technology (2017): 20 km, the intercept zone \"increased from 10 km to 20 km in length and from 3 km to 15 km in height\" over the previous system. The War Zone credits the 57E6-E missile with \"about half a mile to ten miles\" (roughly 0.8-16 km)."
+      },
+      "min_range_km": {
+        "value": 0.8,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "twz-pantsir-me-2017"
+        ],
+        "note": "The War Zone: \"about half a mile\" for the missile; the guns cover the missile dead zone."
+      },
+      "gun_range_km": {
+        "value": 5,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pantsir-m",
+          "wiki-kashtan"
+        ],
+        "note": "Wikipedia: gun range 5 km (the Kashtan-M figure for the same guns is 300-5,000 m). Published effective range against aircraft-type targets; practical hard-kill distance against a sea-skimming missile is much shorter and is not quantified in the sources opened."
+      },
+      "max_altitude_m": {
+        "value": 15000,
+        "unit": "m",
+        "min": 9000,
+        "max": 15000,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-pantsir-me-2017",
+          "wiki-pantsir-m",
+          "twz-pantsir-me-2017"
+        ],
+        "note": "Rostec figure 15 km (Naval Technology, Wikipedia). The War Zone: \"nearly 30,000 feet\" (about 9 km)."
+      },
+      "min_altitude_m": {
+        "value": 2,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pantsir-m"
+        ],
+        "note": "Wikipedia: can intercept sea-skimming missiles flying as low as two metres. Manufacturer-type claim."
+      },
+      "speed_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No missile speed for the naval 57E6 was seen on any page opened."
+      },
+      "calibre_mm": {
+        "value": 30,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "armyrec-pantsir-m-2015",
+          "russianships-22800",
+          "twz-pantsir-me-2017"
+        ],
+        "note": "30 x 165 mm."
+      },
+      "barrels": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "armyrec-pantsir-m-2015",
+          "russianships-22800"
+        ],
+        "note": "Two six-barrel GSh-6-30K / AO-18KD rotary cannons per module."
+      },
+      "rate_of_fire_rpm": {
+        "value": 10000,
+        "unit": "rpm",
+        "min": 10000,
+        "max": 12000,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-pantsir-m",
+          "twz-pantsir-me-2017"
+        ],
+        "note": "Combined rate of both guns: Wikipedia 10,000 rounds per minute; The War Zone \"up to 6,000 rounds a minute each\" (12,000 combined)."
+      },
+      "muzzle_velocity_ms": {
+        "value": 960,
+        "unit": "m/s",
+        "min": 960,
+        "max": 1100,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kashtan"
+        ],
+        "note": "Not published for Pantsir-M itself. Figure is for the same AO-18KD guns on Kashtan-M: 960 m/s with HE-fragmentation, 1,100 m/s with APDS (Wikipedia)."
+      },
+      "guidance": {
+        "midcourse": "radio command",
+        "terminal": "radio command all the way (no seeker), with the module phased-array radar and electro-optical/infrared channel tracking target and missile",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "The missile has no seeker."
+        },
+        "datalink": true,
+        "salvo_cooperation": "none published",
+        "note": "Army Recognition describes the 57E6 as a radio-command guided short-range missile. The War Zone: tracking radar is a modified Pantsir 1RS2-1E phased array with an EO/IR sight above it; the module has no dedicated search radar and is cued by the ship radars (Army Recognition notes an additional radar separate from the turret). Guns are laid by the same sensors."
+      },
+      "missile": {
+        "designation": "57E6-series (naval version of the Pantsir-S1 missile); Hermes-K optional",
+        "ready_rounds": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "twz-pantsir-me-2017",
+            "russianships-22800"
+          ],
+          "note": "Four tubes on each side of the turret."
+        },
+        "total_rounds": {
+          "value": 32,
+          "unit": "count",
+          "min": 32,
+          "max": 40,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "twz-pantsir-me-2017",
+            "russianships-22800"
+          ],
+          "note": "The War Zone: \"32 missiles in total are carried\", reloaded automatically from rotating below-deck magazines. RussianShips.info lists \"8 SAM missiles\" and \"32 57E6 missiles\" for the Karakurt module, which can be read as 32 in total or 32 reloads plus 8 ready (40)."
+        }
+      },
+      "gun": {
+        "designation": "2 x GSh-6-30K / AO-18KD six-barrel 30 mm rotary cannon",
+        "ammunition_rounds": {
+          "value": 1000,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "russianships-22800"
+          ],
+          "note": "RussianShips.info lists 1,000 rounds for the Karakurt installation."
+        }
+      },
+      "engagement_channels": {
+        "targets_per_module": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navaltech-pantsir-me-2017",
+            "twz-pantsir-me-2017",
+            "wiki-pantsir-m"
+          ],
+          "note": "Rostec: each module can engage four targets simultaneously; up to four modules can work together as a battery."
+        }
+      },
+      "reaction_time_s": {
+        "value": 3,
+        "unit": "s",
+        "min": 3,
+        "max": 5,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pantsir-m"
+        ],
+        "note": "Wikipedia: 3-5 s."
+      },
+      "quad_packed": false,
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No warhead figure for the naval missile was seen on any page opened."
+      },
+      "warhead_type": "fragmentation (not detailed in the sources opened)",
+      "ioc_year": {
+        "value": 2018,
+        "unit": "year",
+        "min": 2018,
+        "max": 2020,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-pantsir-m",
+          "avweek-pantsir-m-2019",
+          "wiki-karakurt"
+        ],
+        "note": "Wikipedia: in service from 2018. Aviation Week (18 February 2019): a senior industry executive said the system had entered operational service \"quite recently\". The first Karakurt with Pantsir-M, Odintsovo, entered Baltic Fleet service in November 2020."
+      },
+      "status": "operational",
+      "status_note": "In service on Project 22800 corvettes from the third hull; six modules are fitted to the rebuilt Admiral Nakhimov (on sea trials in 2026). Sea trials of the prototype were planned aboard a Project 1241 missile boat in the Black Sea (The War Zone, 2017); the platform entry records that installation.",
+      "carried_by": [
+        "RU_FSG_KARAKURT",
+        "RU_CGN_KIROV_MOD",
+        "RU_PCG_TARANTUL"
+      ],
+      "magazine_note": "8 ready missiles and 32 in total per module (see total_rounds note), plus about 1,000 rounds of 30 mm.",
+      "notes": "Current-generation Russian close-in system and the designated replacement for Kortik/Kashtan: the manufacturer claims three to four times the destructive potential of Kashtan-M, four simultaneous targets per module, a 20 km / 15 km missile envelope and fully automatic operation with guns covering the missile dead zone. All of that is Rostec/KBP marketing and should be read as an upper bound. Points for a simulation: the missile is command-guided, so the four-target claim is a hard ceiling per module and each engagement uses the module own tracking radar; there is no search radar in the mount, so reaction depends on the ship sensors; a Karakurt carries a single module, Nakhimov six (three per side). Combat record is thin and unflattering by association rather than by test: Wikipedia lists the system as used in the Russian invasion of Ukraine, citing Russian state media; two Pantsir-M-armed Karakurts were hit in port - Askold was badly damaged by a missile strike at Kerch on 4 November 2023 while still under construction, and Tsiklon was reported destroyed in Crimea in May 2024 - events that say more about base air defence than about the module at sea. A related Pantsir-type installation has appeared on the North Korean destroyer Choe Hyon (Wikipedia).",
+      "sources": [
+        "navaltech-pantsir-me-2017",
+        "twz-pantsir-me-2017",
+        "armyrec-pantsir-m-2015",
+        "armyrec-pantsir-m-2017",
+        "avweek-pantsir-m-2019",
+        "russianships-22800",
+        "wiki-pantsir-m",
+        "wiki-karakurt",
+        "wiki-kashtan",
+        "armyrec-nakhimov-2026",
+        "twz-nakhimov-2025"
+      ]
+    },
+    {
+      "id": "RU_CIWS_KASHTAN",
+      "country": "RU",
+      "category": "CIWS",
+      "designation": "3M87 Kortik (9M311K missiles and 2 x GSh-6-30K / AO-18K guns)",
+      "nato_name": "CADS-N-1 (system); SA-N-11 Grison (missile)",
+      "display_name": "3M87 Kortik / Kashtan",
+      "export_name": "Kashtan / Kashtan-M",
+      "variant_modelled": "Original 3M87 Kortik combat module: two six-barrel 30 mm guns, two four-round 9M311K missile blocks, radar and TV-optical director, below-deck missile reload.",
+      "variants_note": "Kortik is the Russian service name, Kashtan the export name. The improved Kashtan-M / Kortik-M (missile 9M311-1E to 10 km and 6,000 m, guns to 5 km, lighter mount, faster reaction) was exported and is fitted to the lead Project 20380 corvette. Production of the original system ended by the end of 1994 (Missilery.info). Successors are Pantsir-M and, in a lighter class, Palash.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 8,
+        "unit": "km",
+        "min": 8,
+        "max": 10,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-kortik",
+          "wiki-kashtan",
+          "navtech-kirov",
+          "navtech-kuznetsov"
+        ],
+        "note": "Missile engagement range against aircraft: 8 km in all four sources (Missilery.info: 5 km against small surface craft). Kashtan-M: 10 km (Wikipedia)."
+      },
+      "min_range_km": {
+        "value": 1.5,
+        "unit": "km",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-kortik",
+          "wiki-kashtan",
+          "navtech-kuznetsov"
+        ],
+        "note": "Missiles engage from 8,000 m down to 1,500 m; guns take over inside 1,500 m."
+      },
+      "gun_range_km": {
+        "value": 1.5,
+        "unit": "km",
+        "min": 1.5,
+        "max": 4,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-kortik",
+          "navtech-kirov",
+          "navtech-kuznetsov",
+          "wiki-kashtan"
+        ],
+        "note": "Designed gun engagement zone against missiles: 1,500 m down to 500 m (Missilery.info, Naval Technology). Wikipedia gives a ballistic effective gun range of 500-4,000 m for Kashtan and 300-5,000 m for Kashtan-M."
+      },
+      "max_altitude_m": {
+        "value": 3500,
+        "unit": "m",
+        "min": 3500,
+        "max": 6000,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kashtan",
+          "navtech-kirov"
+        ],
+        "note": "Wikipedia: missile altitude 3,500 m (Kashtan), 6,000 m (Kashtan-M). Naval Technology mentions targets at altitudes up to 4,000 m."
+      },
+      "min_altitude_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No minimum altitude figure seen; the system is designed against sea-skimming missiles."
+      },
+      "speed_mach": {
+        "value": 2.7,
+        "unit": "mach",
+        "min": 1.8,
+        "max": 2.7,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kashtan",
+          "missilery-kortik"
+        ],
+        "note": "Wikipedia: maximum 910 m/s (about Mach 2.7 at 340 m/s). Missilery.info: average flight speed 600 m/s (about Mach 1.8)."
+      },
+      "max_target_speed_ms": {
+        "value": 500,
+        "unit": "m/s",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-kortik"
+        ],
+        "note": "Missilery.info: maximum target speed 500 m/s, maximum target manoeuvre 7 g."
+      },
+      "calibre_mm": {
+        "value": 30,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "missilery-kortik",
+          "wiki-kashtan"
+        ],
+        "note": "30 x 165 mm, same ammunition as the AK-630."
+      },
+      "barrels": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "missilery-kortik",
+          "wiki-kashtan"
+        ],
+        "note": "Two six-barrel rotary cannons per combat module."
+      },
+      "rate_of_fire_rpm": {
+        "value": 10000,
+        "unit": "rpm",
+        "min": 9000,
+        "max": 10000,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "missilery-kortik",
+          "wiki-kashtan"
+        ],
+        "note": "Combined rate of the two guns: 10,000 rounds per minute (NavWeaps, Missilery.info); Wikipedia gives 9,000 for Kashtan and 10,000 for Kashtan-M. Naval Technology pages quote \"1,000 rounds a minute\", evidently an error."
+      },
+      "muzzle_velocity_ms": {
+        "value": 860,
+        "unit": "m/s",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "wiki-kashtan"
+        ],
+        "note": "Both give 860 m/s for the 3M87 (Kashtan-M: 960 m/s HE, 1,100 m/s APDS per Wikipedia)."
+      },
+      "guidance": {
+        "midcourse": "radio command",
+        "terminal": "semi-automatic radio command to line of sight (ACLOS), no seeker: the module radar or TV-optical sight tracks the target and the missile is steered onto the sightline",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "The missile has no seeker."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Kashtan-M: salvo of one or two missiles every 3-4 s (Wikipedia)",
+        "note": "Missilery.info: semi-automatic guidance with a radio command line; combat module has a radar and a TV-optical channel. Wikipedia: ACLOS, tracking accuracy 2-3 m by radar and 1 m optically. (Naval Technology Kuznetsov page calls the missiles laser beam-riding, which no other source supports.) A separate command module with a 3-D search radar allocates targets to one to six combat modules."
+      },
+      "missile": {
+        "designation": "9M311K (naval version of the 2K22 Tunguska missile)",
+        "ready_rounds": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "wiki-kashtan",
+            "missilery-kortik"
+          ],
+          "note": "Two blocks of four launch containers per module (Missilery.info: blocks of 4 or 3)."
+        },
+        "reload_rounds": {
+          "value": 32,
+          "unit": "count",
+          "min": 24,
+          "max": 32,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kashtan",
+            "navaltech-neustrashimy"
+          ],
+          "note": "Wikipedia: 32 stored below deck per module, reload about 1.5 minutes (Kashtan-M: 24). Naval Technology gives 64 missiles for the two-module Neustrashimy installation, i.e. 32 per module in all."
+        },
+        "launch_weight_kg": {
+          "value": 43.6,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-kortik"
+          ],
+          "note": "Missilery.info: 43.6 kg (60 kg in its container)."
+        },
+        "warhead_kg": {
+          "value": 9,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kashtan"
+          ],
+          "note": "Wikipedia: about 9 kg continuous-rod / fragmentation warhead, lethal radius about 5 m."
+        }
+      },
+      "gun": {
+        "designation": "2 x GSh-6-30K (AO-18K) six-barrel 30 mm rotary cannon",
+        "ammunition_rounds": {
+          "value": 1000,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kashtan",
+            "missilery-kortik"
+          ],
+          "note": "Two linkless drums of 500 rounds (Kashtan-M: 2 x 1,500 per Wikipedia). At 10,000 rpm that is about six seconds of fire."
+        }
+      },
+      "engagement_channels": {
+        "targets_per_module": {
+          "value": 1,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navtech-kirov"
+          ],
+          "note": "Naval Technology: up to six targets simultaneously with six combat modules, one per module. Missilery.info: up to six targets per minute."
+        }
+      },
+      "reaction_time_s": {
+        "value": 6,
+        "unit": "s",
+        "min": 6,
+        "max": 8,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kashtan"
+        ],
+        "note": "Wikipedia: 6-8 s (Kashtan-M 5-7 s, or 3-6 s per other sources)."
+      },
+      "quad_packed": false,
+      "warhead_kg": {
+        "value": 9,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kashtan"
+        ],
+        "note": "Missile warhead, Wikipedia only."
+      },
+      "warhead_type": "continuous-rod and fragmentation with proximity fuze (missile); HE-fragmentation and tracer 30 mm shells (guns)",
+      "launch_weight_kg": {
+        "value": 43.6,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-kortik"
+        ],
+        "note": "Missile launch weight. The complete combat module with ammunition and control systems weighs about 15,500 kg (NavWeaps, Wikipedia)."
+      },
+      "ioc_year": {
+        "value": 1989,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-kortik",
+          "navweaps-ak630",
+          "wiki-kashtan"
+        ],
+        "note": "Entered service 1989; prototype trialled from 1983 on a Project 1241.7 missile boat."
+      },
+      "status": "limited service",
+      "status_note": "Active Russian mounts are few: two modules on each of the two Project 11540 frigates and Kashtan-M / Kortik-M on the lead Project 20380 corvette Steregushchiy (one module per the platform entry; Naval Technology lists two). The eight modules on Admiral Kuznetsov and six on the Kirov class are aboard ships that are not operational; Admiral Nakhimov has been rebuilt with Pantsir-M instead.",
+      "carried_by": [
+        "RU_FFG_NEUSTRASHIMY",
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_CV_KUZNETSOV",
+        "RU_CGN_KIROV"
+      ],
+      "magazine_note": "8 ready + 32 reload missiles and 1,000 rounds of 30 mm per module.",
+      "notes": "The first combined gun/missile CIWS: missiles engage from 8 km to 1.5 km, the twin Gatlings finish leakers from 1.5 km to 0.5 km, all on one mount so both weapons share the sightline. Russian sources claim a combined kill probability of 0.96-0.99 (Wikipedia), a designer claim. Simulation-relevant limits: one target per combat module at a time; the missile is command-guided along a narrow corridor (Missilery.info: targets within about 350 m either side of the mount axis, i.e. threats heading for the ship itself), so it is a self-defence weapon, not a local-area one; maximum target speed 500 m/s; gun ammunition lasts about six seconds of continuous fire; and the missile warhead is only effective within about 5 m. The module is tall and heavy (about 15.5 t, 2.25 m above deck). No combat use by Russian ships is documented in the sources opened.",
+      "sources": [
+        "missilery-kortik",
+        "wiki-kashtan",
+        "navweaps-ak630",
+        "navtech-kirov",
+        "navtech-kuznetsov",
+        "navaltech-neustrashimy",
+        "navaltech-steregushchy",
+        "wiki-kirov-class",
+        "wiki-steregushchiy-class"
+      ]
+    },
+    {
+      "id": "RU_CIWS_PALMA",
+      "country": "RU",
+      "category": "CIWS",
+      "designation": "3M89 Palash (2 x AO-18KD guns; optional Sosna-R 9M337 / 9M340 missiles)",
+      "nato_name": null,
+      "display_name": "3M89 Palash / Palma",
+      "export_name": "Palma",
+      "variant_modelled": "Palash gun module as fitted in pairs to Project 22350 frigates: two six-barrel 30 mm AO-18KD cannons directed by an electro-optical sight. Sosna-R missiles are treated as an optional fit not confirmed on Russian ships.",
+      "variants_note": "Palash is the Russian Navy name, Palma the export name (Vietnamese Gepard 3.9 frigates). The design provides for two four-round blocks of Sosna-R laser-beam-riding missiles on the mount; RussianShips.info lists the Project 22350 modules with guns only, while Army Recognition lists 8 Sosna-R per mount. The roster title \"Palash / Palma\" is correct; whether Russian mounts carry missiles is unresolved.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 4,
+        "unit": "km",
+        "min": 3,
+        "max": 4,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-palma"
+        ],
+        "note": "Gun range, Russian-published: firing range 200-4,000 m, kill zone up to 3,000 m. Against sea-skimming missiles the practical hard-kill distance is shorter and is not quantified in the sources opened. If Sosna-R missiles are embarked the system reaches 8-10 km (see missile block)."
+      },
+      "min_range_km": {
+        "value": 0.2,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-palma"
+        ],
+        "note": "Missilery.info: 200 m."
+      },
+      "max_altitude_m": {
+        "value": 5000,
+        "unit": "m",
+        "min": 3500,
+        "max": 5000,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "missilery-palma",
+          "missilery-sosna"
+        ],
+        "note": "With Sosna-R missiles: 5 km in the Missilery.info table (3,500 m quoted for the earlier 9M337). Gun-only altitude coverage is not stated."
+      },
+      "calibre_mm": {
+        "value": 30,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-palma",
+          "russianships-22350",
+          "navweaps-ak630"
+        ],
+        "note": "30 x 165 mm."
+      },
+      "barrels": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-palma",
+          "russianships-22350"
+        ],
+        "note": "Two six-barrel AO-18KD rotary cannons per module."
+      },
+      "rate_of_fire_rpm": {
+        "value": 10000,
+        "unit": "rpm",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-palma"
+        ],
+        "note": "Missilery.info: total firing rate 10,000 rounds per minute. NavWeaps lists 1,000 rpm for Palash, which looks like a misprint."
+      },
+      "muzzle_velocity_ms": {
+        "value": 940,
+        "unit": "m/s",
+        "min": 940,
+        "max": 1100,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-palma",
+          "navweaps-ak630"
+        ],
+        "note": "Missilery.info: up to 940 m/s with HE-fragmentation and up to 1,100 m/s with armour-piercing sub-calibre rounds. NavWeaps gives 1,100 m/s."
+      },
+      "guidance": {
+        "midcourse": "not applicable to the guns; Sosna-R: radio command during the boost phase",
+        "terminal": "guns: electro-optical fire control (TV, thermal imager, laser rangefinder). Sosna-R missile: laser beam riding - the mount must keep its sight on the target to intercept",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No seeker: guns and a beam-riding missile."
+        },
+        "datalink": false,
+        "salvo_cooperation": "none published",
+        "note": "The mount is directed by its own gyro-stabilised electro-optical system: Missilery.info gives tracking ranges (15 km visibility) of 16-30 km for aircraft, 10-14 km for helicopters and 8-12 km for cruise missiles. There is no radar on the mount; as a backup it accepts designation from 5P-10-type ship fire-control radars. Performance therefore degrades in fog, heavy rain and spray (compiler judgement from the sensor fit)."
+      },
+      "missile": {
+        "designation": "Sosna-R (9M337; later 9M340 / 9M340E) - optional",
+        "range_km": {
+          "value": 10,
+          "unit": "km",
+          "min": 8,
+          "max": 10,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-palma",
+            "missilery-sosna"
+          ],
+          "note": "Missilery.info: 10 km for the 9M340E; 1.3-8 km for the earlier 9M337."
+        },
+        "speed_mach": {
+          "value": 2.6,
+          "unit": "mach",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-palma",
+            "missilery-sosna"
+          ],
+          "note": "Maximum 875 m/s (about Mach 2.6 at 340 m/s), average 565 m/s."
+        },
+        "launch_weight_kg": {
+          "value": 30.6,
+          "unit": "kg",
+          "min": 25,
+          "max": 30.6,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-palma",
+            "missilery-sosna"
+          ],
+          "note": "Missilery.info table: 30.6 kg at launch, 42 kg in container (its text on the earlier missile says 25-26 kg and 36 kg)."
+        },
+        "warhead_kg": {
+          "value": 6.9,
+          "unit": "kg",
+          "min": 5,
+          "max": 6.9,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-palma",
+            "missilery-sosna"
+          ],
+          "note": "Total warhead mass 6.9 kg in the table (5 kg in the text on the earlier missile): fragmentation-rod plus armour-piercing element, laser proximity fuze."
+        },
+        "ready_rounds": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "armyrec-gorshkov-22350"
+          ],
+          "note": "Army Recognition lists 8 Sosna-R per mount on Project 22350; RussianShips.info lists guns only. Not confirmed as embarked."
+        }
+      },
+      "gun": {
+        "designation": "2 x AO-18KD six-barrel 30 mm rotary cannon",
+        "ammunition_rounds": {
+          "value": 1500,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-palma"
+          ],
+          "note": "Missilery.info: up to 1,500 rounds."
+        }
+      },
+      "engagement_channels": {
+        "targets_per_module": {
+          "value": 1,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "missilery-palma"
+          ],
+          "note": "Compiler inference, not a quoted figure: one electro-optical director per mount, so one target at a time per mount."
+        }
+      },
+      "reaction_time_s": {
+        "value": 5,
+        "unit": "s",
+        "min": 5,
+        "max": 7,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-palma"
+        ],
+        "note": "Missilery.info: 5 s from target designation to opening fire; 5-7 s for the artillery unit."
+      },
+      "quad_packed": false,
+      "ioc_year": {
+        "value": 2007,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-palma"
+        ],
+        "note": "Accepted by the Russian Navy for trial operation in December 2007, after tests on the Project 1241 missile boat R-60."
+      },
+      "status": "operational",
+      "status_note": "Two modules on each Project 22350 frigate; one trials installation on the Project 12411 missile boat R-60. Exported as Palma to Vietnam.",
+      "carried_by": [
+        "RU_FFG_GORSHKOV",
+        "RU_PCG_TARANTUL"
+      ],
+      "magazine_note": "Up to 1,500 rounds of 30 mm per module; eight Sosna-R if the missile blocks are fitted. Mount weight with ammunition about 6.9-7.4 t.",
+      "notes": "Lightweight successor to Kortik for frigate-size ships: two long-barrel AO-18KD Gatlings (higher muzzle velocity than the AK-630) under an electro-optical director, with provision for eight laser-beam-riding Sosna-R missiles. On the Project 22350 frigates the two mounts are the only gun hard-kill layer inside the Redut envelope. For a simulation: treat the Russian mounts as guns with a 3-4 km published reach (far less against a sea-skimmer), one target per mount, a 5-7 s reaction time, and an all-optical fire-control chain that emits nothing for a jammer or anti-radiation missile to exploit but depends on visibility (compiler judgement). If the Sosna-R option is modelled it adds an 8-10 km, Mach 2.6 beam-rider that still needs the sight held on the target, so it does not add a channel. Mount siting and arcs are in the platform entry.",
+      "sources": [
+        "missilery-palma",
+        "missilery-sosna",
+        "navweaps-ak630",
+        "russianships-22350",
+        "armyrec-gorshkov-22350",
+        "wiki-gorshkov-class"
+      ]
+    },
+    {
+      "id": "RU_CIWS_AK630",
+      "country": "RU",
+      "category": "CIWS",
+      "designation": "AK-630 / AK-630M (A-213 / A-213M; AO-18 gun) and AK-630M-2 Duet twin mount",
+      "nato_name": null,
+      "display_name": "AK-630 / AK-630M / AK-630M-2 Duet",
+      "export_name": "AK-630M (exported under the same name)",
+      "variant_modelled": "AK-630M single six-barrel 30 mm mount with 2,000 rounds, controlled by an MR-123 Vympel (Bass Tilt) radar. The AK-630M-2 Duet twin mount is covered in the notes and in the max rate-of-fire figure.",
+      "variants_note": "AK-630 (in service 1976), AK-630M (1979), lightweight unguided AK-306 for small craft (1980), experimental twin AK-630M1-2 Roy (one built) and the twin AK-630M-2 Duet (shown 2007; two AO-18KD guns, about 10,000 rpm) on Project 21631 Buyan-M corvettes and Project 11711 landing ships.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 4,
+        "unit": "km",
+        "min": 4,
+        "max": 5,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "wiki-ak630",
+          "navtech-sovremenny"
+        ],
+        "note": "Published effective range: 4,000 m against air targets and sea-skimming missiles, 5,000 m against light surface targets (NavWeaps, Wikipedia, Naval Technology). Shells self-destruct at about 5,000 m; maximum ballistic range 8,100 m. The distance at which a 30 mm gun actually kills an incoming missile is much shorter than the published figure and is not quantified in the sources opened."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No minimum range published."
+      },
+      "calibre_mm": {
+        "value": 30,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "wiki-ak630"
+        ],
+        "note": "30 x 165 mm AO-18 round; not interchangeable with army 30 x 165 mm ammunition (Wikipedia)."
+      },
+      "barrels": {
+        "value": 6,
+        "unit": "count",
+        "min": 6,
+        "max": 12,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "wiki-ak630"
+        ],
+        "note": "One six-barrel gas-operated rotary cannon per AK-630 / AK-630M mount; two (12 barrels) on the AK-630M-2 Duet."
+      },
+      "rate_of_fire_rpm": {
+        "value": 5000,
+        "unit": "rpm",
+        "min": 4000,
+        "max": 10000,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "wiki-ak630",
+          "navtech-sovremenny",
+          "navtech-slava"
+        ],
+        "note": "AK-630 / AK-630M: 4,000-5,000 rounds per minute (NavWeaps, Wikipedia); Naval Technology 5,000. Twin mounts (AK-630M1-2, AK-630M-2 Duet): 10,000."
+      },
+      "muzzle_velocity_ms": {
+        "value": 900,
+        "unit": "m/s",
+        "min": 880,
+        "max": 900,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "wiki-ak630",
+          "navtech-sovremenny"
+        ],
+        "note": "NavWeaps 900 m/s; Wikipedia 880-900 m/s; Naval Technology 880 m/s."
+      },
+      "projectile_weight_kg": {
+        "value": 0.39,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "wiki-ak630"
+        ],
+        "note": "HE-fragmentation (OF-84) and fragmentation-tracer (OP-84) shells, 0.39 kg."
+      },
+      "ammunition_rounds": {
+        "value": 2000,
+        "unit": "count",
+        "min": 2000,
+        "max": 4000,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "wiki-ak630"
+        ],
+        "note": "2,000 rounds per mount in a continuous belt (AK-630M: plus 1,000 in a reserve bin per Wikipedia); 4,000 for the twin mounts. About 24 s of fire at 5,000 rpm."
+      },
+      "guidance": {
+        "midcourse": "not applicable (gun)",
+        "terminal": "unguided 30 mm shells; mount laid by the MR-123 Vympel (Bass Tilt) fire-control radar with a television sight backup",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable."
+        },
+        "datalink": false,
+        "salvo_cooperation": "one Vympel radar can control two mounts on the same target",
+        "note": "Open-loop radar-directed fire - the published sources do not describe closed-loop shell tracking of the kind used by Phalanx (compiler note). Newer installations use the Vympel-AM/AME variants or the 5P-10 Puma / Laska fire-control family; the Kinzhal director can also lay the guns on ships that have both."
+      },
+      "fire_control_radar": "RU_RADAR_VYMPEL",
+      "engagement_channels": {
+        "targets_per_director": {
+          "value": 1,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-ak630"
+          ],
+          "note": "Compiler inference from the source: Wikipedia states one MR-123 radar can control two guns simultaneously; the guns of a pair therefore share one target. Director counts per class are in the platform entries."
+        }
+      },
+      "mount_weight_kg": {
+        "value": 9114,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "wiki-ak630"
+        ],
+        "note": "Complete AK-630 with ammunition and control system: 9,114 kg (mount alone 1,850 kg empty). AK-630M1-2 twin: 11,819 kg complete. AK-630M-2 Duet mount: about 2,500 kg (Wikipedia)."
+      },
+      "ioc_year": {
+        "value": 1976,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak630",
+          "wiki-ak630"
+        ],
+        "note": "AK-630 accepted 1976 (design from 1963); AK-630M 1979; AK-630M-2 Duet shown July 2007."
+      },
+      "status": "operational",
+      "status_note": "The standard Russian gun CIWS, fitted to almost every surface combatant and many auxiliaries from missile boats to cruisers.",
+      "carried_by": [
+        "RU_CV_KUZNETSOV",
+        "RU_CG_SLAVA",
+        "RU_DDG_SOVREMENNY",
+        "RU_DDG_UDALOY",
+        "RU_DDG_UDALOY_MOD",
+        "RU_FFG_GRIGOROVICH",
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FSG_GREMYASHCHIY",
+        "RU_FSG_BUYANM",
+        "RU_FSG_KARAKURT",
+        "RU_FSG_NANUCHKA",
+        "RU_PCG_TARANTUL",
+        "RU_FF_GRISHA",
+        "RU_LST_ROPUCHA",
+        "RU_LST_GREN"
+      ],
+      "magazine_note": "2,000 rounds per single mount; 4,000 per twin mount.",
+      "notes": "Six-barrel 30 mm Gatling in an unmanned mount, normally fitted in pairs sharing one Bass Tilt radar director - so a ship with four mounts has two gun fire-control channels, and a pair fires together at one target. The director is separate from the mount, which introduces parallax and alignment errors that a self-contained mount avoids, and the round is a light 0.39 kg HE-fragmentation shell rather than a sub-calibre penetrator (compiler judgement). Wikipedia own assessment is that, like all gun CIWS, it suffers from short engagement times and the need for multiple bursts; effectiveness against anti-ship missiles has been shown in exercises (it cites a TASS report of Arctic drills) but no confirmed wartime missile kill is recorded. In the war against Ukraine AK-630-armed ships have fared badly against small fast threats: the Tarantul-class Ivanovets was sunk by MAGURA uncrewed surface vessels on 1 February 2024, and the cruiser Moskva (six AK-630) was lost in April 2022; the sources opened do not say whether the guns fired in either case. Treat the 4 km figure as a ballistic effective range and give the gun only a very short, low-probability window against supersonic sea-skimmers; it is more useful against helicopters, drones, slow missiles and surface craft. The AK-630M-2 Duet doubles the rate of fire in a single mount but still needs an external director.",
+      "sources": [
+        "navweaps-ak630",
+        "wiki-ak630",
+        "navtech-sovremenny",
+        "navtech-slava",
+        "navaltech-steregushchy",
+        "wiki-tor",
+        "wiki-ivanovets",
+        "wiki-moskva"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "oni-russian-navy-2015",
+      "title": "The Russian Navy: A Historic Transition",
+      "publisher": "US Office of Naval Intelligence",
+      "url": "https://www.govinfo.gov/content/pkg/GOVPUB-D201-PURL-gpo64244/pdf/GOVPUB-D201-PURL-gpo64244.pdf",
+      "published": "2015-12",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-s300",
+      "title": "S-300",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/defsys/s-300/",
+      "published": "2021-07-06",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "missilery-fort",
+      "title": "S-300F Fort shipborne anti-aircraft missile system",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/fort",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-fort-m",
+      "title": "S-300FM Fort-M shipborne anti-aircraft missile system (Rif-M)",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/fort-m",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-uragan",
+      "title": "M-22 Uragan shipborne anti-aircraft missile system",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/uragan",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-shtil1",
+      "title": "Shtil-1 shipborne anti-aircraft missile system",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/schtil-1",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-kinzhal",
+      "title": "Kinzhal (\"Dagger\") shipborne anti-aircraft missile system",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/kinzgal",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-osam",
+      "title": "Osa-M anti-aircraft missile system",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/osa-m",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-kortik",
+      "title": "Kortik shipborne anti-aircraft missile and artillery system",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/kortik",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-palma",
+      "title": "Palma anti-aircraft missile and artillery system",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/palma",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-sosna",
+      "title": "Sosna (\"Pine\") anti-aircraft missile system",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/sosna",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navweaps-ak630",
+      "title": "Russia / USSR 30 mm/54 (1.2\") AO-18 Gun: AK-630, AK-306, AK-630M1-2, 3M87 Kortik and Palash mountings",
+      "publisher": "NavWeaps",
+      "url": "http://www.navweaps.com/Weapons/WNRussian_30mm-54_ak-630.php",
+      "published": "2016-10-30",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-kirov",
+      "title": "Kirov Class (Type 1144.2) (Peter the Great) nuclear-powered cruiser",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/kirov/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-slava",
+      "title": "Slava Class Guided Missile Cruiser",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/slavaclassguidedmiss/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-sovremenny",
+      "title": "Sovremenny Class (Type 956) Destroyer",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/sovremenny/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-udaloy",
+      "title": "Udaloy Class Anti-Submarine Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/udaloy-class/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-kuznetsov",
+      "title": "Kuznetsov Class (Type 1143.5) Heavy Aircraft Carrying Cruiser",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/kuznetsov/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-grigorovich",
+      "title": "Project 11356 Admiral Grigorovich Class Frigates",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/project-11356-admiral-grigorovich-class-frigates/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-neustrashimy",
+      "title": "Neustrashimy Class (Type 11540) Frigates",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/neustrashimy/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-steregushchy",
+      "title": "Steregushchy Class Corvettes (Project 20380)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/steregushchy-class/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-pantsir-me-2017",
+      "title": "Rostec launches new Pantsir-ME weapon system to protect ships from air threats",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/news/newsrostec-launches-new-pantsir-me-weapon-system-to-protect-ships-from-air-threats-5857494/",
+      "published": "2017-07-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-pantsir-me-2017",
+      "title": "Russia To Begin Testing Its Fearsome New 'Pantsir-ME' Naval Close-In Defense System",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/17233/russia-to-begin-testing-its-fearsome-new-pantsir-me-naval-close-in-defensive-system",
+      "published": "2017-12-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-nakhimov-2025",
+      "title": "Russia's Upgraded Nuclear Battlecruiser Back At Sea After Nearly Three Decades",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/sea/russias-upgraded-nuclear-battlecruiser-back-at-sea-after-nearly-three-decades",
+      "published": "2025-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-nakhimov-2026",
+      "title": "Russian nuclear battlecruiser Admiral Nakhimov enters final sea trials",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/navy-news/2026/admiral-nakhimov-sea-trials-russian-nuclear-battlecruiser",
+      "published": "2026-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-poliment-redut-2017",
+      "title": "Russia's Poliment-Redut naval air defense system to receive S-350 compatible missiles",
+      "publisher": "Army Recognition (Navy Recognition), citing TASS",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2017/russia-s-poliment-redut-naval-air-defense-system-to-receive-s-350-compatible-missiles",
+      "published": "2017-04-26",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-pantsir-m-2015",
+      "title": "KBP unveiled Pantsir-M naval variant of Pantsir-S1 for surface ship air defense",
+      "publisher": "Army Recognition (Navy Recognition)",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2015/kbp-unveiled-pantsir-m-naval-variant-of-pantsir-s1-for-surface-ship-air-defense",
+      "published": "2015-07-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-pantsir-m-2017",
+      "title": "Pantsir-M naval air defense missile-gun system to enter service with Russian Navy before year end",
+      "publisher": "Army Recognition (Navy Recognition), citing TASS",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2017/pantsir-m-naval-air-defense-missile-gun-system-to-enter-service-with-russian-navy-before-year-end",
+      "published": "2017-02-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-gorshkov-22350",
+      "title": "Admiral Gorshkov-class frigate Project 22350",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/military-products/navy/frigates/admiral-gorshkov-class-frigate-project-22350",
+      "published": "2026-08-14",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "avweek-pantsir-m-2019",
+      "title": "Rostec Confirms Operational Debut For Pantsir-M",
+      "publisher": "Aviation Week",
+      "url": "https://aviationweek.com/defense-space/rostec-confirms-operational-debut-pantsir-m",
+      "published": "2019-02-18",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-redut-trials-2019",
+      "title": "Russia wraps up state trials of advanced shipborne air defense missile system",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1044066",
+      "published": "2019-02-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-22350",
+      "title": "Frigates - Project 22350",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_22350.htm",
+      "published": "2026",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-22800",
+      "title": "Small missile ships - Project 22800 (Karakurt class)",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_22800.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "vpkname-vityaz",
+      "title": "S-350 Vityaz air defence missile system (library entry, in Russian)",
+      "publisher": "VPK.name",
+      "url": "https://vpk.name/library/f/vityaz.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-s300",
+      "title": "S-300 missile system (naval S-300F / S-300FM sections)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/S-300_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-s400",
+      "title": "S-400 missile system (missile table: 48N6E2, 9M96E, 9M96E2)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/S-400_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-s350",
+      "title": "S-350 missile system (Redut naval variant and 9M96 / 9M100 missiles)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/S-350_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-buk",
+      "title": "Buk missile system (naval M-22 Uragan / Yozh / Shtil-1 sections)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buk_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-tor",
+      "title": "Tor missile system (3K95 Kinzhal naval section)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tor_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-osa",
+      "title": "9K33 Osa (4K33 Osa-M naval section)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/9K33_Osa",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kashtan",
+      "title": "Kashtan CIWS",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kashtan_CIWS",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-pantsir-m",
+      "title": "Pantsir-M",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pantsir-M",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ak630",
+      "title": "AK-630",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AK-630",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kirov-class",
+      "title": "Kirov-class battlecruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kirov-class_battlecruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-gorshkov-class",
+      "title": "Admiral Gorshkov-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Admiral_Gorshkov-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-steregushchiy-class",
+      "title": "Steregushchiy-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steregushchiy-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-karakurt",
+      "title": "Karakurt-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Karakurt-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-moskva",
+      "title": "Russian cruiser Moskva",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_cruiser_Moskva",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ivanovets",
+      "title": "Russian corvette Ivanovets",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_corvette_Ivanovets",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

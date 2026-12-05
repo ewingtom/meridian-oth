@@ -1,0 +1,1483 @@
+{
+  "country": "US",
+  "category": "platforms.aircraft",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "US_AEW_E3",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "AEW",
+      "class_name": "E-3 Sentry (AWACS)",
+      "nato_name": null,
+      "display_name": "E-3G Sentry AWACS (successor: E-7A Wedgetail)",
+      "variant_modelled": "E-3G (Block 40/45) — the only USAF E-3 standard left in the inventory. The E-7A Wedgetail named in the roster is NOT in USAF service; it is described in \"successor_variant\".",
+      "role": "Land-based airborne early warning, battle management and command-and-control aircraft: a Boeing 707-320B airframe carrying the AN/APY-1/2 surveillance radar in a 9.1 m rotating dome. It provides all-weather air and maritime surveillance beyond a 250-mile radius, detects/classifies/tracks targets and emitters, and controls fighters, tankers and strike packages under a joint or combined air operations centre. For a naval simulation it is the USAF land-based complement to the carrier-borne E-2D: bigger crew and battle-management capacity, far longer legs, but tied to a handful of large fixed air bases.",
+      "status": {
+        "in_service": {
+          "value": 15,
+          "unit": "count",
+          "min": 14,
+          "max": 16,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "afm-almanac-2026-tai",
+            "afm-wpn-e3",
+            "afm-e7-relents-2026",
+            "wiki-e3-sentry"
+          ],
+          "note": "Derived figure. Total aircraft inventory was 16 E-3G (all active duty, average age 44.9 years) on 30 Sep 2025; one was destroyed on the ground at Prince Sultan Air Base, Saudi Arabia, on 27 Mar 2026, leaving 15 on paper (16 - 1; no source opened states \"15\" outright). Wikipedia gives \"14 operational as of March 2026\" and reports a second E-3 damaged in the same strike. The 16 is the maximum (pre-loss). Availability is far lower than inventory: mission-capable rate was 55.7% in 2024 (fewer than nine jets on a typical day) and the USAF stopped publishing rates after that."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "afm-wpn-e3"
+          ],
+          "note": "E-3 production ended in 1984 (31 built for USAF). No E-3s are being built; 18 retired airframes are stored at AMARG, Davis-Monthan AFB, status undisclosed. For the replacement see successor_variant.status."
+        },
+        "mission_capable_rate_pct": {
+          "value": 55.7,
+          "unit": "percent",
+          "min": 55,
+          "max": 56,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "afm-awacs-homestretch-2025",
+            "afm-e3-options-2026"
+          ],
+          "note": "Calendar/fiscal 2024 figure, the last year published (also quoted as \"about 56 percent\" and \"55 percent\"). About 16 maintenance hours of preparation per sortie generated."
+        },
+        "first_commissioned": 1977,
+        "fleets": "Air Combat Command 552nd Air Control Wing, Tinker AFB, Oklahoma (bulk of the fleet; AFRC 513th Air Control Group associate); Pacific Air Forces 961st AACS, Kadena AB, Japan, and 962nd AACS, JB Elmendorf-Richardson, Alaska.",
+        "note": "USAF bought 31 E-3s (delivered 1977-1984). 15 were retired to the boneyard between March 2023 and 2024, cutting the fleet to 16 so the remainder could be sustained. The FY2024 NDAA bars cutting below 16 airframes until E-7 procurement begins. Air & Space Forces Magazine gives a targeted phase-out in FY2029; Wikipedia (citing the BBC, 2026) says the type is expected to stay in US service until 2035 — treat the out-of-service date as unsettled. On 27 Mar 2026 an Iranian missile and drone strike on Prince Sultan Air Base destroyed one E-3G (the tail number 81-0005 is an unverified open-source identification); the first reports said \"damaged\", later AFM coverage and the AFM data page say \"destroyed\". Six of the 16 had been deployed to the Middle East for Operation Epic Fury (which began 28 Feb 2026)."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 46.61,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-e3-sentry",
+            "afm-wpn-e3"
+          ],
+          "note": "152 ft 11 in; AFM gives 152.9 ft."
+        },
+        "wingspan_m": {
+          "value": 44.42,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-e3-sentry",
+            "afm-wpn-e3"
+          ],
+          "note": "145 ft 9 in; AFM gives 145.8 ft."
+        },
+        "height_m": {
+          "value": 12.6,
+          "unit": "m",
+          "min": 12.5,
+          "max": 12.74,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-e3-sentry",
+            "afm-wpn-e3",
+            "aftech-e3awacs"
+          ],
+          "note": "41 ft 4 in (Wikipedia); AFM 41.8 ft; Airforce Technology 12.5 m."
+        },
+        "mtow_kg": {
+          "value": 157397,
+          "unit": "kg",
+          "min": 151955,
+          "max": 157397,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-e3",
+            "wiki-e3-sentry",
+            "afm-wpn-e3",
+            "aftech-e3awacs"
+          ],
+          "note": "USAF fact sheet (as mirrored by FAS) and Wikipedia give 347,000 lb (157,397 kg). Air & Space Forces Magazine and Airforce Technology give 335,000 lb (151,955 kg)."
+        },
+        "rotodome_diameter_m": {
+          "value": 9.1,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "fas-e3",
+            "aftech-e3awacs",
+            "wiki-e3-sentry"
+          ],
+          "note": "30 ft diameter, 6 ft (1.8 m) thick, carried 11 ft (about 3.35 m) above the fuselage on two struts."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 854,
+          "unit": "km/h",
+          "min": 800,
+          "max": 854,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-e3-sentry",
+            "nato-awacs-topic",
+            "aftech-e3awacs"
+          ],
+          "note": "461 kn per Wikipedia. NATO and Airforce Technology say only \"more than 800 km/h (500 mph)\"."
+        },
+        "cruise_speed_kmh": {
+          "value": 579,
+          "unit": "km/h",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "fas-e3",
+            "afm-wpn-e3",
+            "wiki-e3-sentry"
+          ],
+          "note": "Optimum cruise 360 mph (Mach 0.48) — the on-station loiter speed."
+        },
+        "ceiling_m": {
+          "value": 8839,
+          "unit": "m",
+          "min": 8788,
+          "max": 10668,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-e3",
+            "wiki-e3-sentry",
+            "afm-wpn-e3",
+            "nato-awacs-topic",
+            "aftech-e3awacs"
+          ],
+          "note": "USAF fact sheet: \"above 29,000 ft\" (8,839 m; FAS prints 8,788 m). AFM and Airforce Technology: above 35,000 ft (10,668 m). NATO quotes operations above 9,150 m (30,000 ft). Use about 9,000 m as the working radar-patrol altitude."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published radius. The E-3 is employed on an orbit, not a radius; derive time-on-station from endurance (more than 8 h unrefuelled at 579 km/h) or extend with air refuelling. Any on-station-at-distance figure would be a game derivation, not a sourced number."
+        },
+        "ferry_range_km": {
+          "value": 7400,
+          "unit": "km",
+          "min": 7400,
+          "max": 9250,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-e3-sentry",
+            "afm-wpn-e3",
+            "nato-awacs-topic",
+            "aftech-e3awacs"
+          ],
+          "note": "Wikipedia: 4,000 nmi (7,400 km) for the TF33-engined USAF aircraft. AFM: \"over 5,000 miles\" (about 8,050 km). NATO and Airforce Technology: 9,250 km (5,000 nmi). Air-refuelable (boom receptacle), so range is crew-limited in practice."
+        },
+        "endurance_h": {
+          "value": 8,
+          "unit": "h",
+          "min": 8,
+          "max": 11,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "fas-e3",
+            "wiki-e3-sentry",
+            "nato-awacs-topic",
+            "aftech-e3awacs"
+          ],
+          "note": "USAF fact sheet: more than 8 hours unrefuelled. NATO says more than 10 hours; Airforce Technology more than 11 hours (the higher figures fit CFM56-engined export aircraft per Wikipedia). Extendable by air refuelling."
+        },
+        "propulsion": "4 x Pratt & Whitney TF33-PW-100A turbofans, 21,000-21,500 lbf each (sources differ on the rating)"
+      },
+      "basing": "land",
+      "crew": {
+        "value": 21,
+        "unit": "count",
+        "min": 17,
+        "max": 23,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-e3",
+          "afm-wpn-e3",
+          "aftech-e3awacs",
+          "afm-e3-options-2026"
+        ],
+        "note": "Flight crew of 4 (two pilots, navigator, flight engineer) plus 13-19 mission specialists depending on the mission, i.e. 17-23 total; Airforce Technology gives 21 for the E-3B/C (4 + 17). 14 command-and-control consoles."
+      },
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Unarmed — no weapon stations. Treat as zero."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "Analyst judgement, not a sourced measurement: four-engine 707-320B airliner airframe with a 9.1 m rotodome and no signature reduction. USAF leaders quoted in Air & Space Forces Magazine call it \"not survivable in a future fight\"."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_APY2",
+          "count": 1,
+          "note": "Northrop Grumman AN/APY-1/2 surveillance radar in the rotodome, turning at 6 rpm when operating (one turn every four minutes when not). Modes listed by Airforce Technology: pulse-Doppler non-elevation scan, pulse-Doppler elevation scan, beyond-the-horizon pulse, maritime (very short pulse for surface ships), receive-only (passive) and standby. Wikipedia describes the antenna as a passive electronically scanned array and says the Radar System Improvement Program added pulse compression and better low-RCS detection. The operating band is not stated on any page opened for this task. This sensor id is not in roster.json (coined).",
+          "range_vs_targets": [
+            {
+              "target": "low-flying aircraft, look-down pulse-Doppler, radar at about 9,000 m (radar-horizon limited)",
+              "range_km": {
+                "value": 400,
+                "unit": "km",
+                "min": 320,
+                "max": 400,
+                "confidence": "high",
+                "estimate": false,
+                "sources": [
+                  "nato-awacs-topic",
+                  "afm-wpn-e3",
+                  "wiki-e3-sentry",
+                  "fas-e3",
+                  "aftech-e3awacs"
+                ],
+                "note": "NATO: low-altitude targets within 400 km (215 nmi). AFM: surveillance beyond a 250-mile radius. The older USAF fact sheet (FAS mirror) and Airforce Technology say \"more than 200 miles (320 km)\". Target size is not specified by any source."
+              }
+            },
+            {
+              "target": "medium- to high-altitude aircraft (beyond-the-horizon pulse mode)",
+              "range_km": {
+                "value": 520,
+                "unit": "km",
+                "min": 520,
+                "max": 650,
+                "confidence": "medium",
+                "estimate": false,
+                "sources": [
+                  "nato-awacs-topic",
+                  "wiki-e3-sentry"
+                ],
+                "note": "NATO: medium-altitude targets within 520 km (280 nmi). Wikipedia: BTH pulse mode approximately 400 mi (650 km) for medium-to-high-altitude aircraft."
+              }
+            },
+            {
+              "target": "surface ships (maritime mode)",
+              "range_km": {
+                "value": null,
+                "unit": "km",
+                "confidence": "low",
+                "estimate": true,
+                "sources": [],
+                "note": "No public range figure on any page opened. The mode exists (very short pulse width) and the BTH pulse mode is also said to be useful against ships. Simple geometry (not a sourced figure): the radar horizon from 9,000 m is roughly 390 km, which bounds any surface detection."
+              }
+            }
+          ],
+          "surveillance_area_km2": {
+            "value": 312000,
+            "unit": "km2",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "nato-awacs-topic"
+            ],
+            "note": "NATO: one aircraft at 30,000 ft (9,150 m) surveils more than 312,000 sq km."
+          }
+        },
+        {
+          "sensor_id": "US_DATALINK_CEC",
+          "count": 1,
+          "note": "Link 16 only (JTIDS Class II terminal fitted from Block 30/35) — the roster id is used because it is the roster entry that covers Link 16; nothing opened says the E-3 is a CEC or NIFC-CA node. Also AN/APX-103 IFF interrogator and a passive ESM suite added at Block 30/35 (designation not given on pages opened). The remaining upgrade effort, the AWACS Communications Integration Program, adds beyond-line-of-sight SATCOM, second-generation NATO UHF and anti-jam GPS."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "AEW",
+          "name": "Airborne early warning and control orbit",
+          "role": "AEW",
+          "weapons": [],
+          "basis": "Unarmed. Self-protection fit is not described on the pages opened; do not assume towed decoys or DIRCM.",
+          "sources": [
+            "afm-wpn-e3",
+            "fas-e3"
+          ]
+        }
+      ],
+      "successor_variant": {
+        "name": "Boeing E-7A Wedgetail (USAF rapid-prototype / EMD configuration, based on the 737-700)",
+        "in_usaf_service": false,
+        "status": {
+          "in_service": {
+            "value": 0,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "afm-e7-155b-2026",
+              "afm-e3-options-2026"
+            ],
+            "note": "No E-7 has been delivered to the USAF. In April 2026 Boeing was still modifying the first US prototype; the two prototype 737 airframes are being converted in the United Kingdom."
+          },
+          "building_or_planned": {
+            "value": 7,
+            "unit": "count",
+            "min": 7,
+            "max": 26,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-e7-five-more-2026",
+              "afm-e7-155b-2026",
+              "afm-e7-relents-2026",
+              "afm-wpn-e3"
+            ],
+            "note": "Seven on contract: two rapid prototypes (2024 contract, $2.56 billion) plus five engineering and manufacturing development aircraft (March 2026 deal, about $2.4 billion). The 2023-24 plan was a fleet of 26 (max). First delivery slipped from 2027 to 2028. The Pentagon tried to cancel the programme in the FY2026 budget (June 2025) in favour of more E-2Ds and space-based moving-target indication; Congress refused and added $1.1 billion. The FY2027 request again zeroed it, then a June 2026 budget amendment asked for $1.55 billion to finish the seven jets. No production quantity beyond seven is committed and no USAF IOC date is published."
+          },
+          "note": "Operators in service: Australia (six), Turkiye, South Korea; the UK is taking delivery. The RAAF deployed one E-7A to the Gulf in March 2026 to support operations against Iranian missiles and drones. For a late-2026 scenario the USAF has no E-7s; allied (RAAF) Wedgetails may be present."
+        },
+        "dimensions": {
+          "length_m": {
+            "value": 33.6,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aftech-737aewc",
+              "wiki-e7-wedgetail"
+            ],
+            "note": "110 ft 4 in."
+          },
+          "wingspan_m": {
+            "value": 35.8,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aftech-737aewc",
+              "wiki-e7-wedgetail"
+            ],
+            "note": "117 ft 2 in."
+          },
+          "mtow_kg": {
+            "value": 77564,
+            "unit": "kg",
+            "min": 77110,
+            "max": 77600,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aftech-737aewc",
+              "wiki-e7-wedgetail"
+            ],
+            "note": "171,000 lb. Airforce Technology prints 77,110 kg and Wikipedia 77,600 kg for the same 171,000 lb figure."
+          }
+        },
+        "performance": {
+          "max_speed_kmh": {
+            "value": 955,
+            "unit": "km/h",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "aftech-737aewc"
+            ],
+            "note": "Maximum dash speed per a 2014 Airforce Technology profile; single secondary source."
+          },
+          "cruise_speed_kmh": {
+            "value": 853,
+            "unit": "km/h",
+            "min": 759,
+            "max": 853,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-e7-wedgetail",
+              "aftech-737aewc"
+            ],
+            "note": "Wikipedia: cruise 530 mph (853 km/h). Airforce Technology: normal cruise 759 km/h, maximum cruise Mach 0.82."
+          },
+          "ceiling_m": {
+            "value": 12497,
+            "unit": "m",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "boeing-e7-aewc",
+              "aftech-737aewc"
+            ],
+            "note": "Boeing: maximum ceiling 41,000 ft. Operating altitude 30,000-40,000 ft per Airforce Technology."
+          },
+          "combat_radius_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published; orbit platform."
+          },
+          "ferry_range_km": {
+            "value": 6482,
+            "unit": "km",
+            "min": 6482,
+            "max": 7040,
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "boeing-e7-aewc",
+              "wiki-e7-wedgetail",
+              "aftech-737aewc"
+            ],
+            "note": "Boeing: 3,500 nmi unrefuelled. Airforce Technology (2014) gives 3,800 nmi (7,040 km). Air-refuelable."
+          },
+          "endurance_h": {
+            "value": 10,
+            "unit": "h",
+            "min": 9,
+            "max": 10,
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "boeing-e7-aewc",
+              "aftech-737aewc"
+            ],
+            "note": "Boeing: \"over 10-hour mission duration, longer with aerial refueling\". Airforce Technology: more than 9 hours on station."
+          },
+          "propulsion": "2 x CFM International CFM56-7B turbofans (about 118-121 kN / 27,300 lbf each)"
+        },
+        "crew": {
+          "value": 21,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-e7-aewc",
+            "wiki-e7-wedgetail"
+          ],
+          "note": "Boeing: 2 pilots, 21 total, with 10 mission-crew consoles (battle-manager workstations). Older RAAF-standard descriptions give 6-10 mission crew."
+        },
+        "sensors": [
+          {
+            "sensor_id": "US_RADAR_MESA",
+            "count": 1,
+            "note": "Northrop Grumman Multi-role Electronically Scanned Array: fixed dorsal \"top hat\" L-band AESA (no rotating dome). Two broadside arrays cover 120 degrees each to port and starboard; the top-hat end-fire array covers 60 degrees fore and aft, giving 360 degrees. Tracks air, maritime and ground targets simultaneously; the operator can concentrate energy on a sector, which Northrop Grumman says nearly doubles detection range there, at the cost of coverage elsewhere. Integrated Mode 5 IFF. This sensor id is not in roster.json (coined).",
+            "range_vs_targets": [
+              {
+                "target": "aircraft, look-up / maximum instrumented",
+                "range_km": {
+                  "value": 600,
+                  "unit": "km",
+                  "min": 370,
+                  "max": 600,
+                  "confidence": "low",
+                  "estimate": true,
+                  "sources": [
+                    "wiki-mesa",
+                    "wiki-e7-wedgetail",
+                    "aftech-737aewc",
+                    "afm-e7-155b-2026"
+                  ],
+                  "note": "Wikipedia (citing Jane's and the Australian DMO): over 600 km in look-up mode. Airforce Technology: \"more than 200 nm\" (370 km). Air & Space Forces Magazine, citing Boeing: \"a range over 400 kilometers\". Neither Boeing's nor Northrop Grumman's own page gives a radar range."
+                }
+              },
+              {
+                "target": "fighter-size aircraft, look-down",
+                "range_km": {
+                  "value": 370,
+                  "unit": "km",
+                  "confidence": "low",
+                  "estimate": true,
+                  "sources": [
+                    "wiki-mesa",
+                    "aftech-737aewc"
+                  ],
+                  "note": "Wikipedia: in excess of 370 km against fighter-sized targets in look-down; consistent with the \"more than 200 nm\" trade-press figure."
+                }
+              },
+              {
+                "target": "frigate-size surface ship",
+                "range_km": {
+                  "value": 240,
+                  "unit": "km",
+                  "confidence": "low",
+                  "estimate": true,
+                  "sources": [
+                    "wiki-mesa"
+                  ],
+                  "note": "Wikipedia only (citing Jane's): over 240 km for frigate-sized targets."
+                }
+              }
+            ],
+            "iff_range_km": {
+              "value": 555.6,
+              "unit": "km",
+              "confidence": "high",
+              "estimate": false,
+              "sources": [
+                "boeing-e7-aewc",
+                "aftech-737aewc"
+              ],
+              "note": "Boeing: IFF system range 300 nautical miles."
+            },
+            "simultaneous_tracks": {
+              "value": 180,
+              "unit": "count",
+              "min": 180,
+              "max": 3000,
+              "confidence": "low",
+              "estimate": true,
+              "sources": [
+                "wiki-mesa",
+                "aftech-737aewc"
+              ],
+              "note": "Sources disagree by more than an order of magnitude: Wikipedia says 180 targets tracked and 24 intercepts controlled simultaneously; Airforce Technology (2014) says \"more than 3,000 targets\". The two are probably counting different things (radar-tracked air targets vs. mission-system track file capacity). No manufacturer figure."
+            },
+            "surveillance_area_km2": {
+              "value": 4000000,
+              "unit": "km2",
+              "confidence": "high",
+              "estimate": false,
+              "sources": [
+                "boeing-e7-aewc"
+              ],
+              "note": "Boeing: more than 4 million sq km (1.5 million sq miles) covered in a standard mission — a cumulative per-mission figure, not instantaneous coverage."
+            }
+          }
+        ],
+        "note": "ESM/ELINT: Wikipedia quotes detection of emitters at over 850 km from 9,000 m. Self-protection on the Australian aircraft includes AN/AAQ-24(V) directional IR countermeasures (Airforce Technology); the USAF fit is not public."
+      },
+      "notes": "EMPLOYMENT. Orbiting radar picket and battle manager: flies a racetrack at about 9,000 m and 580 km/h well behind the fighter screen, with tanker support for long stations. One aircraft covers more than 312,000 sq km; NATO says three in overlapping orbits give unbroken coverage of Central Europe. Low-level detection is limited by the radar horizon (about 400 km from patrol altitude), so against sea-skimmers its advantage over a ship is horizon, not power. It has a dedicated maritime mode and can cue surface pictures to ships over Link 16, but nothing public makes it a CEC/NIFC-CA engagement node the way the E-2D is. AVAILABILITY. The scenario-relevant number is not 15-16 airframes but the 55.7% mission-capable rate: about eight flyable jets worldwide, split between Tinker, Kadena and Elmendorf. Analyst assumption (not a sourced figure): sustaining one 24-hour orbit takes several aircraft, so the USAF can realistically hold only one or two continuous AWACS orbits in a theatre. In Operation Epic Fury six of the 16 (37.5%) were sent to the Middle East. VULNERABILITY. Large, slow, non-stealthy, radiating continuously, and dependent on a few big bases. On 27 Mar 2026 an Iranian missile and drone strike on Prince Sultan Air Base destroyed one E-3G on the ramp (rear fuselage wrecked); tankers were damaged in the same attack. USAF leaders have said publicly that the E-3 is \"not survivable in a future fight\" and \"essentially not effective in the environments we're most worried about\"; a CNAS analyst quoted by Air & Space Forces Magazine notes that older radars handle low-flying targets poorly. Model it as a high-value asset that must be kept outside enemy long-range AAM and SAM reach, with base attack as a credible kill mechanism. REPLACEMENT. The E-7A Wedgetail (MESA fixed AESA, 737 airframe, 2 engines, about 10 h endurance) is contracted but not fielded: seven on order, first delivery about 2028, no committed production run. The Pentagon has alternately tried to replace the E-3 with E-2Ds plus space-based air moving-target indication. For any scenario dated 2026-2028 the USAF AEW force is the residual E-3G fleet, supplemented by Navy E-2Ds and allied E-7s/E-3s (NATO has 14 E-3As).",
+      "sources": [
+        "afm-wpn-e3",
+        "afm-almanac-2026-tai",
+        "afm-e3-damaged-2026",
+        "afm-e3-options-2026",
+        "afm-awacs-homestretch-2025",
+        "afm-abm-indispensable-2026",
+        "afm-e7-five-more-2026",
+        "afm-e7-relents-2026",
+        "afm-e7-155b-2026",
+        "afm-weapons-epic-fury-2026",
+        "nato-awacs-topic",
+        "boeing-e7-aewc",
+        "ng-mesa",
+        "fas-e3",
+        "aftech-e3awacs",
+        "aftech-737aewc",
+        "wiki-e3-sentry",
+        "wiki-e7-wedgetail",
+        "wiki-mesa"
+      ]
+    },
+    {
+      "id": "US_TKR_KC46",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "TANKER",
+      "class_name": "KC-46A Pegasus",
+      "nato_name": null,
+      "display_name": "KC-46A Pegasus tanker (with KC-135R/T Stratotanker)",
+      "variant_modelled": "KC-46A Pegasus (Boeing 767-2C derivative) as delivered through Lot 12, with the original Remote Vision System (RVS 2.0 not yet fielded). The KC-135R/T, which the roster folds into this id and which is still about three times as numerous, is described in \"second_variant\".",
+      "role": "Land-based aerial refuelling tanker with secondary cargo, passenger and aeromedical roles. It refuels receptacle-equipped aircraft (USAF fighters, bombers, P-8A, E-3) through a fly-by-wire flying boom and probe-equipped aircraft (US Navy and Marine Corps tactical aircraft, allies) through a centreline hose-drogue and optional wing air refueling pods — both methods available on the same sortie. In a naval scenario the USAF tanker force is what lets land-based bombers and fighters reach a maritime fight and what extends carrier air wing radius beyond organic MQ-25/buddy tanking; tanker numbers, basing and survivability usually cap the long-range strike sortie rate.",
+      "status": {
+        "in_service": {
+          "value": 116,
+          "unit": "count",
+          "min": 105,
+          "max": 116,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "afm-kc46-lot13-2026",
+            "afm-almanac-2026-tai",
+            "afm-tanker-fleet-2027-budget",
+            "afm-kc46-100th-2025",
+            "wiki-kc46"
+          ],
+          "note": "KC-46A only. Boeing had \"delivered 116 KC-46s so far to USAF\" as of the Lot 13 award reported 25 Nov 2026. Earlier waypoints: total aircraft inventory 96 on 30 Sep 2025 (72 active, 12 ANG, 12 AFRC); 100th delivered 2 Dec 2025; roughly 105 in FY2027 budget documents; Wikipedia 107 as of July 2026. Deliveries: 14 in 2025, 19 planned in 2026, 20 in FY2027. Mission-capable rate was 62% in FY2024 (last published). For the KC-135 fleet see second_variant."
+        },
+        "building_or_planned": {
+          "value": 147,
+          "unit": "count",
+          "min": 72,
+          "max": 147,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "afm-kc46-100th-2025",
+            "afm-kc46-lot13-2026",
+            "afm-tanker-fleet-2027-budget"
+          ],
+          "note": "Derived: planned USAF fleet of 263 minus 116 delivered. The 263 is the original programme of record (184 production + 4 test aircraft = 188) plus 75 more under the \"Tanker Production Extension\" announced July 2025 instead of a bridge-tanker competition. The 75 are NOT yet on contract — the USAF says it will not sign until Boeing fixes the outstanding deficiencies. Lot 13 (15 aircraft, $2.82 billion, Nov 2026) is the latest award; planned buys are 15 in FY2027 and 18 a year in FY2028-31. The min (72) is what remains of the 188-aircraft programme of record alone."
+        },
+        "planned_total": {
+          "value": 263,
+          "unit": "count",
+          "min": 188,
+          "max": 263,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "afm-kc46-100th-2025",
+            "wiki-kc46",
+            "afm-tanker-fleet-2027-budget"
+          ],
+          "note": "188 (184 production + 4 test) under the original KC-X programme plus 75 Tanker Production Extension aircraft; older sources quote 179."
+        },
+        "mission_capable_rate_pct": {
+          "value": 62,
+          "unit": "percent",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "afm-kc46-rvs-2028",
+            "afm-gao-tanker-readiness-2026"
+          ],
+          "note": "FY2024, the last year the USAF released rates. GAO-26-109154 found the tanker fleet missed its availability and mission-capable standards every year FY2019-FY2025."
+        },
+        "first_commissioned": 2019,
+        "fleets": "Air Mobility Command, Air National Guard and Air Force Reserve Command. Bases: McConnell AFB (Kansas), Altus AFB (Oklahoma, training), Pease ANGB (New Hampshire), Seymour Johnson AFB (North Carolina), JB McGuire-Dix-Lakehurst (New Jersey), Travis AFB (California), Edwards AFB (test). Planned: MacDill AFB, March ARB, McGhee Tyson ANGB, Selfridge ANGB.",
+        "note": "First production aircraft accepted 10 Jan 2019. Export customers: Japan and Israel (deliveries under way). The aircraft has been cleared for operational taskings since 2022 despite open Category 1 deficiencies, and flew in Operation Epic Fury (2026), including from Israel. Expected to serve into the 2070s."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 50.5,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-kc46",
+            "wiki-kc46",
+            "afm-wpn-kc46"
+          ],
+          "note": "Boeing: 165 ft 10 in (50.5 m); USAF-derived sources 165 ft 6 in."
+        },
+        "wingspan_m": {
+          "value": 47.5,
+          "unit": "m",
+          "min": 47.5,
+          "max": 48.1,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "boeing-kc46",
+            "afm-wpn-kc46",
+            "wiki-kc46"
+          ],
+          "note": "Boeing: 156 ft 1 in (47.5 m); AFM 156 ft. Wikipedia gives 157 ft 8 in (48.1 m), which may include the wing air refueling pods or reflect the USAF fact sheet."
+        },
+        "height_m": {
+          "value": 16.1,
+          "unit": "m",
+          "min": 15.9,
+          "max": 16.1,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "boeing-kc46",
+            "afm-wpn-kc46",
+            "wiki-kc46"
+          ],
+          "note": "Boeing: 52 ft 10 in (16.1 m); Wikipedia 52 ft 1 in (15.9 m)."
+        },
+        "mtow_kg": {
+          "value": 188241,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-kc46",
+            "afm-wpn-kc46",
+            "wiki-kc46"
+          ],
+          "note": "415,000 lb. Maximum landing weight 310,000 lb (140,614 kg)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1025,
+          "unit": "km/h",
+          "min": 917,
+          "max": 1046,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "boeing-kc46",
+            "afm-wpn-kc46",
+            "wiki-kc46"
+          ],
+          "note": "Boeing: maximum airspeed Mach 0.86 (637 mph). AFM: 650 mph (1,046 km/h). Wikipedia: 570 mph (917 km/h)."
+        },
+        "cruise_speed_kmh": {
+          "value": 853,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kc46"
+          ],
+          "note": "530 mph / 460 kn per Wikipedia only."
+        },
+        "ceiling_m": {
+          "value": 12222,
+          "unit": "m",
+          "min": 12222,
+          "max": 13106,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kc46",
+            "afm-wpn-kc46"
+          ],
+          "note": "Wikipedia: 40,100 ft. AFM: 43,000 ft (13,106 m)."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published. A tanker's useful radius is a trade against fuel offloaded; see fuel datums. No offload-versus-radius table for the KC-46A was found on the pages opened (compare the KC-135 datum in second_variant). Any radius used in the sim is a derivation."
+        },
+        "ferry_range_km": {
+          "value": 11829,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "afm-wpn-kc46",
+            "wiki-kc46"
+          ],
+          "note": "7,350 statute miles (AFM: \"farther with air refueling\"). The KC-46A can itself be refuelled through a 1,200 gal/min receptacle."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No unrefuelled endurance figure published. With air refuelling a KC-46A set a 24.2-hour endurance record in 2022 (Air & Space Forces Magazine)."
+        },
+        "propulsion": "2 x Pratt & Whitney PW4062 turbofans, 62,000 lbf each"
+      },
+      "basing": "land",
+      "crew": {
+        "value": 3,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kc46",
+          "afm-wpn-kc46",
+          "boeing-kc46"
+        ],
+        "note": "Two pilots and one boom operator (working from a remote boom-operator station via the Remote Vision System). 15 crew seats in total, including aeromedical crew."
+      },
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Unarmed — no weapon stations (two wing stations carry the optional hose-drogue Wing Air Refueling Pods). Treat as zero."
+      },
+      "fuel": {
+        "total_fuel_kg": {
+          "value": 96297,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-kc46",
+            "afm-wpn-kc46",
+            "wiki-kc46"
+          ],
+          "note": "212,299 lb (31,220 US gal)."
+        },
+        "max_transfer_fuel_kg": {
+          "value": 94198,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "afm-wpn-kc46",
+            "wiki-kc46"
+          ],
+          "note": "207,672 lb maximum transfer load. Real offload at range is much less because the tanker burns from the same tanks."
+        },
+        "boom_offload_rate": {
+          "value": 1200,
+          "unit": "US gal/min",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-kc46",
+            "afm-wpn-kc46"
+          ],
+          "note": "Fly-by-wire boom, 1,200 US gal/min. One receiver at a time."
+        },
+        "drogue_offload_rate": {
+          "value": 400,
+          "unit": "US gal/min",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-kc46",
+            "afm-wpn-kc46"
+          ],
+          "note": "400 US gal/min each from the centreline drogue system and from each Wing Air Refueling Pod (two WARPs allow two probe receivers at once)."
+        },
+        "receptacle_onload_rate": {
+          "value": 1200,
+          "unit": "US gal/min",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-kc46"
+          ],
+          "note": "The KC-46A can take fuel from another tanker at 1,200 US gal/min."
+        },
+        "note": "Boom and centreline drogue are both fitted on every sortie, so boom receivers (USAF) and probe receivers (USN/USMC) can be mixed without reconfiguration. Boeing says the aircraft is certified for 28 boom and drogue receiver types."
+      },
+      "payload": {
+        "cargo_kg": {
+          "value": 29484,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "afm-wpn-kc46",
+            "wiki-kc46",
+            "boeing-kc46"
+          ],
+          "note": "65,000 lb; 18 463L pallet positions. Passengers 58 (114 in contingency); aeromedical 54-58 patients depending on source."
+        }
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "Analyst judgement: unmodified 767-class wide-body airliner planform. USAF budget documents quoted by Air & Space Forces Magazine say tankers \"will likely be extremely vulnerable to enemy attack in a conflict with a peer adversary\"."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_DATALINK_CEC",
+          "count": 1,
+          "note": "Link 16 only, via the Pegasus Advanced Communications Suite (standard fit) — the roster id is used because it covers Link 16; the KC-46A is not a CEC node. Sierra Nevada's Mobility Air Forces Connectivity upgrade (newer Link 16, more radios, beyond-line-of-sight) had been installed on four of a contracted 35 aircraft by July 2026. Gives the crew a tactical picture and threat warning; the aircraft has no search radar of military significance."
+        }
+      ],
+      "defensive_systems": "Large Aircraft Infrared Countermeasures (LAIRCM, a defence against man-portable air-defence systems and other infrared threats), radar warning receiver, flight-deck armour, night-vision-compatible covert lighting, electromagnetic-pulse and nuclear/chemical/biological hardening. No chaff/flare or RF jammer is listed on the pages opened and there is no kinetic self-defence. A Large Aircraft Survivability Systems programme (onboard threat sensors plus kinetic and non-kinetic effectors against long-range missiles) was requested in the FY2027 budget ($68 million RDT&E; $508 million over five years) — not fielded.",
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "TANKER",
+          "name": "Air refuelling, boom plus centreline drogue (WARPs optional)",
+          "role": "TANKER",
+          "weapons": [],
+          "transfer_fuel_kg": {
+            "value": 94198,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-wpn-kc46",
+              "wiki-kc46"
+            ],
+            "note": "Maximum transfer load 207,672 lb; offload available at a given radius is not published."
+          },
+          "basis": "Stated by manufacturer and USAF-derived reference data.",
+          "sources": [
+            "boeing-kc46",
+            "afm-wpn-kc46"
+          ]
+        }
+      ],
+      "second_variant": {
+        "name": "Boeing KC-135R / KC-135T Stratotanker (CFM56/F108 re-engined; Block 45 cockpit)",
+        "status": {
+          "in_service": {
+            "value": 370,
+            "unit": "count",
+            "min": 365,
+            "max": 375,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-almanac-2026-tai",
+              "afm-tanker-fleet-2027-budget",
+              "afm-kc135-boneyard-2026",
+              "afm-kc135-depot-2026",
+              "wiki-kc135"
+            ],
+            "note": "Total aircraft inventory 375 on 30 Sep 2025 (157 active, 156 ANG, 62 AFRC; average age 62.7 years); FY2027 budget documents say \"roughly 370\", a figure that does not account for Iran-war attrition. Wartime changes in 2026: one destroyed in a mid-air collision with another KC-135 over western Iraq on 12 Mar 2026 (six crew killed; the second aircraft landed in Israel with tail damage); five hit in an Iranian missile strike on Prince Sultan Air Base, of which at least two were still in depot in October 2026; one KC-135R regenerated from AMARG in April 2026. 14 retirements were planned in FY2026 and 20 in FY2027, offset one-for-one by KC-46 deliveries. The AFM data page breaks the fleet into 325 KC-135R and 51 KC-135T. Mission-capable rate just under 68% in FY2024."
+          },
+          "building_or_planned": {
+            "value": 0,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "afm-wpn-kc135"
+            ],
+            "note": "Out of production since 1965 (732 KC-135s built; 420 converted to KC-135R, last delivered 2005). USAF plans to keep the type until at least 2050."
+          },
+          "first_commissioned": 1957,
+          "note": "Congress sets a tanker inventory floor (KC-135 + KC-46): 466 now, rising to 478 by 1 Oct 2027 and 502 by 1 Oct 2028. A sim order of battle for late 2026 is therefore roughly 115 KC-46A plus 365-370 KC-135, of which about two-thirds are mission capable."
+        },
+        "dimensions": {
+          "length_m": {
+            "value": 41.53,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-kc135",
+              "afm-wpn-kc135"
+            ],
+            "note": "136 ft 3 in."
+          },
+          "wingspan_m": {
+            "value": 39.88,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-kc135",
+              "afm-wpn-kc135"
+            ],
+            "note": "130 ft 10 in."
+          },
+          "mtow_kg": {
+            "value": 146284,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-kc135",
+              "afm-wpn-kc135"
+            ],
+            "note": "322,500 lb."
+          }
+        },
+        "performance": {
+          "max_speed_kmh": {
+            "value": 933,
+            "unit": "km/h",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-kc135"
+            ],
+            "note": "504 kn / Mach 0.9 per Wikipedia only."
+          },
+          "cruise_speed_kmh": {
+            "value": 853,
+            "unit": "km/h",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-wpn-kc135",
+              "wiki-kc135"
+            ],
+            "note": "530 mph at 30,000 ft."
+          },
+          "ceiling_m": {
+            "value": 15240,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-wpn-kc135",
+              "wiki-kc135"
+            ],
+            "note": "50,000 ft."
+          },
+          "combat_radius_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No radius published as such. The standard quoted figure is a one-way range of 1,500 miles with 150,000 lb of transfer fuel (see range_with_offload_km) — roughly, about 68 t can be delivered at the end of a 2,400 km leg with no return; a radius with return and a smaller offload is a derivation."
+          },
+          "range_with_offload_km": {
+            "value": 2414,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-wpn-kc135",
+              "wiki-kc135"
+            ],
+            "note": "1,500 statute miles (1,300 nmi) while carrying 150,000 lb (68,039 kg) of transferable fuel."
+          },
+          "ferry_range_km": {
+            "value": 17727,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-wpn-kc135",
+              "wiki-kc135"
+            ],
+            "note": "11,015 statute miles on a ferry mission."
+          },
+          "endurance_h": {
+            "value": null,
+            "unit": "h",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No endurance figure on the pages opened."
+          },
+          "propulsion": "4 x CFM International CFM56-2 (USAF F108-CF-100) turbofans, about 21,600 lbf each"
+        },
+        "crew": {
+          "value": 3,
+          "unit": "count",
+          "min": 3,
+          "max": 4,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kc135",
+            "afm-wpn-kc135"
+          ],
+          "note": "Pilot, co-pilot and boom operator; a navigator is added for some missions (AFM lists four including the navigator)."
+        },
+        "fuel": {
+          "max_transfer_fuel_kg": {
+            "value": 90718,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-wpn-kc135",
+              "wiki-kc135"
+            ],
+            "note": "200,000 lb maximum transfer load / total fuel capacity."
+          },
+          "boom_offload_rate": {
+            "value": 1100,
+            "unit": "US gal/min",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-wpn-kc135"
+            ],
+            "note": "Flying boom, 1,100 US gal/min."
+          },
+          "drogue_offload_rate": {
+            "value": 450,
+            "unit": "US gal/min",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-wpn-kc135"
+            ],
+            "note": "Through the Multi-Point Refueling System wing pods, 450 US gal/min."
+          },
+          "mprs_equipped_aircraft": {
+            "value": 20,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-wpn-kc135"
+            ],
+            "note": "Only twenty KC-135Rs have MPRS hose-drogue pods on each wing (two probe receivers at once)."
+          },
+          "note": "A standard KC-135 has no permanent drogue: probe-equipped (Navy/Marine/allied) receivers are served by a single drogue adapter attached to the boom (general knowledge, not stated on the pages opened: the adapter is fitted on the ground, so a non-MPRS KC-135 is either a boom tanker or a drogue tanker for a given sortie). Only the 20 MPRS aircraft give simultaneous multi-point drogue refuelling. This matters when modelling USAF tanker support to a carrier air wing: the KC-46A is far more flexible per sortie."
+        },
+        "payload": {
+          "cargo_kg": {
+            "value": 37648,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "afm-wpn-kc135",
+              "wiki-kc135"
+            ],
+            "note": "83,000 lb maximum, six pallets; 37 passengers per AFM (Wikipedia: up to 80)."
+          }
+        },
+        "defensive_systems": "None listed on the pages opened beyond connectivity: Real-Time Information in the Cockpit (RTIC) networks some active-duty aircraft over Link 16/SADL; RTIC 2.0 (updated Link 16, more radios, beyond-line-of-sight) is funded for up to 103 more kits in FY2027. Treat the KC-135 as having no self-protection suite."
+      },
+      "notes": "EMPLOYMENT. Tankers hold anchor orbits or fly drag tracks outside the threat envelope and set the reach of everything else: bombers on maritime strike, land-based fighters, P-8As and, increasingly, carrier aircraft. About 75 tankers were counted in the CENTCOM area during Operation Epic Fury (open-source tally), flying from Israel, Saudi Arabia and Europe. Offload per sortie falls sharply with distance from base: the published KC-135 figure is 150,000 lb of transfer fuel at 1,500 miles one-way, and the KC-46A carries only about 6% more fuel (212,299 lb vs 200,000 lb) — its gains are flexibility (boom and drogue on one sortie, can itself be refuelled, Link 16, defensive aids, cargo), not volume. KC-46A LIMITATIONS (still open in late 2026). More than half a dozen Category 1 deficiencies have been recorded. The Remote Vision System the boom operator relies on is being replaced by RVS 2.0, now slipped to early 2028 (certification first quarter FY2028). The boom is too \"stiff\" for low-thrust receivers — the A-10 cannot hold contact — and a redesigned telescoping actuator is pending. The boom was blamed for three refuelling mishaps (reported August 2025), and a separate $10 million mishap with an F-22 was attributed to boom-operator and receiver-pilot error. Deliveries were paused in 2025 while cracks were fixed and resumed that May. Mission-capable rate 62% (FY2024); GAO reported in June 2026 that neither tanker type met availability standards in FY2019-2025, citing parts and experienced-maintainer shortages, and that \"mission capable\" tankers may not actually be able to refuel. VULNERABILITY. Airliner-size, non-manoeuvring, and concentrated on a few ramps. In the 2026 Iran war one KC-135 was destroyed in a mid-air collision (12 March) and five more were hit on the ground at Prince Sultan Air Base; some were still in depot seven months later. The KC-46A has LAIRCM, a radar warning receiver and armour; the KC-135 has essentially nothing. Neither can defeat a radar-guided long-range AAM or SAM, which is why the USAF asked in FY2027 to develop active (kinetic and non-kinetic) defences for tankers. In a peer scenario tankers must be held well back from enemy fighter sweeps and long-range missile reach, which in turn shortens the effective radius of the aircraft they support. FLEET MIX. Roughly 115 KC-46A and 365-370 KC-135R/T at end 2026, against a congressional floor of 466 tankers. The follow-on Next-Generation Air-refueling System is still undefined; the bridge is 75 more KC-46As. The KC-10 has left the inventory (it does not appear in the FY2025 year-end inventory table).",
+      "receiver_compatibility_note": "Not taken from the pages opened for this task (general knowledge, unsourced here): probe-and-drogue receivers among roster aircraft are US_FTR_FA18E, US_EW_EA18G, US_FTR_F35C, US_FTR_F35B, US_UAV_MQ25 (as receiver) and US_COD_CMV22; boom/receptacle receivers are US_MPA_P8A, US_AEW_E3, US_BMR_B1B, US_BMR_B52H, US_BMR_B2 and US_FTR_F15E. Verify before relying on it.",
+      "sources": [
+        "boeing-kc46",
+        "afm-wpn-kc46",
+        "afm-wpn-kc135",
+        "afm-almanac-2026-tai",
+        "afm-tanker-fleet-2027-budget",
+        "afm-kc46-lot13-2026",
+        "afm-kc46-rvs-2028",
+        "afm-kc46-100th-2025",
+        "afm-kc135-depot-2026",
+        "afm-kc135-boneyard-2026",
+        "afm-tanker-connectivity-2026",
+        "afm-tanker-active-defenses-2026",
+        "afm-gao-tanker-readiness-2026",
+        "afm-world-epic-fury-2026",
+        "gao-26-109154",
+        "wiki-kc46",
+        "wiki-kc135"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "afm-wpn-e3",
+      "title": "E-3 Sentry (weapons and platforms data page)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/e-3-awacs/",
+      "published": "2026",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-wpn-kc46",
+      "title": "KC-46 Pegasus (weapons and platforms data page)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/kc-46/",
+      "published": "2026",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-wpn-kc135",
+      "title": "KC-135 Stratotanker (weapons and platforms data page)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons/kc-135/",
+      "published": "2026",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-almanac-2026-tai",
+      "title": "2026 USAF & USSF Almanac Equipment: Total Aircraft Inventory (TAI)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/2026-usaf-ussf-almanac-equipment-total-aircraft-inventory-tai/",
+      "published": "2026-06-18",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-e3-damaged-2026",
+      "title": "Key E-3 AWACS Damaged in Iranian Attack on Saudi Air Base",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/key-e-3-awacs-aircraft-damaged-iranian-attack-saudi-air-base/",
+      "published": "2026-03-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-e3-options-2026",
+      "title": "What Options Does the Air Force Have for E-3 Taken Out by Iran?",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-damaged-e-3-iran-options/",
+      "published": "2026-04-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-awacs-homestretch-2025",
+      "title": "AWACS Enters the Homestretch",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/awacs-enters-the-homestretch/",
+      "published": "2025-04-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-abm-indispensable-2026",
+      "title": "With E-3s Busy Over Iran, New Report Calls E-7 'Indispensible'",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/airborne-battle-management-indispensable-awacs-iran/",
+      "published": "2026-03-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-e7-five-more-2026",
+      "title": "Meink: Air Force Has Five More E-7s Under Contract",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/meink-air-force-five-more-e-7s-under-contract/",
+      "published": "2026-04-30",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-e7-relents-2026",
+      "title": "Pentagon Relents, Seeks Funds for E-7 Wedgetail",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/pentagon-relents-seeks-funds-for-e-7-wedgetail/",
+      "published": "2026-05-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-e7-155b-2026",
+      "title": "Pentagon Finds $1.55B for E-7 Wedgetail, Mostly in Classified Budget",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/pentagon-finds-1-55b-for-e-7-wedgetail-mostly-in-classifed-budget/",
+      "published": "2026-06-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-weapons-epic-fury-2026",
+      "title": "Weapons of 'Epic Fury': Fighters, Missiles, and 'Special Capabilities'",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-of-epic-fury-fighters-missiles-and-special-capabilities/",
+      "published": "2026-03-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-world-epic-fury-2026",
+      "title": "WORLD: Epic Fury",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/world-epic-fury/",
+      "published": "2026-04-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-tanker-fleet-2027-budget",
+      "title": "How the 2027 Budget Will Change the Air Force Tanker Fleet",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-tanker-fleet-2027-budget/",
+      "published": "2026-04-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-kc46-lot13-2026",
+      "title": "Air Force Gives Boeing $2.8B Contract for More KC-46s, as Price Rises",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-boeing-2-8b-contract-more-kc-46s/",
+      "published": "2026-11-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-kc46-rvs-2028",
+      "title": "KC-46 Plan Vows Readiness Boost but Vision System Slips to 2028",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/kc-46-plan-readiness-boost-vision-system-2028/",
+      "published": "2026-05-14",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-kc46-100th-2025",
+      "title": "100th KC-46 Joins the Air Force Fleet",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/100th-kc-46-joins-air-force-fleet/",
+      "published": "2025-12-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-kc135-depot-2026",
+      "title": "Some KC-135s Damaged by Iran Still in Depot: AFMC Boss",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/kc-135s-damaged-by-iran-in-depot-afmc-head/",
+      "published": "2026-10-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-kc135-boneyard-2026",
+      "title": "KC-135 Pulled Out of Boneyard Weeks After Another Crashed in Iraq",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-kc-135-pulled-boneyard-after-crash/",
+      "published": "2026-05-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-tanker-connectivity-2026",
+      "title": "AMC Gains Momentum in Push to Equip Tankers with Better Connectivity",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/usaf-tankers-connectivity-link-16-beyond-line-of-sight/",
+      "published": "2026-07-16",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-tanker-active-defenses-2026",
+      "title": "Air Force Wants to Arm Tanker, Cargo Aircraft with Active Defenses",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-tanker-cargo-aircraft-active-defenses/",
+      "published": "2026-05-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afm-gao-tanker-readiness-2026",
+      "title": "GAO: Tanker Fleet Struggling with Readiness due to Parts Shortage, KC-46 Delays",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/gao-air-force-tanker-fleet-struggling-readiness-shortage-kc-46-delays/",
+      "published": "2026-06-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "gao-26-109154",
+      "title": "Aerial Refueling Tankers: Air Force Needs More Focused Metrics and a Risk-Based Mitigation Plan to Improve Sustainment (GAO-26-109154)",
+      "publisher": "US Government Accountability Office",
+      "url": "https://www.gao.gov/products/gao-26-109154",
+      "published": "2026-06-10",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "nato-awacs-topic",
+      "title": "AWACS: NATO's 'eyes in the sky' (NATO topic page)",
+      "publisher": "NATO",
+      "url": "https://www.nato.int/cps/en/natohq/topics_48904.htm",
+      "published": "2026",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "boeing-e7-aewc",
+      "title": "E-7 Airborne Early Warning & Control (product page)",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/patrol-early-warning-and-battle-management/e-7-aewc",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "boeing-kc46",
+      "title": "KC-46A Pegasus (product page)",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/tankers-and-transports/kc-46-pegasus",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "ng-mesa",
+      "title": "Multi-role Electronically Scanned Array (MESA) Surveillance Radar",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/air/multi-role-electronically-scanned-array-mesa-surveillance-radar",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "fas-e3",
+      "title": "E-3 Sentry (AWACS) — reproduces the USAF fact sheet, page last updated 2000",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/e-3.htm",
+      "published": "2000-04-23",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "aftech-e3awacs",
+      "title": "E-3 AWACS (Sentry) Airborne Warning and Control System",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/e3awacs/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "aftech-737aewc",
+      "title": "737 AEW&C Wedgetail Airborne Early Warning and Control Aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/737aewc/",
+      "published": "2014",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-e3-sentry",
+      "title": "Boeing E-3 Sentry",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_E-3_Sentry",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-e7-wedgetail",
+      "title": "Boeing E-7 Wedgetail",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-mesa",
+      "title": "Multi-role Electronically Scanned Array",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Multi-role_Electronically_Scanned_Array",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kc46",
+      "title": "Boeing KC-46 Pegasus",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_KC-46_Pegasus",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kc135",
+      "title": "Boeing KC-135 Stratotanker",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_KC-135_Stratotanker",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

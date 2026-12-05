@@ -1,0 +1,2782 @@
+{
+  "country": "US",
+  "category": "platforms.aircraft",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "US_FTR_FA18E",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "F/A-18E/F Super Hornet",
+      "nato_name": null,
+      "display_name": "F/A-18E/F Super Hornet (Block II / Block III)",
+      "variant_modelled": "F/A-18E (single-seat) / F/A-18F (two-seat) Block II with AN/APG-79 AESA; Block III new-build and Service Life Modification upgrades noted where they differ",
+      "role": "Twin-engine, carrier-based multirole strike fighter and the numerical backbone of every US Navy carrier air wing. It flies fleet air defence, escort, strike, maritime strike (LRASM, Harpoon), defence suppression and, with buddy stores, the air wing's organic tanking.",
+      "status": {
+        "in_service": {
+          "value": 416,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-fa18ef"
+          ],
+          "note": "416 F/A-18E/F in US Navy service plus 93 on order 'as of 2025', as given by Wikipedia citing FlightGlobal World Air Forces 2025 (active-inventory count; the FlightGlobal PDF itself was not opened). Deliveries are larger: 322 F/A-18E and 286 F/A-18F Block II were delivered 2005-2020 and 78 new-build Block III followed from September 2021. Attrition 2024-2026 (see notes) is not reflected."
+        },
+        "building_or_planned": {
+          "value": 17,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-fa18ef"
+          ],
+          "note": "Final new-build order of 17 aircraft for the US Navy announced March 2024; Boeing's St. Louis production line is to close in 2027. Figure seen only via Wikipedia (citing FlightGlobal)."
+        },
+        "first_commissioned": 2001,
+        "fleets": "Pacific Fleet and Atlantic Fleet strike fighter (VFA) squadrons - roughly 30 fleet squadrons plus fleet replacement squadrons VFA-106 and VFA-122, test squadrons VX-9/VX-23/VX-31 and the Blue Angels. Normally three or four squadrons of 10-12 aircraft in each carrier air wing.",
+        "note": "First flight November 1995; IOC September 2001 with VFA-115 (Navy fact file). Wikipedia dates fleet introduction to 1999 (first fleet replacement squadron deliveries). Block III: first two operational aircraft accepted September 2021; Block II aircraft are being raised to Block III standard through Service Life Modification (SLM)."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 18.31,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "fas-f18",
+            "wiki-fa18ef",
+            "boeing-fa18-ea18g"
+          ],
+          "note": "60 ft 1.25 in. Boeing rounds to 60.2 ft (18.3 m); the Navy fact-file text gives 60.3 ft."
+        },
+        "wingspan_m": {
+          "value": 13.62,
+          "unit": "m",
+          "min": 13.62,
+          "max": 13.68,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "fas-f18",
+            "wiki-fa18ef",
+            "boeing-fa18-ea18g"
+          ],
+          "note": "44 ft 8.5 in (13.62 m) over wingtip missiles per FAS/Wikipedia; Boeing and the Navy fact file give 44.9 ft (13.68-13.7 m). Folded width 9.32 m (FAS)."
+        },
+        "mtow_kg": {
+          "value": 29937,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-fa18-ea18g",
+            "usna-fa18-factfile",
+            "wiki-fa18ef"
+          ],
+          "note": "66,000 lb. Carrier bring-back payload 9,900 lb (F/A-18E) / 9,000 lb (F/A-18F) per Boeing."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1908,
+          "unit": "km/h",
+          "min": 1700,
+          "max": 1908,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "usna-fa18-factfile",
+            "wiki-fa18ef",
+            "boeing-fa18-ea18g"
+          ],
+          "note": "Navy fact file: Mach 1.8+; Wikipedia: 1,030 kn (about 1,908 km/h) clean at 40,000 ft. Boeing's current product page says Mach 1.6 (about 1,700 km/h at altitude, converted here). Clean-aircraft figures; with tanks and stores the aircraft is firmly subsonic-to-low-supersonic."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced cruise speed found in this research."
+        },
+        "ceiling_m": {
+          "value": 15240,
+          "unit": "m",
+          "max": 15941,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-fa18-ea18g",
+            "usna-fa18-factfile",
+            "aft-fa18ef"
+          ],
+          "note": "50,000+ ft (Boeing, Navy fact file). Wikipedia quotes 52,300 ft (15,941 m); FAS gives a 'combat ceiling' of 13,865 m."
+        },
+        "combat_radius_km": {
+          "value": 722,
+          "unit": "km",
+          "min": 372,
+          "max": 1033,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-f18",
+            "aft-fa18ef",
+            "wiki-fa18ef"
+          ],
+          "note": "390 nmi interdiction (hi-lo-lo-hi) and 410 nmi fighter escort per FAS; Airforce Technology gives 400 nm. Wikipedia (from the Standard Aircraft Characteristics) gives 558 nmi (1,033 km) hi-lo-hi with 2 x GBU-10, 1 AIM-120, 2 AIM-9 and three drop tanks, and 201-404 nmi for other profiles. Unrefuelled; strongly load- and profile-dependent."
+        },
+        "ferry_range_km": {
+          "value": 3054,
+          "unit": "km",
+          "max": 3330,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "usna-fa18-factfile",
+            "wiki-fa18ef"
+          ],
+          "note": "Navy fact file: 1,660 nmi (3,054 km) with two AIM-9 and three 480-gal tanks retained. Wikipedia quotes 1,800 nmi (3,330 km). The fact file's 'combat range' of 1,275 nmi (2,346 km) is clean plus two AIM-9 - a range, not a radius."
+        },
+        "endurance_h": {
+          "value": 2.25,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "aft-fa18ef"
+          ],
+          "note": "'Combat endurance 135 minutes' per Airforce Technology; profile not stated. Extended routinely by air refuelling."
+        },
+        "propulsion": "2 x General Electric F414-GE-400 afterburning turbofans, 22,000 lbf (98 kN) each with afterburner"
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "usna-fa18-factfile",
+          "wiki-fa18ef"
+        ],
+        "note": "F/A-18E: one pilot. F/A-18F: two (pilot and weapon systems officer)."
+      },
+      "signature": {
+        "rcs_class": "reduced",
+        "rcs_basis": "Not a stealth aircraft, but designed with signature reduction and the Block III adds further radar-cross-section treatments (Boeing, quoted by Defense News 2021). All weapons, tanks and pods are carried externally, so the operational signature with stores is that of a conventional fighter.",
+        "acoustic_class": null,
+        "acoustic_basis": "Not applicable (fixed-wing aircraft)."
+      },
+      "basing": "carrier",
+      "hardpoints": {
+        "value": 11,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-f18",
+          "boeing-fa18-ea18g",
+          "aft-fa18ef"
+        ],
+        "note": "Two wingtip (AIM-9 only), six underwing, two fuselage 'shoulder' (nacelle) stations and one centreline. Maximum external load about 17,750 lb (8,050 kg). The centreline station is normally occupied by a 480-gal tank or the IRST21 tank/sensor; one shoulder station normally carries the ATFLIR pod."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_APG79",
+          "count": 1,
+          "note": "Raytheon AN/APG-79 AESA fire-control radar; standard on Block II/III and retrofitted to 135 Block I aircraft."
+        },
+        {
+          "sensor_id": "US_EO_IRST21",
+          "count": 1,
+          "note": "AN/ASG-34 IRST21 long-wave infrared search and track, built into the nose of an FPU-13 centreline fuel tank. Block II version: IOC announced early 2025 after years of delay and quality problems; full-rate production contract October 2025. Passive long-range detection, valuable against low-RCS targets and under heavy jamming."
+        },
+        {
+          "sensor_id": "US_EO_ATFLIR",
+          "count": 1,
+          "note": "AN/ASQ-228 ATFLIR targeting pod on a fuselage shoulder station (Litening pod also tested from 2022)."
+        },
+        {
+          "sensor_id": "US_DATALINK_CEC",
+          "count": 1,
+          "note": "Link 16 (MIDS); Block III adds TTNT and the DTP-N processor for networked targeting. Shooter node in NIFC-CA, launching on E-2D or F-35 tracks."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "US_GUN_M61A2",
+          "launcher": "internal nose mount",
+          "rounds": {
+            "value": 412,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-fa18ef"
+            ],
+            "note": "M61A2 20 mm Vulcan confirmed by Airforce Technology (4,000/6,000 rpm selectable, linkless feed); the 412-round figure is from Wikipedia only."
+          },
+          "note": "Fixed gun, all variants."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "FAD_AIM174",
+          "name": "Long-range fleet air defence (AIM-174B)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "US_AAM_AIM174",
+              "count": 4
+            },
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 3
+            },
+            {
+              "weapon_id": "US_AAM_AIM9X",
+              "count": 2
+            }
+          ],
+          "basis": "Observed: a VX-9 F/A-18F photographed September 2024 with four (inert, captive) AIM-174B, three AIM-120, two AIM-9X, centreline IRST and ATFLIR (The War Zone). The Navy confirmed in July 2024 that the air-launched SM-6 is 'operationally deployed' (first seen with CVW-2 on USS Carl Vinson). Fleet photographs from RIMPAC 2024 show the missile on the wing stations of CVW-2 jets; four is the demonstrated maximum, not a confirmed routine fleet load.",
+          "sources": [
+            "twz-fa18-aim174b-load-2024",
+            "navalnews-aim174b-2024",
+            "navalnews-cvw2-awotf-2024"
+          ]
+        },
+        {
+          "id": "CAP_STD",
+          "name": "Combat air patrol / escort (AMRAAM-Sidewinder)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 5
+            },
+            {
+              "weapon_id": "US_AAM_AIM9X",
+              "count": 4
+            }
+          ],
+          "basis": "Stated: Wikipedia, citing the Navy's NAVPLAN 2024 material, describes a combat-flown configuration of four AIM-9X and five AIM-120 (used against Houthi drones and missiles); the maximum quoted fighter-escort load is seven AIM-120 plus two AIM-9.",
+          "sources": [
+            "wiki-fa18ef"
+          ]
+        },
+        {
+          "id": "ASUW_LRASM",
+          "name": "Maritime strike (LRASM)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_LRASM",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_AAM_AIM9X",
+              "count": 2
+            }
+          ],
+          "basis": "LRASM entered service on the F/A-18E/F in 2019 (The War Zone) and Super Hornets fired it in Indo-Pacific drills in summer 2026 (Naval News). The per-aircraft count of two, with external tanks, is an ANALYST ASSUMPTION - no source opened in this research states the standard LRASM load.",
+          "sources": [
+            "navalnews-lrasm-500-2026",
+            "navalnews-p8-lrasm-flight-2025",
+            "twz-p8-weapons-2020"
+          ]
+        },
+        {
+          "id": "ASUW_HARPOON",
+          "name": "Anti-ship (Harpoon / SLAM-ER)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_HARPOON",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_ASM_SLAMER",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_AAM_AIM9X",
+              "count": 2
+            }
+          ],
+          "basis": "Harpoon and SLAM/SLAM-ER are listed in the Navy fact file weapons list; the mix and counts are an analyst assumption.",
+          "sources": [
+            "usna-fa18-factfile",
+            "aft-fa18ef"
+          ]
+        },
+        {
+          "id": "SEAD",
+          "name": "Defence suppression (AARGM)",
+          "role": "SEAD",
+          "weapons": [
+            {
+              "weapon_id": "US_ARM_AARGMER",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_AAM_AIM9X",
+              "count": 2
+            }
+          ],
+          "basis": "HARM is in the Navy fact file weapons list; AGM-88G AARGM-ER integration on the Super Hornet is reported by Wikipedia and Naval News (deliveries from FY2024). Counts are an analyst assumption.",
+          "sources": [
+            "usna-fa18-factfile",
+            "wiki-fa18ef",
+            "navalnews-cvw2-awotf-2024"
+          ]
+        },
+        {
+          "id": "STRIKE_PGM",
+          "name": "Land / littoral strike (JSOW, JDAM, laser-guided bombs)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_JSOW",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_ASM_MAVERICK",
+              "count": 4
+            },
+            {
+              "weapon_id": "US_AAM_AIM9X",
+              "count": 2
+            }
+          ],
+          "basis": "JSOW, JDAM, Paveway and Maverick are in the Navy fact file weapons list (US_ASM_MAVERICK is the roster's reference id for Maverick / LGB / JDAM-class weapons). Counts are an analyst assumption.",
+          "sources": [
+            "usna-fa18-factfile"
+          ]
+        },
+        {
+          "id": "TANKER",
+          "name": "Buddy tanker",
+          "role": "TANKER",
+          "weapons": [],
+          "basis": "Since the S-3 retired, air-wing tanking has been done by Super Hornets (Wikipedia, carrier air wing); up to four 480-gal external tanks are quoted, plus a buddy refuelling store. This consumes strike-fighter sorties and airframe life and is the task the MQ-25 is meant to take over.",
+          "sources": [
+            "wiki-cvw",
+            "wiki-fa18ef"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT: the Super Hornet is the air wing's 'truck' - three or four squadrons (10-12 aircraft each; typically one or two F/A-18F and the rest F/A-18E) fly everything from CAP to maritime strike and tanking. In the 'Air Wing of the Future' it is the long-range missile shooter, carrying AIM-174B and LRASM and launching on tracks from E-2D and F-35C. BLOCK III: 78 new-build aircraft ordered 2019 (first operational pair delivered September 2021) with a 10,000-hour airframe (versus 6,000), large-area touchscreen cockpit, TTNT datalink, DTP-N processor (17 times the computing power of the old mission computer), added RCS treatments and provision for IRST; the conformal fuel tanks originally pitched were dropped as standard fit in 2021. Block II aircraft get the same avionics during Service Life Modification (6,000 to 7,500 hours in phase one, 10,000 hours plus Block III kit from 2023; about 35-40 aircraft a year); the Navy has said it does not plan to put the whole Block II force, or any Block I, through SLM. LIMITATIONS: no stealth and all stores external; unrefuelled combat radius of roughly 390-560 nmi is short for the Western Pacific, so the carrier must close or burn tanker sorties; the IRST sits in the centreline tank (the pilot keeps tank and sensor together); centreline and one shoulder station are usually taken by fuel/sensors. COMBAT RECORD 2023-2026 (per Wikipedia and its cited press): shot down Houthi drones and missiles from December 2023 and struck Yemen from January 2024; one F/A-18F was shot down in error by USS Gettysburg on 22 December 2024 (crew survived); USS Harry S. Truman lost an F/A-18E overboard on 28 April 2025 during a hard evasive turn and an F/A-18F to an arresting-gear failure on 6 May 2025; an F/A-18F from USS Nimitz was lost in the South China Sea on 26 October 2025. Iran claimed a US F/A-18 shot down near Chabahar in March 2026 during US operations against Iran; CENTCOM denied it. Production ends in 2027; upgraded aircraft will keep entering the fleet well into the 2030s and the type will serve alongside the F-35C until a successor (F/A-XX) arrives.",
+      "sources": [
+        "usna-fa18-factfile",
+        "boeing-fa18-ea18g",
+        "fas-f18",
+        "aft-fa18ef",
+        "wiki-fa18ef",
+        "wiki-cvw",
+        "navalnews-aim174b-2024",
+        "twz-fa18-aim174b-load-2024",
+        "defensenews-blk3-2021",
+        "aviationist-blk3-slm-2023",
+        "ukdj-irst21-ioc-2025",
+        "navalnews-irst21-frp-2025",
+        "navalnews-cvw2-awotf-2024",
+        "navalnews-lrasm-500-2026",
+        "navalnews-p8-lrasm-flight-2025",
+        "twz-p8-weapons-2020"
+      ]
+    },
+    {
+      "id": "US_EW_EA18G",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "EW",
+      "class_name": "EA-18G Growler",
+      "nato_name": null,
+      "display_name": "EA-18G Growler",
+      "variant_modelled": "EA-18G with AN/ALQ-218 receivers, AN/ALQ-99 tactical jamming pods and (from 2024) AN/ALQ-249 Next Generation Jammer Mid-Band",
+      "role": "Two-seat airborne electronic attack derivative of the F/A-18F. It jams and deceives radars and communications in the stand-off and escort roles, geolocates emitters with its ALQ-218 receivers, and kills them with AARGM. It is the only dedicated tactical jamming aircraft in US service and supports joint as well as naval forces.",
+      "status": {
+        "in_service": {
+          "value": 153,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-ea18g"
+          ],
+          "note": "153 in US Navy service per Wikipedia citing FlightGlobal World Air Forces 2025; 172 built in total as of October 2021 (Wikipedia infobox). Wikipedia lists US losses since: one in October 2024 (Mount Rainier, crew killed), one in February 2025 (San Diego Bay), two in a mid-air collision in May 2026 and a carrier landing mishap in September 2026, so the December 2026 figure is probably a few lower."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-ea18g"
+          ],
+          "note": "Wikipedia gives production as ended (infobox: produced 2004-2019); no new US orders identified. Modernisation continues instead (NGJ pods, Growler Block II avionics)."
+        },
+        "first_commissioned": 2009,
+        "fleets": "Home base NAS Whidbey Island, Washington. Units listed by Wikipedia: VAQ-129 (replacement squadron) through VAQ-144, reserve VAQ-209, plus test squadrons - a mix of carrier-deploying and land-based (expeditionary) squadrons.",
+        "note": "IOC 22 September 2009; first combat over Libya in 2011 (Wikipedia). A carrier VAQ squadron now deploys with seven aircraft (five before the early 2020s)."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 18.31,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "usna-ea18g",
+            "boeing-fa18-ea18g",
+            "wiki-ea18g"
+          ]
+        },
+        "wingspan_m": {
+          "value": 13.62,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "usna-ea18g",
+            "wiki-ea18g",
+            "boeing-fa18-ea18g"
+          ],
+          "note": "Including the wingtip AN/ALQ-218 pods; Boeing rounds to 44.9 ft (13.7 m)."
+        },
+        "mtow_kg": {
+          "value": 29964,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "usna-ea18g",
+            "wiki-ea18g"
+          ],
+          "note": "66,000 lb. Recovery (carrier landing) weight 48,000 lb (21,772 kg) per Boeing; empty weight about 15,011 kg."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1908,
+          "unit": "km/h",
+          "max": 1960,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "boeing-fa18-ea18g",
+            "wiki-ea18g",
+            "aft-ea18g"
+          ],
+          "note": "Boeing: Mach 1.8; Wikipedia: about 1,030 kn (1,908 km/h) at 40,000 ft; Airforce Technology prints 1,960 km/h. Clean-airframe figure - a Growler carrying three jamming pods, two tanks and missiles is a subsonic aircraft in practice."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced cruise speed found in this research."
+        },
+        "ceiling_m": {
+          "value": 15240,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-fa18-ea18g",
+            "aft-ea18g"
+          ],
+          "note": "50,000+ ft."
+        },
+        "combat_radius_km": {
+          "value": 722,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-ea18g"
+          ],
+          "note": "Wikipedia quotes 390 nmi for an 'interdiction' profile, a figure inherited from the Super Hornet. No official radius with a full jamming-pod load is published; treat as indicative. Airforce Technology quotes a 'range' of 1,570 km with external tanks."
+        },
+        "ferry_range_km": {
+          "value": 3330,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-ea18g"
+          ],
+          "note": "1,800 nmi without ordnance (Wikipedia)."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced figure; extended by air refuelling."
+        },
+        "propulsion": "2 x General Electric F414-GE-400 afterburning turbofans, 22,000 lbf (98 kN) each with afterburner"
+      },
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "usna-ea18g",
+          "aft-ea18g"
+        ],
+        "note": "Pilot and electronic warfare officer in tandem."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Super Hornet airframe carrying large external jamming pods, tanks and missiles; and when jamming it is by definition a powerful emitter. Qualitative assessment.",
+        "acoustic_class": null,
+        "acoustic_basis": "Not applicable (fixed-wing aircraft)."
+      },
+      "basing": "carrier_and_land",
+      "hardpoints": {
+        "value": 9,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "usna-ea18g",
+          "wiki-ea18g"
+        ],
+        "note": "Nine weapon stations: six underwing and three under the fuselage. The Super Hornet's two wingtip Sidewinder rails are replaced by fixed ALQ-218 receiver pods, and the gun is removed, so the Growler carries no AIM-9 and no gun."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_ESM_ALQ218",
+          "count": 1,
+          "note": "AN/ALQ-218(V)2 wideband receiver (wingtip pods plus airframe antennas) for detection, identification and geolocation of emitters; cues the jamming pods and AARGM. This roster id also covers the AN/ALQ-99 pods and the AN/ALQ-249 Next Generation Jammer."
+        },
+        {
+          "sensor_id": "US_RADAR_APG79",
+          "count": 1,
+          "note": "AN/APG-79 AESA, as in the Super Hornet Block II."
+        },
+        {
+          "sensor_id": "US_DATALINK_CEC",
+          "count": 1,
+          "note": "Link 16; INCANS interference cancellation lets the crew use UHF voice while jamming. TTNT, DTP-N and SATCOM are being added under the Growler modernisation ('Block II') effort."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "AEA_ALQ99",
+          "name": "Electronic attack - legacy pods (3 x AN/ALQ-99, 2 x 480-gal tanks)",
+          "role": "EW",
+          "weapons": [
+            {
+              "weapon_id": "US_ARM_AARGMER",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 2
+            }
+          ],
+          "basis": "Airforce Technology gives two AGM-88 and two AIM-120 with ALQ-99 low- and high-band pods under the wings/fuselage. The exact pod count (normally up to three, with two external tanks) is an analyst assumption from standard practice; the AIM-120s ride the fuselage shoulder stations.",
+          "sources": [
+            "aft-ea18g",
+            "wiki-ea18g"
+          ]
+        },
+        {
+          "id": "AEA_NGJ",
+          "name": "Electronic attack - 2 x AN/ALQ-249 NGJ-MB plus centreline ALQ-99 low-band pod",
+          "role": "EW",
+          "weapons": [
+            {
+              "weapon_id": "US_ARM_AARGMER",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 2
+            }
+          ],
+          "basis": "Observed: VAQ-133 Growlers flew from USS Abraham Lincoln in 2024 with two NGJ-MB pods (US Navy photo published by The Aviationist). Retention of a legacy low-band ALQ-99 on the centreline is an analyst assumption, because the NGJ Low-Band pod is not yet fielded.",
+          "sources": [
+            "aviationist-vaq133-ngj-2024",
+            "navalnews-ngjmb-ioc-2025",
+            "navalnews-cvw2-awotf-2024"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT: one VAQ squadron of seven Growlers per carrier air wing (VAQ-133 took seven aircraft and 18 aircrew on its 2024 cruise), plus land-based expeditionary squadrons that support joint forces. Flies stand-off jamming outside the threat envelope or escort jamming with the strike package; its receivers also make it a valuable passive targeting sensor against emitting ships and SAM sites. NGJ-MB (AN/ALQ-249) first deployed and was used in combat with VAQ-133 aboard USS Abraham Lincoln (July-December 2024); IOC was declared in December 2024. Naval News describes the pod as having AESA arrays and roughly ten times the power of the ALQ-99, with far more simultaneous targets and techniques; the ALQ-99 remains in widespread use and the Low-Band NGJ pod is still in development. WEAPONS: no gun and no Sidewinders; self-defence rests on two AIM-120 and its own jamming. AARGM can also be fired at coordinates: a Growler from USS Dwight D. Eisenhower destroyed a Houthi Mi-24 on the ground with an AGM-88E in early 2024 (first combat use of AARGM), and a VAQ-130 Growler scored the type's first air-to-air kill, a Houthi drone, on the same deployment. Wikipedia reports Growlers were probably involved in the January 2026 US operation in Venezuela (not officially confirmed). LIMITATIONS: small, heavily tasked fleet with no production line; heavy external load cuts speed, radius and manoeuvre; jamming reveals its presence and bearing.",
+      "sources": [
+        "usna-ea18g",
+        "boeing-fa18-ea18g",
+        "aft-ea18g",
+        "wiki-ea18g",
+        "wiki-cvw",
+        "aviationist-vaq133-ngj-2024",
+        "navalnews-ngjmb-ioc-2025",
+        "navalnews-cvw2-awotf-2024",
+        "twz-ea18g-mi24-2024",
+        "twz-ea18g-airkill-2024",
+        "defensenews-blk3-2021"
+      ]
+    },
+    {
+      "id": "US_FTR_F35C",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "F-35C Lightning II",
+      "nato_name": null,
+      "display_name": "F-35C Lightning II (carrier variant)",
+      "variant_modelled": "F-35C (CV / CATOBAR) in fleet service with US Navy VFA and US Marine Corps VMFA squadrons, Block 3F / early TR-3 standard",
+      "role": "Single-seat, single-engine low-observable carrier strike fighter with a larger folding wing, strengthened gear and the largest internal fuel load of the F-35 family. In the air wing it is the penetrating strike aircraft and, above all, the forward passive/active sensor that finds and tracks targets for other shooters.",
+      "status": {
+        "in_service": {
+          "value": 111,
+          "unit": "count",
+          "min": 90,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "aviationist-100th-f35c-2024",
+            "crs-r48304"
+          ],
+          "note": "Dated figures only. CRS: 90 F-35Cs in US service as of July 2024. Lockheed Martin announced the 100th F-35C delivery in December 2024; the F-16.net database cited by The Aviationist counted 111 delivered by then (Navy and Marine Corps together; the Marines held 52 F-35C in early 2025). Deliveries have continued through 2025-2026, so the December 2026 inventory is higher; no reliable current count was found."
+        },
+        "building_or_planned": {
+          "value": 413,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "crs-r48304",
+            "navalnews-usmc-avplan-2025"
+          ],
+          "note": "Programme-of-record TOTAL, not remaining: 273 for the Navy (CRS) plus 140 for the Marine Corps after the 2025 Marine Aviation Plan doubled the Marine F-35C objective from 67 (and cut the F-35B objective from 353 to 280)."
+        },
+        "first_commissioned": 2019,
+        "fleets": "Navy squadrons identified in the sources include VFA-97 (USS Carl Vinson, CVW-2), VFA-147 (CVW-5, forward-deployed at MCAS Iwakuni, Japan) and VFA-86; Marine VMFA-314 has deployed aboard USS Abraham Lincoln. One F-35C squadron per equipped air wing.",
+        "note": "Navy IOC 28 February 2019; first operational carrier deployment 2021 aboard USS Carl Vinson (one Naval News article dates it to 2020). As of December 2026 USS Gerald R. Ford does not embark F-35Cs; the first F-35C launches and recoveries on a Ford-class ship took place aboard PCU John F. Kennedy (CVN-79) in October 2026, ahead of that ship's planned 2027 entry into service."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 15.7,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "lm-f35c-card-2023",
+            "usna-f35c"
+          ],
+          "note": "51.5 ft."
+        },
+        "wingspan_m": {
+          "value": 13.1,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "lm-f35c-card-2023",
+            "usna-f35c"
+          ],
+          "note": "43 ft; wing area 668 sq ft (62.1 m2). Outer wing panels fold."
+        },
+        "mtow_kg": {
+          "value": 31800,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-f35"
+          ],
+          "note": "'70,000 lb class' (Wikipedia variant table). Empty weight 34,581 lb (15,686 kg) per the same table. Internal fuel 19,200 lb (8,708 kg) on Lockheed Martin's 2023 card (older fact sheets: 19,750 lb); weapons payload 18,000 lb (8,160 kg)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1960,
+          "unit": "km/h",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "lm-f35c-card-2023",
+            "crs-r48304",
+            "wiki-f35"
+          ],
+          "note": "Mach 1.6 (Lockheed Martin, CRS); the km/h value is Wikipedia's conversion at altitude. Achievable with a full internal weapon load."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No official cruise speed published."
+        },
+        "ceiling_m": {
+          "value": 15240,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-f35"
+          ],
+          "note": "50,000 ft, as quoted by Wikipedia for the F-35 family."
+        },
+        "combat_radius_km": {
+          "value": 1100,
+          "unit": "km",
+          "min": 1100,
+          "max": 1241,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "lm-f35c-card-2023",
+            "usna-f35c",
+            "crs-r48304",
+            "wiki-f35"
+          ],
+          "note": "Lockheed Martin: greater than 600 nmi (1,100 km) on internal fuel. Wikipedia's variant table quotes 670 nmi (1,241 km). CRS gives 450-600 nmi across the three variants. No external fuel tanks are cleared, so reach beyond this depends on tankers (MQ-25 in future)."
+        },
+        "ferry_range_km": {
+          "value": 2200,
+          "unit": "km",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "lm-f35c-card-2023",
+            "usna-f35c"
+          ],
+          "note": "Range greater than 1,200 nmi (2,200 km) on internal fuel - the published 'range' figure, used here in place of a ferry range because the aircraft has no drop tanks."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "propulsion": "1 x Pratt & Whitney F135-PW-100 afterburning turbofan; 40,000 lb maximum / 25,000 lb military thrust per Lockheed Martin (Wikipedia quotes 43,000 / 28,000 lbf)"
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-f35"
+        ]
+      },
+      "signature": {
+        "rcs_class": "very_low",
+        "rcs_basis": "Purpose-designed low-observable shaping and coatings with internal weapon bays (CRS: stealth coatings and shaping, internal weapons bay). Signature is optimised against higher-frequency fire-control radars; carrying weapons on the six external wing stations forfeits most of the advantage.",
+        "acoustic_class": null,
+        "acoustic_basis": "Not applicable (fixed-wing aircraft)."
+      },
+      "basing": "carrier",
+      "hardpoints": {
+        "value": 10,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-f35"
+        ],
+        "note": "Four internal stations (two per bay: an outboard station rated to 2,500 lb and an inboard air-to-air station) plus six external wing stations (inner 5,000 lb, middle 2,500 lb, outer rail for AIM-9X); 5,700 lb internal / 15,000 lb external / 18,000 lb total per Wikipedia. A centreline station takes the gun pod. The 18,000 lb payload is confirmed by Lockheed Martin."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_APG81",
+          "count": 1,
+          "note": "AN/APG-81 AESA radar; this roster id also covers the AN/AAQ-40 EOTS electro-optical targeting system and the AN/AAQ-37 DAS spherical infrared system. The AN/APG-85 is planned for Block 4 aircraft."
+        },
+        {
+          "sensor_id": "US_ESM_ASQ239",
+          "count": 1,
+          "note": "AN/ASQ-239 electronic warfare / passive RF suite - a major part of the aircraft's value as a silent sensor."
+        },
+        {
+          "sensor_id": "US_DATALINK_CEC",
+          "count": 1,
+          "note": "MADL low-probability-of-intercept link between F-35s plus Link 16 (AN/ASQ-242 CNI suite); acts as a forward sensor node for NIFC-CA style engagements."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "US_GUN_GAU22",
+          "launcher": "external centreline multi-mission pod (optional; not internal as on the F-35A)",
+          "rounds": {
+            "value": 220,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-f35"
+            ],
+            "note": "25 mm GAU-22/A four-barrel cannon in a Terma pod, 220 rounds (Wikipedia)."
+          },
+          "note": "Rarely a factor in a maritime scenario."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "LO_STRIKE",
+          "name": "Low-observable strike (internal only)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_MAVERICK",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 2
+            }
+          ],
+          "basis": "Standard internal load of two AIM-120 plus two 2,000-lb class JDAM (GBU-31), the most common F-35 munition as of 2022 (Wikipedia; outboard internal stations rated to 2,500 lb on the F-35A/C). US_ASM_MAVERICK is the roster's reference id for JDAM / laser-guided bombs.",
+          "sources": [
+            "wiki-f35"
+          ]
+        },
+        {
+          "id": "LO_CAP",
+          "name": "Low-observable counter-air (internal only)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 4
+            }
+          ],
+          "basis": "Four AIM-120 internally is the current maximum (Wikipedia; six internal air-to-air missiles are a Block 4 goal). AIM-260 JATM integration is in progress.",
+          "sources": [
+            "wiki-f35"
+          ]
+        },
+        {
+          "id": "CAP_EXT",
+          "name": "Counter-air / counter-drone with external Sidewinders",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 4
+            },
+            {
+              "weapon_id": "US_AAM_AIM9X",
+              "count": 2
+            }
+          ],
+          "basis": "Observed: an F-35C aboard USS Carl Vinson with a live AIM-9X on an outer wing rail in April 2025, when Navy F-35Cs were shooting down Houthi drones (The War Zone). Count of two AIM-9X is the rail maximum, assumed.",
+          "sources": [
+            "twz-f35c-drones-2025",
+            "wiki-f35"
+          ]
+        },
+        {
+          "id": "ASUW_LRASM_PROJECTED",
+          "name": "Maritime strike with external LRASM (PROJECTED - not fielded as of December 2026)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_LRASM",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 2
+            }
+          ],
+          "basis": "LRASM is too large for the bays and is being certified for external carriage: an F-35C flight test was photographed in September 2025, and Naval News reported in December 2026 that work to equip the F-35 was still ongoing. Count of two (inner wing stations) is an analyst assumption. External carriage gives up low observability.",
+          "sources": [
+            "navalnews-p8-lrasm-flight-2025",
+            "navalnews-lrasm-500-2026"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT: one squadron per equipped air wing, initially ten aircraft and planned to grow to fourteen (Wikipedia, carrier air wing); Marine VMFA squadrons fill the slot in some wings. Doctrine uses the F-35C as the penetrating, emission-controlled sensor that passes tracks by MADL/Link 16 to Super Hornets carrying AIM-174B and LRASM and to Aegis ships, as well as a first-day strike aircraft against defended targets. STRENGTHS: low observability, sensor fusion (APG-81, EOTS, DAS, ASQ-239), the longest unrefuelled radius in the air wing (over 600 nmi). LIMITATIONS: only four internal weapon stations; no fielded stand-off anti-ship weapon as of December 2026 (LRASM external carriage still in integration; the Joint Strike Missile - two internal, four external - is listed by Wikipedia only as 'being integrated'); AARGM-ER internal carriage is a Block 4 item; no gun unless the pod is fitted; 7.5 g limit; not yet embarked on Ford-class carriers. COMBAT RECORD: Marine F-35Cs of VMFA-314 flying from USS Abraham Lincoln struck Houthi weapons-storage sites in Yemen on 9-10 November 2024 (the variant's combat debut); Navy F-35Cs of VFA-97 from USS Carl Vinson shot down Houthi drones and struck targets in Yemen from April 2025. PROGRAMME STATE (applies to all F-35 variants): deliveries were halted from July 2023 to July 2024 by the Technology Refresh 3 (TR-3) computing upgrade and resumed with a truncated software load; GAO reported in September 2025 that all 110 aircraft delivered in 2024 were late (238 days on average) and that Block 4 - which carries most new weapons - has been cut in scope and will not complete before 2031, with capabilities that need the engine core upgrade slipping to about 2033. GAO's June 2026 sustainment report puts the US fleet at more than 800 aircraft with a fleet-wide mission-capable rate of 44 percent and a full-mission-capable rate of 25 percent in FY2025. A simulation should not assume high sortie availability.",
+      "sources": [
+        "lm-f35c-card-2023",
+        "usna-f35c",
+        "crs-r48304",
+        "wiki-f35",
+        "wiki-cvw",
+        "navalnews-usmc-avplan-2025",
+        "aviationist-100th-f35c-2024",
+        "twz-f35c-houthi-2024",
+        "twz-f35c-drones-2025",
+        "navalnews-f35c-cvn79-2026",
+        "navalnews-p8-lrasm-flight-2025",
+        "navalnews-lrasm-500-2026",
+        "navalnews-cvw2-awotf-2024",
+        "gao-25-107632",
+        "gao-26-108113",
+        "breakingdefense-f35-block4-2025"
+      ]
+    },
+    {
+      "id": "US_FTR_F35B",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "F-35B Lightning II",
+      "nato_name": null,
+      "display_name": "F-35B Lightning II (STOVL variant)",
+      "variant_modelled": "F-35B (short take-off / vertical landing) in US Marine Corps service, flown from America- and Wasp-class amphibious assault ships and austere shore bases",
+      "role": "Single-seat low-observable STOVL strike fighter. A shaft-driven lift fan and swivelling nozzle let it fly from amphibious assault ships and short or improvised strips; the price is about a third less internal fuel, smaller outboard bay stations and a lower g limit than the other variants. It gives an amphibious ready group - or an assault ship used as a light carrier - its own fifth-generation air wing.",
+      "status": {
+        "in_service": {
+          "value": 183,
+          "unit": "count",
+          "min": 150,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navalnews-usmc-avplan-2025",
+            "crs-r48304"
+          ],
+          "note": "183 F-35B in Marine Corps inventory per the 2025 Marine Aviation Plan (February 2025), up from 150 in July 2024 (CRS). Later deliveries, and the loss of an F-35B in a crash at MCAS Miramar on 31 July 2026 (reported via Wikipedia), are not reflected."
+        },
+        "building_or_planned": {
+          "value": 280,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navalnews-usmc-avplan-2025",
+            "crs-r48304"
+          ],
+          "note": "Programme-of-record TOTAL, not remaining: 280 F-35B after the 2025 Marine Aviation Plan (previously 353, the figure still used in the December 2024 CRS report). Total Marine F-35 buy stays at 420 (280 B + 140 C)."
+        },
+        "first_commissioned": 2015,
+        "fleets": "US Marine Corps VMFA squadrons, including squadrons forward-deployed at MCAS Iwakuni, Japan; training squadron VMFAT-501 at MCAS Beaufort. Squadrons are moving to 12 primary aircraft each.",
+        "note": "Marine Corps IOC 31 July 2015. First combat employment in 2018 from USS Essex; first strike 27 September 2018 against a Taliban target in Afghanistan (Wikipedia)."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 15.6,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "lm-f35b-card-2023",
+            "wiki-f35"
+          ],
+          "note": "51.2 ft."
+        },
+        "wingspan_m": {
+          "value": 10.7,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "lm-f35b-card-2023",
+            "wiki-f35"
+          ],
+          "note": "35 ft; wing area 460 sq ft (42.7 m2)."
+        },
+        "mtow_kg": {
+          "value": 27200,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-f35"
+          ],
+          "note": "'60,000 lb class' (Wikipedia variant table); empty weight 32,472 lb (14,729 kg). Internal fuel 13,100 lb (5,942 kg) on Lockheed Martin's 2023 card (older figure 13,500 lb); weapons payload 15,000 lb (6,800 kg). Vertical-landing bring-back weight is far lower than MTOW and limits what can be brought back aboard."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1960,
+          "unit": "km/h",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "lm-f35b-card-2023",
+            "crs-r48304",
+            "wiki-f35"
+          ],
+          "note": "Mach 1.6 (Lockheed Martin, CRS); km/h is Wikipedia's conversion at altitude."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No official cruise speed published."
+        },
+        "ceiling_m": {
+          "value": 15240,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-f35"
+          ],
+          "note": "50,000 ft, as quoted by Wikipedia for the F-35 family."
+        },
+        "combat_radius_km": {
+          "value": 833,
+          "unit": "km",
+          "min": 833,
+          "max": 935,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "lm-f35b-card-2023",
+            "crs-r48304",
+            "wiki-f35"
+          ],
+          "note": "Lockheed Martin: greater than 450 nmi (833 km) on internal fuel; CRS gives 450 nmi as the low end of the F-35 family range; Wikipedia's table quotes 505 nmi (935 km). Short take-off from a ship; no external tanks."
+        },
+        "ferry_range_km": {
+          "value": 1667,
+          "unit": "km",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "lm-f35b-card-2023"
+          ],
+          "note": "Range greater than 900 nmi (1,667 km) on internal fuel - the published 'range' figure, used in place of a ferry range."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "propulsion": "1 x Pratt & Whitney F135-PW-600 with shaft-driven LiftFan and three-bearing swivel nozzle; 38,000 lb maximum / 26,000 lb military / 40,500 lb vertical thrust (Lockheed Martin)"
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-f35"
+        ]
+      },
+      "signature": {
+        "rcs_class": "very_low",
+        "rcs_basis": "Same low-observable shaping, coatings and internal carriage as the other F-35 variants (CRS). External stores compromise it.",
+        "acoustic_class": null,
+        "acoustic_basis": "Not applicable (fixed-wing aircraft)."
+      },
+      "basing": "carrier_and_land",
+      "hardpoints": {
+        "value": 10,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-f35"
+        ],
+        "note": "Four internal plus six external wing stations as on the other variants, but the F-35B's outboard internal stations and middle wing stations are limited to 1,500 lb (Wikipedia), which restricts internal bombs to the 1,000-lb class. A centreline station takes the gun pod. Total weapons payload 15,000 lb (Lockheed Martin)."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_APG81",
+          "count": 1,
+          "note": "AN/APG-81 AESA radar, with AN/AAQ-40 EOTS and AN/AAQ-37 DAS (same roster id)."
+        },
+        {
+          "sensor_id": "US_ESM_ASQ239",
+          "count": 1,
+          "note": "AN/ASQ-239 electronic warfare / passive RF suite."
+        },
+        {
+          "sensor_id": "US_DATALINK_CEC",
+          "count": 1,
+          "note": "MADL and Link 16 (AN/ASQ-242 CNI suite)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "US_GUN_GAU22",
+          "launcher": "external centreline multi-mission pod (optional)",
+          "rounds": {
+            "value": 220,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-f35"
+            ],
+            "note": "25 mm GAU-22/A in a Terma pod, 220 rounds (Wikipedia)."
+          },
+          "note": "Used for close air support; rarely relevant at sea."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "LO_STRIKE",
+          "name": "Low-observable strike (internal only)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_MAVERICK",
+              "count": 2
+            },
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 2
+            }
+          ],
+          "basis": "Two AIM-120 plus two 1,000-lb class guided bombs; the F-35B's outboard internal stations are limited to 1,500 lb (Wikipedia), so it cannot carry 2,000-lb weapons internally. US_ASM_MAVERICK is the roster's reference id for JDAM / laser-guided bombs.",
+          "sources": [
+            "wiki-f35"
+          ]
+        },
+        {
+          "id": "LO_CAP",
+          "name": "Low-observable counter-air (internal only)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 4
+            }
+          ],
+          "basis": "Four AIM-120 internally (Wikipedia gives four internal AMRAAM as the current maximum for the family).",
+          "sources": [
+            "wiki-f35"
+          ]
+        },
+        {
+          "id": "CAP_EXT",
+          "name": "Counter-air with external Sidewinders",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 4
+            },
+            {
+              "weapon_id": "US_AAM_AIM9X",
+              "count": 2
+            }
+          ],
+          "basis": "AIM-9X is carried only on the outer wing rails (Wikipedia). Counts are the station maximum, assumed.",
+          "sources": [
+            "wiki-f35"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT: Marine F-35B detachments embark on America-class (LHA) and Wasp-class (LHD) amphibious assault ships as part of a Marine Expeditionary Unit, and the same aircraft disperse ashore to short or improvised strips under the Marines' island-based expeditionary concepts; US F-35Bs have also operated from the Japanese helicopter carrier JS Kaga (2024-2025). They give an amphibious group organic air defence, strike and - most valuable at sea - a stealthy sensor that can cue the group's ships. WHAT A SIMULATION SHOULD CAPTURE: shortest legs of the F-35 family (greater than 450 nmi radius, about 13,100 lb internal fuel), 7 g limit, smaller internal bombs (1,000-lb class), no catapult or arresting gear needed but vertical recovery limits bring-back weight, and an amphibious ship has no E-2D or Growler, so the F-35B's own sensors are the group's airborne early warning. No stand-off anti-ship missile is fielded on the F-35B as of December 2026: LRASM integration for 'F-35B/C' is reported as ongoing (external carriage only). The 2025 Marine Aviation Plan shifted the Marine buy toward the F-35C (F-35B objective cut from 353 to 280) while raising squadrons to 12 aircraft. PROGRAMME STATE (applies to all F-35 variants): deliveries were halted from July 2023 to July 2024 by the Technology Refresh 3 (TR-3) computing upgrade and resumed with a truncated software load; GAO reported in September 2025 that all 110 aircraft delivered in 2024 were late (238 days on average) and that Block 4 - which carries most new weapons - has been cut in scope and will not complete before 2031, with capabilities that need the engine core upgrade slipping to about 2033. GAO's June 2026 sustainment report puts the US fleet at more than 800 aircraft with a fleet-wide mission-capable rate of 44 percent and a full-mission-capable rate of 25 percent in FY2025. A simulation should not assume high sortie availability.",
+      "sources": [
+        "lm-f35b-card-2023",
+        "crs-r48304",
+        "wiki-f35",
+        "navalnews-usmc-avplan-2025",
+        "navalnews-p8-lrasm-flight-2025",
+        "navalnews-lrasm-500-2026",
+        "gao-25-107632",
+        "gao-26-108113",
+        "breakingdefense-f35-block4-2025"
+      ]
+    },
+    {
+      "id": "US_AEW_E2D",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "AEW",
+      "class_name": "E-2D Advanced Hawkeye",
+      "nato_name": null,
+      "display_name": "E-2D Advanced Hawkeye",
+      "variant_modelled": "E-2D with AN/APY-9 radar, Cooperative Engagement Capability and aerial-refuelling probe (new-build from 2019, retrofitted to earlier aircraft)",
+      "role": "Carrier-based, twin-turboprop airborne early warning and battle-management aircraft - the air wing's flying radar picket and command post. Its UHF AN/APY-9 radar and CEC make it the central sensor node of Naval Integrated Fire Control - Counter Air (NIFC-CA), able to provide tracks on which ships and fighters fire beyond their own radar horizon.",
+      "status": {
+        "in_service": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable current US Navy inventory figure was found. Indicators: Northrop Grumman says 70 E-2Ds are 'supporting global operations' (a figure that appears to include Japan's aircraft) and that the E-2D equips eight of the nine deployable US Navy squadrons (May 2025), with the last E-2C squadron converting in 2027. GlobalSecurity cites 37 delivered at around 2019 against an original programme of record of 75. For force-generation purposes: five aircraft per carrier air wing."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Production line active (US Navy plus Japan and three aircraft for France); the current US programme-of-record total was not found in the sources opened."
+        },
+        "first_commissioned": 2014,
+        "fleets": "Airborne Command and Control (VAW) squadrons, one per carrier air wing (five E-2D each), e.g. VAW-113 (CVW-2, USS Carl Vinson), VAW-124 (embarked in USS Gerald R. Ford in 2023), VAW-125.",
+        "note": "First flight August 2007; deliveries from 2010; full-rate production approved February 2013; IOC October 2014 (Wikipedia, citing USNI News). First aircraft built with aerial refuelling delivered September 2019."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 17.6,
+          "unit": "m",
+          "min": 17.5,
+          "max": 17.6,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "wiki-e2",
+            "usna-e2-factfile"
+          ],
+          "note": "57 ft 8.75 in (17.60 m) per Wikipedia; the Navy fact file gives 57 ft 6 in (17.5 m)."
+        },
+        "wingspan_m": {
+          "value": 24.56,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "wiki-e2",
+            "usna-e2-factfile"
+          ],
+          "note": "80 ft 7 in in both sources (the fact-file text's metric conversion of '28 meters' is an error). Rotodome diameter 24 ft (7.3 m)."
+        },
+        "mtow_kg": {
+          "value": 26083,
+          "unit": "kg",
+          "min": 23850,
+          "max": 26083,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-e2",
+            "usna-e2-factfile"
+          ],
+          "note": "57,500 lb (Wikipedia, for the E-2D). The Navy fact-file text, written for the E-2C, gives 53,000 lb (printed as 23,850 kg) maximum gross take-off."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 648,
+          "unit": "km/h",
+          "min": 552,
+          "max": 648,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-e2",
+            "usna-e2-factfile"
+          ],
+          "note": "350 kn (Wikipedia). Navy fact file: '300+ knots (552 km/h)'."
+        },
+        "cruise_speed_kmh": {
+          "value": 474,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-e2"
+          ],
+          "note": "256 kn (Wikipedia)."
+        },
+        "ceiling_m": {
+          "value": 10577,
+          "unit": "m",
+          "min": 9100,
+          "max": 10577,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-e2",
+            "usna-e2-factfile"
+          ],
+          "note": "34,700 ft (Wikipedia); the Navy fact file gives 30,000 ft (9,100 m). Normal radar-station altitude is lower (not published)."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Station distance from the carrier and time on station are not published in the sources opened."
+        },
+        "ferry_range_km": {
+          "value": 2708,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-e2"
+          ],
+          "note": "1,462 nmi (Wikipedia)."
+        },
+        "endurance_h": {
+          "value": 6,
+          "unit": "h",
+          "min": 6,
+          "max": 8,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-e2",
+            "ng-e2d-elevating"
+          ],
+          "note": "6 hours from a carrier, 8 hours land-based (Wikipedia). Northrop Grumman says aerial refuelling extends endurance to 'more than eight hours'; crew fatigue then becomes the limit."
+        },
+        "propulsion": "2 x Rolls-Royce (Allison) T56-A-427A turboprops, 5,100 shp each"
+      },
+      "crew": {
+        "value": 5,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "usna-e2-factfile",
+          "wiki-e2"
+        ],
+        "note": "Pilot, co-pilot and three mission-system operators (radar officer, combat information centre officer, aircraft control officer); the co-pilot can act as a fourth tactical operator."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Unstealthy straight-wing turboprop with a 24-ft rotodome and large propellers; and in normal operation a very powerful UHF emitter that can be detected passively far beyond its own radar range. Qualitative assessment.",
+        "acoustic_class": null,
+        "acoustic_basis": "Not applicable (fixed-wing aircraft)."
+      },
+      "basing": "carrier",
+      "hardpoints": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "usna-e2-factfile"
+        ],
+        "note": "Unarmed."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_APY9",
+          "count": 1,
+          "note": "Lockheed Martin AN/APY-9: UHF-band radar in a mechanically rotating rotodome with electronic scanning (360-degree rotating coverage, or electronically steered sector coverage) and space-time adaptive processing against clutter and jamming. Northrop Grumman claims simultaneous air and surface tracking of more than 3,000 targets. A search range of roughly 350 nmi is quoted by Wikipedia from radartutorial (low confidence; no official range is public). UHF operation is widely argued to give detection capability against fighter-size low-observable aircraft."
+        },
+        {
+          "sensor_id": "US_DATALINK_CEC",
+          "count": 1,
+          "note": "Cooperative Engagement Capability plus Link 16; satellite communications; a 2023 upgrade added Tactical Targeting Network Technology (TTNT). CEC lets the E-2D pass fire-control-quality tracks so that SM-6 from Aegis ships and AMRAAM from fighters can engage targets beyond the shooter's own sensors."
+        }
+      ],
+      "armament": [],
+      "loadouts": [],
+      "notes": "EMPLOYMENT: one VAW squadron of five E-2Ds per carrier air wing (four in the remaining E-2C squadron). Typically one aircraft is kept on station up-threat of the carrier to extend the radar horizon against sea-skimming missiles and low fliers, control the CAP, coordinate strikes and surface surveillance, and relay communications. Its most important role in a high-end fight is NIFC-CA: E-2D tracks, shared over CEC, allow over-the-horizon SM-6 engagements and long-range fighter missile shots. Navy leaders have called it the most-tasked aircraft in the US inventory (Northrop Grumman). MODERNISATION: five major upgrades in a decade (radar, SATCOM, data fusion, counter-electronic-attack, aerial refuelling); Block II (new cockpit, mission computers and displays, open architecture) is in development. Aerial refuelling was tested against French Rafale, MRTT and A400M tankers in 2025. VULNERABILITIES FOR A SIMULATION: a slow (about 350 kn), non-manoeuvring, high-value emitter with no self-defence weapons; only five per air wing, so losing one or two sharply reduces coverage; its UHF radar gives a wide-area picture and counter-stealth potential, with fire-control quality achieved through processing and networking rather than raw resolution. Losing the E-2D removes the air wing's over-the-horizon fire-control and much of its battle management.",
+      "sources": [
+        "usna-e2-factfile",
+        "ng-e2d-product",
+        "ng-e2d-top10-2025",
+        "ng-e2d-elevating",
+        "navalnews-e2d-ifr-2025",
+        "gs-e2d",
+        "wiki-e2",
+        "wiki-apy9",
+        "wiki-cvw"
+      ]
+    },
+    {
+      "id": "US_MPA_P8A",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "MPA",
+      "class_name": "P-8A Poseidon",
+      "nato_name": null,
+      "display_name": "P-8A Poseidon",
+      "variant_modelled": "P-8A in US Navy service, Increment 2 / Increment 3 Block 2 (in retrofit from 2024)",
+      "role": "Land-based long-range maritime patrol aircraft derived from the Boeing 737-800: wide-area anti-submarine warfare with sonobuoys and Mk 54 torpedoes (including high-altitude HAAWC glide kits), anti-surface warfare with Harpoon and, newly, LRASM, plus armed maritime ISR and targeting for other shooters.",
+      "status": {
+        "in_service": {
+          "value": 136,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-p8",
+            "gs-p8"
+          ],
+          "note": "136 delivered to the US Navy with 3 on order as of October 2025, per Wikipedia citing Boeing's orders-and-deliveries data; consistent with the 138-aircraft warfighting requirement set in 2018 (GlobalSecurity). One aircraft overran the runway into Kaneohe Bay, Hawaii, in November 2023 and was reportedly later scrapped, so the operational count is slightly below deliveries."
+        },
+        "building_or_planned": {
+          "value": 3,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-p8"
+          ],
+          "note": "On order as of October 2025 (Wikipedia citing Boeing)."
+        },
+        "first_commissioned": 2013,
+        "fleets": "Land-based patrol (VP) squadrons deploying on rotation to forward sites such as Kadena, Japan; fleet replacement squadron VP-30; test squadrons VX-1 and VX-20.",
+        "note": "First production aircraft delivered March 2012; first deployment and IOC November/December 2013 (replacing the P-3C)."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 39.47,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "usna-p8a-factfile",
+            "boeing-p8",
+            "navtech-p8a"
+          ],
+          "note": "129.5 ft (Boeing rounds to 129.6 ft / 39.5 m)."
+        },
+        "wingspan_m": {
+          "value": 37.64,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-p8",
+            "navtech-p8a",
+            "wiki-p8"
+          ],
+          "note": "123.6 ft with raked wingtips (the older fact-file text gives 117.2 ft, the unmodified 737-800 span)."
+        },
+        "mtow_kg": {
+          "value": 85820,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-p8",
+            "navtech-p8a",
+            "wiki-p8"
+          ],
+          "note": "189,200 lb (the older fact-file text gives 188,200 lb)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 907,
+          "unit": "km/h",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-p8",
+            "usna-p8a-factfile",
+            "navtech-p8a"
+          ],
+          "note": "490 kn."
+        },
+        "cruise_speed_kmh": {
+          "value": 815,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-p8"
+          ],
+          "note": "440 kn (Wikipedia). Naval Technology quotes a low-level loiter of 180 kn (333 km/h) at 60 m."
+        },
+        "ceiling_m": {
+          "value": 12496,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-p8",
+            "usna-p8a-factfile"
+          ],
+          "note": "41,000 ft."
+        },
+        "combat_radius_km": {
+          "value": 2225,
+          "unit": "km",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-p8",
+            "usna-p8a-factfile",
+            "wiki-p8"
+          ],
+          "note": "1,200+ nmi radius with more than four hours on station (ASW mission). Extendable by boom aerial refuelling."
+        },
+        "ferry_range_km": {
+          "value": 8300,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-p8"
+          ],
+          "note": "4,500 nmi (Wikipedia)."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No total-endurance figure published in the sources opened; the benchmark is four-plus hours on station at 1,200 nmi, and the aircraft can refuel in flight."
+        },
+        "propulsion": "2 x CFM International CFM56-7B27A turbofans, 27,300 lbf (121 kN) each"
+      },
+      "crew": {
+        "value": 9,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "usna-p8a-factfile",
+          "navtech-p8a",
+          "wiki-p8"
+        ],
+        "note": "Navy fact file: dual-pilot cockpit and five mission crew plus a relief pilot and in-flight technician; Wikipedia: two flight crew and seven mission crew. Naval Technology notes up to seven operator consoles."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "Airliner-size airframe (Boeing 737-800 derivative) with no signature reduction. Qualitative assessment.",
+        "acoustic_class": null,
+        "acoustic_basis": "Not applicable (fixed-wing aircraft)."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 11,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "usna-p8a-factfile",
+          "wiki-p8"
+        ],
+        "note": "Five stations in the internal weapons bay (behind the wing, per Wikipedia), four underwing pylons and two centreline (fuselage) pylons. Torpedoes, depth charges and mines go in the bay; missiles go on the wing pylons (LRASM is too large for the bay)."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_APY10",
+          "count": 1,
+          "note": "Raytheon AN/APY-10 multi-mode radar (surface search, SAR/ISAR imaging, periscope detection). The same roster id covers the AN/APS-154 Advanced Airborne Sensor, an additional surveillance radar listed among the type's avionics (details belong in the sensor file)."
+        },
+        {
+          "sensor_id": "US_ESM_ALQ240",
+          "count": 1,
+          "note": "AN/ALQ-240 electronic support measures suite."
+        },
+        {
+          "sensor_id": "US_EO_MX20",
+          "count": 1,
+          "note": "L3 Wescam MX-20HD gyro-stabilised electro-optical / infrared turret."
+        },
+        {
+          "sensor_id": "US_DATALINK_CEC",
+          "count": 1,
+          "note": "Link 11 / Link 16, Common Data Link and satellite communications (wide-band SATCOM added by Increment 3 Block 2)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "US_SONOBUOY",
+          "launcher": "rotary, pneumatically ejected reloadable sonobuoy launchers",
+          "rounds": {
+            "value": 129,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "boeing-p8"
+            ],
+            "note": "'129 A-size sonobuoys' per Boeing's stores-compatibility list."
+          },
+          "note": "Passive and active buoys processed by an 'active multi-static and passive acoustic sensor system' (Navy fact file), built for wide-area search from altitude."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASW",
+          "name": "Anti-submarine (Mk 54 in the weapons bay)",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "US_TORP_MK54",
+              "count": 5
+            }
+          ],
+          "basis": "The internal bay has five stations and carries Mk 54 torpedoes (Navy fact file, Boeing). A full bay of five is the station maximum - an analyst assumption; typical patrol loads are not published.",
+          "sources": [
+            "usna-p8a-factfile",
+            "boeing-p8"
+          ]
+        },
+        {
+          "id": "ASW_HAAWC",
+          "name": "High-altitude anti-submarine (Mk 54 with HAAWC glide kit)",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "US_ASW_HAAWC",
+              "count": 5
+            }
+          ],
+          "basis": "HAAWC reached IOC in 2022; the kit turns a Mk 54 Mod 0/1 into a glide weapon released from high altitude (up to about 30,000 ft per Wikipedia). Count of five is the bay-station maximum, assumed.",
+          "sources": [
+            "navalnews-haawc-2025",
+            "wiki-p8",
+            "usna-p8a-factfile"
+          ]
+        },
+        {
+          "id": "ASUW_HARPOON",
+          "name": "Anti-surface (Harpoon on wing pylons)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_HARPOON",
+              "count": 4
+            }
+          ],
+          "basis": "Harpoon (AGM-84D) is the P-8A's long-standing anti-ship weapon, carried underwing (The War Zone photo; Boeing stores list). Four is the wing-pylon maximum, assumed.",
+          "sources": [
+            "twz-p8-weapons-2020",
+            "boeing-p8"
+          ]
+        },
+        {
+          "id": "ASUW_LRASM",
+          "name": "Stand-off maritime strike (LRASM on wing pylons)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_LRASM",
+              "count": 4
+            }
+          ],
+          "basis": "Stated: 'The P-8A will be able to carry 4 missiles under its wings' (Naval News, 2023). Captive-carry flight testing was shown in 2025, VP-30 sailors were photographed loading LRASM in October 2025, and P-8As fired LRASM in Indo-Pacific drills in summer 2026 (Naval News, December 2026). Treat as newly available in late 2026; fleet-wide release status is not confirmed.",
+          "sources": [
+            "navalnews-p8-lrasm-2023",
+            "navalnews-p8-lrasm-flight-2025",
+            "navalnews-lrasm-500-2026"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT: operates from shore bases, usually singly on long sorties; the standard measure is four-plus hours on station 1,200 nmi from base, extendable by aerial refuelling. ASW concept differs from the P-3: the aircraft stays high, lays large multistatic sonobuoy fields (129 buoys carried), and attacks with HAAWC-equipped Mk 54s from altitude rather than descending - the US Navy P-8A carries no magnetic anomaly detector (the old fact-file text listed one; the Indian P-8I has one). HAAWC reached IOC in 2022, but follow-on development for the heavier Mk 54 Mod 2 was cancelled in 2025; current kits support Mod 0/1 and the hybrid Mod 2 Increment 1 torpedo. Increment 3 Block 2 (first aircraft completed June 2025) adds a new combat-system suite, wide-band SATCOM, an ASW signals-intelligence capability, new acoustic and communications systems and a track-management system. ASuW: Harpoon is the legacy weapon; LRASM (four underwing) was in flight test in 2025 and was fired from P-8As in 2026 exercises, turning the type into a long-range missile carrier; a 2020 Navy notice also listed JDAM, Quickstrike mines (Mk 62/63/65), SDB II and MALD as possible later additions - not confirmed as fielded. Teaming with the MQ-4C Triton was demonstrated in simulation by Boeing and Northrop Grumman in 2026. LIMITATIONS FOR A SIMULATION: an airliner-size, non-stealthy, subsonic aircraft with only self-protection countermeasures - it must stay outside enemy fighter and long-range SAM cover or be escorted; small fleet (about 136) spread worldwide. About 86 percent common with the 737NG, which gives high availability.",
+      "sources": [
+        "boeing-p8",
+        "usna-p8a-factfile",
+        "navtech-p8a",
+        "gs-p8",
+        "wiki-p8",
+        "navalnews-p8-lrasm-2023",
+        "navalnews-p8-lrasm-flight-2025",
+        "navalnews-lrasm-500-2026",
+        "navalnews-haawc-2025",
+        "navalnews-p8-inc3b2-2025",
+        "twz-p8-weapons-2020"
+      ]
+    },
+    {
+      "id": "US_HELO_MH60R",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "HELO_ASW",
+      "class_name": "MH-60R Seahawk",
+      "nato_name": null,
+      "display_name": "MH-60R Seahawk ('Romeo')",
+      "variant_modelled": "MH-60R with AN/APS-153(V) radar, AN/AQS-22 ALFS dipping sonar, sonobuoys, Mk 54 torpedoes and Hellfire",
+      "role": "The US Navy's shipboard anti-submarine and anti-surface helicopter, embarked on cruisers, destroyers and aircraft carriers. It replaced both the SH-60B (LAMPS III) and SH-60F, combining a dipping sonar with sonobuoy processing, a periscope-detecting radar, ESM, FLIR, torpedoes and Hellfire missiles, and it extends its parent ship's sensor and weapon reach over the horizon.",
+      "status": {
+        "in_service": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable current US Navy inventory figure was found in the sources opened. Indicators: an original requirement of 243 new-build aircraft (2001, GlobalSecurity); more than 350 MH-60Rs delivered worldwide to all customers (Lockheed Martin, 2025)."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "US Navy production is complete as far as the sources indicate; the line continues for export and a US Coast Guard MH-60R order (November 2026)."
+        },
+        "first_commissioned": 2006,
+        "fleets": "Helicopter Maritime Strike (HSM) squadrons: a carrier air wing HSM squadron has eleven aircraft (about five on the carrier, the rest in two-aircraft detachments on the strike group's cruisers and destroyers); other HSM squadrons provide detachments for independently deploying surface combatants.",
+        "note": "First flight of the prototype conversion December 1999; first new-production delivery August 2005; entered fleet service 2006; first operational squadron HSM-71 (established October 2007) first deployed in 2009 with the USS John C. Stennis strike group."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 19.76,
+          "unit": "m",
+          "min": 19.71,
+          "max": 19.76,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "usna-mh60-factfile",
+            "wiki-sh60"
+          ],
+          "note": "64 ft 10 in overall, rotors turning (Navy fact file); Wikipedia gives 64 ft 8 in for the SH-60B. Folded length 12.5 m (Airforce Technology)."
+        },
+        "wingspan_m": {
+          "value": 16.36,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "usna-mh60-factfile",
+            "aft-mh60r",
+            "wiki-sh60"
+          ],
+          "note": "Main rotor diameter, 53 ft 8 in (16.4 m) - stored in the wingspan field."
+        },
+        "mtow_kg": {
+          "value": 10659,
+          "unit": "kg",
+          "min": 9927,
+          "max": 10659,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-mh60r",
+            "wiki-sh60",
+            "usna-mh60-factfile"
+          ],
+          "note": "Maximum take-off weight 10,659 kg (Airforce Technology); ASW mission gross weight 10,170 kg. Wikipedia's SH-60B figure is 21,884 lb (9,927 kg); the Navy fact file gives 21,000-23,000 lb for the H-60 family."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 267,
+          "unit": "km/h",
+          "min": 267,
+          "max": 333,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-mh60r",
+            "wiki-sh60",
+            "usna-mh60-factfile"
+          ],
+          "note": "267 km/h (Airforce Technology); Wikipedia gives 146 kn (270 km/h) with a never-exceed speed of 180 kn (333 km/h), which is also the fact file's 'maximum'."
+        },
+        "cruise_speed_kmh": {
+          "value": 168,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "aft-mh60r"
+          ],
+          "note": "Airforce Technology figure; appears to be an economical/loiter speed."
+        },
+        "ceiling_m": {
+          "value": 3438,
+          "unit": "m",
+          "max": 3658,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-mh60r",
+            "wiki-sh60"
+          ],
+          "note": "3,438 m (Airforce Technology); Wikipedia gives 12,000 ft (3,658 m) for the SH-60B."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published radius. Airforce Technology quotes time on station of 1.5 hours (ASW) and 1.8 hours (ASuW) without stating the distance from the ship."
+        },
+        "ferry_range_km": {
+          "value": 834,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-mh60r",
+            "wiki-sh60"
+          ],
+          "note": "Range 834 km (Airforce Technology) = 450 nmi (Wikipedia). The fact file says 'about 380 nmi' for the family."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Total endurance not published in the sources opened; see time-on-station note under combat radius."
+        },
+        "propulsion": "2 x General Electric T700-GE-401C turboshafts, about 1,890 shp (1,425 kW) each for take-off"
+      },
+      "crew": {
+        "value": 3,
+        "unit": "count",
+        "min": 3,
+        "max": 4,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "aft-mh60r",
+          "usna-mh60-factfile"
+        ],
+        "note": "Pilot, co-pilot / airborne tactical officer and a sensor operator; three to four crew. Cabin can take up to five passengers; 6,000 lb cargo hook."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Conventional medium helicopter; no signature reduction beyond infrared exhaust suppression. Qualitative assessment.",
+        "acoustic_class": null,
+        "acoustic_basis": "Not applicable."
+      },
+      "basing": "shipboard_helo",
+      "hardpoints": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-mh60r",
+          "gs-sh60r"
+        ],
+        "note": "Four weapon stations on the stub pylons (the upgrade added two stores stations to the SH-60B's two)."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_APS153",
+          "count": 1,
+          "note": "Telephonics AN/APS-153(V) multi-mode radar with automatic radar periscope detection and discrimination (ARPDD), replacing the original AN/APS-147; ISAR imaging and small-target detection."
+        },
+        {
+          "sensor_id": "US_SONAR_AQS22",
+          "count": 1,
+          "note": "Raytheon/Thales AN/AQS-22 Airborne Low Frequency Sonar (ALFS) dipping sonar; GlobalSecurity cites a demonstrated area search rate typically 3 to 6 times that of the previous dipping sonar. Can be processed concurrently with sonobuoys."
+        },
+        {
+          "sensor_id": "US_ESM_ALQ210",
+          "count": 1,
+          "note": "Lockheed Martin AN/ALQ-210 electronic support measures."
+        },
+        {
+          "sensor_id": "US_EO_AAS44",
+          "count": 1,
+          "note": "Raytheon AN/AAS-44 electro-optical system: FLIR with laser rangefinder (used with Hellfire)."
+        },
+        {
+          "sensor_id": "US_MAD_MADXR",
+          "count": 1,
+          "note": "CAE MAD-XR digital magnetic anomaly detector - a removable kit of under 20 lb fitted in the tail cone, not a standard fit: the US Navy contracted for six kits (plus two for the Reserve) in 2024 with options for 24 more in each of 2025 and 2026."
+        },
+        {
+          "sensor_id": "US_DATALINK_CEC",
+          "count": 1,
+          "note": "Link 16 plus the AN/SRQ-4 Hawklink / AN/ARQ-59 common data link, which links the helicopter's sensors to its parent ship."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "US_SONOBUOY",
+          "launcher": "sonobuoy launcher",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Launcher capacity not stated in the sources opened."
+          },
+          "note": "Acoustic processor handles eight sonobuoys at once (four on the SH-60B)."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASW",
+          "name": "Anti-submarine",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "US_TORP_MK54",
+              "count": 2
+            }
+          ],
+          "basis": "Wikipedia: up to two Mk 46 / Mk 50 / Mk 54 torpedoes (or auxiliary fuel tanks); Airforce Technology says up to three lightweight torpedoes. Two torpedoes plus dipping sonar and sonobuoys is taken as the standard ASW fit.",
+          "sources": [
+            "wiki-sh60",
+            "aft-mh60r"
+          ]
+        },
+        {
+          "id": "ASUW",
+          "name": "Anti-surface / small-boat defence (Hellfire)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_HELLFIRE",
+              "count": 4
+            }
+          ],
+          "basis": "Hellfire, APKWS guided rockets and crew-served .50-cal / 7.62 mm guns are the listed MH-60R weapons (Lockheed Martin sell sheet). The count of four (one four-rail launcher) is an ANALYST ASSUMPTION; the sources opened do not state the maximum Hellfire load.",
+          "sources": [
+            "lm-mh60r-sellsheet-2025",
+            "aft-mh60r"
+          ]
+        },
+        {
+          "id": "SURVEILLANCE",
+          "name": "Surface search / over-the-horizon targeting (auxiliary fuel)",
+          "role": "ISR",
+          "weapons": [],
+          "basis": "Radar, ESM and FLIR with data link to the ship; external auxiliary tanks in place of weapons (Wikipedia notes 120-gal tanks as an alternative store).",
+          "sources": [
+            "wiki-sh60",
+            "lm-mh60r-product"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT: the principal ASW aircraft of every US surface combatant and of the carrier's inner zone. A detachment (normally two aircraft on a cruiser or helicopter-capable destroyer) lets a ship localise and attack a submarine contact held by its towed array at ranges where the ship itself is safe from torpedoes: the helicopter redetects with sonobuoys or the ALFS dipping sonar and drops Mk 54s. In the surface role it is the ship's over-the-horizon eyes (radar, ESM, FLIR via Hawklink and Link 16) and can kill fast attack craft with Hellfire or APKWS; in the Navy's 'hunter-killer' helicopter concept the Romeo finds and the armed MH-60S strikes. A carrier air wing's HSM squadron has eleven aircraft, about five on the carrier and the rest detached to escorts. Lockheed Martin claims very high availability under its performance-based logistics contract. LIMITATIONS: one or two torpedoes per sortie and roughly 1.5 hours on station in the ASW fit (Airforce Technology), so sustained prosecution needs several aircraft in rotation or more than one ship's detachment; no anti-ship missile heavier than Hellfire (older references also list the AGM-119 Penguin, which does not appear in Lockheed Martin's current weapon list); vulnerable to any shipboard SAM. MAD is returning as an optional digital kit (MAD-XR) after being deleted from the original design. The MH-60R is to stay in service into the 2040s under the Navy's roadmap.",
+      "sources": [
+        "aft-mh60r",
+        "usna-mh60-factfile",
+        "wiki-sh60",
+        "wiki-cvw",
+        "gs-sh60r",
+        "lm-mh60r-product",
+        "lm-mh60r-sellsheet-2025",
+        "navalnews-madxr-2025"
+      ]
+    },
+    {
+      "id": "US_HELO_MH60S",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "HELO_ATTACK",
+      "class_name": "MH-60S Seahawk",
+      "nato_name": null,
+      "display_name": "MH-60S Seahawk ('Knighthawk')",
+      "variant_modelled": "MH-60S Block III armed helicopter (Hellfire, guided rockets, crew-served guns) with optional airborne mine countermeasures kit (ALMDS / AMNS)",
+      "role": "Multi-mission utility and sea-combat helicopter: vertical replenishment, plane guard and search and rescue, combat search and rescue and special-warfare support, anti-surface warfare against small craft, and limited airborne mine countermeasures. It has no ASW sensors. The schema type HELO_ATTACK is the nearest available code for its armed role; it is not a dedicated attack helicopter.",
+      "status": {
+        "in_service": {
+          "value": 275,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navtech-mh60s"
+          ],
+          "note": "'The US Navy operates 275 MH-60S helicopters' (Naval Technology, undated statement). Carrier HSC squadrons were cut from eight to five aircraft in 2023 (Wikipedia), which may indicate a smaller active fleet today."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Production for the US Navy is complete as far as the sources indicate."
+        },
+        "first_commissioned": 2002,
+        "fleets": "Helicopter Sea Combat (HSC) squadrons: one per carrier air wing, plus expeditionary squadrons providing detachments to amphibious assault ships, combat logistics ships and other vessels.",
+        "note": "First flight January 2000 as the CH-60S; redesignated MH-60S February 2001; service entry February 2002. First deployment of the armed Block III version in 2009 (HSC-8, USS John C. Stennis)."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 19.76,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "usna-mh60-factfile"
+          ],
+          "note": "64 ft 10 in overall for the H-60 family (Navy fact file); no MH-60S-specific figure was found."
+        },
+        "wingspan_m": {
+          "value": 16.36,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "usna-mh60-factfile",
+            "aft-mh60r"
+          ],
+          "note": "Main rotor diameter, 53 ft 8 in (16.4 m) - shared SH-60 dynamic system; stored in the wingspan field."
+        },
+        "mtow_kg": {
+          "value": 10350,
+          "unit": "kg",
+          "min": 9450,
+          "max": 10350,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "usna-mh60-factfile"
+          ],
+          "note": "Navy fact file gives 21,000-23,000 lb (9,450-10,350 kg) for the H-60 family; no MH-60S-specific maximum take-off weight was found in the sources opened."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 333,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "usna-mh60-factfile"
+          ],
+          "note": "'180 knots maximum' for the H-60 family (Navy fact file) - effectively a never-exceed speed; normal maximum cruise is lower."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced figure."
+        },
+        "ceiling_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced MH-60S figure."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published radius."
+        },
+        "ferry_range_km": {
+          "value": 600,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "usna-mh60-factfile"
+          ],
+          "note": "'Generally about 380 nautical miles (600 km)' for the H-60 family (Navy fact file)."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced figure."
+        },
+        "propulsion": "2 x General Electric T700-GE-401C turboshafts, 1,260 kW each for take-off (Naval Technology)"
+      },
+      "crew": {
+        "value": 4,
+        "unit": "count",
+        "min": 3,
+        "max": 4,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-sh60",
+          "navtech-mh60s"
+        ],
+        "note": "Pilot, co-pilot and two aircrewmen depending on mission (Wikipedia); Naval Technology gives three. Cabin holds up to 20 armed troops; 9,000 lb external cargo hook."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Conventional medium helicopter (UH-60L-based fuselage with SH-60 dynamic system); qualitative assessment.",
+        "acoustic_class": null,
+        "acoustic_basis": "Not applicable."
+      },
+      "basing": "shipboard_helo",
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Number of weapon stations on the 'batwing' armed-helo kit is not stated in the sources opened."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_EO_AAS44",
+          "count": 1,
+          "note": "Nose-mounted FLIR turret used with Hellfire (designation not given in the sources opened; assumed to be the AN/AAS-44 family used on the MH-60R)."
+        },
+        {
+          "sensor_id": "US_EO_ALMDS",
+          "count": 1,
+          "note": "AN/AES-1 Airborne Laser Mine Detection System pod - mission kit only; detects and classifies floating and near-surface moored mines. First forward-deployed to 5th Fleet in 2014."
+        },
+        {
+          "sensor_id": "US_DATALINK_CEC",
+          "count": 1,
+          "note": "Link 16 (shares the MH-60R's common cockpit and avionics)."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "ASUW",
+          "name": "Armed helo - anti-surface / counter-swarm (Hellfire, rockets, guns)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_HELLFIRE",
+              "count": 4
+            },
+            {
+              "weapon_id": "US_RKT_APKWS",
+              "count": 7
+            }
+          ],
+          "basis": "The armed-helo kit carries Hellfire, 2.75-inch rockets (Naval News illustrates APKWS laser-guided rockets on the Navy MH-60S) and door/window guns (.50-cal, 7.62 mm, GAU-17/A). BOTH COUNTS ARE ANALYST ASSUMPTIONS (one four-rail Hellfire launcher and one seven-tube rocket pod); the sources opened do not state maximum loads.",
+          "sources": [
+            "wiki-sh60",
+            "navtech-mh60s",
+            "navalnews-apkws-cuas-2026"
+          ]
+        },
+        {
+          "id": "AMCM",
+          "name": "Airborne mine countermeasures (ALMDS detection pod or AMNS neutraliser)",
+          "role": "MCM",
+          "weapons": [],
+          "basis": "ALMDS laser mine-detection pod and the Airborne Mine Neutralization System using Archerfish expendable neutralisers (Naval Technology, Wikipedia). Towed AN/AQS-20 sonar was dropped after tests found the aircraft underpowered to tow it safely.",
+          "sources": [
+            "navtech-mh60s",
+            "wiki-sh60"
+          ]
+        },
+        {
+          "id": "LOGISTICS_SAR",
+          "name": "Vertical replenishment / plane guard / CSAR",
+          "role": "UTILITY",
+          "weapons": [],
+          "basis": "Primary design missions; crew-served guns only.",
+          "sources": [
+            "gs-ch60s",
+            "wiki-sh60"
+          ]
+        }
+      ],
+      "notes": "NAME: 'Knighthawk' is an unofficial nickname (after the CH-46 Sea Knight it replaced); the official DoD popular name is Seahawk. DESIGN: a hybrid - UH-60L Black Hawk fuselage with large sliding doors on both sides and an aft tail wheel, married to the SH-60's folding tail, engines, drivetrain and rotor; common glass cockpit with the MH-60R. EMPLOYMENT: the carrier's HSC squadron (eight aircraft until 2023, five since) flies plane guard, search and rescue, logistics and special-warfare support, and with the armed-helo kit defends the force against fast attack craft and now drones: a US CENTCOM urgent requirement issued in August 2024 is putting an infrared dual-mode air-to-air variant of the APKWS rocket on Navy MH-60s (and USAF F-16s), with fielding sought by autumn 2026, as a cheap counter to one-way attack drones. Expeditionary detachments ride amphibious ships and combat logistics force ships (vertical replenishment between ships at sea). In the Navy's helicopter concept the MH-60R is the hunter and the armed MH-60S a killer. MINE COUNTERMEASURES: intended as the organic AMCM platform for littoral combat ships, but it proved underpowered to tow sweep and sonar gear, leaving only the ALMDS detection pod and AMNS neutraliser - a limited capability compared with the MH-53E. LIMITATIONS: no sonar or torpedoes and, as far as the sources show, no search radar in normal fit (Naval Technology lists a Mk 54 option in the CSAR kit, but the type has no ASW sensors); short-range weapons only.",
+      "sources": [
+        "navtech-mh60s",
+        "usna-mh60-factfile",
+        "aft-mh60r",
+        "wiki-sh60",
+        "wiki-cvw",
+        "gs-ch60s",
+        "gs-sh60r",
+        "navalnews-apkws-cuas-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "usna-fa18-factfile",
+      "title": "F/A-18 Hornet Strike Fighter (Navy fact-file text: C/D and E/F general characteristics)",
+      "publisher": "U.S. Naval Academy, Naval Aviation pages (official U.S. Navy site)",
+      "url": "https://usna.edu/NavalAviation/FixedWingAircraft/FA18_Hornet.php",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "usna-ea18g",
+      "title": "EA-18G Growler (general characteristics)",
+      "publisher": "U.S. Naval Academy, Naval Aviation pages (official U.S. Navy site)",
+      "url": "https://usna.edu/NavalAviation/FixedWingAircraft/EA18G_Growler.php",
+      "published": "2025-07-01",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "B"
+    },
+    {
+      "id": "usna-f35c",
+      "title": "F-35C Lightning II (specifications)",
+      "publisher": "U.S. Naval Academy, Naval Aviation pages (official U.S. Navy site)",
+      "url": "https://usna.edu/NavalAviation/FixedWingAircraft/F35C_Lightning_II.php",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "usna-e2-factfile",
+      "title": "E-2C Hawkeye (Navy fact-file text, with Advanced Hawkeye section)",
+      "publisher": "U.S. Naval Academy, Naval Aviation pages (official U.S. Navy site)",
+      "url": "https://usna.edu/NavalAviation/FixedWingAircraft/E2C_Hawkeye.php",
+      "published": "2025-07-01",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "usna-p8a-factfile",
+      "title": "P-8A Poseidon (Navy fact-file text)",
+      "publisher": "U.S. Naval Academy, Naval Aviation pages (official U.S. Navy site)",
+      "url": "https://usna.edu/NavalAviation/FixedWingAircraft/P8A_Poseidon.php",
+      "published": "2025-07-01",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "usna-mh60-factfile",
+      "title": "MH-60 Seahawk (Navy fact-file text for the H-60 family)",
+      "publisher": "U.S. Naval Academy, Naval Aviation pages (official U.S. Navy site)",
+      "url": "https://usna.edu/NavalAviation/Helicopters/MH60_Seahawk.php",
+      "published": "2025-07-01",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "boeing-fa18-ea18g",
+      "title": "F/A-18 Super Hornet & EA-18 Growler (product page, technical specifications)",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/fighters-and-bombers/fa-18-super-hornet-and-ea-18-growler",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "fas-f18",
+      "title": "F/A-18 Hornet (including F/A-18E/F Super Hornet specifications)",
+      "publisher": "Federation of American Scientists, Military Analysis Network",
+      "url": "https://man.fas.org/dod-101/sys/ac/f-18.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "aft-fa18ef",
+      "title": "F/A-18E/F Super Hornet Maritime Strike Attack Aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/fa18/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "aft-ea18g",
+      "title": "EA-18G Growler Electronic Attack Aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/ea-18g-growler/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "aft-mh60r",
+      "title": "MH-60R Seahawk Multimission Naval Helicopter",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/mh60rseahawk/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-mh60s",
+      "title": "MH-60S Knighthawk Multi-Mission Naval Helicopter",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/mh_60s/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-p8a",
+      "title": "P-8A Poseidon Multimission Maritime Aircraft (MMA)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/mma/",
+      "published": "2023-08-25",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-fa18ef",
+      "title": "Boeing F/A-18E/F Super Hornet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ea18g",
+      "title": "Boeing EA-18G Growler",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_EA-18G_Growler",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-f35",
+      "title": "Lockheed Martin F-35 Lightning II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-e2",
+      "title": "Grumman E-2 Hawkeye",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grumman_E-2_Hawkeye",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-apy9",
+      "title": "AN/APY-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/APY-9",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-p8",
+      "title": "Boeing P-8 Poseidon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_P-8_Poseidon",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sh60",
+      "title": "Sikorsky SH-60 Seahawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_SH-60_Seahawk",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-cvw",
+      "title": "Carrier air wing",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Carrier_air_wing",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navalnews-aim174b-2024",
+      "title": "U.S. Navy Confirms SM-6 Air Launched Configuration Is 'Operationally Deployed'",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2024/07/u-s-navy-confirms-sm-6-air-launched-configuration-is-operationally-deployed/",
+      "published": "2024-07-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-fa18-aim174b-load-2024",
+      "title": "F/A-18 Super Hornet Appears With Unprecedented Heavy Air-To-Air Missile Load",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/f-a-18-super-hornet-appears-with-unprecedented-heavy-air-to-air-missile-load/",
+      "published": "2024-09-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "defensenews-blk3-2021",
+      "title": "Boeing delivers first Block III Super Hornets to the US Navy",
+      "publisher": "Defense News",
+      "url": "https://www.defensenews.com/naval/2021/09/27/boeing-delivers-first-block-iii-super-hornets-to-the-us-navy/",
+      "published": "2021-09-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "ukdj-irst21-ioc-2025",
+      "title": "New infrared sensors cleared for F/A-18 Super Hornet",
+      "publisher": "UK Defence Journal",
+      "url": "https://ukdefencejournal.org.uk/new-infrared-sensors-cleared-for-f-a-18-super-hornet/",
+      "published": "2025-02-07",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-blk3-slm-2023",
+      "title": "Boeing Begins Block III Upgrades On U.S. Navy's Super Hornets",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2023/07/19/block-iii-upgrades-on-usn-sh-begin/",
+      "published": "2023-07-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-irst21-frp-2025",
+      "title": "Lockheed Martin wins contract to deliver full-rate production IRST21 Block II systems",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2025/10/lockheed-martin-wins-contract-to-deliver-full-rate-production-irst21-block-ii-systems/",
+      "published": "2025-10-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-cvw2-awotf-2024",
+      "title": "America's Air Wing of the Future Takes Shape in the Pacific",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2024/08/americas-air-wing-of-the-future-takes-shape-in-the-pacific/",
+      "published": "2024-08-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-vaq133-ngj-2024",
+      "title": "VAQ-133 EA-18Gs Become First In The Navy To Tactically Employ the Next Generation Jammer",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2024/12/17/vaq-133-ngj/",
+      "published": "2024-12-17",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-ngjmb-ioc-2025",
+      "title": "US Navy declares IOC for the NGJ-MB - Next Generation Jammer Mid-Band system",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2025/01/us-navy-declares-ioc-for-the-ngj-mb-next-generation-jammer-mid-band-system/",
+      "published": "2025-01-07",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-ea18g-mi24-2024",
+      "title": "EA-18G Growler Killed A Houthi Mi-24 Hind With An AGM-88E Anti-Radiation Missile",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/ea-18g-growler-killed-a-houthi-mi-24-hind-with-an-agm-88e-anti-radiation-missile",
+      "published": "2024-06-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-ea18g-airkill-2024",
+      "title": "EA-18G Growler Scored Its First Air-To-Air Kill",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/news-features/ea-18g-growler-scored-its-first-air-to-air-kill",
+      "published": "2024-07-16",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "lm-f35c-card-2023",
+      "title": "F-35C product card (specifications)",
+      "publisher": "Lockheed Martin",
+      "url": "https://sustainability.lockheedmartin.com/content/dam/lockheed-martin/aero/f35/documents/F-35C%20Product%20Card.pdf",
+      "published": "2023-06-14",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "lm-f35b-card-2023",
+      "title": "F-35B product card (specifications)",
+      "publisher": "Lockheed Martin",
+      "url": "https://sustainability.lockheedmartin.com/content/dam/lockheed-martin/aero/f35/documents/F-35B%20Product%20Card.pdf",
+      "published": "2023-06-14",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-r48304",
+      "title": "F-35 Lightning II: Background and Issues for Congress (R48304)",
+      "publisher": "Congressional Research Service",
+      "url": "https://www.congress.gov/crs_external_products/R/PDF/R48304/R48304.4.pdf",
+      "published": "2024-12-11",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "navalnews-usmc-avplan-2025",
+      "title": "U.S. Marine Corps Reshuffles F-35 Plans in Latest AVPLAN",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2025/02/u-s-marine-corps-reshuffles-f-35-plans-in-latest-avplan/",
+      "published": "2025-02-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-100th-f35c-2024",
+      "title": "Lockheed has delivered the 100th F-35C",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2024/12/20/lockheed-martin-delivered-100th-f-35c/",
+      "published": "2024-12-20",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-f35c-houthi-2024",
+      "title": "F-35C Naval Joint Strike Fighters Fly Combat Missions Against Houthis In Yemen",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/f-35c-naval-joint-strike-fighters-fly-combat-missions-against-houthis-in-yemen",
+      "published": "2024-11-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-f35c-drones-2025",
+      "title": "F-35C Naval Joint Strike Fighters Have Been Shooting Down Houthi Drones",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/f-35c-naval-joint-strike-fighters-have-been-shooting-down-houthi-drones",
+      "published": "2025-04-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-f35c-cvn79-2026",
+      "title": "F-35C commences testing on Ford-class carrier John F. Kennedy",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2026/10/f-35c-commences-testing-on-ford-class-carrier-john-f-kennedy/",
+      "published": "2026-10-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "gao-25-107632",
+      "title": "F-35 Joint Strike Fighter: Actions Needed to Address Late Deliveries and Improve Future Development (GAO-25-107632)",
+      "publisher": "U.S. Government Accountability Office",
+      "url": "https://www.gao.gov/products/gao-25-107632",
+      "published": "2025-09-03",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "gao-26-108113",
+      "title": "F-35 Sustainment: Actions Needed to Ensure Updated Strategy Improves Persistent Readiness Challenges (GAO-26-108113)",
+      "publisher": "U.S. Government Accountability Office",
+      "url": "https://files.gao.gov/reports/GAO-26-108113/index.html",
+      "published": "2026-06-11",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "breakingdefense-f35-block4-2025",
+      "title": "F-35 Block 4 upgrade delayed until at least 2031: GAO",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2025/09/f-35-block-4-upgrade-delayed-until-at-least-2031-gao/",
+      "published": "2025-09-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "ng-e2d-product",
+      "title": "E-2D Advanced Hawkeye (product page)",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/air/e-2d-advanced-hawkeye",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "ng-e2d-top10-2025",
+      "title": "Top 10 Things to Know About Northrop Grumman's E-2D Advanced Hawkeye Modernization",
+      "publisher": "Northrop Grumman",
+      "url": "https://news.northropgrumman.com/e-2d/Top-10-Things-to-Know-About-Northrop-Grummans-E-2D-Advanced-Hawkeye-Modernization",
+      "published": "2025-05-28",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "ng-e2d-elevating",
+      "title": "E-2D Advanced Hawkeye: Elevating the Mission",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/air/e-2d-advanced-hawkeye/elevating-the-mission",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "navalnews-e2d-ifr-2025",
+      "title": "US-French in-flight refueling extends Advanced Hawkeye's reach",
+      "publisher": "Naval News (NAVAIR release)",
+      "url": "https://www.navalnews.com/naval-news/2025/09/us-french-in-flight-refueling-extends-advanced-hawkeyes-reach/",
+      "published": "2025-09-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "gs-e2d",
+      "title": "E-2D Advanced Hawkeye",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/systems/aircraft/e-2d.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "boeing-p8",
+      "title": "P-8 Poseidon (product page, specifications)",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/p-8-poseidon",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "navalnews-p8-lrasm-2023",
+      "title": "First View of LRASM Missile Aboard a US Navy P-8A Poseidon",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/event-news/sea-air-space-2023/2023/04/first-view-of-lrasm-missile-aboard-a-us-navy-p-8a-poseidon/",
+      "published": "2023-04-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-p8-lrasm-flight-2025",
+      "title": "U.S. Navy Gives First Look at P-8A Carrying LRASM in Flight",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2025/09/u-s-navy-gives-first-look-at-p-8a-carrying-lrasm-in-flight/",
+      "published": "2025-09-14",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-lrasm-500-2026",
+      "title": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
+      "published": "2026-12-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-haawc-2025",
+      "title": "Boeing's $61 Million Contract Award Reaffirms Confidence Amid HAAWC Uncertainty",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2025/07/boeings-61-million-contract-award-reaffirms-confidence-amid-haawc-uncertainty/",
+      "published": "2025-07-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-p8-inc3b2-2025",
+      "title": "First Increment 3 Block 2 modifications complete for P-8A Poseidon",
+      "publisher": "Naval News (NAVAIR release)",
+      "url": "https://www.navalnews.com/naval-news/2025/06/first-increment-3-block-2-modifications-complete-for-p-8a-poseidon/",
+      "published": "2025-06-16",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-p8-weapons-2020",
+      "title": "Navy To Greatly Expand P-8 Poseidon's Mission With New Missiles, Mines, Bombs, And Decoys",
+      "publisher": "The War Zone",
+      "url": "https://www.thedrive.com/the-war-zone/32071/navy-to-greatly-expand-p-8-poseidons-mission-with-new-missiles-mines-bombs-and-decoys",
+      "published": "2020-02-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "gs-p8",
+      "title": "P-8 Poseidon Multi-mission Maritime Aircraft (MMA)",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/systems/aircraft/p-8.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "lm-mh60r-product",
+      "title": "Sikorsky MH-60R SEAHAWK helicopter (product page)",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/sikorsky-mh-60-seahawk-helicopters.html",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "lm-mh60r-sellsheet-2025",
+      "title": "MH-60R SEAHAWK sell sheet (9250, 10/25)",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/documents/mh-60/9250_MH-60R_SellSheet_2025.pdf",
+      "published": "2025-10-01",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "navalnews-madxr-2025",
+      "title": "Sikorsky and CAE to integrate MAD-XR to MH-60R helicopters",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2025/06/sikorsky-and-cae-to-integrate-mad-xr-to-mh-60r-helicopters/",
+      "published": "2025-06-20",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-apkws-cuas-2026",
+      "title": "U.S. Navy MH-60s, Air Force F-16s will soon fly with new C-UAS missiles",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2026/02/u-s-navy-mh-60s-air-force-f-16s-will-soon-fly-with-new-c-uas-missiles/",
+      "published": "2026-02-16",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "gs-sh60r",
+      "title": "SH-60R / MH-60R Multi-Mission Helicopter",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/systems/aircraft/sh-60r.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "gs-ch60s",
+      "title": "CH-60S / MH-60S Knighthawk",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/systems/aircraft/ch-60.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    }
+  ]
+}

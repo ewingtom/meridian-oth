@@ -1,0 +1,2594 @@
+{
+  "country": "US",
+  "category": "weapons.strike",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "US_ASM_LRASM",
+      "country": "US",
+      "category": "ASCM",
+      "designation": "AGM-158C LRASM (Long Range Anti-Ship Missile)",
+      "nato_name": null,
+      "display_name": "AGM-158C LRASM",
+      "export_name": null,
+      "variants_note": "Derived from the AGM-158B JASSM-ER airframe (DARPA/ONR 'LRASM-A', from 2009; the supersonic LRASM-B was cancelled in 2012; designated AGM-158C in 2015). The roster names C-1, C-2 and C-3: the sources opened for this file describe the baseline fielded missile simply as AGM-158C (early operational capability on B-1B 2018, F/A-18E/F 2019) and name the AGM-158C-3 as 'the latest configuration', four of which were launched together in the 12th Integrated Test Event (announced 3 April 2024), with C-3 production cutting in from FY2026. No public description of a distinct C-2 was found, and no public range figure specific to C-3 was found - treat any C-3 range uplift as unverified. Surface launch from the Mk 41 VLS has been demonstrated but is not fielded.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 370,
+        "unit": "km",
+        "min": 320,
+        "max": 926,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "bd-p8-lrasm-2024",
+          "asf-b2-lrasm-2026",
+          "csis-mt-jassm",
+          "wiki-lrasm",
+          "asf-b52-lrasm-2026"
+        ],
+        "note": "Manufacturer's public figure is 'greater than 200 nautical miles' (370 km) - a floor, not the real figure, which is classified. CSIS quotes 'more than 320 km'; Air & Space Forces (Oct 2026) says 'just beyond 200 miles'. Wikipedia carries an estimate of 500 nmi (926 km) but itself notes LRASM should fall short of JASSM-ER because of the added sensor fit. For simulation, 370 km is the defensible declared minimum; analysts commonly assume substantially more."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.9,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-lrasm",
+          "desig-m158"
+        ],
+        "note": "Wikipedia infobox gives Mach 0.9; Designation-Systems says only 'subsonic' for the AGM-158 family. No official speed is published."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Subsonic throughout; no separate terminal figure published."
+      },
+      "flight_profile": {
+        "type": "hi_lo",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "note": "Stealthy subsonic cruise missile. The generally reported profile is a medium-altitude ingress with autonomous re-routing around detected threat emitters, descending to sea-skimming height for the terminal run; the manufacturer page that states this returned HTTP 403 during this task, so the profile type is recorded from general public description rather than from a page opened here."
+      },
+      "guidance": {
+        "midcourse": "anti-jam GPS / INS with weapon data link; autonomous routing using an on-board passive RF (ESM / radar-warning) sensor",
+        "terminal": "multi-mode passive RF sensor for wide-area detection and ship identification + imaging infrared seeker with automatic scene/target matching for aim-point selection (no active radar)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Four AGM-158C-3 missiles were launched simultaneously in the Navy's 12th Integrated Test Event (announced April 2024); details of in-flight cooperation are not public.",
+        "note": "BAE Systems sensor suite. Designed to find and classify a designated ship inside a group autonomously, and to keep working without GPS or data link. Being fully passive in the terminal phase, it gives the target no seeker emission to detect or jam."
+      },
+      "warhead_kg": {
+        "value": 454,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-lrasm",
+          "navtech-lrasm",
+          "asf-almanac-jassm",
+          "csis-mt-jassm"
+        ],
+        "note": "1,000 lb WDU-42/B penetrating blast-fragmentation warhead (CSIS rounds to 450 kg)."
+      },
+      "warhead_type": "WDU-42/B 1,000 lb penetrator / blast-fragmentation",
+      "launch_weight_kg": {
+        "value": 1250,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-lrasm"
+        ],
+        "note": "Wikipedia estimate (2,760 lb). JASSM-ER, the parent airframe, is ~1,200 kg."
+      },
+      "length_m": {
+        "value": 4.26,
+        "unit": "m",
+        "min": 4.26,
+        "max": 4.29,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-lrasm",
+          "desig-m158"
+        ],
+        "note": "Wikipedia estimate 4.26 m; the JASSM/JASSM-ER airframe is given as 4.29 m by Designation-Systems."
+      },
+      "diameter_m": {
+        "value": 0.635,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-lrasm"
+        ],
+        "note": "Body is not circular: width 0.635 m, height 0.45 m (Wikipedia estimates); wingspan 2.7 m."
+      },
+      "ioc_year": {
+        "value": 2018,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "asf-b52-lrasm-2026",
+          "wiki-lrasm",
+          "asf-almanac-jassm"
+        ],
+        "note": "Early operational capability on the USAF B-1B in December 2018 and on Navy F/A-18E/F in 2019."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_BMR_B1B",
+        "US_FTR_FA18E",
+        "US_MPA_P8A",
+        "US_BMR_B2"
+      ],
+      "integrating_on": [
+        "US_FTR_F35C",
+        "US_FTR_F35B",
+        "US_BMR_B52H",
+        "US_FTR_F15E"
+      ],
+      "platform_notes": {
+        "US_BMR_B1B": "Up to 24 per aircraft (Wikipedia); first operational platform, EOC December 2018.",
+        "US_FTR_FA18E": "EOC 2019.",
+        "US_MPA_P8A": "Up to four; integration testing was expected to finish in summer 2024 (Breaking Defense); a 2026 photo shows sailors loading LRASM on a P-8A. A formal fielding declaration was not found.",
+        "US_BMR_B2": "First publicly acknowledged B-2 LRASM launch on 27 June 2026 (Valiant Shield 26), sinking ex-USS Juneau more than 200 nmi off the Marianas; internal carriage.",
+        "US_FTR_F35C": "Flight testing began 2024 (external carriage - the missile does not fit the F-35 internal bay).",
+        "US_FTR_F35B": "Initial flight test March 2025.",
+        "US_BMR_B52H": "NAVAIR announced on 7 October 2026 its intent to contract Lockheed Martin for B-52 integration; the B-52 already carries up to 20 JASSM.",
+        "US_FTR_F15E": "Listed by Wikipedia as integrating (F-15E and F-15EX)."
+      },
+      "notes": "The US Navy's and Air Force's primary long-range air-launched ship-killer (OASuW Increment 1). Employment concept: launched from outside the defended zone on coarse targeting, it searches a designated area, uses its passive RF sensor to locate and sort emitting warships, picks the intended high-value unit and attacks using IIR for the final aim-point - so it tolerates stale targeting and degraded GPS/data link better than Harpoon-generation weapons. Limitations: subsonic (long time of flight; the target moves), survivability rests on low observability and routing rather than speed; a non-emitting target in cluttered littoral water is the hard case. Air-launched only in service. Inventory has been the binding constraint: FY2024 buy was 27 USAF + 91 Navy requested at about $3.24M each; a multiyear buy of 549 through FY2029 followed; in July 2026 the USAF announced plans for up to 11,200 JASSM+LRASM over 5-7 years (156 LRASM in the FY2027 request) and LRASM is on the Pentagon's 2026 list of 14 'critical' munitions. Combat/exercise record: used in SINKEXes at RIMPAC 2026 (ex-Mobile Bay, ex-Peleliu) and Valiant Shield 2026 (ex-Juneau, from a B-2). Australia (RAAF F/A-18F) declared IOC in September 2026 per Wikipedia. Follow-on: the hypersonic HALO (OASuW Inc 2) effort - see US_ASM_HACM.",
+      "sources": [
+        "wiki-lrasm",
+        "navtech-lrasm",
+        "desig-m158",
+        "csis-mt-jassm",
+        "asf-lrasm-four-2024",
+        "asf-lrasm-production-2023",
+        "asf-b52-lrasm-2026",
+        "asf-b2-lrasm-2026",
+        "asf-jassm-lrasm-boost-2026",
+        "asf-almanac-jassm",
+        "bd-p8-lrasm-2024",
+        "bd-sinkex-2026",
+        "bd-jassm-lrasm-2025",
+        "bd-mac-2026"
+      ]
+    },
+    {
+      "id": "US_ASM_HARPOON",
+      "country": "US",
+      "category": "ASCM",
+      "designation": "RGM-84 / UGM-84 / AGM-84 Harpoon (Block IC, Block II, Block II+)",
+      "nato_name": null,
+      "display_name": "Harpoon (Block IC / II / II+)",
+      "export_name": null,
+      "variants_note": "Block IC (RGM/UGM/AGM-84D, 1985): selectable pop-up or sea-skimming terminal, improved ECCM - the standard US Navy shipboard round. Block II (RGM-84L etc.): adds GPS/INS (JDAM IMU, SLAM-ER GPS software) for littoral discrimination and coastal land targets; mostly export. Block II+ (AGM-84N): new GPS guidance kit plus two-way data link for in-flight target updates; fielded on F/A-18E/F in 2017 and P-8A in 2019. Block II+ ER was a Boeing proposal (target ~248 km) not adopted by the US Navy. UGM-84 was retired from US submarines in 1997 and reintroduced on Los Angeles-class boats from 2021.",
+      "launch_platforms": [
+        "surface",
+        "submarine",
+        "air"
+      ],
+      "range_km": {
+        "value": 124,
+        "unit": "km",
+        "min": 124,
+        "max": 220,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-harpoon",
+          "wiki-harpoon",
+          "desig-m84"
+        ],
+        "note": "Ship-launched Block IC / Block II: CSIS 124 km (unclassified figure); Wikipedia '>124 km' for ship-launched Block II and '>143 km' for ship-launched Block I/IC; Designation-Systems 140 km (75 nm) for RGM-84D. Air-launched AGM-84D: 220 km (120 nm). Use ~124-140 km for surface/sub launch and up to 220 km for air launch."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.85,
+        "unit": "mach",
+        "min": 0.71,
+        "max": 0.85,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-harpoon",
+          "desig-m84",
+          "wiki-harpoon"
+        ],
+        "note": "CSIS and Designation-Systems give Mach 0.85; Wikipedia's infobox gives about Mach 0.71 (864 km/h)."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Same high-subsonic speed throughout."
+      },
+      "flight_profile": {
+        "type": "sea_skimming",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published in the sources opened (radar-altimeter-controlled low-altitude cruise)."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "note": "Radar-altimeter sea-skimming cruise. Block IC can fly a higher initial leg to clear friendly ships or land, and offers either a sea-skimming or pop-up terminal attack."
+      },
+      "guidance": {
+        "midcourse": "inertial (attitude reference + radar altimeter); Block II adds GPS/INS; Block II+ adds a two-way data link",
+        "terminal": "active radar (J-band AN/DSQ-28 seeker)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published; Block IC onward accepts waypoints.",
+        "note": "Data link only on the air-launched Block II+ (AGM-84N). The active radar seeker is non-stealthy and of 1970s-80s lineage with successive ECCM upgrades; Block IC and earlier rounds cannot discriminate well in cluttered littoral water, which Block II's GPS addressed."
+      },
+      "warhead_kg": {
+        "value": 221,
+        "unit": "kg",
+        "min": 221,
+        "max": 224,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "desig-m84",
+          "wiki-harpoon",
+          "csis-mt-harpoon"
+        ],
+        "note": "WDU-18/B 488 lb penetrating blast-fragmentation (CSIS gives 224 kg)."
+      },
+      "warhead_type": "WDU-18/B penetrating blast-fragmentation",
+      "launch_weight_kg": {
+        "value": 690,
+        "unit": "kg",
+        "min": 515,
+        "max": 691,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "desig-m84",
+          "csis-mt-harpoon",
+          "wiki-harpoon"
+        ],
+        "note": "Ship/sub-launched with booster (690-691 kg). Air-launched AGM-84D about 540 kg (CSIS quotes 515-556 kg)."
+      },
+      "length_m": {
+        "value": 4.63,
+        "unit": "m",
+        "min": 3.85,
+        "max": 4.64,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "desig-m84",
+          "csis-mt-harpoon",
+          "wiki-harpoon"
+        ],
+        "note": "Surface/sub-launched with booster; air-launched 3.85 m."
+      },
+      "diameter_m": {
+        "value": 0.343,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "desig-m84",
+          "csis-mt-harpoon",
+          "wiki-harpoon"
+        ]
+      },
+      "ioc_year": {
+        "value": 1977,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-harpoon"
+        ],
+        "note": "Original fleet introduction; Block IC 1985; Block II+ 2017 (F/A-18E/F)."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_DDG_BURKE_I",
+        "US_CG_TICONDEROGA",
+        "US_SSN_LA",
+        "US_FTR_FA18E",
+        "US_MPA_P8A"
+      ],
+      "platform_notes": {
+        "US_DDG_BURKE_I": "Flight I / II only: 2 x Mk 141 launchers, 4 or 8 missiles. Flight IIA and III were built without Harpoon. USS Fitzgerald (DDG-62) has had Harpoon replaced by NSM.",
+        "US_CG_TICONDEROGA": "8 x RGM-84 (Wikipedia armament list); five ships left in commission as of September 2026.",
+        "US_SSN_LA": "Encapsulated UGM-84 from torpedo tubes; test-fired from USS Olympia at RIMPAC 2018 (first US submarine Harpoon shot since 1997); $10M Boeing contract January 2021 to re-arm Los Angeles-class boats. Quantity not public.",
+        "US_MPA_P8A": "AGM-84D is the P-8A's standing anti-ship weapon; Block II+ fielded 2019.",
+        "US_FTR_FA18E": "Block II+ fielded 2017."
+      },
+      "notes": "The legacy standard Western anti-ship missile and still the only anti-ship cruise missile on most Harpoon-armed US surface combatants, but it is a declining capability in US service: the Navy requested no new Harpoons or upgrades in FY2021, Flight IIA/III destroyers never received it, and it is being supplanted by NSM (small combatants), Maritime Strike Tomahawk and SM-6 (VLS ships) and LRASM (air). For a simulation: subsonic, non-stealthy, active-radar homer with a modest warhead and ~70 nm reach from ships - outranged by modern Russian and Chinese ASCMs and a comparatively easy target for layered defences, but numerous. Mk 141 canister launchers can fire one round every two seconds (CSIS). Combat record: US Navy use in the Gulf of Sidra (1986) and in Operation Praying Mantis (1988, sinking the Iranian frigate Sahand); Ukraine reportedly sank a Russian tug with two coastal-battery Harpoons in 2022. The B-52H was historically a Harpoon carrier (CSIS lists it); current B-52H Harpoon status was not confirmed in the sources opened. More than 7,500 built including export.",
+      "sources": [
+        "csis-mt-harpoon",
+        "desig-m84",
+        "wiki-harpoon",
+        "bd-harpoon-subs-2021",
+        "twz-fitzgerald-nsm-2024",
+        "twz-p8-harpoon-2020",
+        "twz-ship-missile-costs-2020",
+        "wiki-burke",
+        "wiki-ticonderoga"
+      ]
+    },
+    {
+      "id": "US_ASM_NSM",
+      "country": "US",
+      "category": "ASCM",
+      "designation": "RGM-184A Naval Strike Missile (NSM)",
+      "nato_name": null,
+      "display_name": "RGM-184A Naval Strike Missile",
+      "export_name": "NSM (Kongsberg)",
+      "variants_note": "Norwegian (Kongsberg) design, produced for the US with Raytheon; selected in May 2018 as the Navy's Over-the-Horizon Weapon System (OTH-WS) and designated RGM-184A in 2019. The air-launched derivative is the JSM (US_ASM_JSM). The USMC NMESIS coastal battery fires the same round (US_CDS_NMESIS). Kongsberg now advertises >300 km; earlier builds were quoted at >185-200 km.",
+      "launch_platforms": [
+        "surface",
+        "coastal"
+      ],
+      "range_km": {
+        "value": 185,
+        "unit": "km",
+        "min": 185,
+        "max": 300,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "rtx-nsm",
+          "kongsberg-nsm",
+          "wiki-nsm",
+          "twz-nsm-selected-2018"
+        ],
+        "note": "Raytheon (the US prime) states 'greater than 100 nautical miles' (185 km) - the figure normally used for the US RGM-184A. Kongsberg's current page gives '>300 km (162 nm)'; Wikipedia lists >200 km (NSM), 250 km (NSM 1A) and >300 km 'as of 2025'. The longer figures probably reflect newer builds and/or a higher-altitude profile; 185 km is the conservative sea-skimming value."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.93,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-nsm",
+          "kongsberg-nsm"
+        ],
+        "note": "Kongsberg says only 'high subsonic'; Mach 0.93 is the Wikipedia infobox figure."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "High subsonic throughout."
+      },
+      "flight_profile": {
+        "type": "sea_skimming",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "note": "Sea-skimming over water with terrain-following over or around islands and land; high-g random manoeuvres in the terminal phase to defeat close-in defences. Low-observable airframe."
+      },
+      "guidance": {
+        "midcourse": "GPS-aided inertial navigation, laser altimeter, terrain reference (TERCOM)",
+        "terminal": "passive imaging infrared seeker with autonomous target recognition against an on-board ship-class database",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published for NSM (the JSM derivative adds a two-way data link).",
+        "note": "Completely passive - no radar emissions, immune to RF jamming and RF decoys, but IIR performance depends on weather/obscurants and requires the target to be inside the seeker's search basket at the end of an inertial run, so targeting quality and time-late matter. Secondary land-attack capability against fixed coordinates."
+      },
+      "warhead_kg": {
+        "value": 125,
+        "unit": "kg",
+        "min": 120,
+        "max": 227,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-nsm",
+          "rtx-nsm"
+        ],
+        "note": "Wikipedia gives 120 kg in its infobox and 125 kg in the text (titanium-cased penetrating blast / controlled-fragmentation with programmable fuze). Raytheon describes a '500-pound class warhead' (227 kg), which conflicts; the 120-125 kg figure is the long-standing one and is used here."
+      },
+      "warhead_type": "titanium-cased penetrating blast / controlled fragmentation, programmable fuze",
+      "launch_weight_kg": {
+        "value": 407,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "kongsberg-nsm",
+          "wiki-nsm"
+        ],
+        "note": "Kongsberg: 407 kg (897 lb). Wikipedia: 400 kg with booster, 350 kg without."
+      },
+      "length_m": {
+        "value": 3.96,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "kongsberg-nsm",
+          "wiki-nsm"
+        ]
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Non-circular faceted body; Wikipedia gives width 0.70 m stowed and 1.36 m with wings deployed, no diameter."
+      },
+      "ioc_year": {
+        "value": 2019,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "rtx-nsm",
+          "wiki-nsm"
+        ],
+        "note": "US Navy fleet introduction: USS Gabrielle Giffords (LCS-10) deployed with and fired NSM in 2019. (Norwegian service is earlier.)"
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_LCS_INDEPENDENCE",
+        "US_LCS_FREEDOM",
+        "US_DDG_BURKE_I",
+        "US_FFG_CONSTELLATION"
+      ],
+      "platform_notes": {
+        "US_LCS_INDEPENDENCE": "8 x RGM-184A listed (two quad canister launchers). First US ship fit (LCS-10, 2019).",
+        "US_LCS_FREEDOM": "Navy plan is to fit NSM to both LCS variants; number of Freedom-class hulls actually fitted was not confirmed in the sources opened.",
+        "US_DDG_BURKE_I": "USS Fitzgerald (DDG-62) only: Harpoon launchers replaced by two NSM launchers (up to 8 rounds), seen at RIMPAC 2024. No funded plan for the rest of the class was evident in the FY2025 budget.",
+        "US_FFG_CONSTELLATION": "16 canister rounds planned. The class was cancelled on 25 November 2025 except for the first two ships, neither of which is in service."
+      },
+      "notes": "The US Navy's over-the-horizon missile for small surface combatants and, via NMESIS, the Marine Littoral Regiments' sea-denial weapon. Strengths for a wargame: low-observable, sea-skimming, entirely passive homing with class-level target discrimination and terminal evasive manoeuvres - hard to detect and hard to decoy with RF soft-kill. Weaknesses: subsonic, relatively small warhead (a mission-kill weapon against large combatants, lethal to corvettes/frigates), no in-flight retargeting, and the launching LCS has only limited organic over-the-horizon targeting (helicopter / MQ-8 / off-board cueing). FY2021 unit cost about $2.19M. First contract (May 2018) $14.8M with options to about $848M. Used in SINKEXes at RIMPAC 2024 (from USS Fitzgerald) and RIMPAC 2026. Also explored for San Antonio-class LPDs but not fitted as far as the sources opened show.",
+      "sources": [
+        "kongsberg-nsm",
+        "rtx-nsm",
+        "wiki-nsm",
+        "twz-nsm-selected-2018",
+        "twz-fitzgerald-nsm-2024",
+        "twz-ship-missile-costs-2020",
+        "bd-harpoon-subs-2021",
+        "wiki-independence-lcs",
+        "wiki-constellation",
+        "wiki-burke",
+        "bd-sinkex-2026"
+      ]
+    },
+    {
+      "id": "US_ASM_JSM",
+      "country": "US",
+      "category": "ASCM",
+      "designation": "Joint Strike Missile (JSM) - USAF designation AGM-184A 'Kraken'",
+      "nato_name": null,
+      "display_name": "Joint Strike Missile (AGM-184A)",
+      "export_name": "JSM (Kongsberg)",
+      "variants_note": "Air-launched, multi-role derivative of the Naval Strike Missile sized for internal carriage in the F-35A and F-35C (two internal; four more external). It cannot be carried internally by the F-35B. In US service it is a US Air Force F-35A weapon - there is no US Navy programme of record.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 350,
+        "unit": "km",
+        "min": 185,
+        "max": 555,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "kongsberg-jsm",
+          "asf-jsm-first-lot-2024",
+          "wiki-jsm"
+        ],
+        "note": "Kongsberg: '>350 km (189 nm)'. Air & Space Forces: 'in excess of 300 nautical miles depending on launch profile' (~555 km). Wikipedia: 555 km hi-hi-lo, 185 km lo-lo-lo. Range is strongly profile-dependent."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.9,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-jsm",
+          "kongsberg-jsm"
+        ],
+        "note": "Kongsberg says 'high subsonic'; Mach 0.9 is Wikipedia's estimate."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "High subsonic throughout."
+      },
+      "flight_profile": {
+        "type": "hi_lo",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "note": "Hi-hi-lo for maximum range or lo-lo-lo for covert approach; sea-skimming, terrain-exploiting terminal phase. Against ships it is fuzed to detonate at the waterline."
+      },
+      "guidance": {
+        "midcourse": "GPS / INS / terrain reference with two-way data link",
+        "terminal": "imaging infrared seeker with autonomous target recognition, plus passive RF homing against emitting targets",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Kongsberg advertises inter-missile communication ('fifth-generation' missile); details not public.",
+        "note": "Passive RF homing and two-way data link are per Wikipedia and The War Zone; Kongsberg's own page confirms the IIR seeker, automatic target recognition and mission planning that exploits geography. Wikipedia quotes a 1 m CEP."
+      },
+      "warhead_kg": {
+        "value": 120,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-jsm"
+        ],
+        "note": "Wikipedia: 120 kg blast-fragmentation (100 kg TNT equivalent). The War Zone (2018) describes the JSM warhead as larger than NSM's, which sits awkwardly with NSM's 120-125 kg; no manufacturer figure was found."
+      },
+      "warhead_type": "blast-fragmentation / penetrator, programmable fuze",
+      "launch_weight_kg": {
+        "value": 416,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "kongsberg-jsm",
+          "wiki-jsm"
+        ]
+      },
+      "length_m": {
+        "value": 4.0,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "kongsberg-jsm",
+          "wiki-jsm"
+        ]
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Non-circular body; Wikipedia gives width 0.48 m stowed, height 0.52 m."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No US IOC had been publicly declared in the sources opened. JSM entered Royal Norwegian Air Force service in April 2025 (Wikipedia); USAF fielding depends on F-35A integration, which Air & Space Forces described as still under way in mid-2024. Japan's first delivery (March 2026) was reported still awaiting F-35A software."
+      },
+      "status": "in development",
+      "carried_by": [
+        "US_FTR_F35A"
+      ],
+      "integrating_on": [
+        "US_FTR_F35C"
+      ],
+      "notes": "ROSTER NOTE: JSM is not a US Navy weapon. It is being bought by the US Air Force for the F-35A as a stealth-preserving (internally carried) anti-ship and land-attack missile for the Pacific: 268 planned FY2024-28 for about $848M (48/50/54/57/58 per year); first lot of 48 ordered 31 May 2024 ($141M, work complete by August 2026); FY2025 lot of 50 ($165.9M); a further order of about NOK 2.7 billion in June 2026 with delivery by end-2029. INDOPACOM asked Congress to triple the FY2025 buy. 'Status: in development' here means missile development is complete but US operational fielding had not been publicly confirmed; a designer wanting a 2026-27 scenario can reasonably allow small numbers on USAF F-35As. US_FTR_F35A is not in the roster (coined id). The F-35C can carry JSM internally but the US Navy has not bought it (Kongsberg/Raytheon offered it for OASuW in 2014). Employment: two internal rounds let an F-35 keep its low signature to the launch point, with the aircraft's own sensors providing targeting; passive IIR + passive RF seeker gives no warning emission. Other users: Norway, Japan, Australia, Germany.",
+      "sources": [
+        "kongsberg-jsm",
+        "kongsberg-jsm-usaf-2026",
+        "asf-jsm-first-lot-2024",
+        "wiki-jsm",
+        "twz-nsm-selected-2018"
+      ]
+    },
+    {
+      "id": "US_ASM_MST",
+      "country": "US",
+      "category": "ASCM",
+      "designation": "RGM/UGM-109E Tomahawk Block Va - Maritime Strike Tomahawk (MST)",
+      "nato_name": null,
+      "display_name": "Maritime Strike Tomahawk (Block Va)",
+      "export_name": null,
+      "variants_note": "Block V = recertified/modernised Block IV (15-year life extension, upgraded navigation and communications) plus new-build rounds. Block Va adds a seeker kit to engage moving ships; Block Vb adds the Joint Multiple Effects Warhead (land targets, IOC slated 2027). MST kits convert existing Block IV/V rounds. Not to be confused with the 1980s RGM-109B TASM (active radar, ~460 km), withdrawn in the 1990s.",
+      "launch_platforms": [
+        "surface",
+        "submarine"
+      ],
+      "range_km": {
+        "value": 1600,
+        "unit": "km",
+        "min": 500,
+        "max": 1850,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "newsweek-mst-2025",
+          "csis-mt-tomahawk",
+          "wiki-tomahawk",
+          "rtx-tomahawk"
+        ],
+        "note": "No official MST range is published. Newsweek/Raytheon: 'up to 1,000 miles' (~1,600 km), i.e. the Block V airframe figure; CSIS records the original 2016 plan as a reach 'up to 1,000 nautical miles' (1,850 km). Wikipedia notes MST range is shorter than Block V's and carries an uncited estimate of 500-700 km. The practical limit against a moving ship is targeting and time-of-flight (over an hour at long range), not fuel - in-flight target updates over the data link are essential."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.72,
+        "unit": "mach",
+        "min": 0.72,
+        "max": 0.74,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "desig-m109",
+          "wiki-tomahawk"
+        ],
+        "note": "Designation-Systems: 880 km/h (about Mach 0.72 at low level); Wikipedia: about Mach 0.74."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Subsonic throughout."
+      },
+      "flight_profile": {
+        "type": "lo_lo",
+        "cruise_alt_m": {
+          "value": 40,
+          "unit": "m",
+          "min": 30,
+          "max": 50,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-tomahawk"
+          ],
+          "note": "Wikipedia gives 30-50 m above ground level for Tomahawk cruise; MST over-water profile is not published."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "note": "Low-altitude subsonic cruise with waypoint routing and the ability to loiter; terminal anti-ship profile not public."
+      },
+      "guidance": {
+        "midcourse": "anti-jam GPS / INS with two-way satellite data link (in-flight target updates and retargeting)",
+        "terminal": "new multi-mode seeker - reported to include imaging infrared; earlier Raytheon trials (2014 onward) used a passive RF seeker and a millimetre-wave active radar. The fielded seeker's make-up is not officially published.",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Not published.",
+        "note": "Recent Block V rounds have a chined nose to reduce frontal radar cross-section; a black-coated Tomahawk seen in February 2026 (Operation Epic Fury launches from Arleigh Burke destroyers) was assessed by The War Zone as most likely an MST with a low-observable/IR-suppressive finish - an inference, not confirmed."
+      },
+      "warhead_kg": {
+        "value": 310,
+        "unit": "kg",
+        "min": 310,
+        "max": 454,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-tomahawk",
+          "desig-m109",
+          "csis-mt-tomahawk"
+        ],
+        "note": "Block IV/V carries the WDU-36/B unitary warhead: Wikipedia 690 lb (310 kg, with 120 kg PBXN-107 fill); Designation-Systems 340 kg (750 lb); CSIS lists a 454 kg (1,000 lb-class) payload. Whether the MST seeker kit changes the warhead is not public."
+      },
+      "warhead_type": "WDU-36/B unitary blast-fragmentation (Block IV/V baseline)",
+      "launch_weight_kg": {
+        "value": 1490,
+        "unit": "kg",
+        "min": 1220,
+        "max": 1600,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "desig-m109",
+          "wiki-tomahawk",
+          "csis-mt-tomahawk"
+        ],
+        "note": "With booster: Designation-Systems 1,490 kg; Wikipedia 1,600 kg. Without booster: 1,220-1,315 kg."
+      },
+      "length_m": {
+        "value": 6.25,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "desig-m109",
+          "wiki-tomahawk",
+          "csis-mt-tomahawk"
+        ],
+        "note": "With booster; 5.56 m without."
+      },
+      "diameter_m": {
+        "value": 0.52,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-tomahawk",
+          "wiki-tomahawk",
+          "desig-m109"
+        ]
+      },
+      "ioc_year": {
+        "value": 2025,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "newsweek-mst-2025",
+          "wiki-tomahawk"
+        ],
+        "note": "Planned, not confirmed: the Tomahawk deputy programme manager said MST 'early operational capability is planned for the end of FY25' on destroyers, with attack submarines in the third quarter of FY26 subject to ship availability. No public declaration that EOC/IOC was actually achieved was found."
+      },
+      "status": "limited service",
+      "carried_by": [
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III"
+      ],
+      "integrating_on": [
+        "US_SSN_VIRGINIA",
+        "US_SSN_VIRGINIA_V",
+        "US_SSN_LA"
+      ],
+      "notes": "Restores a 1,000-mile-class anti-ship weapon to every Tomahawk-capable VLS cell and submarine tube - by far the longest-ranged anti-ship missile in the US surface and submarine fleet. Programme history: 2016 plan to spend $434M modifying 245 missiles (CSIS); FY2021 conversion kit cost about $0.89M per round on top of the missile (The War Zone); the Navy reportedly plans up to 1,302 anti-ship rounds (Bloomberg via Newsweek); MST is on the Pentagon's 2026 list of 14 critical munitions. For a wargame: treat as a slow (roughly Mach 0.7), low-flying, networked weapon whose effectiveness is governed by the kill chain - at 500+ nm the missile flies for 45-90 minutes, so it needs mid-course updates from P-8A / MQ-4C / E-2D / space sensors, and its ability to search for and re-acquire a ship that has moved is the unknown. Subsonic and not truly stealthy, so vulnerable to modern area and point defences unless salvoed with other weapons. Fielding status on 2026-12-04 is uncertain: destroyer early capability was planned for end-FY2025 and submarines for FY2026. VLS load-outs are not public; any MST share of a ship's cells is an analyst assumption.",
+      "sources": [
+        "newsweek-mst-2025",
+        "csis-mt-tomahawk",
+        "wiki-tomahawk",
+        "rtx-tomahawk",
+        "desig-m109",
+        "twz-black-tomahawk-2026",
+        "twz-ship-missile-costs-2020",
+        "bd-mac-2026",
+        "wiki-burke"
+      ]
+    },
+    {
+      "id": "US_LACM_TLAM",
+      "country": "US",
+      "category": "LACM",
+      "designation": "RGM/UGM-109E Tomahawk Land Attack Missile, Block IV (TACTOM) / Block V",
+      "nato_name": null,
+      "display_name": "Tomahawk Block IV / V (TLAM-E)",
+      "export_name": null,
+      "variants_note": "Block IV (TLAM-E, Tactical Tomahawk): two-way satellite data link, loiter, in-flight retargeting, cheaper airframe. Block V: recertified Block IV with upgraded navigation/communications and 15 more years of life, plus new production; Block Va = Maritime Strike Tomahawk (see US_ASM_MST); Block Vb = JMEWS penetrating multi-effects warhead (IOC slated 2027). Nuclear TLAM-N, the TASM anti-ship round and the TLAM-D submunition round are retired. The same missile is fired ashore by the Army Typhon launcher (see US_CDS_NMESIS entry).",
+      "launch_platforms": [
+        "surface",
+        "submarine",
+        "coastal"
+      ],
+      "range_km": {
+        "value": 1600,
+        "unit": "km",
+        "min": 1600,
+        "max": 1670,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-tomahawk",
+          "desig-m109",
+          "rtx-tomahawk",
+          "wiki-tomahawk"
+        ],
+        "note": "Block IV: CSIS 900 nmi / 1,600 km; Designation-Systems 1,670 km (900 nm); Raytheon '1,000 miles'; Wikipedia 900 nmi (and 864 nmi in one table). Block Vb is 'over 900 nmi, exact range classified' per Wikipedia."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.72,
+        "unit": "mach",
+        "min": 0.72,
+        "max": 0.74,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "desig-m109",
+          "wiki-tomahawk"
+        ],
+        "note": "Designation-Systems: 880 km/h (about Mach 0.72); Wikipedia: about Mach 0.74."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Subsonic throughout."
+      },
+      "flight_profile": {
+        "type": "lo_lo",
+        "cruise_alt_m": {
+          "value": 40,
+          "unit": "m",
+          "min": 30,
+          "max": 50,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-tomahawk"
+          ],
+          "note": "30-50 m above ground level per Wikipedia."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Selectable terminal manoeuvres; not published."
+        },
+        "note": "Terrain-following subsonic cruise on pre-planned or re-planned routes; can loiter for hours and be redirected."
+      },
+      "guidance": {
+        "midcourse": "INS + anti-jam GPS + TERCOM terrain contour matching; two-way UHF satellite data link",
+        "terminal": "DSMAC optical scene matching and/or GPS aim-point (fixed targets)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable - no target-search seeker in the land-attack round."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Not published; missiles are individually routed by mission planning to arrive on a time-on-target.",
+        "note": "Block IV can be redirected in flight to any of 15 pre-programmed alternate targets or to new GPS coordinates, and can send battle-damage imagery from its on-board camera. CEP about 10 m or better. TERCOM performed poorly over featureless desert in 2003 (about ten missiles strayed into neighbouring countries)."
+      },
+      "warhead_kg": {
+        "value": 310,
+        "unit": "kg",
+        "min": 310,
+        "max": 454,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-tomahawk",
+          "desig-m109",
+          "csis-mt-tomahawk"
+        ],
+        "note": "WDU-36/B unitary: Wikipedia 690 lb (310 kg) with 265 lb (120 kg) PBXN-107 fill; Designation-Systems 340 kg (750 lb); CSIS lists a 454 kg (1,000 lb-class) payload."
+      },
+      "warhead_type": "WDU-36/B unitary blast-fragmentation (titanium case); Block Vb JMEWS penetrator from about 2027",
+      "launch_weight_kg": {
+        "value": 1490,
+        "unit": "kg",
+        "min": 1220,
+        "max": 1600,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "desig-m109",
+          "wiki-tomahawk",
+          "csis-mt-tomahawk"
+        ],
+        "note": "With booster: 1,490 kg (Designation-Systems) to 1,600 kg (Wikipedia). Without booster 1,220-1,315 kg."
+      },
+      "length_m": {
+        "value": 6.25,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "desig-m109",
+          "wiki-tomahawk",
+          "csis-mt-tomahawk"
+        ],
+        "note": "With booster; 5.56 m without."
+      },
+      "diameter_m": {
+        "value": 0.52,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-tomahawk",
+          "wiki-tomahawk",
+          "desig-m109"
+        ]
+      },
+      "ioc_year": {
+        "value": 1983,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-tomahawk",
+          "wiki-tomahawk"
+        ],
+        "note": "Tomahawk family entered service 1983. Block IV production lots run from FY2002; first Block V deliveries were in March 2021 (reference titles cited by Wikipedia). A Block IV-specific IOC year was not confirmed in the sources opened."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_CG_TICONDEROGA",
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III",
+        "US_DDG_ZUMWALT",
+        "US_SSN_VIRGINIA",
+        "US_SSN_VIRGINIA_V",
+        "US_SSN_LA",
+        "US_SSN_SEAWOLF",
+        "US_SSGN_OHIO"
+      ],
+      "notes": "The US Navy's standard long-range land-attack weapon, fired from Mk 41 strike-length cells on cruisers and destroyers and from submarine vertical tubes, payload tubes and torpedo tubes ('over 140 US Navy ships and submarines' per CSIS, including the four Ohio SSGNs). The Zumwalt class (Mk 57 VLS) and Seawolf class (torpedo-tube launch) are included in carried_by for consistency with this database's platform files; their Tomahawk capability was not separately checked against a page opened for this file. The Constellation class was planned to carry it in 32 Mk 41 cells (class cancelled November 2025 bar two hulls, none in service). Combat record (figures as reported): 288 in the 1991 Gulf War (Wikipedia; CSIS 'over 300', 85% success); 218 in Kosovo 1999; 802 in the 2003 invasion of Iraq; 124 against Libya in 2011; 47 against ISIL in 2014; 59 at Shayrat, Syria, April 2017; more than 80 on 11 January 2024 and 135 by 24 July 2024 against the Houthis; 30 from submarines at Natanz and Isfahan on 21 June 2025; and, per Wikipedia citing CSIS, a record expenditure of roughly 850 to over 1,000 during Operation Epic Fury against Iran from 28 February 2026. Raytheon's product page (which predates Epic Fury) says more than 2,350 operational firings. Stock and production are a real constraint for scenario design: 4,350 produced FY2002-FY2017; minimum sustaining rate 90/year; a $22.9B contract of August 2026 aims to raise production to 1,000 rounds/year, and Raytheon delivered three times more in H1 2026 than H1 2025. Unit cost about $1.5M (FY2021 Block V) to $2.5M (FY2026). Subsonic and not stealthy: against a modern integrated air defence, expect attrition unless used in mass or with suppression. VLS load-outs are not public; any Tomahawk share of a ship's cells is an analyst assumption.",
+      "sources": [
+        "csis-mt-tomahawk",
+        "desig-m109",
+        "rtx-tomahawk",
+        "wiki-tomahawk",
+        "bd-tomahawk-contract-2026",
+        "twz-black-tomahawk-2026",
+        "twz-ship-missile-costs-2020",
+        "wiki-burke",
+        "wiki-ticonderoga",
+        "wiki-constellation"
+      ]
+    },
+    {
+      "id": "US_ASM_SM6",
+      "country": "US",
+      "category": "ASBM",
+      "designation": "RIM-174 Standard ERAM (SM-6 Block I / IA) - anti-surface mode",
+      "nato_name": null,
+      "display_name": "SM-6 (anti-surface mode)",
+      "export_name": null,
+      "variants_note": "Same round as the air-defence SM-6 (see US_SAM_SM6 in weapons.airdefence) used against surface targets. Block I (IOC 2013) demonstrated the anti-ship mode in January 2016; Block IA (IOC October 2019 per Wikipedia) added GPS for surface/land targets. Block IB, with a 21-inch second-stage motor for much higher (hypersonic) speed and range and intended for both air and surface targets, is still in development. The Army Typhon launcher fires SM-6 ashore in the strike role and the air-launched AIM-174B is the same missile without booster. Categorised ASBM here because the surface-attack trajectory is a high, quasi-ballistic supersonic one; it is not a sea-skimmer.",
+      "launch_platforms": [
+        "surface",
+        "coastal"
+      ],
+      "range_km": {
+        "value": 370,
+        "unit": "km",
+        "min": 240,
+        "max": 500,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-sm6",
+          "wiki-sm6",
+          "twz-sm6-ib-2019",
+          "bd-sm6-sinkex-2026"
+        ],
+        "note": "No anti-surface range is published. CSIS lists 370 km for the missile (cited by Breaking Defense in 2026 as 'nearly 230 miles'). Wikipedia: 240 km 'official', upwards of 460 km, and about 500 km against land targets. The War Zone: 'over 150 miles'. In September 2026 USS Paul Ignatius fired SM-6 at ex-USS Klakring 'at the longest range possible' - range not disclosed."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 3.5,
+        "unit": "mach",
+        "min": 3.0,
+        "max": 3.5,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-sm6",
+          "csis-mt-sm6"
+        ],
+        "note": "Wikipedia Mach 3.5; CSIS 1.03 km/s (about Mach 3)."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Terminal dive speed against a surface target is not published; supersonic."
+      },
+      "flight_profile": {
+        "type": "high_dive",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published for the surface mode; air-defence ceiling is above 34,000 m (Wikipedia)."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable - steep supersonic dive."
+        },
+        "note": "Boosted lofted trajectory followed by a steep supersonic dive onto the target - in effect a short-range anti-ship ballistic missile, giving defenders a very different (high-angle, high-speed) problem from sea-skimming cruise missiles."
+      },
+      "guidance": {
+        "midcourse": "inertial with command updates from the Aegis ship or third-party sensors (CEC / NIFC-CA networked); GPS in Block IA",
+        "terminal": "active radar seeker (derived from the AIM-120 AMRAAM seeker); semi-active mode also available",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Not published.",
+        "note": "Network-enabled: can be launched on and guided by off-board targeting beyond the firing ship's horizon. In April 2021 USS John Finn hit an over-the-horizon surface target using a wholly passive kill chain of manned and unmanned sensors, including space-based ones."
+      },
+      "warhead_kg": {
+        "value": 64,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-sm6",
+          "wiki-sm6"
+        ],
+        "note": "Blast-fragmentation warhead designed for air targets (140 lb), with radar and contact fuzing."
+      },
+      "warhead_type": "blast-fragmentation (anti-air design)",
+      "launch_weight_kg": {
+        "value": 1500,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-sm6"
+        ],
+        "note": "Wikipedia: 3,300 lb. CSIS gives no weight."
+      },
+      "length_m": {
+        "value": 6.55,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-sm6",
+          "wiki-sm6"
+        ]
+      },
+      "diameter_m": {
+        "value": 0.343,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-sm6",
+          "wiki-sm6"
+        ],
+        "note": "0.53 m at the Mk 72 booster."
+      },
+      "ioc_year": {
+        "value": 2016,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-sm6",
+          "wiki-sm6",
+          "bd-sm6-sinks-ship-2016"
+        ],
+        "note": "Anti-ship mode demonstrated in January 2016 (sinking ex-USS Reuben James off Hawaii) and announced by Secretary Carter in February 2016. Block IA with GPS: IOC October 2019 per Wikipedia. The basic missile has been in service since 2013."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_CG_TICONDEROGA",
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III"
+      ],
+      "notes": "A secondary but important role: every SM-6 in an Aegis ship's magazine is also a Mach 3+ anti-ship weapon that arrives minutes, not tens of minutes, after launch and is difficult for most ship defences to engage. Limits a designer should model: (1) the 64 kg anti-air warhead - CSIS notes it is much smaller than Harpoon's 200+ kg, so a mission kill is more likely than a sinking against a large hardened ship, although kinetic energy adds damage; (2) cost and scarcity - about $4.3M each (FY2021 average) and every round used against ships is one fewer for air and missile defence; about 500 built against 1,800 planned per Wikipedia, with a $24.4B five-year production 'acceleration' deal signed in October 2026 after heavy expenditure; (3) over-the-horizon shots depend entirely on off-board targeting. Requires an Aegis Baseline 9-class combat system; certified on more than 35 ships by 2015 and widespread since. Record: January 2016 ex-Reuben James; April 2021 UxS IBP 21 OTH barge hit; September 2026 Atlantic Thunder SINKEX. In the air/missile-defence role it has intercepted Houthi anti-ship ballistic missiles (from December 2023) and was used in the 2026 Iran war. VLS load-outs are not public.",
+      "sources": [
+        "csis-mt-sm6",
+        "wiki-sm6",
+        "rtx-sm6",
+        "bd-sm6-sinks-ship-2016",
+        "bd-sm6-sinkex-2026",
+        "bd-sm6-deal-2026",
+        "twz-sm6-barge-2021",
+        "twz-sm6-ib-2019",
+        "twz-ship-missile-costs-2020"
+      ]
+    },
+    {
+      "id": "US_ASM_SLAMER",
+      "country": "US",
+      "category": "LACM",
+      "designation": "AGM-84H / AGM-84K SLAM-ER (Standoff Land Attack Missile - Expanded Response)",
+      "nato_name": null,
+      "display_name": "AGM-84H/K SLAM-ER",
+      "export_name": null,
+      "variants_note": "Harpoon-derived (Harpoon Block IE SLAM -> Block IH SLAM-ER) air-launched precision land-attack missile with pop-out planar wings, a titanium penetrator warhead and an imaging-infrared seeker. AGM-84H entered service 2000; AGM-84K (2002 onward) is the current standard. Primarily a land-attack weapon with a capability against ships and moving targets, hence categorised LACM.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 280,
+        "unit": "km",
+        "min": 270,
+        "max": 280,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-harpoon",
+          "desig-m84",
+          "wiki-slamer"
+        ],
+        "note": "CSIS and Designation-Systems: 280 km (150 nm); Wikipedia: 270 km."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.85,
+        "unit": "mach",
+        "min": 0.7,
+        "max": 0.85,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "desig-m84",
+          "wiki-slamer"
+        ],
+        "note": "Designation-Systems Mach 0.85; Wikipedia 855 km/h (Mach 0.70)."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Subsonic throughout."
+      },
+      "flight_profile": {
+        "type": "lo_lo",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published in the sources opened."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "note": "Subsonic turbojet cruise on planned waypoints. The profile type is recorded as the nearest schema value; the sources opened for this file do not describe the flight profile in detail."
+      },
+      "guidance": {
+        "midcourse": "inertial with multi-channel GPS (AN/DSQ-61 guidance section)",
+        "terminal": "imaging infrared seeker with Automatic Target Acquisition (scene matching) and optional man-in-the-loop aim-point selection over a command data link",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "datalink": true,
+        "salvo_cooperation": "None published.",
+        "note": "CEP about 3 m (CSIS); the Navy has described it as the most accurate missile in its inventory. Man-in-the-loop control lets the launching or another aircraft pick the impact point in the final seconds, which is what allows engagement of ships and other moving targets; it needs a controlling aircraft with the data-link pod within line of sight."
+      },
+      "warhead_kg": {
+        "value": 360,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "desig-m84",
+          "wiki-slamer",
+          "aviationist-slamer-2025"
+        ],
+        "note": "WDU-40/B 800 lb titanium-cased penetrating blast-fragmentation."
+      },
+      "warhead_type": "WDU-40/B titanium penetrating blast-fragmentation",
+      "launch_weight_kg": {
+        "value": 675,
+        "unit": "kg",
+        "min": 675,
+        "max": 725,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-slamer",
+          "desig-m84"
+        ],
+        "note": "Wikipedia 674.5 kg (1,487 lb); Designation-Systems 725 kg (1,600 lb)."
+      },
+      "length_m": {
+        "value": 4.37,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-slamer",
+          "desig-m84"
+        ]
+      },
+      "diameter_m": {
+        "value": 0.343,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-slamer",
+          "desig-m84"
+        ],
+        "note": "Wingspan 2.43 m deployed."
+      },
+      "ioc_year": {
+        "value": 2000,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-slamer",
+          "desig-m84"
+        ],
+        "note": "AGM-84H: March-June 2000; AGM-84K: 2002."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_FTR_FA18E"
+      ],
+      "notes": "The Super Hornet's medium-range precision standoff weapon between JSOW and the far scarcer LRASM/JASSM-ER, and still in combat use: F/A-18Es from USS Harry S. Truman fired SLAM-ERs at Houthi targets in March 2025, and Wikipedia cites press reports attributing a 2026 US strike in Iran to a SLAM-ER. The Navy pulled out of the original JASSM programme to keep SLAM-ER. For anti-ship use it offers a larger warhead and longer reach than Harpoon and a human-selected aim-point, but it is subsonic, not stealthy, and needs a data-link aircraft in the loop for moving targets. Wikipedia also lists the P-3C and P-8A as carriers and the F-15E/F-15K abroad; P-8A carriage in US service was not confirmed in the sources opened, so it is left out of carried_by. About 1,000 SLAM-family missiles were built (Designation-Systems). Export users include South Korea, Turkey, Saudi Arabia and the UAE; a sale to Taiwan was approved in 2020.",
+      "sources": [
+        "wiki-slamer",
+        "desig-m84",
+        "csis-mt-harpoon",
+        "aviationist-slamer-2025",
+        "wiki-jassm"
+      ]
+    },
+    {
+      "id": "US_LACM_JASSMER",
+      "country": "US",
+      "category": "LACM",
+      "designation": "AGM-158B JASSM-ER (Joint Air-to-Surface Standoff Missile - Extended Range), incl. B-2 / B-3",
+      "nato_name": null,
+      "display_name": "AGM-158B JASSM-ER",
+      "export_name": null,
+      "variants_note": "AGM-158A JASSM: turbojet, 370 km. AGM-158B JASSM-ER: same stealthy airframe with a Williams F107-WR-105 turbofan and more fuel, >925 km; ER-only production since FY2016. AGM-158B-2: structural/wing changes, new missile control unit, secure GPS receiver; AGM-158B-3: M-code GPS. AGM-158D (ex 'JASSM-XR'): new wing, line-of-sight and beyond-line-of-sight weapon data link, about 1,800 km per CSIS. AGM-158C LRASM is the anti-ship derivative (US_ASM_LRASM). A further 'extreme range' AGM-158 XR concept was unveiled in 2024.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 926,
+        "unit": "km",
+        "min": 805,
+        "max": 1000,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "desig-m158",
+          "wiki-jassm",
+          "csis-mt-jassm",
+          "asf-almanac-jassm"
+        ],
+        "note": "Designation-Systems '>925 km (575 miles)'; Wikipedia 'over 575 mi (926 km)'; CSIS 'about 1,000 km'; Air & Space Forces almanac '500+ miles' (805 km). Official figures are floors."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Described only as 'subsonic' in the sources opened (Designation-Systems, Air & Space Forces almanac); no figure for AGM-158B. The LRASM derivative is listed at Mach 0.9 by Wikipedia."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Subsonic."
+      },
+      "flight_profile": {
+        "type": "lo_lo",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "note": "Low-observable subsonic cruise missile on a pre-planned route; the sources opened do not give altitudes. Profile type is the nearest schema value, not a sourced statement."
+      },
+      "guidance": {
+        "midcourse": "jam-resistant GPS-aided INS (M-code GPS in AGM-158B-3)",
+        "terminal": "imaging infrared seeker with automatic target correlation against stored 3-D target models (up to eight per missile)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "3 m CEP. Attacks fixed and relocatable land targets; the baseline AGM-158B has no seeker mode for moving ships (that is LRASM). A weapon data link for post-launch retargeting arrives with the AGM-158D."
+      },
+      "warhead_kg": {
+        "value": 450,
+        "unit": "kg",
+        "min": 432,
+        "max": 454,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "desig-m158",
+          "wiki-jassm",
+          "csis-mt-jassm",
+          "asf-almanac-jassm"
+        ],
+        "note": "1,000 lb-class WDU-42/B penetrator (CSIS body text also says '432 kg-class')."
+      },
+      "warhead_type": "WDU-42/B penetrator / blast-fragmentation",
+      "launch_weight_kg": {
+        "value": 1200,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "desig-m158",
+          "wiki-jassm"
+        ],
+        "note": "About 2,600 lb; marked as an estimate by Wikipedia."
+      },
+      "length_m": {
+        "value": 4.29,
+        "unit": "m",
+        "min": 4.27,
+        "max": 4.29,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "desig-m158",
+          "wiki-jassm",
+          "csis-mt-jassm"
+        ],
+        "note": "4.27-4.29 m depending on source."
+      },
+      "diameter_m": {
+        "value": 0.635,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-jassm"
+        ],
+        "note": "Non-circular body: width 0.635 m, height 0.45 m (Wikipedia); wingspan 2.7 m."
+      },
+      "ioc_year": {
+        "value": 2014,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "asf-almanac-jassm",
+          "csis-mt-jassm"
+        ],
+        "note": "First production lot delivered March 2014 (CSIS); IOC December 2014 and cleared for combat on the B-1B in 2015 (Air & Space Forces almanac)."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_BMR_B1B",
+        "US_BMR_B52H",
+        "US_BMR_B2",
+        "US_FTR_F15E"
+      ],
+      "integrating_on": [
+        "US_FTR_FA18E",
+        "US_FTR_F35C"
+      ],
+      "platform_notes": {
+        "US_BMR_B1B": "24 internal; the first JASSM-ER platform.",
+        "US_BMR_B52H": "20 with the 1760 internal weapons bay upgrade (8 internal + 12 external) per Wikipedia.",
+        "US_BMR_B2": "16.",
+        "US_FTR_F15E": "Integrated (full operational capability February 2018). Also F-16 Block 40-52 (not in the roster).",
+        "US_FTR_FA18E": "The Navy announced in 2021 (FY2022 budget) a plan to arm F/A-18E/F and F-35C with JASSM-ER; Wikipedia states the missile is carried by Navy Super Hornets and F-35Cs, but no Navy fielding date or quantity was found, so this is recorded as integration rather than as a confirmed carrier.",
+        "US_FTR_F35C": "External carriage only - does not fit the F-35 internal bay."
+      },
+      "notes": "ROSTER NOTE: JASSM-ER is primarily a US Air Force land-attack weapon; it matters to a naval simulation as the bomber-delivered counter to ports, airfields, coastal missile sites and radars, and as the airframe from which LRASM derives. It is stealthy and long-ranged but subsonic. It is not an anti-ship missile. Usage and stock, as reported: first JASSM combat use April 2018 (19 JASSM-A from two B-1Bs against Barzah, Syria); JASSM-ER used in the October 2019 Barisha raid; at least 20 AGM-158s against the Houthis March-May 2025; 47 JASSM-ERs against Venezuela in January 2026 (Wikipedia); and more than 1,100 expended in 39 days of Operation Epic Fury against Iran in 2026 (CSIS estimate reported by Air & Space Forces), leaving roughly 1,500 in stock per Wikipedia - a severe depletion a 2026-27 scenario should reflect. Production: 5,348 JASSMs delivered to April 2026; capacity 600/year rising to 860; July 2026 plan for up to 11,200 JASSM+LRASM over five to seven years, with deliveries on the new lots starting about 27 months after award; FY2027 request 821 JASSM. Unit cost about $1.67M (AGM-158B-2, FY2024). Also deliverable in pallets from C-130/C-17 ('Rapid Dragon', demonstrated 2020-22).",
+      "sources": [
+        "csis-mt-jassm",
+        "desig-m158",
+        "wiki-jassm",
+        "asf-almanac-jassm",
+        "asf-jassm-lrasm-boost-2026",
+        "asf-b52-lrasm-2026",
+        "bd-jassm-lrasm-2025",
+        "bd-mac-2026"
+      ]
+    },
+    {
+      "id": "US_ARM_AARGMER",
+      "country": "US",
+      "category": "ARM",
+      "designation": "AGM-88E AARGM / AGM-88G AARGM-ER (Advanced Anti-Radiation Guided Missile - Extended Range)",
+      "nato_name": null,
+      "display_name": "AGM-88E AARGM / AGM-88G AARGM-ER",
+      "export_name": null,
+      "variants_note": "Top-level figures model the AGM-88E AARGM, the anti-radiation missile actually in fleet service on 2026-12-04. The AGM-88G AARGM-ER (new airframe, see 'variant_agm88g') was in low-rate production with IOC slipped from 2023 to 2026; a January 2026 NAVAIR statement expected operational capability 'later this year' and no public confirmation was found. AGM-88E = HARM airframe and motor with a new guidance section (GPS/INS + passive RF + millimetre-wave radar). AGM-88G = AGM-88E guidance and control electronics in a new 11.5-inch body with a larger dual-pulse rocket motor, strakes instead of mid-body wings, tail control and a new warhead, sized for F-35A/C internal bays. The USAF Stand-in Attack Weapon (SiAW) derives from the AGM-88G.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 148,
+        "unit": "km",
+        "min": 129,
+        "max": 150,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "desig-m88",
+          "wiki-harm",
+          "twz-aargm-er-first-flight-2020"
+        ],
+        "note": "AGM-88E. Designation-Systems 150 km (80 nm); Wikipedia 148 km standoff (80 km medium-level, 25 km low-level launch); The War Zone 'roughly 80 miles' (129 km). Range depends heavily on launch height and speed."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 2.0,
+        "unit": "mach",
+        "min": 2.0,
+        "max": 2.9,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "desig-m88",
+          "wiki-harm",
+          "twz-aargm-er-first-flight-2020"
+        ],
+        "note": "AGM-88E. Designation-Systems 'Mach 2+'; The War Zone Mach 2 in the terminal sprint; Wikipedia Mach 2.9 for the HARM family."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "See cruise speed; no separate published terminal figure."
+      },
+      "flight_profile": {
+        "type": "high_dive",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "note": "Supersonic rocket-powered missile; longest range comes from a high, fast launch and a lofted trajectory. Profile type is the nearest schema value rather than a sourced description."
+      },
+      "guidance": {
+        "midcourse": "GPS / INS to the target area; networked - can be launched on off-board targeting and updated in flight",
+        "terminal": "passive anti-radiation homing + active millimetre-wave radar (keeps homing after the emitter shuts down or moves)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "datalink": true,
+        "salvo_cooperation": "None published.",
+        "note": "Transmits a weapon-impact-assessment message/image over a satellite link just before impact. The GPS point plus millimetre-wave terminal seeker is what defeats the classic radar-shutdown counter to HARM, and gives a general strike capability against non-emitting targets, including ships: an AGM-88E hit a moving ship target in a September 2015 test."
+      },
+      "warhead_kg": {
+        "value": 68,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-harm",
+          "desig-m88"
+        ],
+        "note": "150 lb blast-fragmentation (Wikipedia: WAU-7/B 68 kg for HARM; Designation-Systems lists WDU-37/B). AGM-88G has a new warhead of undisclosed weight."
+      },
+      "warhead_type": "blast-fragmentation",
+      "launch_weight_kg": {
+        "value": 361,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-harm",
+          "desig-m88"
+        ],
+        "note": "AGM-88E (796-800 lb)."
+      },
+      "length_m": {
+        "value": 4.17,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-harm",
+          "desig-m88"
+        ],
+        "note": "AGM-88E."
+      },
+      "diameter_m": {
+        "value": 0.254,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-harm",
+          "desig-m88"
+        ],
+        "note": "AGM-88E (10 in); wingspan 1.12-1.13 m."
+      },
+      "ioc_year": {
+        "value": 2012,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-harm"
+        ],
+        "note": "AGM-88E: full-rate production authorised August 2012, full operational capability planned for 2014."
+      },
+      "status": "operational",
+      "variant_agm88g": {
+        "designation": "AGM-88G AARGM-ER",
+        "status": "low-rate production; IOC originally 2023, slipped to 2026 - not publicly confirmed as achieved at 2026-12-04",
+        "range_km": {
+          "value": 300,
+          "unit": "km",
+          "min": 225,
+          "max": 300,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "desig-m88",
+            "wiki-harm",
+            "aviationist-aargm-er-2026"
+          ],
+          "note": "Performance is classified. Designation-Systems lists 300 km (160 nm); Wikipedia an estimated 225 km (121 nmi); the Navy and trade press say only 'about double' the AGM-88E's range."
+        },
+        "speed_mach": {
+          "value": null,
+          "unit": "mach",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Classified; described as significantly faster than AGM-88E ('roughly double' in some reporting)."
+        },
+        "launch_weight_kg": {
+          "value": 467,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "desig-m88",
+            "wiki-harm",
+            "twz-aargm-er-ground-2023"
+          ],
+          "note": "1,030 lb."
+        },
+        "length_m": {
+          "value": 4.06,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "desig-m88",
+            "wiki-harm",
+            "twz-aargm-er-ground-2023"
+          ],
+          "note": "160 in."
+        },
+        "diameter_m": {
+          "value": 0.292,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "desig-m88",
+            "wiki-harm",
+            "twz-aargm-er-ground-2023"
+          ],
+          "note": "11.5 in."
+        },
+        "ioc_year": {
+          "value": 2026,
+          "unit": "year",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "aviationist-aargm-er-2026",
+            "wiki-harm"
+          ],
+          "note": "Planned: NAVAIR in January 2026 called its GPS-denied live-fire test a step toward operational capability 'later this year'. Earlier targets of 2023 and 2024 were missed."
+        },
+        "note": "Five developmental live firings July 2021 - May 2023; a further live fire on 12 January 2026 at Point Mugu from an F/A-18F demonstrated navigation in a GPS-denied environment. Lockheed Martin was contracted in January 2024 to integrate it on all three F-35 variants (internal carriage on F-35A/C only). A P-8A integration study and a ground-launched demonstration were started in 2023."
+      },
+      "carried_by": [
+        "US_FTR_FA18E",
+        "US_EW_EA18G"
+      ],
+      "integrating_on": [
+        "US_FTR_F35C",
+        "US_FTR_F35B",
+        "US_MPA_P8A"
+      ],
+      "notes": "The Navy's suppression/destruction-of-enemy-air-defence missile, and a useful quick-reaction supersonic weapon against a ship's radars: an anti-radiation hit will not sink a warship but can blind its fire-control and search radars (the 68 kg fragmentation warhead is designed to shred antennas). In a naval scenario it is typically fired by Growlers and Super Hornets ahead of or alongside a subsonic LRASM/Harpoon raid to force the defender to choose between radiating and being hit or shutting down. AGM-88E combat use includes an EA-18G destroying a Houthi Mi-24 on the ground in Yemen in 2024. Modelling advice: use the AGM-88E figures for 2026 fleet loads; allow AGM-88G (roughly double range, faster, heavier) as an emerging capability on F/A-18E/F and EA-18G and - once integrated - carried internally by the F-35C. The AGM-88G cannot be carried internally by the F-35B. Unit cost of the AGM-88E is about $870,000 per Wikipedia. Foreign AARGM-ER customers include Australia, Poland, the Netherlands, Finland, Italy and Norway.",
+      "sources": [
+        "desig-m88",
+        "wiki-harm",
+        "twz-aargm-er-first-flight-2020",
+        "twz-aargm-er-ground-2023",
+        "aviationist-aargm-er-2026"
+      ]
+    },
+    {
+      "id": "US_ASM_HELLFIRE",
+      "country": "US",
+      "category": "ASM_TACTICAL",
+      "designation": "AGM-114 Hellfire (AGM-114L Longbow in the LCS Surface-to-Surface Missile Module; laser-guided AGM-114K/M/N/R family on MH-60R/S) and AGM-179 JAGM",
+      "nato_name": null,
+      "display_name": "AGM-114 Hellfire / AGM-179 JAGM",
+      "export_name": null,
+      "variants_note": "Laser-guided Hellfire II family: AGM-114K (tandem HEAT), M (blast-fragmentation, bought for Navy helicopters), N (metal-augmented/thermobaric charge), R (multi-purpose warhead) - 100-109 lb, 8-11 km. AGM-114L Longbow Hellfire: millimetre-wave active radar, fire-and-forget, 8 km; the vertically launched shipboard round used in the LCS SSMM (Designation-Systems calls the Navy round RGM-114L). AGM-179 JAGM: Hellfire form factor with a dual-mode semi-active laser + millimetre-wave seeker, 8 km, 49 kg; IOC with USMC AH-1Z in 2022; JAGM-MR (tri-mode seeker, about 16 km) has been flight-tested and was designed with vertical launch from ships in mind.",
+      "launch_platforms": [
+        "air",
+        "surface"
+      ],
+      "range_km": {
+        "value": 8,
+        "unit": "km",
+        "min": 8,
+        "max": 11,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-hellfire",
+          "desig-m114",
+          "twz-lcs-hellfire-cuas-2025",
+          "wiki-jagm"
+        ],
+        "note": "AGM-114L Longbow and AGM-114R: 8 km (air-launched; The War Zone 8-9 km). AGM-114K/M/N: up to 11 km per Wikipedia (Designation-Systems gives 9 km for K). The effective range of the vertically launched LCS round is not published and may be less. JAGM: 8 km."
+      },
+      "min_range_km": {
+        "value": 0.5,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-hellfire"
+        ],
+        "note": "Wikipedia infobox operational range 0.5-11 km."
+      },
+      "speed_cruise_mach": {
+        "value": 1.3,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-hellfire",
+          "desig-m114"
+        ]
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Rocket boost-coast; no separate terminal figure."
+      },
+      "flight_profile": {
+        "type": "direct",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable."
+        },
+        "note": "Short-range supersonic boost-coast missile flying a direct or lofted line-of-sight trajectory; from the LCS it is launched vertically and pitches over toward the target. 'direct' is outside the schema's list of profile types because none of them fits a short-range tactical missile."
+      },
+      "guidance": {
+        "midcourse": "AGM-114L: inertial, cued by the launching ship's or aircraft's radar; laser variants: autopilot to laser acquisition (lock-on before or after launch)",
+        "terminal": "AGM-114L: active millimetre-wave radar (fire-and-forget); AGM-114K/M/N/R: semi-active laser homing (needs designation until impact); JAGM: dual-mode SAL + MMW",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "datalink": false,
+        "salvo_cooperation": "The LCS module assigns one missile per target from ship radar tracks, allowing rapid ripple fire at several boats; no missile-to-missile cooperation.",
+        "note": "On LCS the ship's radar cues each missile, whose seeker then locks on to its assigned target autonomously - no laser designation needed, so many targets can be engaged in quick succession."
+      },
+      "warhead_kg": {
+        "value": 9,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-hellfire",
+          "desig-m114"
+        ],
+        "note": "AGM-114K/L: 20 lb (9 kg) tandem shaped charge. AGM-114M blast-fragmentation and AGM-114N thermobaric warheads are of similar size class; AGM-114R is a multi-purpose (shaped charge + fragmentation sleeve) warhead."
+      },
+      "warhead_type": "tandem HEAT (K/L); blast-fragmentation (M); metal-augmented charge (N); multi-purpose (R)",
+      "launch_weight_kg": {
+        "value": 49,
+        "unit": "kg",
+        "min": 45,
+        "max": 50,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-hellfire",
+          "desig-m114",
+          "wiki-jagm"
+        ],
+        "note": "100-110 lb depending on variant: K 45.7 kg, L 49-50 kg, R 49.4 kg, JAGM 49 kg."
+      },
+      "length_m": {
+        "value": 1.78,
+        "unit": "m",
+        "min": 1.63,
+        "max": 1.8,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "desig-m114",
+          "wiki-hellfire",
+          "wiki-jagm"
+        ],
+        "note": "AGM-114L and JAGM about 1.78 m (70-71 in); K/R 1.63 m (64 in)."
+      },
+      "diameter_m": {
+        "value": 0.178,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-hellfire",
+          "desig-m114",
+          "wiki-jagm"
+        ]
+      },
+      "ioc_year": {
+        "value": 2019,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-lcs-hellfire-cuas-2025",
+          "desig-m114"
+        ],
+        "note": "Shipboard use: SSMM reached IOC on Freedom-class LCS in 2019 (first deployed on USS Detroit, LCS-7, late 2019). The Hellfire family itself is far older - first AGM-114K deliveries were in December 1994 and AGM-114M deliveries to the Navy began in December 2000."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_HELO_MH60R",
+        "US_HELO_MH60S",
+        "US_LCS_FREEDOM",
+        "US_LCS_INDEPENDENCE"
+      ],
+      "platform_notes": {
+        "US_LCS_FREEDOM": "24 AGM-114L in M299-derived vertical launchers inside a gas-containment module (surface warfare mission package). No at-sea reload. Counter-UAS software/hardware upgrade fielded on USS Indianapolis (LCS-17) in autumn 2024, with USS Minneapolis-Saint Paul next.",
+        "US_LCS_INDEPENDENCE": "24-round SSMM listed in the class armament; testing on this variant began in 2019. Whether the counter-UAS upgrade reaches this variant was not stated.",
+        "US_HELO_MH60R": "Wikipedia's specification lists 4 Hellfire for the MH-60R; Hellfire variant mix not stated.",
+        "US_HELO_MH60S": "Up to 8 Hellfire on the armed 'Block III' MH-60S per Wikipedia."
+      },
+      "notes": "A close-in weapon, not an anti-ship missile in the usual sense: in a naval simulation it is the helicopter's and the LCS's answer to fast attack craft, armed boats, uncrewed surface vessels and - since 2024 on LCS - small aerial drones. Against a corvette or larger it can damage sensors and weapons but will not sink it. Range of 8-11 km keeps the launching helicopter inside MANPADS and gun range of anything better armed than a boat; laser variants also require the helicopter (or another designator) to hold the laser on target until impact, whereas the Longbow round is fire-and-forget. LCS employment: up to 24 ready rounds, ripple-fired on ship radar tracks against swarms; the Navy has also shown the module firing at land targets (2022). The Navy chose AGM-114L partly because it could draw on a large Army stock (about 10,000 missiles); Army unit cost is roughly $150,000-215,000, against about $950,000 for a RAM. JAGM is replacing Hellfire across the services (26,319 planned, about $319,000 each in FY2023); Wikipedia lists the MH-60R/S as JAGM platforms, but operational Navy helicopter use was not confirmed in the sources opened, and JAGM is not reported installed in the LCS module.",
+      "sources": [
+        "wiki-hellfire",
+        "desig-m114",
+        "wiki-jagm",
+        "twz-lcs-hellfire-cuas-2025",
+        "wiki-lcs",
+        "wiki-independence-lcs",
+        "wiki-sh60"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "csis-mt-tomahawk",
+      "title": "Tomahawk",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/tomahawk/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-harpoon",
+      "title": "Harpoon",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/harpoon/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-jassm",
+      "title": "JASSM / JASSM-ER (AGM-158A/B)",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/jassm/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-sm6",
+      "title": "Standard Missile-6 (SM-6)",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/defsys/sm-6/",
+      "published": "2026-01-28",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "kongsberg-nsm",
+      "title": "NSM - Naval Strike Missile",
+      "publisher": "Kongsberg Defence & Aerospace",
+      "url": "https://www.kongsberg.com/kda/what-we-do/defence-and-security/missile-systems/nsm-naval-strike-missile-nsm/",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "kongsberg-jsm",
+      "title": "Joint Strike Missile (JSM)",
+      "publisher": "Kongsberg Defence & Aerospace",
+      "url": "https://www.kongsberg.com/kda/what-we-do/defence-and-security/missile-systems/joint-strike-missile-jsm/",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "kongsberg-jsm-usaf-2026",
+      "title": "Kongsberg to deliver more JSM missiles to US Air Force",
+      "publisher": "Kongsberg",
+      "url": "https://www.kongsberg.com/news/news-archive/2026/kongsberg-to-deliver-more-jsm-missiles-to-us-air-force/",
+      "published": "2026-06-08",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "rtx-tomahawk",
+      "title": "Tomahawk Cruise Missile",
+      "publisher": "RTX (Raytheon)",
+      "url": "https://www.rtx.com/raytheon/what-we-do/sea/tomahawk-cruise-missile",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "rtx-sm6",
+      "title": "SM-6 Missile",
+      "publisher": "RTX (Raytheon)",
+      "url": "https://www.rtx.com/raytheon/what-we-do/sea/sm-6-missile",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "rtx-nsm",
+      "title": "Naval Strike Missile",
+      "publisher": "RTX (Raytheon)",
+      "url": "https://www.rtx.com/raytheon/what-we-do/sea/naval-strike-missile",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "desig-m158",
+      "title": "Lockheed Martin AGM-158 JASSM",
+      "publisher": "Designation-Systems.net (Directory of U.S. Military Rockets and Missiles)",
+      "url": "https://www.designation-systems.net/dusrm/m-158.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "desig-m84",
+      "title": "Boeing (McDonnell Douglas) AGM/RGM/UGM-84 Harpoon",
+      "publisher": "Designation-Systems.net (Directory of U.S. Military Rockets and Missiles)",
+      "url": "https://www.designation-systems.net/dusrm/m-84.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "desig-m109",
+      "title": "Raytheon (General Dynamics) AGM/BGM/RGM/UGM-109 Tomahawk",
+      "publisher": "Designation-Systems.net (Directory of U.S. Military Rockets and Missiles)",
+      "url": "https://www.designation-systems.net/dusrm/m-109.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "desig-m88",
+      "title": "Raytheon (Texas Instruments) AGM-88 HARM",
+      "publisher": "Designation-Systems.net (Directory of U.S. Military Rockets and Missiles)",
+      "url": "https://www.designation-systems.net/dusrm/m-88.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "desig-m114",
+      "title": "Boeing/Lockheed Martin (Rockwell/Martin Marietta) AGM-114 Hellfire",
+      "publisher": "Designation-Systems.net (Directory of U.S. Military Rockets and Missiles)",
+      "url": "https://www.designation-systems.net/dusrm/m-114.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-lrasm",
+      "title": "Long Range Anti-Ship Missile (LRASM)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/long-range-anti-ship-missile/",
+      "published": "2013-06-01",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B",
+      "note": "Project page dated June 2013; pre-dates fielding."
+    },
+    {
+      "id": "asf-lrasm-four-2024",
+      "title": "Navy Shoots Four LRASMs in 'Graduation Exercise,' Air Force Plans Multiyear Buy",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/navy-shoots-four-lrasm-air-force-multiyear-buy/",
+      "published": "2024-04-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-lrasm-production-2023",
+      "title": "Lockheed Martin Aims to Double LRASM Production",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/lockheed-martin-double-lrasm-production/",
+      "published": "2023-04-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-b52-lrasm-2026",
+      "title": "Long-Range Anti-Ship Missile Will Integrate onto B-52",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/b-52-lrasm-integration-anti-ship-missiles/",
+      "published": "2026-10-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-jassm-lrasm-boost-2026",
+      "title": "Air Force Boosts Buy Plans for JASSM and LRASM: Up to 11,000 in Coming Years",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-boost-jassm-lrasm-production/",
+      "published": "2026-07-14",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-b2-lrasm-2026",
+      "title": "B-2 Fires Ship-Killing Cruise Missile, Air Force Reveals for First Time",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/b-2-fires-ship-killing-cruise-missile-lrasm/",
+      "published": "2026-06-30",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-jsm-first-lot-2024",
+      "title": "Air Force Buys First Lot of Norwegian Joint Strike Missiles",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-buys-first-lot-norwegian-joint-strike-missiles/",
+      "published": "2024-06-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-almanac-jassm",
+      "title": "AGM-158 JASSM (weapons almanac page)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/agm-158-jassm/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "bd-p8-lrasm-2024",
+      "title": "P-8 LRASM testing expected to wrap this summer, Boeing official says",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2024/06/p-8-lrasm-testing-expected-to-wrap-this-summer-boeing-official-says/",
+      "published": "2024-06-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "bd-sinkex-2026",
+      "title": "US flexes new ship-sinking weapons at summer naval exercises",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/08/us-flexes-new-ship-sinking-weapons-at-summer-naval-exercises/",
+      "published": "2026-08-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "bd-jassm-lrasm-2025",
+      "title": "Air Force surges munitions buys with $4.3B for JASSM and LRASM, $3.5B for AMRAAM",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2025/08/air-force-surges-munitions-buys-with-4-3-billion-for-jassm-and-lrasm-3-5-billion-for-amraam/",
+      "published": "2025-08-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "bd-mac-2026",
+      "title": "Pentagon's Munitions Acceleration Council identifies 14 'critical' weapons for 2027",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/04/pentagons-munitions-acceleration-council-identifies-14-criticalweapons-for-2027/",
+      "published": "2026-04-24",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "bd-harpoon-subs-2021",
+      "title": "They're Back: US Subs To Carry Harpoon Ship-Killer Missiles",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2021/02/theyre-back-us-subs-to-carry-harpoon-ship-killer-missiles/",
+      "published": "2021-02-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "bd-sm6-sinks-ship-2016",
+      "title": "Anti-Aircraft Missile Sinks Ship: Navy SM-6",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2016/03/anti-aircraft-missile-sinks-ship-navy-sm-6/",
+      "published": "2016-03-07",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "bd-sm6-sinkex-2026",
+      "title": "US, UK test SM-6, other missiles on SINKEX target frigate",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/09/us-uk-test-sm-6-other-missiles-on-sinkex-target-frigate/",
+      "published": "2026-09-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "bd-sm6-deal-2026",
+      "title": "Navy, Raytheon ink $24.4B deal for SM-6 'acceleration'",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/10/navy-raytheon-ink-24-4b-deal-for-sm-6-acceleration/",
+      "published": "2026-10-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "bd-tomahawk-contract-2026",
+      "title": "Raytheon gets massive $23B contract to boost Tomahawk production",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/08/raytheon-gets-massive-23b-contract-to-boost-tomahawk-production/",
+      "published": "2026-08-17",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-fitzgerald-nsm-2024",
+      "title": "Navy Destroyer Modified With Naval Strike Missiles Sailing In RIMPAC Wargames",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/sea/navy-destroyer-modified-with-naval-strike-missiles-sailing-in-rimpac-wargames",
+      "published": "2024-07-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-nsm-selected-2018",
+      "title": "It's Official, The Navy's Next Anti-Ship Cruise Missile Will Be The Naval Strike Missile",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/21233/its-official-the-navys-next-anti-ship-cruise-missile-will-be-the-naval-strike-missile",
+      "published": "2018-05-31",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-ship-missile-costs-2020",
+      "title": "Here Is What Each Of The Navy's Ship-Launched Missiles Actually Costs",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/38102/here-is-what-each-of-the-navys-ship-launched-missiles-actually-costs",
+      "published": "2020-12-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-p8-harpoon-2020",
+      "title": "Navy P-8 Poseidon Flies Mission Armed With Harpoon Missiles In Asia-Pacific Show Of Force",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/36857/navy-p-8-poseidon-flies-mission-armed-with-harpoon-missiles-in-asia-pacific-show-of-force",
+      "published": "2020-10-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-black-tomahawk-2026",
+      "title": "Black Tomahawk Cruise Missile Seen For The First Time In Strikes On Iran (Updated)",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/sea/black-tomahawk-cruise-missile-seen-for-the-first-time-in-strikes-on-iran",
+      "published": "2026-02-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-sm6-barge-2021",
+      "title": "Navy SM-6 Missile Successfully Hit A Target Barge During Big Manned-Unmanned Teaming Test",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/40341/navy-sm-6-missile-successfully-hit-a-target-barge-during-big-manned-unmanned-team-test",
+      "published": "2021-04-26",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-sm6-ib-2019",
+      "title": "Navy To Supersize Its Ultra Versatile SM-6 Missile For Even Longer Range And Higher Speed",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/27068/navy-to-supersize-its-ultra-versatile-sm-6-missile-for-even-longer-range-and-higher-speed",
+      "published": "2019-03-20",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-aargm-er-first-flight-2020",
+      "title": "Navy's Highly Promising Long-Range Air Defense Busting Missile Has Taken Its First Flight",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/33830/navys-highly-promising-long-range-air-defense-busting-missile-has-taken-its-first-flight",
+      "published": "2020-06-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-aargm-er-ground-2023",
+      "title": "Navy To Test Ground-Launched Version Of New Radar-Busting Missile",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/navy-to-test-ground-launched-version-of-new-radar-busting-missile",
+      "published": "2023-02-17",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-lcs-hellfire-cuas-2025",
+      "title": "Littoral Combat Ship Can Now Rapidly Shoot Down Aerial Drones With Hellfire Missiles",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/sea/littoral-combat-ship-can-now-rapidly-shoot-down-aerial-drones-with-hellfire-missiles",
+      "published": "2025-01-17",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-aargm-er-2026",
+      "title": "New AARGM-ER live fire test",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2026/01/28/new-aargm-er-live-fire-test/",
+      "published": "2026-01-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-slamer-2025",
+      "title": "GBU-53 StormBreaker deployed against Houthis (also documents SLAM-ER use)",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/03/25/gbu-53-stormbreaker-deployed-against-houthis/",
+      "published": "2025-03-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "newsweek-mst-2025",
+      "title": "US Announces 'Game Changer' Missile Upgrade to Rival China",
+      "publisher": "Newsweek",
+      "url": "https://www.newsweek.com/us-news-navy-anti-ship-tomahawk-missile-china-military-2080100",
+      "published": "2025-08",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B",
+      "note": "Quotes the Tomahawk deputy programme manager (NAVAIR PMA-280) on Maritime Strike Tomahawk timing; publication month inferred from page assets."
+    },
+    {
+      "id": "wiki-lrasm",
+      "title": "AGM-158C LRASM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AGM-158C_LRASM",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-harpoon",
+      "title": "Harpoon (missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harpoon_(missile)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-nsm",
+      "title": "Naval Strike Missile",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Naval_Strike_Missile",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-jsm",
+      "title": "Joint Strike Missile",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Joint_Strike_Missile",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-tomahawk",
+      "title": "Tomahawk (missile family)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tomahawk_(missile_family)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sm6",
+      "title": "RIM-174 Standard ERAM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RIM-174_Standard_ERAM",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-slamer",
+      "title": "AGM-84H/K SLAM-ER",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AGM-84H/K_SLAM-ER",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-jassm",
+      "title": "AGM-158 JASSM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AGM-158_JASSM",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-harm",
+      "title": "AGM-88 HARM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AGM-88_HARM",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-hellfire",
+      "title": "AGM-114 Hellfire",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AGM-114_Hellfire",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-jagm",
+      "title": "AGM-179 JAGM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AGM-179_JAGM",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-lcs",
+      "title": "Littoral combat ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Littoral_combat_ship",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-independence-lcs",
+      "title": "Independence-class littoral combat ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Independence-class_littoral_combat_ship",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sh60",
+      "title": "Sikorsky SH-60 Seahawk",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_SH-60_Seahawk",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-constellation",
+      "title": "Constellation-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Constellation-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-burke",
+      "title": "Arleigh Burke-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ticonderoga",
+      "title": "Ticonderoga-class cruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

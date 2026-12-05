@@ -1,0 +1,2198 @@
+{
+  "country": "CN",
+  "category": "weapons.strike",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_ASM_YJ20",
+      "country": "CN",
+      "category": "ASBM",
+      "designation": "YJ-20 (Yingji-20)",
+      "nato_name": null,
+      "display_name": "YJ-20 ship-launched hypersonic anti-ship ballistic missile",
+      "export_name": null,
+      "variants_note": "Single known variant, vertically launched from the universal VLS of surface combatants. First shown as parade mock-ups on 3 September 2025. The unnamed missile fired from a Type 055 in an April 2022 PLAN video - long labelled \"YJ-21\" by Western analysts and by DoD - is now assessed to have been the YJ-20 or a development round of it; the YJ-21 name is now attached mainly to the air-launched weapon carried by the H-6K (see CN_ASM_KD21 and CN_ASBM_YJ21). The War Zone noted in August 2025 a resemblance to a missile shown in renders of a triple-pack submarine VLS, so a submarine application is possible but unconfirmed.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 1000,
+        "unit": "km",
+        "min": 1000,
+        "max": 2000,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "twz-yj20-type055-2025",
+          "twz-yj20-052d-2026",
+          "dod-cmpr-2023",
+          "wiki-yj20",
+          "asiatimes-yj20-2026"
+        ],
+        "note": "No official figure. Janes-derived estimate quoted by The War Zone: at least 620 miles (about 1,000 km). DoD CMPR 2023 gave a \"reported/estimated\" 540 nm (1,000 km) for the anti-ship ballistic missile test-fired from a Renhai in 2022, now believed to be this weapon. Press and Wikipedia figures run 1,000-1,500 km and, in one infobox, 1,500-2,000 km; treat anything above about 1,500 km as unsupported."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 6,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "twz-yj20-type055-2025",
+          "twz-yj20-052d-2026"
+        ],
+        "note": "Janes-based estimate via The War Zone: mid-course speed above Mach 6. Unconfirmed."
+      },
+      "speed_terminal_mach": {
+        "value": 9,
+        "unit": "mach",
+        "min": 6,
+        "max": 10,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "twz-yj20-type055-2025",
+          "twz-yj20-052d-2026",
+          "wiki-yj20"
+        ],
+        "note": "The War Zone (citing Janes-based estimates): terminal velocity possibly near Mach 9. Wikipedia infobox: Mach 6-10. No official figure; a manoeuvring body will have shed speed by the time it reaches the lower atmosphere."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Cold-ejected from the VLS, then a solid motor ignites. Described either as aero-ballistic (quasi-ballistic with skip-glide / \"porpoising\" manoeuvres) or as carrying a conical/biconic boost-glide vehicle with sustained terminal manoeuvring (Chinese state media description, relayed by The War Zone). Steep high-speed terminal dive."
+      },
+      "guidance": {
+        "midcourse": "inertial + satellite navigation with mid-course updates (assessed, not confirmed)",
+        "terminal": "active radar and/or infrared seeker (assessed, not confirmed)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Nothing published.",
+        "note": "All guidance statements are Janes-based assessments relayed by The War Zone; nothing official. Needs external over-the-horizon targeting (satellite, OTH radar, aircraft, other ships) to use its range - see CN_SAT_YAOGAN, CN_OTH_SKYWAVE, CN_DATALINK."
+      },
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure. Wikipedia lists a conventional warhead; much of the lethality would come from kinetic energy."
+      },
+      "warhead_type": "conventional (type and mass not public)",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure; sized to fit one cell of the GJB 5860-2006 universal VLS."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "ioc_year": {
+        "value": 2025,
+        "unit": "year",
+        "min": 2025,
+        "max": 2026,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yj20",
+          "twz-yj20-type055-2025",
+          "twz-yj20-052d-2026"
+        ],
+        "note": "Wikipedia lists service from 2025. PLA media called a Type 055 firing shown in December 2025 a \"finalization test\" (end of development). The War Zone still judged in July 2026 that it was unclear whether full operational service had been reached."
+      },
+      "status": "limited service",
+      "carried_by": [
+        "CN_CG_055",
+        "CN_DDG_052D",
+        "CN_DDG_052DL"
+      ],
+      "notes": "WHAT IT IS: the PLAN's ship-launched \"carrier killer\" - a solid-fuel hypersonic anti-ship missile fired from the same universal VLS cells that hold HHQ-9, YJ-18, CJ-10 and ASW missiles, giving destroyers and cruisers an organic 1,000 km-class anti-ship ballistic shot that does not depend on the Rocket Force. A secondary land-attack role against fixed targets is considered likely. TIMELINE: unnamed missile fired from a Type 055 in an April 2022 video (DoD: a possible ASBM small enough for a surface combatant VLS cell, estimated 540 nm); YJ-20 mock-ups paraded 3 September 2025 alongside YJ-15, YJ-17 and YJ-19; \"finalization test\" from the Type 055 Wuxi (aft VLS) shown late December 2025; launch from the forward VLS of an unidentified Type 052D shown late July 2026, which Aviation Week reported as Chinese military confirmation of Type 052D compatibility. PLATFORMS: Type 055 (112 cells) and Type 052D/052DL (64 cells). It is not public whether every cell can take the round or how many are embarked; any load-out (for example a handful per ship) is an analyst assumption. Listing CN_DDG_052DL is an inference from the shared VLS. EMPLOYMENT AND LIMITS: the missile is only as good as the kill chain feeding it; against a moving ship at 1,000 km it needs timely off-board detection, identification and mid-course updates, and the US Navy has said publicly that breaking that chain (emissions control, deception, decoys, SM-6/SM-3 intercepts) is its main counter to Chinese ASBMs. No combat use. Every performance number here is an estimate; China has published none.",
+      "sources": [
+        "twz-yj20-type055-2025",
+        "twz-yj20-052d-2026",
+        "twz-parade-rehearsal-2025",
+        "avweek-yj20-052d-2026",
+        "breakingdefense-parade-2025",
+        "dod-cmpr-2023",
+        "crs-rl33153",
+        "wiki-yj20",
+        "wiki-type052d",
+        "asiatimes-yj20-2026"
+      ]
+    },
+    {
+      "id": "CN_LACM_CJ10",
+      "country": "CN",
+      "category": "LACM",
+      "designation": "CJ-10 (Changjian-10) / DF-10 / DF-10A; DH-10 in older Western usage",
+      "nato_name": null,
+      "display_name": "CJ-10 / DF-10 land-attack cruise missile (ground- and ship-launched)",
+      "export_name": null,
+      "variants_note": "CJ-10 / DF-10: baseline ground-launched missile of the PLA Rocket Force (DoD called it DH-10 until 2011). CJ-10A / DF-10A: reportedly stealthier and more accurate. Ship- and submarine-launched versions for the universal VLS are widely reported but their designation is not public. Air-launched derivatives (CJ-10K / KD-20 / CJ-20) are covered by CN_LACM_CJ20; the YJ-100 anti-ship derivative by CN_ASM_YJ100. The CJ-100 / DF-100 is a different, supersonic ground-launched missile (DoD: about 2,000 km).",
+      "launch_platforms": [
+        "ground",
+        "surface",
+        "submarine"
+      ],
+      "range_km": {
+        "value": 1500,
+        "unit": "km",
+        "min": 1400,
+        "max": 2000,
+        "confidence": "high",
+        "estimate": true,
+        "sources": [
+          "dod-cmpr-2023",
+          "dod-cmpr-2025",
+          "wiki-cj10",
+          "csis-mt-hongniao"
+        ],
+        "note": "DoD CMPR 2023: CJ-10 (DH-10) GLCM \"approximately 1,500 km\". DoD CMPR 2025 groups CJ-10 and CJ-100 at 1,500-2,000 km. Wikipedia: more than 1,500 km (infobox 1,500-2,000 km). CSIS lists the related HN-2 at 1,800 km (ground/ship) and 1,400 km (submarine). Applies to the ground-launched missile; no separate figure exists for the ship-launched version."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.8,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "csis-mt-hongniao",
+          "wiki-cj10"
+        ],
+        "note": "The CJ-10 is described only as subsonic (Wikipedia, citing NDU's Joint Force Quarterly). Mach 0.8 is the figure CSIS gives for the related HN-1; used here as the family value."
+      },
+      "speed_terminal_mach": {
+        "value": 0.8,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "csis-mt-hongniao",
+          "wiki-cj10"
+        ],
+        "note": "Subsonic throughout; see cruise speed note."
+      },
+      "flight_profile": {
+        "type": "lo_lo",
+        "cruise_alt_m": {
+          "value": 20,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "csis-mt-hongniao"
+          ],
+          "note": "CSIS figure for the related HN-1 (about Mach 0.8 at 20 m), presumably over water; overland cruise height of the CJ-10 is not public."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Subsonic, low-altitude terrain-referenced cruise."
+      },
+      "guidance": {
+        "midcourse": "inertial + satellite navigation + terrain contour matching (TERCOM)",
+        "terminal": "likely digital scene-matching (DSMAC); no radar seeker reported on the land-attack versions",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable to a scene-matching land-attack missile."
+        },
+        "datalink": null,
+        "salvo_cooperation": "Nothing published.",
+        "note": "Guidance mix per Wikipedia citing Gormley, Erickson and Yuan (NDU). Accuracy: Jane's credited 10 m CEP in 2004 (via Wikipedia); CSIS lists 5 m CEP for the HN-2/HN-3. Fixed land targets only."
+      },
+      "warhead_kg": {
+        "value": 500,
+        "unit": "kg",
+        "min": 400,
+        "max": 500,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-cj10",
+          "csis-mt-hongniao"
+        ],
+        "note": "Wikipedia: 500 kg, conventional or nuclear. CSIS lists a 400 kg payload for the Hong Niao family."
+      },
+      "warhead_type": "conventional HE / submunitions; nuclear option reported in older Western sources",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure for the CJ-10. CSIS lists 1,400 kg (HN-2) and 1,800 kg (HN-3) for the related Hong Niao designs."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure for the CJ-10."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure for the CJ-10; CSIS lists 0.7-0.75 m for HN-2/HN-3."
+      },
+      "ioc_year": {
+        "value": 2008,
+        "unit": "year",
+        "min": 2006,
+        "max": 2008,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-cj10"
+        ],
+        "note": "Exact IOC not public. Reportedly tested in 2004; DoD counted 50-250 deployed missiles in 2008 and 150-350 in 2009 (figures via Wikipedia), so it was in service no later than 2008."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_CG_055",
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_SSGN_093B"
+      ],
+      "notes": "ROSTER NOTE: the CJ-10 / DF-10 is first and foremost a ground-launched cruise missile of the PLA Rocket Force, fired from road-mobile launchers; the roster label \"ship-launched\" describes only one application. GROUND FORCE: DoD CMPR 2023 credits the Rocket Force with about 150 GLCM launchers and 300 missiles (range class over 1,500 km; this total also covers the CJ-100). It derives from the Soviet Kh-55 with Tomahawk-derived know-how (Wikipedia). SHIP AND SUBMARINE USE: the PLAN revealed in April 2019 that the Type 055 can employ long-range land-attack cruise missiles (DoD); the Type 052D/055 universal VLS is listed by The War Zone and Wikipedia as firing the CJ-10. DoD wrote as late as its 2023 report that the PLAN \"will probably field\" LACMs on its newer cruisers and destroyers and the Shang III SSGN \"in the coming years\", and ONI testified in March 2026 that the Shang III has a 24-cell VLS able to launch anti-ship and land-attack cruise missiles. So treat the naval LACM as real but with thin public confirmation of numbers afloat; the split of VLS cells between LACM, SAM, ASCM and ASW rounds is not public and any mix is an analyst assumption. The 093B link is to \"land-attack cruise missiles\" generically - ONI does not name the missile. EMPLOYMENT: subsonic, low-flying, pre-planned strikes on fixed targets (air bases, ports, radars, command posts) out to the Second Island Chain when launched from ships or bombers; flight time to 1,500 km is close to two hours, so it is not a weapon against relocatable targets. Vulnerable to fighters and point defences once detected. No combat use.",
+      "sources": [
+        "dod-cmpr-2023",
+        "dod-cmpr-2025",
+        "csis-mt-hongniao",
+        "wiki-cj10",
+        "wiki-type055",
+        "wiki-type052d",
+        "twz-yj20-052d-2026",
+        "oni-brookes-uscc-2026",
+        "crs-rl33153"
+      ]
+    },
+    {
+      "id": "CN_LACM_CJ20",
+      "country": "CN",
+      "category": "LACM",
+      "designation": "CJ-20 (KD-20; also reported as CJ-10K); CJ-20A",
+      "nato_name": null,
+      "display_name": "CJ-20 / KD-20 air-launched land-attack cruise missile",
+      "export_name": null,
+      "variants_note": "Air-launched member of the CJ-10 family. Sources use CJ-10K, KD-20 and CJ-20 for the same or closely related missiles (Wikipedia lists CJ-10K at 1,500 km and CJ-20 at over 2,000 km as separate entries). CJ-20A: updated version carried by the H-6K, shown in 2025 (Wikipedia, citing Newsweek). The YJ-100 is the anti-ship derivative (CN_ASM_YJ100).",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 1500,
+        "unit": "km",
+        "min": 1500,
+        "max": 2000,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "uscc-guam-2016",
+          "wiki-cj10",
+          "dod-cmpr-2025"
+        ],
+        "note": "USCC staff report (2016): assessed range 1,500 km. Wikipedia: CJ-10K 1,500 km, CJ-20 estimated over 2,000 km. DoD CMPR 2025 gives a total reach of 4,000-5,500 km for \"H-6 with YJ-21, CJ-20\" using a bomber radius of about 3,500 km, which implies up to roughly 2,000 km for the longest-ranged of those missiles."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.8,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "csis-mt-hongniao",
+          "wiki-cj10"
+        ],
+        "note": "Subsonic (Wikipedia, for the CJ-10 family). Mach 0.8 is the CSIS figure for the related HN-1; used as the family value."
+      },
+      "speed_terminal_mach": {
+        "value": 0.8,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "csis-mt-hongniao",
+          "wiki-cj10"
+        ],
+        "note": "Subsonic throughout."
+      },
+      "flight_profile": {
+        "type": "lo_lo",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Released at altitude by the bomber, then a subsonic low-level terrain-referenced cruise like the ground-launched CJ-10."
+      },
+      "guidance": {
+        "midcourse": "inertial + satellite navigation + terrain contour matching (TERCOM)",
+        "terminal": "likely digital scene-matching (DSMAC)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable to a scene-matching land-attack missile."
+        },
+        "datalink": null,
+        "salvo_cooperation": "Nothing published.",
+        "note": "Guidance as described for the CJ-10 family (Wikipedia citing NDU). Fixed land targets only."
+      },
+      "warhead_kg": {
+        "value": 500,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-cj10"
+        ],
+        "note": "CJ-10 family figure from Wikipedia (500 kg, conventional or nuclear); no figure specific to the air-launched missile."
+      },
+      "warhead_type": "conventional HE (CJ-10 family; a nuclear option is reported in older Western sources but not confirmed for the CJ-20)",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public. The USCC called the CJ-20 \"recently developed\" in 2016, when 36 H-6K were in service (as of 2015)."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_BMR_H6K"
+      ],
+      "notes": "CARRIAGE: DoD states the H-6K \"can carry six LACMs\" on its six underwing pylons, giving the PLA Air Force a stand-off land-attack capability able to reach the Second Island Chain (including Guam) from mainland airfields; H-6K flights into the Philippine Sea are cited by DoD as demonstrating this. Wikipedia also lists the older H-6M with two to four and says the H-6N \"may\" carry the type; those are not modelled in carried_by. The H-6J is a naval anti-ship carrier (YJ-12) and is not credited with the CJ-20. REACH: DoD CMPR 2025 gives 4,000-5,500 km total operational reach for H-6 bombers with YJ-21 or CJ-20, combining missile range with a bomber combat radius of about 3,500 km. EMPLOYMENT: pre-planned strikes on fixed targets - air bases, ports, radar sites. The bomber, not the missile, is the weak link: the USCC report quotes the assessment that range limits force H-6K to fly high, non-evasive profiles past the First Island Chain, where its large radar signature makes it an easy target for defending fighters and SAMs; expect launches from inside Chinese fighter and SAM cover. The missile itself is subsonic (flight time to 1,500 km close to two hours). A full regiment salvo is a designer assumption, not a published figure. No combat use.",
+      "sources": [
+        "dod-cmpr-2023",
+        "dod-cmpr-2025",
+        "uscc-guam-2016",
+        "wiki-cj10",
+        "wiki-h6",
+        "csis-mt-hongniao"
+      ]
+    },
+    {
+      "id": "CN_ASM_KD88",
+      "country": "CN",
+      "category": "ASM_TACTICAL",
+      "designation": "KD-88 (K/AKD-88; PLAAF AKD-88) / KD-88A",
+      "nato_name": null,
+      "display_name": "KD-88 stand-off air-to-surface missile",
+      "export_name": "TL-7 (TV seeker), TL-17 (IIR seeker); CM-802AKG is a longer-ranged export derivative",
+      "variants_note": "KD-88: TV/CCD seeker. KD-88A: imaging-infrared seeker. CM-802AKG: export derivative with TV or IIR seeker, more fuel, datalink, about 220 km. AKF088C: extended-range version with folding low-set wings, unveiled at Airshow China 2022 (no performance published). Built on the YJ-83 airframe but not counted as a member of the YJ-8 anti-ship family; the radar-guided air-launched anti-ship equivalent is the YJ-83K (see CN_ASM_YJ83).",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 200,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kd88"
+        ],
+        "note": "Wikipedia infobox: 200 km (CM-802AKG export derivative about 220 km). Single secondary source; older trade references are understood to quote a shorter figure for the original missile, but none could be opened to confirm."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.85,
+        "unit": "mach",
+        "min": 0.8,
+        "max": 0.85,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kd88"
+        ],
+        "note": "Wikipedia: cruise Mach 0.8-0.85, maximum Mach 0.85."
+      },
+      "speed_terminal_mach": {
+        "value": 0.85,
+        "unit": "mach",
+        "min": 0.8,
+        "max": 0.85,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kd88"
+        ],
+        "note": "Subsonic throughout (Wikipedia)."
+      },
+      "flight_profile": {
+        "type": "subsonic_cruise",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Turbojet-powered subsonic stand-off missile; flight profile not described in the sources opened."
+      },
+      "guidance": {
+        "midcourse": "inertial (satellite-aided on later versions is assumed, not sourced)",
+        "terminal": "TV/CCD (KD-88) or imaging infrared (KD-88A)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": null,
+        "salvo_cooperation": "Nothing published.",
+        "note": "Electro-optical terminal homing means it is a daylight/clear-weather (TV) or night-capable (IIR) precision weapon against fixed or slow targets, not a radar-homing sea-skimmer. Wikipedia mentions a datalink explicitly only for the CM-802AKG export derivative; operator-in-the-loop control through a datalink pod is commonly attributed to the KD-88 but was not confirmed in the sources opened, so the datalink field is left null."
+      },
+      "warhead_kg": {
+        "value": 165,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kd88"
+        ],
+        "note": "Wikipedia infobox. Matches the YJ-83 airframe it is derived from."
+      },
+      "warhead_type": "HE (blast/fragmentation or penetrating; type not stated)",
+      "launch_weight_kg": {
+        "value": 600,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kd88"
+        ],
+        "note": "Wikipedia infobox."
+      },
+      "length_m": {
+        "value": 4.7,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kd88"
+        ],
+        "note": "Wikipedia infobox (470 cm)."
+      },
+      "diameter_m": {
+        "value": 0.36,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kd88"
+        ],
+        "note": "Wikipedia infobox (36.02 cm)."
+      },
+      "ioc_year": {
+        "value": 2006,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kd88"
+        ],
+        "note": "Wikipedia: in service 2006."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_STK_JH7A",
+        "CN_FTR_J16",
+        "CN_FTR_J15",
+        "CN_FTR_J10",
+        "CN_FTR_J11BH"
+      ],
+      "notes": "ROLE: the PLA's standard medium stand-off precision air-to-surface missile for tactical aircraft, used by both the Air Force and Naval Aviation; roughly the Chinese counterpart of SLAM / AGM-84E in concept (a turbojet anti-ship airframe given an electro-optical seeker). CARRIERS: Wikipedia lists JH-7A, J-10C, J-16 and J-15, with the J-11 family also named; Janes published CCTV imagery in November 2019 of carrier-capable J-15s at Huangdicun armed with KD-88 (one aircraft) and YJ-91 (another), the first such release. The per-aircraft count is not sourced - two under the wings is the usual assumption for fighters. USE IN A NAVAL GAME: primarily land attack against fixed targets (radars, SAM sites, hangars, pier-side ships); with an operator in the loop it can be steered onto a ship, but it has no radar seeker and the 165 kg warhead is a mission-kill weapon against anything destroyer-sized. Subsonic and not notably stealthy, so it is easy meat for modern point defences. Performance figures rest on a single secondary source and are low confidence. No confirmed combat use by China.",
+      "sources": [
+        "wiki-kd88",
+        "janes-j15-kd88-2019",
+        "janes-airshow-standoff-2022"
+      ]
+    },
+    {
+      "id": "CN_ASM_KD21",
+      "country": "CN",
+      "category": "ASBM",
+      "designation": "KD-21 (air-launched YJ-21; inert rounds marked 2PZD-21)",
+      "nato_name": null,
+      "display_name": "KD-21 / air-launched YJ-21 ballistic missile (H-6K)",
+      "export_name": "YJ-21E (export version shown at Airshow China 2022 and 2024); YJ-21E/S smaller fighter-carried version",
+      "variants_note": "Naming is unsettled: \"2PZD-21\" was stencilled on the inert rounds at Zhuhai 2022 (per Janes it denotes a ballast/dummy round); Western analysts use KD-21 (a land-attack designator); Global Times and the US DoD call it the air-launched YJ-21 (an anti-ship designator). It closely resembles, and may derive from, CASIC's CM-401 short-range anti-ship ballistic missile. It is NOT the much larger missile carried semi-recessed under the H-6N (CH-AS-X-13, reported Chinese name KF-21 or JL-1), which is a separate nuclear-capable weapon.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 1500,
+        "unit": "km",
+        "min": 500,
+        "max": 2000,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yj21",
+          "crs-rl33153",
+          "dod-cmpr-2025"
+        ],
+        "note": "No authoritative figure for the air-launched missile. About 1,500 km is the claimed figure attached to the YJ-21 name (Wikipedia; press report cited by CRS). DoD CMPR 2025 gives 4,000-5,500 km total reach for \"H-6 with YJ-21, CJ-20\" with a bomber radius of about 3,500 km, i.e. a missile contribution somewhere between about 500 and 2,000 km. The CM-401 it resembles is a 290 km weapon when ground-launched (possibly about 1,000 km on a skip-glide path, per claims relayed by The War Zone); air launch at altitude adds range."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 6,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yj21",
+          "crs-rl33153"
+        ],
+        "note": "Chinese-origin claim for the YJ-21 (Mach 6 mid-course), relayed by Wikipedia and by a press report cited in CRS. Unverified."
+      },
+      "speed_terminal_mach": {
+        "value": 6,
+        "unit": "mach",
+        "min": 4,
+        "max": 10,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "twz-kd21-operational-2025",
+          "twz-h6k-albm-2024",
+          "wiki-yj21",
+          "crs-rl33153"
+        ],
+        "note": "The CM-401 it resembles has a reported terminal speed of Mach 4-6 (The War Zone). Chinese-origin claims for the YJ-21 give Mach 10 terminal (Wikipedia; press report cited by CRS). Value is the overlap of the two; treat as hypersonic or near-hypersonic."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Dropped from an underwing pylon, solid motor ignites, then a ballistic or skip-glide trajectory with a steep manoeuvring terminal dive (by analogy with the CM-401; not officially described)."
+      },
+      "guidance": {
+        "midcourse": "inertial, presumably satellite-aided (not officially described)",
+        "terminal": "not public; a terminal seeker is required for moving ships (the CM-401 uses active radar homing)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": null,
+        "salvo_cooperation": "Nothing published.",
+        "note": "Global Times, citing Chinese experts, says it can hit stationary and slow-moving targets including aircraft carriers. Analysts point out that striking fixed coordinates is far easier and that a moving-ship shot needs current off-board targeting plus a seeker; neither has been shown."
+      },
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "warhead_type": "conventional (type and mass not public)",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure. Heavy enough that two per H-6K was assumed until an aircraft was photographed with four."
+      },
+      "length_m": {
+        "value": 8.3,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yj21"
+        ],
+        "note": "Wikipedia infobox for the YJ-21 (approx. 8.3 m); it is not clear which version this describes."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "ioc_year": {
+        "value": 2025,
+        "unit": "year",
+        "min": 2022,
+        "max": 2025,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "twz-kd21-operational-2025",
+          "wiki-yj21",
+          "breakingdefense-parade-2025"
+        ],
+        "note": "Inert rounds shown on an H-6K at Zhuhai in November 2022; release/launch footage in a PLA video of 1 May 2024; imagery of a frontline H-6K regiment carrying it published April 2025, which The War Zone read as the first evidence of operational service. Wikipedia lists 2022."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_BMR_H6K"
+      ],
+      "notes": "WHAT IT IS: a wing-carried air-launched ballistic missile for the PLA Air Force H-6K, the Chinese analogue of Russia's Kinzhal (a surface-launched tactical ballistic missile adapted for air launch). DoD CMPR 2025 describes it as a \"bomber-launched version of the YJ-21 hypersonic anti-ship ballistic missile\" revealed in May 2024, with an export version displayed at Airshow China 2024; Breaking Defense lists the YJ-21 as one of two ALBMs in Chinese service (the other being the H-6N's JL-1). CARRIAGE: operational imagery (April 2025) shows two per aircraft on the centre underwing pylons; one H-6K was photographed in mid-2024 with four, which Global Times cited as proof of payload margin. Model two as the standard load and four as the maximum. UNIT: seen with the 10th Bomber Division (29th Air Regiment, Anqing, Eastern Theater Command) per The War Zone. ROLE AMBIGUITY: the KD prefix and Air Force ownership point to land attack on fixed targets (bases along the First Island Chain, Guam-type targets); DoD, Global Times and the YJ label point to anti-ship. A dual role is the sensible modelling choice, with the anti-ship mode dependent on off-board targeting and an unproven terminal seeker. H-6J naval bombers have not been seen with it. STRENGTHS AND LIMITS: very short time of flight and a steep hypersonic dive stress ship defences; but the H-6K must survive to its release point, which combined with a missile range that may be as little as several hundred kilometres could put the bomber inside carrier fighter cover. All performance figures are low confidence. No combat use.",
+      "sources": [
+        "dod-cmpr-2025",
+        "twz-kd21-operational-2025",
+        "twz-h6k-albm-2024",
+        "aviationist-kd21-four-2024",
+        "janes-kd21-launch-2024",
+        "breakingdefense-parade-2025",
+        "bulletin-nn-china-2025",
+        "crs-rl33153",
+        "wiki-yj21",
+        "wiki-cm401"
+      ]
+    },
+    {
+      "id": "CN_ASBM_DF21D",
+      "country": "CN",
+      "category": "ASBM",
+      "designation": "DF-21D (Dongfeng-21D)",
+      "nato_name": "CSS-5 Mod 5",
+      "display_name": "DF-21D anti-ship ballistic missile",
+      "export_name": null,
+      "variants_note": "Anti-ship member of the DF-21 (CSS-5) family: DF-21/21A nuclear (the DF-21A is no longer listed as operational and appears to have been replaced by the DF-26 in the nuclear role), DF-21C conventional land attack, DF-21D anti-ship with a manoeuvring re-entry vehicle. Not exported.",
+      "launch_platforms": [
+        "ground"
+      ],
+      "range_km": {
+        "value": 1500,
+        "unit": "km",
+        "min": 1450,
+        "max": 2000,
+        "confidence": "high",
+        "estimate": true,
+        "sources": [
+          "dod-cmpr-2023",
+          "csis-mt-df21",
+          "crs-rl33153",
+          "uscc-guam-2016",
+          "dod-cmpr-2025"
+        ],
+        "note": "DoD CMPR 2023: \"range exceeding 1,500 km\". CSIS: 1,450-1,550 km \"according to U.S. reports\". CRS: more than 1,500 km (about 810 nm). DoD CMPR 2025 lists DF-17 and DF-21 together at 1,500-2,000 km. USCC notes it cannot reach ships near the Second Island Chain."
+      },
+      "min_range_km": {
+        "value": 500,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df21"
+        ],
+        "note": "CSIS gives a 500 km minimum for the DF-21 family; not specific to the D variant."
+      },
+      "speed_cruise_mach": {
+        "value": 10,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-df21"
+        ],
+        "note": "Wikipedia infobox: about Mach 10 estimated maximum before re-entry. Mid-course ballistic velocity, not a cruise speed."
+      },
+      "speed_terminal_mach": {
+        "value": 5,
+        "unit": "mach",
+        "min": 2,
+        "max": 10,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-df21"
+        ],
+        "note": "Disputed and unmeasured in public. Wikipedia relays analysis that re-entry begins at about Mach 8-15 near 50 km altitude, that some US analysts believe the manoeuvring warhead does not exceed Mach 5, and that one analysis has it slowed to about Mach 2 at 3-5 km altitude where the seeker can first acquire."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Exo-atmospheric mid-course; apogee not published."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Two-stage solid-fuel road-mobile MRBM. Ballistic boost and mid-course, then a manoeuvring re-entry vehicle (MaRV) that pulls out of the ballistic path, slows, searches for the ship and dives."
+      },
+      "guidance": {
+        "midcourse": "inertial, with off-board target updates assumed (satellite, OTH radar, aircraft)",
+        "terminal": "active radar seeker on a manoeuvring re-entry vehicle (seeker type per secondary sources; DoD confirms only the MaRV)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": null,
+        "salvo_cooperation": "Nothing published.",
+        "note": "CSIS credits about 20 m CEP. The weapon depends on a long kill chain - detect, identify and localise the ship, pass the data to the launch unit, fire, and have the re-entry vehicle find the ship (CRS). Wikipedia lists the supporting sensors as Yaogan optical, radar and ELINT satellites and over-the-horizon radar, noting that OTH radar alone cannot pinpoint a carrier."
+      },
+      "warhead_kg": {
+        "value": 600,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df21"
+        ],
+        "note": "CSIS payload figure for the DF-21 family (600 kg); the D variant's conventional warhead mass is not published. Critics argue it may achieve a mission kill rather than sink a carrier."
+      },
+      "warhead_type": "conventional, on a manoeuvring re-entry vehicle (HE / penetrator / submunition options are speculation)",
+      "launch_weight_kg": {
+        "value": 14700,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df21",
+          "wiki-df21"
+        ],
+        "note": "DF-21 family figure (CSIS, Wikipedia); not specific to the D variant."
+      },
+      "length_m": {
+        "value": 10.7,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df21",
+          "wiki-df21"
+        ],
+        "note": "DF-21 family figure."
+      },
+      "diameter_m": {
+        "value": 1.4,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df21",
+          "wiki-df21"
+        ],
+        "note": "DF-21 family figure."
+      },
+      "ioc_year": {
+        "value": 2010,
+        "unit": "year",
+        "min": 2006,
+        "max": 2010,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "uscc-guam-2016",
+          "wiki-df21",
+          "csis-mt-df21"
+        ],
+        "note": "USCC: China deployed the DF-21D in 2010; Wikipedia: DoD stated in 2010 that initial operating capability had been reached. CSIS lists 2006 as entering service alongside the DF-21C."
+      },
+      "status": "operational",
+      "carried_by": [],
+      "notes": "WHAT IT IS: the original \"carrier killer\" - a road-mobile, conventionally armed medium-range ballistic missile of the PLA Rocket Force with a manoeuvring re-entry vehicle, giving the PLA (in DoD's words) the capability to conduct long-range precision strikes against ships, including aircraft carriers, out to the Western Pacific from the mainland. DoD says it is reportedly capable of rapid reload in the field. It is fired from Rocket Force transporter-erector-launchers, not from any platform in this database, hence the empty carried_by. NUMBERS: not published per variant. DoD CMPR 2023 credits the Rocket Force with about 300 MRBM launchers and 1,000 MRBMs of all types (DF-21 variants and DF-17); CSIS cites a hard-to-verify 50-200 for the conventional DF-21C and DF-21D together. TESTS: an apparent test against a carrier-sized target outline in the Gobi in 2013; on 26 August 2020 a DF-21D and a DF-26B were fired into the South China Sea between Hainan and the Paracels, and DoD states that in 2020 the PRC fired anti-ship ballistic missiles against a moving target in the South China Sea. Desert ranges in Xinjiang hold ship-shaped targets, some on rails. It has never been used in combat and no open-ocean end-to-end test against a manoeuvring warship has been publicly demonstrated. EMPLOYMENT: salvo weapon, fired with DF-26, air- and sea-launched cruise missiles to saturate a carrier group's defences; reach covers the waters east of Taiwan and the Philippine Sea approaches but not the Second Island Chain. COUNTERS a designer should model: the kill chain is the weak point (US Navy leaders have called achieving a hit \"really hard\" because of it) - emissions control, deception, attacks on the sensors and links, decoys and obscurants against the terminal seeker, and SM-3 / SM-6 intercepts. Terminal speed and seeker performance are genuinely unknown; keep them as tunable parameters.",
+      "sources": [
+        "dod-cmpr-2023",
+        "dod-cmpr-2025",
+        "csis-mt-df21",
+        "crs-rl33153",
+        "uscc-guam-2016",
+        "bulletin-nn-china-2025",
+        "wiki-df21"
+      ]
+    },
+    {
+      "id": "CN_ASBM_DF26",
+      "country": "CN",
+      "category": "ASBM",
+      "designation": "DF-26 (Dongfeng-26) / DF-26B (anti-ship) / DF-26D",
+      "nato_name": "CSS-18",
+      "display_name": "DF-26 intermediate-range ballistic missile (anti-ship and land-attack)",
+      "export_name": null,
+      "variants_note": "One airframe with interchangeable payloads: nuclear, conventional land-attack and anti-ship (the anti-ship version is usually called DF-26B and is not nuclear-capable, per the Bulletin of the Atomic Scientists). Variant suffixes are not officially declared. DF-26D: a further development shown at the 3 September 2025 parade, described by Breaking Defense as a land-based hypersonic missile of the DF-26 family; no performance published. The CSS-18 identification follows FAS's reading of the DoD 2025 report.",
+      "launch_platforms": [
+        "ground"
+      ],
+      "range_km": {
+        "value": 4000,
+        "unit": "km",
+        "min": 3000,
+        "max": 5000,
+        "confidence": "high",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df26",
+          "dod-cmpr-2023",
+          "dod-cmpr-2025",
+          "crs-rl33153",
+          "uscc-guam-2016",
+          "bulletin-nn-china-2025",
+          "wiki-df26"
+        ],
+        "note": "DoD (CMPR 2023 and 2025), CRS and USCC: 3,000-4,000 km. CSIS and the Bulletin of the Atomic Scientists: about 4,000 km. Chinese sources claim over 5,000 km (Wikipedia). No separate range is published for the anti-ship version, whose usable range is in practice set by targeting."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure; an IRBM of this range re-enters well above Mach 10 before the re-entry vehicle manoeuvres and slows."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure for the manoeuvring anti-ship re-entry vehicle."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Exo-atmospheric mid-course; apogee not published."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Two-stage solid-fuel missile on a six-axle road-mobile launcher. Ballistic flight with a manoeuvring re-entry vehicle in the terminal phase."
+      },
+      "guidance": {
+        "midcourse": "inertial, presumably satellite-aided (CSIS lists guidance as unknown)",
+        "terminal": "anti-ship version likely has an active terminal seeker (CSIS); land-attack versions terminally guided",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": null,
+        "salvo_cooperation": "Nothing published.",
+        "note": "Accuracy: Jane's (2015, via USCC and CSIS) assessed 150-450 m CEP at intermediate range for the early land-attack missile; Wikipedia quotes 100 m; DoD now calls it a \"highly precise theater weapon\" (CMPR 2025) and the first nuclear-capable system able to conduct precision strikes. Against ships at 3,000+ km the targeting problem is harder than for the DF-21D (USCC)."
+      },
+      "warhead_kg": {
+        "value": 1200,
+        "unit": "kg",
+        "min": 1200,
+        "max": 1800,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df26",
+          "wiki-df26"
+        ],
+        "note": "CSIS and Wikipedia give a payload of 1,200-1,800 kg; value is the lower bound. Nuclear or conventional; mass of the anti-ship payload is not published."
+      },
+      "warhead_type": "modular: nuclear, or conventional (unitary penetrator, submunitions, thermobaric per Chinese press); anti-ship version conventional",
+      "launch_weight_kg": {
+        "value": 20000,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df26"
+        ],
+        "note": "CSIS."
+      },
+      "length_m": {
+        "value": 14,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df26"
+        ],
+        "note": "CSIS."
+      },
+      "diameter_m": {
+        "value": 1.4,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df26"
+        ],
+        "note": "CSIS."
+      },
+      "ioc_year": {
+        "value": 2016,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "dod-cmpr-2023",
+          "csis-mt-df26",
+          "wiki-df26"
+        ],
+        "note": "DoD: first revealed in 2015 and fielded in 2016. China officially confirmed Rocket Force service in April 2018."
+      },
+      "status": "operational",
+      "carried_by": [],
+      "notes": "WHAT IT IS: the PLA Rocket Force's workhorse intermediate-range missile - the \"Guam killer\" - and its long-range anti-ship ballistic missile. DoD: the multi-role DF-26 is designed to rapidly swap conventional and nuclear warheads and can conduct precision land-attack and anti-ship strikes in the Western Pacific, the Indian Ocean and the South China Sea from the mainland. Fired from Rocket Force road-mobile launchers, not from any platform in this database, hence the empty carried_by. NUMBERS: DoD CMPR 2023 lists 250 IRBM launchers and 500 IRBMs; the Bulletin of the Atomic Scientists (2025) puts the force at about 250 launchers in seven brigades with an eighth forming, most missiles on conventional missions, and notes reload practice (launch units relocating and reloading between strikes). CSIS gives 12-18 launchers per brigade. Roughly two missiles per launcher is therefore a reasonable planning figure. TESTS: on 26 August 2020 a DF-26B and a DF-21D were fired into the South China Sea; DoD says the PRC fired anti-ship ballistic missiles against a moving target there in 2020. A Xinjiang desert range has full-scale mock-ups of a Ford-class carrier and Burke-class destroyers, some on rails. No combat use. EMPLOYMENT: holds carrier groups at risk well beyond the DF-21D's envelope - out to Guam and into the eastern Indian Ocean - and the same brigade can strike air bases and ports. The nuclear/conventional ambiguity is a real escalation problem: a defender cannot tell which warhead is inbound. LIMITS: the anti-ship mode needs wide-area ocean surveillance and mid-course updates over thousands of kilometres (satellites, OTH radar, aircraft, submarines); time of flight is of the order of 15-20 minutes (designer estimate, not a sourced figure), during which a 30-knot ship moves several nautical miles, so the terminal seeker must search a large area. Counters: emissions control and deception, attacks on the kill chain, SM-3 mid-course and SM-6 terminal intercepts, decoys.",
+      "sources": [
+        "dod-cmpr-2023",
+        "dod-cmpr-2025",
+        "csis-mt-df26",
+        "crs-rl33153",
+        "uscc-guam-2016",
+        "bulletin-nn-china-2025",
+        "fas-cmpr-2025",
+        "armscontrolwonk-df26-2020",
+        "breakingdefense-parade-2025",
+        "wiki-df26"
+      ]
+    },
+    {
+      "id": "CN_HGV_DF17",
+      "country": "CN",
+      "category": "HGV",
+      "designation": "DF-17 (Dongfeng-17) with DF-ZF hypersonic glide vehicle",
+      "nato_name": null,
+      "display_name": "DF-17 medium-range hypersonic boost-glide missile",
+      "export_name": null,
+      "variants_note": "Road-mobile solid-fuel booster (apparently the DF-16 booster) carrying the DF-ZF glide vehicle. PLA officials were reported in January 2019 to claim an anti-ship variant was in development (CSIS); DoD's 2025 table lists the DF-17/DF-21 class as land-attack/anti-ship without saying which missile carries which role. Chinese observers reported an air-launched derivative under test in 2020 (Wikipedia). The Western reporting designation was not confirmed in the sources opened.",
+      "launch_platforms": [
+        "ground"
+      ],
+      "range_km": {
+        "value": 1800,
+        "unit": "km",
+        "min": 1500,
+        "max": 2500,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df17",
+          "wiki-df17",
+          "dod-cmpr-2025"
+        ],
+        "note": "CSIS: 1,800-2,500 km (US intelligence assessments). IISS (2024, via Wikipedia): 1,600 km. DoD CMPR 2025 lists DF-17 and DF-21 together at 1,500-2,000 km."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 5,
+        "unit": "mach",
+        "min": 5,
+        "max": 10,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df17"
+        ],
+        "note": "CSIS: Mach 5-10 (1.72-3.43 km/s) in the glide phase; speed decays along the glide."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure for impact speed; lower than the glide-phase Mach 5-10."
+      },
+      "flight_profile": {
+        "type": "boost_glide",
+        "cruise_alt_m": {
+          "value": 60000,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "csis-mt-df17"
+          ],
+          "note": "CSIS: the glide vehicle flew at around 60 km altitude in the 1 November 2017 test - the only public altitude figure."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Ballistic boost, then a long manoeuvring glide in the upper atmosphere well below the altitude of a ballistic mid-course, followed by a terminal dive. The depressed, manoeuvring path shortens warning and is designed to fall under exo-atmospheric interceptors."
+      },
+      "guidance": {
+        "midcourse": "not public (inertial with satellite aiding assumed)",
+        "terminal": "not public; a seeker would be needed for the reported anti-ship role",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": null,
+        "salvo_cooperation": "Nothing published.",
+        "note": "A US official said a test vehicle landed \"within meters\" of a stationary target (CSIS). No evidence in the sources opened of a demonstrated hit on a moving ship."
+      },
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "warhead_type": "conventional (DoD 2023 and 2024 reports describe it only as conventional; the 2022 report said it \"may\" be nuclear-capable)",
+      "launch_weight_kg": {
+        "value": 15000,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df17",
+          "wiki-df17"
+        ],
+        "note": "CSIS; Wikipedia agrees."
+      },
+      "length_m": {
+        "value": 11,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-df17",
+          "wiki-df17"
+        ],
+        "note": "CSIS; Wikipedia agrees."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "ioc_year": {
+        "value": 2020,
+        "unit": "year",
+        "min": 2019,
+        "max": 2020,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "dod-cmpr-2023",
+          "csis-mt-df17",
+          "wiki-df17"
+        ],
+        "note": "DoD CMPR 2023: \"The system, fielded in 2020\" and \"passed several tests successfully and is deployed operationally\". First paraded 1 October 2019; CSIS and Wikipedia list service from 2019."
+      },
+      "status": "operational",
+      "carried_by": [],
+      "notes": "WHAT IT IS: the world's first fielded hypersonic boost-glide weapon, a PLA Rocket Force medium-range system on a road-mobile launcher (not carried by any platform in this database, hence the empty carried_by). At least nine flight tests of the glide vehicle were recorded between January 2014 and November 2017 (CSIS). ROLE: primarily a conventional theatre weapon against high-value fixed targets defended by missile defences - air bases, radar and SAM sites, ports. Reporting cited by Wikipedia expects it to be used against US bases on Okinawa at the opening of a Taiwan campaign, and DoD notes (citing PRC media) that it is possibly intended to replace some older short-range ballistic missile units. ANTI-SHIP: DoD quotes a PRC-based expert describing its primary purpose as striking foreign military bases \"and fleets\" in the Western Pacific, and its 2025 table brackets the DF-17/DF-21 class as land-attack/anti-ship; an anti-ship variant was reported in development in 2019. A designer may allow an anti-ship mode but should flag it as unproven and dependent on the same kill chain as the DF-21D. NUMBERS: not published; it sits inside DoD's total of about 300 MRBM launchers and 1,000 MRBMs. DEFENCE: the glide phase (around 60 km in the one published test) is above most endo-atmospheric SAM envelopes and below exo-atmospheric interceptors such as SM-3, leaving terminal-phase intercept (SM-6 class) as the realistic shipboard counter. No combat use.",
+      "sources": [
+        "csis-mt-df17",
+        "dod-cmpr-2023",
+        "dod-cmpr-2025",
+        "bulletin-nn-china-2025",
+        "wiki-df17"
+      ]
+    },
+    {
+      "id": "CN_ASBM_DF27",
+      "country": "CN",
+      "category": "HGV",
+      "designation": "DF-27 (Dongfeng-27)",
+      "nato_name": "CH-SS-X-24",
+      "display_name": "DF-27 long-range ballistic missile with hypersonic glide vehicle (land-attack / anti-ship)",
+      "export_name": null,
+      "variants_note": "A leaked February 2023 US intelligence assessment, as reported by the Bulletin of the Atomic Scientists, said land-attack and anti-ship variants \"likely were fielded in limited numbers in 2022\". Very little else is public: no confirmed imagery, dimensions or launcher description in the sources opened. The CH-SS-X-24 designation is from Wikipedia only. Categorised here as HGV because of the glide-vehicle payload, although the roster id uses the ASBM prefix.",
+      "launch_platforms": [
+        "ground"
+      ],
+      "range_km": {
+        "value": 5000,
+        "unit": "km",
+        "min": 5000,
+        "max": 8000,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "dod-cmpr-2025",
+          "dod-cmpr-2023",
+          "bulletin-nn-china-2025",
+          "wiki-df27"
+        ],
+        "note": "DoD (2021-2025 reports): 5,000-8,000 km range class, \"which means the DF-27 could be a new IRBM or ICBM\" (CMPR 2023); the CMPR 2025 fielded-conventional-strike table lists it as an ICBM-class system at 5,000-8,000 km. Value is the lower bound of the class. The only publicised flight (February 2023) covered about 2,100 km."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No published speed. The February 2023 test covered about 2,100 km in roughly 12 minutes (Bulletin of the Atomic Scientists), an average of about 2.9 km/s; that is arithmetic from the reported figures, not a stated speed."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "flight_profile": {
+        "type": "boost_glide",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Ballistic boost with a hypersonic glide vehicle payload option (Bulletin: \"likely has a hypersonic glide vehicle option\"; the February 2023 test was of a multirole glide vehicle)."
+      },
+      "guidance": {
+        "midcourse": "not public",
+        "terminal": "not public; an anti-ship variant implies a terminal seeker",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": null,
+        "salvo_cooperation": "Nothing published.",
+        "note": "No guidance information is public."
+      },
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "warhead_type": "conventional assessed (listed by DoD under fielded conventional strike); the Bulletin judges the range \"somewhat redundant\" for nuclear strike",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "ioc_year": {
+        "value": 2022,
+        "unit": "year",
+        "min": 2019,
+        "max": 2025,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "bulletin-nn-china-2025",
+          "dod-cmpr-2025"
+        ],
+        "note": "Leaked US intelligence assessment (February 2023) via the Bulletin: variants likely fielded in limited numbers in 2022. A South China Morning Post report (May 2023, via the Bulletin) claimed service since 2019. DoD called it \"in development\" in its 2023 report, said it \"may be deployed\" in 2024, and lists it among fielded conventional strike systems in 2025."
+      },
+      "status": "limited service",
+      "carried_by": [],
+      "notes": "WHAT IT IS: a long-range (5,000-8,000 km class) PLA Rocket Force missile with a hypersonic glide vehicle, bridging the gap between the DF-26 and the ICBM force. DoD's 2025 report lists it in its \"Fielded Conventional Strike\" table as land-attack/anti-ship - the longest-ranged conventional anti-ship weapon attributed to China, able in principle to reach Hawaii, Alaska and the mid-Pacific from the mainland. It is ground-launched; no platform in this database carries it. WHAT IS KNOWN: a February 2023 flight test of a multirole glide vehicle flew about 2,100 km in about 12 minutes; a leaked US assessment judged that land-attack and anti-ship variants were likely fielded in limited numbers in 2022. Launcher numbers, brigades, dimensions, warhead and guidance are all unpublished. MODELLING ADVICE: treat as a scarce, strategic-level asset (a handful of launchers is an assumption, not a sourced figure). Its anti-ship role is an intelligence assessment with no demonstrated test against a ship in the public record, and targeting a moving ship at 5,000+ km would lean entirely on space-based surveillance and mid-course updates. A glide vehicle at this range is a very hard target for mid-course interceptors; terminal defence is the only shipboard option. DoD has also warned that conventionally armed intercontinental-range systems would carry significant risks to strategic stability. No combat use.",
+      "sources": [
+        "dod-cmpr-2025",
+        "dod-cmpr-2023",
+        "bulletin-nn-china-2025",
+        "wiki-df27"
+      ]
+    },
+    {
+      "id": "CN_ASM_MOSKIT",
+      "country": "CN",
+      "category": "ASCM",
+      "designation": "P-270 Moskit: 3M80E (Moskit-E) on Project 956E; 3M80MBE on Project 956EM",
+      "nato_name": "SS-N-22 Sunburn",
+      "display_name": "3M80E / 3M80MBE Moskit (PLAN Sovremenny, as delivered)",
+      "export_name": "Moskit-E (3M80E); 3M80MBE extended-range export version",
+      "variants_note": "Russian Raduga ramjet sea-skimmer bought with the four Sovremenny-class destroyers. Project 956E Hangzhou (136) and Fuzhou (137), delivered December 1999 and November 2000, carried the 3M80E (120 km). Project 956EM Taizhou (138) and Ningbo (139), delivered 2005-2006, were the first ships armed with the longer-ranged 3M80MBE (reported 200 km). Other Russian variants (3M80MVE: 140 km low-level, 240 km on a combined profile) are quoted for reference.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 120,
+        "unit": "km",
+        "min": 120,
+        "max": 240,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-sovremenny",
+          "wiki-moskit",
+          "wiki-sovremenny",
+          "armyrec-taizhou-2026"
+        ],
+        "note": "Value is the 3M80E on the two Project 956E ships: 10-120 km (Naval Technology, Wikipedia). The 3M80MBE on the two 956EM ships is credited with 200 km (Wikipedia). Wikipedia lists the related 3M80MVE at 140 km low-altitude / 240 km combined profile, and Army Recognition quotes 120-240 km for the Taizhou fit. Export-brochure-class figures."
+      },
+      "min_range_km": {
+        "value": 10,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-sovremenny"
+        ],
+        "note": "Naval Technology: 10 km."
+      },
+      "speed_cruise_mach": {
+        "value": 2.2,
+        "unit": "mach",
+        "min": 2,
+        "max": 3,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-moskit",
+          "navtech-sovremenny"
+        ],
+        "note": "Wikipedia: Mach 2.2 at low altitude, Mach 3 at high altitude (specifications list 2,800 km/h, Mach 2.3). Naval Technology: Mach 2-2.5."
+      },
+      "speed_terminal_mach": {
+        "value": 2.2,
+        "unit": "mach",
+        "min": 2,
+        "max": 2.5,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-moskit",
+          "navtech-sovremenny"
+        ],
+        "note": "Sea-level speed (Wikipedia Mach 2.2; Naval Technology up to Mach 2.5)."
+      },
+      "flight_profile": {
+        "type": "sea_skimming",
+        "cruise_alt_m": {
+          "value": 20,
+          "unit": "m",
+          "min": 10,
+          "max": 20,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navtech-sovremenny",
+            "wiki-moskit"
+          ],
+          "note": "Naval Technology: about 20 m. Wikipedia: 10-20 m on the low-altitude trajectory."
+        },
+        "terminal_alt_m": {
+          "value": 7,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-moskit"
+          ],
+          "note": "Wikipedia: under 7 m for the attack on the target."
+        },
+        "note": "Supersonic sea-skimmer throughout on the low-level profile; the extended-range versions fly a combined high-low profile. Wikipedia describes terminal evasive manoeuvres above 10 g over roughly the last 9 km."
+      },
+      "guidance": {
+        "midcourse": "inertial (autopilot), target data set before launch from the ship's targeting radar or off-board sources",
+        "terminal": "active radar homing",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": false,
+        "salvo_cooperation": "Salvo fire at 5-second intervals (Wikipedia); no cooperative behaviour published.",
+        "note": "Guidance per Wikipedia; the manufacturer page could not be opened. No mid-course update is reported, so shots near maximum range depend on the quality of the initial targeting. Wikipedia gives 50 s from power-on to first launch and a launch sector of plus or minus 60 degrees."
+      },
+      "warhead_kg": {
+        "value": 300,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-sovremenny",
+          "wiki-moskit"
+        ],
+        "note": "Naval Technology: 300 kg HE. Wikipedia: 300 kg penetrating warhead with about 150 kg of explosive. Russian service also had a nuclear option, not relevant to the export missiles."
+      },
+      "warhead_type": "HE semi-armour-piercing (penetrator)",
+      "launch_weight_kg": {
+        "value": 4000,
+        "unit": "kg",
+        "min": 3970,
+        "max": 4500,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-sovremenny",
+          "wiki-moskit",
+          "armyrec-taizhou-2026"
+        ],
+        "note": "Naval Technology: 4,000 kg; Army Recognition: close to 4 t. Wikipedia: 4,150 kg (3M-80E), 3,970 kg (3M-80E1), infobox 4,500 kg."
+      },
+      "length_m": {
+        "value": 9.385,
+        "unit": "m",
+        "min": 9.385,
+        "max": 9.745,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-moskit"
+        ],
+        "note": "Wikipedia specifications 9.385 m; infobox 9.745 m."
+      },
+      "diameter_m": {
+        "value": 0.8,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-moskit"
+        ],
+        "note": "Wikipedia."
+      },
+      "ioc_year": {
+        "value": 1999,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-sovremenny",
+          "wiki-moskit"
+        ],
+        "note": "PLAN service from the delivery of the first Sovremenny in December 1999 (Naval Technology). The missile itself entered Soviet service in the early 1980s (Wikipedia: formally adopted 1981, in service 1984)."
+      },
+      "status": "retired",
+      "carried_by": [],
+      "formerly_carried_by": [
+        "CN_DDG_SOVREMENNY"
+      ],
+      "notes": "STATUS IN CHINA: withdrawn. The mid-life modernisation of the four Sovremenny-class destroyers removes the Moskit and puts eight Chinese YJ-12 supersonic missiles in the same two quadruple launcher positions: Hangzhou completed in late 2019, Fuzhou was back in service by March 2022 (Global Times: eight YJ-12 replaced the original eight P-270), and the 956EM Taizhou was unveiled after refit on 24 April 2026 with YJ-12 in place of Moskit (Army Recognition). Ningbo is reported with the same 48-cell VLS refit but the sources opened do not explicitly confirm its Moskit removal, so a residual fit on that one hull cannot be excluded. For a 2026 scenario arm the class with CN_ASM_YJ12; use this entry for historical (1999-2019) scenarios or for an unmodernised Ningbo. carried_by is therefore empty and the historical fit is recorded under formerly_carried_by. AS-BUILT FIT: eight missiles per ship in two fixed quadruple launchers abreast the bridge, angled at about 15 degrees; no reloads at sea. WHY IT MATTERED: bought specifically to threaten US carrier groups and Aegis ships - a 4-tonne Mach 2+ sea-skimmer with violent terminal manoeuvres gives a defender very little reaction time once it crosses the radar horizon (roughly 25-30 seconds from a 20-25 km detection; designer arithmetic, not a sourced figure). LIMITS: short range by modern standards (120 km for the 3M80E), so the launching destroyer must close inside the reach of carrier aircraft and needs over-the-horizon targeting (the ship's own targeting radar under favourable propagation, a helicopter, or third-party cueing - a general point, not from a cited source) to use even that; large, hot and radar-conspicuous in flight; no known mid-course update. Never fired in anger by China or Russia.",
+      "sources": [
+        "navtech-sovremenny",
+        "wiki-moskit",
+        "wiki-sovremenny",
+        "globaltimes-fuzhou-2022",
+        "armyrec-taizhou-2026"
+      ]
+    },
+    {
+      "id": "CN_ASM_3M54E",
+      "country": "CN",
+      "category": "ASCM",
+      "designation": "3M-54E (Club-S system; Russian Novator Kalibr export family)",
+      "nato_name": "SS-N-27B Sizzler",
+      "display_name": "3M-54E Klub / Club-S submarine-launched anti-ship missile (PLAN Kilo)",
+      "export_name": "Club-S 3M-54E",
+      "variants_note": "3M-54E: three-stage export anti-ship missile - booster, subsonic turbojet cruise stage and a separating rocket-powered supersonic terminal stage; 220 km, 200 kg warhead. 3M-54E1: shorter, all-subsonic version with a 400 kg warhead and 300 km range (not confirmed in Chinese service). 3M-14E: land-attack version (no evidence in the sources opened that China bought it). DoD calls the Chinese missile the \"SS-N-27b\". The Chinese YJ-18 (CN_ASM_YJ18) closely resembles the 3M-54E and follows the same subsonic-cruise / supersonic-sprint concept with longer range.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": 220,
+        "unit": "km",
+        "min": 220,
+        "max": 300,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-27",
+          "dod-cmpr-2023",
+          "wiki-kalibr"
+        ],
+        "note": "CSIS: 3M-54E 220 km. DoD CMPR 2023: SS-N-27b ASCM, 120 nm (222 km). Wikipedia infobox agrees (220 km) though one of its tables lists 300 km. Export (MTCR-limited) figure."
+      },
+      "min_range_km": {
+        "value": 20,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-27"
+        ],
+        "note": "CSIS gives a 20 km minimum for the 3M54 (SS-N-27A); assumed to apply to the export round."
+      },
+      "speed_cruise_mach": {
+        "value": 0.8,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-yj18",
+          "wiki-kalibr"
+        ],
+        "note": "CSIS (YJ-18 page, describing the 3M-54E concept): air-breathing cruise at Mach 0.8. Wikipedia: family maximum cruise Mach 0.8."
+      },
+      "speed_terminal_mach": {
+        "value": 2.5,
+        "unit": "mach",
+        "min": 2.5,
+        "max": 3,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-yj18"
+        ],
+        "note": "CSIS: terminal sprint at Mach 2.5-3.0 for the 3M-54E-type multistage design."
+      },
+      "flight_profile": {
+        "type": "subsonic_cruise_supersonic_sprint",
+        "cruise_alt_m": {
+          "value": 20,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kalibr"
+          ],
+          "note": "Wikipedia family figure: about 20 m over water (50-150 m over land for the land-attack members)."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Sea-skimming sprint; no figure in the sources opened."
+        },
+        "note": "Launched in a capsule from a 533 mm torpedo tube, boosts clear of the water, cruises at low level on a turbojet, then near the target releases a rocket-powered terminal stage that sprints at supersonic speed at sea-skimming height. The distance at which the sprint stage separates was not stated in the sources opened."
+      },
+      "guidance": {
+        "midcourse": "inertial",
+        "terminal": "active radar homing",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": false,
+        "salvo_cooperation": "Nothing published.",
+        "note": "Guidance per Wikipedia (family description). No mid-course update from a submerged launcher; the firing solution comes from the submarine's own sonar/ESM/periscope or from third-party cueing received before launch."
+      },
+      "warhead_kg": {
+        "value": 200,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-27",
+          "wiki-kalibr"
+        ],
+        "note": "CSIS and Wikipedia agree on 200 kg for the 3M-54E."
+      },
+      "warhead_type": "HE penetrating",
+      "launch_weight_kg": {
+        "value": 1930,
+        "unit": "kg",
+        "min": 1579,
+        "max": 2300,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-27",
+          "csis-mt-yj18",
+          "wiki-kalibr"
+        ],
+        "note": "Sources disagree. CSIS SS-N-27 page: 1,930 kg (1,920 kg in its summary table) for the 8.22 m three-stage 3M54. CSIS YJ-18 page attributes 1,579 kg to the 3M-54E, a figure that matches the shorter 3M-54E1/3M54M1 (1,570 kg) elsewhere on CSIS. Wikipedia gives a family range of 1,300-2,300 kg."
+      },
+      "length_m": {
+        "value": 8.2,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-27",
+          "csis-mt-yj18"
+        ],
+        "note": "CSIS: 8.2 m (8.22 m). Wikipedia lists 6.2 m against the 3M-54E, which is the 3M-54E1 length."
+      },
+      "diameter_m": {
+        "value": 0.534,
+        "unit": "m",
+        "min": 0.514,
+        "max": 0.534,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-27",
+          "csis-mt-yj18",
+          "wiki-kalibr"
+        ],
+        "note": "CSIS SS-N-27 page 0.534 m; Wikipedia 0.533 m; CSIS YJ-18 page quotes 0.514 m. Sized for a 533 mm torpedo tube."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not stated in the sources opened. CSIS cites a 2005 report that eight Chinese Kilos would be fitted with Klub-S before 2008, and treats Chinese test firings as reported but unconfirmed."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_SSK_KILO"
+      ],
+      "notes": "WHO HAS IT: DoD CMPR 2023 - eight of the PLAN's twelve Kilo-class submarines are equipped with the Russian-built SS-N-27b ASCM (120 nm); the first two Kilos (non-ASCM-capable) have been retired. By elimination this means the eight Project 636M boats: of the ten remaining hulls only eight are ASCM-capable, which leaves the two older Project 636 boats without the missile (an inference from DoD's count, consistent with CN_SSK_KILO). ONI projected in March 2026 that older Russian-built submarines will be retired by about 2027, so the missile is in the last years of its Chinese service. LOAD: fired from standard 533 mm tubes and stowed in place of torpedoes; the usual description is about four missiles per boat (see CN_SSK_KILO), with any larger load an analyst assumption. EMPLOYMENT: a 220 km stand-off shot from a quiet diesel boat, with the last leg flown as a Mach 2.5-3 sea-skimming sprint to compress the defender's reaction time; the booster plume marks the launch position, and salvo size is limited by tube count and the need to reload. LIMITS: the submarine cannot see 220 km - it needs external cueing (maritime patrol aircraft, satellites, surface units) passed before it goes deep, or it fires on its own sonar bearings at much shorter range. The subsonic cruise leg is vulnerable to fighters and area SAMs; the 200 kg warhead is the price paid for the sprint stage (the subsonic 3M-54E1 carries 400 kg). DoD describes the indigenous YJ-18 on Song, Yuan and Shang boats as an improvement over the SS-N-27b. No combat use by China.",
+      "sources": [
+        "csis-mt-ss-n-27",
+        "csis-mt-yj18",
+        "dod-cmpr-2023",
+        "crs-rl33153",
+        "oni-brookes-uscc-2026",
+        "wiki-kalibr"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dod-cmpr-2025",
+      "title": "Military and Security Developments Involving the People's Republic of China 2025 (Annual Report to Congress)",
+      "publisher": "U.S. Department of War / Department of Defense (copy hosted by andrewerickson.com)",
+      "url": "https://www.andrewerickson.com/wp-content/uploads/2025/12/China-Military-Power-Report_20251223.pdf",
+      "published": "2025-12-23",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "dod-cmpr-2023",
+      "title": "Military and Security Developments Involving the People's Republic of China 2023 (Annual Report to Congress)",
+      "publisher": "U.S. Department of Defense (copy hosted by andrewerickson.com)",
+      "url": "https://www.andrewerickson.com/wp-content/uploads/2024/01/DoD_China-Report_2023.pdf",
+      "published": "2023-10-19",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-rl33153",
+      "title": "China Naval Modernization: Implications for U.S. Navy Capabilities - Background and Issues for Congress (RL33153)",
+      "publisher": "Congressional Research Service (via EveryCRSReport)",
+      "url": "https://www.everycrsreport.com/reports/RL33153.html",
+      "published": "2025-04-24",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "uscc-guam-2016",
+      "title": "China's Expanding Ability to Conduct Conventional Missile Strikes on Guam (staff research report)",
+      "publisher": "U.S.-China Economic and Security Review Commission",
+      "url": "https://www.uscc.gov/sites/default/files/Research/Staff%20Report_China's%20Expanding%20Ability%20to%20Conduct%20Conventional%20Missile%20Strikes%20on%20Guam.pdf",
+      "published": "2016-05-10",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "oni-brookes-uscc-2026",
+      "title": "Testimony of RADM Mike Brookes, Commander, Office of Naval Intelligence, to the USCC hearing on U.S.-China competition under the sea",
+      "publisher": "Office of Naval Intelligence / U.S.-China Economic and Security Review Commission",
+      "url": "https://www.uscc.gov/sites/default/files/2026-03/RADM_Brookes_Testimony.pdf",
+      "published": "2026-03-02",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-hongniao",
+      "title": "Hong Niao Series (HN-1/-2/-3)",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/hong-niao/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-df21",
+      "title": "DF-21 (CSS-5)",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/df-21/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-df26",
+      "title": "DF-26",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/dong-feng-26-df-26/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-df17",
+      "title": "DF-17",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/df-17/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-ss-n-27",
+      "title": "SS-N-27 \"Sizzler\"",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/ss-n-27-sizzler/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-yj18",
+      "title": "YJ-18",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/yj-18/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "bulletin-nn-china-2025",
+      "title": "Chinese nuclear weapons, 2025 (Nuclear Notebook)",
+      "publisher": "Bulletin of the Atomic Scientists / Federation of American Scientists",
+      "url": "https://thebulletin.org/premium/2025-03/chinese-nuclear-weapons-2025/",
+      "published": "2025-03",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "fas-cmpr-2025",
+      "title": "The Pentagon's (Slimmed Down) 2025 China Military Power Report",
+      "publisher": "Federation of American Scientists",
+      "url": "https://fas.org/publication/the-pentagons-slimmed-down-2025-china-military-power-report/",
+      "published": "2026-01-09",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "armscontrolwonk-df26-2020",
+      "title": "China's DF-26: A Hot-Swappable Missile?",
+      "publisher": "Arms Control Wonk (Joshua Pollack and Scott LaFoy)",
+      "url": "https://www.armscontrolwonk.com/archive/1209405/chinas-df-26-a-hot-swappable-missile/",
+      "published": "2020-05-17",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-yj20-type055-2025",
+      "title": "YJ-20 High-Speed Anti-Ship Missile Seen In Action On China's Type 055 Super Destroyer",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/news-features/yj-20-high-speed-anti-ship-missile-seen-in-action-on-chinas-type-055-super-destroyer",
+      "published": "2025-12-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-yj20-052d-2026",
+      "title": "China Fires YJ-20 Hypersonic Anti-Ship Missile From Smaller Destroyer",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/sea/china-fires-yj-20-hypersonic-anti-ship-missile-from-smaller-destroyer",
+      "published": "2026-07-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-parade-rehearsal-2025",
+      "title": "All The New Chinese Missiles Spotted During Its Massive Military Parade Rehearsal",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/land/all-the-new-chinese-missiles-spotted-during-its-massive-military-parade-rehearsal",
+      "published": "2025-08-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-kd21-operational-2025",
+      "title": "China's KD-21 Air-Launched Ballistic Missile Appears To Be Operational",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/chinas-kd-21-air-launched-ballistic-missile-appears-to-be-operational",
+      "published": "2025-04-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-h6k-albm-2024",
+      "title": "China's H-6K Bomber Seen Firing Air-Launched Ballistic Missile For First Time",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/chinas-h-6k-bomber-seen-firing-air-launched-ballistic-missile-for-first-time",
+      "published": "2024-05-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "avweek-yj20-052d-2026",
+      "title": "China Fields YJ-20 Hypersonic Missile On More Warships",
+      "publisher": "Aviation Week",
+      "url": "https://aviationweek.com/defense/missile-defense-weapons/china-fields-yj-20-hypersonic-missile-more-warships",
+      "published": "2026-07-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-parade-2025",
+      "title": "China showcases nuclear triad, new missiles and lasers at military parade",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2025/09/china-parade-nuclear-weapons-xi-putin-kim-military/",
+      "published": "2025-09-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-kd21-four-2024",
+      "title": "China's H-6K Bomber Spotted Carrying Four Carrier-Killer Ballistic Missiles For The First Time",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2024/07/14/chinas-h-6k-bomber-spotted-carrying-four-carrier-killer-ballistic-missiles-for-the-first-time/",
+      "published": "2024-07-14",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-kd21-launch-2024",
+      "title": "Chinese bomber launches new ballistic missile",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/defence/chinese-bomber-launches-new-ballistic-missile",
+      "published": "2024-05-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-j15-kd88-2019",
+      "title": "Images show PLANAF J-15s armed with KD-88 and YJ-91 missiles",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/images-show-planaf-j-15s-armed-with-kd-88-and-yj-91-missiles",
+      "published": "2019-11-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-airshow-standoff-2022",
+      "title": "Update - Airshow China 2022: New airborne stand-off weapons unveiled",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/defence/update-airshow-china-2022-new-airborne-stand-off-weapons-unveiled",
+      "published": "2022-11-18",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-sovremenny",
+      "title": "Sovremenny Class (Type 956) Destroyer",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/sovremenny/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-taizhou-2026",
+      "title": "China replaces all Russian systems on Taizhou destroyer to gain wider and faster missile coverage",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/news/navy-news/2026/china-replaces-all-russian-systems-on-taizhou-destroyer-to-gain-wider-and-faster-missile-coverage",
+      "published": "2026-04-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "globaltimes-fuzhou-2022",
+      "title": "Global Times report on the return to service of the modernised Sovremenny-class destroyer Fuzhou",
+      "publisher": "Global Times",
+      "url": "https://www.globaltimes.cn/page/202203/1255081.shtml",
+      "published": "2022-03",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "asiatimes-yj20-2026",
+      "title": "China's YJ-20 hypersonic missile tilting Pacific's naval balance",
+      "publisher": "Asia Times",
+      "url": "https://asiatimes.com/2026/08/chinas-yj-20-hypersonic-missile-tilting-pacifics-naval-balance/",
+      "published": "2026-08-25",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-yj20",
+      "title": "YJ-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/YJ-20",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-yj21",
+      "title": "YJ-21",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/YJ-21",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-cj10",
+      "title": "CJ-10 (missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CJ-10_(missile)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kd88",
+      "title": "KD-88",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/KD-88",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-cm401",
+      "title": "CM-401",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CM-401",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-df21",
+      "title": "DF-21",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/DF-21",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-df26",
+      "title": "DF-26",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/DF-26",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-df17",
+      "title": "DF-17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/DF-17",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-df27",
+      "title": "DF-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/DF-27",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-moskit",
+      "title": "P-270 Moskit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/P-270_Moskit",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kalibr",
+      "title": "3M-54 Kalibr",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/3M-54_Kalibr",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sovremenny",
+      "title": "Sovremenny-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sovremenny-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-h6",
+      "title": "Xi'an H-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xian_H-6",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type055",
+      "title": "Type 055 destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_055_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type052d",
+      "title": "Type 052D destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_052D_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

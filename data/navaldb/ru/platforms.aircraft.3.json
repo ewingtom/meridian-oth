@@ -1,0 +1,628 @@
+{
+  "country": "RU",
+  "category": "platforms.aircraft",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_UAV_FORPOST",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "UAV",
+      "class_name": "Forpost / Forpost-R (UZGA; licence-built IAI Searcher Mk II)",
+      "nato_name": null,
+      "display_name": "Forpost-R reconnaissance-strike UAV (with Kronshtadt Orion / Inokhodets as a separate, larger type)",
+      "variant_modelled": "Forpost-R (fully Russian-component, armed version, APD-85 engine) as received by Russian Naval Aviation from 2025; the unarmed licence-built Forpost and the unrelated Kronshtadt Orion are described under other_variants and in notes",
+      "role": "Land-based, runway-launched tactical/medium-range piston-engined UAV used by the Russian Navy's shore-based aviation for maritime and coastal surveillance, target search and identification, real-time target designation for ship- and shore-launched anti-ship and cruise missiles, artillery fire adjustment, and (Forpost-R) light strike with 20 kg-class laser-guided bombs or light guided missiles. The roster entry also names the Kronshtadt Orion (Inokhodets), which is a different and roughly twice-as-heavy MALE reconnaissance-strike UAV operated mainly by the Aerospace Forces / Ground Forces.",
+      "status": {
+        "in_service": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for the number of Forpost / Forpost-R air vehicles currently in Russian Naval Aviation service. See delivered_all_services and the status note for the partial figures that are public."
+        },
+        "delivered_all_services": {
+          "value": 90,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": ["wiki-iai-searcher", "wiki-ru-forpost"],
+          "note": "About 30 original (unarmed) Forpost complexes of three air vehicles each delivered to all Russian services by end-2017 (Wikipedia-level aggregation only); 90 is 30 x 3 and is a cumulative delivery figure, NOT a current strength and NOT a naval figure. Attrition since 2014 (Donbas, Syria, Ukraine) is not netted off."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public order total for the Navy. FPRI (Luzin, Nov 2023) reproduces UZGA's production plan for the localized Forpost: 4 (2021), 6 (2022), 8 (2023), 12 (2024), 18 (2025), 30 (2026) air vehicles per year, and assesses the actual 2023 rate as fewer than 10 per year, constrained by the APD-85 engine. English Wikipedia states 10 Forpost-R systems were ordered (unverified)."
+        },
+        "first_commissioned": 2012,
+        "fleets": "Shore-based naval aviation UAV units: Pacific Fleet (Kamchatka / Chukotka), Black Sea Fleet (Crimea), Baltic Fleet (trials unit, 2018), Northern Fleet (first Forpost-R recipient, 2025). Unmanned regiments reported as planned for the Northern, Pacific, Black Sea and Baltic Fleets and the Dnieper and Caspian Flotillas.",
+        "note": "UZGA (Ural Works of Civil Aviation, Yekaterinburg) began licence production of the IAI Searcher Mk II as Forpost in 2012 (FPRI). Russian Wikipedia (citing Russian navy news) says the Pacific Fleet received six air vehicles and a ground control station at Yelizovo, Kamchatka by January 2014. The armed, import-substituted Forpost-R first flew in August 2019; serial deliveries were contracted at Army-2021 (TASS), and Izvestia (via Calibre Defence, June 2025) reported it entering Navy service with the Northern Fleet first. A complex is three air vehicles plus a ground control station."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 5.85,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": ["calibre-forpost-r-navy-2025", "wiki-iai-searcher", "wiki-ru-forpost"],
+          "note": "Searcher Mk II airframe figure, quoted unchanged for Forpost-R."
+        },
+        "wingspan_m": {
+          "value": 8.55,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": ["calibre-forpost-r-navy-2025", "wiki-iai-searcher", "wiki-ru-forpost"],
+          "note": "Searcher Mk II airframe figure, quoted unchanged for Forpost-R."
+        },
+        "mtow_kg": {
+          "value": 500,
+          "unit": "kg",
+          "min": 436,
+          "max": 500,
+          "confidence": "high",
+          "estimate": false,
+          "sources": ["vesti-forpost-r-first-flight-2019", "newsru-forpost-r-2019", "lenta-forpost-r-bombing-2021", "calibre-forpost-r-navy-2025", "armyrecognition-navy-uav-targeting-2018", "wiki-ru-forpost"],
+          "note": "500 kg is the Russian MoD figure for Forpost-R (2019). The original Forpost / Searcher Mk II is lighter: 'over 450 kg' (TASS/Izvestia via Army Recognition 2018), 436-450 kg in Wikipedia tables."
+        },
+        "payload_kg": {
+          "value": 100,
+          "unit": "kg",
+          "min": 60,
+          "max": 120,
+          "confidence": "low",
+          "estimate": true,
+          "sources": ["calibre-forpost-r-navy-2025", "lenta-forpost-r-bombing-2021", "newsru-forpost-r-2019"],
+          "note": "Not a schema field; added because it bounds the weapon load. Calibre: 'variably reported as 60 kg - 100 kg', with imagery of four KAB-20 implying at least 84 kg; Lenta: up to 120 kg; newsru (Searcher Mk II): up to 100 kg. Includes the roughly 30 kg EO turret."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 180,
+          "unit": "km/h",
+          "min": 180,
+          "max": 201,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": ["calibre-forpost-r-navy-2025", "armyrecognition-navy-uav-targeting-2018", "wiki-iai-searcher"],
+          "note": "Forpost-R 'up to 180 km/h' (Calibre, from Izvestia). Original Forpost 'over 200 km/h' (Army Recognition 2018); Searcher Mk II 201 km/h (Wikipedia, IAI data). The armed, heavier Forpost-R is plausibly the slower."
+        },
+        "cruise_speed_kmh": {
+          "value": 120,
+          "unit": "km/h",
+          "min": 110,
+          "max": 150,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": ["calibre-forpost-r-navy-2025", "wiki-iai-searcher", "wiki-ru-forpost"],
+          "note": "120 km/h cruise for Forpost-R (Calibre). Searcher Mk II loiter speed 110-150 km/h (English Wikipedia), cruise 146 km/h (Russian Wikipedia)."
+        },
+        "ceiling_m": {
+          "value": 6000,
+          "unit": "m",
+          "min": 5000,
+          "max": 7010,
+          "confidence": "high",
+          "estimate": false,
+          "sources": ["vesti-forpost-r-first-flight-2019", "newsru-forpost-r-2019", "calibre-forpost-r-navy-2025", "armyrecognition-navy-uav-targeting-2018", "wiki-ru-forpost"],
+          "note": "6,000 m is the Russian MoD figure for Forpost-R. Original Forpost 'around 5,000 m' (Army Recognition 2018); Searcher Mk II 6,100-7,010 m in Wikipedia tables. Observed operating altitudes in Ukraine are 3,000-4,300 m (strike filmed from 3,000 m; interceptions at about 4,000 m and 4,300 m)."
+        },
+        "combat_radius_km": {
+          "value": 250,
+          "unit": "km",
+          "min": 250,
+          "max": 400,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": ["armyrecognition-navy-uav-targeting-2018", "calibre-forpost-r-navy-2025", "vesti-forpost-r-first-flight-2019", "newsru-forpost-r-2019", "wiki-ru-forpost"],
+          "note": "This is a control radius set by the line-of-sight datalink to the ground station, not a fuel radius: 'up to 250 km from the operator' (Forpost, 2018) and 250 km still quoted for Forpost-R in 2025. The Russian MoD said in 2019 the new protected datalink increased the radius of use by 100 km (implying about 350 km); Russian Wikipedia quotes up to 400 km. No satellite link is documented for Forpost-R in the sources opened, so treat it as tethered to a shore (or possibly relay) station."
+        },
+        "ferry_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public still-air range figure seen; published 'range' figures (250-400 km) are datalink radii."
+        },
+        "endurance_h": {
+          "value": 18,
+          "unit": "h",
+          "min": 15,
+          "max": 20,
+          "confidence": "high",
+          "estimate": false,
+          "sources": ["vesti-forpost-r-first-flight-2019", "newsru-forpost-r-2019", "calibre-forpost-r-navy-2025", "armyrecognition-navy-uav-targeting-2018", "wiki-iai-searcher", "wiki-ru-forpost"],
+          "note": "Russian MoD: Forpost-R up to 18 h. Original Forpost up to 17 h; Searcher Mk II quoted 15-18 h (Russian Wikipedia) to 20 h (English Wikipedia). These are clean, maximum-fuel figures; no public figure for endurance with external weapons, which will be lower."
+        },
+        "propulsion": "Forpost-R: one Russian APD-85 piston engine driving a pusher propeller (FPRI notes APD-85 production was still troubled and low-rate in 2022-23). Original Forpost: German Limbach L550 (about 47 hp) or Australian Jabiru 2200. Wheeled take-off and landing from a runway; no shipboard or catapult capability."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No published hardpoint count seen. Observed: a two-bomb drop in the September 2021 MoD video (Lenta) and an image of four KAB-20 (Calibre), consistent with underwing stations able to take twin carriers. The original Forpost is unarmed."
+      },
+      "signature": {
+        "rcs_class": "low",
+        "rcs_basis": "Analyst judgement, no published RCS figure: small (8.55 m span, 500 kg) twin-boom airframe of the Searcher Mk II family with a small piston engine and pusher propeller. It is nevertheless slow (120-180 km/h) and flies at 3,000-6,000 m, and has been shot down repeatedly by ground-based air defence and, in 2025-26, by Ukrainian interceptor drones at about 4,000-4,300 m; Calibre notes Russia tends to use it only in permissive airspace.",
+        "acoustic_class": "average",
+        "acoustic_basis": "Not applicable in the submarine sense; piston pusher engine. No sourced acoustic data."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_EO_GOES540",
+          "count": 1,
+          "note": "Forpost-R: gyro-stabilised EO/IR turret, GOES-540 (Ural Optical & Mechanical Plant / Shvabe) as the basic payload with GOES-4 (NPP AME; 32 kg; cooled 3-5 micron thermal imager, TV channel, laser rangefinder/illuminator) optional. Both have visible and thermal channels and a laser rangefinder, giving day/night search and laser designation for KAB-20 and Krasnopol-type laser-guided munitions. The original Forpost carried a downgraded IAI MOSP turret (TV/FLIR) described by a Russian expert as lacking rangefinding and target-illumination equipment, i.e. reconnaissance and spotting only. Calibre reports a radar reconnaissance payload can replace the optical suite; no designation or range is public (the Searcher Mk II family can carry an IAI SAR pod). No public detection-range figures against ships; TASS/Izvestia state only that the optronic suite 'can detect large surface targets easily'."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_BOMB_KAB20",
+          "launcher": "underwing carriers",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "min": 2,
+            "max": 4,
+            "confidence": "low",
+            "estimate": true,
+            "sources": ["calibre-forpost-r-navy-2025", "lenta-forpost-r-bombing-2021"],
+            "note": "Two munitions dropped in the September 2021 MoD video (bmpd suggested KAB-20S); an image of a Forpost-R with four KAB-20 is described by Calibre. KAB-20 is quoted (via Militarnyi) as 21 kg with a 7 kg warhead and about 8 km release range, laser-guided. Forpost-R only."
+          },
+          "note": "Forpost-R only; the baseline Forpost is unarmed."
+        },
+        {
+          "weapon_id": "RU_ASM_KHBPLA",
+          "launcher": "underwing container-launcher",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Number carried not published. Kh-BPLA (X-BPLA) is a Kornet-derived laser-guided missile in a container, shown on a Forpost at Army-2021 (Russian Wikipedia); the Russian MoD released video in March 2022 of a Forpost-R destroying a Ukrainian MLRS with guided missiles from 3,000 m (English Wikipedia, citing Janes and Army Recognition)."
+          },
+          "note": "Forpost-R only."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ISR",
+          "name": "Maritime / coastal reconnaissance and target designation (clean)",
+          "role": "RECON",
+          "weapons": [],
+          "basis": "Stated role: the original Forpost is unarmed and is used for reconnaissance, target designation and fire adjustment (Vesti; TASS/Izvestia via Army Recognition, which describes Baltic Fleet Forposts passing real-time targeting to missile boats firing Kalibr and Yakhont). This is the configuration relevant to most naval scenarios and the only one that reaches the full 17-18 h endurance.",
+          "sources": ["armyrecognition-navy-uav-targeting-2018", "vesti-forpost-r-first-flight-2019", "calibre-forpost-r-navy-2025"]
+        },
+        {
+          "id": "STRIKE_KAB20",
+          "name": "Light strike, laser-guided bombs",
+          "role": "STRIKE",
+          "weapons": [ { "weapon_id": "RU_BOMB_KAB20", "count": 4 } ],
+          "basis": "Observed: four KAB-20 in imagery described by Calibre Defence; two bombs dropped in the September 2021 Russian MoD video (Lenta). Forpost-R only. Useful against small craft, vehicles and unmanned surface vessels in a sim; negligible against warships (7 kg warhead).",
+          "sources": ["calibre-forpost-r-navy-2025", "lenta-forpost-r-bombing-2021"]
+        },
+        {
+          "id": "STRIKE_KHBPLA",
+          "name": "Light strike, guided missiles",
+          "role": "STRIKE",
+          "weapons": [ { "weapon_id": "RU_ASM_KHBPLA", "count": 2 } ],
+          "basis": "Weapon type is sourced (shown at Army-2021; 'guided missiles' used in the March 2022 MoD video); the count of 2 is an ANALYST ASSUMPTION (one per underwing station) because no source opened states the number carried.",
+          "sources": ["wiki-iai-searcher", "wiki-ru-forpost", "tass-zapad2021-strike-drones"]
+        }
+      ],
+      "other_variants": [
+        {
+          "name": "Kronshtadt Orion (Inokhodets) / Orion-E export version",
+          "suggested_id": "RU_UAV_ORION",
+          "role": "Russia's first operational medium-altitude long-endurance (MALE) reconnaissance-strike UAV, developed from 2011 under the MoD's Inokhodets programme. A separate design from Forpost: about 1 tonne, 16 m span, 24 h endurance, up to four guided munitions. Operated by the Aerospace Forces / Ground Forces; no source opened for this entry shows it in Naval Aviation service, so it should be modelled as an Aerospace Forces asset that can support maritime reconnaissance and strike against small craft.",
+          "status_note": "Trial operation from 2019-2020 (first complex of three air vehicles accepted spring 2020, Izvestia); combat-tested in Syria in 2019 (Shoigu). Shoigu said up to seven systems were expected in 2021 (Shephard); Kronshtadt promised at least six sets in 2021, each a mobile control post and 3-6 air vehicles (NVO). Total built is uncertain: 'about 30' (Russian Wikipedia) to '48+' (English Wikipedia, flagged as poorly sourced). FPRI assesses Kronshtadt's Dubna plant at fewer than 10 Orions per year in 2023 against a planned 45 per year, because of dependence on the Austrian Rotax 914 and an immature Russian APD-100/120 replacement. Oryx's visually confirmed loss list showed 15 Orions destroyed when accessed on 2026-12-04. Exported as Orion-E (Ethiopia; Algeria confirmed in 2026 per Wikipedia).",
+          "dimensions": {
+            "length_m": {
+              "value": 8,
+              "unit": "m",
+              "confidence": "low",
+              "estimate": false,
+              "sources": ["wiki-kronshtadt-orion", "wiki-ru-orion"],
+              "note": "Kronshtadt data as reproduced by Wikipedia; manufacturer page could not be opened."
+            },
+            "wingspan_m": {
+              "value": 16,
+              "unit": "m",
+              "min": 16,
+              "max": 16.3,
+              "confidence": "low",
+              "estimate": false,
+              "sources": ["wiki-kronshtadt-orion", "wiki-ru-orion"],
+              "note": "16 m (English Wikipedia, Kronshtadt data) vs 16.3 m (Russian Wikipedia)."
+            },
+            "mtow_kg": {
+              "value": 1000,
+              "unit": "kg",
+              "min": 1000,
+              "max": 1150,
+              "confidence": "medium",
+              "estimate": false,
+              "sources": ["airforcetech-russia-attack-drones-2020", "nvo-karnozov-orion-export-2021", "izvestia-orion-export-2020", "ain-orion-derivative-2019", "wiki-kronshtadt-orion"],
+              "note": "Orion-E 1,000 kg (Airforce Technology); 1,000-1,100 kg per manufacturer (NVO); 'just over one tonne' (Izvestia); 1,150 kg in English Wikipedia's Kronshtadt table. The domestic military version may differ."
+            },
+            "payload_kg": {
+              "value": 200,
+              "unit": "kg",
+              "min": 200,
+              "max": 250,
+              "confidence": "medium",
+              "estimate": false,
+              "sources": ["ng-orion-e-2017", "airforcetech-russia-attack-drones-2020", "izvestia-orion-export-2020", "nvo-karnozov-orion-export-2021"],
+              "note": "200 kg (developer data 2017; Airforce Technology) vs up to 250 kg (Izvestia 2020; NVO 2021, per manufacturer). 24 h endurance is quoted with a 60 kg (sensor-only) payload."
+            }
+          },
+          "performance": {
+            "max_speed_kmh": {
+              "value": 200,
+              "unit": "km/h",
+              "confidence": "medium",
+              "estimate": false,
+              "sources": ["airforcetech-russia-attack-drones-2020", "wiki-kronshtadt-orion"]
+            },
+            "cruise_speed_kmh": {
+              "value": 120,
+              "unit": "km/h",
+              "min": 120,
+              "max": 200,
+              "confidence": "low",
+              "estimate": false,
+              "sources": ["wiki-kronshtadt-orion", "wiki-ru-orion"],
+              "note": "120 km/h cruise (English Wikipedia); Russian Wikipedia gives a 120-200 km/h band."
+            },
+            "ceiling_m": {
+              "value": 7500,
+              "unit": "m",
+              "min": 7000,
+              "max": 8000,
+              "confidence": "medium",
+              "estimate": false,
+              "sources": ["ng-orion-e-2017", "nvo-karnozov-orion-export-2021", "wiki-kronshtadt-orion"],
+              "note": "7,500 m developer figure (2017); NVO describes flights at 7-8 km."
+            },
+            "combat_radius_km": {
+              "value": 250,
+              "unit": "km",
+              "min": 250,
+              "max": 300,
+              "confidence": "medium",
+              "estimate": false,
+              "sources": ["ng-orion-e-2017", "nvo-karnozov-orion-export-2021", "wiki-ru-orion"],
+              "note": "250 km is the line-of-sight radio-link radius (300 km with a relay UAV per Russian Wikipedia). With the satellite terminal shown from 2021 the radius is limited only by fuel (NVO, Izvestia, AIN); no fuel-limited radius figure is published."
+            },
+            "ferry_range_km": {
+              "value": 1440,
+              "unit": "km",
+              "confidence": "low",
+              "estimate": false,
+              "sources": ["wiki-kronshtadt-orion"],
+              "note": "Single Wikipedia-level figure attributed to Kronshtadt; inconsistent with 24 h at 120 km/h, so treat with caution."
+            },
+            "endurance_h": {
+              "value": 24,
+              "unit": "h",
+              "confidence": "high",
+              "estimate": false,
+              "sources": ["ng-orion-e-2017", "airforcetech-russia-attack-drones-2020", "izvestia-orion-export-2020", "nvo-karnozov-orion-export-2021"],
+              "note": "With standard (about 60 kg, sensor-only) payload. NVO notes combat sorties in Syria averaged about 3-4 hours."
+            },
+            "propulsion": "One piston engine, pusher propeller: Austrian Rotax 914 turbocharged engine on early aircraft (FPRI); Kronshtadt-assembled APD-115T reported for series aircraft (NVO, Russian Wikipedia); Russian APD-100/120 still in development per FPRI (2023). Runway take-off and landing with an automatic take-off/landing system."
+          },
+          "hardpoints": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No explicit hardpoint count in the sources opened. Stated loads: up to four guided bombs or four missiles; Orion-E four 50 kg or two 100 kg munitions (Airforce Technology); maximum four Vikhr (NVO); Russian Wikipedia quotes six KAB-20 or three KAB-50; one S8000 Banderol seen on the centreline in a test photo (TWZ)."
+          },
+          "sensors_note": "Electro-optical turret (about 55.5 kg) with thermal imager, zoom and wide-angle TV cameras, laser rangefinder and laser rangefinder/designator, auto-tracking of ground and surface targets; optional MF-2 X-band multifunction radar (Fazotron-NIIR), high-resolution aerial camera and radio-technical (ELINT) payloads (Russian Wikipedia; no performance figures published). Satellite communications terminal for control and data exchange shown at Dubai 2021.",
+          "loadouts": [
+            {
+              "id": "ORION_ISR",
+              "name": "Long-endurance reconnaissance (sensor payload only)",
+              "role": "RECON",
+              "weapons": [],
+              "basis": "Stated by manufacturer: 24 h endurance with standard payload.",
+              "sources": ["airforcetech-russia-attack-drones-2020", "ng-orion-e-2017"]
+            },
+            {
+              "id": "ORION_STRIKE_BOMBS",
+              "name": "Four 50 kg-class guided bombs (KAB-50 / UPAB-50S)",
+              "role": "STRIKE",
+              "weapons": [ { "weapon_id": "RU_BOMB_UPAB50", "count": 4 } ],
+              "basis": "Stated by manufacturer as reported by Airforce Technology: up to four guided bombs, including KAB-50 and the 50 kg UPAB-50S glide munition (quoted maximum strike distance 30 km); Orion-E carries four 50 kg or two 100 kg munitions.",
+              "sources": ["airforcetech-russia-attack-drones-2020"]
+            },
+            {
+              "id": "ORION_STRIKE_VIKHR",
+              "name": "Four Vikhr laser-beam-riding missiles",
+              "role": "STRIKE",
+              "weapons": [ { "weapon_id": "RU_ASM_VIKHR", "count": 4 } ],
+              "basis": "NVO (Karnozov, 2021): the payload allows a maximum of four Vikhr (45 kg missile, about 60 kg in its launch container). English Wikipedia lists Vikhr-1V as Orion armament.",
+              "sources": ["nvo-karnozov-orion-export-2021", "wiki-kronshtadt-orion"]
+            }
+          ],
+          "sources": ["airforcetech-russia-attack-drones-2020", "nvo-karnozov-orion-export-2021", "ng-orion-e-2017", "izvestia-orion-export-2020", "fpri-luzin-russian-military-drones-2023", "shephard-orion-2021", "ain-orion-e-dubai-2021", "ain-orion-derivative-2019", "twz-banderol-2025", "oryx-aircraft-losses-ukraine", "tass-army2021-contracts", "wiki-kronshtadt-orion", "wiki-ru-orion"]
+        }
+      ],
+      "notes": "ROSTER NOTE: the roster entry bundles two unrelated aircraft. Forpost / Forpost-R (UZGA, a licence-built then import-substituted IAI Searcher Mk II, 500 kg) is the type actually documented in Russian Naval Aviation and is what the top-level figures model. Orion / Inokhodets (Kronshtadt, about 1,000 kg MALE) is carried under other_variants; no source opened shows it assigned to the Navy. Neither is purely a 'reconnaissance UAV' any longer: Forpost-R and Orion are both armed.\n\nNAVAL EMPLOYMENT: The Navy uses Forpost from shore airfields as an over-the-horizon eyes-on sensor. In August 2018 TASS/Izvestia reported Baltic Fleet drills, described as the first of their kind, in which Forposts supplied real-time target designation to groups of missile boats firing Kalibr and Yakhont (Oniks export name) missiles, with the method to be extended to other fleets. For a simulation this is its main value: a persistent (17-18 h), cheap targeting node that lets ships and coastal batteries shoot beyond their own radar horizon without radiating, within roughly 250 km (possibly up to about 350 km for Forpost-R) of a shore control station. Calibre Defence (June 2025, citing Izvestia) reports Forpost-R entering service with the Northern Fleet first, for surveillance of Russia's borders and the Barents Sea, with other fleets following, and planned naval 'unmanned regiments' (reconnaissance and strike, protection of ships, destruction of other uncrewed platforms) across four fleets and two flotillas. Wikipedia-level sources place naval Forpost units at Yelizovo, Kamchatka (317th mixed aviation regiment; six air vehicles and a control station by January 2014), a UAV detachment at Ugolny (Anadyr), and a Black Sea Fleet UAV squadron at Khersones, Crimea (the last attributed to AirForces Monthly, October 2022).\n\nLIMITATIONS: needs a runway and a ground control station; a complex is three air vehicles plus one station, so sustained coverage of one orbit is realistic but not many simultaneous orbits. Control is by line-of-sight datalink (no satellite link documented for Forpost-R, unlike Orion from 2021). Slow, medium-altitude and unarmoured: it survives only where air defence is absent or suppressed. The baseline Forpost's Israeli-supplied turret reportedly lacked a laser rangefinder/designator, so pre-Forpost-R aircraft can cue and spot but cannot designate. No public figures exist for sensor detection range against ships; do not treat it as a radar-equipped maritime patrol aircraft unless the (undesignated) radar payload is assumed. Weapons are 20 kg-class: relevant against unmanned surface vessels, small boats and exposed sensors, not against warships. Production is slow (FPRI: under 10 a year in 2023; APD-85 engine a bottleneck), so losses are not readily replaced.\n\nCOMBAT RECORD: Forpost was used in the Donbas from 2014 (five losses recorded by Russian Wikipedia) and in Syria from 2015 (FPRI: no more than about 70 Russian drones permanently deployed there in 2015-17, mostly Orlan-10 and Forpost), where at least one was lost in 2018 (accounts differ on whether Israel shot it down). Forpost-R and Orion were first used together to support attacking forces at Zapad-2021 (TASS). In Ukraine, the Russian MoD showed a Forpost-R destroying an MLRS with guided missiles from 3,000 m in March 2022. FPRI counts six Forpost and six Orion losses confirmed by photo or video between 24 February 2022 and 13 September 2023. Ukrainian interceptor drones brought down a Forpost at about 4 km in April 2025 and a Forpost-R over Kursk Oblast at 4,300 m on 27 July 2026, the latter described as the sixth visually confirmed loss of the type. Orion: Oryx listed 15 destroyed when accessed for this entry; used for strikes during the 2024 Kursk fighting; per Ukrainian intelligence (TWZ, May 2025) it is the intended launch platform for the Kronshtadt S8000 Banderol small cruise missile (claimed 500 km range, 500 km/h, roughly 250 lb warhead; GUR claims, unverified), which if fielded would give Orion a stand-off weapon far outranging its own datalink radius.\n\nRESEARCH CAVEAT: the web-search tool was unavailable (budget exhausted) during this task; all figures come from pages fetched directly by URL, several located through Wikipedia reference lists. Rosoboronexport and Kronshtadt product pages, GlobalSecurity, Janes and EDR Magazine pages could not be opened, so manufacturer-level confirmation of Orion-E figures is second-hand.",
+      "sources": [
+        "calibre-forpost-r-navy-2025",
+        "armyrecognition-navy-uav-targeting-2018",
+        "fpri-luzin-russian-military-drones-2023",
+        "vesti-forpost-r-first-flight-2019",
+        "newsru-forpost-r-2019",
+        "lenta-forpost-r-bombing-2021",
+        "miltoday-forpost-payload-2019",
+        "tass-zapad2021-strike-drones",
+        "tass-army2021-contracts",
+        "united24-forpost-r-shootdown-2026",
+        "oryx-aircraft-losses-ukraine",
+        "airforcetech-russia-attack-drones-2020",
+        "nvo-karnozov-orion-export-2021",
+        "ng-orion-e-2017",
+        "izvestia-orion-export-2020",
+        "shephard-orion-2021",
+        "ain-orion-e-dubai-2021",
+        "ain-orion-derivative-2019",
+        "twz-banderol-2025",
+        "wiki-iai-searcher",
+        "wiki-ru-forpost",
+        "wiki-kronshtadt-orion",
+        "wiki-ru-orion",
+        "wiki-russian-naval-aviation"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "calibre-forpost-r-navy-2025",
+      "title": "Forpost-R enters service with Russian navy",
+      "publisher": "Calibre Defence (Sam Cranny-Evans)",
+      "url": "https://www.calibredefence.co.uk/forpost-r-enters-service-with-russian-navy/",
+      "published": "2025-06-09",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrecognition-navy-uav-targeting-2018",
+      "title": "Russian Navy to Use UAV for Cruise and Anti-ship Missile Targeting",
+      "publisher": "Army Recognition / Navy Recognition (from TASS, citing Izvestia)",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2018/russian-navy-to-use-uav-for-cruise-and-anti-ship-missile-targeting",
+      "published": "2018-08-21",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fpri-luzin-russian-military-drones-2023",
+      "title": "Russian Military Drones: Past, Present, and Future of the UAV Industry (Pavel Luzin)",
+      "publisher": "Foreign Policy Research Institute",
+      "url": "https://www.fpri.org/wp-content/uploads/2023/11/russian-military-drones-.pdf",
+      "published": "2023-11",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "vesti-forpost-r-first-flight-2019",
+      "title": "Upgraded Forpost takes flight for the first time (Russian MoD footage and figures)",
+      "publisher": "Vesti.ru",
+      "url": "https://www.vesti.ru/article/1356563",
+      "published": "2019-08-22",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "newsru-forpost-r-2019",
+      "title": "Forpost-R presented as a combat twin of the Searcher Mk II",
+      "publisher": "NEWSru.co.il",
+      "url": "http://www.newsru.co.il/world/26aug2019/forpost_r_109.html",
+      "published": "2019-08-26",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "lenta-forpost-r-bombing-2021",
+      "title": "Video of bombing by the Russian Forpost-R drone published",
+      "publisher": "Lenta.ru",
+      "url": "https://lenta.ru/news/2021/09/15/forpost/",
+      "published": "2021-09-15",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "miltoday-forpost-payload-2019",
+      "title": "UAV Forpost to Change Israeli Payload for Russian Systems",
+      "publisher": "Mil.Today",
+      "url": "https://mil.today/2019/Science42/",
+      "published": "2019-12-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-zapad2021-strike-drones",
+      "title": "Strike drones, Terminator tank support vehicles assist in offensive at Zapad-2021 drill",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1337289",
+      "published": "2021-09-13",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-army2021-contracts",
+      "title": "Russia's top brass signs a host of deals on advanced weapons delivery to Russian troops",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1329483",
+      "published": "2021-08-24",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "united24-forpost-r-shootdown-2026",
+      "title": "Ukraine Downs Rare High-Value Russian Forpost-R Strike Drone at 4,300 Meters, Video",
+      "publisher": "UNITED24 Media",
+      "url": "https://united24media.com/war-in-ukraine/ukraine-downs-rare-high-value-russian-forpost-r-strike-drone-at-4300-meters-video-21111",
+      "published": "2026-07-27",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "oryx-aircraft-losses-ukraine",
+      "title": "List Of Aircraft Losses During The Russian Invasion Of Ukraine",
+      "publisher": "Oryx",
+      "url": "https://www.oryxspioenkop.com/2022/03/list-of-aircraft-losses-during-2022.html",
+      "published": "2022-03",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "airforcetech-russia-attack-drones-2020",
+      "title": "Russia's top long-range attack drones",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/features/russias-top-long-range-attack-drones/",
+      "published": "2020-11-27",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "nvo-karnozov-orion-export-2021",
+      "title": "Foreign buyers' interest in the Orion-E strike drone (Vladimir Karnozov)",
+      "publisher": "Nezavisimoye Voyennoye Obozreniye (Nezavisimaya Gazeta)",
+      "url": "https://nvo.ng.ru/armament/2021-12-02/1_1168_export.html",
+      "published": "2021-12-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "ng-orion-e-2017",
+      "title": "Orion-E export drone (MAKS-2017 presentation; developer figures)",
+      "publisher": "Nezavisimaya Gazeta",
+      "url": "https://www.ng.ru/armies/2017-07-25/7_7036_orion.html",
+      "published": "2017-07-25",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "izvestia-orion-export-2020",
+      "title": "Unmanned offensive: Pantsir air-defence systems and Orion drones to be exported (Anton Lavrov, Alexei Ramm)",
+      "publisher": "Izvestia",
+      "url": "https://iz.ru/1051801/anton-lavrov-aleeksei-ramm/bespilotnoe-nastuplenie-zenitnye-superpantciri-poidut-na-eksport",
+      "published": "2020-08-24",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "shephard-orion-2021",
+      "title": "Russia still has sights set on Orion",
+      "publisher": "Shephard Media",
+      "url": "https://www.shephardmedia.com/news/uv-online/premium-russia-still-has-sights-set-orion/",
+      "published": "2021-03-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "ain-orion-e-dubai-2021",
+      "title": "Armed Orion-E MALE UCAV Debuts in Dubai",
+      "publisher": "Aviation International News",
+      "url": "https://www.ainonline.com/aviation-news/defense/2021-11-13/armed-orion-e-male-ucav-debuts-dubai",
+      "published": "2021-11-14",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "ain-orion-derivative-2019",
+      "title": "Enlarged Derivative of Orion UAV Under Development",
+      "publisher": "Aviation International News",
+      "url": "https://www.ainonline.com/aviation-news/defense/2019-09-10/enlarged-derivative-orion-uav-under-development",
+      "published": "2019-09-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-banderol-2025",
+      "title": "New Small Russian Cruise Missile Captured By Ukrainian Intelligence",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/new-small-russian-cruise-missile-captured-by-ukraine-intelligence",
+      "published": "2025-05-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-iai-searcher",
+      "title": "IAI Searcher (includes Forpost / Forpost-R)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IAI_Searcher",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-forpost",
+      "title": "Форпост (БПЛА)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Форпост_(БПЛА)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kronshtadt-orion",
+      "title": "Kronshtadt Orion",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kronshtadt_Orion",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-orion",
+      "title": "Орион (БПЛА)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Орион_(БПЛА)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-russian-naval-aviation",
+      "title": "Russian Naval Aviation",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_Naval_Aviation",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

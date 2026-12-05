@@ -1,0 +1,2534 @@
+{
+  "country": "RU",
+  "category": "weapons.strike",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_ASM_P700",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "P-700 Granit (3M45)",
+      "nato_name": "SS-N-19 Shipwreck",
+      "display_name": "P-700 Granit",
+      "export_name": null,
+      "variants_note": "Single production missile (3M45), built 1985-1992, in ship-launched (SM-233 silos, flooded before launch) and submarine-launched (Project 949A) installations. Conventional 750 kg or 500 kt nuclear warhead. Never exported. Its airframe lineage runs from the P-500 Bazalt; the P-800 Oniks is the smaller successor.",
+      "launch_platforms": [
+        "surface",
+        "submarine"
+      ],
+      "range_km": {
+        "value": 550,
+        "unit": "km",
+        "min": 400,
+        "max": 625,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-19",
+          "missilery-granit",
+          "wiki-p700-granit"
+        ],
+        "note": "Kopp/APA: 300 nmi (550 km) conventional, 340 nmi (625 km) with the lighter nuclear warhead. FAS: 625 km maximum effective range. Missilery.info: 600 km. Wikipedia collects 400 km (Naval Technology), 500 km (Navy Recognition), 556 km (Kopp) and 550-625 km (GlobalSecurity). Maximum range needs the high-altitude profile; an all-low-altitude flight is much shorter (no reliable figure found)."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 2.5,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-granit",
+          "wiki-p700-granit"
+        ],
+        "note": "Mach 2.5 at high altitude (Kopp; Missilery.info; Wikipedia says Mach 2.5 or more)."
+      },
+      "speed_terminal_mach": {
+        "value": 1.5,
+        "unit": "mach",
+        "min": 1.5,
+        "max": 1.6,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-granit",
+          "wiki-p700-granit"
+        ],
+        "note": "Low-altitude / terminal speed: Mach 1.5 (Kopp, Missilery.info); Wikipedia gives Mach 1.6."
+      },
+      "flight_profile": {
+        "type": "hi_lo",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Sources consulted describe a high-altitude cruise leg (Kopp: lo-hi-lo profile) but give no numeric altitude."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Low-altitude terminal run; no numeric figure in the sources consulted."
+        },
+        "note": "High-altitude supersonic cruise with a descent to low level for the terminal run; an all-low profile is selectable at a large range penalty. In a salvo one missile flies high as the \"leader\" while the rest stay low (see guidance)."
+      },
+      "guidance": {
+        "midcourse": "inertial, with command update reported (FAS); initial targeting from off-board sources, originally the Legenda ocean-reconnaissance satellites received on the launch platform",
+        "terminal": "active radar, with home-on-jam / anti-radiation mode (FAS also lists IR)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Widely described (Missilery.info, Wikipedia, Kopp): missiles fired in a salvo exchange data; one climbs to act as the target designator while the others stay low, another takes over if it is shot down; an onboard computer classifies the formation, allocates targets by priority and deconflicts so two missiles do not take the same ship. Wikipedia notes that parts of this description have been doubted, so treat it as claimed rather than demonstrated behaviour.",
+        "note": "Wikipedia states the Legenda satellite targeting system is believed non-functional since the Soviet collapse; a satellite successor (see RU_SAT_LIANA) or aircraft/ship cueing must supply the over-the-horizon fix. Without external targeting the missile is limited to the launch platform's own sensor horizon."
+      },
+      "warhead_kg": {
+        "value": 750,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-19",
+          "missilery-granit",
+          "wiki-p700-granit"
+        ],
+        "note": "Conventional warhead; a 500 kt nuclear warhead is the alternative."
+      },
+      "warhead_type": "HE (750 kg) or 500 kt nuclear; Wikipedia also lists a fuel-air option",
+      "launch_weight_kg": {
+        "value": 7000,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-19",
+          "missilery-granit",
+          "wiki-p700-granit"
+        ]
+      },
+      "length_m": {
+        "value": 10,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-19",
+          "missilery-granit",
+          "wiki-p700-granit"
+        ]
+      },
+      "diameter_m": {
+        "value": 0.85,
+        "unit": "m",
+        "min": 0.85,
+        "max": 0.88,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-19",
+          "missilery-granit",
+          "wiki-p700-granit"
+        ],
+        "note": "Kopp, FAS and Wikipedia give 0.85 m; Missilery.info gives 0.88 m maximum body diameter. Wingspan 2.6 m."
+      },
+      "ioc_year": {
+        "value": 1983,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-granit",
+          "wiki-p700-granit"
+        ],
+        "note": "Accepted into service 1983 (Wikipedia: 19 July 1983); first embarked on the cruiser Kirov in 1980."
+      },
+      "status": "limited service",
+      "carried_by": [
+        "RU_SSGN_OSCAR",
+        "RU_CGN_KIROV",
+        "RU_CV_KUZNETSOV"
+      ],
+      "launcher_counts_note": "Project 949A Oscar II: 24 missiles in inclined tubes outside the pressure hull. Project 1144 Kirov: 20 in below-deck SM-233 silos. Admiral Kuznetsov: 12 SM-233A silos under the flight deck (Wikipedia notes unconfirmed reports they were removed around 2000). No reloads at sea on any platform.",
+      "notes": "The Soviet carrier-killer: a 7-tonne supersonic missile designed to be fired in large coordinated salvos (24 from an Oscar II, 20 from a Kirov) at a carrier group, with a warhead big enough that a single conventional hit is likely a mission kill on anything short of a carrier. Limitations a simulation should model: (1) it is entirely dependent on external over-the-horizon targeting at anything like maximum range, and the satellite system it was designed around is reported defunct; (2) the high-altitude cruise leg makes it visible to airborne early warning at long range; (3) production ended in 1992, so every round is more than thirty years old; (4) the launch platforms are disappearing. As of late 2026 the Oscar II boats are the only realistic carriers: Wikipedia lists four boats as active; the Kirov-class Pyotr Velikiy is listed as laid up with her modernisation reported cancelled (Naval News, 1 November 2026, as cited by Wikipedia), Admiral Nakhimov has been rebuilt with 3S14 cells in place of Granit, and Admiral Kuznetsov has not been operational for years (see the platform entry; Wikipedia also notes unconfirmed reports that her Granit battery was removed around 2000). The planned 949AM conversion of Oscar IIs to Kalibr/Oniks (up to 72 missiles) has not delivered a boat: Wikipedia lists Irkutsk as reported decommissioned in December 2025 and Chelyabinsk as in modernisation since 2016. No combat use. The submarine Kursk was carrying 24 Granit when lost in August 2000; they were recovered intact. Wikipedia states Tsirkon was planned to replace Granit from 2018.",
+      "sources": [
+        "apa-kopp-rus-cruise-missiles",
+        "fas-ss-n-19",
+        "missilery-granit",
+        "wiki-p700-granit",
+        "wiki-oscar-class",
+        "wiki-kirov-class"
+      ]
+    },
+    {
+      "id": "RU_ASM_P1000",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "P-1000 Vulkan (3M70)",
+      "nato_name": "SS-N-12 Mod 2 Sandbox",
+      "display_name": "P-1000 Vulkan",
+      "export_name": null,
+      "variants_note": "Longer-ranged development of the P-500 Bazalt using the same launch containers: Russian sources quoted by Kopp describe extensive titanium structure and reduced armour to save weight for more fuel. Ordered 1979, first flight July 1982, accepted 18 December 1987, produced 1985-1992 (Wikipedia). Fitted to a few Echo II submarines (three per Wikipedia, four per Kopp; all retired) and retrofitted to the Project 1164 Slava-class cruisers.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 700,
+        "unit": "km",
+        "min": 550,
+        "max": 1000,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p500-bazalt",
+          "wiki-p700-granit"
+        ],
+        "note": "Kopp/APA: launch range 700 km (text: up to 380 nmi). Wikipedia (P-500 article) says range is \"presumably\" similar to the P-500 (550 km) while quoting one Russian TV source for 800 km; Wikipedia (P-700 article) quotes a claimed 700-1,000 km. No official figure. Maximum range requires the high-altitude profile and off-board targeting."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 2.5,
+        "unit": "mach",
+        "min": 2,
+        "max": 2.5,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p700-granit"
+        ],
+        "note": "Kopp: Mach 2-2.5; Wikipedia (P-700 article): Mach 1.5-2.5. The \"Mach 3+\" in the Wikipedia P-500 infobox is not supported by the other sources and is not used here."
+      },
+      "speed_terminal_mach": {
+        "value": 1.5,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-p700-granit"
+        ],
+        "note": "Lower end of the Mach 1.5-2.5 band quoted by Wikipedia, taken as the low-altitude speed; analyst reading, not a declared figure."
+      },
+      "flight_profile": {
+        "type": "hi_lo",
+        "cruise_alt_m": {
+          "value": 5000,
+          "unit": "m",
+          "min": 4000,
+          "max": 7000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "apa-kopp-rus-cruise-missiles",
+            "wiki-p500-bazalt"
+          ],
+          "note": "Figures are for the P-500, which the Vulkan is presumed to match: Kopp lists cruise altitudes of 4,000 or 7,000 m; Wikipedia gives a 50-5,000 m flight-altitude band."
+        },
+        "terminal_alt_m": {
+          "value": 100,
+          "unit": "m",
+          "min": 50,
+          "max": 100,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "apa-kopp-rus-cruise-missiles",
+            "wiki-p500-bazalt"
+          ],
+          "note": "P-500 figure: Kopp gives 100 m near the target; Wikipedia gives 50 m as the lower bound of the flight envelope."
+        },
+        "note": "High-altitude supersonic cruise, descending for a long low-altitude terminal run. Not a true sea-skimmer."
+      },
+      "guidance": {
+        "midcourse": "inertial/autopilot with radio command datalink to the launch ship; off-board targeting required beyond the horizon",
+        "terminal": "active radar",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "As for the P-500 (Wikipedia): in a salvo one missile flies high with its radar on and passes target data to the others, which stay low; half the salvo is directed at the carrier and the rest spread over the escorts; if the high flier is shot down another replaces it. All switch on their own radars for the terminal phase.",
+        "note": "Carries an on-board active jammer intended to disrupt the target ship's fire control (Kopp, for the P-500 family)."
+      },
+      "warhead_kg": {
+        "value": 500,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-p700-granit"
+        ],
+        "note": "Wikipedia (P-700 article) gives 500 kg for the Vulkan; the P-500 it derives from is quoted at 500-1,000 kg. A nuclear option (350 kt on the P-500) is assumed to carry over but is not confirmed for the Vulkan in the sources consulted."
+      },
+      "warhead_type": "HE shaped-charge / semi-armour-piercing; nuclear option reported for the family",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not given in the sources consulted (P-500: 4,800 kg). Kopp notes the Vulkan launch weight is not published."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not separately published; the missile uses the P-500 launch container, and the P-500 airframe is 11.7 m long."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not separately published; P-500 airframe is 0.88 m."
+      },
+      "ioc_year": {
+        "value": 1987,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-p500-bazalt"
+        ],
+        "note": "Accepted into service 18 December 1987 per Wikipedia (single C-rated source)."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_CG_SLAVA"
+      ],
+      "launcher_counts_note": "Project 1164: 16 missiles in eight twin SM-248 fixed inclined deck launchers. No reloads.",
+      "notes": "In service only on the two surviving Project 1164 cruisers, Marshal Ustinov (Northern Fleet) and Varyag (Pacific Fleet). RussianShips.info states the P-500 was replaced by the P-1000 on all three ships of the class including Moskva; Wikipedia's Slava-class article says all are now armed with Vulkan, while its P-500 article says only Varyag is confirmed and that reports for Moskva were unconfirmed. Moskva was sunk in April 2022. For a simulation: a large, fast, high-flying missile with a heavy warhead, fired in salvos of up to 16 with a claimed leader/follower tactic, but with 1980s electronics, a production line closed since 1992, and total dependence on external targeting (helicopter, aircraft or satellite) for over-the-horizon shots. The exposed deck canisters holding large liquid-fuelled missiles are also a damage-control liability for the launching ship. Performance figures are thinner and less reliable than for almost any other Russian anti-ship missile; the range in particular is a spread of unofficial claims.",
+      "sources": [
+        "apa-kopp-rus-cruise-missiles",
+        "wiki-p500-bazalt",
+        "wiki-p700-granit",
+        "wiki-slava-class",
+        "rsi-project-1164"
+      ]
+    },
+    {
+      "id": "RU_ASM_P500",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "P-500 Bazalt (4K80)",
+      "nato_name": "SS-N-12 Sandbox",
+      "display_name": "P-500 Bazalt",
+      "export_name": null,
+      "variants_note": "Production version of the P-350 design, successor to the P-6 (SS-N-3 Shaddock). Produced 1970-1987. An improved version with better guidance and engines armed the Slava-class cruisers as built. Superseded by the P-1000 Vulkan (RU_ASM_P1000).",
+      "launch_platforms": [
+        "surface",
+        "submarine"
+      ],
+      "range_km": {
+        "value": 550,
+        "unit": "km",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-12",
+          "missilery-bazalt",
+          "wiki-p500-bazalt"
+        ],
+        "note": "All four sources give 550 km (about 300 nmi) for the high-altitude profile."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 2.5,
+        "unit": "mach",
+        "min": 2,
+        "max": 2.5,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-12",
+          "missilery-bazalt"
+        ],
+        "note": "FAS: Mach 2.5 maximum. Kopp and the Missilery.info table: Mach 2-2.5; Missilery.info text says up to Mach 2."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No separate low-altitude speed in the sources consulted."
+      },
+      "flight_profile": {
+        "type": "hi_lo",
+        "cruise_alt_m": {
+          "value": 5000,
+          "unit": "m",
+          "min": 4000,
+          "max": 7000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "apa-kopp-rus-cruise-missiles",
+            "wiki-p500-bazalt"
+          ],
+          "note": "Kopp lists cruise altitudes of 4,000 or 7,000 m; Wikipedia gives a 50-5,000 m flight-altitude band."
+        },
+        "terminal_alt_m": {
+          "value": 100,
+          "unit": "m",
+          "min": 50,
+          "max": 100,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "apa-kopp-rus-cruise-missiles",
+            "wiki-p500-bazalt"
+          ],
+          "note": "Kopp: 100 m near the target; Wikipedia: 50 m lower bound."
+        },
+        "note": "High-altitude cruise then a low-altitude terminal run, with a longer low-level final section than the P-6 it replaced (Missilery.info)."
+      },
+      "guidance": {
+        "midcourse": "autopilot/inertial with radio command datalink from the launch platform (Argon system); mid-course targeting updates from Tu-95RTs aircraft, Ka-25/Ka-31 helicopters or the Legenda satellites",
+        "terminal": "active radar (FAS: active or passive terminal homing)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Salvo of up to eight missiles at intervals of no more than 8 seconds, each on its own datalink. One missile flies high with its radar on and passes data to the others at low level; half the salvo goes for the carrier, the rest for the escorts; a replacement takes over if the high flier is destroyed (Wikipedia). Kopp states the launch ship could selectively direct the missiles against up to eight targets.",
+        "note": "Carries an active jammer against the target's fire control (Kopp, Missilery.info). FAS quotes a CEP of 300-700 m, which reads as the inertial-only figure. The turbojet must be spun up for 20-30 s before launch (Missilery.info)."
+      },
+      "warhead_kg": {
+        "value": 1000,
+        "unit": "kg",
+        "min": 500,
+        "max": 1000,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-12",
+          "missilery-bazalt",
+          "wiki-p500-bazalt"
+        ],
+        "note": "FAS and the Wikipedia infobox give 1,000 kg (Wikipedia text: 950 kg semi-armour-piercing). Missilery.info gives 500 kg, noting some sources say 1,000; Kopp gives 500-1,000 kg."
+      },
+      "warhead_type": "HE shaped-charge / semi-armour-piercing, or 350 kt nuclear",
+      "launch_weight_kg": {
+        "value": 4800,
+        "unit": "kg",
+        "min": 4800,
+        "max": 6000,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-12",
+          "missilery-bazalt",
+          "wiki-p500-bazalt"
+        ],
+        "note": "Wikipedia, Missilery.info and the Kopp table give 4,800 kg; FAS gives 5,000 kg; Kopp text says about 6,000 kg (probably with boosters)."
+      },
+      "length_m": {
+        "value": 11.7,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-12",
+          "missilery-bazalt",
+          "wiki-p500-bazalt"
+        ]
+      },
+      "diameter_m": {
+        "value": 0.88,
+        "unit": "m",
+        "min": 0.88,
+        "max": 0.9,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-ss-n-12",
+          "missilery-bazalt",
+          "wiki-p500-bazalt"
+        ],
+        "note": "Wikipedia and Missilery.info: 0.88 m; FAS: 0.90 m. Wingspan 2.6 m (FAS, Wikipedia, Kopp) or 2.1 m (Missilery.info)."
+      },
+      "ioc_year": {
+        "value": 1975,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-bazalt",
+          "wiki-p500-bazalt",
+          "fas-ss-n-12"
+        ],
+        "note": "Entered service 1975 on Project 675 submarines; at sea on the carrier Kiev from 1975 and formally adopted for the Kiev class in 1977."
+      },
+      "status": "retired",
+      "carried_by": [],
+      "historical_carriers": [
+        "RU_CG_SLAVA"
+      ],
+      "launcher_counts_note": "Historical: Project 1164 Slava 16 (eight twin SM-248); Project 1143 Kiev class 8 in four twin SM-240 launchers plus 8 reloads (12 on the fourth ship); Echo II (Project 675) conversions, designed for an eight-missile salvo; Juliett conversions.",
+      "notes": "Roster note: the P-500 is no longer the fit of any active Russian ship. Its original carriers (Kiev-class aviation cruisers, Echo II and Juliett submarines) are long gone, and RussianShips.info records that the P-500 was replaced by the P-1000 Vulkan on all three completed Project 1164 cruisers. Wikipedia still lists the P-500 as in service and treats the Vulkan fit of Moskva as unconfirmed, so some residual uncertainty remains about which missile individual ships carried before 2022. Use this entry for Cold War and 1990s-2000s scenarios (Slava as built, Kiev class, Echo II); use RU_ASM_P1000 for Marshal Ustinov and Varyag today. Characteristics for a simulation: a 4.8-tonne Mach 2+ missile with a very large warhead, flying high for most of its flight and therefore detectable at long range, with a claimed leader/follower salvo tactic and on-board jammer. Early submarine installations suffered engine flame-outs when the exhaust of the first missile was ingested by the next, which limited Project 675 boats to four-missile salvos until the launch sequence was changed.",
+      "sources": [
+        "apa-kopp-rus-cruise-missiles",
+        "fas-ss-n-12",
+        "missilery-bazalt",
+        "wiki-p500-bazalt",
+        "wiki-slava-class",
+        "rsi-project-1164"
+      ]
+    },
+    {
+      "id": "RU_ASM_P800",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "P-800 Oniks (3M55)",
+      "nato_name": "SS-N-26 Strobile",
+      "display_name": "P-800 Oniks",
+      "export_name": "Yakhont (K-300P Bastion-P coastal system)",
+      "variants_note": "3M55 Oniks is the domestic missile; Yakhont is the export round with a declared 300 km hi-lo / 120 km lo-lo range. Wikipedia (citing Russian press) credits the domestic missile with 600 km and an \"Oniks-M\" with 800 km; neither figure is confirmed by an official or top-tier source consulted. Coastal version: K-300P Bastion-P (RU_CDS_BASTION). An air-launched version was planned but not fielded. BrahMos is the Indo-Russian derivative.",
+      "launch_platforms": [
+        "surface",
+        "submarine",
+        "coastal"
+      ],
+      "range_km": {
+        "value": 300,
+        "unit": "km",
+        "min": 300,
+        "max": 600,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p800-oniks"
+        ],
+        "note": "CSIS: 300 km on the default (hi-lo) trajectory; Kopp (manufacturer table): 300 km combined profile. This is the export Yakhont figure and the only one with strong sourcing. Wikipedia gives 600 km for the domestic Oniks (citing a 2013 Russia Beyond article), used here as max. Treat 300 km as the conservative value and 600 km as a plausible but unverified domestic figure."
+      },
+      "range_lo_lo_km": {
+        "value": 120,
+        "unit": "km",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p800-oniks"
+        ],
+        "note": "All-low-altitude trajectory (export Yakhont figure)."
+      },
+      "range_oniks_m_claimed_km": {
+        "value": 800,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-p800-oniks"
+        ],
+        "note": "Claimed for the upgraded \"Oniks-M\"; flagged citation-needed on Wikipedia. Not corroborated."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 2.5,
+        "unit": "mach",
+        "min": 2.2,
+        "max": 2.6,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p800-oniks"
+        ],
+        "note": "750 m/s at altitude. CSIS renders this as Mach 2.2, Wikipedia as Mach 2.6; Kopp gives Mach 2.0-2.5 (750 m/s at 15 km). Wikipedia infobox maximum Mach 2.9 is not used."
+      },
+      "speed_terminal_mach": {
+        "value": 2,
+        "unit": "mach",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p800-oniks"
+        ],
+        "note": "About 680 m/s (Mach 2) at low altitude."
+      },
+      "flight_profile": {
+        "type": "hi_lo",
+        "cruise_alt_m": {
+          "value": 14000,
+          "unit": "m",
+          "min": 10000,
+          "max": 15000,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "csis-mt-ss-n-26",
+            "apa-kopp-rus-cruise-missiles",
+            "wiki-p800-oniks"
+          ],
+          "note": "CSIS: up to 14 km; Kopp: 14,000-15,000 m; Wikipedia: 10,000-14,000 m."
+        },
+        "terminal_alt_m": {
+          "value": 10,
+          "unit": "m",
+          "min": 5,
+          "max": 15,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "csis-mt-ss-n-26",
+            "apa-kopp-rus-cruise-missiles"
+          ],
+          "note": "CSIS: descends to 10-15 m for the terminal approach; Kopp: 10-15 m low-altitude cruise, 5-15 m at the target."
+        },
+        "note": "Default hi-lo: climb to about 14 km, supersonic cruise, then descent below the radar horizon for a sea-skimming terminal run. A lo-lo profile is selectable and cuts range to about 120 km."
+      },
+      "guidance": {
+        "midcourse": "inertial with radio altimeter",
+        "terminal": "active/passive radar (dual-mode monopulse seeker by Granit-Elektron, frequency-agile); 2002 upgrade described by CSIS as active radar plus imaging infrared",
+        "seeker_range_km": {
+          "value": 50,
+          "unit": "km",
+          "min": 50,
+          "max": 80,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-p800-oniks",
+            "apa-kopp-rus-cruise-missiles"
+          ],
+          "note": "Wikipedia (citing the seeker maker): 50 km in active mode; Kopp: up to 80 km. Search sector +/-45 degrees."
+        },
+        "datalink": null,
+        "salvo_cooperation": "Not stated in the sources consulted.",
+        "note": "Wikipedia reports Russian claims of a new active homing head in March 2024. Accuracy quoted at 1.5 m (Wikipedia, citing MDAA)."
+      },
+      "warhead_kg": {
+        "value": 250,
+        "unit": "kg",
+        "min": 200,
+        "max": 300,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p800-oniks"
+        ],
+        "note": "CSIS: 200 kg HE or 250 kg semi-armour-piercing; Kopp: 200-250 kg penetrating; Wikipedia: 300 kg for the domestic version, 200 kg export."
+      },
+      "warhead_type": "HE semi-armour-piercing (penetrating); Wikipedia lists a nuclear option for the domestic missile",
+      "launch_weight_kg": {
+        "value": 3000,
+        "unit": "kg",
+        "min": 3000,
+        "max": 3100,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p800-oniks"
+        ],
+        "note": "Ship/coastal round. Wikipedia specification section gives 3,100 kg."
+      },
+      "length_m": {
+        "value": 8.6,
+        "unit": "m",
+        "min": 8,
+        "max": 8.9,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p800-oniks"
+        ],
+        "note": "CSIS: 8.6 m for the surface-launched round. Kopp: 8.0 m; Wikipedia: 8.9 m (which matches the launch canister)."
+      },
+      "diameter_m": {
+        "value": 0.67,
+        "unit": "m",
+        "min": 0.67,
+        "max": 0.7,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "wiki-p800-oniks"
+        ],
+        "note": "CSIS: 0.67 m; Wikipedia: 0.7 m. Wingspan 1.7 m."
+      },
+      "ioc_year": {
+        "value": 2002,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "wiki-p800-oniks"
+        ],
+        "note": "Accepted 2002; Bastion coastal systems in Russian service from 2015 per CSIS."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FFG_GORSHKOV",
+        "RU_FFG_GRIGOROVICH",
+        "RU_DDG_UDALOY_MOD",
+        "RU_CGN_KIROV_MOD",
+        "RU_FSG_GREMYASHCHIY",
+        "RU_FSG_BUYANM",
+        "RU_FSG_KARAKURT",
+        "RU_SSGN_YASEN",
+        "RU_SSGN_YASENM",
+        "RU_CDS_BASTION"
+      ],
+      "launcher_counts_note": "Fired from the 3S14 UKSK universal vertical launcher on surface ships (one Oniks per cell, shared with Kalibr and Tsirkon) and from the vertical silos of Project 885/885M submarines (Wikipedia gives both 24 and 32 Oniks per boat). Bastion-P: four launch vehicles with two missiles each per battery. Ship load-outs are not public; any Oniks/Kalibr split is an analyst assumption.",
+      "notes": "The standard heavy supersonic anti-ship missile of the modern Russian fleet and the round of the Bastion-P coastal batteries. For a simulation the key trade is profile: hi-lo gives range but exposes the missile to long-range air defence during the 14 km cruise; lo-lo keeps it under the horizon but at about 120 km. The domestic range is genuinely uncertain (300 km documented for export, 600 km claimed). Any Oniks compatibility listed for a 3S14-equipped ship means the launcher can take it, not that it is routinely embarked. Combat record: fired from Bastion launchers at land targets in Syria in 2016, revealing a land-attack mode; used extensively against Ukraine from 2022, mostly from Bastion batteries in Crimea against Odesa-region targets. Ukraine has found it very hard to intercept: Ukrainian commander-in-chief Syrskyi stated in August 2024 that 12 of 211 Oniks fired had been shot down (about 6 percent), as cited by Wikipedia. In the land-attack role accuracy has been uneven (Wikipedia notes a September 2023 strike that missed its military target). Wikipedia lists Kuznetsov, the Oscar II 949AM conversion and the Lider destroyer as intended future carriers; none has materialised.",
+      "sources": [
+        "csis-mt-ss-n-26",
+        "apa-kopp-rus-cruise-missiles",
+        "wiki-p800-oniks",
+        "wiki-bastion-p",
+        "wiki-yasen-class",
+        "wiki-gorshkov-class",
+        "wiki-kirov-class",
+        "twz-kalibr-shaposhnikov-failure-2021"
+      ]
+    },
+    {
+      "id": "RU_ASM_P270",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "P-270 Moskit (3M80; 3M82 Moskit-M)",
+      "nato_name": "SS-N-22 Sunburn",
+      "display_name": "P-270 Moskit",
+      "export_name": "Moskit-E (3M80E), 3M80MVE",
+      "variants_note": "3M80: original ship-launched round, 90-120 km. 3M80E (Moskit-E): export, 120 km. 3M82 Moskit-M: longer-ranged version fitted from Project 956 hull 872 onward (no range figure in the sources consulted). 3M80MVE: late export version with a 240 km combined profile / 140 km low-altitude profile (supplied to China on Project 956EM). Kh-41: air-launched version (1993); no operational carriage is confirmed in the sources consulted.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 120,
+        "unit": "km",
+        "min": 90,
+        "max": 240,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-moskit",
+          "wiki-p270-moskit"
+        ],
+        "note": "Sea-skimming profile. 3M80: 90 km (Missilery.info) to 90-120 km (Wikipedia); 3M80E: 120 km (all three). Max is the 240 km combined hi-lo profile of the export 3M80MVE (140 km on its low profile), which is not known to be in Russian service. The 3M82 Moskit-M on later Russian ships is longer-ranged than the 3M80 but no figure was found."
+      },
+      "min_range_km": {
+        "value": 10,
+        "unit": "km",
+        "min": 10,
+        "max": 12,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-p270-moskit"
+        ],
+        "note": "Minimum launch range 10-12 km (Wikipedia only)."
+      },
+      "speed_cruise_mach": {
+        "value": 2.3,
+        "unit": "mach",
+        "min": 2.2,
+        "max": 3,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-moskit",
+          "wiki-p270-moskit"
+        ],
+        "note": "Missilery.info: cruise Mach 2.35, maximum Mach 2.8. Kopp: Mach 2.2 sea-skimming, Mach 3 at high altitude (table: 2,800 km/h). Wikipedia: Mach 2.3 (2,800 km/h)."
+      },
+      "speed_terminal_mach": {
+        "value": 2.2,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p270-moskit"
+        ],
+        "note": "Low-altitude speed Mach 2.2 (Kopp, Wikipedia)."
+      },
+      "flight_profile": {
+        "type": "sea_skimming",
+        "cruise_alt_m": {
+          "value": 20,
+          "unit": "m",
+          "min": 10,
+          "max": 20,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "apa-kopp-rus-cruise-missiles",
+            "missilery-moskit",
+            "wiki-p270-moskit"
+          ],
+          "note": "After the launch climb the missile settles at about 20 m (Kopp table; Wikipedia and Missilery.info: 10-20 m)."
+        },
+        "terminal_alt_m": {
+          "value": 7,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-moskit",
+            "wiki-p270-moskit"
+          ],
+          "note": "Descends to about 7 m above the wave crests on final approach."
+        },
+        "note": "Supersonic sea-skimmer for the whole flight after a brief post-launch \"hump\". Performs evasive manoeuvres exceeding 10 g in the terminal phase, ending about 9 km before the target (Missilery.info, Wikipedia). Kopp estimates a defender detecting it at 15-25 nmi has about 25-60 seconds before impact."
+      },
+      "guidance": {
+        "midcourse": "inertial",
+        "terminal": "active/passive radar (Altair seeker, with anti-radiation / home-on-jam mode)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None documented. Salvo interval 5 s between missiles; first launch 11 s from combat-ready state (Wikipedia).",
+        "note": "Launch sector +/-60 degrees off the ship's axis. Over-the-horizon shots need the ship's own targeting complex (see RU_RADAR_MONOLIT) or off-board cueing."
+      },
+      "warhead_kg": {
+        "value": 300,
+        "unit": "kg",
+        "min": 300,
+        "max": 320,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-moskit",
+          "wiki-p270-moskit"
+        ],
+        "note": "Penetrating warhead, 300 kg (Missilery.info: 300-320 kg) with about 150 kg of explosive."
+      },
+      "warhead_type": "HE semi-armour-piercing (penetrating); Wikipedia lists a 120 kt nuclear option, uncited",
+      "launch_weight_kg": {
+        "value": 3950,
+        "unit": "kg",
+        "min": 3950,
+        "max": 4500,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-moskit",
+          "wiki-p270-moskit"
+        ],
+        "note": "3M80: 3,950 kg (Missilery.info). 3M80E: 4,150 kg; 3M80E1: 3,970 kg; 3M80MVE: 4,450 kg; Wikipedia infobox and Kopp text: about 4,500 kg."
+      },
+      "length_m": {
+        "value": 9.385,
+        "unit": "m",
+        "min": 9.385,
+        "max": 9.745,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-moskit",
+          "wiki-p270-moskit"
+        ],
+        "note": "3M80 / 3M80E. The 3M80MVE is 9.745 m."
+      },
+      "diameter_m": {
+        "value": 0.8,
+        "unit": "m",
+        "min": 0.76,
+        "max": 0.8,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-moskit",
+          "wiki-p270-moskit"
+        ],
+        "note": "Kopp and Wikipedia: 0.8 m; Missilery.info: 0.76 m maximum body diameter. Wingspan 2.1 m (1.3 m folded)."
+      },
+      "ioc_year": {
+        "value": 1984,
+        "unit": "year",
+        "min": 1980,
+        "max": 1984,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "missilery-moskit",
+          "wiki-p270-moskit"
+        ],
+        "note": "Sources disagree: Wikipedia infobox gives 1984 but notes the first ship installation was ready in 1978 and formally adopted in 1981; Missilery.info lists 1980 / \"early 1980s\"."
+      },
+      "status": "limited service",
+      "carried_by": [
+        "RU_PCG_TARANTUL",
+        "RU_DDG_SOVREMENNY"
+      ],
+      "launcher_counts_note": "Project 12411 Tarantul III: 4 missiles in two twin KT-152M launchers. Project 956 Sovremenny: 8 in two quadruple KT-190 launchers. Project 1239 Bora-class hovercraft (not in the roster): 8 in two quadruple launchers. No reloads.",
+      "notes": "The classic supersonic sea-skimmer: the short warning time (well under a minute from radar-horizon detection) and violent terminal weave, not range, are what make it dangerous. Its weaknesses are short reach by modern standards, 1980s seeker technology, and the need for off-board or over-the-horizon targeting to use even its 120 km. In Russian service it is now essentially a missile-boat weapon: the Project 12411 Tarantul III boats are the main carriers, plus the Project 1239 Bora-class hovercraft. The Project 956 destroyers are gone or nearly so: RussianShips.info records Besstrashny decommissioned on 6 December 2025, although the same page still marks four other hulls as active, which looks stale (see the platform entry). China received the export 3M80E and 3M80MVE on four Project 956E/EM destroyers. No combat use is recorded in the sources consulted. Destroyer hulls up to 871 carried the 3M80 and hulls from 872 the 3M82 Moskit-M; Wikipedia says the first eleven Tarantul III boats carried the earlier round.",
+      "sources": [
+        "apa-kopp-rus-cruise-missiles",
+        "missilery-moskit",
+        "wiki-p270-moskit",
+        "wiki-tarantul",
+        "rsi-project-956"
+      ]
+    },
+    {
+      "id": "RU_ASM_3M54",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "3M54 Kalibr anti-ship missile (3M54T ship-launched, 3M54K submarine-launched)",
+      "nato_name": "SS-N-27 Sizzler",
+      "display_name": "3M54 Kalibr (anti-ship)",
+      "export_name": "Club: 3M-54E / 3M-54TE (supersonic terminal stage), 3M-54E1 / 3M-54TE1 (subsonic)",
+      "variants_note": "Modelled variant: the three-stage 3M54T/K (export 3M-54E/TE) - subsonic cruise with a rocket-powered supersonic terminal stage, 200 kg warhead. The two-stage 3M-54E1/TE1 (SS-N-27B) is subsonic throughout, shorter (6.2 m), carries a 400-450 kg warhead and reaches 300 km in export form. \"T\" rounds have a thrust-vectoring booster for vertical launch (Kalibr-NK / Club-N, 3S14 launcher); \"K\" rounds are fired from 533 mm torpedo tubes (Kalibr-PL / Club-S). Export ranges (220 / 300 km) are MTCR-limited brochure figures; the domestic missile is credited with more but no official figure exists.",
+      "launch_platforms": [
+        "surface",
+        "submarine"
+      ],
+      "range_km": {
+        "value": 220,
+        "unit": "km",
+        "min": 220,
+        "max": 660,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-27",
+          "missilery-3m54e1",
+          "wiki-3m54-kalibr"
+        ],
+        "note": "Export 3M-54E / 3M-54TE: 220 km (CSIS, Missilery.info, Wikipedia specification box). Wikipedia gives an unsourced estimate of 550-660 km for the domestic 3M54K/3M54T (flagged citation-needed), used here as max; CSIS quotes 300 km for the heavier-warhead subsonic version. Use 220 km as the documented figure and treat anything beyond as an unverified estimate."
+      },
+      "range_subsonic_variant_km": {
+        "value": 300,
+        "unit": "km",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-27",
+          "missilery-3m54e1",
+          "apa-kopp-rus-cruise-missiles"
+        ],
+        "note": "Export 3M-54E1 / 3M-54TE1 two-stage subsonic variant (Kopp: about 160 nmi)."
+      },
+      "min_range_km": {
+        "value": 12.5,
+        "unit": "km",
+        "min": 12.5,
+        "max": 20,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-3m54e1",
+          "csis-mt-ss-n-27"
+        ],
+        "note": "Missilery.info: 12.5 km; CSIS: 20 km."
+      },
+      "speed_cruise_mach": {
+        "value": 0.8,
+        "unit": "mach",
+        "min": 0.6,
+        "max": 0.8,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-3m54e1",
+          "wiki-3m54-kalibr"
+        ],
+        "note": "Subsonic cruise, Mach 0.6-0.8."
+      },
+      "speed_terminal_mach": {
+        "value": 2.9,
+        "unit": "mach",
+        "min": 2.9,
+        "max": 3,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-3m54e1"
+        ],
+        "note": "Supersonic terminal stage: Mach 2.9 (Kopp); Missilery.info gives up to Mach 3 / up to 1,000 m/s. Applies only to the three-stage 3M54T/K (3M-54E/TE); the 3M-54E1 stays at about Mach 0.8."
+      },
+      "flight_profile": {
+        "type": "subsonic_cruise_supersonic_sprint",
+        "cruise_alt_m": {
+          "value": 20,
+          "unit": "m",
+          "min": 15,
+          "max": 20,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-3m54e1",
+            "wiki-3m54-kalibr"
+          ],
+          "note": "Missilery.info: descends to 15-20 m above the sea for cruise; Wikipedia: 20 m over water."
+        },
+        "terminal_alt_m": {
+          "value": 10,
+          "unit": "m",
+          "min": 5,
+          "max": 10,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-3m54e1",
+            "apa-kopp-rus-cruise-missiles"
+          ],
+          "note": "Missilery.info: terminal stage drops to about 10 m; Kopp: 15 ft (about 5 m)."
+        },
+        "note": "Booster separates at about 150 m, the missile descends to sea-skimming height and cruises subsonically under inertial guidance. The seeker is switched on about 30-40 km from the target; the cruise stage is then discarded and the solid-rocket terminal stage accelerates to about Mach 3 for the last roughly 20 km (Missilery.info). The subsonic 3M-54E1 instead flies a zig-zag in the terminal phase."
+      },
+      "guidance": {
+        "midcourse": "inertial (AB-40E system in the export missile); satellite navigation reported on later rounds",
+        "terminal": "active radar (ARGS-54 / ARGS-54E)",
+        "seeker_range_km": {
+          "value": 65,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-3m54e1",
+            "apa-kopp-rus-cruise-missiles"
+          ],
+          "note": "Maximum seeker range quoted for the ARGS-54E; usable in sea states up to 6."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None documented. Export Club fire control handles two targets simultaneously and salvos of up to eight missiles at 5-10 s intervals (Missilery.info).",
+        "note": "Submarine launch from 30-40 m depth through 533 mm tubes."
+      },
+      "warhead_kg": {
+        "value": 200,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-27",
+          "missilery-3m54e1",
+          "wiki-3m54-kalibr"
+        ],
+        "note": "Three-stage supersonic-terminal variant. The subsonic 3M-54E1 carries 400-450 kg."
+      },
+      "warhead_type": "HE",
+      "launch_weight_kg": {
+        "value": 1951,
+        "unit": "kg",
+        "min": 1920,
+        "max": 1951,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-3m54e1",
+          "csis-mt-ss-n-27"
+        ],
+        "note": "Missilery.info: 1,951 kg with booster for the 3M-54E; CSIS: 1,920-1,930 kg. The 3M-54E1 weighs 1,570 kg; vertical-launch rounds in their canisters are heavier (Wikipedia quotes up to 2,300 kg)."
+      },
+      "length_m": {
+        "value": 8.22,
+        "unit": "m",
+        "min": 8.22,
+        "max": 8.9,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-27",
+          "missilery-3m54e1",
+          "wiki-3m54-kalibr"
+        ],
+        "note": "Torpedo-tube round (3M54K / 3M-54E). The vertical-launch 3M54T / 3M-54TE is quoted at 8.9 m; the subsonic 3M-54E1 at 6.2 m."
+      },
+      "diameter_m": {
+        "value": 0.533,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-27",
+          "missilery-3m54e1",
+          "wiki-3m54-kalibr"
+        ],
+        "note": "Sized for the 533 mm torpedo tube (CSIS: 0.534 m)."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No consistent figure. CSIS's summary table lists 1987 (evidently the start of development) while its text says the missiles were test-fired in 2004 and deployed with the Russian Navy afterwards; Wikipedia gives \"introduced 1994\". Export Club deliveries (India, China) preceded Russian fleet service. Treat as in Russian service throughout the 2010s and later."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FFG_GORSHKOV",
+        "RU_FFG_GRIGOROVICH",
+        "RU_DDG_UDALOY_MOD",
+        "RU_CGN_KIROV_MOD",
+        "RU_FSG_GREMYASHCHIY",
+        "RU_FSG_BUYANM",
+        "RU_FSG_KARAKURT",
+        "RU_SSGN_YASEN",
+        "RU_SSGN_YASENM",
+        "RU_SSN_AKULA",
+        "RU_SSK_KILO636",
+        "RU_SSK_KILO",
+        "RU_SSK_LADA"
+      ],
+      "launcher_counts_note": "Surface ships: 3S14 UKSK vertical launcher in eight-cell modules (16 cells on Project 22350 hulls 1-4 and on the modernised Marshal Shaposhnikov; see the platform entries for the smaller ships), shared with the 3M14, Oniks, Tsirkon and the 91R anti-submarine missile. Submarines: 533 mm torpedo tubes (Kilo, Lada, Akula) or the vertical silos of Project 885/885M. The anti-ship / land-attack split of any load-out is not public.",
+      "notes": "The anti-ship member of the Kalibr family, far less used and less documented than the land-attack 3M14. Its distinguishing feature is the terminal sprint: the missile approaches as a subsonic sea-skimmer, then sheds its cruise stage about 20 km out and covers the remainder at roughly Mach 3 at 5-10 m, compressing the defender's engagement window to a few tens of seconds while keeping the size and range of a subsonic missile. Against that, the 200 kg warhead is small for a ship-killer, the subsonic cruise leg is as vulnerable as any other sea-skimmer if detected, and beyond the radar horizon it needs external targeting. No combat use of the anti-ship version is recorded in the sources consulted. Domestic range is the major open question for a simulation: the documented figure is the 220 km export limit, while unofficial estimates for the Russian-service missile run to 550-660 km. Wikipedia lists the Oscar II as an intended carrier (949AM conversion), which has not entered service.",
+      "sources": [
+        "csis-mt-ss-n-27",
+        "missilery-3m54e1",
+        "apa-kopp-rus-cruise-missiles",
+        "wiki-3m54-kalibr",
+        "wiki-gorshkov-class",
+        "wiki-yasen-class",
+        "wiki-kirov-class",
+        "twz-kalibr-shaposhnikov-failure-2021"
+      ]
+    },
+    {
+      "id": "RU_LACM_3M14",
+      "country": "RU",
+      "category": "LACM",
+      "designation": "3M14 Kalibr land-attack cruise missile (3M14T ship-launched, 3M14K submarine-launched)",
+      "nato_name": "SS-N-30A",
+      "display_name": "3M14 Kalibr (land-attack)",
+      "export_name": "Club: 3M-14E / 3M-14TE (300 km)",
+      "variants_note": "3M14T: vertical launch from the 3S14 UKSK (Kalibr-NK), with thrust-vectoring booster. 3M14K: torpedo-tube launch (Kalibr-PL). 3M-14E/TE: export, range capped at 300 km. A nuclear-armed round (reported as 3M-14S) exists according to documents cited by Wikipedia. Kalibr-M, a larger missile credited with about 4,500 km, is reported under development.",
+      "launch_platforms": [
+        "surface",
+        "submarine"
+      ],
+      "range_km": {
+        "value": 2000,
+        "unit": "km",
+        "min": 1400,
+        "max": 2500,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-ss-n-30a",
+          "wiki-3m54-kalibr",
+          "twz-kalibr-shaposhnikov-failure-2021",
+          "missilery-3m14e"
+        ],
+        "note": "CSIS: 1,500-2,500 km, and notes the October 2015 Caspian Sea strikes reportedly flew about 1,800 km. The War Zone: roughly 930-1,550 miles (1,500-2,500 km). Wikipedia: US DoD estimate 1,400 km (used as min); Shoigu \"almost 1,500 km\"; Russian MoD statements after the 2015 strikes suggested 2,000 km (the value used here); ONI in 2015 collated Russian statements of 1,500-2,500 km; the upper figure may relate to a lighter nuclear-armed round. Missilery.info: up to 2,600 km depending on warhead. Export 3M-14E: 300 km."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.8,
+        "unit": "mach",
+        "min": 0.55,
+        "max": 0.8,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-3m54-kalibr",
+          "missilery-3m14e"
+        ],
+        "note": "Wikipedia: Mach 0.8 maximum. Missilery.info gives a cruise band of 180-240 m/s (about Mach 0.55-0.7) for the export round."
+      },
+      "speed_terminal_mach": {
+        "value": 0.8,
+        "unit": "mach",
+        "min": 0.55,
+        "max": 0.8,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-3m54-kalibr",
+          "missilery-3m14e"
+        ],
+        "note": "Subsonic throughout - no terminal sprint (that is the anti-ship 3M54 only). Wikipedia: Mach 0.8; Missilery.info: 180-240 m/s (about Mach 0.55-0.7) for the export round."
+      },
+      "flight_profile": {
+        "type": "lo_lo",
+        "cruise_alt_m": {
+          "value": 50,
+          "unit": "m",
+          "min": 20,
+          "max": 150,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-3m54-kalibr",
+            "missilery-3m14e"
+          ],
+          "note": "About 20 m over the sea and 50-150 m over land, terrain-following (Wikipedia citing Jane's; Missilery.info)."
+        },
+        "terminal_alt_m": {
+          "value": 20,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "missilery-3m14e"
+          ],
+          "note": "Descends to about 20 m approaching the target (export 3M-14E description)."
+        },
+        "note": "Low-altitude terrain-following cruise along a pre-planned route of up to 15 waypoints, allowing attacks from unexpected bearings and routing around air defences."
+      },
+      "guidance": {
+        "midcourse": "inertial plus GLONASS/GPS satellite navigation, with terrain-reference correction and radio altimeter",
+        "terminal": "active radar seeker (ARGS-14 / ARGS-14E) for terminal scene/target acquisition",
+        "seeker_range_km": {
+          "value": 20,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-3m14e",
+            "apa-kopp-rus-cruise-missiles"
+          ],
+          "note": "ARGS-14E detection range about 20 km against a typical target."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None; salvos are coordinated by mission planning (waypoints and time on target).",
+        "note": "Accuracy claimed at 2-3 m for the domestic missile with GLONASS (Wikipedia); 50 m CEP is quoted for an export version without it. Fixed, pre-surveyed targets only - not a ship-attack weapon, and mission planning is required before launch."
+      },
+      "warhead_kg": {
+        "value": 450,
+        "unit": "kg",
+        "min": 400,
+        "max": 500,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-30a",
+          "missilery-3m14e",
+          "wiki-3m54-kalibr",
+          "twz-kalibr-shaposhnikov-failure-2021"
+        ],
+        "note": "CSIS, Missilery.info and Wikipedia: 450 kg; The War Zone: about 990 lb. Wikipedia infobox band 400-500 kg."
+      },
+      "warhead_type": "HE (blast, with air-burst option); nuclear option reported",
+      "launch_weight_kg": {
+        "value": 1770,
+        "unit": "kg",
+        "min": 1770,
+        "max": 1780,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-3m14e",
+          "wiki-3m54-kalibr"
+        ],
+        "note": "Export 3M-14E: 1,770 kg (Missilery.info); Wikipedia quotes 1,780 kg within its 1,300-2,300 kg family band."
+      },
+      "length_m": {
+        "value": 6.2,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-30a",
+          "missilery-3m14e",
+          "wiki-3m54-kalibr"
+        ],
+        "note": "Missile body. Wikipedia lists 8.9 m for the vertical-launch 3M14T round with booster/canister."
+      },
+      "diameter_m": {
+        "value": 0.533,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-3m14e",
+          "wiki-3m54-kalibr"
+        ],
+        "note": "Wingspan about 3.08 m deployed."
+      },
+      "ioc_year": {
+        "value": 2015,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-30a"
+        ],
+        "note": "CSIS lists 2015; first combat use was 7 October 2015."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FFG_GORSHKOV",
+        "RU_FFG_GRIGOROVICH",
+        "RU_DDG_UDALOY_MOD",
+        "RU_CGN_KIROV_MOD",
+        "RU_FSG_GREMYASHCHIY",
+        "RU_FSG_BUYANM",
+        "RU_FSG_KARAKURT",
+        "RU_SSGN_YASEN",
+        "RU_SSGN_YASENM",
+        "RU_SSN_AKULA",
+        "RU_SSK_KILO636",
+        "RU_SSK_KILO",
+        "RU_SSK_LADA"
+      ],
+      "launcher_counts_note": "Same launchers as the 3M54: 3S14 UKSK eight-cell modules on surface ships, 533 mm torpedo tubes on Kilo/Lada/Akula submarines, vertical silos on Project 885/885M (Wikipedia gives both 32 and 40 Kalibr per boat). Load-out mixes are not public; small missile ships (Buyan-M, Karakurt, 8 cells) have in practice been used as land-attack launch platforms.",
+      "notes": "Russia's Tomahawk equivalent and the weapon that gives even 900-tonne corvettes and diesel submarines a strategic land-attack reach. Combat record: first used on 7 October 2015, when Caspian Flotilla ships fired 26 missiles at 11 targets in Syria (US officials alleged four crashed in Iran, which Russia and Iran denied); 18 more on 20 November 2015; a first submarine launch reported on 9 December 2015; repeated strikes by frigates and submarines 2016-2018 (at least 86 missiles across the dated events listed by Wikipedia). In Ukraine it has been one of the main sea-launched strike weapons since February 2022, used against cities and energy infrastructure (for example three missiles on Vinnytsia on 14 July 2022). As a subsonic low flier it is interceptable by modern air defence when detected; Ukraine has claimed shoot-downs in individual raids, but no consolidated intercept statistic was found in the sources consulted. Reliability: video that emerged in April 2021 showed a 3M14T tumbling out of control and crashing into the sea beside the modernised destroyer Marshal Shaposhnikov shortly after launch. Production: documents cited by Wikipedia (via Militarnyi) indicate contracts for 240 missiles in 2022-2024 and 450 in 2025-2026, plus 56 nuclear-armed 3M-14S. For a simulation: range is the key uncertainty (1,400-2,500 km); targets must be fixed and pre-planned; the nuclear option makes every Kalibr shooter a dual-capable platform.",
+      "sources": [
+        "csis-mt-ss-n-30a",
+        "missilery-3m14e",
+        "apa-kopp-rus-cruise-missiles",
+        "wiki-3m54-kalibr",
+        "twz-kalibr-shaposhnikov-failure-2021",
+        "wiki-gorshkov-class",
+        "wiki-yasen-class",
+        "wiki-kirov-class"
+      ]
+    },
+    {
+      "id": "RU_ASM_3M22",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "3M22 Tsirkon (Zircon)",
+      "nato_name": "SS-N-33",
+      "display_name": "3M22 Tsirkon (Zircon)",
+      "export_name": null,
+      "variants_note": "Ship- and submarine-launched from the 3S14 UKSK cell / Project 885M silos; a ground-launched application using modified Bastion coastal launchers has been used against Ukraine since 2024. Officially a scramjet-powered hypersonic cruise missile; a Ukrainian military-intelligence (GUR) technical report publicised in August 2026 found only solid-rocket propulsion in recovered wreckage, which would make it a manoeuvring quasi-ballistic missile rather than an air-breathing cruise missile. The category is kept as ASCM for cross-reference; the flight profile below reflects the high-altitude trajectory either way. NATO designation SS-N-33 is as given in the roster and common usage; it does not appear in the sources consulted.",
+      "launch_platforms": [
+        "surface",
+        "submarine",
+        "coastal"
+      ],
+      "range_km": {
+        "value": 1000,
+        "unit": "km",
+        "min": 400,
+        "max": 1000,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "crs-r45811",
+          "twz-zircon-deployed-2023",
+          "twz-zircon-first-glimpse-2020",
+          "wiki-3m22-zircon"
+        ],
+        "note": "Russian-claimed maximum: about 1,000 km (Putin 2019: about 620 miles; CRS: approximately 625 miles \"according to Russian news sources\"). Demonstrated: 450 km / 280 miles in the October 2020 test, more than 500 km claimed in January 2020, and about 1,000 km reported for a May 2022 test. Independent analyst estimates collected by Wikipedia are lower: 400-450 km average (2016), 250-500 km on a low trajectory and up to 740 km semi-ballistic (2017). Min is the lower analyst average; value is the official claim."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 6.8,
+        "unit": "mach",
+        "min": 5.5,
+        "max": 9,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "twz-zircon-wreckage-2026",
+          "crs-r45811",
+          "wiki-3m22-zircon"
+        ],
+        "note": "Russia claims Mach 8-9 (more than Mach 8 in the 2020 test; Putin: about Mach 9). CRS: Mach 6 to Mach 8. The Ukrainian GUR report gives a maximum of Mach 8-9 but a \"maximum fixed\" speed of Mach 6.8; Ukrainian tracking described about Mach 5.5 in mid-flight rising to about Mach 7.5 near the target. Value is the GUR sustained figure; none of this is independently verified."
+      },
+      "speed_terminal_mach": {
+        "value": 5,
+        "unit": "mach",
+        "min": 4.5,
+        "max": 6,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-3m22-zircon",
+          "twz-zircon-wreckage-2026"
+        ],
+        "note": "The missile slows in the dense lower atmosphere: Wikipedia summarises terminal speed as about Mach 5-6 or lower, with a Ukrainian Air Force spokesman putting it near Mach 4.5. This is why Ukraine says Patriot and SAMP/T can engage it in the terminal phase."
+      },
+      "flight_profile": {
+        "type": "high_dive",
+        "cruise_alt_m": {
+          "value": 28000,
+          "unit": "m",
+          "min": 28000,
+          "max": 40000,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "twz-zircon-first-glimpse-2020",
+            "wiki-3m22-zircon",
+            "twz-zircon-wreckage-2026"
+          ],
+          "note": "Gerasimov reported a maximum altitude of 28 km (17.4 miles) in the October 2020 test, which covered 450 km in four and a half minutes. The GUR report gives a flight altitude of roughly 19-25 miles (about 30-40 km)."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Steep terminal dive from high altitude; no sea-skimming phase described in the sources consulted."
+        },
+        "note": "Vertical launch with a solid booster and a nose cap that separates for sustained flight; climb to 28-40 km; high-altitude hypersonic flight; steep dive on the target with speed decaying in the terminal phase. The War Zone (August 2026) argues the evidence fits a boosted, partly ballistic trajectory with aerodynamic manoeuvring (\"skip-glide\") comparable to Kinzhal, rather than level scramjet cruise. A plasma sheath at these speeds is expected to hamper seeker operation until the missile slows."
+      },
+      "guidance": {
+        "midcourse": "inertial (3B915 guidance units and a Baget-83 digital computer per the GUR report); satellite-navigation aiding assumed but not confirmed in the sources consulted",
+        "terminal": "active radar (3B222 seeker by NPP Radar MMS, per the GUR report)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": null,
+        "salvo_cooperation": "Not stated in the sources consulted.",
+        "note": "Has been used against fixed land targets in Ukraine, so a coordinate-attack mode exists. Effectiveness of the radar seeker against a moving ship at hypersonic closure has never been demonstrated outside Russian tests."
+      },
+      "warhead_kg": {
+        "value": 120,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "twz-zircon-wreckage-2026"
+        ],
+        "note": "The GUR report as relayed by The War Zone gives the 3G22 warhead as about 265 lb (about 120 kg). Single source, unverified; much of the lethality against a ship would come from kinetic energy."
+      },
+      "warhead_type": "HE (3G22 warhead)",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "length_m": {
+        "value": 7.9,
+        "unit": "m",
+        "min": 7.9,
+        "max": 9,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "twz-zircon-wreckage-2026",
+          "wiki-3m22-zircon"
+        ],
+        "note": "GUR report: about 26 ft (7.9 m). Wikipedia infobox: 9 m, uncited. The missile must fit the 3S14 cell, whose other occupants (Oniks, Kalibr-NK) are 8.6-8.9 m; The War Zone describes its overall dimensions as similar to Oniks."
+      },
+      "diameter_m": {
+        "value": 0.67,
+        "unit": "m",
+        "min": 0.6,
+        "max": 0.67,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "twz-zircon-wreckage-2026",
+          "wiki-3m22-zircon"
+        ],
+        "note": "GUR report: about 2.2 ft (0.67 m). Wikipedia infobox: 0.60 m, uncited."
+      },
+      "ioc_year": {
+        "value": 2023,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "crs-r45811",
+          "twz-zircon-deployed-2023",
+          "wiki-3m22-zircon"
+        ],
+        "note": "Russia declared the frigate Admiral Gorshkov deployed with Tsirkon on 4 January 2023 (CRS: \"reportedly deployed ... in January 2023\"). First ship launch January 2020; first submarine launch 4 October 2021."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FFG_GORSHKOV",
+        "RU_SSGN_YASENM",
+        "RU_SSGN_YASEN",
+        "RU_CGN_KIROV_MOD",
+        "RU_DDG_UDALOY_MOD",
+        "RU_FSG_GREMYASHCHIY",
+        "RU_CDS_BASTION"
+      ],
+      "carried_by_note": "Confirmed operational carrier: Project 22350 frigates (Admiral Gorshkov from January 2023; Admiral Kasatonov reported upgraded December 2023; Gorshkov and Golovko fired Tsirkon in a December 2024 Mediterranean exercise). Demonstrated but less certain: Project 885 Severodvinsk (two test launches, surfaced and submerged, 4 October 2021; later modified to carry it) and Project 885M (Perm reported as the first boat with Tsirkon as standard armament). Ground launch from modified Bastion launchers in Crimea: assessed by UK Defence Intelligence in February 2024 and stated by the Ukrainian Navy in 2026. Planned or launcher-compatible only: Admiral Nakhimov (reported up to 60 Tsirkon among 80 strike cells), the modernised Udaloy Marshal Shaposhnikov, Project 20385. CRS additionally lists Pyotr Velikiy and Project 20380 corvettes on the basis of older Russian press reports; Pyotr Velikiy's refit is reported cancelled and baseline Project 20380 has no 3S14 launcher.",
+      "launcher_counts_note": "One missile per 3S14 UKSK cell: 16 cells on Project 22350 hulls 1-4 (32 planned on later hulls), 16 on Marshal Shaposhnikov, 80 strike cells reported for Admiral Nakhimov. Project 885/885M: Wikipedia lists four per silo (32 per boat) as the notional maximum. Actual embarked numbers are unknown and likely small; documents cited by Wikipedia indicate orders of about 80 missiles per year for 2024-2026.",
+      "notes": "Russia's flagship naval strike weapon and the most uncertain entry in this file. What is reasonably established: it exists, it fits the standard 3S14 cell, it has flown 450 km in four and a half minutes peaking at 28 km altitude, it was declared operational on Admiral Gorshkov in January 2023, and it has been fired at Ukraine from the ground since February 2024 (first claimed use 7 February 2024 against Kyiv, identified from wreckage marked 3M22; two fired at Kyiv on 25 March 2024, which Ukraine says were intercepted and Russia says hit their targets; further launches from Crimea reported in January 2026). What is contested: the propulsion (official scramjet story versus the August 2026 GUR finding of a two-stage solid-rocket design with no air intake identified), the true maximum range (official 1,000 km versus analyst estimates of 400-750 km), sustained speed (Mach 5.5-9), and the warhead (about 120 kg per the GUR, small for the missile's size). Simulation guidance: model it as a high-altitude hypersonic weapon that is very hard for conventional naval SAMs to engage in mid-course but that decelerates to roughly Mach 4.5-6 in its terminal dive, where capable terminal ballistic-missile defences (Ukraine credits Patriot PAC-3 and SAMP/T) have a chance. It has no demonstrated performance against a manoeuvring, defended warship; over-the-horizon targeting quality is as limiting as for any other Russian anti-ship missile, and time of flight is short enough (about 4.5 minutes for 450 km) that target motion matters less than for subsonic weapons. Development history: Navy commander Yevmenov admitted \"childhood diseases\" in January 2020. Ukrainian strikes in March and August 2026 hit Bastion launch complexes in Crimea, reportedly destroying two Tsirkon missiles and a launcher in the first. Unit cost has been unofficially put at up to US$10 million (Wikipedia citing Newsweek). The GUR report lists 70 enterprises in the production chain, with NPO Mashinostroyeniya as prime, and identifies some US-origin electronic components.",
+      "sources": [
+        "crs-r45811",
+        "twz-zircon-wreckage-2026",
+        "twz-zircon-best-look-2024",
+        "twz-zircon-ukraine-2024",
+        "twz-zircon-deployed-2023",
+        "twz-zircon-first-glimpse-2020",
+        "twz-zircon-childhood-diseases-2020",
+        "wiki-3m22-zircon",
+        "wiki-gorshkov-class",
+        "wiki-yasen-class",
+        "wiki-kirov-class",
+        "wiki-bastion-p"
+      ]
+    },
+    {
+      "id": "RU_ASM_KH35",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "Kh-35 / Kh-35U (3M24 missile of the 3K24 Uran shipborne system)",
+      "nato_name": "SS-N-25 Switchblade (ship-launched); AS-20 Kayak (air-launched)",
+      "display_name": "Kh-35 / Kh-35U Uran",
+      "export_name": "Kh-35E / Uran-E; Kh-35UE; Bal-E (coastal)",
+      "variants_note": "Kh-35 (3M24): original, 130 km, inertial plus ARGS-35 active radar. Kh-35U (export Kh-35UE): current upgraded production version, 7-260 km, satellite navigation and an active/passive seeker with 50 km acquisition range. Ship and helicopter rounds carry a booster (4.4 m, about 600-670 kg); the fixed-wing air-launched round has none (3.85 m, 520 kg). Coastal version: 3K60 Bal (RU_CDS_BAL). Ukraine's Neptune and North Korea's Kumsong-3 are derivatives.",
+      "launch_platforms": [
+        "surface",
+        "air",
+        "coastal"
+      ],
+      "range_km": {
+        "value": 260,
+        "unit": "km",
+        "min": 130,
+        "max": 300,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-uran",
+          "wiki-kh35"
+        ],
+        "note": "Kh-35U / Kh-35UE: 7-260 km (manufacturer figure, quoted by all three sources). Original Kh-35 / Kh-35E: 130 km (min). Wikipedia reports a 2015 upgrade credited with 300 km and Missilery.info mentions 280 km in one place (max). Older ships and aircraft may still carry 130 km rounds."
+      },
+      "min_range_km": {
+        "value": 7,
+        "unit": "km",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-uran",
+          "wiki-kh35"
+        ]
+      },
+      "speed_cruise_mach": {
+        "value": 0.8,
+        "unit": "mach",
+        "min": 0.8,
+        "max": 0.85,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-uran",
+          "wiki-kh35"
+        ],
+        "note": "Mach 0.8-0.85 (270-280 m/s)."
+      },
+      "speed_terminal_mach": {
+        "value": 0.8,
+        "unit": "mach",
+        "min": 0.8,
+        "max": 0.85,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-kh35"
+        ],
+        "note": "Subsonic throughout."
+      },
+      "flight_profile": {
+        "type": "sea_skimming",
+        "cruise_alt_m": {
+          "value": 10,
+          "unit": "m",
+          "min": 10,
+          "max": 15,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "apa-kopp-rus-cruise-missiles",
+            "missilery-uran",
+            "wiki-kh35"
+          ],
+          "note": "10-15 m en route."
+        },
+        "terminal_alt_m": {
+          "value": 4,
+          "unit": "m",
+          "min": 3,
+          "max": 5,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "apa-kopp-rus-cruise-missiles",
+            "missilery-uran",
+            "wiki-kh35"
+          ],
+          "note": "About 4 m in the terminal phase (Missilery.info: 3-5 m depending on sea state)."
+        },
+        "note": "Subsonic sea-skimmer on the Harpoon pattern."
+      },
+      "guidance": {
+        "midcourse": "inertial with radio altimeter; Kh-35U adds satellite navigation",
+        "terminal": "active radar (ARGS-35E, X-band) on the Kh-35; active/passive radar (Gran-KE) on the Kh-35U",
+        "seeker_range_km": {
+          "value": 50,
+          "unit": "km",
+          "min": 20,
+          "max": 50,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "apa-kopp-rus-cruise-missiles",
+            "missilery-uran",
+            "wiki-kh35"
+          ],
+          "note": "Kh-35U / UE: 50 km maximum acquisition range (Kopp attributes the 50 km to the passive mode). Original ARGS-35E: 20 km (min)."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None documented. The shipboard system prepares 1 to 16 missiles for a salvo at 2-3 s intervals against up to six targets (Kopp).",
+        "note": "A thermal-imaging seeker variant has also been described (Missilery.info)."
+      },
+      "warhead_kg": {
+        "value": 145,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-uran",
+          "wiki-kh35"
+        ]
+      },
+      "warhead_type": "HE fragmentation / penetrating",
+      "launch_weight_kg": {
+        "value": 600,
+        "unit": "kg",
+        "min": 520,
+        "max": 670,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-uran",
+          "wiki-kh35"
+        ],
+        "note": "Ship/coastal round with booster: 600 kg (Kopp, Missilery.info), 610-620 kg (Wikipedia); Kh-35U surface-launched 670 kg. Air-launched 520 kg; helicopter-launched 610 kg."
+      },
+      "length_m": {
+        "value": 4.4,
+        "unit": "m",
+        "min": 3.85,
+        "max": 4.4,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-uran",
+          "wiki-kh35"
+        ],
+        "note": "Ship and helicopter rounds with booster; fixed-wing air-launched round is 3.85 m."
+      },
+      "diameter_m": {
+        "value": 0.42,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-uran",
+          "wiki-kh35"
+        ],
+        "note": "Wingspan 1.33 m."
+      },
+      "ioc_year": {
+        "value": 2003,
+        "unit": "year",
+        "min": 1992,
+        "max": 2003,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kh35",
+          "missilery-uran"
+        ],
+        "note": "Wikipedia: Russian Navy service from 2003 after state tests ended in July 2003 (development ran from 1983-84); Bal coastal system 2008. Missilery.info lists 1992, the year of first public display. Export deliveries preceded Russian service."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FFG_NEUSTRASHIMY",
+        "RU_DDG_UDALOY_MOD",
+        "RU_FSG_NANUCHKA",
+        "RU_FTR_MIG29K",
+        "RU_FTR_SU30SM",
+        "RU_FTR_SU35S",
+        "RU_STK_SU34",
+        "RU_HELO_KA52K",
+        "RU_CDS_BAL"
+      ],
+      "carried_by_note": "Ships: Project 20380 corvettes (2 x 4); Neustrashimy class (2 x 4, fitted only on Yaroslav Mudry); the modernised Udaloy Marshal Shaposhnikov (quadruple 3S24 launchers); the Nanuchka III Smerch (16 Uran in place of P-120, refitted 2019). Also on ships outside the modelled roster variants: Project 11661 Gepard frigates, new Project 12418 missile boats (2 x 4) and Project 1241.8/1242.1 boats. Aircraft: Wikipedia and Missilery.info list MiG-29K, Su-30SM, Su-34, Su-35, Su-24M, Tu-142 and the Ka-27/28 and Ka-52K helicopters as compatible; Su-24M, Tu-142 and Ka-27 are omitted from carried_by because routine Russian-service carriage is not confirmed in the sources consulted.",
+      "launcher_counts_note": "Shipboard launcher: 3S24 (KT-184) four-round inclined canister clusters; typical fits are 8 or 16 missiles. Bal coastal battery: four launch vehicles with eight missiles each (32-round salvo). Fixed-wing aircraft carry one per pylon.",
+      "notes": "The Russian Harpoon: small, cheap (about US$500,000 in 2010 per the manufacturer's annual report cited by Wikipedia), subsonic and sea-skimming, intended to arm corvettes, missile boats, helicopters, tactical aircraft and coastal batteries. The Kh-35U doubled the range to 260 km and added satellite navigation and a longer-ranged active/passive seeker. For a simulation: individually an easy target for a modern point-defence system once detected, but it appears late (4 m terminal altitude), is available in numbers, and can be fired in large salvos (16 from a ship, 32 from a Bal battery). The modest 145 kg warhead will rarely sink a large warship on its own. Combat: used by Russia against Ukraine, where Syrskyi stated in August 2024 that only 1 of 15 Kh-35s had been intercepted (Wikipedia); the Ukrainian Neptune is a derivative of this design. Russia received 112 Kh-35 in 2009-2010 according to Wikipedia; the Kh-35U was in production as of 2015.",
+      "sources": [
+        "apa-kopp-rus-cruise-missiles",
+        "missilery-uran",
+        "wiki-kh35",
+        "wiki-steregushchiy-class",
+        "wiki-neustrashimy-class",
+        "wiki-udaloy-class",
+        "wiki-nanuchka",
+        "wiki-tarantul"
+      ]
+    },
+    {
+      "id": "RU_ASM_P120",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "P-120 Malakhit (4K85)",
+      "nato_name": "SS-N-9 Siren",
+      "display_name": "P-120 Malakhit",
+      "export_name": null,
+      "variants_note": "One basic missile for small missile ships (accepted 17 March 1972) and for submerged launch from Project 670M Charlie II submarines (accepted 21 November 1973; all retired). Conventional or 200 kt nuclear warhead. About 500 built. Superseded by the P-270 Moskit.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 120,
+        "unit": "km",
+        "min": 110,
+        "max": 150,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-9",
+          "missilery-malakhit",
+          "wiki-p120-malakhit"
+        ],
+        "note": "Ship-launched. Wikipedia: 120 km with the conventional warhead, 150-160 km with the lighter nuclear warhead (submarine-launched: 70 / 110 km). Kopp and Missilery.info tables: 15-110 km, with 120-150 km as the alternative figure; Missilery.info text: 150 km maximum; FAS: 110 km. Beyond the launch ship's radar horizon it needs off-board targeting."
+      },
+      "min_range_km": {
+        "value": 15,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-malakhit"
+        ],
+        "note": "Lower bound of the 15-110 km band in both tables."
+      },
+      "speed_cruise_mach": {
+        "value": 0.9,
+        "unit": "mach",
+        "min": 0.8,
+        "max": 1,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-9",
+          "missilery-malakhit",
+          "wiki-p120-malakhit"
+        ],
+        "note": "Kopp: Mach 0.9. Missilery.info: Mach 0.9-1. FAS: Mach 0.8 (noting some sources say 1.4). Wikipedia: \"Mach 1+\". High-subsonic to transonic."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No separate terminal figure; transonic throughout."
+      },
+      "flight_profile": {
+        "type": "lo_lo",
+        "cruise_alt_m": {
+          "value": 60,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "apa-kopp-rus-cruise-missiles",
+            "missilery-malakhit"
+          ],
+          "note": "Cruise at about 60 m (about 200 ft) above the sea."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Low-altitude cruise at about 60 m - low, but well above true sea-skimming height, so it is detectable earlier than later designs."
+      },
+      "guidance": {
+        "midcourse": "autopilot/inertial with radio altimeter; provision for a mid-course command datalink from the launch platform or another source",
+        "terminal": "active radar (L-band per Wikipedia) with an infrared adjunct seeker (Drofa) in a ventral pod",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "None documented.",
+        "note": "The dual radar/IR terminal homing is claimed by Russian sources (Kopp, Missilery.info); FAS describes simple inertial-plus-terminal homing and says the short range removed the need for mid-course guidance."
+      },
+      "warhead_kg": {
+        "value": 840,
+        "unit": "kg",
+        "min": 500,
+        "max": 840,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-malakhit",
+          "wiki-p120-malakhit",
+          "fas-ss-n-9"
+        ],
+        "note": "Total warhead weight 840 kg (Kopp, Missilery.info, Wikipedia), of which about 500 kg is explosive (Wikipedia); FAS gives 500 kg. Alternative 200 kt nuclear warhead."
+      },
+      "warhead_type": "HE shaped-charge / fragmentation, or 200 kt nuclear",
+      "launch_weight_kg": {
+        "value": 3180,
+        "unit": "kg",
+        "min": 3000,
+        "max": 3800,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-9",
+          "missilery-malakhit",
+          "wiki-p120-malakhit"
+        ],
+        "note": "Wikipedia and Missilery.info: 3,180 kg (Kopp table: 3,200 kg). FAS: 3,000 kg. Kopp text: 3,800 kg."
+      },
+      "length_m": {
+        "value": 8.84,
+        "unit": "m",
+        "min": 8.84,
+        "max": 9.15,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "fas-ss-n-9",
+          "missilery-malakhit",
+          "wiki-p120-malakhit"
+        ],
+        "note": "Wikipedia and FAS: 8.84 m; Kopp and Missilery.info: 9.15 m (tables also show 8.84-9.0 m)."
+      },
+      "diameter_m": {
+        "value": 0.8,
+        "unit": "m",
+        "min": 0.76,
+        "max": 0.8,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "missilery-malakhit",
+          "wiki-p120-malakhit"
+        ],
+        "note": "Kopp and Missilery.info: 0.8 m; Wikipedia: 0.762 m. Wingspan 2.1-2.5 m."
+      },
+      "ioc_year": {
+        "value": 1972,
+        "unit": "year",
+        "min": 1969,
+        "max": 1972,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-malakhit",
+          "wiki-p120-malakhit",
+          "fas-ss-n-9"
+        ],
+        "note": "Accepted 17 March 1972 for Project 1234 ships (Missilery.info, Wikipedia). FAS gives 1969."
+      },
+      "status": "limited service",
+      "carried_by": [
+        "RU_FSG_NANUCHKA"
+      ],
+      "launcher_counts_note": "Project 1234 / 1234.1 Nanuchka: 6 missiles in two triple container launchers. (Historical: Project 670M Charlie II, 8 tubes; Project 1240 hydrofoil, 4.)",
+      "notes": "An early-1970s transonic anti-ship missile that survives only on the last handful of Project 1234.1 Nanuchka III small missile ships (Wikipedia lists about five active, and the Pacific Fleet's Smerch has already swapped her six P-120 for sixteen Kh-35). Its merits are a very heavy warhead for a small ship and dual-mode terminal homing; its faults are age (a 1972 weapon), a 60 m cruise height, modest speed, and dependence on the ship's over-the-horizon targeting radar (see RU_RADAR_MONOLIT) or off-board cueing to reach beyond its own radar horizon. Combat record is disputed: in the action off Abkhazia on 10 August 2008, Wikipedia's Nanuchka article says the Black Sea Fleet's Mirazh reportedly sank a Georgian vessel (uncited, weapon not stated), while its P-120 article says the missile was used without success and mistakenly against the Moldovan merchant ship Lotos-1 (flagged as unreliably sourced). Treat as a low-reliability legacy weapon that will leave service with its ships.",
+      "sources": [
+        "apa-kopp-rus-cruise-missiles",
+        "fas-ss-n-9",
+        "missilery-malakhit",
+        "wiki-p120-malakhit",
+        "wiki-nanuchka"
+      ]
+    },
+    {
+      "id": "RU_ASM_P15",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "P-15M Termit (export P-20 / P-21 / P-22; P-27)",
+      "nato_name": "SS-N-2C Styx",
+      "display_name": "P-15M Termit",
+      "export_name": "P-20M, P-21 (IR seeker), P-22 (radar seeker), P-27; 4K51 Rubezh coastal system",
+      "variants_note": "P-15 (SS-N-2A, 1960): 40 km, the missile that sank Eilat in 1967. P-15U (1965): folding wings. P-15M (SS-N-2C, 1972): heavier and longer, 80 km, lower cruise height - the variant modelled here. P-21 / P-22: simplified export variants with infrared and radar seekers respectively; also the rounds of the 4K51 Rubezh coastal launcher (two missiles per vehicle). P-27: late version with the Snegir-M infrared seeker. Chinese HY-1/SY-1 \"Silkworm\" family derives from the P-15.",
+      "launch_platforms": [
+        "surface",
+        "coastal"
+      ],
+      "range_km": {
+        "value": 80,
+        "unit": "km",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p15-termit"
+        ],
+        "note": "P-15M. The original P-15 reaches 35-40 km. Effective range is normally limited by the launch boat's radar horizon unless off-board targeting is available."
+      },
+      "min_range_km": {
+        "value": 8,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles"
+        ]
+      },
+      "speed_cruise_mach": {
+        "value": 0.9,
+        "unit": "mach",
+        "min": 0.9,
+        "max": 0.95,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p15-termit"
+        ],
+        "note": "About 320 m/s, Mach 0.9 (Kopp; Wikipedia text). Wikipedia infobox: Mach 0.95."
+      },
+      "speed_terminal_mach": {
+        "value": 0.9,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles"
+        ],
+        "note": "Subsonic throughout."
+      },
+      "flight_profile": {
+        "type": "lo_lo",
+        "cruise_alt_m": {
+          "value": 50,
+          "unit": "m",
+          "min": 25,
+          "max": 100,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "apa-kopp-rus-cruise-missiles",
+            "wiki-p15-termit"
+          ],
+          "note": "P-15M: 25-50 m (Kopp). Wikipedia infobox: 25-100 m. The original P-15 flew at 100-200 m."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Low-altitude cruise; not a sea-skimmer by modern standards."
+      },
+      "guidance": {
+        "midcourse": "autopilot / inertial",
+        "terminal": "active radar (P-15M, P-22) or infrared (P-21, P-27 Snegir-M)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None.",
+        "note": "The original P-15 used an I-band conical-scan seeker. Combat results against alerted opponents were poor: in October 1973 several dozen were fired at Israeli ships at Latakia and Baltim and all missed."
+      },
+      "warhead_kg": {
+        "value": 513,
+        "unit": "kg",
+        "min": 454,
+        "max": 513,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p15-termit"
+        ],
+        "note": "Kopp: 513 kg for the P-15M (480 kg for the P-15). Wikipedia: 454 kg in the infobox, about 500 kg in the text."
+      },
+      "warhead_type": "HE shaped (hollow) charge; unburned liquid propellant adds an incendiary effect",
+      "launch_weight_kg": {
+        "value": 2523,
+        "unit": "kg",
+        "min": 2523,
+        "max": 2580,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p15-termit"
+        ],
+        "note": "Kopp: 2,523 kg for the P-15M (2,125 kg for the P-15). Wikipedia infobox: 2,580 kg."
+      },
+      "length_m": {
+        "value": 6.5,
+        "unit": "m",
+        "min": 5.8,
+        "max": 6.55,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p15-termit"
+        ],
+        "note": "Kopp: 6.50 m for the P-15M (6.55 m for the P-15). Wikipedia infobox gives 5.8 m."
+      },
+      "diameter_m": {
+        "value": 0.78,
+        "unit": "m",
+        "min": 0.76,
+        "max": 0.78,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-rus-cruise-missiles",
+          "wiki-p15-termit"
+        ],
+        "note": "Kopp: 0.78 m (P-15M), 0.76 m (P-15, also the Wikipedia figure). Wingspan 2.4 m."
+      },
+      "ioc_year": {
+        "value": 1972,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-p15-termit"
+        ],
+        "note": "P-15M introduced 1972 per Wikipedia; the basic P-15 entered service in 1960."
+      },
+      "status": "limited service",
+      "carried_by": [
+        "RU_PCG_TARANTUL"
+      ],
+      "carried_by_note": "Only the older Project 1241.1 Tarantul II sub-type (four Termit in two twin launchers) carried it (four missiles); the modelled Project 12411 Tarantul III boats carry the P-270 Moskit instead. Wikipedia reports all Tarantul IIs out of service in the Black Sea Fleet as of 2024; the platform entry RU_PCG_TARANTUL identifies a single remaining Termit-armed hull. Coastal troops retain some 4K51 Rubezh launchers according to Wikipedia.",
+      "launcher_counts_note": "Project 1241.1: 4 missiles. 4K51 Rubezh coastal vehicle: 2 missiles.",
+      "notes": "Roster note: the P-15M is obsolete and all but gone from the Russian Navy - it is kept here mainly for legacy hulls, the Rubezh coastal launcher, and the many export operators a scenario may include. Historically it is the most combat-proven Soviet anti-ship missile: Egyptian Komar boats sank the Israeli destroyer Eilat in 1967 (the first ship sunk by anti-ship missiles), Indian Osa boats struck targets at Karachi in 1971 including the destroyer Khaibar, and it was fired by both sides in the Iran-Iraq war; but every round fired at Israeli ships in 1973 missed and an Iraqi Silkworm derivative was shot down by HMS Gloucester in 1991. For a simulation: large warhead, slow, flies relatively high, liquid-fuelled (Wikipedia notes launch was not possible outside about -15 to +38 degrees C), with a seeker that is easy to decoy; dangerous only to ships without modern defences or soft-kill.",
+      "sources": [
+        "apa-kopp-rus-cruise-missiles",
+        "wiki-p15-termit",
+        "wiki-tarantul"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "csis-mt-ss-n-26",
+      "title": "P-800 Oniks/Yakhont/Bastion (SS-N-26 Strobile)",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-ss-n-27",
+      "title": "3M-54 Kalibr/Club (SS-N-27 Sizzler)",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/ss-n-27-sizzler/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-ss-n-30a",
+      "title": "Kalibr (SS-N-30A)",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/ss-n-30a/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-r45811",
+      "title": "Hypersonic Weapons: Background and Issues for Congress (R45811, updated 27 August 2025)",
+      "publisher": "Congressional Research Service",
+      "url": "https://sgp.fas.org/crs/weapons/R45811.pdf",
+      "published": "2025-08-27",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "apa-kopp-rus-cruise-missiles",
+      "title": "Soviet/Russian Cruise Missiles (Technical Report APA-TR-2009-0805), Dr Carlo Kopp",
+      "publisher": "Air Power Australia",
+      "url": "https://www.ausairpower.net/APA-Rus-Cruise-Missiles.html",
+      "published": "2012-04-01",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-ss-n-19",
+      "title": "SS-N-19 Shipwreck / P-700",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/theater/ss-n-19.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-ss-n-12",
+      "title": "SS-N-12 Sandbox / P-500 Bazalt",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/theater/ss-n-12.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-ss-n-9",
+      "title": "SS-N-9 Siren / P-120 Malakhit",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/theater/ss-n-9.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-granit",
+      "title": "Granit (P-700, 3M-45) anti-ship missile system",
+      "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+      "url": "https://en.missilery.info/missile/granit",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-bazalt",
+      "title": "Bazalt (P-500, 4K80) anti-ship missile system",
+      "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+      "url": "https://en.missilery.info/missile/bazalt",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-moskit",
+      "title": "Moskit (3M80) anti-ship missile",
+      "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+      "url": "https://en.missilery.info/missile/moskit",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-malakhit",
+      "title": "Malakhit (P-120, 4K85) anti-ship missile",
+      "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+      "url": "https://en.missilery.info/missile/malahit",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-uran",
+      "title": "Uran (Kh-35, 3M24) anti-ship missile system",
+      "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+      "url": "https://en.missilery.info/missile/uran",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-3m54e1",
+      "title": "3M-54E / 3M-54E1 anti-ship missile",
+      "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+      "url": "https://en.missilery.info/missile/3m54e1",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-3m14e",
+      "title": "3M-14E precision land-attack cruise missile",
+      "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+      "url": "https://en.missilery.info/missile/3m14e",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-zircon-wreckage-2026",
+      "title": "Russia's Zircon May Not Be A Hypersonic Cruise Missile After All",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/sea/russias-zircon-may-not-be-a-hypersonic-cruise-missile-after-all",
+      "published": "2026-08-31",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-zircon-best-look-2024",
+      "title": "Our Best Look At Russia's Shadowy Zircon Hypersonic Missile",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/sea/our-best-look-at-russias-shadowy-zircon-hypersonic-missile",
+      "published": "2024-12-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-zircon-ukraine-2024",
+      "title": "Is Russia Really Using Zircon Hypersonic Cruise Missiles In Ukraine?",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/is-russia-really-using-zircon-hypersonic-cruise-missiles-in-ukraine",
+      "published": "2024-02-13",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-zircon-deployed-2023",
+      "title": "Russia's Zircon Hypersonic Missiles Now Deployed On Frigate Officials Claim",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/russias-zircon-hypersonic-missiles-now-deployed-on-frigate-officials-claim",
+      "published": "2023-01-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-zircon-first-glimpse-2020",
+      "title": "Russia Says This Is Our First Glimpse Of Its Zircon Hypersonic Cruise Missile",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/36945/russia-says-this-is-our-first-glimpse-of-its-zircon-hypersonic-cruise-missile",
+      "published": "2020-10-07",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-zircon-childhood-diseases-2020",
+      "title": "Russian Navy's Top Officer Says Shadowy Zircon Hypersonic Missile Has \"Childhood Diseases\"",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/31908/russian-navys-top-officer-says-shadowy-zircon-hypersonic-missile-has-childhood-diseases",
+      "published": "2020-01-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-kalibr-shaposhnikov-failure-2021",
+      "title": "Russian Cruise Missile Spins Out Of Control Before Crashing Into Sea Near Launching Destroyer",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/40383/russian-cruise-missile-spins-out-of-control-before-crashing-into-sea-near-launching-destroyer",
+      "published": "2021-04-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "rsi-project-1164",
+      "title": "Project 1164 Atlant (Slava class) guided missile cruisers",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_1164.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "rsi-project-956",
+      "title": "Project 956 Sarych (Sovremenny class) destroyers",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_956.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-p700-granit",
+      "title": "P-700 Granit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/P-700_Granit",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-p500-bazalt",
+      "title": "P-500 Bazalt (includes P-1000 Vulkan)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/P-500_Bazalt",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-p800-oniks",
+      "title": "P-800 Oniks",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/P-800_Oniks",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-p270-moskit",
+      "title": "P-270 Moskit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/P-270_Moskit",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-3m54-kalibr",
+      "title": "3M-54 Kalibr",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/3M-54_Kalibr",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-3m22-zircon",
+      "title": "3M22 Zircon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/3M22_Zircon",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kh35",
+      "title": "Kh-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kh-35",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-p120-malakhit",
+      "title": "P-120 Malakhit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/P-120_Malakhit",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-p15-termit",
+      "title": "P-15 Termit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/P-15_Termit",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-slava-class",
+      "title": "Slava-class cruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-oscar-class",
+      "title": "Oscar-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oscar-class_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kirov-class",
+      "title": "Kirov-class battlecruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kirov-class_battlecruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-tarantul",
+      "title": "Tarantul-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tarantul-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-nanuchka",
+      "title": "Nanuchka-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nanuchka-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-gorshkov-class",
+      "title": "Admiral Gorshkov-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Admiral_Gorshkov-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-bastion-p",
+      "title": "K-300P Bastion-P",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/K-300P_Bastion-P",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-steregushchiy-class",
+      "title": "Steregushchiy-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steregushchiy-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-udaloy-class",
+      "title": "Udaloy-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Udaloy-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-neustrashimy-class",
+      "title": "Neustrashimy-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Neustrashimy-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-yasen-class",
+      "title": "Yasen-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yasen-class_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

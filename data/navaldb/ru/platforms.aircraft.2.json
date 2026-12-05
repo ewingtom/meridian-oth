@@ -1,0 +1,3327 @@
+{
+  "country": "RU",
+  "category": "platforms.aircraft",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_BMR_TU95MS",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "BOMBER",
+      "class_name": "Tu-95MS",
+      "nato_name": "Bear-H",
+      "display_name": "Tu-95MS / MSM Bear-H strategic bomber",
+      "variant_modelled": "Tu-95MS16 upgraded to carry Kh-101/102 externally (Tu-95MSM standard for the newest airframes)",
+      "role": "Four-engine turboprop strategic missile carrier of Russian Long-Range Aviation (Aerospace Forces, not the Navy). It is a stand-off cruise-missile truck: it launches Kh-55-family and Kh-101/102 air-launched cruise missiles from outside the reach of hostile air defences against fixed land targets. It has no penetration capability and, in the sources consulted, no anti-ship weapon; in a naval simulation it matters as the launcher of land-attack salvos against ports, bases and infrastructure.",
+      "status": {
+        "in_service": {
+          "value": 36,
+          "unit": "count",
+          "min": 36,
+          "max": 46,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "defexpress-tu95-count-2026",
+            "wiki-tu95",
+            "wiki-ru-active-aircraft",
+            "russianforces-aviation",
+            "twz-spiderweb-evidence-2025"
+          ],
+          "note": "Fleet has been shrinking fast. 55 as of early 2020 (russianforces.org; Wikipedia). FlightGlobal World Air Forces 2025 (via Wikipedia list) gives 46 Tu-95MS/MS16. Operation Spider's Web (1 June 2025) verifiably destroyed at least 6, likely 7 (The War Zone satellite analysis). Defense Express (29 Sep 2026), citing Ukrainian GUR, puts airworthy Tu-95MS + MSM at 38 in late August 2026, less one destroyed at Engels on 28 Aug 2026 and one crashed near Ukrainka on 29 Sep 2026 = about 36. The 36 figure derives from a Ukrainian intelligence count and should be treated as an estimate."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "twz-spiderweb-evidence-2025",
+            "apa-bear-tr"
+          ],
+          "note": "Out of production since the early 1990s; losses cannot be replaced (TWZ). Remaining airframes are being modernised to Tu-95MSM rather than built new."
+        },
+        "first_commissioned": 1981,
+        "fleets": "Aerospace Forces Long-Range Aviation: Engels (184th regiment) and Ukrainka (79th and 182nd Guards regiments); dispersal/forward operation from Olenya (Kola) and Belaya (Irkutsk) since 2022",
+        "note": "first_commissioned is the start of series production of the Tu-95MS (FAS: first test September 1979, series production from 1981); the year of regimental service entry was not confirmed in the sources consulted. 32 Tu-95MS6 and 56 Tu-95MS16 were built (Wikipedia); Russian sources reported 84 Tu-95MS in inventory in 1991 (APA). Wikipedia states 21 MS-series aircraft had been modernised as of April 2019. The Bulletin Nuclear Notebook 2025 counted roughly 67 strategic bombers (Tu-95MS + Tu-160) before the 2025-26 losses, with about 11 Tu-95s operating from Olenya in March 2025, and expects the type to be retired before 2035."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 49.1,
+          "unit": "m",
+          "min": 46.2,
+          "max": 49.1,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-tu95",
+            "wiki-tu95"
+          ],
+          "note": "Airforce Technology gives 49.1 m for the Tu-95MS; Wikipedia's specification box gives 46.2 m (appears to exclude the refuelling probe / reflect earlier Tu-95 variants)."
+        },
+        "wingspan_m": {
+          "value": 50,
+          "unit": "m",
+          "min": 50,
+          "max": 50.1,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-tu95",
+            "wiki-tu95"
+          ],
+          "note": "50 m (Airforce Technology) vs 50.1 m (Wikipedia)."
+        },
+        "height_m": {
+          "value": 13.4,
+          "unit": "m",
+          "min": 12.12,
+          "max": 13.4,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-tu95",
+            "wiki-tu95"
+          ],
+          "note": "13.4 m (Airforce Technology) vs 12.12 m (Wikipedia)."
+        },
+        "empty_weight_kg": {
+          "value": 94400,
+          "unit": "kg",
+          "min": 90000,
+          "max": 94400,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "aft-tu95",
+            "apa-bear-tr"
+          ],
+          "note": "94,400 kg in Airforce Technology and APA; Wikipedia lists 90,000 kg."
+        },
+        "mtow_kg": {
+          "value": 188000,
+          "unit": "kg",
+          "min": 187750,
+          "max": 188000,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "aft-tu95",
+            "apa-bear-tr",
+            "wiki-tu95"
+          ],
+          "note": "188,000 kg (Airforce Technology, Wikipedia); APA gives 187.75 t."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 920,
+          "unit": "km/h",
+          "min": 920,
+          "max": 925,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-tu95",
+            "wiki-tu95"
+          ],
+          "note": "920 km/h at 25,000 ft (Airforce Technology); 925 km/h (Wikipedia)."
+        },
+        "cruise_speed_kmh": {
+          "value": 710,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-tu95",
+            "wiki-tu95"
+          ]
+        },
+        "ceiling_m": {
+          "value": 12000,
+          "unit": "m",
+          "min": 12000,
+          "max": 13716,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-tu95",
+            "wiki-tu95"
+          ],
+          "note": "12,000 m (Airforce Technology) vs 13,716 m (Wikipedia)."
+        },
+        "combat_radius_km": {
+          "value": 6400,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-tu95"
+          ],
+          "note": "Unrefuelled combat radius; 8,200 km with one in-flight refuelling (Airforce Technology). External missile carriage \"significantly reduces\" range (russianforces.org)."
+        },
+        "ferry_range_km": {
+          "value": 15000,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-tu95",
+            "wiki-tu95"
+          ],
+          "note": "Maximum range quoted by both sources; not stated for which load."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public endurance figure seen in the sources consulted."
+        },
+        "propulsion": "4 x Kuznetsov NK-12MP turboprops, 11,033 kW (about 15,000 shp) each, driving AV-60N eight-blade contra-rotating propellers (5.6 m diameter); NK-12MPM on the Tu-95MSM; probe-and-drogue in-flight refuelling"
+      },
+      "crew": {
+        "value": 7,
+        "unit": "count",
+        "min": 6,
+        "max": 7,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-tu95",
+          "wiki-tu95"
+        ],
+        "note": "Both sources give 6-7."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-tu95",
+          "bulletin-nn-russia-2025"
+        ],
+        "note": "Four underwing pylon stations on the Tu-95MS16/MSM (Wikipedia), carrying up to 8 Kh-101/102 (two per pylon if all four are used - an inference) or 10 Kh-55; plus one internal six-round MKU-5-6 rotary launcher. The Bulletin notes it is possible but unconfirmed that some MS16s lost their external hardpoints and became de facto MS6s."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "Qualitative judgement, not a sourced figure: very large unshaped airframe with four pairs of contra-rotating propellers. The Bulletin Nuclear Notebook notes the Tu-95 \"would not stand much of a chance against modern air defense systems\", which is why it is used purely as a stand-off launcher."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_OBZOR",
+          "count": 1,
+          "note": "Leninets Obzor-MS (\"Clam Pipe\") navigation/attack radar under the nose; replaced by Novella NV1.021 on the Tu-95MSM. Id coined here (not in roster). Also PRS-4 tail-warning / gun-laying radar."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_LACM_KH101",
+          "launcher": "underwing twin pylons (external only)",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "bulletin-nn-russia-2025",
+              "aft-tu95",
+              "wiki-tu95"
+            ],
+            "note": "Eight Kh-101 (conventional) or Kh-102 (nuclear), carried externally only in the sources consulted (the internal launcher is described with Kh-55-family missiles)."
+          }
+        },
+        {
+          "weapon_id": "RU_LACM_KH55",
+          "launcher": "MKU-5-6 internal rotary launcher (6) + underwing pylons on MS16 (10)",
+          "rounds": {
+            "value": 6,
+            "unit": "count",
+            "min": 6,
+            "max": 16,
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "russianforces-aviation",
+              "apa-bear-tr",
+              "csis-mt-kh55",
+              "bulletin-nn-russia-2025"
+            ],
+            "note": "Six Kh-55 / Kh-55SM / Kh-555 internally; Tu-95MS16 can add ten under the wings for 16 total (Wikipedia gives 14 for the longer Kh-55SM), at a significant range penalty."
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ALCM_KH101",
+          "name": "Conventional stand-off strike (Kh-101)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_LACM_KH101",
+              "count": 8
+            }
+          ],
+          "basis": "Stated by Bulletin Nuclear Notebook 2025 (eight AS-23B externally) and Airforce Technology / Wikipedia (eight Kh-101). This is the configuration used in strikes on Syria (from November 2016) and Ukraine (from 2022).",
+          "sources": [
+            "bulletin-nn-russia-2025",
+            "aft-tu95",
+            "wiki-tu95"
+          ]
+        },
+        {
+          "id": "ALCM_KH55_INTERNAL",
+          "name": "Internal rotary launcher only (Kh-55 / Kh-555)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_LACM_KH55",
+              "count": 6
+            }
+          ],
+          "basis": "Stated by russianforces.org, APA and CSIS (Tu-95MS6: six missiles on the internal launcher).",
+          "sources": [
+            "russianforces-aviation",
+            "apa-bear-tr",
+            "csis-mt-kh55"
+          ]
+        },
+        {
+          "id": "ALCM_MAX_MSM",
+          "name": "Maximum load, modernised aircraft (Kh-101/102 external + Kh-55 internal)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_LACM_KH101",
+              "count": 8
+            },
+            {
+              "weapon_id": "RU_LACM_KH55",
+              "count": 6
+            }
+          ],
+          "basis": "Bulletin Nuclear Notebook 2025: maximum of 14 missiles per aircraft (eight AS-23B externally plus six AS-15 internally). Range is reduced with external stores; whether full loads are flown operationally is not public.",
+          "sources": [
+            "bulletin-nn-russia-2025"
+          ]
+        },
+        {
+          "id": "ALCM_KH55_MS16",
+          "name": "Legacy Tu-95MS16 full load (Kh-55)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_LACM_KH55",
+              "count": 16
+            }
+          ],
+          "basis": "Stated by russianforces.org, APA, CSIS and the Bulletin (six internal + ten on wing pylons). Legacy nuclear-alert configuration; significant range penalty.",
+          "sources": [
+            "russianforces-aviation",
+            "apa-bear-tr",
+            "csis-mt-kh55",
+            "bulletin-nn-russia-2025"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT: A pure stand-off missile carrier: the aircraft stays outside defended airspace and missiles such as the Kh-101 (CSIS: 2,500-2,800 km range, Mach 0.58 cruise) do the penetrating. Combat debut was over Syria on 17 November 2015, with Kh-101 launches following in November 2016; the type has launched cruise missiles at Ukraine since 24 February 2022 (Wikipedia). SALVO SIZE: 6-8 missiles per aircraft in the documented configurations (14-16 is the theoretical maximum). VARIANTS: Tu-95MS6 (internal launcher only, 32 built) and Tu-95MS16 (plus wing pylons, 56 built); the Tu-95MSM upgrade adds Novella NV1.021 radar, SOI-021 displays, Meteor-NM2 defensive suite and NK-12MPM engines and Kh-101/102 carriage (Wikipedia). DEFENSIVE SYSTEMS: SPS-160 Geran jammer, MAK-UT IR missile-approach warner, APP-50 chaff/flare dispensers, SPO-32/L150 RWR, Meteor-NM controller (APA); twin-barrel GSh-23L tail gun (Airforce Technology). LIMITATIONS: huge radar and acoustic signature, subsonic, no self-escort; survivable only outside the engagement envelope of hostile fighters and SAMs. VULNERABILITY ON THE GROUND has been the decisive factor: one damaged at Engels in December 2022 (TWZ); Operation Spider's Web on 1 June 2025 destroyed at least 6 and probably 7 at Olenya and Belaya (TWZ; Barents Observer counted four destroyed at Olenya alone); Wikipedia and Defense Express record further losses in 2026 (17 July and 28 August at Engels to drones; a crash after take-off from Ukrainka on 29 September 2026 after reported failure of three engines). The fleet cannot be replaced and is expected to retire before 2035 (Bulletin). NAVAL RELEVANCE: no anti-ship missile is attributed to the Tu-95MS in the sources consulted; treat it as a land-attack platform only. The maritime Bear is the Tu-142 (RU_MPA_TU142).",
+      "sources": [
+        "wiki-tu95",
+        "aft-tu95",
+        "russianforces-aviation",
+        "bulletin-nn-russia-2025",
+        "csis-mt-kh101",
+        "csis-mt-kh55",
+        "twz-spiderweb-evidence-2025",
+        "defexpress-tu95-count-2026",
+        "apa-bear-tr",
+        "barentsobserver-olenya-2025",
+        "twz-engels-dyagilevo-2022",
+        "wiki-ru-active-aircraft",
+        "wiki-spiders-web",
+        "fas-tu95"
+      ]
+    },
+    {
+      "id": "RU_BMR_TU160",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "BOMBER",
+      "class_name": "Tu-160 / Tu-160M",
+      "nato_name": "Blackjack",
+      "display_name": "Tu-160 / Tu-160M Blackjack strategic bomber",
+      "variant_modelled": "Tu-160 / Tu-160M with Kh-101/102 and Kh-55SM/Kh-555 on two six-round internal rotary launchers",
+      "role": "Supersonic variable-geometry strategic missile carrier of Russian Long-Range Aviation (Aerospace Forces). Like the Tu-95MS it is employed as a stand-off cruise-missile launcher against fixed land targets, but it carries twelve missiles internally, is far faster, and has a much longer unrefuelled reach. No anti-ship weapon is attributed to it in the sources consulted.",
+      "status": {
+        "in_service": {
+          "value": 17,
+          "unit": "count",
+          "min": 11,
+          "max": 18,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-ru-active-aircraft",
+            "aft-tu160",
+            "wiki-tu160",
+            "russianforces-aviation",
+            "csis-mt-kh55"
+          ],
+          "note": "FlightGlobal World Air Forces 2025 (via Wikipedia list): 17 Tu-160/M. Airforce Technology (2022): 36 built, 17 in service. Wikipedia: 18 Tu-160/M, of which 5 in repair and modernisation (i.e. about 13 available), plus 2 Tu-160M under construction. Older counts of operational aircraft are lower: 11 (russianforces.org, early 2020), 13 (CSIS). No verified Tu-160 loss in Operation Spider's Web despite Ukrainian claims."
+        },
+        "building_or_planned": {
+          "value": 10,
+          "unit": "count",
+          "min": 10,
+          "max": 50,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "bulletin-nn-russia-2025",
+            "wiki-tu160",
+            "wiki-ru-active-aircraft",
+            "newsweek-tupolev-2025"
+          ],
+          "note": "Contract for ten new-build Tu-160M (M2) signed January 2018 (Wikipedia); Russian media expected ten delivered by 2027 (Bulletin). Stated ambition is up to 50 (Bulletin; World Air Forces lists 10+40). Production at Kazan is slow: only two Tu-160M2 and two Tu-160M were commissioned in 2024 (Newsweek, citing ISW), and the Ministry of Industry and Trade has sued the manufacturer over delays (Bulletin)."
+        },
+        "first_commissioned": 1987,
+        "fleets": "Aerospace Forces Long-Range Aviation: 121st Guards regiment at Engels; from 2022 largely dispersed, with a squadron of eight operating from Belaya (Irkutsk) and only two visible at Engels in March 2025; occasional deployments to Olenya and Anadyr (Ugolny)",
+        "note": "Production halted in 1992 with 36 built against a planned 100 (FAS); new-build production restarted at Kazan with first flight of a new-build Tu-160M on 12 January 2022 (Wikipedia). Four aircraft were presented at Kazan in February 2024."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 54.1,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "aft-tu160",
+            "fas-tu160",
+            "wiki-tu160"
+          ]
+        },
+        "wingspan_m": {
+          "value": 55.7,
+          "unit": "m",
+          "min": 35.6,
+          "max": 55.7,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "fas-tu160",
+            "aft-tu160",
+            "wiki-tu160"
+          ],
+          "note": "Variable geometry: 55.7 m fully spread (20 deg sweep), 35.6 m fully swept (65 deg)."
+        },
+        "height_m": {
+          "value": 13.1,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "aft-tu160",
+            "fas-tu160",
+            "wiki-tu160"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 110000,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "aft-tu160",
+            "fas-tu160",
+            "wiki-tu160"
+          ]
+        },
+        "mtow_kg": {
+          "value": 275000,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "aft-tu160",
+            "fas-tu160",
+            "wiki-tu160"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2220,
+          "unit": "km/h",
+          "min": 2000,
+          "max": 2220,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "aft-tu160",
+            "wiki-tu160",
+            "fas-tu160"
+          ],
+          "note": "2,220 km/h at high altitude, about Mach 2.05 (Airforce Technology, Wikipedia); FAS table 2,200 km/h, FAS text 2,000 km/h. 1,030 km/h at low level."
+        },
+        "cruise_speed_kmh": {
+          "value": 960,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-tu160",
+            "wiki-tu160"
+          ],
+          "note": "Maximum cruise, about Mach 0.9. Wikipedia quotes the 12,300 km range at Mach 0.77."
+        },
+        "ceiling_m": {
+          "value": 16000,
+          "unit": "m",
+          "min": 15000,
+          "max": 16000,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "aft-tu160",
+            "fas-tu160",
+            "wiki-tu160"
+          ],
+          "note": "16,000 m in all three specification tables; FAS text says \"up to 15,000 metres\"."
+        },
+        "combat_radius_km": {
+          "value": 7300,
+          "unit": "km",
+          "min": 2000,
+          "max": 7300,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-tu160",
+            "wiki-tu160"
+          ],
+          "note": "7,300 km at subsonic speed; Wikipedia gives only 2,000 km at Mach 1.5."
+        },
+        "ferry_range_km": {
+          "value": 12300,
+          "unit": "km",
+          "min": 10500,
+          "max": 14000,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-tu160",
+            "aft-tu160",
+            "fas-tu160"
+          ],
+          "note": "12,300 km practical range without refuelling with six Kh-55SM and 5% reserves (Wikipedia; Airforce Technology quotes the same figure). FAS: 14,000 km with a 9,000 kg load, 10,500 km with 40,000 kg."
+        },
+        "endurance_h": {
+          "value": 15,
+          "unit": "h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-tu160"
+          ],
+          "note": "Unrefuelled endurance per Airforce Technology."
+        },
+        "propulsion": "4 x Kuznetsov NK-32 (NK-321) afterburning turbofans, 137.3 kN dry / 245 kN with afterburner each; Tu-160M receives the new-production NK-32 series 02 (first flown November 2020); probe-and-drogue in-flight refuelling"
+      },
+      "crew": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "aft-tu160",
+          "fas-tu160",
+          "wiki-tu160"
+        ]
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "bulletin-nn-russia-2025",
+          "wiki-tu160",
+          "aft-tu160",
+          "csis-mt-kh55"
+        ],
+        "note": "No external hardpoints. Two internal weapons bays, each with a six-round rotary launcher = 12 cruise-missile stations."
+      },
+      "payload_kg": {
+        "value": 40000,
+        "unit": "kg",
+        "min": 40000,
+        "max": 45000,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "aft-tu160",
+          "fas-tu160",
+          "bulletin-nn-russia-2025"
+        ],
+        "note": "40,000 kg maximum (Airforce Technology, FAS, Bulletin \"40 metric tons\"); Wikipedia gives 45,000 kg. Normal combat load 9,000 kg."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Qualitative judgement, not a sourced figure: very large airframe with blended wing-body shaping. Wikipedia notes discussion of radar-absorbent material on the Tu-160M, but that most sources confine the upgrade to electronic warfare, avionics and range."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_OBZOR",
+          "count": 1,
+          "note": "Obzor-K (\"Clam Pipe\") navigation/attack radar for ground and air targets, plus separate Sopka terrain-following radar (Wikipedia); the Tu-160M has new avionics and radar. Id coined here (not in roster)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_LACM_KH101",
+          "launcher": "2 x six-round internal rotary launchers",
+          "rounds": {
+            "value": 12,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "bulletin-nn-russia-2025",
+              "wiki-tu160"
+            ],
+            "note": "Up to 12 Kh-101 (conventional) or Kh-102 (nuclear), six per bay; modernised aircraft are being equipped for the AS-23B (Bulletin)."
+          }
+        },
+        {
+          "weapon_id": "RU_LACM_KH55",
+          "launcher": "2 x six-round internal rotary launchers",
+          "rounds": {
+            "value": 12,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "csis-mt-kh55",
+              "russianforces-aviation",
+              "aft-tu160"
+            ],
+            "note": "12 Kh-55SM or Kh-555."
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ALCM_KH101",
+          "name": "Conventional stand-off strike (Kh-101)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_LACM_KH101",
+              "count": 12
+            }
+          ],
+          "basis": "Stated by Bulletin Nuclear Notebook 2025 and Wikipedia; used over Syria from November 2015 and against Ukraine from 2022.",
+          "sources": [
+            "bulletin-nn-russia-2025",
+            "wiki-tu160"
+          ]
+        },
+        {
+          "id": "ALCM_KH55SM",
+          "name": "Kh-55SM / Kh-555 load",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_LACM_KH55",
+              "count": 12
+            }
+          ],
+          "basis": "Stated by CSIS, russianforces.org and Airforce Technology.",
+          "sources": [
+            "csis-mt-kh55",
+            "russianforces-aviation",
+            "aft-tu160"
+          ]
+        },
+        {
+          "id": "ALCM_PARTIAL",
+          "name": "Long-range load (six missiles)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_LACM_KH101",
+              "count": 6
+            }
+          ],
+          "basis": "Analyst assumption for maximum-range sorties: Wikipedia quotes the 12,300 km practical range with six missiles carried. Missile type substituted (source figure is for Kh-55SM).",
+          "sources": [
+            "wiki-tu160"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT: Stand-off missile carrier; twelve missiles per aircraft makes a pair of Tu-160s equivalent to three or four Tu-95MS. Combat debut over Syria in November 2015 with Kh-101 launches; in the Ukraine war it has launched Kh-101s from inside Russian airspace (e.g. reported launches on 6 March and 26 June 2022, per Wikipedia). The Kh-15 short-range attack missile (12 or 24 rounds in older references such as FAS) is a legacy weapon and should not be modelled as current. A new Kh-BD long-range missile was shown with the type in 2023 (Bulletin); it is not modelled here. FLEET SIZE AND AVAILABILITY are the limiting factors: about 17 airframes with a significant share in overhaul/modernisation at any time; Wikipedia notes production difficulties with the improved NK-32 engine, which bears on availability. MODERNISATION: Tu-160M / M2 = new avionics, glass cockpit, communications, electronic warfare, and NK-32 series 02 engines giving greater range (Wikipedia; Airforce Technology). New-build aircraft are trickling out of Kazan (first flight 12 January 2022; two Tu-160M2 and two Tu-160M commissioned in 2024 per Newsweek/ISW). The Kazan plant itself was attacked by Ukrainian drones in January 2025 (Wikipedia). BASING: dispersed since 2022 to Belaya, Olenya and occasionally Anadyr to get out of drone range (Bulletin); a Tu-160 on the runway at Olenya was not hit in Operation Spider's Web (Barents Observer) and there are no verified Tu-160 losses from that operation (Wikipedia / TWZ), although Ukraine claimed hits. NAVAL RELEVANCE: land-attack only in the sources consulted; no anti-ship missile integration is documented. Requires a 3,050 m concrete runway (Airforce Technology).",
+      "sources": [
+        "wiki-tu160",
+        "aft-tu160",
+        "fas-tu160",
+        "bulletin-nn-russia-2025",
+        "russianforces-aviation",
+        "csis-mt-kh55",
+        "csis-mt-kh101",
+        "newsweek-tupolev-2025",
+        "wiki-ru-active-aircraft",
+        "barentsobserver-olenya-2025",
+        "twz-spiderweb-evidence-2025",
+        "wiki-spiders-web"
+      ]
+    },
+    {
+      "id": "RU_MPA_TU142",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "MPA",
+      "class_name": "Tu-142MK / Tu-142MZ",
+      "nato_name": "Bear-F Mod 3 / Mod 4",
+      "display_name": "Tu-142MK / MZ Bear-F long-range ASW aircraft",
+      "variant_modelled": "Tu-142MZ (Tu-142M3, Bear-F Mod 4) with Korshun-KN-N search system and Zarechye sonobuoy system; Tu-142MK (Mod 3, Korshun-K) is similar with an older acoustic suite",
+      "role": "Very long-range land-based anti-submarine and maritime patrol aircraft of Russian Naval Aviation, derived from the Tu-95. It searches open-ocean areas far from base with sonobuoy fields, radar and a magnetic anomaly detector, and can attack submarines with torpedoes, ASW missile-torpedoes and depth bombs carried in two internal bays. It also provides maritime reconnaissance and targeting support. The Tu-142MR (Bear-J) sub-variant is a VLF communications relay for ballistic-missile submarines, not an ASW aircraft.",
+      "status": {
+        "in_service": {
+          "value": 22,
+          "unit": "count",
+          "min": 20,
+          "max": 29,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "armyrec-tu142mk-2018",
+            "wiki-tu142",
+            "trenchart-tu142-2026",
+            "kyivindependent-tu142-taganrog-2026"
+          ],
+          "note": "IISS Military Balance as quoted by TASS in November 2018: 22 Tu-142M/MR. Wikipedia gives 29 Tu-142M3/MR/MK (2018). David Axe (May 2026): \"just two dozen or so\". Ukraine claimed two Tu-142s destroyed at Taganrog (the Beriev overhaul plant airfield) on 30 May 2026; these may have been non-flyable airframes awaiting overhaul, hence min 20. The count includes roughly ten Tu-142MR relay aircraft (Izvestia via secondary compilation), so ASW-capable MK/MZ airframes are perhaps a dozen - an inference, not a published figure."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "apa-bear-tr",
+            "armyrec-tu142mk-2018"
+          ],
+          "note": "Out of production; the last Bear built was a Tu-142MZ in 1994 (APA). Airframes are life-extended through capital overhaul at Beriev, Taganrog (TASS)."
+        },
+        "first_commissioned": 1972,
+        "fleets": "Northern Fleet: Kipelovo / Fedotovo (Vologda oblast). Pacific Fleet: Kamenny Ruchey / Mongokhto (Khabarovsk krai)",
+        "note": "first_commissioned is the Tu-142 family introduction year as listed by Wikipedia; the Tu-142MZ (Mod 4) entered service in 1993 (APA). About 100 Tu-142s of all versions were built 1968-1994 (Wikipedia), including 43 Tu-142MK at Taganrog."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 53.08,
+          "unit": "m",
+          "min": 49.5,
+          "max": 53.08,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-tu142",
+            "redstar-tu142mz",
+            "thaimil-tu142-2021"
+          ],
+          "note": "53.08 m (Wikipedia, Tu-142M3) / 53.07 m (RedStar) including refuelling probe and MAD fairing; 49.5 m quoted for the basic airframe (airwar.ru, compilation). Only secondary sources seen, hence low confidence, though they agree."
+        },
+        "wingspan_m": {
+          "value": 50,
+          "unit": "m",
+          "min": 50,
+          "max": 50.2,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-tu142",
+            "redstar-tu142mz"
+          ],
+          "note": "50 m (Wikipedia), 50.04 m (RedStar), 50.2 m quoted for the M3 in one compilation."
+        },
+        "empty_weight_kg": {
+          "value": 91800,
+          "unit": "kg",
+          "min": 90000,
+          "max": 93891,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "redstar-tu142mz",
+            "wiki-tu142",
+            "thaimil-tu142-2021"
+          ],
+          "note": "91,800 kg (RedStar), 90,000 kg (Wikipedia), 93,891 kg quoted for the Tu-142M3 (militaryrussia.ru via compilation)."
+        },
+        "mtow_kg": {
+          "value": 185000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-tu142",
+            "redstar-tu142mz",
+            "airwar-tu142",
+            "thaimil-tu142-2021"
+          ],
+          "note": "All secondary sources consulted agree on 185,000 kg; normal take-off weight 170,000 kg (RedStar)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 855,
+          "unit": "km/h",
+          "min": 800,
+          "max": 925,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-tu142mk-2018",
+            "wiki-tu142",
+            "redstar-tu142mz",
+            "airwar-tu142"
+          ],
+          "note": "855 km/h per TASS (2018); 925 km/h (Wikipedia, Western data), 825 km/h (airwar.ru), 800 km/h (RedStar)."
+        },
+        "cruise_speed_kmh": {
+          "value": 720,
+          "unit": "km/h",
+          "min": 705,
+          "max": 735,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-tu142mk-2018",
+            "wiki-tu142",
+            "redstar-tu142mz"
+          ],
+          "note": "720 km/h (TASS), 711 (Wikipedia), 705 (RedStar), 735 (compilation). Loiter/search speed is far lower: about 450 km/h at 500-2,000 m altitude (militaryrussia.ru via compilation)."
+        },
+        "ceiling_m": {
+          "value": 12000,
+          "unit": "m",
+          "min": 12000,
+          "max": 13500,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-tu142",
+            "redstar-tu142mz",
+            "airwar-tu142"
+          ],
+          "note": "12,000 m (Wikipedia) vs 13,500 m (RedStar, airwar.ru)."
+        },
+        "combat_radius_km": {
+          "value": 5200,
+          "unit": "km",
+          "min": 5000,
+          "max": 6500,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "thaimil-tu142-2021",
+            "wiki-tu142",
+            "redstar-tu142mz",
+            "airwar-tu142"
+          ],
+          "note": "ASW radius 5,000 km (Tu-142) / 5,200 km (Tu-142M3) per militaryrussia.ru via compilation. Wikipedia and RedStar list a \"combat range\" of 6,500 km and airwar.ru 6,400 km; these are best read as radius figures. Useful time on station falls quickly with distance: 8 h 40 min at 2,000 km, 3 h 20 min at 4,500 km (early Tu-142, same compilation)."
+        },
+        "ferry_range_km": {
+          "value": 12550,
+          "unit": "km",
+          "min": 10050,
+          "max": 12550,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-tu142mk-2018",
+            "airwar-tu142",
+            "redstar-tu142mz"
+          ],
+          "note": "Practical range 12,550 km (TASS 2018; airwar.ru); RedStar gives 10,050 km. In-flight refuelling extends this."
+        },
+        "endurance_h": {
+          "value": 17,
+          "unit": "h",
+          "min": 12,
+          "max": 17,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "thaimil-tu142-2021"
+          ],
+          "note": "Patrol duration up to 17 hours; Indian Navy quoted 12-16 hours for its Tu-142M (secondary compilation). No primary figure seen."
+        },
+        "propulsion": "4 x Kuznetsov NK-12MP turboprops, 11,033 kW (about 15,000 shp) each, with eight-blade contra-rotating propellers; in-flight refuelling probe"
+      },
+      "crew": {
+        "value": 11,
+        "unit": "count",
+        "min": 10,
+        "max": 13,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "redstar-tu142mz",
+          "wiki-tu142",
+          "airwar-tu142"
+        ],
+        "note": "11 (RedStar), 11-13 (Wikipedia), 10 (airwar.ru and militaryrussia.ru via compilation)."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No external hardpoints documented in the sources consulted; all stores are carried in two internal weapon bays (some Mod 4 aircraft have enlarged bays, per APA)."
+      },
+      "payload_kg": {
+        "value": 11340,
+        "unit": "kg",
+        "min": 8845,
+        "max": 11340,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "redstar-tu142mz",
+          "thaimil-tu142-2021"
+        ],
+        "note": "Maximum warload 11,340 kg; 8,845 kg in the standard configuration (RedStar)."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "Qualitative judgement, not a sourced figure: Tu-95-derived airframe with four contra-rotating propeller pairs."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_KORSHUN",
+          "count": 1,
+          "note": "Korshun-K search-and-targeting system on the Tu-142MK (Mod 3); Korshun-KN-N on the Tu-142MZ (Mod 4), with Nashatyr-Nefrit ASW avionics and the Zarechye sonobuoy system (Wikipedia, APA)."
+        },
+        {
+          "sensor_id": "RU_MAD_MMS106",
+          "count": 1,
+          "note": "MMS-106 Ladoga magnetic anomaly detector in an aft-facing fairing on top of the fin (Wikipedia, APA). Id coined here (not in roster)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_SONOBUOY_RGB",
+          "launcher": "internal bays",
+          "rounds": {
+            "value": 176,
+            "unit": "count",
+            "min": 126,
+            "max": 176,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "apa-bear-tr",
+              "thaimil-tu142-2021"
+            ],
+            "note": "Up to 176 sonobuoys, typically RGB-15, RGB-25, RGB-55A and RGB-75 (APA); Mod 4 adds RGB-1A, RGB-2, RGB-16 and RGB-26 (Wikipedia). A \"typical\" mixed load of 126 buoys plus 6 torpedoes is attributed to Navy Recognition by a secondary compilation."
+          }
+        },
+        {
+          "weapon_id": "RU_TORP_UMGT1",
+          "launcher": "internal bays",
+          "rounds": {
+            "value": 12,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "apa-bear-tr",
+              "thaimil-tu142-2021"
+            ],
+            "note": "Up to 12 torpedoes in total across types: AT-1M (450 mm), AT-2M (533 mm), UMGT-1 (400 mm) (APA)."
+          }
+        },
+        {
+          "weapon_id": "RU_TORP_APR3",
+          "launcher": "internal bays",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "APR-1, APR-2 and APR-3 rocket-propelled ASW missile-torpedoes are listed as compatible (APA); count per aircraft is not published separately from the 12-torpedo total."
+          }
+        },
+        {
+          "weapon_id": "RU_ASW_PLAB250",
+          "launcher": "internal bays",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "PLAB-250-120 depth bombs and FAB-250 general-purpose bombs are listed (APA); quantities not published. Id coined here (not in roster)."
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASW_PATROL",
+          "name": "Mixed search-and-attack ASW patrol",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "RU_SONOBUOY_RGB",
+              "count": 126
+            },
+            {
+              "weapon_id": "RU_TORP_UMGT1",
+              "count": 3
+            },
+            {
+              "weapon_id": "RU_TORP_APR3",
+              "count": 3
+            }
+          ],
+          "basis": "Typical load of 126 sonobuoys and 6 torpedoes is attributed to Navy Recognition via a secondary compilation (low confidence). The 3 + 3 split between UMGT-1 torpedoes and APR-series missile-torpedoes is an analyst assumption; the split is not public.",
+          "sources": [
+            "thaimil-tu142-2021",
+            "apa-bear-tr"
+          ]
+        },
+        {
+          "id": "ASW_SEARCH_MAX",
+          "name": "Maximum sonobuoy load (barrier search)",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "RU_SONOBUOY_RGB",
+              "count": 176
+            }
+          ],
+          "basis": "Stated by APA (up to 176 sonobuoys).",
+          "sources": [
+            "apa-bear-tr"
+          ]
+        },
+        {
+          "id": "ASW_ATTACK_MAX",
+          "name": "Maximum torpedo load",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "RU_TORP_UMGT1",
+              "count": 6
+            },
+            {
+              "weapon_id": "RU_TORP_APR3",
+              "count": 6
+            }
+          ],
+          "basis": "Stated maximum of 12 torpedoes (APA; Navy Recognition via compilation lists APR-2, APR-3 and UMGT-1). The 6 + 6 type split is an analyst assumption.",
+          "sources": [
+            "apa-bear-tr",
+            "thaimil-tu142-2021"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT: The Tu-142 is the longest-ranged ASW aircraft in Russian service - useful time on station several thousand kilometres from base (about 8.7 h at 2,000 km and 3.3 h at 4,500 km for the early version, per a Russian secondary source) - flying from Kipelovo/Fedotovo for the Northern Fleet and Kamenny Ruchey for the Pacific Fleet; it is designed to find and destroy submarines in distant patrol areas and also performs reconnaissance, targeting and search-and-rescue support (TASS). Search is by laying sonobuoy fields and monitoring them, with radar for periscope/surface detection and MAD for final localisation; Soviet-era best continuous tracks of submarines were on the order of 3-4 hours (Wikipedia). Tu-142 crews have supplied target data to ships in exercises (Izvestia via secondary compilation). SENSORS: Tu-142MK (Bear-F Mod 3) introduced the Korshun-K system and MMS-106 Ladoga MAD; Tu-142MZ (Mod 4) has Korshun-KN-N, Nashatyr-Nefrit avionics and the Zarechye acoustic system with newer buoys said to give about 50% greater coverage (Wikipedia). A secondary source quotes roughly 278 km (150 nm) maximum range for the Korshun radar from a wargame database - not an authoritative figure and not recorded as a datum. WEAPONS: internal only; torpedoes, APR-series missile-torpedoes and depth bombs. ANTI-SHIP MISSILES: TASS boilerplate (2018) lists the Kh-35 among Tu-142 weapons and CSIS lists the Tu-142M as a Kh-55 carrier, but no source consulted shows either weapon operational on Russian Navy Tu-142MK/MZ aircraft; do NOT model a routine anti-ship missile loadout. In 2018 Naval Aviation announced plans to fit the SVP-24 bombing computer so the type could deliver unguided bombs accurately as a \"multi-role\" aircraft (TASS); fleet-wide status is not public. SELF-DEFENCE: twin 23 mm tail guns (GSh-23 on Mod 4), ECM suite. LIMITATIONS (analyst judgement): mission systems date from the late 1970s to early 1990s; very large signature; a small, ageing fleet (about two dozen including the Tu-142MR relays) sustained by overhaul at Taganrog, which is within Ukrainian drone range - two airframes were claimed destroyed there on 30 May 2026 (Kyiv Independent; independent verification not available, and they may have been non-flyable). RAF Typhoons intercepted Tu-142s near UK airspace in 2020 and August 2023 (Wikipedia). SUB-VARIANT: Tu-142MR Bear-J is a TACAMO-style VLF relay with a trailing-wire antenna of almost 9 km; it carries no ASW suite.",
+      "sources": [
+        "wiki-tu142",
+        "apa-bear-tr",
+        "armyrec-tu142mk-2018",
+        "armyrec-tu142-svp24-2018",
+        "redstar-tu142mz",
+        "thaimil-tu142-2021",
+        "airwar-tu142",
+        "kyivindependent-tu142-taganrog-2026",
+        "trenchart-tu142-2026",
+        "csis-mt-kh55",
+        "wiki-ru-naval-aviation",
+        "wiki-ru-active-aircraft"
+      ]
+    },
+    {
+      "id": "RU_MPA_IL38N",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "MPA",
+      "class_name": "Il-38N",
+      "nato_name": "May",
+      "display_name": "Il-38N May maritime patrol / ASW aircraft (Novella)",
+      "variant_modelled": "Il-38N with Novella-P-38 search-and-track system (un-upgraded Il-38 with the Berkut system remain alongside)",
+      "role": "Medium-range land-based maritime patrol and anti-submarine aircraft of Russian Naval Aviation, derived from the Il-18 airliner. The Il-38N upgrade replaces the 1960s Berkut suite with the Novella-P-38 system (radar, thermal imager, new-generation sonobuoys, signals intelligence), turning it into a multi-sensor patrol aircraft for sea-surface surveillance, submarine search, minelaying and torpedo attack.",
+      "status": {
+        "in_service": {
+          "value": 30,
+          "unit": "count",
+          "min": 30,
+          "max": 46,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-il38",
+            "armyrec-il38n-2017"
+          ],
+          "note": "All Il-38 + Il-38N. Wikipedia: about 30 remain in service (statement from an ASW squadron commander, circa 2019). TASS/Army Recognition: about 46 still in service as of 2016, with plans to upgrade about 30. No authoritative current count was found; the true 2026 figure may be below 30 given airframe age. One Il-38N was disabled by an SBU drone at Yeysk in December 2025."
+        },
+        "il38n_delivered": {
+          "value": 8,
+          "unit": "count",
+          "min": 7,
+          "max": 8,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-il38",
+            "armyrec-il38n-2017"
+          ],
+          "note": "Seven Il-38N delivered by December 2016 (TASS via Army Recognition); Wikipedia cites an eighth in December 2016. No reliable public count of later deliveries was found; the stated goal was about 30."
+        },
+        "building_or_planned": {
+          "value": 30,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "armyrec-il38n-2017"
+          ],
+          "note": "Upgrade target of \"about 30\" Il-38 to Il-38N announced by Naval Aviation chief Maj-Gen Igor Kozhin in February 2017; no new airframes are built. Progress against the target is not public."
+        },
+        "first_commissioned": 1967,
+        "fleets": "Northern Fleet: Severomorsk-1. Pacific Fleet: Yelizovo (Kamchatka) and Nikolayevka (Primorye). Training / Black Sea theatre: Yeysk",
+        "note": "first_commissioned is the baseline Il-38 (65 built 1967-1972 per TASS; FAS says about 100). The first Il-38N for the Russian Navy was reported around 2012 (per the item cited by Wikipedia). India operated the related Il-38SD \"Sea Dragon\" until October 2023."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 39.8,
+          "unit": "m",
+          "min": 39.8,
+          "max": 40.185,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-il38",
+            "wiki-il38"
+          ],
+          "note": "39.8 m (FAS) vs 40.185 m (Wikipedia)."
+        },
+        "wingspan_m": {
+          "value": 37.4,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-il38",
+            "wiki-il38"
+          ]
+        },
+        "height_m": {
+          "value": 10.17,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-il38"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 35500,
+          "unit": "kg",
+          "min": 35000,
+          "max": 35500,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-il38",
+            "fas-il38"
+          ],
+          "note": "35,500 kg (Wikipedia) vs 35,000 kg (FAS). Baseline Il-38; Il-38N figure not published in the sources consulted."
+        },
+        "mtow_kg": {
+          "value": 66000,
+          "unit": "kg",
+          "min": 65000,
+          "max": 66000,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-il38",
+            "fas-il38"
+          ],
+          "note": "66,000 kg (Wikipedia) vs 65,000 kg (FAS)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 645,
+          "unit": "km/h",
+          "min": 645,
+          "max": 724,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-il38",
+            "fas-il38"
+          ],
+          "note": "645 km/h (Wikipedia) vs 724 km/h (FAS). Sources differ by more than 10%."
+        },
+        "cruise_speed_kmh": {
+          "value": 500,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-il38"
+          ],
+          "note": "FAS \"cruising\" figure; best read as patrol speed."
+        },
+        "ceiling_m": {
+          "value": 11000,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-il38",
+            "wiki-il38"
+          ]
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public patrol-radius figure seen in the sources consulted. With a 7,250-7,500 km range and 13 h endurance, a patrol of several hours at 1,500-2,000 km is plausible, but that is inference, not a sourced figure."
+        },
+        "ferry_range_km": {
+          "value": 7250,
+          "unit": "km",
+          "min": 7250,
+          "max": 7500,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-il38",
+            "wiki-il38"
+          ],
+          "note": "7,250 km (FAS) vs 7,500 km ferry range (Wikipedia)."
+        },
+        "endurance_h": {
+          "value": 13,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-il38"
+          ]
+        },
+        "propulsion": "4 x Ivchenko AI-20M turboprops, 3,151 kW (about 4,225 hp) each"
+      },
+      "crew": {
+        "value": 7,
+        "unit": "count",
+        "min": 7,
+        "max": 12,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-il38",
+          "fas-il38"
+        ],
+        "note": "Seven to eight (Wikipedia); FAS gives 10-12 for the original Il-38."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No external hardpoints documented in the sources consulted; stores are carried in two internal bays (FAS)."
+      },
+      "payload_kg": {
+        "value": 9000,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-il38",
+          "wiki-il38"
+        ],
+        "note": "Maximum disposable stores: depth charges, mines, torpedoes and bombs."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Qualitative judgement, not a sourced figure: four-engine turboprop airliner-derived airframe with external radar and sensor fairings."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_NOVELLA",
+          "count": 1,
+          "note": "Novella-P-38 search-and-track system: reported to detect air targets at up to 90 km and surface targets at up to 320 km and to track 32 air/surface/underwater targets simultaneously; includes a thermal imager, new-generation sonobuoy processing and a signals-intelligence function (TASS via Army Recognition). A tail-mounted magnetic anomaly detector is retained (Wikipedia); its designation was not confirmed in the sources consulted."
+        }
+      ],
+      "mission_system": {
+        "air_target_detection_km": {
+          "value": 90,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-il38n-2017",
+            "wiki-il38"
+          ],
+          "note": "Manufacturer/official claim relayed by TASS; target size not stated."
+        },
+        "surface_target_detection_km": {
+          "value": 320,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-il38n-2017",
+            "wiki-il38"
+          ],
+          "note": "Manufacturer/official claim relayed by TASS; target size not stated (large ship implied; radar horizon applies)."
+        },
+        "simultaneous_tracks": {
+          "value": 32,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-il38n-2017",
+            "wiki-il38"
+          ],
+          "note": "Air, surface and underwater targets combined."
+        }
+      },
+      "armament": [
+        {
+          "weapon_id": "RU_SONOBUOY_RGB",
+          "launcher": "internal bays",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Sonobuoy types and counts for the Il-38N are not given in the sources consulted (\"new-generation sonobuoys\" only)."
+          }
+        },
+        {
+          "weapon_id": "RU_TORP_UMGT1",
+          "launcher": "internal bays",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Sources state only \"torpedoes\" within a 9,000 kg stores limit; specific types and counts not published in the sources consulted."
+          }
+        },
+        {
+          "weapon_id": "RU_ASW_PLAB250",
+          "launcher": "internal bays",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Depth charges are listed generically; type and count not published in the sources consulted. Id coined in this file (not in roster)."
+          }
+        },
+        {
+          "weapon_id": "RU_MINE_NAVAL",
+          "launcher": "internal bays",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Minelaying is a stated role (Wikipedia, Defense Express); mine types and counts not published in the sources consulted."
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASW_PATROL",
+          "name": "ASW patrol (sonobuoys + torpedoes)",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "RU_SONOBUOY_RGB",
+              "count": null
+            },
+            {
+              "weapon_id": "RU_TORP_UMGT1",
+              "count": null
+            }
+          ],
+          "basis": "Analyst assumption. Sources consulted give only the 9,000 kg maximum stores load and the weapon classes (torpedoes, depth charges, mines, bombs, sonobuoys); counts are left null rather than invented.",
+          "sources": [
+            "fas-il38",
+            "wiki-il38",
+            "armyrec-il38n-2017"
+          ]
+        },
+        {
+          "id": "MINELAYING",
+          "name": "Minelaying",
+          "role": "MINE",
+          "weapons": [
+            {
+              "weapon_id": "RU_MINE_NAVAL",
+              "count": null
+            }
+          ],
+          "basis": "Role stated by Wikipedia and Defense Express; mine load not published in the sources consulted.",
+          "sources": [
+            "wiki-il38",
+            "defexpress-il38n-yeysk-2025"
+          ]
+        },
+        {
+          "id": "SURVEILLANCE",
+          "name": "Maritime surveillance / targeting (sensors only)",
+          "role": "RECON",
+          "weapons": [],
+          "basis": "Reconnaissance and target-designation role stated by Russian Naval Aviation (TASS); used this way over the Black Sea, including against uncrewed surface and underwater vehicles (Defense Express).",
+          "sources": [
+            "armyrec-il38n-2017",
+            "defexpress-il38n-yeysk-2025"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT: The medium-range MPA of the Northern and Pacific Fleets (modernised aircraft have gone to both, and Arctic patrol duty was reported in 2019), used for submarine search and general sea-surface surveillance. Russian Naval Aviation claims Novella raises submarine-search effectiveness \"four times\" over the Berkut-equipped Il-38 and adds reconnaissance and target-designation roles (TASS, February 2017). The quoted Novella figures - air targets to 90 km, surface targets to 320 km, 32 simultaneous tracks - are official claims without stated target sizes; treat as nominal. SENSOR FIT: radar, thermal imager, signals-intelligence function, new-generation sonobuoys and a MAD in the tail. WEAPONS: up to 9,000 kg in two internal bays (torpedoes, depth charges, mines, bombs). Wikipedia lists the Kh-35E anti-ship missile for the type but flags it as unverified; do not model an anti-ship missile loadout. UKRAINE WAR: Il-38N aircraft from Yeysk have been used over the Black Sea / Sea of Azov; Ukraine's SBU said it disabled one at Yeysk in December 2025 with an airburst drone that damaged the mission-systems compartment, radar and an engine, describing it as the only aircraft of its class in the theatre able to detect Ukraine's \"Sub Sea Baby\" underwater drone, ahead of an attack on a Project 636 submarine at Novorossiysk (Defense Express). LIMITATIONS: 1960s airframes; a modest, slowly growing Il-38N sub-fleet (seven or eight by end-2016 against a goal of about 30); payload, range and acoustic processing below P-8/P-3 class; no in-flight refuelling in the sources consulted. Roster sensor id RU_RADAR_NOVELLA also covers the Indian Sea Dragon suite, a related but distinct system.",
+      "sources": [
+        "wiki-il38",
+        "fas-il38",
+        "armyrec-il38n-2017",
+        "defexpress-il38n-yeysk-2025",
+        "wiki-ru-naval-aviation"
+      ]
+    },
+    {
+      "id": "RU_AEW_A50U",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "AEW",
+      "class_name": "A-50U",
+      "nato_name": "Mainstay",
+      "display_name": "A-50U Mainstay airborne early warning and control aircraft",
+      "variant_modelled": "A-50U (modernised A-50 with digital Shmel-M mission system)",
+      "role": "Il-76-based airborne early warning and control aircraft of the Russian Aerospace Forces (not the Navy). Its rotodome radar detects and tracks air targets and large surface targets, and its mission crew pass the picture to ground and ship command posts and guide fighters to intercepts. It is the only Russian fixed-wing AEW&C in service, and the fleet is tiny.",
+      "status": {
+        "in_service": {
+          "value": 6,
+          "unit": "count",
+          "min": 4,
+          "max": 7,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-a50",
+            "tass-a50u-2021",
+            "tass-a50u-2023",
+            "wiki-ru-active-aircraft",
+            "defexpress-a50u-production-2024",
+            "twz-a50-patriot-2024",
+            "kyivindependent-a50-2024"
+          ],
+          "note": "A-50U deliveries: seventh aircraft handed over December 2021 (TASS), one more in September 2023 (TASS; Wikipedia counts eight delivered). Two A-50U were shot down in 2024 (14 January by Patriot, 23 February by S-200), leaving at most six A-50U. Ukraine's intelligence chief said Russia had six operational A-50s as of 25 February 2024, and the BBC is cited for two destroyed in 2024 leaving four (both via Wikipedia); the Kyiv Independent said \"less than ten\". World Air Forces 2025 (via Wikipedia list) still shows 12 A-50/A-50U with 7 modernised. Two further A-50s were hit at Ivanovo on 1 June 2025 but appear to have been inactive, engineless airframes (TWZ). Operational availability at any time is probably lower than the airframe count."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "defexpress-a50u-production-2024",
+            "tass-a50u-2021",
+            "wiki-a50"
+          ],
+          "note": "No new airframes confirmed. Remaining operational A-50s were to be upgraded to A-50U (Vega, December 2021); Rostec said in 2024 it would resume A-50U production, which analysts expect to take years. Each upgrade took 1-2 years. The successor A-100 (AESA radar) has not entered service in the sources consulted."
+        },
+        "first_commissioned": 2011,
+        "fleets": "Aerospace Forces: Ivanovo Severny (sole operating base); detachments forward-deployed (e.g. Machulishchy, Belarus; Sea of Azov orbits); overhaul and upgrade at Taganrog (Beriev)",
+        "note": "first_commissioned is the first A-50U delivery (31 October 2011); the baseline A-50 entered service in 1984. 27 A-50 were built 1981-1990; perhaps a dozen more are in storage, many without engines (Defense Express)."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 49.59,
+          "unit": "m",
+          "min": 46.6,
+          "max": 49.59,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-a50",
+            "wiki-a50"
+          ],
+          "note": "49.59 m (Airforce Technology, including refuelling probe) vs 46.6 m (Wikipedia, citing the US Army Worldwide Equipment Guide)."
+        },
+        "wingspan_m": {
+          "value": 50.5,
+          "unit": "m",
+          "min": 50.5,
+          "max": 50.6,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-a50",
+            "wiki-a50"
+          ],
+          "note": "50.50 m (Airforce Technology) vs 50.6 m (Wikipedia)."
+        },
+        "height_m": {
+          "value": 14.8,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-a50"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 75000,
+          "unit": "kg",
+          "min": 61000,
+          "max": 75000,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "aft-a50",
+            "wiki-a50"
+          ],
+          "note": "75,000 kg (Airforce Technology) vs 61,000 kg (Wikipedia / WEG). The lower figure looks like a bare Il-76 airframe."
+        },
+        "mtow_kg": {
+          "value": 190000,
+          "unit": "kg",
+          "min": 170000,
+          "max": 190000,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-a50",
+            "aft-a50"
+          ],
+          "note": "Wikipedia (citing the Worldwide Equipment Guide) gives 170,000 kg on the Il-76M base or 190,000 kg on the Il-76MD base; Airforce Technology says the A-50 is derived from the Il-76MD but lists 170,000 kg. Unresolved between sources."
+        },
+        "rotodome_diameter_m": {
+          "value": 9,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-a50"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 800,
+          "unit": "km/h",
+          "min": 800,
+          "max": 850,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-a50",
+            "wiki-a50"
+          ],
+          "note": "800 km/h (Airforce Technology) vs 850 km/h (Wikipedia)."
+        },
+        "cruise_speed_kmh": {
+          "value": 750,
+          "unit": "km/h",
+          "min": 750,
+          "max": 800,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-a50"
+          ],
+          "note": "Wikipedia gives 750-800 km/h."
+        },
+        "ceiling_m": {
+          "value": 10000,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-a50"
+          ],
+          "note": "Service ceiling 10 km, patrol altitude 5,000-10,000 m (Airforce Technology). Wikipedia lists 15,500 m, which is not credible for an Il-76 derivative and is disregarded."
+        },
+        "combat_radius_km": {
+          "value": 2000,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-a50"
+          ],
+          "note": "Reference radius only: time on patrol at 2,000 km from base is up to 1 h 25 min (baseline A-50). Closer orbits give proportionally more station time; the A-50U has more fuel and so more time on station, by an unpublished amount."
+        },
+        "ferry_range_km": {
+          "value": 5000,
+          "unit": "km",
+          "min": 5000,
+          "max": 7500,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "aft-a50",
+            "wiki-a50"
+          ],
+          "note": "5,000 km maximum flight range (Airforce Technology) vs 7,500 km (Wikipedia). In-flight refuelling is fitted."
+        },
+        "endurance_h": {
+          "value": 7.7,
+          "unit": "h",
+          "min": 4,
+          "max": 7.7,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "aft-a50",
+            "wiki-a50"
+          ],
+          "note": "Maximum endurance 7 h 40 min (Airforce Technology); Wikipedia lists 4 h (probably on-station time at a patrol radius rather than total endurance)."
+        },
+        "time_on_station_h": {
+          "value": 1.4,
+          "unit": "h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-a50"
+          ],
+          "note": "Up to 1 h 25 min on patrol at 2,000 km from base (Airforce Technology, baseline A-50)."
+        },
+        "propulsion": "4 x Soloviev D-30KP turbofans, about 117.7 kN each (Wikipedia). Airforce Technology lists PS-90A engines, which does not match the Russian A-50/A-50U as described elsewhere."
+      },
+      "crew": {
+        "value": 15,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-a50",
+          "wiki-a50"
+        ],
+        "note": "Five flight crew plus ten mission operators. The 14 January 2024 loss was reported with 15 crew killed (TWZ), consistent with this."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-a50"
+        ],
+        "note": "Unarmed; self-defence is by electronic countermeasures. (Wikipedia's specification box lists 23 mm tail guns inherited from the Il-76 data sheet; not corroborated for the A-50U.)"
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "Qualitative judgement, not a sourced figure: Il-76 airframe with a 9 m rotodome; in addition it is a powerful continuous emitter and therefore easy to locate by ESM."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_SHMEL",
+          "count": 1,
+          "note": "Shmel-M (Vega) surveillance radar in a 9 m rotodome, with IFF and fighter-guidance command link. See mission_system for the performance figures found."
+        }
+      ],
+      "mission_system": {
+        "air_target_detection_km": {
+          "value": 650,
+          "unit": "km",
+          "min": 230,
+          "max": 650,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-a50"
+          ],
+          "note": "Wikipedia (citing the US Army Worldwide Equipment Guide) gives up to 650 km against air targets (large, high-altitude targets implied) and says up to 150 targets can be tracked within 230 km (the fighter-size tracking range). No higher-grade source for A-50U ranges could be opened; treat as indicative."
+        },
+        "surface_target_detection_km": {
+          "value": 400,
+          "unit": "km",
+          "min": 300,
+          "max": 400,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-a50"
+          ],
+          "note": "Large targets such as surface ships at 400 km (radar-horizon limited); ground targets 300 km (Wikipedia / WEG)."
+        },
+        "simultaneous_tracks": {
+          "value": 150,
+          "unit": "count",
+          "min": 50,
+          "max": 150,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-a50",
+            "aft-a50"
+          ],
+          "note": "Baseline A-50: 50-60 targets (Airforce Technology). Up to 150 targets within 230 km (Wikipedia / WEG, later versions). TASS says the A-50U tracks \"more targets\" than its predecessor without giving a number."
+        },
+        "fighters_controlled": {
+          "value": 10,
+          "unit": "count",
+          "min": 10,
+          "max": 12,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-a50",
+            "wiki-a50"
+          ],
+          "note": "10-12 fighters guided simultaneously (Airforce Technology); up to 10 (Wikipedia). TASS says the A-50U can guide more fighters than the A-50, number not given."
+        }
+      },
+      "armament": [],
+      "loadouts": [],
+      "notes": "EMPLOYMENT: Provides the look-down air picture that ground radars cannot - low-flying aircraft, cruise missiles and drones - plus command and control and situational awareness for fighters and air-defence batteries (TWZ); it is also tasked against large ground and naval targets and guides strike aircraft to them (TASS). In the Ukraine war A-50Us flew orbits over Belarus, the Sea of Azov and southern Russia; UK Defence Intelligence said in November 2023 that Russia was likely using the A-50 Mainstay D in anticipation of Ukraine fielding Western-supplied combat aircraft, noting it can spot aircraft at longer range than earlier versions (VOA summary), and Ukrainian officials say they also support cruise-missile and drone strike planning (TWZ). In a naval scenario it extends fleet and coastal air-defence warning well beyond the horizon and can detect large surface ships at several hundred kilometres. A-50U UPGRADE: digital mission computers and displays, lighter electronics allowing more fuel and therefore longer range/time on station, satellite navigation, ability to detect \"new types\" of aircraft, more simultaneous tracks and more fighters guided (TASS 2021, 2023); crew rest area and galley (Wikipedia). VULNERABILITY AND LOSSES: this is a high-value, low-density asset. One A-50U was attacked by drone at Machulishchy, Belarus, in February 2023 (appeared largely intact - TWZ). A-50U \"37 red\" was shot down over the Sea of Azov on 14 January 2024 by a Ukrainian Patriot battery in a long-range \"SAMbush\" at the edge of the missile's envelope (confirmed by a US Army officer; TWZ estimated roughly 100 miles); a second, \"42 red\", was shot down over Krasnodar krai on 23 February 2024, by an S-200 according to Ukraine's GUR. Two A-50s were struck at Ivanovo in Operation Spider's Web (June 2025) but were probably non-operational hulks. The Taganrog overhaul plant has also been attacked. FLEET: at most about six A-50U remain; with so few airframes, sustaining even one continuous orbit is demanding (analyst judgement). Rostec's announced restart of A-50U production (2024) is not expected to deliver soon (Defense Express). Performance figures in public sources are thin and inconsistent; the radar ranges recorded here rest on Wikipedia's citation of the US Army Worldwide Equipment Guide and should be cross-checked against the RU_RADAR_SHMEL sensor entry.",
+      "sources": [
+        "wiki-a50",
+        "aft-a50",
+        "defexpress-a50u-production-2024",
+        "tass-a50u-2021",
+        "tass-a50u-2023",
+        "twz-a50-patriot-2024",
+        "kyivindependent-a50-2024",
+        "voa-a50-2023",
+        "twz-a50-machulishchy-2023",
+        "twz-spiderweb-evidence-2025",
+        "wiki-ru-active-aircraft",
+        "wiki-spiders-web"
+      ]
+    },
+    {
+      "id": "RU_HELO_KA27",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "HELO_ASW",
+      "class_name": "Ka-27PL / Ka-27M",
+      "nato_name": "Helix-A",
+      "display_name": "Ka-27PL / Ka-27M Helix-A shipborne ASW helicopter",
+      "variant_modelled": "Ka-27PL with Osminog suite; Ka-27M upgrade (Kopyo-A AESA radar, new acoustic processing) noted where it differs",
+      "role": "Standard shipborne anti-submarine helicopter of the Russian Navy, a compact coaxial-rotor design that fits the small hangars of frigates, destroyers and cruisers. It searches with a dipping sonar, sonobuoys, radar and a magnetic anomaly detector and attacks with one lightweight torpedo, one rocket-propelled missile-torpedo or a load of depth bombs carried in an internal bay. The Ka-27PS (Helix-D) is the search-and-rescue / utility version.",
+      "status": {
+        "in_service": {
+          "value": 63,
+          "unit": "count",
+          "min": 51,
+          "max": 63,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "redsamovar-ka65-2019",
+            "redsamovar-ka27m-2017",
+            "navaltech-ka27"
+          ],
+          "note": "ASW airframes (Ka-27PL + Ka-27M) only. Red Samovar (2019): about 80 Ka-27 in Russian Navy service - 63 Ka-27PL and 16 Ka-27PS; the same site in 2017 gave about 51 PL and 16 PS. Naval Technology (2002): over 60 Ka-27/28 in Russian service. No authoritative current count was found; 2026 losses are not netted out (one Ka-27 reported struck at Yeysk on 15 May 2026; Wikipedia also records one lost with a corvette in November 2026)."
+        },
+        "ka27m_contracted": {
+          "value": 22,
+          "unit": "count",
+          "min": 22,
+          "max": 46,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "redsamovar-ka27m-2017",
+            "wiki-ka27"
+          ],
+          "note": "Two contracts for Ka-27M upgrades: 8 (2013) + 14 (2014) = 22, with a reported plan to modernise 46 (Red Samovar). First deliveries December 2016; series upgrade work from 2017-18, with batches delivered to the Baltic, Pacific and Northern Fleets (TASS, January 2018). Wikipedia states that half the fleet had been modernised by December 2018. The number completed by 2026 is not public."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "redsamovar-ka65-2019"
+          ],
+          "note": "No new production for Russia (Ka-27 family production ended around 2009-2010 with 267 built). The Ka-65 Minoga replacement programme (launched 2014) had not produced a service aircraft in the sources consulted."
+        },
+        "first_commissioned": 1981,
+        "fleets": "All four fleets. Northern: Severomorsk-1. Pacific: Yelizovo and Nikolayevka. Baltic: Donskoye / Chernyakhovsk. Black Sea: Kacha. Embarked on the Navy's hangar-equipped cruisers, destroyers, frigates and corvettes (see the surface platform entries for per-class numbers).",
+        "note": "Entered Soviet naval service on 14 April 1981 (Red Samovar)."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 11.3,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-ka27",
+            "redsamovar-ka27m-2017"
+          ],
+          "note": "Fuselage length. Overall length with rotor blades folded for stowage is 12.25 m, width 3.8 m, height 5.4 m (Airforce Technology, Naval Technology) - the dimensions that matter for ship hangars."
+        },
+        "folded_length_m": {
+          "value": 12.25,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka27",
+            "navaltech-ka27",
+            "redsamovar-ka27m-2017"
+          ]
+        },
+        "wingspan_m": {
+          "value": 15.9,
+          "unit": "m",
+          "min": 15.8,
+          "max": 15.9,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka27",
+            "navaltech-ka27",
+            "wiki-ka27"
+          ],
+          "note": "Main rotor diameter (two three-blade coaxial contra-rotating rotors, no tail rotor): 15.9 m (Airforce Technology / Naval Technology) vs 15.8 m (Wikipedia)."
+        },
+        "height_m": {
+          "value": 5.4,
+          "unit": "m",
+          "min": 5.4,
+          "max": 5.5,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka27",
+            "navaltech-ka27",
+            "wiki-ka27"
+          ],
+          "note": "5.4 m folded (Airforce Technology) vs 5.5 m (Wikipedia)."
+        },
+        "empty_weight_kg": {
+          "value": 6500,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-ka27",
+            "redsamovar-ka27m-2017"
+          ]
+        },
+        "mtow_kg": {
+          "value": 11000,
+          "unit": "kg",
+          "min": 11000,
+          "max": 12000,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "redsamovar-ka27m-2017",
+            "wiki-ka27",
+            "navaltech-ka27",
+            "aft-ka27"
+          ],
+          "note": "Ka-27PL: 11,000 kg maximum, 10,700 kg normal (Red Samovar; Wikipedia gross 11,000 kg). Naval Technology gives 11,500 kg for Ka-27/29; 12,000 kg applies to the Ka-27PS and export Ka-28."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 270,
+          "unit": "km/h",
+          "min": 270,
+          "max": 290,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka27",
+            "navaltech-ka27",
+            "wiki-ka27",
+            "redsamovar-ka27m-2017"
+          ],
+          "note": "270 km/h in Airforce Technology, Naval Technology and Wikipedia; Red Samovar gives 290 km/h."
+        },
+        "cruise_speed_kmh": {
+          "value": 230,
+          "unit": "km/h",
+          "min": 205,
+          "max": 250,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka27",
+            "navaltech-ka27",
+            "wiki-ka27",
+            "redsamovar-ka27m-2017"
+          ],
+          "note": "230 km/h (Airforce Technology, Ka-28); 205 km/h (Wikipedia); 250 km/h (Red Samovar)."
+        },
+        "ceiling_m": {
+          "value": 5000,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-ka27",
+            "redsamovar-ka27m-2017"
+          ],
+          "note": "Service ceiling. Hover ceiling 2,900 m (Airforce Technology, Ka-28)."
+        },
+        "combat_radius_km": {
+          "value": 200,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka27",
+            "navaltech-ka27",
+            "redsamovar-ka27m-2017"
+          ],
+          "note": "Tactical radius 200 km from the ship with about 2 hours on station (Airforce Technology / Naval Technology); Red Samovar gives 2 h 15 min patrol at 200 km."
+        },
+        "ferry_range_km": {
+          "value": 900,
+          "unit": "km",
+          "min": 700,
+          "max": 980,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "redsamovar-ka27m-2017",
+            "wiki-ka27"
+          ],
+          "note": "Ferry 900 km, normal range 700 km (Red Samovar); Wikipedia gives 980 km."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Total endurance not stated in the sources consulted; see time_on_station_h for the usable figure."
+        },
+        "time_on_station_h": {
+          "value": 2,
+          "unit": "h",
+          "min": 2,
+          "max": 2.25,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka27",
+            "navaltech-ka27",
+            "redsamovar-ka27m-2017"
+          ],
+          "note": "Time on patrol at the 200 km tactical radius."
+        },
+        "propulsion": "2 x Klimov (Isotov) TV3-117KM turboshafts, about 1,618-1,660 kW each (later units TV3-117VK / VKR / VMAR); coaxial contra-rotating rotors with folding blades"
+      },
+      "crew": {
+        "value": 3,
+        "unit": "count",
+        "min": 2,
+        "max": 3,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ka27",
+          "aft-ka27"
+        ],
+        "note": "Wikipedia: one to three crew plus two or three specialists depending on variant; Airforce Technology lists 2 (flight crew). Three (pilot, navigator, sonar/systems operator) is the usual ASW complement - the third seat is inferred from the Wikipedia range."
+      },
+      "basing": "shipboard_helo",
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No external weapon hardpoints on the Ka-27PL in the sources consulted: stores are carried in a heated internal weapons bay in the lower fuselage (the Ka-29 assault variant has four external stations)."
+      },
+      "payload_kg": {
+        "value": 800,
+        "unit": "kg",
+        "min": 800,
+        "max": 2000,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "aft-ka27",
+          "navaltech-ka27",
+          "redsamovar-ka65-2019"
+        ],
+        "note": "Combat payload 800 kg quoted for the Ka-28 ASW version by Airforce Technology (1,800 kg in the summary table applies to the Ka-29); Red Samovar gives an \"offensive load\" of 2 t for the family. One 400 mm torpedo or six to eight 250 kg-class depth bombs is the practical limit."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Qualitative judgement, not a sourced figure: conventional metal airframe with two large exposed coaxial rotors."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_OSMINOG",
+          "count": 1,
+          "note": "Osminog search-and-sighting suite: Initsiativa-2KM surface-search radar, VGS-3 dipping sonar, operator display and computer (Red Samovar). Ka-27M replaces the radar with the Kopyo-A AESA (search area quoted as growing from 180 km to 250 km; tracks 10 targets) within a new \"Bumerang\" suite by Phazotron-NIIR. Wikipedia calls the Ka-27M radar \"FH-A\"."
+        },
+        {
+          "sensor_id": "RU_SONAR_VGS3",
+          "count": 1,
+          "note": "VGS-3 Ros-V dipping sonar: transducer about 100 kg, lowered to 150 m; submarine detection quoted at up to 20 km (Red Samovar - optimistic, conditions unstated). Ka-27M: Ros-VME, tracks three targets."
+        },
+        {
+          "sensor_id": "RU_MAD_APM73",
+          "count": 1,
+          "note": "APM-73V towed magnetic anomaly detector on an 85 m cable; fitted INSTEAD of the dipping sonar, not alongside it (Red Samovar). Ka-27M has a fixed MMS-27 boom. Id coined here (not in roster)."
+        }
+      ],
+      "search_performance": {
+        "target_max_depth_m": {
+          "value": 500,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka27",
+            "navaltech-ka27"
+          ],
+          "note": "Designed to detect, track and attack submarines down to 500 m depth moving at up to 75 km/h, in up to sea state 5, by day or night."
+        },
+        "target_max_speed_kmh": {
+          "value": 75,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka27",
+            "navaltech-ka27"
+          ]
+        },
+        "dipping_depth_m": {
+          "value": 150,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "redsamovar-ka27m-2017"
+          ]
+        },
+        "dipping_sonar_detection_km": {
+          "value": 20,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "redsamovar-ka27m-2017"
+          ],
+          "note": "Single secondary source; almost certainly a best-case figure against a noisy or cooperative target. Do not use as a typical detection range."
+        }
+      },
+      "armament": [
+        {
+          "weapon_id": "RU_TORP_UMGT1",
+          "launcher": "internal weapons bay",
+          "rounds": {
+            "value": 1,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-ka27",
+              "redsamovar-ka27m-2017",
+              "aft-ka27"
+            ],
+            "note": "One homing torpedo: AT-1M / AT-1MV, VTT-1 or UMGT-1 Orlan."
+          }
+        },
+        {
+          "weapon_id": "RU_TORP_APR3",
+          "launcher": "internal weapons bay",
+          "rounds": {
+            "value": 1,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-ka27",
+              "redsamovar-ka27m-2017",
+              "aft-ka27"
+            ],
+            "note": "One rocket-propelled missile-torpedo as the alternative to a torpedo. The sources consulted name the APR-2 Yastreb, predecessor of the roster's APR-3; APR-3 carriage by the Ka-27 is not confirmed in those sources."
+          }
+        },
+        {
+          "weapon_id": "RU_ASW_PLAB250",
+          "launcher": "internal weapons bay",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "min": 6,
+            "max": 10,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ka27",
+              "redsamovar-ka27m-2017",
+              "aft-ka27"
+            ],
+            "note": "Six to eight PLAB-250-120 depth bombs (Wikipedia, Red Samovar) or Zagon / Zagon-2 guided ASW bombs; Airforce Technology says ten PLAB-250-120 plus two OMAB marker bombs. A single nuclear depth bomb was an alternative. Id coined here (not in roster)."
+          }
+        },
+        {
+          "weapon_id": "RU_SONOBUOY_RGB",
+          "launcher": "internal bay / dispenser",
+          "rounds": {
+            "value": 36,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ka27",
+              "redsamovar-ka27m-2017"
+            ],
+            "note": "Up to 36 RGB-NM / RGB-NM-1 sonobuoys with the A-100 Pakhra receiver (Ka-27PL); Ka-27M uses RGB-16MK buoys with the Kema system. Carried INSTEAD of weapons."
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASW_DIP_TORPEDO",
+          "name": "Dipping-sonar hunter with one torpedo",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "RU_TORP_UMGT1",
+              "count": 1
+            }
+          ],
+          "basis": "Stated by Wikipedia, Red Samovar and Airforce Technology (one homing torpedo).",
+          "sources": [
+            "wiki-ka27",
+            "redsamovar-ka27m-2017",
+            "aft-ka27"
+          ]
+        },
+        {
+          "id": "ASW_KILLER_APR",
+          "name": "Killer with one APR missile-torpedo",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "RU_TORP_APR3",
+              "count": 1
+            }
+          ],
+          "basis": "Stated by Wikipedia / Red Samovar (APR-2 Yastreb) and Airforce Technology (\"one torpedo rocket\").",
+          "sources": [
+            "wiki-ka27",
+            "redsamovar-ka27m-2017",
+            "aft-ka27"
+          ]
+        },
+        {
+          "id": "ASW_SONOBUOY_SEARCH",
+          "name": "Sonobuoy search (no weapons)",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "RU_SONOBUOY_RGB",
+              "count": 36
+            }
+          ],
+          "basis": "Stated by Wikipedia and Red Samovar (up to 36 RGB-NM-1).",
+          "sources": [
+            "wiki-ka27",
+            "redsamovar-ka27m-2017"
+          ]
+        },
+        {
+          "id": "ASW_DEPTH_BOMBS",
+          "name": "Depth-bomb attack",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASW_PLAB250",
+              "count": 8
+            }
+          ],
+          "basis": "Stated by Wikipedia and Red Samovar (six to eight PLAB-250-120 or Zagon guided bombs).",
+          "sources": [
+            "wiki-ka27",
+            "redsamovar-ka27m-2017"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT: The key limitation is that a Ka-27PL carries ONE type of store per sortie - a torpedo, or a missile-torpedo, or depth bombs, or sonobuoys (Red Samovar) - and the MAD displaces the dipping sonar. The helicopters therefore normally work in pairs as hunter-killer teams (Wikipedia): one searches with sonar or buoys, the other carries the weapon. A ship that embarks a single helicopter cannot form such a pair on its own, so its organic ASW air capability is weaker than the airframe count suggests (analyst judgement). Tactical radius is about 200 km with roughly 2 hours on station. The design envelope is submarines down to 500 m at up to 75 km/h, sea state 5, day or night (Airforce/Naval Technology). The helicopter has a data link to pass contacts to other helicopters and to the ship; on Admiral Nakhimov the embarked Ka-27M are described as cueing the ship's long-range ASW missiles beyond its own sonar horizon (Military Watch - low-reliability source). Ka-27M: Kopyo-A AESA radar able to track multiple surface contacts and low-flying aircraft, new acoustic processor with automatic classification, RGB-16MK buoys, fixed MAD boom, new tactical displays, and an electronic self-defence suite (unconfirmed, possibly President-S); airframe and engines unchanged. The baseline Ka-27PL/PS have no self-defence systems (Red Samovar). OTHER ROLES: TASS describes the Ka-27 family as also tasked with air reconnaissance at sea and with detecting and tracking surface ships; the sources consulted do not give data-link details, and the radar search area quoted is about 180 km (250 km Ka-27M) against unspecified targets. COMBAT RECORD / LOSSES: a Ka-29 was reportedly shot down by a Russian Pantsir-S1 over Crimea on 21 June 2024; a Ka-27 was reported struck by Ukrainian drones at Yeysk on 15 May 2026 (Ukrinform); Wikipedia records a Ka-27 lost aboard the corvette Merkury, sunk by Ukrainian uncrewed surface vessels at Benghazi on 22 November 2026 (single encyclopedic source - verify). Admiral Nakhimov was reported in July 2026 to have embarked three Ka-27M (Military Watch). ROSTER NOTE: roster sensor id RU_RADAR_OSMINOG covers both the Osminog suite (whose radar is Initsiativa-2KM) and the Ka-27M Kopyo-A; roster sonobuoy id RU_SONOBUOY_RGB lists RGB-16/41/48 whereas the Ka-27PL sources name RGB-NM-1.",
+      "sources": [
+        "wiki-ka27",
+        "redsamovar-ka27m-2017",
+        "redsamovar-ka65-2019",
+        "navaltech-ka27",
+        "aft-ka27",
+        "militarywatch-nakhimov-ka27m-2026",
+        "tass-ka27m-2018",
+        "ukrinform-yeysk-2026",
+        "wiki-ru-naval-aviation"
+      ]
+    },
+    {
+      "id": "RU_HELO_KA31",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "HELO_AEW",
+      "class_name": "Ka-31 / Ka-31R",
+      "nato_name": "Helix-B (AEW)",
+      "display_name": "Ka-31 / Ka-31R Helix AEW radar-picket helicopter",
+      "variant_modelled": "Ka-31R (Russian Navy) with E-801M Oko radar",
+      "role": "Shipborne airborne early warning (radar picket) helicopter based on the Ka-29 airframe. A large planar radar antenna folds flat under the fuselage and is lowered and rotated in flight to give 360-degree surveillance of low-flying aircraft, sea-skimming missiles and surface ships beyond the ship's radar horizon; the picture is passed to the ship by data link. It was designed for Admiral Kuznetsov, but Russia bought almost none: the main users are India and China.",
+      "status": {
+        "in_service": {
+          "value": 2,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-ka31",
+            "redsamovar-ka31r-2020"
+          ],
+          "note": "Russian Navy: two Ka-31R (serials 90 Red and 91 Red), delivered June and August 2012 against a 2008 order placed for the cancelled Mistral-class ships; transferred in March 2020 from the Yeysk training centre to the 318th composite regiment at Kacha, Black Sea Fleet. Both sources are secondary (Wikipedia and a specialist blog) but agree. Current serviceability unknown. Export: India 14, China 9."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-ka31",
+            "redsamovar-ka31r-2020"
+          ],
+          "note": "No Russian Navy orders beyond the two (one option not known to have been taken up). The land-based Ka-35 derivative for the ground forces exists as two prototypes, accepted in 2015 with no production contract in the sources consulted. India suspended talks for further Ka-31s in May 2022."
+        },
+        "first_commissioned": 1995,
+        "fleets": "Black Sea Fleet (Kacha, Crimea), land-based; no standing embarked AEW detachment",
+        "note": "Declared fit for service in 1995 after trials aboard Admiral Kuznetsov in 1990-91; a Soviet order for eight was cancelled after 1991. Kamov-owned prototypes sailed on Kuznetsov deployments. Russian service deliveries only in 2012."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 11.25,
+          "unit": "m",
+          "min": 11.25,
+          "max": 11.6,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka31",
+            "wiki-ka31",
+            "redsamovar-ka31r-2020"
+          ],
+          "note": "Fuselage length 11.25 m (Airforce Technology, Wikipedia); Red Samovar gives 11.60 m. Overall length 12.5 m."
+        },
+        "folded_length_m": {
+          "value": 12.5,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka31",
+            "wiki-ka31"
+          ]
+        },
+        "wingspan_m": {
+          "value": 15.9,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka31",
+            "wiki-ka31"
+          ],
+          "note": "Main rotor diameter (two coaxial contra-rotating rotors)."
+        },
+        "height_m": {
+          "value": 5.6,
+          "unit": "m",
+          "min": 5.5,
+          "max": 5.6,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka31",
+            "wiki-ka31"
+          ],
+          "note": "5.6 m (Airforce Technology, Wikipedia); 5.5 m (Red Samovar)."
+        },
+        "empty_weight_kg": {
+          "value": 5520,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "redsamovar-ka31r-2020"
+          ]
+        },
+        "mtow_kg": {
+          "value": 12200,
+          "unit": "kg",
+          "min": 12200,
+          "max": 12500,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka31",
+            "wiki-ka31",
+            "redsamovar-ka31r-2020"
+          ],
+          "note": "12,200 kg (Airforce Technology) vs 12,500 kg (Wikipedia gross weight; Red Samovar)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 250,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka31",
+            "wiki-ka31",
+            "redsamovar-ka31r-2020"
+          ]
+        },
+        "cruise_speed_kmh": {
+          "value": 220,
+          "unit": "km/h",
+          "min": 205,
+          "max": 220,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "redsamovar-ka31r-2020",
+            "wiki-ka31"
+          ],
+          "note": "220 km/h (Red Samovar) vs 205 km/h (Wikipedia)."
+        },
+        "patrol_speed_kmh": {
+          "value": 100,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka31"
+          ],
+          "note": "Speed while on radar patrol with the antenna deployed."
+        },
+        "ceiling_m": {
+          "value": 3500,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka31",
+            "wiki-ka31",
+            "redsamovar-ka31r-2020"
+          ],
+          "note": "Maximum operating / patrol altitude; the radar is usable from 5 m to 3,500 m. A higher absolute ceiling is not stated in the sources consulted."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No patrol-radius figure in the sources consulted. As a radar picket it orbits near the task group; 600 km range and 2.5 h patrol endurance bound the problem."
+        },
+        "ferry_range_km": {
+          "value": 600,
+          "unit": "km",
+          "min": 600,
+          "max": 680,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka31",
+            "wiki-ka31",
+            "redsamovar-ka31r-2020"
+          ],
+          "note": "600 km with the antenna stowed (Airforce Technology, Wikipedia); 680 km (Red Samovar)."
+        },
+        "endurance_h": {
+          "value": 2.5,
+          "unit": "h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka31",
+            "wiki-ka31"
+          ],
+          "note": "Patrol endurance, quoted by Wikipedia as on-station loiter at 3,500 m."
+        },
+        "propulsion": "2 x Klimov TV3-117VMAR turboshafts, 1,633 kW each (2,200 hp take-off rating); TA-8Ka auxiliary power unit drives the radar and antenna"
+      },
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-ka31",
+          "wiki-ka31",
+          "redsamovar-ka31r-2020"
+        ],
+        "note": "Pilot and navigator/radar operator. There are no on-board fighter controllers; the helicopter cannot process and exploit its own radar picture and relays it to the ship (Wikipedia)."
+      },
+      "basing": "shipboard_helo",
+      "hardpoints": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-ka31"
+        ],
+        "note": "Unarmed: no armament is listed in any source consulted."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Qualitative judgement, not a sourced figure: Ka-29-size airframe; with the 6 m planar antenna deployed and rotating, both radar cross-section and electronic signature increase."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_E801",
+          "count": 1,
+          "note": "E-801M Oko (NNIIRT, Nizhny Novgorod), L-band planar array about 6 m x 1 m (6 m2, 96 modules), mechanically rotated at 6 rpm with electronic elevation scan, 360-degree coverage; deploys in about two minutes. See mission_system for performance."
+        }
+      ],
+      "mission_system": {
+        "air_target_detection_km": {
+          "value": 110,
+          "unit": "km",
+          "min": 110,
+          "max": 150,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-ka31",
+            "redsamovar-ka31r-2020",
+            "aft-ka31"
+          ],
+          "note": "Fighter-size target: 110 km (Wikipedia, Red Samovar) vs \"up to 150 km\" (Airforce Technology). Manufacturer-origin figures."
+        },
+        "surface_target_detection_km": {
+          "value": 200,
+          "unit": "km",
+          "min": 100,
+          "max": 200,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-ka31",
+            "redsamovar-ka31r-2020",
+            "aft-ka31"
+          ],
+          "note": "Ship-size target: 200 km (Wikipedia, Red Samovar); Airforce Technology gives 100-200 km. Radar-horizon limited from 3,500 m."
+        },
+        "simultaneous_tracks": {
+          "value": 40,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka31",
+            "wiki-ka31",
+            "redsamovar-ka31r-2020"
+          ],
+          "note": "All three sources agree on 40."
+        },
+        "datalink_range_km": {
+          "value": 400,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-ka31"
+          ],
+          "note": "Wikipedia: 16-channel digital communications equipment with a range of up to 250 miles (400 km)."
+        }
+      },
+      "armament": [],
+      "loadouts": [],
+      "notes": "EMPLOYMENT: A radar picket, not an AEW&C platform: two crew, no controllers, automatic track extraction and relay of up to 40 tracks to the ship, where the fighter control and weapon assignment are done. Patrol profile is slow (about 100 km/h) at up to 3,500 m for about 2.5 hours, so one helicopter gives only brief coverage and continuous cover needs several airframes. Against a fighter-size target the detection range is 110-150 km and against ships up to 200 km - a large improvement on a ship's own horizon against sea-skimmers, but far below fixed-wing AEW. RUSSIAN SERVICE REALITY: the roster lists this as a Russian platform, but the Russian Navy has only two Ka-31R, land-based at Kacha in Crimea and not assigned to any ship's air group in the sources consulted; the Kirov-class was designed to be able to embark the type but is reported with Ka-27M only. A wargame should therefore treat organic AEW for Russian task groups as essentially absent, with at most one or two Ka-31R available in the Black Sea. The land-based Ka-35 derivative (ground-surveillance radar, up to 80 tracks) was used in Syria in 2016. The Project 23900 LHDs under construction are listed as future Ka-31 carriers (Wikipedia). EXPORT: India operates 14 from carriers and Talwar-class frigates; China bought 9 in 2010-11.",
+      "sources": [
+        "wiki-ka31",
+        "aft-ka31",
+        "redsamovar-ka31r-2020",
+        "wiki-project23900",
+        "militarywatch-nakhimov-ka27m-2026"
+      ]
+    },
+    {
+      "id": "RU_HELO_KA52K",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "HELO_ATTACK",
+      "class_name": "Ka-52K",
+      "nato_name": null,
+      "display_name": "Ka-52K Katran shipborne attack helicopter",
+      "variant_modelled": "Ka-52K pre-series standard (folding rotors and stub wings, four pylons)",
+      "role": "Navalised version of the Ka-52 Alligator two-seat coaxial attack helicopter, developed to arm the Mistral-class amphibious assault ships Russia ordered from France and never received. It provides fire support for amphibious landings with a 30 mm cannon, anti-tank missiles and rockets, and is intended to carry anti-ship missiles. As of the sources consulted it exists only as a handful of pre-series aircraft; it is not in squadron service.",
+      "status": {
+        "in_service": {
+          "value": 4,
+          "unit": "count",
+          "min": 0,
+          "max": 4,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-ka52",
+            "redsamovar-ka52k-2017"
+          ],
+          "note": "Four pre-series Ka-52K were in evaluation with the Navy as of 2017 (Wikipedia; Red Samovar). No evidence of series deliveries or of an operational unit was found; the helicopter was declared to have passed all tests and to be ready for serial production in September 2020 (Wikipedia). Treat as trials aircraft, hence min 0 for \"operational\"."
+        },
+        "building_or_planned": {
+          "value": 32,
+          "unit": "count",
+          "min": 24,
+          "max": 40,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-ru-ka52",
+            "wiki-ka52",
+            "redsamovar-ka52k-2017"
+          ],
+          "note": "A 2014 Ministry of Defence contract for 32 Ka-52K for the Mistral air groups is reported by Russian Wikipedia; English Wikipedia describes four ordered with an option for 28 more and a stated Navy need for at least 40; Red Samovar says 24 on order. Status after the Mistral cancellation is unclear, and Russian Helicopters said in 2017 only that the Ka-52K was its priority offer to the Navy. Likely tied to the two Project 23900 LHDs, the first of which is not expected to be delivered before 2028."
+        },
+        "first_commissioned": null,
+        "fleets": "None (trials). Intended for Project 23900 Ivan Rogov-class LHDs (Pacific and Black Sea Fleets); deck trials aboard Admiral Kuznetsov",
+        "note": "First flight 7 March 2015. Not formally in operational service as of the sources consulted. Egypt's 46 Ka-52s, which fly from the two ex-Russian Mistrals, are land-based-standard aircraft, not Ka-52K."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 16,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka52",
+            "wiki-ru-ka52"
+          ],
+          "note": "Base Ka-52 figure (rotors turning); fuselage 14.2 m. Ka-52K-specific stowed dimensions with blades and wings folded are not published in the sources consulted."
+        },
+        "wingspan_m": {
+          "value": 14.5,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka52",
+            "wiki-ru-ka52"
+          ],
+          "note": "Main rotor diameter (two three-blade coaxial rotors), base Ka-52. Stub-wing span is 7.3 m on the Ka-52; the Ka-52K has shorter, folding wings."
+        },
+        "height_m": {
+          "value": 4.9,
+          "unit": "m",
+          "min": 4.9,
+          "max": 5,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka52",
+            "wiki-ru-ka52"
+          ],
+          "note": "4.9 m (Airforce Technology) / 5 m (Russian Wikipedia), base Ka-52."
+        },
+        "mtow_kg": {
+          "value": 10800,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "aft-ka52",
+            "wiki-ru-ka52"
+          ],
+          "note": "Base Ka-52 maximum take-off weight. The Ka-52K has reinforced landing gear, folding mechanisms and additional corrosion protection, so its weights will differ; no Ka-52K-specific figure was found in the sources consulted."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 300,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka52",
+            "wiki-ru-ka52"
+          ],
+          "note": "Base Ka-52 (never-exceed 310 km/h). Not confirmed separately for the Ka-52K."
+        },
+        "cruise_speed_kmh": {
+          "value": 260,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka52",
+            "wiki-ru-ka52"
+          ],
+          "note": "Base Ka-52."
+        },
+        "ceiling_m": {
+          "value": 5500,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka52",
+            "wiki-ru-ka52"
+          ],
+          "note": "Dynamic (service) ceiling, base Ka-52; hover ceiling 4,000 m."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No radius figure in the sources consulted. Practical range is 460 km (base Ka-52), implying a combat radius well under 200 km with loiter - an inference, not a sourced figure."
+        },
+        "ferry_range_km": {
+          "value": 1110,
+          "unit": "km",
+          "min": 460,
+          "max": 1110,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-ka52",
+            "wiki-ru-ka52"
+          ],
+          "note": "Ferry range 1,110 km with external tanks; practical range on internal fuel 460 km (base Ka-52)."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public endurance figure seen in the sources consulted."
+        },
+        "propulsion": "2 x Klimov VK-2500 turboshafts, 2,400 hp take-off rating each, FADEC; coaxial contra-rotating rotors (folding on the Ka-52K)"
+      },
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-ka52",
+          "wiki-ru-ka52",
+          "wiki-ka52"
+        ],
+        "note": "Side-by-side, K-37-800M ejection seats."
+      },
+      "basing": "shipboard_helo",
+      "hardpoints": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ka52",
+          "wiki-ru-ka52"
+        ],
+        "note": "Four underwing pylons on the Ka-52K because of the shorter folding stub wings, against six on current land-based Ka-52s. Payload about 2,000 kg on four hardpoints (Russian Wikipedia, base Ka-52 figure). Only encyclopedic sources state the pylon count."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Qualitative judgement, not a sourced figure: conventional attack-helicopter airframe with coaxial rotors and external stores."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_ARBALET",
+          "count": 1,
+          "note": "Phazotron FH01 Arbalet (Myech-1U) radar, as on the army Ka-52 (described by Airforce Technology as a millimetre-wave radar with separate antennas for air and ground targets). An AESA derived from the Zhuk-AE with longer range was originally planned for the Katran, but Phazotron's helicopter chief designer said in 2012 it would receive the same FH01 (Russian Wikipedia); English Wikipedia still describes a longer-range radar as planned. Detection ranges not published in the sources consulted. Also an OES-52 electro-optical turret (smaller than the Ka-52's GOES-451) and Vitebsk / President-S self-protection. Id coined here (not in roster)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_GUN_2A42",
+          "launcher": "NPPU-80 movable mount",
+          "rounds": {
+            "value": 460,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-ka52",
+              "wiki-ru-ka52",
+              "redsamovar-ka52k-2017",
+              "aft-ka52"
+            ],
+            "note": "30 mm 2A42 automatic cannon with 460 rounds (base Ka-52 figure). Id coined here (not in roster)."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_VIKHR",
+          "launcher": "underwing pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Vikhr-1 anti-tank missiles (range 8-10 km per Airforce Technology) and 9M120-1 Ataka are the standard Ka-52 guided weapons; the load on the Ka-52K's four pylons is not published in the sources consulted. Id coined here (not in roster)."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH35",
+          "launcher": "inboard underwing pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Planned / claimed, not confirmed operational: see notes. No count published."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH31",
+          "launcher": "inboard underwing pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Claimed in a 2017 Russian statement (via Russian Wikipedia) only; not confirmed. No count published."
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "CAS_ATGM",
+          "name": "Amphibious fire support (cannon, anti-tank missiles, rockets)",
+          "role": "ATTACK",
+          "weapons": [
+            {
+              "weapon_id": "RU_GUN_2A42",
+              "count": 1
+            },
+            {
+              "weapon_id": "RU_ASM_VIKHR",
+              "count": null
+            }
+          ],
+          "basis": "Standard Ka-52 weapons (2A42 cannon, Vikhr / Ataka ATGMs, 80 mm S-8 rockets in B8V-20 pods, Igla-V air-to-air missiles) per Airforce Technology and Wikipedia; missile count on the Ka-52K's four pylons is not published and is left null.",
+          "sources": [
+            "aft-ka52",
+            "wiki-ka52",
+            "redsamovar-ka52k-2017"
+          ]
+        },
+        {
+          "id": "ASUW_KH35",
+          "name": "Anti-ship strike (Kh-35U) - PLANNED / UNCONFIRMED",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH35",
+              "count": null
+            }
+          ],
+          "basis": "Analyst caution: a 2017 Russian claim (via Russian Wikipedia) says the Katran is the only helicopter able to carry Kh-31 and Kh-35 missiles; Red Samovar says carriage of Kh-35UV and Kh-38M \"seems confirmed\"; English Wikipedia says Kh-35 and Kh-38 were planned but not yet integrated. No source consulted documents a live firing or operational clearance. Model only as an optional / future capability; two missiles on the inboard pylons would be an assumption.",
+          "sources": [
+            "wiki-ru-ka52",
+            "wiki-ka52",
+            "redsamovar-ka52k-2017"
+          ]
+        }
+      ],
+      "notes": "STATUS IS THE HEADLINE: the Ka-52K is a programme orphaned by the cancellation of the Mistral deal (2015). Four pre-series aircraft were built and tested; two deployed aboard Admiral Kuznetsov for the 2016-17 Syria cruise, where the Hermes-A long-range guided missile (15-20 km class) was reportedly tested, and deck trials were described as \"not entirely satisfactory\" with modifications expected (Russian Wikipedia; Red Samovar). The type was declared ready for serial production in September 2020, and is listed in the air group of the two Project 23900 LHDs laid down at the Zaliv shipyard in July 2020 (up to 30 helicopters each including Ka-27, Ka-29, Ka-31 and Ka-52K); Ivan Rogov was reported in 2024 as due for trials by end-2027 and delivery in Q3 2028 (Wikipedia). A 2019 report said the Ka-52K would also join the aviation fit of Project 11711 landing ships. Until an LHD commissions there is no ship for an operational Ka-52K unit, so a present-day (2026) order of battle should NOT include embarked Ka-52K; treat it as a projected capability. NAVAL CHANGES versus the Ka-52: folding rotor blades, shorter folding stub wings with four instead of six pylons, strengthened undercarriage, extra corrosion protection, OES-52 electro-optical turret, pod-mounted self-protection jammer. PERFORMANCE figures recorded here are those of the land-based Ka-52 because no Ka-52K-specific figures were found in the sources consulted. ANTI-SHIP ROLE: Kh-35U (and Kh-31 / Kh-38) carriage is claimed or planned but unverified; the original plan for a larger AESA radar to target such missiles was reportedly dropped in favour of the army FH01 Arbalet, which would limit self-targeting range. COMBAT RECORD of the family: the land-based Ka-52 has been used very heavily in Ukraine with heavy losses (a 40th loss was reported in August 2023, per reporting cited by Wikipedia); the Ka-52M upgrade adds the LMUR (Izdeliye 305) missile with a range of about 14.5 km. EXPORT interest: China was reported in 2021 to be considering 36 Ka-52K for Type 075 LHDs (SCMP via Wikipedia); nothing further in the sources consulted.",
+      "sources": [
+        "wiki-ka52",
+        "wiki-ru-ka52",
+        "redsamovar-ka52k-2017",
+        "aft-ka52",
+        "wiki-project23900",
+        "ria-ka52k-2017"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-tu95",
+      "title": "Tupolev Tu-95",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-95",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-tu95",
+      "title": "Tu-95 Bear strategic bomber (project page)",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/tu95bear/",
+      "published": "2007-09-20",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "russianforces-aviation",
+      "title": "Strategic aviation",
+      "publisher": "Russian Strategic Nuclear Forces (russianforces.org, Pavel Podvig)",
+      "url": "http://russianforces.org/aviation/",
+      "published": "2021-08-07",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "bulletin-nn-russia-2025",
+      "title": "Russian nuclear weapons, 2025 (Nuclear Notebook)",
+      "publisher": "Bulletin of the Atomic Scientists / Federation of American Scientists",
+      "url": "https://thebulletin.org/premium/2025-05/russian-nuclear-weapons-2025/",
+      "published": "2025-05",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-kh101",
+      "title": "Kh-101 / Kh-102",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/kh-101-kh-102/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-kh55",
+      "title": "Kh-55 (AS-15 Kent)",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/kh-55/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "twz-spiderweb-evidence-2025",
+      "title": "Firm evidence of Russian aircraft losses after Ukrainian drone strikes",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/firm-evidence-of-russian-aircraft-losses-after-ukrainian-drone-strikes",
+      "published": "2025-06-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "defexpress-tu95-count-2026",
+      "title": "How many Tu-95MS do the Russians have left after the first crash of such a strategic bomber in 11 years (Ukrainian-language article)",
+      "publisher": "Defense Express",
+      "url": "https://defence-ua.com/news/skilki_u_rashistiv_zalishilos_tu_95ms_pislja_pershogo_za_11_rokiv_padinnja_takogo_strategichnogo_bombarduvalnika-24373.html",
+      "published": "2026-09-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "apa-bear-tr",
+      "title": "Tupolev Tu-95 and Tu-142 Bear (Technical Report APA-TR-2007-0706, Dr Carlo Kopp)",
+      "publisher": "Air Power Australia",
+      "url": "https://www.ausairpower.net/APA-Bear.html",
+      "published": "2012-04",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-spiders-web",
+      "title": "Operation Spider's Web",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Operation_Spider%27s_Web",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "barentsobserver-olenya-2025",
+      "title": "Satellite images from Olenya show 4 strategic bombers destroyed",
+      "publisher": "The Barents Observer",
+      "url": "https://www.thebarentsobserver.com/security/satellite-images-from-olenya-show-4-strategic-bombers-destroyed/431046/",
+      "published": "2025-06-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-engels-dyagilevo-2022",
+      "title": "Ukraine modified Soviet-era jet drones to hit bomber bases, Russia claims",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/ukraine-modified-soviet-era-jet-drones-to-hit-bomber-bases-russia-claims",
+      "published": "2022-12-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-tu95",
+      "title": "Tu-95 Bear (Russian and Soviet nuclear forces guide)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/bomber/tu-95.htm",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-tu160",
+      "title": "Tupolev Tu-160",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-160",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-tu160",
+      "title": "Tu-160 Blackjack strategic bomber (project page)",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/tu160/",
+      "published": "2022-03-11",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-tu160",
+      "title": "Tu-160 Blackjack (Russian and Soviet nuclear forces guide)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/bomber/tu-160.htm",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "newsweek-tupolev-2025",
+      "title": "Russia is struggling to build warplanes",
+      "publisher": "Newsweek",
+      "url": "https://www.newsweek.com/russia-aircraft-tupolev-2092522",
+      "published": "2025-07-03",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-ru-active-aircraft",
+      "title": "List of active Russian military aircraft (figures attributed there to FlightGlobal World Air Forces 2025)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_active_Russian_military_aircraft",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-tu142",
+      "title": "Tupolev Tu-142",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-142",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "armyrec-tu142mk-2018",
+      "title": "Beriev plant hands over another upgraded Tu-142MK to Russian Navy (TASS report)",
+      "publisher": "Army Recognition / Navy Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2018/beriev-plant-hands-over-another-upgraded-tu-142mk-to-russian-navy",
+      "published": "2018-11-21",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-tu142-svp24-2018",
+      "title": "Russian Navy to upgrade Tu-142 MPA with SVP-24 targeting system (TASS report)",
+      "publisher": "Army Recognition / Navy Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2018/russian-navy-to-upgrade-tu-142-mpa-with-svp-24-targeting-system",
+      "published": "2018-08-27",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "redstar-tu142mz",
+      "title": "Tu-142MZ patrol anti-submarine aircraft",
+      "publisher": "RedStar.gr",
+      "url": "https://www.redstar.gr/en/russian-aerial-means/aircraft/tupolev/tu-142mz-patrol-anti-submarine-aircraft.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "thaimil-tu142-2021",
+      "title": "Tu-142M/MR/MZ long-range anti-submarine aircraft (compilation citing Navy Recognition, militaryrussia.ru, ausairpower.net)",
+      "publisher": "Thai Military and Asian Region (blog)",
+      "url": "https://thaimilitaryandasianregion.wordpress.com/2021/12/09/tu-142m-mr-mz-long-range-anti-submarine-aircraft/",
+      "published": "2021-12-09",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "airwar-tu142",
+      "title": "Tu-142 (Russian-language encyclopedia entry)",
+      "publisher": "airwar.ru (Ugolok Neba)",
+      "url": "http://www.airwar.ru/enc/sea/tu142.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "kyivindependent-tu142-taganrog-2026",
+      "title": "Ukrainian drones destroy two Russian Tu-142 long-range bombers, Iskander missile system (video)",
+      "publisher": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/ukrainian-drones-destroy-two-russian-tu-142-long-range-bombers-iskander-missile-system-releases-video/",
+      "published": "2026-05-30",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "trenchart-tu142-2026",
+      "title": "Ukraine keeps blowing up Russia's ... (Taganrog Tu-142 strike analysis, David Axe)",
+      "publisher": "Trench Art (Substack)",
+      "url": "https://www.trenchart.us/p/ukraine-keeps-blowing-up-russias",
+      "published": "2026-05-30",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-il38",
+      "title": "Ilyushin Il-38",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-38",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-il38",
+      "title": "Il-38 May",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ac/row/il-38.htm",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-il38n-2017",
+      "title": "Russian Navy to receive about 30 upgraded Il-38 maritime patrol aircraft (TASS report)",
+      "publisher": "Army Recognition / Navy Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2017/russian-navy-to-receive-about-30-upgraded-il-38-maritime-patrol-aircraft",
+      "published": "2017-02-05",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "defexpress-il38n-yeysk-2025",
+      "title": "Ukrainian strike on Russia's Il-38N aircraft cleared way for submarine attack in Novorossiysk",
+      "publisher": "Defense Express",
+      "url": "https://en.defence-ua.com/news/ukrainian_strike_on_russias_il_38n_aircraft_cleared_way_for_submarine_attack_in_novorossiysk_video-16908.html",
+      "published": "2025-12-24",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-ru-naval-aviation",
+      "title": "Russian Naval Aviation",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_Naval_Aviation",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-a50",
+      "title": "Beriev A-50",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Beriev_A-50",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-a50",
+      "title": "A-50 Mainstay airborne early warning and control aircraft (project page)",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/a50/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "defexpress-a50u-production-2024",
+      "title": "Rostec wants to resume production of A-50U AEW&C systems but new aircraft won't be ready any soon, history shows",
+      "publisher": "Defense Express",
+      "url": "https://en.defence-ua.com/industries/rostec_wants_to_resume_production_of_a_50u_aewc_systems_but_new_aircraft_wont_be_ready_any_soon_history_shows-9703.html",
+      "published": "2024-03-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-a50u-2021",
+      "title": "Upgraded A-50U delivered to Russian Aerospace Forces (seventh aircraft)",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1382183",
+      "published": "2021-12-29",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-a50u-2023",
+      "title": "Rostec delivers upgraded A-50U to Russian Aerospace Force",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1678869",
+      "published": "2023-09-22",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-a50-patriot-2024",
+      "title": "U.S. Army officer confirms Russian A-50 radar jet was shot down with Patriot missile",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/land/u-s-army-officer-confirms-russian-a-50-radar-jet-was-shot-down-with-patriot-missile",
+      "published": "2024-06-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "kyivindependent-a50-2024",
+      "title": "Russian A-50 plane shot down over Azov Sea, military says",
+      "publisher": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/russian-a50-plane-shot-down-over-azov-sea-military-says/",
+      "published": "2024-02-23",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "voa-a50-2023",
+      "title": "Russia using new technology to spot adversary aircraft (UK Defence Intelligence update)",
+      "publisher": "Voice of America",
+      "url": "https://www.voanews.com/a/russia-using-new-technology-to-spot-adversary-aircraft/7359262.html",
+      "published": "2023-11-17",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-a50-machulishchy-2023",
+      "title": "First image of Russian A-50 radar jet after claimed attack in Belarus",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/first-image-of-russian-a-50-radar-jet-after-claimed-attack-in-belarus",
+      "published": "2023-02-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-ka27",
+      "title": "Kamov Ka-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-27",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "redsamovar-ka27m-2017",
+      "title": "[Dossier] Modernisation des Kamov Ka-27",
+      "publisher": "Red Samovar (blog, French)",
+      "url": "https://redsamovar.com/2017/03/03/dossier-modernisation-des-kamov-ka-27/",
+      "published": "2017-03-03",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "redsamovar-ka65-2019",
+      "title": "[Actu] Le Kamov Ka-65: prochain hélicoptère embarqué russe?",
+      "publisher": "Red Samovar (blog, French)",
+      "url": "https://redsamovar.com/2019/12/06/actu-le-kamov-ka-65-prochain-helicoptere-embarque-russe/",
+      "published": "2019-12-06",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-ka27",
+      "title": "Ka-27/28 and Ka-29 Helix (project page)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/ka27/",
+      "published": "2002-05-08",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "aft-ka27",
+      "title": "Ka-27/28 and Ka-29 Helix multirole naval helicopter (project page)",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/ka27/",
+      "published": "2001-09-04",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "militarywatch-nakhimov-ka27m-2026",
+      "title": "Russia's world's largest combat ship integrates sub-hunting helicopters (Admiral Nakhimov Ka-27M air wing)",
+      "publisher": "Military Watch Magazine",
+      "url": "https://militarywatchmagazine.com/article/russia-world-largest-combat-ship-subhunt-helicopters",
+      "published": "2026-07-02",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "tass-ka27m-2018",
+      "title": "Russian Helicopters delivers batch of upgraded Ka-27M to Navy",
+      "publisher": "TASS",
+      "url": "http://tass.com/defense/984289",
+      "published": "2018-01-09",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "ukrinform-yeysk-2026",
+      "title": "Ukrainian drones destroy Be-200 amphibious aircraft and strike Ka-27 helicopter in Yeysk, Russia",
+      "publisher": "Ukrinform",
+      "url": "https://www.ukrinform.net/rubric-ato/4123610-ukrainian-drones-destroy-be200-amphibious-aircraft-and-strike-ka27-helicopter-in-yeysk-russia.html",
+      "published": "2026-05-15",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-ka31",
+      "title": "Kamov Ka-31",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-31",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-ka31",
+      "title": "Ka-31 radar picket AEW helicopter (project page)",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/ka31/",
+      "published": "2004-08-23",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "redsamovar-ka31r-2020",
+      "title": "[Actu] Le Kamov Ka-31(R)",
+      "publisher": "Red Samovar (blog, French)",
+      "url": "https://redsamovar.com/2020/03/21/actu-le-kamov-ka-31r/",
+      "published": "2020-03-21",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ka52",
+      "title": "Kamov Ka-50 / Ka-52 (Ka-52K section)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-52",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-ka52",
+      "title": "Ка-52 (section Ка-52К «Катран»)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Ка-52К",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "redsamovar-ka52k-2017",
+      "title": "[Actu] Kamov Ka-52 / Ka-52K",
+      "publisher": "Red Samovar (blog, French)",
+      "url": "https://redsamovar.com/2017/03/08/actu-kamov-ka-52-ka-52k/",
+      "published": "2017-03-08",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-ka52",
+      "title": "Ka-52 Alligator attack helicopter (project page)",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/ka52-alligator/",
+      "published": "2022-02-09",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-project23900",
+      "title": "Project 23900 amphibious assault ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Project_23900_amphibious_assault_ship",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "ria-ka52k-2017",
+      "title": "Russian Helicopters: priority for the Navy is the shipborne Ka-52K (Russian-language)",
+      "publisher": "RIA Novosti",
+      "url": "https://ria.ru/defense_safety/20171013/1506746789.html",
+      "published": "2017-10-13",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    }
+  ]
+}

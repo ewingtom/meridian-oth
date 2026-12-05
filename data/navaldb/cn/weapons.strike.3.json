@@ -1,0 +1,717 @@
+{
+  "country": "CN",
+  "category": "weapons.strike",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_ASM_CM302",
+      "country": "CN",
+      "category": "ASCM",
+      "designation": "CM-302 (export version of YJ-12); HD-1 / HD-1C recorded as a separate related system",
+      "nato_name": null,
+      "display_name": "CM-302 export supersonic anti-ship missile",
+      "export_name": "CM-302",
+      "variant_modelled": "CM-302 ship- and truck-launched export round (CASIC), as fitted to Pakistan's Type 054A/P and Algerian coastal batteries. Top-level figures are CM-302; the unrelated HD-1 is described under related_systems.",
+      "variants_note": "CM-302 is the CASIC export version of the PLA's YJ-12 ramjet anti-ship missile (roster id CN_ASM_YJ12), first shown at the Zhuhai Airshow in November 2016 and marketed for air, ship and land launch with a declared range just under the 300 km MTCR line (280-290 km), against 460-500 km credited by the US DoD to the domestic YJ-12 / 12A / 12B. HD-1 is a different missile from a different maker: a solid-fuel integral-rocket-ramjet supersonic cruise missile from the Guangdong Hongda company (a commercial explosives and mining firm), first test-fired October 2018 and shown at Zhuhai 2018; a later HD-1C is marketed by Poly Technologies. HD-1 has no known PLA service; Pakistan's Fatah-3 land-attack supersonic cruise missile (revealed May 2026, test announced 18 November 2026) is assessed to be HD-1C-based.",
+      "launch_platforms": [
+        "surface",
+        "coastal",
+        "air"
+      ],
+      "range_km": {
+        "value": 290,
+        "unit": "km",
+        "min": 280,
+        "max": 290,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "infocast-reuters-iran-cm302-2026",
+          "wiki-yj-12"
+        ],
+        "note": "Export-brochure figure, not an estimate of true kinematic reach. Reuters (relayed by Infocast, Feb 2026) gives about 290 km; Wikipedia, citing Janes (9 Nov 2016) on CASIC material, gives 280 km. Both sit just under the 300 km MTCR Category I line; the parent YJ-12 family is credited by the US DoD with 250-270 nm (460-500 km), so the airframe is very probably capable of more than the declared export range on a high-altitude profile. A lo-lo profile would be much shorter (Chinese-language sources suggest about 200 km for the YJ-12 family at low level; unverified)."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 3,
+        "unit": "mach",
+        "min": 1.5,
+        "max": 4,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aa-cm302-pakistan-2019",
+          "wiki-tughril-class",
+          "wiki-yj-12",
+          "wiki-zh-yj-12",
+          "sina-yj12-cm302-export-2016"
+        ],
+        "note": "Marketed and widely reported as Mach 3 (\"three times the speed of sound\") - a maximum figure for the high-altitude cruise. For the parent YJ-12, Wikipedia records reports from Mach 2.5 (Gormley/Erickson/Yuan) to Mach 4 (China Military Online); Chinese-language commentary puts low-altitude cruise at only Mach 1.5-2. Treat Mach 3 at altitude and roughly Mach 2+ at sea level as the working assumption."
+      },
+      "speed_terminal_mach": {
+        "value": 3,
+        "unit": "mach",
+        "min": 2.5,
+        "max": 4,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-yj-12",
+          "wiki-zh-yj-12",
+          "sina-yj12-cm302-export-2016"
+        ],
+        "note": "No CM-302-specific terminal speed is published. YJ-12 family reporting ranges from Mach 2.5 to claims of Mach 4 in the terminal phase (Chinese media; unverified). Value is an analyst working figure, not a declared one."
+      },
+      "flight_profile": {
+        "type": "hi_lo",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for the CM-302 high-altitude cruise leg."
+        },
+        "terminal_alt_m": {
+          "value": 15,
+          "unit": "m",
+          "min": 12,
+          "max": 15,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "sina-yj12-cm302-export-2016"
+          ],
+          "note": "Chinese self-media figure for YJ-12 low-altitude flight (12-15 m); not a manufacturer statement and not CM-302-specific. Chinese Wikipedia separately quotes a 50-500 m operating band. Low confidence."
+        },
+        "note": "Ramjet missile: maximum range needs a high-altitude supersonic cruise followed by a descent to a sea-skimming supersonic terminal run; an all-low profile is available at a large range penalty. The YJ-12 family is reported to perform terminal evasive manoeuvres. A War on the Rocks analysis cited by Wikipedia gives a defending ship about 45 seconds between horizon-crossing detection of the sea-skimming missile and impact."
+      },
+      "guidance": {
+        "midcourse": "inertial + BeiDou satellite navigation, with target update by data-link",
+        "terminal": "active radar",
+        "seeker_range_km": {
+          "value": 50,
+          "unit": "km",
+          "min": 40,
+          "max": 50,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-zh-yj-12",
+            "sina-yj12-cm302-export-2016"
+          ],
+          "note": "Reported distance from the target at which the YJ-12 family active radar seeker is switched on (40-50 km), from Chinese-language secondary sources; not a manufacturer acquisition-range figure and not CM-302-specific."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Chinese media reporting on the 2016 Zhuhai display credits CM-302 with \"intelligent\" target selection within a formation (picking out high-value units such as carriers and command ships); no technical detail has been published and no cooperative-salvo capability is documented.",
+        "note": "Export customers lack the PLA's ocean-surveillance satellites and long-range maritime ISR; over-the-horizon employment at 280-290 km depends on the user's own third-party targeting (ship helicopter, maritime patrol aircraft, UAV, coastal radar)."
+      },
+      "warhead_kg": {
+        "value": 250,
+        "unit": "kg",
+        "min": 250,
+        "max": 300,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-yj-12",
+          "wiki-zh-yj-12"
+        ],
+        "note": "Wikipedia (citing Janes 2016 on CASIC data) gives a 250 kg warhead for CM-302; Chinese Wikipedia gives 250-300 kg for the YJ-12 family. A Chinese self-media claim of about 500 kg is not supported by better sources. Confidence is low only because the figure was seen via secondary aggregation, not the primary Janes/CASIC page."
+      },
+      "warhead_type": "HE semi-armour-piercing",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable CM-302 figure seen. YJ-12 family estimates in Chinese-language secondary sources run from about 2 t to about 3 t (ship/land rounds add a solid booster); Sina describes CM-302 as slightly smaller than the YJ-12. Not recorded as a value."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable CM-302 figure seen. YJ-12 air-launched round is put at about 6.3-7 m in Chinese-language secondary sources; the boosted ship/land round is longer."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure (Chinese Wikipedia offers about 0.6 m for the YJ-12 and labels it speculation)."
+      },
+      "ioc_year": {
+        "value": 2022,
+        "unit": "year",
+        "min": 2021,
+        "max": 2022,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-tughril-class",
+          "wiki-type-054a",
+          "wiki-algerian-national-navy",
+          "aa-cm302-pakistan-2019"
+        ],
+        "note": "First public display November 2016 (Zhuhai). First export service with Pakistan's Type 054A/P: sources differ on the lead ship's date - Wikipedia's Type 054A article (citing Janes) has the first ship entering service on 8 November 2021, its Tughril-class article gives commissioning on 24 January 2022; Anadolu (2019) expected induction in 2021. Algerian coastal-defence CM-302 delivered 2022 per IISS Military Balance 2024 (via Wikipedia)."
+      },
+      "status": "operational",
+      "operators_note": "Export only; not in PLA service under this designation (the PLA uses YJ-12, YJ-12A and YJ-12B). Pakistan Navy: four Type 054A/P Tughril-class frigates (Tughril, Taimur, Tippu Sultan, Shah Jahan; commissioned 2022-2023), each with two twin launchers = 4 CM-302. Algerian National Navy: land-based coastal-defence CM-302 delivered 2022 (number of launchers not public). Iran: Reuters reported on 24 February 2026 that Iran was close to a deal for CM-302 (quantity, value and delivery date not settled; China's foreign ministry said it was unaware of talks); whether any were delivered or used is unconfirmed.",
+      "carried_by": [],
+      "carried_by_note": "No platform in this database carries CM-302; its users are export customers (Pakistani Type 054A/P frigates: two twin launchers, four rounds, where PLAN Type 054A ships carry 2 x 4 YJ-83; Algerian coastal launchers). For PLA platforms use CN_ASM_YJ12.",
+      "related_systems": [
+        {
+          "designation": "HD-1 (described by the maker as a family; HD-1C variant reported)",
+          "maker": "Guangdong Hongda (Guangdong Hongda Blasting / Mining Co.); HD-1C marketed by Poly Technologies",
+          "category": "ASCM",
+          "role": "Export supersonic anti-ship and land-attack cruise missile, pitched against BrahMos; launch from shore batteries, ships and aircraft claimed by the maker.",
+          "propulsion": "solid-fuel integral rocket ramjet with solid booster; four lateral intakes",
+          "range_km": {
+            "value": 290,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-hd-1"
+            ],
+            "note": "Manufacturer-declared export figure (Janes, Nov 2018, via Wikipedia); Wikipedia notes it may be conservative because of the MTCR. Pakistan's HD-1C-based Fatah-3 was announced at the March 2024 parade with a 450 km range (Quwa)."
+          },
+          "speed_cruise_mach": {
+            "value": 3.5,
+            "unit": "mach",
+            "min": 2.2,
+            "max": 3.5,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-hd-1"
+            ],
+            "note": "Manufacturer claim: Mach 2.2 to Mach 3.5 depending on flight profile (Janes via Wikipedia). Not independently verified."
+          },
+          "flight_profile": {
+            "type": "hi_lo",
+            "cruise_alt_m": {
+              "value": 15000,
+              "unit": "m",
+              "confidence": "low",
+              "estimate": false,
+              "sources": [
+                "wiki-hd-1"
+              ],
+              "note": "Manufacturer claim (15 km cruise) relayed by Wikipedia from Janes."
+            },
+            "terminal_alt_m": {
+              "value": 10,
+              "unit": "m",
+              "min": 5,
+              "max": 10,
+              "confidence": "low",
+              "estimate": false,
+              "sources": [
+                "wiki-hd-1"
+              ],
+              "note": "Manufacturer claim: 5-10 m in the attack phase."
+            }
+          },
+          "guidance": {
+            "midcourse": "inertial + satellite navigation",
+            "terminal": "active radar or infrared (maker-stated options)"
+          },
+          "warhead_kg": {
+            "value": 240,
+            "unit": "kg",
+            "min": 240,
+            "max": 400,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-hd-1"
+            ],
+            "note": "Maker gives 240-400 kg, unitary or cluster, depending on variant."
+          },
+          "launch_weight_kg": {
+            "value": 2200,
+            "unit": "kg",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-hd-1"
+            ],
+            "note": "Maker figure via Janes/Wikipedia."
+          },
+          "length_m": {
+            "value": 8.3,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-hd-1"
+            ],
+            "note": "Maker figure via Janes/Wikipedia."
+          },
+          "diameter_m": {
+            "value": 0.375,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-hd-1"
+            ],
+            "note": "Missile body diameter, maker figure via Janes/Wikipedia."
+          },
+          "status": "export offering; no known PLA service. First test firing announced October 2018. Technology assessed to underlie Pakistan's Fatah-3 (HD-1C-based; revealed May 2026, Army Rocket Force Command test announced 18 November 2026) - a land-attack weapon, anti-ship use not stated.",
+          "sources": [
+            "wiki-hd-1",
+            "twz-zhuhai-2018-cm401-hd1",
+            "jalopnik-hd1-2018",
+            "quwa-fatah3-reveal-2026",
+            "quwa-fatah3-test-2026"
+          ]
+        }
+      ],
+      "notes": "REFERENCE ENTRY - export systems, not PLA weapons. Use it to arm Pakistani, Algerian or (speculatively) Iranian forces, or as the conservative brochure baseline for the YJ-12 family. CM-302: CASIC's export YJ-12, a ramjet anti-ship missile resembling an enlarged Kh-31; hi-lo profile, Mach 3 class, 250 kg semi-armour-piercing warhead, INS/BeiDou midcourse with data-link update and active-radar terminal homing. Its declared 280-290 km is an MTCR-driven number; real reach depends on the launch profile and above all on targeting, which export users must supply themselves. Pakistan's four Type 054A/P frigates carry only four rounds each (two twin launchers), so a full four-ship salvo is 16 missiles; the Pakistani and Indian press frame it as the counter to BrahMos. Limitations a designer should model (analyst judgement, not sourced figures): on the long-range profile the missile cruises high and fast and is exposed to AEW and ship radars for most of its flight, with only the final leg at sea-skimming height; the seeker must be delivered to within its reported 40-50 km activation distance of the target; and nothing reliable is published on seeker ECCM. Combat record: none confirmed. Reuters reported in February 2026 that Iran was close to buying CM-302; a Taiwanese outlet (SETN, March 2026) relayed social-media claims that Iranian-fired CM-302s scored no hits in the 2026 Middle East conflict, but itself said the claims were unverified - do not treat as established. HD-1: a privately developed (Guangdong Hongda) solid-fuel ramjet missile that its maker claims is more capable and cheaper than BrahMos, 2.2 t, 290 km declared, Mach 2.2-3.5, 240-400 kg warhead; all figures are maker claims with no independent verification, and it has no PLA service. Source quality caveat: primary Janes and CASIC pages could not be opened during this research (web search was unavailable; figures were taken from pages opened directly), so most numbers here rest on secondary relays and are graded low or medium accordingly.",
+      "sources": [
+        "wiki-yj-12",
+        "wiki-zh-yj-12",
+        "sina-yj12-cm302-export-2016",
+        "guancha-zhuhai-2016-missiles",
+        "aa-cm302-pakistan-2019",
+        "wiki-tughril-class",
+        "wiki-type-054a",
+        "wiki-algerian-national-navy",
+        "infocast-reuters-iran-cm302-2026",
+        "setn-cm302-iran-claims-2026",
+        "wiki-hd-1",
+        "twz-zhuhai-2018-cm401-hd1",
+        "jalopnik-hd1-2018",
+        "quwa-fatah3-reveal-2026",
+        "quwa-fatah3-test-2026"
+      ]
+    },
+    {
+      "id": "CN_ASM_YJ9",
+      "country": "CN",
+      "category": "ASCM",
+      "designation": "YJ-9 (Yingji-9)",
+      "nato_name": null,
+      "display_name": "YJ-9 helicopter-launched light anti-ship missile",
+      "export_name": "YJ-9E / YJ-9EA / YJ-9EB; TL-10A / TL-10B (Hongdu); FL-8 (CATIC)",
+      "variant_modelled": "PLAN YJ-9 active-radar round as carried by the Z-9D (15 km class). The extended-range version seen on the Z-20F from 2025 is recorded separately in range_extended_km.",
+      "variants_note": "Hongdu Aviation developed the TL-10 from the mid-1990s as an export light anti-ship missile (unveiled Zhuhai 2004; TL-10A TV/CCD seeker, TL-10B active radar; KJ/TL-10B air-launched, JJ/TL-10A surface-launched; FL-8 is CATIC's marketing name). YJ-9 is the PLA service version with active radar homing; it first appeared in Chinese media in 2013 and on Z-9D helicopters in 2016. Export versions shown from Zhuhai 2016: YJ-9E (radar), YJ-9EA (TV), YJ-9EB (semi-active laser); max range quoted as 25 km when launched from fixed-wing aircraft or UAVs. An extended-range YJ-9 (2.7 m, 120 kg, 50-60 km) was shown at Zhuhai 2024 and seen on a Z-20F at the commissioning of the carrier Fujian in November 2025. Sources conflict on whether TL-10 / FL-8 or the CASIC C-701 is the parent of Iran's Kosar.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 15,
+        "unit": "km",
+        "min": 15,
+        "max": 25,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "armyrecognition-yj9-z9d-2021",
+          "sina-yj9-2018",
+          "guancha-zhuhai-2016-missiles",
+          "wiki-tl-10",
+          "sohu-tl10b-2024"
+        ],
+        "note": "Baseline round. 15 km helicopter-launched (Army Recognition; Chinese commentary agrees); 18 km quoted for the export TL-10B; 25 km is the brochure maximum for YJ-9E / TL-10 when launched from a fixed-wing aircraft or UAV at speed and altitude. Brochure-type figures, not test data."
+      },
+      "range_extended_km": {
+        "value": 50,
+        "unit": "km",
+        "min": 50,
+        "max": 60,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "tencent-yj9-er-z20f-2025",
+          "wiki-tl-10"
+        ],
+        "note": "Extended-range YJ-9 variant (lengthened to 2.7 m, launch weight up to 120 kg). 60 km is the 2024 Zhuhai display figure, thought to apply to UAV/fixed-wing launch; about 50 km is a Chinese commentator's estimate for helicopter launch. Seen only via Chinese self-media and Wikipedia - low confidence. Service status of this version on the Z-20F is suggested by imagery from the Fujian commissioning (5 Nov 2025) but not officially confirmed."
+      },
+      "min_range_km": {
+        "value": 4,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-tl-10"
+        ],
+        "note": "TL-10 family figure (4-25 km envelope) from Wikipedia only."
+      },
+      "speed_cruise_mach": {
+        "value": 0.85,
+        "unit": "mach",
+        "min": 0.7,
+        "max": 0.85,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "sina-yj9-2018",
+          "wiki-tl-10",
+          "tencent-yj9-er-z20f-2025",
+          "armyrecognition-yj9-z9d-2021",
+          "netease-yj9e-2018"
+        ],
+        "note": "TL-10 / YJ-9 brochure-type figure Mach 0.85 (three Chinese-language sources and Wikipedia); Army Recognition gives Mach 0.8; one self-media piece gives Mach 0.7 cruise for YJ-9E. High-subsonic throughout; solid rocket motor, so speed decays toward maximum range."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No separate terminal-speed figure published; subsonic throughout."
+      },
+      "flight_profile": {
+        "type": "sea_skimming",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure. Chinese commentary says it can be released safely from as low as 15 m above the sea."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "note": "Low-altitude subsonic sea-skimmer powered by a dual-thrust solid rocket motor (boost-sustain), in the AS-15TT class (Chinese commentary says the design was modelled on that missile)."
+      },
+      "guidance": {
+        "midcourse": "inertial; the latest observed version carries a data-link antenna",
+        "terminal": "active radar (PLA YJ-9 and export YJ-9E / TL-10B); alternative TV (YJ-9EA / TL-10A) and semi-active laser (YJ-9EB) seekers on export rounds",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "None published.",
+        "note": "Fire-and-forget with the active-radar seeker. Targets are found and designated by the launching helicopter's search radar: Army Recognition credits the Z-9D's X-band KLC-3B radar with detecting ships of 3,000 t or more at up to 180 km and 50 t missile boats beyond 60 km - far beyond the missile's reach, so the constraint is weapon range, not sensor range. The data-link on the latest version is reported from imagery (an added antenna); its function (midcourse update or seeker video) is not documented."
+      },
+      "warhead_kg": {
+        "value": 30,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "sina-yj9-2018",
+          "wiki-tl-10",
+          "tencent-yj9-er-z20f-2025"
+        ],
+        "note": "TL-10 / YJ-9 figure, 30 kg semi-armour-piercing, repeated consistently in Chinese-language secondary sources and Wikipedia; no primary or trade-press source seen stating it, hence low confidence."
+      },
+      "warhead_type": "HE semi-armour-piercing",
+      "launch_weight_kg": {
+        "value": 105,
+        "unit": "kg",
+        "min": 100,
+        "max": 120,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "armyrecognition-yj9-z9d-2021",
+          "netease-yj9e-2018",
+          "sohu-tl10b-2024",
+          "wiki-tl-10",
+          "sina-yj9-2018",
+          "tencent-yj9-er-z20f-2025"
+        ],
+        "note": "105 kg for the baseline YJ-9 / YJ-9E / TL-10 (Army Recognition and several Chinese sources); one source rounds to 100 kg. The extended-range version is up to 120 kg."
+      },
+      "length_m": {
+        "value": 2.5,
+        "unit": "m",
+        "min": 2.5,
+        "max": 2.7,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-tl-10",
+          "sohu-tl10b-2024",
+          "netease-yj9e-2018",
+          "tencent-yj9-er-z20f-2025"
+        ],
+        "note": "About 2.5 m for TL-10 / baseline (2.582 m quoted for YJ-9E); 2.7 m for the extended-range version. Secondary sources only."
+      },
+      "diameter_m": {
+        "value": 0.18,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-tl-10",
+          "sohu-tl10b-2024",
+          "netease-yj9e-2018"
+        ],
+        "note": "180 mm body; wingspan 568 mm per Wikipedia. Secondary sources only."
+      },
+      "ioc_year": {
+        "value": 2016,
+        "unit": "year",
+        "min": 2013,
+        "max": 2016,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "armyrecognition-yj9-z9d-2021",
+          "wiki-tl-10"
+        ],
+        "note": "No declared IOC. YJ-9 first appeared in Chinese media reports in 2013 (Wikipedia); first seen on operational Z-9D helicopters of the 5th Air Regiment, 2nd Naval Aviation Division, in November 2016 (Army Recognition). CCTV showed a live firing from a Z-9D in 2021."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_HELO_Z9C",
+        "CN_HELO_Z20F"
+      ],
+      "loadout_note": "Z-9D (covered by roster id CN_HELO_Z9C): up to four YJ-9 on stub wings, two per side (Army Recognition; Chinese commentary). Z-20F: carriage observed from November 2025 (one Z-20F with YJ-9 at the Fujian commissioning, per Chinese self-media; Wikipedia lists YJ-9 among Z-20 weapons) - number per aircraft not published. Export YJ-9E has been displayed on the Cloud Shadow UAV (two rounds) and, per SIPRI as cited by Army Recognition, delivered to Zambia for L-15 trainer/attack aircraft.",
+      "notes": "A light, short-range anti-surface weapon that gives PLAN ship-borne helicopters a stand-off punch against fast attack craft, gunboats and other small vessels under roughly 1,000 t - not a ship-killer against frigates or larger (30 kg warhead; Chinese commentators themselves describe it as about a third the weight of Penguin and note its limited lethality). Doctrine: the helicopter finds and classifies small contacts with its own radar/EO, fires from stand-off range and leaves (analyst judgement: the 15 km baseline is beyond the gun and shoulder-launched SAM reach of small craft, but well inside the envelope of any ship with a medium-range SAM); the active-radar version is fire-and-forget. The Z-9D with four rounds is the standard fit; the roster's CN_HELO_Z9C entry covers both the ASW Z-9C and the missile-armed Z-9D, which are different fits (the Z-9D is the anti-surface variant with the KLC-3B search radar and four missile stations). The extended-range version (50-60 km claimed) on the Z-20F would let a helicopter engage from beyond short-range SAM cover and is the more threatening configuration, but its figures rest on Chinese air-show and self-media reporting. Limitations: subsonic, small warhead, clutter and small-target seeker performance unpublished, no public combat record. History: Hongdu said in 2004 that the TL-10 was purely for export; the PLA nonetheless adopted the radar-guided derivative as YJ-9. Roster name is correct in substance: YJ-9 is the PLA designation, TL-10 / FL-8 / YJ-9E the export family.",
+      "sources": [
+        "armyrecognition-yj9-z9d-2021",
+        "wiki-tl-10",
+        "sina-yj9-2018",
+        "netease-yj9e-2018",
+        "tencent-yj9-er-z20f-2025",
+        "sohu-tl10b-2024",
+        "guancha-zhuhai-2016-missiles",
+        "wiki-harbin-z-20"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-yj-12",
+      "title": "YJ-12 (includes CM-302 export variant; cites Janes 9 Nov 2016 \"China offers export version of YJ-12 supersonic anti-ship missile\" and IISS Military Balance 2024)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/YJ-12",
+      "published": "2026-06-14",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zh-yj-12",
+      "title": "鹰击-12 (YJ-12, Chinese-language article; CM-302 export version, operators, Iran reporting)",
+      "publisher": "Wikipedia (zh)",
+      "url": "https://zh.wikipedia.org/wiki/鹰击-12",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "sina-yj12-cm302-export-2016",
+      "title": "中国超音速反舰导弹让对手头疼 现在居然还要出口 (China's supersonic anti-ship missile ... now to be exported)",
+      "publisher": "Sina Military (新浪军事), column 军事天地",
+      "url": "http://mil.news.sina.com.cn/china/2016-10-31/doc-ifxxfysn8253481.shtml",
+      "published": "2016-10-31",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "guancha-zhuhai-2016-missiles",
+      "title": "震撼：中国3大军工巨头在航展上竟展示如此多新导弹 (Zhuhai 2016: new missiles shown by CASIC, CASC and AVIC)",
+      "publisher": "Guancha (观察者网) via Sina Military",
+      "url": "https://mil.sina.cn/zgjq/2016-11-09/detail-ifxxnety7793189.d.html",
+      "published": "2016-11-09",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "aa-cm302-pakistan-2019",
+      "title": "Game-changing Chinese missile to Pakistan a 'deterrent'",
+      "publisher": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/asia-pacific/game-changing-chinese-missile-to-pakistan-a-deterrent-/1362546",
+      "published": "2019-01-12",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-tughril-class",
+      "title": "Tughril-class frigate (Type 054A/P)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tughril-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-054a",
+      "title": "Type 054A frigate (Pakistan Type 054A/P order and service entry; cites Janes 9 Nov 2021)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_054A_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-algerian-national-navy",
+      "title": "Algerian National Navy (coastal-defence CM-302 delivered 2022; cites IISS Military Balance 2024 p. 344)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Algerian_National_Navy",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "infocast-reuters-iran-cm302-2026",
+      "title": "據報伊朗接近達成協議向中國購CM-302超音速反艦導彈 (Iran reportedly close to deal to buy CM-302 supersonic anti-ship missiles from China; relays Reuters)",
+      "publisher": "Infocast (匯港通訊) via Yahoo Finance Hong Kong",
+      "url": "https://hk.finance.yahoo.com/news/%E6%93%9A%E5%A0%B1%E4%BC%8A%E6%9C%97%E6%8E%A5%E8%BF%91%E9%81%94%E6%88%90%E5%8D%94%E8%AD%B0%E5%90%91%E4%B8%AD%E5%9C%8B%E8%B3%BCcm-302%E8%B6%85%E9%9F%B3%E9%80%9F%E5%8F%8D%E8%89%A6%E5%B0%8E%E5%BD%88-003731471.html",
+      "published": "2026-02-24",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "setn-cm302-iran-claims-2026",
+      "title": "SETN report on unverified social-media claims that Iranian-fired CM-302 missiles scored no hits (news id 1811822)",
+      "publisher": "SETN (三立新聞網)",
+      "url": "https://www.setn.com/news/1811822",
+      "published": "2026-03-24",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-hd-1",
+      "title": "HD-1 (cites Janes 15 Nov 2018 \"China's Hongda details HD-1 supersonic cruise missile family\")",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HD-1",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-zhuhai-2018-cm401-hd1",
+      "title": "China Reveals Short-Range Anti-Ship Ballistic Missile Designed To Dodge Enemy Defenses (CM-401; also describes HD-1)",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/24699/china-reveals-short-range-anti-ship-ballistic-missile-designed-to-dodge-enemy-defenses",
+      "published": "2018-11-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "jalopnik-hd1-2018",
+      "title": "China is Testing a Ramjet-Powered 'Carrier Killer' Missile",
+      "publisher": "Jalopnik / Foxtrot Alpha (Kyle Mizokami)",
+      "url": "https://www.jalopnik.com/china-is-testing-a-ramjet-powered-carrier-killer-missil-1830009684/",
+      "published": "2018-10-26",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "quwa-fatah3-reveal-2026",
+      "title": "Pakistan Reveals Fatah-3 Supersonic Cruise Missile",
+      "publisher": "Quwa Defence News & Analysis Group",
+      "url": "https://quwa.org/pakistan-missile-news/pakistan-reveals-fatah-3-supersonic-cruise-missile/",
+      "published": "2026-05-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "quwa-fatah3-test-2026",
+      "title": "Pakistan Army Test Fires Fatah 3 Supersonic Cruise Missile",
+      "publisher": "Quwa Defence News & Analysis Group",
+      "url": "https://quwa.org/pakistan-missile-news/pakistan-army-test-fires-fatah-3-supersonic-cruise-missile/",
+      "published": "2026-11-18",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-tl-10",
+      "title": "TL-10 (covers YJ-9, FL-8, TL-10A/B; the YJ-9 title redirects here)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/TL-10",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "armyrecognition-yj9-z9d-2021",
+      "title": "Chinese Navy conducts firing test of new YJ-9 anti-ship missile from Z-9D naval helicopter",
+      "publisher": "Army Recognition (Navy Recognition)",
+      "url": "https://armyrecognition.com/focus-analysis-conflicts/navy/naval-technology/chinese-navy-conducts-firring-test-of-new-yj-9-anti-ship-missile-from-z-9d-naval-helicopter",
+      "published": "2021-04-10",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "sina-yj9-2018",
+      "title": "鹰击-9型反舰导弹 (YJ-9 anti-ship missile)",
+      "publisher": "Sina (self-media column 科罗廖夫的军事客厅)",
+      "url": "https://k.sina.com.cn/article_1403915120_p53ae0b70027006crl.html",
+      "published": "2018-04-30",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "netease-yj9e-2018",
+      "title": "轻型反舰导弹鹰击9E是反舰导弹 (Light anti-ship missile YJ-9E)",
+      "publisher": "NetEase News (self-media)",
+      "url": "https://www.163.com/dy/article/DAAA6SSE0514A7EL.html",
+      "published": "2018-02-14",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "tencent-yj9-er-z20f-2025",
+      "title": "射程飙升至50公里！YJ-9增程型配直-20F，舰队防御圈扩大3倍 (Extended-range YJ-9 on the Z-20F)",
+      "publisher": "Tencent News (self-media)",
+      "url": "https://news.qq.com/rain/a/20251109A01D0U00",
+      "published": "2025-11-09",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "sohu-tl10b-2024",
+      "title": "鲜为人知：\"天龙\"10反舰导弹（TL-10B）",
+      "publisher": "Sohu (self-media 强军大旗)",
+      "url": "https://www.sohu.com/a/780940381_121898602",
+      "published": "2024-05-23",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-harbin-z-20",
+      "title": "Harbin Z-20 (Z-20F / Z-20J naval variants; YJ-9 listed among weapons)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_Z-20",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

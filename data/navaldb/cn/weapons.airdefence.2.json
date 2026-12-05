@@ -1,0 +1,2208 @@
+{
+  "country": "CN",
+  "category": "weapons.airdefence",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_GUN_PJ87",
+      "country": "CN",
+      "category": "GUN",
+      "designation": "H/PJ-87 single 100 mm/55 naval gun (development of the Type 210; French 100 mm Compact lineage)",
+      "nato_name": null,
+      "display_name": "H/PJ-87 100 mm naval gun",
+      "export_name": null,
+      "variants_note": "Type 210 was the first Chinese version of the French 100 mm Compact; H/PJ-87 is described as a further development of it with a faceted reduced-signature gunhouse. An \"improved H/PJ-87\" arms the Type 054B frigate (The War Zone), and Chinese Wikipedia calls the gun on the last ten Type 054A-series hulls \"PJE087B\". Not to be confused with the older twin 100 mm Type 79 / 79A (Soviet lineage) on Luda/Jianghu-era ships.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "calibre_mm": {
+        "value": 100,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-hpj87",
+          "navaltech-type052c",
+          "amr-054ag-2026"
+        ],
+        "note": "Single barrel; barrel length 5,500 mm (55 calibres) per Chinese Wikipedia."
+      },
+      "barrels": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navaltech-type052c",
+          "wiki-hpj87"
+        ]
+      },
+      "rate_of_fire_rpm": {
+        "value": 90,
+        "unit": "rpm",
+        "min": 10,
+        "max": 90,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-type052c",
+          "wiki-hpj87",
+          "zhwiki-hpj87",
+          "navweaps-100mm-compact"
+        ],
+        "note": "Maximum cyclic rate with a single ammunition type; Chinese Wikipedia gives a selectable 10-90 rounds/min and English Wikipedia notes the rate falls when switching ammunition types. NavWeaps credits the French Compact Mk 2 parent with 90 (or 85) rounds/min maximum, 45 and 20 selectable. Sustained rate limited by barrel heating and the ready-use magazine."
+      },
+      "range_km": {
+        "value": 12,
+        "unit": "km",
+        "min": 12,
+        "max": 17.5,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "zhwiki-hpj87",
+          "navweaps-100mm-compact"
+        ],
+        "note": "Effective range against surface targets. Chinese Wikipedia (unsourced infobox) gives 12,000 m effective / 17,500 m maximum for the H/PJ-87; NavWeaps gives the French parent 12,000 m effective and 17,260 m maximum at 45 degrees with a 13.5 kg HE shell. The max value is the ballistic maximum, not a useful engagement range."
+      },
+      "range_aa_km": {
+        "value": 6,
+        "unit": "km",
+        "min": 6,
+        "max": 8,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "zhwiki-hpj87",
+          "navweaps-100mm-compact"
+        ],
+        "note": "Effective range against air targets: Chinese Wikipedia gives 6,000 m effective / 8,000 m maximum; NavWeaps gives the French parent an AA ceiling of 6,000 m."
+      },
+      "muzzle_velocity_ms": {
+        "value": 870,
+        "unit": "m/s",
+        "min": 855,
+        "max": 870,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "zhwiki-hpj87",
+          "navweaps-100mm-compact"
+        ],
+        "note": "Chinese Wikipedia: 870 m/s. NavWeaps: French parent 867 m/s new gun, 855 m/s average gun."
+      },
+      "shell_weight_kg": {
+        "value": 13.5,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "navweaps-100mm-compact"
+        ],
+        "note": "French 100 mm Compact projectile weight (HE / PFHE 13.5 kg; complete round 23.5 kg). No figure for Chinese ammunition was found; assumed similar because the gun is a copy of the French design."
+      },
+      "mount_weight_t": {
+        "value": 17,
+        "unit": "t",
+        "min": 14,
+        "max": 19,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "zhwiki-hpj87",
+          "navweaps-100mm-compact"
+        ],
+        "note": "Chinese Wikipedia: H/PJ-87 17 t, Type 210 19 t (its infobox also gives a 14 t figure). NavWeaps: French Compact gunhouse 14.2 t, 19 t complete with hoist and below-deck magazine."
+      },
+      "max_elevation_deg": {
+        "value": 85,
+        "unit": "deg",
+        "min": 80,
+        "max": 85,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "zhwiki-hpj87",
+          "navweaps-100mm-compact"
+        ],
+        "note": "Chinese Wikipedia gives 85 degrees; the French parent is -15 to +80 degrees (NavWeaps)."
+      },
+      "ready_rounds": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure for the Chinese mount. For scale only: the French Compact Mk 2 has 66 ready rounds (basic) or up to 114 (expanded magazine) per NavWeaps."
+      },
+      "guidance": {
+        "midcourse": "none (unguided shells)",
+        "terminal": "none",
+        "datalink": false,
+        "note": "Radar / electro-optical director controlled. Chinese Wikipedia claims the Type 210 added laser- and infrared-guided shell capability; this is unsourced and not corroborated by any other source opened."
+      },
+      "fire_control_radar": null,
+      "fire_control_note": "The roster lists CN_RADAR_344 (Type 344 gun/missile fire control) as the PLAN gun director of this generation, but no source opened during this task ties a specific radar to the H/PJ-87, so the link is left unset.",
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not established from the sources opened. English Wikipedia files the Type 210 family under equipment introduced in the 1980s; the H/PJ-87 is the main gun of the Type 052B, 051C and 052C destroyers."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_DDG_052B",
+        "CN_DDG_051C",
+        "CN_DDG_052C",
+        "CN_FFG_054B",
+        "CN_FFG_054A"
+      ],
+      "carried_by_note": "CN_FFG_054A applies only to the late \"Type 054AG\" hulls (e.g. Linfen 543 and a ship reported as Ordos 580, shown by CCTV on 12 January 2026), which replace the 76 mm H/PJ-26 with the 100 mm gun (Asian Military Review). Chinese Wikipedia puts the split at 76 mm on the first 40 Type 054A and 100 mm on the last 10. The two original Type 054 (Jiangkai I) frigates also carried a 100 mm gun (The War Zone).",
+      "notes": "Fully automatic, unmanned single 100 mm dual-purpose gun designed by the 713 Institute, a Chinese adaptation of the French 100 mm Compact (NavWeaps says only that the PRC \"uses designs copied from this weapon\"; English Wikipedia calls it a Chinese modification of the Compact). Naval Technology describes it as able to engage surface targets and aircraft and low-speed missiles at up to 90 rounds/min. It was the destroyer main gun of the Type 052B, 051C and 052C generation and was superseded by a 130 mm gun on the Type 052D and Type 055. It has since returned on frigates: the Type 054B carries an improved H/PJ-87 and the late-production Type 054AG swaps the 76 mm for it, which suggests the PLAN wanted more weight of shell for naval gunfire support and surface action than the 76 mm gave. For a simulation: treat as a medium-calibre gun with a useful surface/shore-bombardment reach of about 12 km and a marginal anti-air and anti-missile capability out to about 6 km; anti-missile value is low compared with the 30 mm CIWS and HHQ-10. Most performance figures here rest on Chinese Wikipedia cross-checked against the French parent gun, so they are low confidence. No combat use is recorded.",
+      "sources": [
+        "wiki-hpj87",
+        "zhwiki-hpj87",
+        "navweaps-100mm-compact",
+        "navweaps-prc-index",
+        "navaltech-type052c",
+        "amr-054ag-2026",
+        "twz-054b-2025",
+        "zhwiki-054a",
+        "wiki-type052c",
+        "wiki-type-052b",
+        "wiki-type-054a",
+        "wiki-type052d",
+        "wiki-type055"
+      ]
+    },
+    {
+      "id": "CN_GUN_PJ26",
+      "country": "CN",
+      "category": "GUN",
+      "designation": "H/PJ-26 single 76.2 mm naval gun (Chinese development of the Soviet AK-176M)",
+      "nato_name": null,
+      "display_name": "H/PJ-26 76 mm naval gun",
+      "export_name": null,
+      "variants_note": "Chinese-built derivative of the AK-176M with a faceted low-signature gunhouse and a below-decks feed. English Wikipedia states it uses the same gun, ammunition and loading system as the AK-176. Exported on Chinese-built ships for Algeria (Adhafer class), Bangladesh (Type 056), Nigeria (P18N) and Pakistan (Tughril and Zulfiquar classes).",
+      "launch_platforms": [
+        "surface"
+      ],
+      "calibre_mm": {
+        "value": 76.2,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176",
+          "wiki-hpj26"
+        ],
+        "note": "76.2 mm/59; fixed 76.2 x 959 mm ammunition shared with the AK-176."
+      },
+      "barrels": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-hpj26",
+          "navweaps-ak176"
+        ]
+      },
+      "rate_of_fire_rpm": {
+        "value": 120,
+        "unit": "rpm",
+        "min": 30,
+        "max": 130,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176",
+          "zhwiki-ak176"
+        ],
+        "note": "AK-176 parent figure: selectable 30, 60 or 120-130 rounds/min (NavWeaps); 120 (Wikipedia). NavWeaps and both Wikipedias record that the highest rate is a single burst of about 70-75 rounds, after which the Soviet gun needs 25-30 minutes of cooling. Whether the Chinese mount shares that limit is not published; assume it does."
+      },
+      "range_km": {
+        "value": 10,
+        "unit": "km",
+        "min": 10,
+        "max": 15.7,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ak176",
+          "zhwiki-ak176",
+          "navweaps-ak176"
+        ],
+        "note": "Effective range against surface targets, AK-176 parent figure from Wikipedia (English and Chinese agree on 10 km effective, 15.5 km maximum). NavWeaps gives a maximum ballistic range of 15,700 m. No separate figure for the H/PJ-26 was found."
+      },
+      "max_ballistic_range_km": {
+        "value": 15.7,
+        "unit": "km",
+        "min": 15.5,
+        "max": 15.7,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176"
+        ],
+        "note": "AK-176 parent: 15,700 m (NavWeaps) / 15.5 km (Wikipedia)."
+      },
+      "aa_ceiling_km": {
+        "value": 11,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176"
+        ],
+        "note": "AK-176 maximum ceiling 11,000 m (NavWeaps); practical anti-air engagement range is much shorter. NavWeaps gives a lethal radius of 8 m against aircraft for the proximity-fuzed AA round."
+      },
+      "muzzle_velocity_ms": {
+        "value": 980,
+        "unit": "m/s",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176",
+          "zhwiki-ak176"
+        ],
+        "note": "AK-176 figure; applies to the H/PJ-26 on the basis that it uses the same gun and ammunition."
+      },
+      "shell_weight_kg": {
+        "value": 5.9,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176"
+        ],
+        "note": "AK-176 projectile (AA ZS-63 and fragmentation OF-62 both 5.9 kg); complete fixed round 12.4 kg."
+      },
+      "ready_rounds": {
+        "value": 150,
+        "unit": "count",
+        "min": 75,
+        "max": 152,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-hpj26",
+          "navweaps-ak176"
+        ],
+        "note": "English Wikipedia: below-decks feed with 150 shells \"instead of 75\" on the AK-176. NavWeaps confirms 75 ready rounds for the AK-176 mount; Wikipedia gives the AK-176 152 rounds in two belts."
+      },
+      "mount_weight_t": {
+        "value": null,
+        "unit": "t",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure for the H/PJ-26 mount. AK-176 parent: 10.45 t without ammunition or cooling equipment (NavWeaps); 11.2 t empty / 13.1 t loaded (Chinese Wikipedia); English Wikipedia lists 16.8 t."
+      },
+      "max_elevation_deg": {
+        "value": 85,
+        "unit": "deg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176"
+        ],
+        "note": "AK-176: -15 to +85 degrees."
+      },
+      "guidance": {
+        "midcourse": "none (unguided shells)",
+        "terminal": "none",
+        "datalink": false,
+        "note": "Remote, unmanned mount under radar / electro-optical director control."
+      },
+      "fire_control_radar": null,
+      "fire_control_note": "Director differs by class (English Wikipedia lists a Type 347G fire-control radar on the Type 056); no roster sensor id is confirmed for it in sources opened here.",
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not stated in the sources opened; English Wikipedia files it under equipment introduced in the 2000s."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_FFG_054A",
+        "CN_FSG_056A",
+        "CN_LPD_071",
+        "CN_CCG_ZHAOTOU"
+      ],
+      "carried_by_note": "Type 054A and 054A+ only (Chinese Wikipedia: first 40 hulls); the Type 054AG and Type 054B use the 100 mm H/PJ-87. All Type 056 / 056A corvettes carry one, including the 22 Type 056 transferred to the China Coast Guard in 2021-23 with missiles and torpedoes removed. English Wikipedia lists the Type 071 gun as \"AK-176\" rather than H/PJ-26. English Wikipedia names the China Coast Guard Zhaotou-class cutter as an H/PJ-26 user.",
+      "notes": "Standard PLAN medium gun of the Type 054A frigate, Type 056 corvette and Type 071 amphibious ship generation, made by Zhengzhou Electrical Engineering. It is a dual-purpose gun with a very high burst rate for its calibre, intended mainly for surface action against small craft, shore bombardment at short range and a secondary anti-air / anti-missile role with proximity-fuzed rounds. Chinese Wikipedia repeats a Soviet claim that the AK-176 needed an average of 25 rounds to kill a Harpoon-class missile, which gives a sense of its (modest) anti-missile value: with a 70-75 round burst limit that is perhaps two or three engagements before the barrel must cool. All quantitative figures in this entry are for the Soviet AK-176 parent, carried across on the strength of the statement that the Chinese gun, ammunition and loading system are the same; H/PJ-26-specific differences recorded in open sources are the stealth gunhouse and the doubled below-deck ammunition supply. The PLAN moved back to 100 mm on its newest frigates (Type 054AG, Type 054B), so the 76 mm should be seen as the gun of the Type 054A / 056 build generation rather than the future standard.",
+      "sources": [
+        "wiki-hpj26",
+        "wiki-ak176",
+        "zhwiki-ak176",
+        "navweaps-ak176",
+        "navweaps-prc-index",
+        "wiki-type-054a",
+        "zhwiki-054a",
+        "wiki-type-056",
+        "seaforces-type-056",
+        "seaforces-type-054a",
+        "wiki-type071",
+        "amr-054ag-2026",
+        "twz-054b-2025"
+      ]
+    },
+    {
+      "id": "CN_GUN_PJ17",
+      "country": "CN",
+      "category": "GUN",
+      "designation": "H/PJ-17 single-barrel 30 mm remote weapon station (30 x 165 mm)",
+      "nato_name": null,
+      "display_name": "H/PJ-17 30 mm remote gun",
+      "export_name": null,
+      "variants_note": "Single-barrel 30 mm autocannon in a light remotely-operated mount. Seaforces labels the Type 056 mounts \"H/PJ-15 30mm close-in weapon systems (CIWS)\"; Wikipedia and Chinese sources call them H/PJ-17. They are light guns, not a Gatling CIWS.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "calibre_mm": {
+        "value": 30,
+        "unit": "mm",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-hpj17",
+          "zhwiki-hpj17",
+          "militarydrones-hpj17"
+        ],
+        "note": "30 x 165 mm ammunition (the Soviet-pattern 30 mm round)."
+      },
+      "barrels": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-hpj17",
+          "zhwiki-hpj17",
+          "militarydrones-hpj17"
+        ]
+      },
+      "rate_of_fire_rpm": {
+        "value": 320,
+        "unit": "rpm",
+        "min": 300,
+        "max": 350,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "zhwiki-hpj17",
+          "militarydrones-hpj17",
+          "wiki-hpj17"
+        ],
+        "note": "Chinese Wikipedia and the product listing give 320-350 rounds/min; English Wikipedia gives 300. All are secondary sources."
+      },
+      "range_km": {
+        "value": 3,
+        "unit": "km",
+        "min": 3,
+        "max": 8,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-hpj17",
+          "zhwiki-hpj17",
+          "militarydrones-hpj17"
+        ],
+        "note": "Listed \"effective range\" of 3,000 m, described in all three sources as the anti-ship-missile intercept distance; 8,000 m is the listed maximum range. Realistic effective range against small surface craft is of the same order (about 3 km). The anti-missile figure should be read as nominal: a single-barrel gun at about 300 rounds/min with a 100-round box has very little hard-kill capability against missiles, and the listing itself describes the air-defence capability as limited."
+      },
+      "muzzle_velocity_ms": {
+        "value": null,
+        "unit": "m/s",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "ready_rounds": {
+        "value": 100,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-hpj17",
+          "zhwiki-hpj17",
+          "militarydrones-hpj17"
+        ],
+        "note": "100-round ready ammunition box."
+      },
+      "mount_weight_kg": {
+        "value": 1500,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-hpj17",
+          "zhwiki-hpj17",
+          "militarydrones-hpj17"
+        ],
+        "note": "Turret weight."
+      },
+      "guidance": {
+        "midcourse": "none (unguided shells)",
+        "terminal": "none",
+        "datalink": false,
+        "note": "LLP12A fire-control system combining an electro-optical sight and a radar channel; can take target data from the ship's radar or track with its own sight. Manual back-up by joystick, electro-optical sight, back-up optical sight or iron sight; one operator in manual mode."
+      },
+      "fire_control_radar": null,
+      "ioc_year": {
+        "value": 2011,
+        "unit": "year",
+        "min": 2010,
+        "max": 2011,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "zhwiki-hpj17",
+          "wiki-hpj17"
+        ],
+        "note": "English Wikipedia: development began 2007, certified 2010. Chinese Wikipedia: production from 2011."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_FSG_056A",
+        "CN_AOR_903A"
+      ],
+      "carried_by_note": "Two per Type 056 / 056A corvette (English Wikipedia). For the Type 903 / 903A replenishment ships English Wikipedia lists \"4 x single-barrel 30 mm RCWS or 4 x twin 37 mm guns\" without a designation; identifying those 30 mm mounts as H/PJ-17 is an inference. Wikipedia also lists the Type 072A landing ship (no roster id). The China Coast Guard Zhaotou-class entry elsewhere in this database lists secondary 30 mm guns; no source opened here identifies them as H/PJ-17, so that class is not listed.",
+      "notes": "Light secondary gun for patrol, anti-piracy, anti-small-boat and force-protection work on corvettes, auxiliaries and landing ships; it gives ships without a real CIWS a remotely operated stabilised cannon. The Type 056A carries two; they are its only gun defence other than the 76 mm, alongside the 8-cell HHQ-10 launcher. For a simulation treat it as an anti-surface weapon against boats, unmanned surface craft and low, slow air targets (helicopters, small drones) inside about 3 km, with negligible capability against sea-skimming missiles. Every figure here comes from Wikipedia (English and Chinese) and a reseller listing that repeat one another, so confidence is low throughout; no manufacturer brochure was found.",
+      "sources": [
+        "wiki-hpj17",
+        "zhwiki-hpj17",
+        "militarydrones-hpj17",
+        "wiki-type-056",
+        "seaforces-type-056",
+        "wiki-type903"
+      ]
+    },
+    {
+      "id": "CN_AAM_PL15",
+      "country": "CN",
+      "category": "AAM",
+      "designation": "PL-15 (PiLi-15)",
+      "nato_name": "CH-AA-10",
+      "display_name": "PL-15 long-range air-to-air missile",
+      "export_name": "PL-15E",
+      "variant_modelled": "Domestic PL-15 as carried by PLAAF / PLAN J-20, J-16, J-10C, J-15T and J-35.",
+      "variants_note": "PL-15 (domestic, 200 km class); PL-15E (export, published range 145 km, sold to Pakistan for J-10CE and JF-17 Block III); folding-fin \"compressed carriage\" PL-15E shown at Airshow China 2024 so that six fit a J-20 / J-35 bay. RUSI (2026) describes a follow-on PL-16 (CH-AA-X-13) of similar performance in a slightly smaller body, six carried internally by the J-20, which may already be reaching units; this database has no separate id for it. Ground-launched (SD-30) and anti-radiation (LD-8A) derivatives are listed by Wikipedia.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 200,
+        "unit": "km",
+        "min": 145,
+        "max": 300,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "rusi-bronk-whr-2020",
+          "twz-china-aam-guide-2022",
+          "cma-missiles-i",
+          "wiki-pl-15",
+          "twz-pl15-combat-2025",
+          "theprint-joshi-aam-2021"
+        ],
+        "note": "Maximum kinematic range of the domestic missile against a high, non-manoeuvring target. RUSI (Bronk 2020, citing Rupprecht): \"maximum range in the 200 km class\"; The War Zone: \"a reported 124 miles\"; Chinese Military Aviation: kinetic range up to 200 km. Wikipedia records estimates of 150-300 km. The low bound (145 km) is the published export PL-15E figure. No-escape range against a manoeuvring fighter is far shorter and is not public; RUSI judges the ramjet Meteor to keep a much larger no-escape zone and better kill probability beyond 100 km."
+      },
+      "export_range_km": {
+        "value": 145,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-pl15-combat-2025",
+          "twz-china-aam-guide-2022",
+          "wiki-pl-15"
+        ],
+        "note": "PL-15E published (brochure) range: 90 miles per The War Zone, 145 km per Wikipedia. Chinese Military Aviation lists \">200 km\" for the PL-15E, and Pakistani officials claimed a 200 km kill in May 2025, so the brochure figure may be conservative."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_mach": {
+        "value": 5,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-pl-15"
+        ],
+        "note": "Wikipedia (citing IISS, which could not be opened directly): burnout speed greater than Mach 5. Peak speed at motor burnout on a high-altitude shot; terminal speed at long range is much lower."
+      },
+      "flight_profile": {
+        "type": "not published (dual-pulse rocket; long shots are presumably lofted - assumption)",
+        "note": "Dual-pulse solid rocket motor; the second pulse is held for the terminal phase to restore energy for the end-game (Wikipedia; RUSI; The War Zone)."
+      },
+      "guidance": {
+        "midcourse": "inertial + BeiDou satnav + two-way datalink",
+        "terminal": "ARH - active radar homing with a miniature AESA seeker (active and passive modes)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Not published.",
+        "note": "No illuminator needed: fire-and-forget once the seeker is active. Midcourse updates can come from the launch aircraft or, per Wikipedia, from AEW&C aircraft. Chinese Military Aviation describes a Ku-band seeker with strong ECCM; RUSI (2026) says the seeker probably has home-on-jam or passive options."
+      },
+      "fire_control_radar": null,
+      "fire_control_note": "Air-launched: fire control is the launch aircraft's own radar (see the aircraft entries) with third-party cueing over datalink; there is no single roster sensor id.",
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "warhead_type": "High-explosive fragmentation with proximity fuze (weight not published)",
+      "launch_weight_kg": {
+        "value": 210,
+        "unit": "kg",
+        "min": 200,
+        "max": 230,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "cma-missiles-i",
+          "wiki-pl-15"
+        ],
+        "note": "PL-15E display figure (210 kg; Wikipedia \"210 kg or less\"); Wikipedia gives 200-230 kg for the domestic missile."
+      },
+      "length_m": {
+        "value": 3.996,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "cma-missiles-i",
+          "wiki-pl-15"
+        ],
+        "note": "PL-15E display figure (3,996 mm); RUSI says only that it is longer and wider than the AIM-120."
+      },
+      "diameter_m": {
+        "value": 0.203,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "cma-missiles-i",
+          "wiki-pl-15"
+        ]
+      },
+      "ioc_year": {
+        "value": 2016,
+        "unit": "year",
+        "min": 2015,
+        "max": 2017,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "twz-china-aam-guide-2022",
+          "rusi-bronk-air-power-threats-2026",
+          "cma-missiles-i",
+          "wiki-pl-15"
+        ],
+        "note": "The War Zone: operational service thought to have begun in late 2016; RUSI (2026): in PLAAF service since about 2015; Wikipedia: 2015-2017."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_FTR_J20",
+        "CN_FTR_J16",
+        "CN_FTR_J10",
+        "CN_FTR_J15T",
+        "CN_FTR_J35",
+        "CN_FTR_J11BH"
+      ],
+      "carried_by_note": "J-20 carries four in the main bay (six with folding-fin rounds, reported); J-10C up to four on dual rails; J-11B family only in the upgraded J-11BG / BHG standard.",
+      "notes": "The standard Chinese beyond-visual-range missile and the weapon that most worries Western air forces: RUSI assesses that it out-ranges the AIM-120C/D and gives an \"absolute range advantage\" over them, with an AESA seeker that is hard to jam. It needs no illumination; the launching fighter can turn away once the seeker is active, and Wikipedia states that midcourse updates can be supplied by AEW&C aircraft. Combat record: Pakistan used the export PL-15E from J-10CE fighters against India on 7 May 2025, the first combat use; missile wreckage was found in Hoshiarpur, Punjab, and Pakistani officials claimed a kill on a Rafale at about 200 km, which is unverified. Employment: fired in long-range salvos cued by AEW (KJ-500 / KJ-600) to force opposing fighters, tankers and AEW aircraft defensive at ranges where they cannot reply; carried by carrier J-15T and J-35 so it is the fleet air-defence missile of the Fujian air wing. Limits: as a rocket-powered missile its energy at long range is low, so quoted maximum ranges apply to non-manoeuvring or unaware targets. The DoD (2024) notes J-20 upgrades to carry more AAMs in low-observable configuration, and (2025) that export versions of the PL-15 were shown at Airshow China 2024. Warhead and seeker acquisition range are not public.",
+      "sources": [
+        "rusi-bronk-whr-2020",
+        "rusi-bronk-air-power-threats-2026",
+        "twz-china-aam-guide-2022",
+        "twz-pl15-combat-2025",
+        "twz-pl15e-folding-2024",
+        "cma-missiles-i",
+        "wiki-pl-15",
+        "theprint-joshi-aam-2021",
+        "dod-cmpr-2024",
+        "dod-cmpr-2025"
+      ]
+    },
+    {
+      "id": "CN_AAM_PL12",
+      "country": "CN",
+      "category": "AAM",
+      "designation": "PL-12 (PiLi-12) / PL-12A",
+      "nato_name": "CH-AA-7A (given by Wikipedia for the PL-12A)",
+      "display_name": "PL-12 medium-range air-to-air missile",
+      "export_name": "SD-10 / SD-10A / SD-10B",
+      "variant_modelled": "Domestic PL-12 / PL-12A as carried by J-15, J-11B/BH and J-10.",
+      "variants_note": "PL-12 (domestic); PL-12A (modified seeker and digital processor, expected to be comparable to AIM-120C-5); SD-10 / SD-10A (export, 60-70 km) and SD-10B (better anti-jam); PL-12C (folding fins) and PL-12D (ramjet) did not enter service and fed into the PL-15 (RUSI). LD-10 is an anti-radiation derivative.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 70,
+        "unit": "km",
+        "min": 60,
+        "max": 100,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "twz-china-aam-guide-2022",
+          "wiki-pl-12",
+          "cma-missiles-i",
+          "theprint-joshi-aam-2021",
+          "rusi-bronk-whr-2020"
+        ],
+        "note": "The War Zone: \"between 44 and 62 miles\" (70-100 km) from official specifications, with the export SD-10 at 37-44 miles (60-71 km); Wikipedia 70-100 km; Chinese Military Aviation 60-70 km for the SD-10; ThePrint 60-90 km. RUSI places it between the AIM-120B and AIM-120C-5. Value is the conservative end of the domestic range bracket; maximum-range figures apply to high, fast, head-on shots."
+      },
+      "export_range_km": {
+        "value": 70,
+        "unit": "km",
+        "min": 60,
+        "max": 71,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-china-aam-guide-2022",
+          "cma-missiles-i",
+          "wiki-pl-12"
+        ],
+        "note": "SD-10 / SD-10A export figure: 60-70 km (Chinese Military Aviation), 37-44 miles (The War Zone)."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_mach": {
+        "value": 4,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "cma-missiles-i",
+          "wiki-pl-12"
+        ],
+        "note": "SD-10 published maximum speed Mach 4 (Chinese Military Aviation); Wikipedia \"Mach 4+\"."
+      },
+      "max_g": {
+        "value": 38,
+        "unit": "g",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "cma-missiles-i"
+        ],
+        "note": "SD-10 published maximum load."
+      },
+      "flight_profile": {
+        "type": "not published",
+        "note": "Variable-thrust (two-level, boost-sustain) solid rocket motor."
+      },
+      "guidance": {
+        "midcourse": "inertial + datalink updates from the launch aircraft",
+        "terminal": "ARH - active radar homing (AMR-1 seeker, developed from Russian R-77 / 9B-1348 seeker technology)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Not published.",
+        "note": "No illuminator needed; fire-and-forget after seeker activation. RUSI: seeker \"reportedly developed on the basis of imported Russian R-77 seeker heads\". Later reports suggest an active/passive dual mode (Chinese Military Aviation, ThePrint)."
+      },
+      "fire_control_radar": null,
+      "fire_control_note": "Air-launched: fire control is the launch aircraft's own radar (see the aircraft entries) with third-party cueing over datalink; there is no single roster sensor id.",
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "warhead_type": "High-explosive fragmentation with radio proximity fuze (weight not found in sources opened)",
+      "launch_weight_kg": {
+        "value": 180,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "cma-missiles-i",
+          "wiki-pl-12"
+        ],
+        "note": "SD-10 figure; Wikipedia gives 180 kg citing a CRS report."
+      },
+      "length_m": {
+        "value": 3.85,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "cma-missiles-i"
+        ],
+        "note": "SD-10 figure (3,850 mm); wingspan 674 mm."
+      },
+      "diameter_m": {
+        "value": 0.203,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "cma-missiles-i"
+        ]
+      },
+      "ioc_year": {
+        "value": 2005,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "rusi-bronk-whr-2020",
+          "twz-china-aam-guide-2022",
+          "wiki-pl-12",
+          "cma-missiles-i"
+        ],
+        "note": "Entered PLAAF and PLAN service in 2005 (RUSI); approved for service 2005 (The War Zone)."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_FTR_J15",
+        "CN_FTR_J11BH",
+        "CN_FTR_J10",
+        "CN_FTR_J16"
+      ],
+      "carried_by_note": "Primary BVR missile of the ski-jump J-15 and of unmodernised J-11B/BH; still compatible with J-10 and J-16, which now normally carry PL-15.",
+      "notes": "China's first indigenous active-radar missile, broadly an AIM-120A/B-to-C-5 class weapon. It remains the main BVR armament of the baseline J-15 on Liaoning and Shandong and of the land-based J-11BH, and RUSI places its range between the AIM-120B and AIM-120C-5, so those aircraft are out-ranged by opponents carrying the latest AMRAAM versions (inference); it is being replaced across the force by the PL-15. Fire-and-forget with midcourse datalink updates; does not need continuous illumination. The export SD-10A arms Pakistani JF-17s (Wikipedia: 575 delivered of 750 ordered as of 2021) and Myanmar's aircraft, no combat use is recorded in the sources opened. The DoD (2025) notes an export version of the PL-12A shown at Airshow China 2024, improved or redesigned. Warhead weight and seeker range are not public in the sources opened; dimensions and speed are SD-10 brochure figures relayed by secondary sources.",
+      "sources": [
+        "rusi-bronk-whr-2020",
+        "twz-china-aam-guide-2022",
+        "wiki-pl-12",
+        "cma-missiles-i",
+        "theprint-joshi-aam-2021",
+        "apa-kopp-pla-aam-2009",
+        "dod-cmpr-2025"
+      ]
+    },
+    {
+      "id": "CN_AAM_PL10",
+      "country": "CN",
+      "category": "AAM",
+      "designation": "PL-10 (PiLi-10)",
+      "nato_name": null,
+      "display_name": "PL-10 short-range air-to-air missile",
+      "export_name": "PL-10E",
+      "variant_modelled": "Domestic PL-10 as carried by J-20, J-16, J-10C, J-15T and J-35.",
+      "variants_note": "PL-10 (domestic); PL-10E export version shown at Zhuhai 2016, first customers believed to be Pakistan (JF-17 Block III, J-10CE). Wikipedia mentions a later variant with an active radar seeker.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 20,
+        "unit": "km",
+        "min": 20,
+        "max": 40,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cma-missiles-i",
+          "theprint-joshi-aam-2021"
+        ],
+        "note": "Chinese Military Aviation: maximum 20 km. ThePrint (Joshi) credits it as \"effective out to 30-40 km\". No official figure; The War Zone, RUSI and Wikipedia give none. Treat 20 km as the head-on maximum and expect a much smaller no-escape zone."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure in the sources opened."
+      },
+      "max_g": {
+        "value": 55,
+        "unit": "g",
+        "min": 55,
+        "max": 60,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cma-missiles-i",
+          "wiki-pl-10"
+        ],
+        "note": "Chinese Military Aviation: 55 g maximum load. Wikipedia (citing a US Air University CASI study that could not be opened directly): over 60 g."
+      },
+      "off_boresight_deg": {
+        "value": 90,
+        "unit": "deg",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "twz-china-aam-guide-2022",
+          "cma-missiles-i",
+          "theprint-joshi-aam-2021",
+          "wiki-pl-10"
+        ],
+        "note": "The War Zone: \"reportedly boasts a 90-degree off-boresight capability\"; same figure in the other sources."
+      },
+      "flight_profile": {
+        "type": "direct",
+        "note": "Thrust-vectoring solid rocket motor with four tail control fins and four narrow strakes."
+      },
+      "guidance": {
+        "midcourse": "inertial (lock-on-after-launch capable)",
+        "terminal": "IR - imaging infrared (128 x 128 focal-plane array per Chinese Military Aviation), helmet-sight cued",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": false,
+        "salvo_cooperation": "Not applicable.",
+        "note": "Passive: gives no radar warning. RUSI: modern imaging seeker highly resistant to decoys, helmet-mounted-sight compatible, all-aspect shots at very high g, lock-on-after-launch. Laser proximity fuze. Whether it has a datalink for lock-on-after-launch updates is not published; recorded as false."
+      },
+      "fire_control_radar": null,
+      "fire_control_note": "Cued by helmet-mounted sight, radar or IRST of the launch aircraft.",
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. Wikipedia describes a blast-fragmentation or expanding-rod warhead with laser proximity and impact fuzing, without a weight."
+      },
+      "warhead_type": "Blast-fragmentation or expanding-rod, laser proximity fuze",
+      "launch_weight_kg": {
+        "value": 105,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "cma-missiles-i"
+        ]
+      },
+      "length_m": {
+        "value": 3,
+        "unit": "m",
+        "min": 3,
+        "max": 3.05,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pl-10",
+          "cma-missiles-i"
+        ],
+        "note": "Wikipedia 3.0 m; Chinese Military Aviation 3.05 m."
+      },
+      "diameter_m": {
+        "value": 0.16,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pl-10",
+          "cma-missiles-i"
+        ]
+      },
+      "ioc_year": {
+        "value": 2015,
+        "unit": "year",
+        "min": 2013,
+        "max": 2016,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-pl-10",
+          "cma-missiles-i",
+          "theprint-joshi-aam-2021",
+          "twz-china-aam-guide-2022"
+        ],
+        "note": "Initial production 2013 (Chinese Military Aviation, ThePrint); Wikipedia gives service from 2015; public debut at Zhuhai 2016 (The War Zone)."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_FTR_J20",
+        "CN_FTR_J16",
+        "CN_FTR_J10",
+        "CN_FTR_J15T",
+        "CN_FTR_J35",
+        "CN_FTR_J11BH"
+      ],
+      "carried_by_note": "J-20 carries one in each side bay and can swing the rail outside the closed door before combat (The War Zone). On J-11B-family aircraft only the upgraded J-11BG / BHG. Replaces the PL-8B.",
+      "notes": "China's current within-visual-range missile, in the AIM-9X / ASRAAM / IRIS-T class. RUSI rates it comparable to ASRAAM and IRIS-T with kinematic performance superior to the AIM-9X, and a seeker highly resistant to flares; it is fired off-boresight with a helmet sight, so in a close fight any Chinese fighter carrying it can shoot without pointing its nose. For a simulation: a short-range, very high-agility, flare-resistant IR missile with high off-boresight launch, and no radar warning to the target. Chinese Military Aviation records a claim that a PL-10 fired by a J-10C shot down an intruding high-altitude balloon in 2019 (unverified, single enthusiast source); there is no other combat record. Speed, warhead weight and true range are not public.",
+      "sources": [
+        "rusi-bronk-whr-2020",
+        "twz-china-aam-guide-2022",
+        "cma-missiles-i",
+        "wiki-pl-10",
+        "theprint-joshi-aam-2021"
+      ]
+    },
+    {
+      "id": "CN_AAM_PL8",
+      "country": "CN",
+      "category": "AAM",
+      "designation": "PL-8 / PL-8A / PL-8B (PiLi-8; licence-built Rafael Python 3)",
+      "nato_name": null,
+      "display_name": "PL-8 short-range air-to-air missile",
+      "export_name": null,
+      "variant_modelled": "PL-8B, the all-domestic improved version carried on J-15, J-11B/BH, J-10 and JH-7A.",
+      "variants_note": "PL-8: Israeli-supplied Python 3. PL-8A: assembled, then wholly built, in China (production from 1988; improved domestic version in service 1993). PL-8B: improved all-aspect seeker with IRCCM, compatible with Chinese helmet-mounted sights, first seen 2005, range raised to about 12 miles. PL-8H: ship/ground-launched version with a 10 kg warhead.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 20,
+        "unit": "km",
+        "min": 19,
+        "max": 20,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "twz-china-aam-guide-2022",
+          "wiki-pl-8"
+        ],
+        "note": "The War Zone: PL-8B \"range increased to around 12 miles\" (19 km); Wikipedia infobox 20 km. Maximum head-on range; tail-chase and low-altitude ranges are far shorter."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "max_altitude_m": {
+        "value": 21000,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pl-8"
+        ],
+        "note": "Wikipedia infobox flight ceiling 21 km (uncited)."
+      },
+      "min_altitude_m": {
+        "value": 500,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pl-8"
+        ],
+        "note": "Wikipedia infobox minimum 0.5 km (uncited)."
+      },
+      "speed_mach": {
+        "value": 3.5,
+        "unit": "mach",
+        "min": 3.5,
+        "max": 4,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pl-8"
+        ],
+        "note": "Wikipedia infobox about Mach 3.5; its body text (citing the CASI air-to-air missile study) says Mach 4."
+      },
+      "max_g": {
+        "value": 35,
+        "unit": "g",
+        "min": 35,
+        "max": 38,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "apa-kopp-pla-aam-2009",
+          "wiki-pl-8"
+        ],
+        "note": "Air Power Australia: \"credited with a 35 G capability\"; Wikipedia (citing CASI): over 38 g."
+      },
+      "flight_profile": {
+        "type": "direct",
+        "note": "Single-stage solid rocket; large 800 mm-span wings; Wikipedia notes the J-15 wingtip pylons were extended to carry it."
+      },
+      "guidance": {
+        "midcourse": "none (lock-on before launch)",
+        "terminal": "IR - passive infrared homing, all-aspect; PL-8B has IRCCM and helmet-sight cueing",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": false,
+        "salvo_cooperation": "Not applicable.",
+        "note": "Passive; no radar warning to the target. An older-generation infrared seeker (imaging seekers arrived with the PL-10), so presumably more vulnerable to flares than the PL-10. Off-boresight angle is wider on the PL-8B but no figure is published."
+      },
+      "fire_control_radar": null,
+      "fire_control_note": "Cued by the launch aircraft radar or (PL-8B) helmet-mounted sight.",
+      "warhead_kg": {
+        "value": 11,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pl-8"
+        ],
+        "note": "Wikipedia infobox (uncited): 11 kg high explosive, impact / proximity fuzed."
+      },
+      "warhead_type": "High-explosive fragmentation, impact / proximity fuze",
+      "launch_weight_kg": {
+        "value": 115,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pl-8"
+        ],
+        "note": "Wikipedia infobox (uncited)."
+      },
+      "length_m": {
+        "value": 2.95,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pl-8"
+        ]
+      },
+      "diameter_m": {
+        "value": 0.16,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pl-8"
+        ]
+      },
+      "ioc_year": {
+        "value": 1988,
+        "unit": "year",
+        "min": 1986,
+        "max": 1988,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-pl-8",
+          "twz-china-aam-guide-2022"
+        ],
+        "note": "Wikipedia: history section says entered service 1986, infobox says 1988; PL-8A production 1988 onward. The War Zone: PL-8A in full domestic production in the late 1990s, PL-8B first observed 2005."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_FTR_J15",
+        "CN_FTR_J11BH",
+        "CN_FTR_J10",
+        "CN_STK_JH7A"
+      ],
+      "carried_by_note": "Wingtip missile of the baseline J-15 and J-11B/BH; superseded by the PL-10 on J-15T, J-10C, J-16, J-20 and J-35. JH-7A carriage is self-defence only and is taken from the aircraft entry in this database; the sources opened for this entry name J-8B, J-10 and J-15.",
+      "notes": "Legacy short-range dogfight missile, a licence-built Israeli Python 3 (the \"Number 8 Project\" began in September 1983). The PL-8B version is still the wingtip weapon of the ski-jump J-15 on Liaoning and Shandong and of older land-based naval fighters, so it matters for any scenario involving those air wings. It is a heavy, fast, hard-turning missile for its generation, but with an older-generation infrared seeker and limited off-boresight capability compared with the PL-10, AIM-9X or ASRAAM; model it as a third/early-fourth generation all-aspect IR missile that modern flares and manoeuvre can defeat more readily. Being replaced by the PL-10. Physical figures come from an uncited Wikipedia infobox and should be treated as approximate.",
+      "sources": [
+        "twz-china-aam-guide-2022",
+        "wiki-pl-8",
+        "apa-kopp-pla-aam-2009",
+        "theprint-joshi-aam-2021"
+      ]
+    },
+    {
+      "id": "CN_AAM_PL17",
+      "country": "CN",
+      "category": "AAM",
+      "designation": "PL-17 (earlier Western labels PL-XX and PL-20)",
+      "nato_name": "CH-AA-12 Auger",
+      "display_name": "PL-17 very-long-range air-to-air missile",
+      "export_name": null,
+      "variant_modelled": "In-service PL-17 carried externally by the J-16.",
+      "variants_note": "First seen under a J-16 in November 2016 and dubbed PL-XX; PL-20 was also suggested; the PL-17 designation was confirmed by a full-size mock-up shown in January 2026 (The War Zone). Distinct from the ramjet-powered PL-21 project. Chinese Military Aviation reports a November 2025 rumour of a further very-long-range missile with satellite guidance and a range near 1,000 km (unverified).",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 400,
+        "unit": "km",
+        "min": 300,
+        "max": 500,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "dod-cmpr-2024",
+          "rusi-bronk-whr-2020",
+          "twz-pl17-up-close-2026",
+          "twz-china-aam-guide-2022",
+          "cma-missiles-iii",
+          "wiki-pl-17",
+          "theprint-joshi-aam-2021"
+        ],
+        "note": "US DoD (2024 report): \"believed to be able to strike targets from 400 km away\". RUSI (Bronk 2020): \"400-km class range\". The War Zone: \"around 250 miles\" (2026), earlier \"in excess of 186 miles\" (300 km). Chinese Military Aviation claims more than 500 km. Applies to large, non-manoeuvring targets with off-board targeting; the DoD 2025 report's conventional-strike table credits \"J-16 with PL-17\" with 1,400 km total reach (about 1,000 km J-16 radius plus the missile)."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "speed_mach": {
+        "value": 4,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "twz-pl17-up-close-2026",
+          "twz-china-aam-guide-2022",
+          "cma-missiles-iii",
+          "wiki-pl-17"
+        ],
+        "note": "The War Zone: \"a top speed of at least Mach 4\"; Chinese Military Aviation: more than Mach 4. A lower bound, not a measured figure."
+      },
+      "flight_profile": {
+        "type": "lofted",
+        "cruise_alt_m": {
+          "value": 30000,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "cma-missiles-iii"
+          ],
+          "note": "Chinese Military Aviation gives a 30 km cruise altitude; RUSI says only \"a very high altitude cruise phase\"."
+        },
+        "note": "Dual-pulse solid rocket motor, low-drag body with four small tail fins and thrust-vector control; lofted trajectory with a very-high-altitude cruise (RUSI; Wikipedia; ThePrint compares the profile with the AIM-54 Phoenix)."
+      },
+      "guidance": {
+        "midcourse": "inertial + satnav (BeiDou) + two-way datalink with off-board cueing",
+        "terminal": "ARH - active radar homing (AESA seeker) with a reported passive anti-radiation mode",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Not published.",
+        "note": "No illuminator needed, but the launch aircraft cannot target at these ranges alone: The War Zone notes that to use its full range the missile would rely on targeting from AEW aircraft, other fighters, surface radars or satellites. RUSI (2020) and the DoD (2024) describe dual-mode active-radar / infrared guidance; The War Zone (2026) says the full-size mock-up does not support the additional infrared seeker, while reports describe a passive anti-radiation seeker useful against AEW and GMTI radar aircraft."
+      },
+      "fire_control_radar": null,
+      "fire_control_note": "Air-launched: fire control is the launch aircraft's own radar (see the aircraft entries) with third-party cueing over datalink; there is no single roster sensor id.",
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "warhead_type": "Not published",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "length_m": {
+        "value": 6,
+        "unit": "m",
+        "min": 5.7,
+        "max": 6.1,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "rusi-bronk-whr-2020",
+          "twz-pl17-up-close-2026",
+          "cma-missiles-iii",
+          "wiki-pl-17"
+        ],
+        "note": "RUSI: \"around 6 m\"; The War Zone: \"roughly 20 feet\"; Chinese Military Aviation: 5.7 m. Estimated from imagery."
+      },
+      "diameter_m": {
+        "value": 0.3,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cma-missiles-iii"
+        ],
+        "note": "Chinese Military Aviation estimate (300 mm)."
+      },
+      "ioc_year": {
+        "value": 2023,
+        "unit": "year",
+        "min": 2023,
+        "max": 2024,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "dod-cmpr-2024",
+          "wiki-pl-17",
+          "cma-missiles-iii",
+          "twz-pl17-up-close-2026"
+        ],
+        "note": "US DoD (2024 report): \"In 2023, the PL-17 air-to-air missile ... likely reached initial operating capability.\" A 2023 PLAAF image of a J-16 formation carrying it was taken as confirmation it was in or near service (The War Zone); Wikipedia (citing IISS) gives 2024."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_FTR_J16"
+      ],
+      "carried_by_note": "Carried only externally and so far seen only on the J-16 (The War Zone 2026; RUSI 2026); Chinese Military Aviation says up to two, on the inner wing pylons. It is too long for the J-20 bay; external J-20 carriage is assumed possible and is listed by Wikipedia but has never been shown. Too large for the J-10 and J-35. Expected inside the J-36 bay.",
+      "notes": "A specialist \"AWACS killer\": a 6 m missile built to reach tankers, AEW&C, maritime patrol and ISR aircraft that sit hundreds of kilometres behind the fighter screen. RUSI (2026) lists it as one of at least two in-service Chinese missiles that significantly out-range Russian, US and European equivalents, and the DoD gives the 400 km figure. For a naval simulation its relevance is to E-2D, P-8, MQ-4C and tanker survivability around a carrier group: land-based J-16s can threaten those aircraft from well outside escort range, provided China can hold a track on them (KJ-500, over-the-horizon sensors, satellites). Limitations to model: it depends on an external kill chain; the size limits a J-16 to one or two rounds at the cost of other stores; with small fins and a long burn it is unsuited to manoeuvring fighter targets, and its time of flight at maximum range is several minutes (simple arithmetic from 400 km at about Mach 4), giving a warned target time to turn away or descend. There is no carrier-based platform for it as of late 2026. No combat use is recorded. Weight, warhead and seeker range are not public.",
+      "sources": [
+        "dod-cmpr-2024",
+        "dod-cmpr-2025",
+        "rusi-bronk-whr-2020",
+        "rusi-bronk-air-power-threats-2026",
+        "twz-pl17-up-close-2026",
+        "twz-china-aam-guide-2022",
+        "cma-missiles-iii",
+        "wiki-pl-17",
+        "theprint-joshi-aam-2021"
+      ]
+    },
+    {
+      "id": "CN_DECOY_726",
+      "country": "CN",
+      "category": "DECOY",
+      "designation": "Type 726-4 / H/RJZ-726-4 (18-tube) and H/RJZ-726-4A (24-tube) multi-purpose decoy rocket launchers",
+      "nato_name": null,
+      "display_name": "Type 726-series decoy launchers",
+      "export_name": null,
+      "variants_note": "Open sources use the designations loosely. English Wikipedia and Seaforces give \"Type 726-4\" for the 18-tube launcher on the Type 054A, 052D and 071; Chinese Wikipedia gives \"H/RJZ-726-4\" for the 18-tube launcher on the Type 052D and \"H/RJZ-726-4A\" for a 24-tube launcher; The War Zone describes the 24-cell box launchers on the Type 055 and Type 054B simply as Type 726-series. Chinese Wikipedia's Type 055 page also applies \"726-4A\" to an electro-optical jammer on the mast, which shows how unsettled the nomenclature is.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "type": "chaff / IR flare / active offboard RF decoy rockets; small anti-submarine / anti-torpedo depth-charge rockets also reported for the 24-cell launcher",
+      "effective_against": "Radar-homing and infrared-homing anti-ship missiles (distraction and seduction); the reported anti-submarine rounds are for torpedoes, submarines and combat divers at short range",
+      "tubes_per_launcher": {
+        "value": 24,
+        "unit": "count",
+        "min": 18,
+        "max": 24,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-type055-detailed-look",
+          "wiki-type-054a",
+          "zhwiki-type052d",
+          "zhwiki-054a",
+          "wiki-type055",
+          "wiki-type071"
+        ],
+        "note": "Two patterns: an 18-tube launcher (Type 726-4 / H/RJZ-726-4) on Type 052D, 054A and 071, and a 24-tube launcher (H/RJZ-726-4A) on Type 055 and other recent ships. Value is the newer 24-tube pattern named in the roster."
+      },
+      "calibre_mm": {
+        "value": null,
+        "unit": "mm",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not stated in any source opened for this entry. (A sibling platform file cites a 122 mm multi-purpose rocket for the launchers on Fujian; not re-verified here.)"
+      },
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Decoy deployment distance not public."
+      },
+      "rounds_carried": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Only the ready tubes are known (launchers x tubes); reload stowage is not public."
+      },
+      "fit_by_class": [
+        {
+          "platform_id": "CN_CG_055",
+          "fit": "4 x 24-cell launchers, two per side at the aft end of the superstructure (96 tubes)",
+          "sources": [
+            "twz-type055-detailed-look",
+            "wiki-type055",
+            "navaltech-type055"
+          ]
+        },
+        {
+          "platform_id": "CN_DDG_052D",
+          "fit": "4 x 18-tube H/RJZ-726-4 (72 tubes); Seaforces lists \"4 x decoy launchers\"",
+          "sources": [
+            "zhwiki-type052d",
+            "seaforces-type052d"
+          ]
+        },
+        {
+          "platform_id": "CN_DDG_052C",
+          "fit": "4 x H/RJZ-726-4A decoy launchers (tube count not stated on the page)",
+          "sources": [
+            "wiki-type052c"
+          ]
+        },
+        {
+          "platform_id": "CN_FFG_054A",
+          "fit": "2 launchers: English Wikipedia and Seaforces say 18-tube Type 726-4; Chinese Wikipedia says 24-tube H/RJZ-726-4A",
+          "sources": [
+            "wiki-type-054a",
+            "seaforces-type-054a",
+            "zhwiki-054a"
+          ]
+        },
+        {
+          "platform_id": "CN_FFG_054B",
+          "fit": "2 box-type Type 726 launchers, one each side aft of the superstructure",
+          "sources": [
+            "twz-054b-2025"
+          ]
+        },
+        {
+          "platform_id": "CN_LPD_071",
+          "fit": "4 x 18-tube Type 726-4 decoy/chaff launchers",
+          "sources": [
+            "wiki-type071"
+          ]
+        }
+      ],
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_CG_055",
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_DDG_052C",
+        "CN_FFG_054A",
+        "CN_FFG_054B",
+        "CN_LPD_071"
+      ],
+      "carried_by_note": "Listed here are the classes confirmed in sources opened for this entry (Type 052DL is the stretched Type 052D covered by the same pages). Sibling platform files in this database also record Type 726-series launchers on CN_DDG_052B, CN_DDG_051C, CN_DDG_SOVREMENNY (after refit), CN_LHD_075, CN_LHD_076, CN_CV_LIAONING, CN_CV_SHANDONG and CN_CV_FUJIAN from their own sources.",
+      "notes": "The standard PLAN multi-tube soft-kill launcher, fitted in pairs or fours on virtually every modern major surface ship. The War Zone reports that the 24-cell version can be loaded with infrared flares, chaff cartridges, active decoys carrying small radio-frequency jammers, and anti-submarine rockets with small depth charges for use against torpedoes, submarines and divers; a Chinese broadcast has shown one firing a decoy or anti-submarine rocket. In PLAN practice it is the outer soft-kill layer working with the ship's ESM/ECM suite (CN_ECM_SHIP) ahead of HHQ-10 and the 30 mm CIWS. Nothing reliable is public about round types, calibre, decoy flight distance, bloom time, reload arrangements or how the system is cued, so effectiveness cannot be sourced; a designer should model it as a contemporary chaff / IR / active-decoy system comparable in concept to Western Mk 36 SRBOC plus Nulka-type active rounds, and flag that as an assumption. The mix of rounds in the tubes is not public, so any allocation between chaff, flares, active decoys and anti-torpedo rounds is an analyst assumption. Open sources disagree about tube counts for the same class (18 versus 24 on the Type 054A), which may reflect a change during the production run.",
+      "sources": [
+        "twz-type055-detailed-look",
+        "twz-054b-2025",
+        "wiki-type-054a",
+        "zhwiki-054a",
+        "zhwiki-type052d",
+        "seaforces-type052d",
+        "seaforces-type-054a",
+        "wiki-type052c",
+        "wiki-type055",
+        "zhwiki-type055",
+        "navaltech-type055",
+        "wiki-type071"
+      ]
+    },
+    {
+      "id": "CN_ECM_SHIP",
+      "country": "CN",
+      "category": "ECM",
+      "designation": "PLAN shipboard ESM / ECM suites (composite entry): H/RJZ-726 electronic countermeasures system; NRJ-6A; SRW210A ESM with Type 984 and Type 985 jammers; Type 922-1 RWR, HZ-100 ECM/ELINT and Kashtan-3 jammer; integrated-mast EW arrays on Type 055, Type 054B and Fujian",
+      "nato_name": null,
+      "display_name": "PLAN shipboard ESM/ECM suites",
+      "export_name": null,
+      "variants_note": "This is a roster placeholder covering several distinct systems, none of which has published performance data. (1) Type 052B: SRW210A ESM with Type 984 and Type 985 jammers (English Wikipedia). (2) Type 054A: Type 922-1 radar warning receiver, HZ-100 ECM and ELINT system, Kashtan-3 missile jamming system, and/or the H/RJZ-726 electronic countermeasures system (Seaforces lists all four; English Wikipedia the first three; Chinese Wikipedia only H/RJZ-726). (3) Type 052C / 052D: NRJ-6A (English Wikipedia) and/or H/RJZ-726 (Seaforces, Chinese Wikipedia). (4) Type 055, Type 054B and later: unnamed fixed-face EW arrays integrated into the superstructure and masts.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "type": "active onboard RF jamming (ECM) cued by ESM / radar-warning receivers; soft-kill, works with the Type 726-series decoy launchers",
+      "effective_against": "Active radar seekers of anti-ship missiles, and airborne / surface search and targeting radars. Bands covered, effective radiated power and techniques are not public.",
+      "jamming_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure for any PLAN shipboard jammer."
+      },
+      "esm_detection_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure; passive detection of surface and airborne emitters is horizon- and duct-limited in any case."
+      },
+      "simultaneous_threats": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public."
+      },
+      "fit_by_class": [
+        {
+          "platform_id": "CN_CG_055",
+          "fit": "ESM and ECM systems with \"EW jammers\" (Naval Technology); fixed-face arrays low on the sides of the forward superstructure, possibly more beside the hangar and on the integrated mast, providing electronic attack and emitter identification (The War Zone). Designations not public.",
+          "sources": [
+            "twz-type055-detailed-look",
+            "navaltech-type055",
+            "zhwiki-type055"
+          ]
+        },
+        {
+          "platform_id": "CN_DDG_052D",
+          "fit": "H/RJZ-726 electronic countermeasure system (Seaforces, Chinese Wikipedia); NRJ-6A (English Wikipedia)",
+          "sources": [
+            "seaforces-type052d",
+            "zhwiki-type052d",
+            "wiki-type052d"
+          ]
+        },
+        {
+          "platform_id": "CN_DDG_052C",
+          "fit": "NRJ-6A (English Wikipedia); Naval Technology describes a newly developed ECM system using phased-array jammers for active / passive jamming",
+          "sources": [
+            "wiki-type052c",
+            "navaltech-type052c"
+          ]
+        },
+        {
+          "platform_id": "CN_DDG_052B",
+          "fit": "SRW210A ESM, Type 984 jammer, Type 985 jammer",
+          "sources": [
+            "wiki-type-052b"
+          ]
+        },
+        {
+          "platform_id": "CN_FFG_054A",
+          "fit": "H/RJZ-726 ECM system, Type 922-1 radar warning receiver, HZ-100 ECM & ELINT system, Kashtan-3 missile jamming system (also a Type 562 underwater acoustic countermeasure system)",
+          "sources": [
+            "seaforces-type-054a",
+            "wiki-type-054a",
+            "zhwiki-054a"
+          ]
+        },
+        {
+          "platform_id": "CN_FFG_054B",
+          "fit": "An apparent EW system projecting from each side of the secondary mast at mid-height; designation not public",
+          "sources": [
+            "twz-054b-2025"
+          ]
+        }
+      ],
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_CG_055",
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_DDG_052C",
+        "CN_DDG_052B",
+        "CN_FFG_054A",
+        "CN_FFG_054B"
+      ],
+      "carried_by_note": "Classes for which a source opened in this task names or describes the EW fit. Every other PLAN major combatant, carrier and amphibious ship in the roster also carries an ESM/ECM suite (see the sibling platform files), but no description was found for them here.",
+      "notes": "Honest summary: almost nothing quantitative is public about PLAN shipboard electronic warfare. What open sources support is (a) every modern PLAN combatant has an ESM system and active jammers, (b) the Type 052C introduced a newer suite with phased-array jammers giving active and passive jamming (Naval Technology), (c) the Type 055 and Type 054B moved to fixed-face arrays built into the superstructure and mast, credited by The War Zone with electronic attack and with identifying and categorising hostile emitters, and (d) the designation H/RJZ-726 is applied to the ship ECM system as a whole, with the decoy launchers numbered as its \"-4\" element (H/RJZ-726-4), which suggests - as an inference from the numbering, not a sourced statement - that 726 is the suite and the launchers are one sub-system. The DoD 2025 China report mentions ground-based jammers but a keyword check of its text found no description of shipboard EW suites. For a simulation, the defensible approach is to give modern ships (Type 052D, 055, 054B, carriers, Type 075/076) a contemporary ESM-plus-jammer soft-kill capability broadly comparable to Western SLQ-32(V)3-class systems and older ships (Type 052B, 051C, early 054A with Type 984/985 or HZ-100) a less capable one, and to label both as game abstractions. The roster's \"Type 984\" is a jammer on older ships, paired on the Type 052B with a Type 985; \"NRJ-6A\" appears in Wikipedia infoboxes for the Type 052C/052D without description. There is no combat record.",
+      "sources": [
+        "twz-type055-detailed-look",
+        "twz-054b-2025",
+        "navaltech-type055",
+        "navaltech-type052c",
+        "seaforces-type052d",
+        "seaforces-type-054a",
+        "wiki-type052c",
+        "wiki-type052d",
+        "wiki-type-052b",
+        "wiki-type-054a",
+        "zhwiki-type052d",
+        "zhwiki-054a",
+        "zhwiki-type055",
+        "dod-cmpr-2025"
+      ]
+    },
+    {
+      "id": "CN_LASER_LY1",
+      "country": "CN",
+      "category": "CIWS",
+      "subtype": "LASER",
+      "designation": "LY-1 (Liaoyuan-1, 燎原-1) shipborne high-energy laser close-in defence system",
+      "nato_name": null,
+      "display_name": "LY-1 shipborne laser",
+      "export_name": null,
+      "variants_note": "Unveiled on eight-wheeled road-mobile carriers at the 3 September 2025 Beijing parade and described as primarily for shipboard self-defence. A very similar domed laser turret was fitted to a Type 071 LPD (reported as hull 986 Siming Shan) in 2024, and CCTV-7 showed a simpler prototype under development for the PLAN in 2019. A land-based version is considered possible.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "type": "high-energy laser, hard-kill (burn-through) and soft-kill (sensor dazzle / blinding)",
+      "effective_against": "Unmanned aircraft and drone swarms first; optical / infrared sensors and seekers; helicopters, fixed-wing aircraft and cruise missiles claimed depending on power and range. Capability against supersonic sea-skimming missiles is unproven.",
+      "power_kw": {
+        "value": null,
+        "unit": "kW",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not disclosed. Chinese state media call it China's most powerful laser air-defence weapon without a figure; one low-reliability outlet (Defence Security Asia) says unnamed analysts estimate the 50 kW class. The War Zone states the power rating is unknown."
+      },
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not disclosed for the LY-1. For the 2019 PLAN prototype Janes relayed a Sina report implying a range of about 5 km; that is a different, earlier system and is not adopted here."
+      },
+      "calibre_mm": {
+        "value": null,
+        "unit": "mm",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable (directed energy). One very large circular beam-director aperture plus several smaller apertures for electro-optical / infrared tracking; aperture diameter not published."
+      },
+      "rate_of_fire_rpm": {
+        "value": null,
+        "unit": "rpm",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable. Engagements are limited by dwell time per target (seconds, power- and range-dependent) and by ship power and cooling, not by a magazine."
+      },
+      "guidance": {
+        "midcourse": "not applicable",
+        "terminal": "beam director with electro-optical / infrared tracking; a box structure on the turret may house a radar or passive RF sensor",
+        "datalink": false,
+        "note": "Line-of-sight weapon; one target at a time."
+      },
+      "fire_control_radar": null,
+      "trials": [
+        {
+          "platform_id": "CN_LPD_071",
+          "note": "A laser turret under a retractable dome was installed immediately aft of the 76 mm gun on a Type 071 during a 2024 refit. Wikipedia and Naval News (as cited by Wikipedia) identify hull 986 Siming Shan; The War Zone could not confirm the hull (986 or 988 Yimeng Shan) and said the system might be partly or wholly a dazzler.",
+          "sources": [
+            "twz-071-laser-2024",
+            "wiki-type071",
+            "zhwiki-ly-1"
+          ]
+        }
+      ],
+      "units_seen": {
+        "value": 5,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "zhwiki-ly-1",
+          "twz-ly1-parade-2025"
+        ],
+        "note": "Chinese Wikipedia counts at least five: one shipborne trial unit and four parade vehicles. The War Zone confirms several vehicles at the parade without a number."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No operational shipboard fit confirmed in the sources opened."
+      },
+      "status": "in development",
+      "carried_by": [],
+      "carried_by_note": "No class is confirmed to carry an operational LY-1. The only shipboard installation in the sources opened is the 2024 trial fit on one Type 071 (see trials). Analyst Alex Luck told AFP at the parade that the ship-based LY-1 \"appears to at least be in advanced testing\".",
+      "notes": "The first Chinese naval directed-energy weapon shown publicly. The War Zone notes it is broadly similar in size and layout to the US Navy HELIOS (fitted to USS Preble) and to the 150 kW LWSD tested on USS Portland, and that its sensor fit points to defending ships against drones and missiles. Chinese commentary (Global Times, via The War Zone) claims it could intercept anti-ship missiles at very low cost per shot at higher power and can damage optical sensors; Wikipedia says it could form a layered defence with the HQ-10 and HQ-16 missiles, and a 2019 Sina report relayed by Janes suggested a shipborne laser could eventually replace HHQ-10. Limitations a simulation should apply: lasers lose effect in rain, cloud, fog, smoke and salt spray; power falls with range; each engagement needs seconds of dwell on one target; and shipboard power, cooling and optics ruggedness have repeatedly delayed comparable US programmes. Recommended treatment as of December 2026: not a standard fit on any class; if modelled at all, a short-range (a few km, assumption) counter-drone and sensor-dazzling system on trial ships only, with no credited capability against supersonic missiles. Pakistan has expressed interest in Chinese shipborne lasers (a former navy commander at the 2025 Xiangshan Forum, reported by SCMP via Defence Security Asia and Wikipedia). Because web search was unavailable during this task, shipboard LY-1 developments during 2026 could not be checked beyond the pages opened; this status should be re-verified.",
+      "sources": [
+        "twz-ly1-parade-2025",
+        "twz-071-laser-2024",
+        "janes-plan-laser-trials-2019",
+        "france24-afp-parade-2025",
+        "ie-parade-2025",
+        "dsa-ly1-pakistan-2025",
+        "wiki-ly-1",
+        "zhwiki-ly-1",
+        "wiki-type071"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dod-cmpr-2024",
+      "title": "Military and Security Developments Involving the People's Republic of China 2024 (Annual Report to Congress)",
+      "publisher": "US Department of Defense (full-text copy hosted by andrewerickson.com; the media.defense.gov original returned HTTP 403 to the fetch tool)",
+      "url": "https://www.andrewerickson.com/wp-content/uploads/2024/12/DoD_China-Report_2024.pdf",
+      "published": "2024-12-18",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A",
+      "note": "PL-17 statements at PDF pages 75 and 164."
+    },
+    {
+      "id": "dod-cmpr-2025",
+      "title": "Annual Report to Congress: Military and Security Developments Involving the People's Republic of China 2025",
+      "publisher": "US Department of War / Department of Defense (copy hosted by andrewerickson.com)",
+      "url": "https://www.andrewerickson.com/wp-content/uploads/2025/12/China-Military-Power-Report_20251223.pdf",
+      "published": "2025-12-23",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A",
+      "note": "Missile-industry paragraph at PDF page 61; \"Fielded Conventional Strike\" table (J-16 with PL-17) at PDF page 85."
+    },
+    {
+      "id": "rusi-bronk-whr-2020",
+      "title": "Russian and Chinese Combat Air Trends: Current Capabilities and Future Threat Outlook (Justin Bronk), Whitehall Report 3-20",
+      "publisher": "Royal United Services Institute (RUSI)",
+      "url": "https://static.rusi.org/russian_and_chinese_combat_air_trends_whr_final_web_version.pdf",
+      "published": "2020-10-30",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A",
+      "note": "Chinese air-to-air weapons section, pp. 36-37; missile figures are footnoted to Rupprecht, Modern Chinese Warplanes."
+    },
+    {
+      "id": "rusi-bronk-air-power-threats-2026",
+      "title": "The Evolution of Russian and Chinese Air Power Threats (Justin Bronk)",
+      "publisher": "Royal United Services Institute (RUSI)",
+      "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/evolution-russian-and-chinese-air-power-threats",
+      "published": "2026-01-08",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "twz-china-aam-guide-2022",
+      "title": "A Guide To China's Increasingly Impressive Air-To-Air Missile Inventory (Thomas Newdick)",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/a-guide-to-chinas-increasingly-impressive-air-to-air-missile-inventory",
+      "published": "2022-09-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-pl15-combat-2025",
+      "title": "China's PL-15 Air-To-Air Missile Appears To Have Been Used In Combat For First Time (Thomas Newdick)",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/chinas-pl-15-air-to-air-missile-appears-to-have-been-used-in-combat-for-first-time",
+      "published": "2025-05-07",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-pl15e-folding-2024",
+      "title": "New Version Of Chinese PL-15 Air-To-Air Missile Tailored For Stealth Fighters Revealed",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/new-version-of-chinese-pl-15-air-to-air-missile-tailored-for-stealth-fighters-revealed",
+      "published": "2024-11-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-pl17-up-close-2026",
+      "title": "China's Massive PL-17 Air-To-Air Missile Seen Up Close (Thomas Newdick)",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/chinas-massive-pl-17-air-to-air-missile-seen-up-close",
+      "published": "2026-01-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "cma-missiles-i",
+      "title": "Chinese Military Aviation - Missiles I (PL-10, PL-12, PL-15 and other entries)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "https://chinese-military-aviation.blogspot.com/p/missiles-i.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C",
+      "note": "Long-running enthusiast reference; widely used by Western analysts but unofficial."
+    },
+    {
+      "id": "cma-missiles-iii",
+      "title": "Chinese Military Aviation - Missiles III (PL-17 and other entries)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "https://chinese-military-aviation.blogspot.com/p/missiles-iii.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C",
+      "note": "Long-running enthusiast reference; unofficial."
+    },
+    {
+      "id": "theprint-joshi-aam-2021",
+      "title": "How China is fast catching up with the West in the race for air-to-air missile superiority (Sameer Joshi)",
+      "publisher": "ThePrint",
+      "url": "https://theprint.in/defence/how-china-is-fast-catching-up-with-the-west-in-the-race-for-air-to-air-missile-superiority/597206/",
+      "published": "2021-02-06",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C",
+      "note": "Commentary by a former Indian Air Force pilot; figures are open-source estimates."
+    },
+    {
+      "id": "apa-kopp-pla-aam-2009",
+      "title": "PLA Air to Air Missiles (Technical Report APA-TR-2009-0802, Carlo Kopp)",
+      "publisher": "Air Power Australia",
+      "url": "http://www.ausairpower.net/APA-PLA-AAM.html",
+      "published": "2009-08-01",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B",
+      "note": "Page lists updates to April 2012."
+    },
+    {
+      "id": "wiki-pl-15",
+      "title": "PL-15",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/PL-15",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-pl-12",
+      "title": "PL-12",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/PL-12",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-pl-10",
+      "title": "PL-10",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/PL-10",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-pl-8",
+      "title": "PL-8 (missile)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/PL-8_(missile)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-pl-17",
+      "title": "PL-17",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/PL-17",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-hpj87",
+      "title": "H/PJ-87 100 mm naval gun (covers Type 210 and H/PJ-87)",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/H/PJ-87_100_mm_naval_gun",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-hpj87",
+      "title": "H/PJ-87型单管100毫米舰炮 (H/PJ-87 single 100 mm naval gun)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/H/PJ-87型单管100毫米舰炮",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Page carries original-research / needs-sources banners."
+    },
+    {
+      "id": "navweaps-100mm-compact",
+      "title": "France 100 mm/55 (3.9\") Compact",
+      "publisher": "NavWeaps",
+      "url": "https://www.navweaps.com/Weapons/WNFR_39-55_Compact.php",
+      "published": "2016-07-22",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B",
+      "note": "Data for the French parent design; notes that the PRC \"uses designs copied from this weapon\"."
+    },
+    {
+      "id": "navweaps-prc-index",
+      "title": "Naval Guns of the People's Republic of China (index)",
+      "publisher": "NavWeaps",
+      "url": "http://www.navweaps.com/Weapons/WNPRC_Main.php",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B",
+      "note": "Index; points the PRC 100 mm/55 Compact, 76.2 mm/60 AK-176 and other guns to their parent-design pages."
+    },
+    {
+      "id": "navaltech-type052c",
+      "title": "Type 052C Class (Luyang II Class) Guided Missile Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/luyangclassmissilede/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B",
+      "note": "Older page describing the first two hulls only."
+    },
+    {
+      "id": "amr-054ag-2026",
+      "title": "China commissions improved frigates and destroyers (Chen Chuanren)",
+      "publisher": "Asian Military Review",
+      "url": "https://www.asianmilitaryreview.com/2026/01/china-commissions-improved-frigates-and-destroyers-foc/",
+      "published": "2026-01-20",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-054b-2025",
+      "title": "Chinese Navy Commissions First Type 054B Frigate",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/news-features/chinese-navy-commissions-first-type-054b-frigate",
+      "published": "2025-01-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "zhwiki-054a",
+      "title": "054A型导弹护卫舰 (Type 054A frigate)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/054A型导弹护卫舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-054a",
+      "title": "Type 054A frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_054A_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type052c",
+      "title": "Type 052C destroyer",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_052C_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-052b",
+      "title": "Type 052B destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_052B_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type052d",
+      "title": "Type 052D destroyer",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_052D_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-type052d",
+      "title": "052D型驱逐舰 (Type 052D destroyer)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/052D型驱逐舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type055",
+      "title": "Type 055 destroyer",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_055_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-type055",
+      "title": "055型驱逐舰 (Type 055 destroyer)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/055型驱逐舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type071",
+      "title": "Type 071 amphibious transport dock",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_071_amphibious_transport_dock",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-056",
+      "title": "Type 056 corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_056_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type903",
+      "title": "Type 903 replenishment ship",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_903_replenishment_ship",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type052d",
+      "title": "Type 052D Luyang III class Guided Missile Destroyer",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-052D-Luyang-III-class-DDG.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C",
+      "note": "Ship list is stale for Batch 4 (shows 2025-26 commissionings as pending)."
+    },
+    {
+      "id": "seaforces-type-054a",
+      "title": "Type 054A Jiangkai II class Guided Missile Frigate",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Frigates/Type-054A-Jiangkai-II-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type-056",
+      "title": "Type 056 Jiangdao class Corvette",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Corvettes/Type-056-Jiangdao-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-type055-detailed-look",
+      "title": "Our Most Detailed Look Yet At China's Type 055 Super Destroyer",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/our-most-detailed-look-yet-at-chinas-type-055-super-destroyer",
+      "published": "2022-08-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type055",
+      "title": "Type 055 Class Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/type-055-class-destroyers/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-hpj26",
+      "title": "H/PJ-26 76 mm naval gun",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/H/PJ-26_76_mm_naval_gun",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ak176",
+      "title": "AK-176",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/AK-176",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Lists H/PJ-26 as the Chinese variant."
+    },
+    {
+      "id": "zhwiki-ak176",
+      "title": "AK-176舰炮 (AK-176 naval gun)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/AK-176舰炮",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navweaps-ak176",
+      "title": "Russia / USSR 76.2 mm/59 (3\") AK-176 (also listed as the PRC 76 mm/60 AK-176)",
+      "publisher": "NavWeaps",
+      "url": "https://www.navweaps.com/Weapons/WNRussian_3-60_ak176.php",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B",
+      "note": "Parent-design data; states that some of these guns were sold to the PRC."
+    },
+    {
+      "id": "wiki-hpj17",
+      "title": "H/PJ-17",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/H/PJ-17",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-hpj17",
+      "title": "H/PJ-17型单管30毫米舰炮 (H/PJ-17 single 30 mm naval gun)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/H/PJ-17型单管30毫米舰炮",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Page carries a no-references banner."
+    },
+    {
+      "id": "militarydrones-hpj17",
+      "title": "H/PJ17 Single 30mm Naval Gun (product listing)",
+      "publisher": "China Defence Website (militarydrones.org.cn)",
+      "url": "https://www.militarydrones.org.cn/h-pj17-single-30mm-naval-gun-p00784p1.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C",
+      "note": "Reseller-style listing, not the manufacturer; figures match Chinese Wikipedia."
+    },
+    {
+      "id": "twz-ly1-parade-2025",
+      "title": "China's Imposing LY-1 High-Power Laser Weapon Unveiled At Huge Military Parade (Joseph Trevithick)",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/news-features/chinas-imposing-ly-1-high-power-laser-weapon-unveiled-at-huge-military-parade",
+      "published": "2025-09-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-071-laser-2024",
+      "title": "Laser Weapon Appears On Chinese Amphibious Assault Ship (Thomas Newdick)",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/sea/laser-weapon-appears-on-chinese-amphibious-assault-ship",
+      "published": "2024-08-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-plan-laser-trials-2019",
+      "title": "Chinese navy trials laser weapon (Andrew Tate)",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/chinese-navy-trials-laser-weapon",
+      "published": "2019-04-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "france24-afp-parade-2025",
+      "title": "Beijing shows off drones, missiles and lasers in military parade (AFP)",
+      "publisher": "France 24 / AFP",
+      "url": "https://www.france24.com/en/live-news/20250903-beijing-shows-off-drones-missiles-and-lasers-in-military-parade",
+      "published": "2025-09-03",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "ie-parade-2025",
+      "title": "China shows off its biggest military parade (Kapil Kajal)",
+      "publisher": "Interesting Engineering",
+      "url": "https://interestingengineering.com/military/china-showed-biggest-military-parade",
+      "published": "2025-09-03",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "dsa-ly1-pakistan-2025",
+      "title": "Pakistan, China and the LY-1 laser weapon for naval defence",
+      "publisher": "Defence Security Asia",
+      "url": "https://defencesecurityasia.com/en/pakistan-china-ly1-laser-weapon-naval-defence/",
+      "published": "2025-09-28",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C",
+      "note": "Largely unattributed claims; used only to record that a 50 kW-class estimate is circulating and for the Pakistani interest reported via SCMP."
+    },
+    {
+      "id": "wiki-ly-1",
+      "title": "LY-1",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/LY-1",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-ly-1",
+      "title": "燎原-1激光武器系统 (LY-1 laser weapon system)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/燎原-1激光武器系统",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

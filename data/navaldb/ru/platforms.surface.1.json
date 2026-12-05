@@ -1,0 +1,3815 @@
+{
+  "country": "RU",
+  "category": "platforms.surface",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_CV_KUZNETSOV",
+      "country": "RU",
+      "kind": "surface",
+      "type": "CV",
+      "class_name": "Project 11435",
+      "nato_name": "Kuznetsov",
+      "display_name": "Project 11435 Admiral Kuznetsov aircraft-carrying cruiser",
+      "variant_modelled": "Admiral Flota Sovetskogo Soyuza Kuznetsov as last operational (2016-17 Syria deployment fit). The 2017-2025 refit was never completed; no post-refit configuration exists.",
+      "role": "Russia's only aircraft carrier, officially a 'heavy aircraft-carrying cruiser' (TAVKR). A STOBAR ship (ski-jump launch, arrested recovery) built to give fighter cover to Northern Fleet surface groups and the SSBN bastions, with its own heavy anti-ship battery (12 Granit) and a dense point-defence fit. It has no catapults, so fixed-wing aircraft launch at reduced fuel/weapon loads and it cannot operate fixed-wing AEW; airborne early warning is by Ka-31 helicopter only.",
+      "status": {
+        "in_service": {
+          "value": 0,
+          "unit": "count",
+          "min": 0,
+          "max": 1,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "marex-kuznetsov-2025",
+            "moscowtimes-kuznetsov-2025",
+            "wiki-active-ru-ships",
+            "wiki-admiral-kuznetsov"
+          ],
+          "note": "One hull exists and 'formally remains in commission as of 2026' (Wikipedia list) but has not sailed since returning from Syria in 2017 and is not operational. Refit suspended July 2025; USC chairman Andrei Kostin said on 25 July 2025 the ship would likely be sold or scrapped. No official decommissioning order had been published in the sources consulted; treat as 0 available hulls for any 2026 scenario, 1 for pre-2017 scenarios."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "armyrec-kuznetsov-2025",
+            "marex-kuznetsov-2025",
+            "moscowtimes-kuznetsov-2025"
+          ],
+          "note": "No replacement carrier is under construction (Shtorm / Project 23000E and Lamantin remain concepts); Russian commentary in 2025 questioned whether crewed carriers have a future."
+        },
+        "first_commissioned": 1990,
+        "fleets": "Northern Fleet; laid up at Murmansk (Kola Bay)",
+        "operational": false,
+        "note": "Commissioned 25 Dec 1990 (RussianShips.info; some sources give 1991 for full service entry). Overhaul began 2017-18. Floating dock PD-50 sank under the ship in October 2018, damaging the flight deck; a December 2019 fire killed two and injured 14; dry-docked May 2022, undocked February 2023; further fire December 2022. Crew reported reassigned to ground units in late 2024. Izvestia reported on 11 July 2025 that repair and modernisation were suspended pending a decision by Navy High Command and USC. A January 2026 Russian report floated completing repairs if PD-50 were restored; unverified February 2026 reports claimed decommissioning. Fate formally undecided as of the latest sources (mid/late 2026)."
+      },
+      "hull_names": [
+        {
+          "name": "Admiral Flota Sovetskogo Soyuza Kuznetsov",
+          "pennant": "063",
+          "status": "non-operational since 2017; refit suspended July 2025; formally in commission"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 305,
+          "unit": "m",
+          "min": 284,
+          "max": 306.45,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-kuznetsov",
+            "rsi-project-11435",
+            "navtech-kuznetsov"
+          ],
+          "note": "305 m overall (Wikipedia; 270 m waterline); RussianShips.info gives 306.45 m. Naval Technology quotes 284 m, which matches neither figure and is probably an older or between-perpendiculars value. 305 m overall is the long-established figure, but the only B-rated source opened disagrees, hence 'medium'."
+        },
+        "beam_m": {
+          "value": 72,
+          "unit": "m",
+          "min": 71.95,
+          "max": 72.3,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-kuznetsov",
+            "rsi-project-11435",
+            "navtech-kuznetsov"
+          ],
+          "note": "Flight-deck (overall) beam: 72 m (Wikipedia), 71.95 m (RussianShips.info), 72.3 m (Naval Technology). Waterline beam is 35 m (Wikipedia)."
+        },
+        "draft_m": {
+          "value": 10,
+          "unit": "m",
+          "min": 9.14,
+          "max": 11,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-kuznetsov",
+            "rsi-project-11435",
+            "navtech-kuznetsov",
+            "wiki-kuznetsov-class"
+          ],
+          "note": "10 m (Wikipedia ship page), 9.76 m (RussianShips.info), 9.14 m (Naval Technology), 11 m (Wikipedia class page, probably maximum)."
+        },
+        "displacement_full_t": {
+          "value": 58600,
+          "unit": "t",
+          "min": 55000,
+          "max": 59100,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-kuznetsov",
+            "navtech-kuznetsov",
+            "rsi-project-11435",
+            "armyrec-kuznetsov-2025"
+          ],
+          "note": "58,600 t full load (Wikipedia, Naval Technology sidebar); 'about 58,000 t' (Army Recognition); 59,100 t (RussianShips.info); Naval Technology body text also quotes 55,000 t. Standard displacement 46,540-53,000 t depending on source."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for mast height above waterline.",
+          "unit": "m"
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 29,
+          "unit": "kn",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-kuznetsov",
+            "navtech-kuznetsov",
+            "rsi-project-11435"
+          ],
+          "note": "Design figure. The boiler plant was chronically unreliable (2012 loss of propulsion in the Bay of Biscay; an ocean tug accompanied the 2016 deployment), so sustained speed in the ship's last operational years was probably well below this; no reliable figure for achieved speed is public."
+        },
+        "cruise_speed_kn": {
+          "value": 18,
+          "unit": "kn",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-kuznetsov",
+            "navtech-kuznetsov"
+          ],
+          "note": "Economic speed at which the design range is quoted."
+        },
+        "range_nm": {
+          "value": 8500,
+          "unit": "nm",
+          "min": 7680,
+          "max": 8500,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-kuznetsov",
+            "navtech-kuznetsov",
+            "rsi-project-11435"
+          ],
+          "note": "8,500 nmi at 18 kn (Wikipedia, Naval Technology); RussianShips.info gives 7,680 nmi at 18 kn, 8,417 nmi at 14 kn, 12,000 nmi at 10 kn and 3,850 nmi at 29 kn."
+        },
+        "endurance_days": {
+          "value": 45,
+          "unit": "days",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-kuznetsov",
+            "navtech-kuznetsov",
+            "rsi-project-11435"
+          ]
+        },
+        "propulsion": "Conventional steam: 8 turbo-pressurised boilers burning mazut (heavy fuel oil), 4 x TB-12-4 (GTZA) geared steam turbines of 50,000 hp each (200,000 shp total), 4 shafts with fixed-pitch propellers; 9 x 1,500 kW turbogenerators and 6 x 1,500 kW diesel generators."
+      },
+      "crew": {
+        "value": 1690,
+        "unit": "count",
+        "min": 1500,
+        "max": 1960,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-admiral-kuznetsov",
+          "rsi-project-11435",
+          "wiki-kuznetsov-class",
+          "marex-kuznetsov-2025"
+        ],
+        "note": "Ship's company 1,690 plus 626 air group and 40 flag staff (Wikipedia); RussianShips.info gives 1,960 plus 626; a 1,500-person roster is quoted by the class page and Maritime Executive."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "305 m hull with a 72 m-wide flight deck, large slab-sided island and no signature reduction. Analyst judgement from configuration; no measured signature data is public.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "Four-shaft pressure-fired steam plant with fixed-pitch propellers, 1980s machinery with no published quieting measures. Analyst judgement from configuration; no measured signature data is public."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_MARSPASSAT",
+          "count": 1,
+          "note": "Mars-Passat (NATO 'Sky Watch') fixed phased-array complex, four faces on the island. Listed by RussianShips.info; its operational effectiveness is widely doubted in open literature but that was not verified in the sources opened for this file. Id coined - not in roster."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR710",
+          "count": 1,
+          "note": "MR-750 Fregat-MA ('Top Plate') 3D air/surface search (D/E-band per Naval Technology) - the ship's practical primary air-search radar."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR350",
+          "count": 2,
+          "note": "MR-350 Podkat low-altitude target detection radars (RussianShips.info). Id coined - the roster's RU_RADAR_MR360 entry uses the Podkat name for Cross Sword, which is a different set."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR360",
+          "count": 4,
+          "note": "Four K-12-1 control posts with 3R95 ('Cross Sword') radars for the four Kinzhal groups."
+        },
+        {
+          "sensor_id": "RU_RADAR_VYMPEL",
+          "count": 3,
+          "note": "3 x MR-123 Vympel-A ('Bass Tilt') directors for the six AK-630M (RussianShips.info). Kashtan mounts have their own integrated radar/EO directors (Naval Technology: four K-band fire-control radars)."
+        },
+        {
+          "sensor_id": "RU_RADAR_VAYGACH",
+          "count": 2,
+          "note": "2 x MR-212/201 Vaygach-U navigation radars plus Nayada-M; separate G/H-band flight-control (aircraft approach) radar."
+        },
+        {
+          "sensor_id": "RU_SONAR_POLINOM",
+          "count": 1,
+          "note": "MGK-355TA Polinom-T hull-mounted search/attack sonar (RussianShips.info)."
+        },
+        {
+          "sensor_id": "RU_SONAR_ZVEZDA",
+          "count": 1,
+          "note": "MGK-365 Zvezda-M1 listed alongside Polinom-T by RussianShips.info; which was actually fitted/operational is unclear (Naval Technology says only 'hull-mounted medium- and low-frequency search and attack sonar')."
+        },
+        {
+          "sensor_id": "RU_ESM_TK25",
+          "count": 1,
+          "note": "Kantata-11435 EW complex and MP-407 Start-2 (RussianShips.info); mapped to the roster's generic shipboard ESM id."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_ASM_P700",
+          "launcher": "12 x SM-233A inclined below-deck silos under flush hatches at the base of the ski-jump",
+          "rounds": {
+            "value": 12,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "wiki-admiral-kuznetsov",
+              "navtech-kuznetsov",
+              "rsi-project-11435"
+            ]
+          },
+          "note": "Silos are in the take-off run, so a Granit salvo interrupts bow launches. Whether the battery was still maintained in the ship's last operational years is not confirmed in the sources consulted."
+        },
+        {
+          "weapon_id": "RU_SAM_KINZHAL",
+          "launcher": "24 x 3S95 eight-round rotary cold-launch VLS modules in four groups (two forward, two aft sponsons), 4 x K-12-1 control systems",
+          "rounds": {
+            "value": 192,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-kuznetsov",
+              "rsi-project-11435",
+              "wiki-admiral-kuznetsov"
+            ]
+          },
+          "note": "Naval Technology: one launch every three seconds, range 12-15 km."
+        },
+        {
+          "weapon_id": "RU_CIWS_KASHTAN",
+          "launcher": "8 x 3M87 Kortik/Kashtan combat modules (each 2 x 30 mm six-barrel guns + 8 ready 9M311 missiles)",
+          "mounts": {
+            "value": 8,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-kuznetsov",
+              "rsi-project-11435",
+              "wiki-admiral-kuznetsov"
+            ]
+          },
+          "rounds": {
+            "value": 256,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-11435",
+              "wiki-admiral-kuznetsov"
+            ],
+            "note": "256 9M311 missiles in total (32 per module including below-deck reloads) per RussianShips.info and a Wikipedia footnote; plus 48,000 rounds of 30 mm (RussianShips.info)."
+          }
+        },
+        {
+          "weapon_id": "RU_CIWS_AK630",
+          "launcher": "6 x AK-630M six-barrel 30 mm mounts",
+          "mounts": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-kuznetsov",
+              "rsi-project-11435",
+              "wiki-admiral-kuznetsov"
+            ]
+          },
+          "rounds": {
+            "value": 24000,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-11435"
+            ],
+            "note": "30 mm rounds, per RussianShips.info only."
+          }
+        },
+        {
+          "weapon_id": "RU_ASW_RBU12000",
+          "launcher": "2 x 10-tube KT-153 launchers (RKPTZ-1 Udav-1 anti-torpedo/anti-submarine system) at the stern",
+          "rounds": {
+            "value": 60,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-kuznetsov",
+              "rsi-project-11435"
+            ],
+            "note": "60 rockets (111SG depth charge, 111SZ mine-barrage and 111SO decoy rounds); Naval Technology: range up to 3,000 m, depth to 600 m."
+          }
+        },
+        {
+          "weapon_id": "RU_DECOY_PK10",
+          "launcher": "PK-2M (ZIF-121 twin launchers, 400 rounds) and 4 x PK-10 Smely (KT-216)",
+          "rounds": {
+            "value": 400,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-11435"
+            ],
+            "note": "PK-2M rounds only, per RussianShips.info."
+          }
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 192,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-kuznetsov",
+            "rsi-project-11435"
+          ],
+          "note": "24 x 8-round Kinzhal modules. These are dedicated small-diameter rotary launchers, not universal cells; nothing else fits them."
+        },
+        "type": "3S95 eight-round rotary cold-launch modules (Kinzhal only)",
+        "split": "Four groups of six modules at the corners of the flight deck",
+        "compatible": [
+          "RU_SAM_KINZHAL"
+        ],
+        "typical_loadout_note": "Kinzhal only. The 12 Granit are in separate inclined silos."
+      },
+      "aviation": {
+        "hangar": "Single hangar deck 153 x 26 x 7.2 m (RussianShips.info), two starboard deck-edge lifts",
+        "flight_deck_area_m2": {
+          "value": 14700,
+          "unit": "m2",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-kuznetsov",
+            "wiki-kuznetsov-class"
+          ]
+        },
+        "ski_jump_deg": {
+          "value": 12,
+          "unit": "deg",
+          "min": 12,
+          "max": 14,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navtech-kuznetsov",
+            "wiki-kuznetsov-class"
+          ],
+          "note": "12 degrees (Naval Technology); Wikipedia class page says 14 degrees."
+        },
+        "launch_positions": {
+          "value": 3,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-kuznetsov"
+          ],
+          "note": "Three fixed-wing launch positions with blast deflectors and wheel restraints; no catapults."
+        },
+        "aircraft_capacity": {
+          "value": 50,
+          "unit": "count",
+          "min": 30,
+          "max": 50,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-kuznetsov",
+            "wiki-kuznetsov-class",
+            "rsi-project-11435"
+          ],
+          "note": "Design: 26 fixed-wing + 24 helicopters (Wikipedia); RussianShips.info design wing 26 Su-33, 18 Ka-27, 4 Ka-31, 2 Ka-27PS. The class page gives 30-50 total. Actual embarked wings were far smaller."
+        },
+        "aircraft": [
+          {
+            "platform_id": "RU_FTR_SU33",
+            "count": 14,
+            "note": "Nominal wing per Wikipedia infobox; only 6-8 Su-33 embarked for the 2016 Syria deployment."
+          },
+          {
+            "platform_id": "RU_FTR_MIG29K",
+            "count": 14,
+            "note": "Nominal 14 MiG-29KR + 2 MiG-29KUBR (Wikipedia infobox); only 4 embarked in 2016."
+          },
+          {
+            "platform_id": "RU_HELO_KA27",
+            "count": 15,
+            "note": "Ka-27PL/PS mix; design 18 Ka-27 + 2 Ka-27PS (RussianShips.info)."
+          },
+          {
+            "platform_id": "RU_HELO_KA31",
+            "count": 2,
+            "note": "The only organic AEW; design allowance 4 (RussianShips.info)."
+          }
+        ],
+        "note": "STOBAR: bow ski-jump, angled deck with arrester wires, no catapults. In 2016 the wing was about 6-8 Su-33, 4 MiG-29KR/KUBR, plus Ka-52K (trial detachment; platform RU_HELO_KA52K), Ka-31R and Ka-27PS - analysts attributed the small numbers to a shortage of deck-qualified pilots. Two Su-25UTG trainers (not in roster) are also listed in the nominal wing."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-kuznetsov",
+            "rsi-project-11435"
+          ],
+          "note": "No area-defence SAM is fitted; the ship depends on its fighters and escorts for area air defence."
+        },
+        "point_defence_channels": {
+          "value": 16,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-tor",
+            "rsi-project-11435"
+          ],
+          "note": "Derived: 4 Kinzhal control systems (RussianShips.info) x 4 targets / 8 missiles each within a 60-degree sector (Wikipedia Tor article). Each of the 8 Kashtan modules adds one gun/missile channel."
+        },
+        "note": "Layered self-defence only: Kinzhal (1.5-12 km), Kashtan (missile to 8 km, guns inside 1.5-4 km) and AK-630. Each Kinzhal director covers one quadrant, so a single-axis raid meets one or two directors (4-8 targets), not all four."
+      },
+      "notes": "STATUS FIRST: do not field this ship in any scenario dated after early 2017 without a deliberate what-if; as of December 2026 it is an unrepaired hulk at Murmansk whose refit was suspended in July 2025 and whose scrapping or sale has been publicly discussed by the head of USC. EMPLOYMENT: Soviet doctrine cast the ship as an air-defence platform for surface action groups and the SSBN bastions rather than a strike carrier - hence the Granit battery and the classification as a cruiser. COMBAT RECORD: one combat deployment, off Syria October 2016 - February 2017, escorted by Pyotr Velikiy; about 400-420 combat sorties were credited to the air wing, but after a MiG-29KR was lost on 14 November 2016 (ran out of fuel waiting for the deck to clear) and an Su-33 on 3 December 2016 (arresting gear failed to hold), the wing largely moved ashore to Khmeimim, so most sorties were flown from land. LIMITATIONS: ski-jump launch limits take-off weight; no fixed-wing AEW or tanker; sortie generation is low; arresting gear proved unreliable; the mazut-fired boiler plant produces heavy black smoke and has repeatedly failed (towed home in 2012; tug escort in 2016). The small trained pilot pool was a binding constraint on the embarked wing. For pre-2017 scenarios model a realistic wing of roughly 8-12 fighters plus helicopters rather than the nominal 28-plus.",
+      "sources": [
+        "rsi-project-11435",
+        "navtech-kuznetsov",
+        "armyrec-kuznetsov-2025",
+        "wiki-admiral-kuznetsov",
+        "wiki-kuznetsov-class",
+        "marex-kuznetsov-2025",
+        "moscowtimes-kuznetsov-2025",
+        "wiki-active-ru-ships",
+        "wiki-tor"
+      ]
+    },
+    {
+      "id": "RU_CGN_KIROV",
+      "country": "RU",
+      "kind": "surface",
+      "type": "CGN",
+      "class_name": "Project 11442 Orlan",
+      "nato_name": "Kirov",
+      "display_name": "Project 1144.2 Orlan (Kirov-class) nuclear cruiser - Pyotr Velikiy as built",
+      "variant_modelled": "Pyotr Velikiy (yard no. 803, pennant 099) as completed in 1998 with mixed S-300F / S-300FM battery; only minor updates since.",
+      "role": "Heavy nuclear-powered missile cruiser ('battlecruiser' in Western usage), built to kill carrier groups with a 20-missile Granit salvo while carrying its own area air defence (S-300F/FM), layered point defence and a substantial ASW suite. Served as Northern Fleet flagship and as the escort/command ship for Admiral Kuznetsov.",
+      "status": {
+        "in_service": {
+          "value": 0,
+          "unit": "count",
+          "min": 0,
+          "max": 1,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "barents-nakhimov-2026",
+            "armyrec-pyotr-velikiy-2026",
+            "meduza-pyotr-velikiy-2026",
+            "wiki-active-ru-ships"
+          ],
+          "note": "Pyotr Velikiy formally remains in commission but has been laid up at a pier in Severomorsk since autumn 2022 (Barents Observer, Army Recognition; the Wikipedia ship page says Severodvinsk). On 30 October 2026 TASS reported that a special commission had preliminarily concluded repair and modernisation were impractical; Naval News (1 November 2026) reported the modernisation as cancelled. No decommissioning order had been announced. Count 0 for late-2026 scenarios; 1 for scenarios up to 2022."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "meduza-pyotr-velikiy-2026",
+            "navalnews-pyotr-velikiy-2026"
+          ],
+          "note": "The planned Nakhimov-standard rebuild of Pyotr Velikiy was rejected/cancelled in October-November 2026. The modernised sister ship is covered by RU_CGN_KIROV_MOD."
+        },
+        "first_commissioned": 1998,
+        "fleets": "Northern Fleet (Severomorsk)",
+        "operational": false,
+        "note": "Class of four: Kirov/Admiral Ushakov (commissioned 1980, decommissioned 2002), Frunze/Admiral Lazarev (1984, decommissioned, scrapped from 2021), Kalinin/Admiral Nakhimov (1988, rebuilt - see RU_CGN_KIROV_MOD) and Yuri Andropov/Pyotr Velikiy (laid down 1986, commissioned April 1998). Pyotr Velikiy never had a mid-life overhaul; her last noted sea period was in November 2022, including a Granit firing on 24 August 2022."
+      },
+      "hull_names": [
+        {
+          "name": "Pyotr Velikiy",
+          "pennant": "099",
+          "status": "laid up at Severomorsk since autumn 2022; modernisation rejected October 2026; formally in commission"
+        },
+        {
+          "name": "Admiral Ushakov (ex-Kirov)",
+          "pennant": "090",
+          "status": "decommissioned 2002, awaiting disposal"
+        },
+        {
+          "name": "Admiral Lazarev (ex-Frunze)",
+          "pennant": "015",
+          "status": "decommissioned; scrapping from 2021"
+        },
+        {
+          "name": "Admiral Nakhimov (ex-Kalinin)",
+          "pennant": "080",
+          "status": "rebuilt to Project 11442M - see RU_CGN_KIROV_MOD"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 251.1,
+          "unit": "m",
+          "min": 250.1,
+          "max": 252,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "wiki-pyotr-velikiy",
+            "rsi-project-1144",
+            "armyrec-pyotr-velikiy-2026",
+            "wiki-kirov-class"
+          ],
+          "note": "251.1 m (Wikipedia ship page); 250.1 m (RussianShips.info, Army Recognition); 252 m (Wikipedia class page)."
+        },
+        "beam_m": {
+          "value": 28.5,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1144",
+            "armyrec-pyotr-velikiy-2026",
+            "wiki-kirov-class"
+          ]
+        },
+        "draft_m": {
+          "value": 10.3,
+          "unit": "m",
+          "min": 7.8,
+          "max": 10.3,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-pyotr-velikiy-2026",
+            "wiki-pyotr-velikiy",
+            "wiki-kirov-class",
+            "rsi-project-1144"
+          ],
+          "note": "10.3 m maximum (over the sonar dome) per Army Recognition and the Wikipedia ship page; the class page gives 9.1 m and RussianShips.info 7.8 m (hull draft)."
+        },
+        "displacement_full_t": {
+          "value": 26396,
+          "unit": "t",
+          "min": 25860,
+          "max": 28000,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1144",
+            "armyrec-pyotr-velikiy-2026",
+            "wiki-kirov-class",
+            "wiki-pyotr-velikiy"
+          ],
+          "note": "Russian-derived figures: 26,396 t full load for Project 11442 (RussianShips.info), 25,860 t (Army Recognition, the Project 1144 figure). Western references commonly quote 28,000 t (Wikipedia class page); the ship page gives 26,000 t. Standard 23,750-24,300 t."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for mast height above waterline.",
+          "unit": "m"
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 31,
+          "unit": "kn",
+          "min": 31,
+          "max": 32,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1144",
+            "navtech-kirov",
+            "wiki-pyotr-velikiy",
+            "armyrec-pyotr-velikiy-2026"
+          ],
+          "note": "31 kn (RussianShips.info, Naval Technology, Wikipedia ship page); 32 kn (Army Recognition, Wikipedia class page)."
+        },
+        "cruise_speed_kn": {
+          "value": 20,
+          "unit": "kn",
+          "min": 20,
+          "max": 25,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kirov-class",
+            "wiki-pyotr-velikiy"
+          ],
+          "note": "Speed sustainable on reactors alone: 20 kn (Wikipedia class page) or 25 kn (ship page). The oil-fired boilers are needed for full speed."
+        },
+        "range_nm": {
+          "value": null,
+          "unit": "nm",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Effectively unlimited on nuclear power; Wikipedia class page quotes 1,000 nmi at 30 kn when using the oil-fired boost boilers. Stores endurance is the practical limit (60 days)."
+        },
+        "endurance_days": {
+          "value": 60,
+          "unit": "days",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1144",
+            "armyrec-nakhimov-2025"
+          ]
+        },
+        "propulsion": "CONAS (combined nuclear and steam): 2 x KN-3 pressurised-water reactors plus 2 oil-fired boilers feeding 2 x GTZA-653 steam turbine sets, about 140,000 shp on 2 shafts. Reactor thermal power is quoted inconsistently: 2 x 300 MW (RussianShips.info), 150 MW each (Army Recognition), 300 MW for the plant (Barents Observer)."
+      },
+      "crew": {
+        "value": 744,
+        "unit": "count",
+        "min": 710,
+        "max": 760,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "armyrec-pyotr-velikiy-2026",
+          "rsi-project-1144",
+          "wiki-pyotr-velikiy"
+        ],
+        "note": "744 plus 18 aviation personnel (Army Recognition); 760 incl. 120 officers (RussianShips.info); 710 (Wikipedia)."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "250 m hull with massive cluttered superstructure and lattice masts; no shaping. Analyst judgement from configuration; no measured signature data is public.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "Large two-shaft steam-turbine plant with reactor coolant pumps; 1970s design with no published quieting. Analyst judgement from configuration; no measured signature data is public."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_MR800",
+          "count": 1,
+          "note": "MR-600 Voskhod ('Top Pair') long-range 3D air search on the foremast, part of the MR-800 Flag complex."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR710",
+          "count": 1,
+          "note": "MR-750 Fregat-MA ('Top Plate') 3D air/surface search on the mainmast (hulls 802 and 803)."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR350",
+          "count": 2,
+          "note": "2 x MR-350 Podkat low-altitude detection radars, fitted to Pyotr Velikiy only (RussianShips.info). Coined id."
+        },
+        {
+          "sensor_id": "RU_RADAR_3R41",
+          "count": 1,
+          "note": "3R41 Volna ('Top Dome') for the aft S-300F group. RussianShips.info lists two Volna sets for the class design; on Pyotr Velikiy the forward position carries the S-300FM radar instead (Wikipedia S-300 article: 'Tomb Stone' in place of Top Dome)."
+        },
+        {
+          "sensor_id": "RU_RADAR_30N6",
+          "count": 1,
+          "note": "30N6-family 'Tomb Stone' phased array forward, controlling the S-300FM Fort-M group (unique to this hull)."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR360",
+          "count": 2,
+          "note": "2 x K-12-1 control systems with 3R95 ('Cross Sword') for Kinzhal."
+        },
+        {
+          "sensor_id": "RU_RADAR_PUMA",
+          "count": 1,
+          "note": "MR-184 Lev-218 ('Kite Screech') for the AK-130."
+        },
+        {
+          "sensor_id": "RU_RADAR_VAYGACH",
+          "count": 2,
+          "note": "2 x MR-212/201 Vaygach-U ('Palm Frond') navigation radars."
+        },
+        {
+          "sensor_id": "RU_SONAR_POLINOM",
+          "count": 1,
+          "note": "MGK-355 Polinom: 'Horse Jaw' low-frequency bow/hull array plus 'Horse Tail' variable-depth sonar streamed from the stern door."
+        },
+        {
+          "sensor_id": "RU_ESM_TK25",
+          "count": 1,
+          "note": "MP-503 Kantata-M EW complex and MP-407 Start-2 (RussianShips.info); mapped to the roster's generic shipboard ESM id."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_ASM_P700",
+          "launcher": "20 x SM-233 below-deck silos inclined at 60 degrees, forward of the superstructure",
+          "rounds": {
+            "value": 20,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-kirov",
+              "rsi-project-1144",
+              "armyrec-pyotr-velikiy-2026"
+            ]
+          },
+          "note": "The ship's reason for being: a single 20-round salvo with missile-to-missile coordination. Army Recognition quotes 625-700 km range and 750 kg warhead (see the weapon entry). No reloads at sea."
+        },
+        {
+          "weapon_id": "RU_SAM_S300F",
+          "launcher": "6 x B-203A eight-round rotary below-deck launchers (aft group on this hull)",
+          "rounds": {
+            "value": 48,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1144",
+              "missilery-fort",
+              "wiki-kirov-class"
+            ],
+            "note": "48 x 48N6-family missiles in the S-300F group (RussianShips.info, Missilery.info)."
+          }
+        },
+        {
+          "weapon_id": "RU_SAM_S300FM",
+          "launcher": "6 x 3S48 rotary below-deck launchers (forward group), Fort-M",
+          "rounds": {
+            "value": 46,
+            "unit": "count",
+            "min": 46,
+            "max": 48,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1144",
+              "missilery-fort",
+              "wiki-kirov-class"
+            ],
+            "note": "46 x 48N6E2 (RussianShips.info, Missilery.info - the longer missile costs two positions); Wikipedia class page says 48."
+          }
+        },
+        {
+          "weapon_id": "RU_SAM_KINZHAL",
+          "launcher": "16 x 3S95 eight-round rotary cold-launch modules (design fit), 2 x K-12-1 control systems",
+          "rounds": {
+            "value": 128,
+            "unit": "count",
+            "min": 64,
+            "max": 128,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1144",
+              "armyrec-pyotr-velikiy-2026",
+              "wiki-pyotr-velikiy",
+              "wiki-kirov-class"
+            ],
+            "note": "128 missiles in 16 launchers (RussianShips.info, Army Recognition, Wikipedia ship page). The Wikipedia class page says only 64 were actually installed on Pyotr Velikiy with space for 128; unresolved."
+          }
+        },
+        {
+          "weapon_id": "RU_SAM_OSAMA",
+          "launcher": "2 x ZIF-122 twin-arm pop-up launchers (class design)",
+          "rounds": {
+            "value": 0,
+            "unit": "count",
+            "min": 0,
+            "max": 40,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1144",
+              "navtech-kirov",
+              "wiki-pyotr-velikiy"
+            ],
+            "note": "Conflict: RussianShips.info's per-hull table says Osa was not fitted to hull 803 and the Wikipedia ship infobox omits it, but Naval Technology lists two twin Osa-MA launchers with 40 missiles for Pyotr Velikiy. Best reading: Osa-MA on the three earlier ships, Kinzhal instead on Pyotr Velikiy."
+          }
+        },
+        {
+          "weapon_id": "RU_CIWS_KASHTAN",
+          "launcher": "6 x 3M87 Kortik/Kashtan combat modules with two command modules",
+          "mounts": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-kirov",
+              "rsi-project-1144",
+              "armyrec-pyotr-velikiy-2026"
+            ]
+          },
+          "rounds": {
+            "value": 48,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "armyrec-pyotr-velikiy-2026",
+              "rsi-project-1144"
+            ],
+            "note": "Ready missiles only: 8 x 9M311 per module x 6 (derived). Below-deck reload totals are not stated in the sources consulted. Naval Technology: up to six simultaneous targets, missile range 8 km, guns 1.5 km."
+          }
+        },
+        {
+          "weapon_id": "RU_GUN_AK130",
+          "launcher": "1 x twin 130 mm AK-130 aft",
+          "mounts": {
+            "value": 1,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-kirov",
+              "rsi-project-1144",
+              "armyrec-pyotr-velikiy-2026"
+            ]
+          },
+          "rounds": {
+            "value": 840,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "armyrec-pyotr-velikiy-2026"
+            ],
+            "note": "840 rounds per Army Recognition."
+          }
+        },
+        {
+          "weapon_id": "RU_ASW_RPK6",
+          "launcher": "10 x 533 mm tubes (five per side) for RPK-6M Vodopad-NK missiles or torpedoes",
+          "rounds": {
+            "value": 20,
+            "unit": "count",
+            "min": 10,
+            "max": 20,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navtech-kirov",
+              "rsi-project-1144"
+            ],
+            "note": "Naval Technology: ten tubes with 20 Vodopad-NK missiles or torpedoes; RussianShips.info lists 10 weapons. The total is shared between Vodopad and torpedoes."
+          }
+        },
+        {
+          "weapon_id": "RU_TORP_SET65",
+          "launcher": "shares the 10 x 533 mm tubes with Vodopad",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 10-20 weapon stowage with Vodopad; split not public."
+          },
+          "note": "RussianShips.info names SET-65 ASW torpedoes; Wikipedia says 'Type 53'. Id coined - SET-65 is not in the roster."
+        },
+        {
+          "weapon_id": "RU_ASW_RBU12000",
+          "launcher": "1 x 10-tube KT-153 (RKPTZ-1 Udav-1)",
+          "rounds": {
+            "value": 40,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navtech-kirov",
+              "wiki-kirov-class"
+            ],
+            "note": "40 rockets (Naval Technology)."
+          }
+        },
+        {
+          "weapon_id": "RU_ASW_RBU1000",
+          "launcher": "2 x 6-tube RBU-1000 Smerch-3",
+          "rounds": {
+            "value": 102,
+            "unit": "count",
+            "min": 72,
+            "max": 102,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "navtech-kirov",
+              "rsi-project-1144"
+            ],
+            "note": "Naval Technology: 102 rockets total; RussianShips.info: 72 RGB-10."
+          }
+        },
+        {
+          "weapon_id": "RU_DECOY_PK10",
+          "launcher": "2 x PK-2M (ZIF-121) twin decoy launchers",
+          "rounds": {
+            "value": 400,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1144",
+              "wiki-kirov-class"
+            ],
+            "note": "400 decoy rockets."
+          }
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 96,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-kirov",
+            "missilery-fort",
+            "wiki-pyotr-velikiy"
+          ],
+          "note": "12 x 8-round S-300 rotary drum launchers = 96 positions (94 missiles actually carried because of the longer 48N6E2). These are revolver launchers firing through one hatch per drum, not independent cells: one missile per drum every 3 seconds (Missilery.info). Kinzhal (128) and Granit (20) are separate dedicated launchers."
+        },
+        "type": "B-203A / 3S48 eight-round rotary below-deck launchers (S-300F / S-300FM only)",
+        "split": "6 drums S-300FM forward, 6 drums S-300F aft (per Missilery.info: Fort-M forward, Fort aft)",
+        "compatible": [
+          "RU_SAM_S300F",
+          "RU_SAM_S300FM"
+        ],
+        "typical_loadout_note": "Fixed by design: 48 x 48N6 + 46 x 48N6E2. No strike weapons can be loaded in these launchers."
+      },
+      "aviation": {
+        "hangar": 3,
+        "aircraft": [
+          {
+            "platform_id": "RU_HELO_KA27",
+            "count": 3,
+            "note": "Below-deck hangar with lift at the stern; three Ka-27PL (or Ka-25RT targeting helicopters historically) per Naval Technology; RussianShips.info says 2 Ka-27."
+          }
+        ],
+        "note": "Stern flight deck, hangar below decks. A targeting-relay helicopter was part of the Granit over-the-horizon kill chain."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": 12,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "missilery-fort",
+            "armyrec-pyotr-velikiy-2026"
+          ],
+          "note": "Derived: aft 3R41 Volna tracks up to 6 targets and guides up to 12 missiles (Missilery.info); the forward S-300FM tracks 12 targets and engages 6 (Army Recognition). Each director scans a ~60-degree azimuth sector at a time on a trainable mount, and one is forward and one aft, so against a single-axis raid on the beam both may bear (12 targets) but on bow or stern bearings only one will (6)."
+        },
+        "point_defence_channels": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-tor",
+            "rsi-project-1144"
+          ],
+          "note": "Derived: 2 Kinzhal control systems x 4 targets / 8 missiles each (Wikipedia Tor article); plus up to 6 Kashtan channels (Naval Technology)."
+        },
+        "note": "S-300F 5V55RM/48N6 use command guidance with terminal semi-active homing via the director; S-300FM 48N6E2 uses track-via-missile through the Tomb Stone array. Missilery.info quotes a 93 km limit for the original Fort control system and up to 150 km for 48N6."
+      },
+      "notes": "STATUS: non-operational since autumn 2022; a state commission's preliminary finding in October 2026 was that the ship is too worn to restore, and decommissioning is expected once Admiral Nakhimov is accepted. Use for scenarios up to 2022. EMPLOYMENT: anti-carrier surface strike with a 20-round Granit salvo cued by satellite (Legenda/Liana), Tu-95RTs/Tu-142 or a shipborne helicopter - the targeting chain, not the missile, is the weak link in any modern scenario. Flagship and area-air-defence core of a Northern Fleet surface action group; escorted Admiral Kuznetsov to Syria in 2016-17 (an 18,000 nmi deployment). STRENGTHS: the only Russian surface ship with two long-range SAM directors and three defensive layers (S-300F/FM, Kinzhal, Kashtan); nuclear endurance; flag facilities. WEAKNESSES: every weapon is in a dedicated launcher with no land-attack capability and no reloads at sea; the Granit is a 1980s seeker facing modern soft-kill; the two S-300 directors are sector-limited; huge radar, infrared and acoustic signature; the ship never received a comprehensive mid-life overhaul, hence its poor material state. Incidents: a 1996 steam-pipe explosion during trials killed five. Combat record: none against naval targets; anti-piracy captures off Somalia in 2009.",
+      "sources": [
+        "rsi-project-1144",
+        "navtech-kirov",
+        "armyrec-pyotr-velikiy-2026",
+        "meduza-pyotr-velikiy-2026",
+        "navalnews-pyotr-velikiy-2026",
+        "barents-nakhimov-2026",
+        "missilery-fort",
+        "wiki-kirov-class",
+        "wiki-pyotr-velikiy",
+        "wiki-s300",
+        "wiki-tor",
+        "wiki-active-ru-ships",
+        "armyrec-nakhimov-2025"
+      ]
+    },
+    {
+      "id": "RU_CGN_KIROV_MOD",
+      "country": "RU",
+      "kind": "surface",
+      "type": "CGN",
+      "class_name": "Project 11442M",
+      "nato_name": "Kirov (modernised)",
+      "display_name": "Project 11442M Admiral Nakhimov (modernised Kirov-class nuclear cruiser)",
+      "variant_modelled": "Admiral Nakhimov (yard no. 802, pennant 080) as rebuilt at Sevmash 2013-2026: Granit replaced by 80 UKSK cells, Fort-M area SAM, 6 Pantsir-M, A-192M gun. Configuration is as reported by trade press and reference sites; Russia has published no official fit.",
+      "role": "Rebuilt heavy nuclear missile cruiser: the largest and most heavily armed surface combatant in the Russian Navy, intended to replace Pyotr Velikiy as Northern Fleet flagship. Converts the single-purpose anti-carrier ship into a multi-role arsenal ship with 80 universal strike cells (Kalibr land-attack/anti-ship, Oniks, Tsirkon, Otvet ASW missiles) under a 96-cell long-range SAM umbrella.",
+      "status": {
+        "in_service": {
+          "value": 0,
+          "unit": "count",
+          "min": 0,
+          "max": 1,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-nakhimov-2026",
+            "barents-nakhimov-2026",
+            "meduza-pyotr-velikiy-2026",
+            "wiki-admiral-nakhimov"
+          ],
+          "note": "Not confirmed as accepted by the Navy as of 4 December 2026. Factory sea trials began 18 August 2025 (White Sea); the ship left Sevmash again on 31 May 2026 for what the Russian Transport Ministry called the final stage of testing (speed trials in the White Sea in early June, with the ship reported at Severomorsk later that month). Russian statements through October 2026 said hand-over was planned 'by the end of the year'; no report of state-trial completion, weapon firings or commissioning was found. Treat as available from 2027 (or very late 2026) in scenarios."
+        },
+        "building_or_planned": {
+          "value": 1,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "armyrec-nakhimov-2026",
+            "barents-nakhimov-2026",
+            "twz-nakhimov-2025"
+          ],
+          "note": "One ship, in post-refit trials. Pyotr Velikiy will not be rebuilt to this standard (plan rejected October-November 2026)."
+        },
+        "first_commissioned": 1988,
+        "fleets": "Northern Fleet (to be based at Severomorsk)",
+        "operational": false,
+        "note": "Commissioned as Kalinin 30 Dec 1988; last at sea 1997; at Sevmash from 1999. Modernisation contract signed 13 June 2013 for about 50 billion roubles with return planned for 2018; delivery slipped to 2019, 2020, 2021, 2023, 2024 and then 2026, and the cost is estimated at about 200 billion roubles. Reactor 1 restarted December 2024, reactor 2 February 2025 (cores refuelled; design unchanged from the 1980s)."
+      },
+      "hull_names": [
+        {
+          "name": "Admiral Nakhimov (ex-Kalinin)",
+          "pennant": "080",
+          "status": "post-modernisation sea trials (since August 2025); hand-over expected end 2026 / 2027"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 251.1,
+          "unit": "m",
+          "min": 250.1,
+          "max": 252,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-nakhimov",
+            "armyrec-nakhimov-2026",
+            "barents-nakhimov-2026",
+            "rsi-project-1144"
+          ],
+          "note": "251.1 m (Wikipedia); 251 m (Army Recognition, Barents Observer); 250.1 m (RussianShips.info)."
+        },
+        "beam_m": {
+          "value": 28.5,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "armyrec-nakhimov-2025",
+            "rsi-project-1144",
+            "wiki-admiral-nakhimov"
+          ]
+        },
+        "draft_m": {
+          "value": 10.3,
+          "unit": "m",
+          "min": 7.8,
+          "max": 10.3,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-nakhimov-2025",
+            "wiki-admiral-nakhimov",
+            "rsi-project-1144"
+          ],
+          "note": "10.3 m maximum (Army Recognition, Wikipedia); RussianShips.info gives 7.8 m hull draft for the class."
+        },
+        "displacement_full_t": {
+          "value": 28000,
+          "unit": "t",
+          "min": 26000,
+          "max": 28000,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "twz-nakhimov-2025",
+            "armyrec-nakhimov-2026",
+            "armyrec-nakhimov-2025",
+            "rsi-project-1144"
+          ],
+          "note": "Press reports repeat the class figure of about 28,000 t (TWZ, Army Recognition; 26,000-28,000 t 'depending on the source'). RussianShips.info gives 26,396 t for Project 11442 as built. No post-refit displacement has been published."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for mast height above waterline.",
+          "unit": "m"
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 32,
+          "unit": "kn",
+          "min": 31,
+          "max": 32,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-nakhimov",
+            "armyrec-nakhimov-2025",
+            "rsi-project-1144"
+          ],
+          "note": "Design class figure (31-32 kn). Speed trials were run in the White Sea in June 2026 but no achieved speed has been published."
+        },
+        "cruise_speed_kn": {
+          "value": 25,
+          "unit": "kn",
+          "min": 20,
+          "max": 25,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-nakhimov",
+            "wiki-kirov-class"
+          ],
+          "note": "On reactors alone: 25 kn (Wikipedia ship page) or 20 kn (class page)."
+        },
+        "range_nm": {
+          "value": null,
+          "unit": "nm",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Effectively unlimited on nuclear power; stores endurance about 60 days."
+        },
+        "endurance_days": {
+          "value": 60,
+          "unit": "days",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-nakhimov-2025",
+            "rsi-project-1144"
+          ]
+        },
+        "propulsion": "CONAS: 2 x KN-3 pressurised-water reactors (refuelled; restarted December 2024 and February 2025) plus oil-fired boost boilers, 2 steam turbine sets, about 140,000 shp on 2 shafts."
+      },
+      "crew": {
+        "value": 710,
+        "unit": "count",
+        "min": 710,
+        "max": 760,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-admiral-nakhimov",
+          "armyrec-nakhimov-2025",
+          "rsi-project-1144"
+        ],
+        "note": "710 (Wikipedia); 'approximately 710 to 744' (Army Recognition); 760 for Project 11442 as built (RussianShips.info). Post-refit complement not published."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "Original 250 m hull and superstructure retained; no signature-reduction rebuild reported. Analyst judgement from configuration; no measured signature data is public.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "Original 1980s two-shaft nuclear steam plant, refurbished not redesigned (Barents Observer). Analyst judgement from configuration; no measured signature data is public."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_PODBEREZOVIK",
+          "count": 1,
+          "note": "MR-650 Podberezovik long-range 3D air search (RussianShips.info)."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR710",
+          "count": 3,
+          "note": "MR-710 Fregat-M 3D air/surface search plus 2 x 5P-30N2 Fregat-N2 (RussianShips.info)."
+        },
+        {
+          "sensor_id": "RU_RADAR_30N6",
+          "count": 2,
+          "note": "Fire-control arrays for the two 3M48 Fort-M systems (RussianShips.info lists 2 x S-300FM Fort-M; the count of two directors is inferred from that and from imagery descriptions, and the exact radar model is not published)."
+        },
+        {
+          "sensor_id": "RU_RADAR_POLIMENT",
+          "count": 1,
+          "note": "RussianShips.info lists a '5P-20K Poliment' SAM control system. If correct this implies some 9M96/9M100 (Redut) capability, but no source consulted confirms Redut launchers on the ship; treat as unverified."
+        },
+        {
+          "sensor_id": "RU_RADAR_MONOLIT",
+          "count": 1,
+          "note": "Surface targeting complex for the UKSK battery; RussianShips.info lists a 'Monument' targeting radar and the 3R14N-11442M fire-control system. Mapped to the roster's Monolit/Mineral OTH-targeting id as the nearest equivalent."
+        },
+        {
+          "sensor_id": "RU_RADAR_PUMA",
+          "count": 1,
+          "note": "5P-10 Puma gun fire control for the A-192M."
+        },
+        {
+          "sensor_id": "RU_EO_SANDAL",
+          "count": 1,
+          "note": "MTK-201M1.2 electro-optical complex (RussianShips.info)."
+        },
+        {
+          "sensor_id": "RU_SONAR_MINOTAVR",
+          "count": 1,
+          "note": "Minotavr-ISPN-M1 sonar (RussianShips.info). Whether the original Polinom bow array is retained is not stated."
+        },
+        {
+          "sensor_id": "RU_ESM_TK25",
+          "count": 1,
+          "note": "5P-28-11442M electronic-warfare complex (RussianShips.info); see also weapon id RU_ECM_TK25."
+        },
+        {
+          "sensor_id": "RU_RADAR_VAYGACH",
+          "count": 2,
+          "note": "Navigation radars are MR-231 and MR-232-2 on this ship (RussianShips.info); mapped to the roster's generic navigation-radar id."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_ASM_3M22",
+          "launcher": "10 x 3S14-11442M UKSK eight-cell modules (80 cells) in place of the 20 Granit silos",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 80 UKSK cells; the per-type split is not public."
+          },
+          "note": "Russian MoD has said the ship will carry Tsirkon; a 2022 report spoke of 'up to 60'. No Tsirkon firing from the ship had been reported in the sources consulted."
+        },
+        {
+          "weapon_id": "RU_LACM_3M14",
+          "launcher": "3S14 UKSK",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 80 UKSK cells; the per-type split is not public."
+          },
+          "note": "First land-attack capability on the class."
+        },
+        {
+          "weapon_id": "RU_ASM_3M54",
+          "launcher": "3S14 UKSK",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 80 UKSK cells; the per-type split is not public."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_P800",
+          "launcher": "3S14 UKSK",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 80 UKSK cells; the per-type split is not public."
+          }
+        },
+        {
+          "weapon_id": "RU_ASW_91R",
+          "launcher": "3S14 UKSK",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 80 UKSK cells; the per-type split is not public."
+          },
+          "note": "Otvet ASW missile (91RT) named for the ship by Sevmash's director in 2022 and by RussianShips.info."
+        },
+        {
+          "weapon_id": "RU_SAM_S300FM",
+          "launcher": "2 x 3M48 Fort-M systems, below-deck launchers",
+          "rounds": {
+            "value": 96,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "twz-nakhimov-2025",
+              "armyrec-nakhimov-2026",
+              "wiki-admiral-nakhimov"
+            ],
+            "note": "96 long-range SAM cells (TWZ, Army Recognition). RussianShips.info lists 48N6K, 48N6DMK and 5V55RM missiles; some reports suggest S-400-family missiles. Whether these are refurbished rotary drums (as on Pyotr Velikiy) or new fixed cells is not clearly reported."
+          }
+        },
+        {
+          "weapon_id": "RU_SAM_PANTSIRM",
+          "launcher": "6 x Pantsir-M combat modules, three per side",
+          "mounts": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "twz-nakhimov-2025",
+              "armyrec-nakhimov-2026",
+              "rsi-project-1144"
+            ],
+            "note": "Eight were planned; six appear fitted (TWZ)."
+          },
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Ready and reload missile totals not published; RussianShips.info describes each module as 8 SAM launchers plus 2 x six-barrel 30 mm guns."
+          }
+        },
+        {
+          "weapon_id": "RU_GUN_A192",
+          "launcher": "1 x single 130 mm A-192M Armat aft (replacing the twin AK-130)",
+          "mounts": {
+            "value": 1,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1144",
+              "twz-nakhimov-2025"
+            ]
+          },
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Magazine capacity not published."
+          }
+        },
+        {
+          "weapon_id": "RU_TORP_PAKETNK",
+          "launcher": "Paket-NK 324 mm anti-torpedo / ASW torpedo launchers",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Launcher and round counts not published."
+          },
+          "note": "Named by Sevmash's director (2022) and RussianShips.info."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 176,
+          "unit": "count",
+          "min": 174,
+          "max": 176,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-nakhimov-2026",
+            "armyrec-nakhimov-2025",
+            "wiki-admiral-nakhimov",
+            "twz-nakhimov-2025"
+          ],
+          "note": "176 = 80 strike + 96 long-range SAM (Army Recognition, Wikipedia). TWZ gives a planned total of 'no fewer than 174' = 78 cruise-missile + 96 SAM. Pantsir-M missiles are additional."
+        },
+        "type": "10 x 3S14-11442M UKSK universal strike modules (80 cells) + Fort-M long-range SAM launchers (96 cells)",
+        "split": "80 UKSK cells forward in the former Granit bay; 96 Fort-M cells, presumably in the original fore and aft S-300 positions (not confirmed)",
+        "compatible": [
+          "RU_ASM_3M22",
+          "RU_LACM_3M14",
+          "RU_ASM_3M54",
+          "RU_ASM_P800",
+          "RU_ASW_91R",
+          "RU_SAM_S300FM",
+          "RU_SAM_S300F"
+        ],
+        "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption. UKSK cells take only strike/ASW missiles and Fort-M cells only SAMs, so the 80/96 split is fixed. For a baseline a designer might assume a mixed strike load (e.g. majority Kalibr land-attack with smaller numbers of Oniks, Tsirkon and a few Otvet) - that mix is purely an analyst assumption; Tsirkon stocks in particular are likely small."
+      },
+      "aviation": {
+        "hangar": 3,
+        "aircraft": [
+          {
+            "platform_id": "RU_HELO_KA27",
+            "count": 3,
+            "note": "Three Ka-27M (Wikipedia); Army Recognition: three Ka-27, Ka-29 or Ka-31."
+          }
+        ],
+        "note": "Stern flight deck with below-deck hangar retained."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": 12,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "armyrec-pyotr-velikiy-2026",
+            "rsi-project-1144"
+          ],
+          "note": "Analyst derivation, not a published figure: two Fort-M systems (RussianShips.info) at 6 simultaneous engagements each, the figure Army Recognition quotes for the S-300FM on Pyotr Velikiy. The refit's actual radar and channel capacity is not public."
+        },
+        "note": "Six Pantsir-M modules each provide an independent short-range gun/missile channel. Sector limits of the two Fort-M directors (one forward, one aft) presumably persist as on Pyotr Velikiy."
+      },
+      "notes": "STATUS: in post-refit trials through 2026; not confirmed commissioned as of 4 December 2026 - model as entering service around the turn of 2026/27 and not yet a worked-up unit. All weapon figures are press/reference-site reporting of a ship that has not yet fired its main systems in public; treat them as medium/low confidence. WHAT CHANGED: the 20 Granit silos gave way to ten UKSK modules (80 cells) able to fire Kalibr (land-attack and anti-ship), Oniks, Tsirkon and Otvet - five times the 16 strike cells of an Admiral Gorshkov frigate and potentially the largest Tsirkon magazine afloat; area air defence is Fort-M with 96 cells; the six Kortik mounts are replaced by six Pantsir-M; the twin AK-130 by a single A-192M; Paket-NK adds hard-kill torpedo defence; new search radars (Podberezovik, Fregat family), new sonar (Minotavr) and a Sigma combat system. UNKNOWNS: whether Kinzhal was retained or Redut fitted (one reference lists a Poliment radar); exact SAM types; number of fire-control channels; real post-refit speed. WEAKNESSES: a single irreplaceable hull with 1980s reactors and a 40-year-old hull; a very large signature; like its predecessor it relies on off-board targeting (satellites, aircraft, submarines) to use its long-range anti-ship weapons beyond the radar horizon; the 2013-2026 rebuild cost about 200 billion roubles against a 50 billion contract, which is why no sister will follow. EMPLOYMENT: Northern Fleet flagship, bastion defence and long-range strike platform (Kalibr against land targets, Tsirkon/Oniks against surface groups).",
+      "sources": [
+        "rsi-project-1144",
+        "twz-nakhimov-2025",
+        "armyrec-nakhimov-2026",
+        "armyrec-nakhimov-2025",
+        "barents-nakhimov-2026",
+        "barents-nakhimov-2025",
+        "meduza-pyotr-velikiy-2026",
+        "armyrec-pyotr-velikiy-2026",
+        "wiki-admiral-nakhimov",
+        "wiki-kirov-class",
+        "wiki-active-ru-ships"
+      ]
+    },
+    {
+      "id": "RU_CG_SLAVA",
+      "country": "RU",
+      "kind": "surface",
+      "type": "CG",
+      "class_name": "Project 1164 Atlant",
+      "nato_name": "Slava",
+      "display_name": "Project 1164 Atlant (Slava-class) missile cruiser",
+      "variant_modelled": "Marshal Ustinov / Varyag as serving in 2026 with P-1000 Vulkan. Radar fit differs by hull (see sensors).",
+      "role": "Gas-turbine 'carrier killer' missile cruiser: a cheaper conventional counterpart to the Kirov class built around 16 very large supersonic anti-ship missiles (P-500 Bazalt, later P-1000 Vulkan) in fixed deck launchers, with S-300F area air defence for its own task group. Fleet flagships of the Northern (Marshal Ustinov) and Pacific (Varyag) Fleets.",
+      "status": {
+        "in_service": {
+          "value": 2,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "baird-varyag-2026",
+            "barents-ustinov-2026",
+            "barents-nf-drills-2026",
+            "wiki-active-ru-ships",
+            "rsi-project-1164"
+          ],
+          "note": "Marshal Ustinov (Northern Fleet): gunnery and air-defence drills near the Norwegian border reported 1 March 2026 and sailed from Severomorsk for Barents Sea missile drills in April 2026 (Barents Observer). Varyag (Pacific Fleet flagship): led the Russian detachment to Qingdao for exercise Joint Sea 2026, 6-13 July 2026 (Baird Maritime). Moskva was sunk on 14 April 2022."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-slava",
+            "rsi-project-1164",
+            "wiki-slava-class"
+          ],
+          "note": "Fourth hull (Ukraina, ex-Admiral Flota Lobov) lies incomplete at Mykolaiv, Ukraine; further hulls were cancelled."
+        },
+        "first_commissioned": 1982,
+        "fleets": "Northern Fleet (Marshal Ustinov, Severomorsk); Pacific Fleet (Varyag, Vladivostok)",
+        "note": "Three completed 1982-1989 at the 61 Kommunara yard, Nikolaev. Marshal Ustinov was overhauled at Zvyozdochka 2012-2016 (digital electronics, new radars and sonar, Vulkan). Varyag's last major overhaul ended 2008; dry-docked at Dalzavod from November 2021."
+      },
+      "hull_names": [
+        {
+          "name": "Marshal Ustinov",
+          "pennant": "055",
+          "status": "active, Northern Fleet"
+        },
+        {
+          "name": "Varyag (ex-Chervona Ukraina)",
+          "pennant": "011",
+          "status": "active, Pacific Fleet flagship"
+        },
+        {
+          "name": "Moskva (ex-Slava)",
+          "pennant": "121",
+          "status": "sunk 14 April 2022, Black Sea"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 186.4,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-slava",
+            "wiki-slava-class",
+            "rsi-project-1164"
+          ],
+          "note": "186.4 m (Naval Technology, Wikipedia); 186 m (RussianShips.info)."
+        },
+        "beam_m": {
+          "value": 20.8,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-slava",
+            "rsi-project-1164",
+            "wiki-slava-class"
+          ]
+        },
+        "draft_m": {
+          "value": 8.4,
+          "unit": "m",
+          "min": 6.28,
+          "max": 8.4,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navtech-slava",
+            "wiki-slava-class",
+            "rsi-project-1164"
+          ],
+          "note": "8.4 m maximum (Naval Technology, Wikipedia); RussianShips.info gives 6.28 m hull draft."
+        },
+        "displacement_full_t": {
+          "value": 11490,
+          "unit": "t",
+          "min": 11200,
+          "max": 12500,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-slava",
+            "wiki-slava-class",
+            "rsi-project-1164"
+          ],
+          "note": "11,490 t (Naval Technology body text, Wikipedia); 11,280 t (RussianShips.info); Naval Technology's header gives a range of 11,200-12,500 t. Standard about 9,300-9,380 t."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for mast height above waterline.",
+          "unit": "m"
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 32,
+          "unit": "kn",
+          "min": 32,
+          "max": 32.5,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-slava",
+            "wiki-slava-class",
+            "rsi-project-1164"
+          ],
+          "note": "32 kn (Naval Technology, Wikipedia); 32.5 kn (RussianShips.info)."
+        },
+        "cruise_speed_kn": {
+          "value": 18,
+          "unit": "kn",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-slava",
+            "rsi-project-1164",
+            "wiki-slava-class"
+          ],
+          "note": "Economic speed at which range is quoted."
+        },
+        "range_nm": {
+          "value": 6500,
+          "unit": "nm",
+          "min": 6500,
+          "max": 8070,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navtech-slava",
+            "wiki-slava-class",
+            "rsi-project-1164"
+          ],
+          "note": "At 18 kn: 6,500 nmi (Naval Technology), 6,800 nmi (Wikipedia), 8,070 nmi (RussianShips.info). 2,500 nmi at 30 kn (Naval Technology, RussianShips.info)."
+        },
+        "endurance_days": {
+          "value": 30,
+          "unit": "days",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1164"
+          ]
+        },
+        "propulsion": "Gas turbine with steam heat-recovery cruise stage (usually listed as COGOG/COGAG): 2 x M-21 units, each with 2 x M-8KF boost turbines (27,500 hp each), 1 x M-70 cruise turbine (10,000 hp) and an exhaust-heat steam turbine; about 120,000-130,000 shp on 2 shafts."
+      },
+      "crew": {
+        "value": 485,
+        "unit": "count",
+        "min": 476,
+        "max": 529,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "rsi-project-1164",
+          "wiki-slava-class",
+          "navtech-slava"
+        ],
+        "note": "485 incl. 66 officers (RussianShips.info, Wikipedia); 476-529 (Naval Technology). About 510 were reported aboard Moskva when she was lost."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "186 m hull with sixteen large inclined missile tubes along the sides, pyramid mast and cluttered upperworks; no shaping. Analyst judgement from configuration; no measured signature data is public.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "1970s gas-turbine plant with no published quieting; ASW was a secondary role. Analyst judgement from configuration; no measured signature data is public."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_MR800",
+          "count": 1,
+          "note": "MR-600 Voskhod ('Top Pair') long-range 3D air search of the MR-800 Flag complex - still on Varyag. On Marshal Ustinov it was replaced in 2014 by MR-650 Podberezovik-ET2."
+        },
+        {
+          "sensor_id": "RU_RADAR_PODBEREZOVIK",
+          "count": 1,
+          "note": "Marshal Ustinov only (fitted 2014 per RussianShips.info)."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR710",
+          "count": 1,
+          "note": "Fregat family 3D air/surface search on the mainmast: MR-710 Fregat-M ('Top Steer') on the first two hulls, MR-750 Fregat-MA ('Top Plate') on Varyag; Marshal Ustinov received Fregat-M2 in 2015."
+        },
+        {
+          "sensor_id": "RU_RADAR_3R41",
+          "count": 1,
+          "note": "Single 3R41 Volna ('Top Dome') aft controls the whole S-300F battery - the ship's one area-defence fire-control channel group."
+        },
+        {
+          "sensor_id": "RU_RADAR_ARGON",
+          "count": 1,
+          "note": "Argon-1164 ('Front Door-C' / Argument) anti-ship missile fire control and mid-course command link on the bridge front. Id coined - not in roster."
+        },
+        {
+          "sensor_id": "RU_RADAR_4R33",
+          "count": 2,
+          "note": "4R-33A (NATO 'Pop Group', also listed as MPZ-301 Baza) Osa-MA fire control, one per launcher. Id coined - not in roster."
+        },
+        {
+          "sensor_id": "RU_RADAR_PUMA",
+          "count": 1,
+          "note": "MR-184 Lev-218 ('Kite Screech') for the AK-130."
+        },
+        {
+          "sensor_id": "RU_RADAR_VYMPEL",
+          "count": 2,
+          "note": "MR-123 Vympel-A ('Bass Tilt') for the AK-630 batteries. RussianShips.info lists two; three directors (one per pair of mounts) are commonly credited to the class in other references - not resolved here. Varyag's were replaced by MR-123-02/3 Bagira in 2006-07."
+        },
+        {
+          "sensor_id": "RU_RADAR_VAYGACH",
+          "count": 2,
+          "note": "Vaygach ('Palm Frond') navigation radars."
+        },
+        {
+          "sensor_id": "RU_SONAR_PLATINA",
+          "count": 1,
+          "note": "MGK-335 Platina hull sonar ('Bull Horn') with towed variable-depth body ('Mare Tail') per RussianShips.info; Naval Technology names the hull set MG-332 Tigan-2T."
+        },
+        {
+          "sensor_id": "RU_SONAR_ZARYA",
+          "count": 1,
+          "note": "Marshal Ustinov only: Zarya-SK replaced Platina in 2015 (RussianShips.info)."
+        },
+        {
+          "sensor_id": "RU_ESM_TK25",
+          "count": 1,
+          "note": "Kol'tso suite: MP-150/152 Gurzuf intercept/jammers, MR-262 Ograda, MP-401 Start, MP-407 Start-2 ('Side Globe', 'Rum Tub')."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_ASM_P1000",
+          "launcher": "8 x twin SM-248 fixed inclined deck launchers, four pairs each side of the forward superstructure",
+          "rounds": {
+            "value": 16,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-slava",
+              "rsi-project-1164",
+              "wiki-slava-class"
+            ]
+          },
+          "note": "Built with P-500 Bazalt (RU_ASM_P500); all three ships were later refitted with P-1000 Vulkan (RussianShips.info; Varyag by 2008, Marshal Ustinov in the 2012-16 refit). Unarmoured above-deck tubes holding large liquid-fuelled missiles are a severe vulnerability to topside damage. No reloads."
+        },
+        {
+          "weapon_id": "RU_SAM_S300F",
+          "launcher": "8 x B-204 eight-round rotary below-deck launchers aft of the funnels",
+          "rounds": {
+            "value": 64,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-slava",
+              "rsi-project-1164",
+              "wiki-slava-class"
+            ],
+            "note": "5V55RM missiles (RussianShips.info)."
+          }
+        },
+        {
+          "weapon_id": "RU_SAM_OSAMA",
+          "launcher": "2 x ZIF-122 twin-arm pop-up launchers",
+          "rounds": {
+            "value": 40,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1164",
+              "wiki-slava-class",
+              "wiki-varyag"
+            ],
+            "note": "20 x 9M33M per launcher; upgraded to Osa-MA2 from 2009 (RussianShips.info). Naval Technology confirms two twin launchers but gives no clear missile total, so the count rests on C-rated sources."
+          }
+        },
+        {
+          "weapon_id": "RU_GUN_AK130",
+          "launcher": "1 x twin 130 mm AK-130 on the forecastle",
+          "mounts": {
+            "value": 1,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-slava",
+              "rsi-project-1164",
+              "wiki-slava-class"
+            ]
+          },
+          "rounds": {
+            "value": 600,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1164"
+            ],
+            "note": "RussianShips.info only."
+          }
+        },
+        {
+          "weapon_id": "RU_CIWS_AK630",
+          "launcher": "6 x AK-630 six-barrel 30 mm mounts",
+          "mounts": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-slava",
+              "rsi-project-1164",
+              "wiki-slava-class"
+            ]
+          },
+          "rounds": {
+            "value": 48000,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1164"
+            ],
+            "note": "RussianShips.info only."
+          }
+        },
+        {
+          "weapon_id": "RU_TORP_SET65",
+          "launcher": "2 x quintuple 533 mm PTA-53-1134 tube mounts",
+          "rounds": {
+            "value": 10,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navtech-slava",
+              "rsi-project-1164",
+              "wiki-slava-class"
+            ],
+            "note": "Ten tubes, no reloads stated; RussianShips.info names SET-65 ASW torpedoes. Coined id."
+          }
+        },
+        {
+          "weapon_id": "RU_ASW_RBU6000",
+          "launcher": "2 x 12-tube RBU-6000 Smerch-2",
+          "rounds": {
+            "value": 144,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1164"
+            ],
+            "note": "144 RGB-60 per RussianShips.info; Naval Technology gives a 6 km range."
+          }
+        },
+        {
+          "weapon_id": "RU_DECOY_PK10",
+          "launcher": "2 x PK-2M (ZIF-121) and PK-10 Smely (12 x KT-216) decoy launchers",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Decoy round totals not stated."
+          },
+          "note": "Wikipedia says PK-10 was fitted only to the last two units."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 64,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-slava",
+            "rsi-project-1164",
+            "wiki-slava-class"
+          ],
+          "note": "8 x 8-round rotary drums; each drum fires through a single hatch, one missile per drum about every 3 seconds (Missilery.info)."
+        },
+        "type": "B-204 eight-round rotary below-deck launchers (S-300F only)",
+        "split": "All eight drums in one group between the funnels and the helicopter hangar",
+        "compatible": [
+          "RU_SAM_S300F"
+        ],
+        "typical_loadout_note": "Fixed by design: 64 x 5V55RM. Anti-ship missiles are in separate deck tubes."
+      },
+      "aviation": {
+        "hangar": 1,
+        "aircraft": [
+          {
+            "platform_id": "RU_HELO_KA27",
+            "count": 1,
+            "note": "One Ka-27 (originally Ka-25Ts targeting helicopter) in a half-sunken hangar reached by a ramp from the flight deck."
+          }
+        ],
+        "note": "The helicopter's main role is over-the-horizon targeting relay for the anti-ship battery."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": 6,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-fort",
+            "rsi-project-1164"
+          ],
+          "note": "One 3R41 Volna: tracks up to 6 targets and guides up to 12 missiles within a 60-degree azimuth sector at a time; the array is on a trainable post (Missilery.info). With a single director the ship can defend only one threat axis at once and the director is masked forward by the superstructure - an analyst inference from its position aft, not a published arc."
+        },
+        "point_defence_channels": {
+          "value": 2,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "rsi-project-1164"
+          ],
+          "note": "Derived: two Osa-MA launchers each with one single-target 4R-33A director; AK-630 groups add gun channels."
+        },
+        "note": "S-300F 5V55RM: command guidance with terminal semi-active homing through the Top Dome; Missilery.info quotes 75-93 km maximum range for the original system. There is no medium layer between S-300F and the short-range, single-channel Osa-MA, and no modern CIWS - the weakness exposed when Moskva was lost."
+      },
+      "notes": "EMPLOYMENT: anti-carrier/anti-surface strike with a 16-round Vulkan salvo cued by satellite, maritime patrol aircraft or the ship's own helicopter; flagship and area-air-defence ship of a surface action group. In the Russo-Ukrainian war Moskva carried no land-attack missiles and was used mainly as an air-defence picket and command ship for the Black Sea Fleet. COMBAT RECORD: Moskva (Black Sea Fleet flagship) was hit on 13 April 2022 about 80 nmi south of Odesa - by two R-360 Neptune sea-skimming anti-ship missiles according to Ukrainian officials (US officials later said American intelligence helped target the ship) - burned, and sank under tow on 14 April; Russia attributes the loss to a fire and ammunition explosion in heavy weather. She is the largest warship lost in combat since 1982. Casualty figures are disputed (a Moscow court ruling in January 2026 cited 20 dead, 24 injured and eight missing; Ukrainian officials claimed far more). LESSONS FOR MODELLING: the class has one sector-limited S-300F director, two single-channel Osa-MA systems of 1970s vintage and AK-630 guns - a poor defence against low sea-skimmers arriving off the director's axis or when radars are not radiating; damage control and the exposed Vulkan tubes, torpedoes and magazine layout make topside hits disproportionately lethal. Marshal Ustinov is the better-equipped survivor (Podberezovik and Fregat-M2 radars, Zarya sonar, digital combat system); Varyag retains more of the original fit. Neither has received a new SAM system or strike VLS.",
+      "sources": [
+        "rsi-project-1164",
+        "navtech-slava",
+        "baird-varyag-2026",
+        "barents-ustinov-2026",
+        "barents-nf-drills-2026",
+        "wiki-slava-class",
+        "wiki-moskva",
+        "wiki-marshal-ustinov",
+        "wiki-varyag",
+        "wiki-active-ru-ships",
+        "missilery-fort",
+        "wiki-s300"
+      ]
+    },
+    {
+      "id": "RU_DDG_SOVREMENNY",
+      "country": "RU",
+      "kind": "surface",
+      "type": "DDG",
+      "class_name": "Project 956 Sarych",
+      "nato_name": "Sovremenny",
+      "display_name": "Project 956 Sarych (Sovremenny-class) destroyer",
+      "variant_modelled": "Project 956A late-production ship (e.g. Admiral Ushakov, ex-Besstrashny) with Moskit-M and Uragan/Yozh, as last operational in the early 2020s.",
+      "role": "Steam-powered anti-surface and fire-support destroyer designed to work alongside the ASW-specialised Udaloy class: eight supersonic sea-skimming Moskit missiles, two twin 130 mm gun mounts for shore bombardment and anti-surface fire, and a medium-range SAM (Uragan) for local area air defence. ASW capability is minimal (hull sonar, short-range rockets, one helicopter).",
+      "status": {
+        "in_service": {
+          "value": 0,
+          "unit": "count",
+          "min": 0,
+          "max": 1,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "defexpress-nastoychivy-2025",
+            "rsi-project-956",
+            "wiki-sovremenny-class",
+            "wiki-admiral-ushakov-ddg",
+            "wiki-nastoychivy",
+            "tendernews-severomorsk"
+          ],
+          "note": "The class is effectively gone from Russian service. In September 2025 Defense Express described Admiral Ushakov (Northern Fleet) as the last Project 956 in Russian service and Nastoychivy as likely decommissioned (not at sea since 2022). Admiral Ushakov, the last ship to operate, was decommissioned on 6 December 2025 (RussianShips.info; Wikipedia, resting on social-media reporting of Russian TV footage that showed the ceremony at Kaliningrad) - this last step rests on C-rated sources only, hence max 1. Nastoychivy (Baltic Fleet) has been under repair at Baltiysk since 2019 without long voyages; she was reported as possibly decommissioned in 2025 (unconfirmed) and Severomorsk was reported as Baltic Fleet flagship in 2026. Bystry was decommissioned in 2022 and Burny has been out of service since 2005. Four export ships (Project 956E/EM) serve with the Chinese Navy in rebuilt form."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navtech-sovremenny",
+            "rsi-project-956",
+            "wiki-sovremenny-class"
+          ],
+          "note": "Production ended in the 1990s (last Russian ship commissioned 1993; four export ships to 2006)."
+        },
+        "first_commissioned": 1980,
+        "fleets": "None active (formerly Northern, Pacific and Baltic Fleets)",
+        "operational": false,
+        "note": "17 completed for the Soviet/Russian Navy 1980-1993 at the Zhdanov/Severnaya Verf yard, plus four for China. Most were retired early in the 1990s-2000s, largely because of the high-pressure boiler plant. For a 2026 order of battle the class should be treated as retired; it remains relevant for scenarios up to about 2022 (Bystry, Admiral Ushakov active; Nastoychivy nominal Baltic flagship)."
+      },
+      "hull_names": [
+        {
+          "name": "Admiral Ushakov (ex-Besstrashny)",
+          "pennant": "474",
+          "status": "decommissioned 6 December 2025"
+        },
+        {
+          "name": "Nastoychivy (ex-Moskovskiy Komsomolets)",
+          "pennant": "610",
+          "status": "inactive under repair at Baltiysk since 2019; reported possibly decommissioned 2025 (unconfirmed)"
+        },
+        {
+          "name": "Bystry",
+          "pennant": "715",
+          "status": "decommissioned 2022"
+        },
+        {
+          "name": "Burny",
+          "pennant": "778",
+          "status": "out of service since 2005 (unfinished refit)"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 156.5,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-sovremenny",
+            "rsi-project-956",
+            "wiki-sovremenny-class"
+          ],
+          "note": "145 m at the waterline (Naval Technology)."
+        },
+        "beam_m": {
+          "value": 17.2,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-sovremenny",
+            "rsi-project-956",
+            "wiki-sovremenny-class"
+          ]
+        },
+        "draft_m": {
+          "value": 5.99,
+          "unit": "m",
+          "min": 5.2,
+          "max": 6.25,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navtech-sovremenny",
+            "rsi-project-956",
+            "wiki-sovremenny-class"
+          ],
+          "note": "5.99 m (Naval Technology), 5.96 m (RussianShips.info), 5.2 m 'main draught' (Wikipedia), 6.25 m for the heavier Project 956E. These are hull draughts; draught over the sonar dome is greater but not stated in the sources consulted."
+        },
+        "displacement_full_t": {
+          "value": 7940,
+          "unit": "t",
+          "min": 7940,
+          "max": 8480,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-sovremenny",
+            "rsi-project-956",
+            "wiki-sovremenny-class"
+          ],
+          "note": "7,940 t full load (all three sources); Naval Technology gives 8,480 t 'maximum'. Standard 6,500-6,600 t."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for mast height above waterline.",
+          "unit": "m"
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 32.7,
+          "unit": "kn",
+          "min": 32,
+          "max": 33,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-sovremenny",
+            "rsi-project-956",
+            "wiki-sovremenny-class"
+          ],
+          "note": "32.7 kn (Naval Technology, RussianShips.info); 32 kn (Wikipedia). Design figure - surviving ships with worn boilers were probably slower."
+        },
+        "cruise_speed_kn": {
+          "value": 18,
+          "unit": "kn",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-sovremenny",
+            "rsi-project-956"
+          ]
+        },
+        "range_nm": {
+          "value": 3920,
+          "unit": "nm",
+          "min": 3920,
+          "max": 4500,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-sovremenny",
+            "rsi-project-956",
+            "wiki-sovremenny-class"
+          ],
+          "note": "3,920 nmi at 18 kn (Naval Technology, RussianShips.info); 4,500 nmi at 18 kn with maximum fuel (Naval Technology); Wikipedia about 4,345 nmi. 1,345 nmi at full speed. Short-legged for an ocean-going destroyer."
+        },
+        "endurance_days": {
+          "value": 30,
+          "unit": "days",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navtech-sovremenny",
+            "rsi-project-956"
+          ]
+        },
+        "propulsion": "Steam: 4 high-pressure boilers, 2 x GTZA-674 geared steam turbines of 50,000 hp each (100,000 shp), 2 shafts with fixed-pitch propellers."
+      },
+      "crew": {
+        "value": 344,
+        "unit": "count",
+        "min": 296,
+        "max": 350,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navtech-sovremenny",
+          "rsi-project-956",
+          "wiki-sovremenny-class"
+        ],
+        "note": "344 (Naval Technology); 296 incl. 25 officers (RussianShips.info, Project 956); 350 (Wikipedia)."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "156 m conventional hull with tall lattice masts, exposed quad missile launchers and gun mounts; no shaping. Analyst judgement from configuration; no measured signature data is public.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "High-pressure steam plant; the design assumed ASW would be done by accompanying Udaloy-class ships. Analyst judgement from configuration; no measured signature data is public."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_MR710",
+          "count": 1,
+          "note": "Fregat-family 3D air/surface search: MR-710 Fregat-M ('Top Steer') on early hulls, Fregat-M1/M2 and MR-750/760 Fregat-MA ('Top Plate') on later ones."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR90",
+          "count": 6,
+          "note": "Six 3R90 Orekh ('Front Dome') continuous-wave illuminators for Uragan (count per Wikipedia; RussianShips.info confirms the 3R90 Orekh / 3R91 fire-control designation)."
+        },
+        {
+          "sensor_id": "RU_RADAR_MONOLIT",
+          "count": 1,
+          "note": "KRS-27 Mineral ('Band Stand') active/passive over-the-horizon targeting complex for Moskit, in the large radome above the bridge."
+        },
+        {
+          "sensor_id": "RU_RADAR_PUMA",
+          "count": 1,
+          "note": "MR-184 Lev-218 ('Kite Screech') for the two AK-130 mounts."
+        },
+        {
+          "sensor_id": "RU_RADAR_VYMPEL",
+          "count": 2,
+          "note": "2 x MR-123 Vympel-A ('Bass Tilt') for the four AK-630M."
+        },
+        {
+          "sensor_id": "RU_RADAR_VAYGACH",
+          "count": 3,
+          "note": "Three navigation radars (MR-212/201 Vaygach-U, Volga)."
+        },
+        {
+          "sensor_id": "RU_SONAR_PLATINA",
+          "count": 1,
+          "note": "MGK-335S Platina-S (Platina-MS from the sixth hull) keel-mounted active/passive sonar ('Bull Horn'); no towed array or VDS."
+        },
+        {
+          "sensor_id": "RU_ESM_TK25",
+          "count": 1,
+          "note": "MP-401S Start and MP-407 Start-2 intercept/jamming sets."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_ASM_P270",
+          "launcher": "2 x quadruple KT-190 fixed launchers abreast the bridge",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-sovremenny",
+              "rsi-project-956",
+              "wiki-sovremenny-class"
+            ]
+          },
+          "note": "3M80 Moskit on early ships, 3M82 Moskit-M (P-105) from hull 872 (RussianShips.info). Naval Technology quotes 10-120 km range at Mach 2-2.5 for the baseline missile. No reloads."
+        },
+        {
+          "weapon_id": "RU_SAM_URAGAN",
+          "launcher": "2 x single-arm 3S90 (MS-196) launchers, one forward and one aft, each over a 24-round drum magazine",
+          "rounds": {
+            "value": 48,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-sovremenny",
+              "rsi-project-956",
+              "missilery-uragan"
+            ],
+            "note": "9M38M1 missiles; ships from hull 867 could fire 9M317 with the 3R91 fire-control system (RussianShips.info) - i.e. the arm-launcher 'Yozh' standard, not the VLS Shtil-1 in the roster."
+          }
+        },
+        {
+          "weapon_id": "RU_GUN_AK130",
+          "launcher": "2 x twin 130 mm AK-130, one forward and one aft",
+          "mounts": {
+            "value": 2,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-sovremenny",
+              "rsi-project-956",
+              "wiki-sovremenny-class"
+            ]
+          },
+          "rounds": {
+            "value": 2000,
+            "unit": "count",
+            "min": 1996,
+            "max": 2000,
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-sovremenny",
+              "rsi-project-956"
+            ],
+            "note": "2,000 rounds (Naval Technology); 1,996 (RussianShips.info)."
+          }
+        },
+        {
+          "weapon_id": "RU_CIWS_AK630",
+          "launcher": "4 x AK-630M, two each side",
+          "mounts": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "rsi-project-956",
+              "wiki-sovremenny-class",
+              "navtech-sovremenny"
+            ],
+            "note": "Naval Technology's table says 2 but its text and the other sources say four."
+          },
+          "rounds": {
+            "value": 16000,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-sovremenny",
+              "rsi-project-956"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_TORP_5365",
+          "launcher": "2 x twin 533 mm DTA-53-956 tube mounts",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navtech-sovremenny",
+              "rsi-project-956",
+              "wiki-sovremenny-class"
+            ],
+            "note": "Four tubes; no reloads stated. RussianShips.info lists 53-65K anti-ship and SET-53M / SET-65 ASW torpedoes."
+          }
+        },
+        {
+          "weapon_id": "RU_ASW_RBU1000",
+          "launcher": "2 x 6-tube RBU-1000 Smerch-3 aft",
+          "rounds": {
+            "value": 48,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-sovremenny",
+              "rsi-project-956"
+            ],
+            "note": "Range about 1,000 m (Naval Technology) - essentially an anti-torpedo/close ASW weapon."
+          }
+        },
+        {
+          "weapon_id": "RU_MINE_NAVAL",
+          "launcher": "Deck mine rails",
+          "rounds": {
+            "value": 22,
+            "unit": "count",
+            "min": 6,
+            "max": 22,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-956"
+            ],
+            "note": "Up to 22 mines depending on type (RussianShips.info: e.g. 22 RM-1/RM-2/UDM-500, 12 PM-2, 14 KSM or 6 PMR/PMT)."
+          }
+        },
+        {
+          "weapon_id": "RU_DECOY_PK10",
+          "launcher": "2 x PK-2M (ZIF-121) and, from hull 868, 4-8 x PK-10 Smely",
+          "rounds": {
+            "value": 200,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-admiral-ushakov-ddg"
+            ],
+            "note": "200 PK-2 decoy rockets per Wikipedia ship page."
+          }
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-sovremenny",
+            "rsi-project-956"
+          ],
+          "note": "No vertical launch system; SAMs are fired from two single-arm launchers."
+        },
+        "type": "none (arm launchers)",
+        "split": "n/a",
+        "compatible": [],
+        "typical_loadout_note": "Not applicable."
+      },
+      "aviation": {
+        "hangar": 1,
+        "aircraft": [
+          {
+            "platform_id": "RU_HELO_KA27",
+            "count": 1,
+            "note": "One Ka-27 in a telescopic hangar amidships; minimal support facilities."
+          }
+        ],
+        "note": "Helicopter is used mainly for over-the-horizon targeting and utility."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": 6,
+          "unit": "count",
+          "min": 3,
+          "max": 6,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-uragan",
+            "wiki-sovremenny-class",
+            "navtech-sovremenny"
+          ],
+          "note": "Missilery.info: the system tracks 12 targets and fires at 6 in practice (one per illuminator; six Front Dome illuminators per Wikipedia). Naval Technology says only that up to three missiles can be aimed at once. Rate of fire is bounded by two single-arm launchers at 3-12 s per missile each, reaction time 16-19 s."
+        },
+        "note": "Uragan 9M38 is semi-active radar homing and needs an illuminator on the target through to intercept. Missilery.info gives the engagement zone as 25 km at 1 km altitude and 12 km at 25 m altitude; Naval Technology 3.5-25 km against targets up to 830 m/s."
+      },
+      "notes": "STATUS: retired from Russian service for practical purposes by December 2025; include only in scenarios set before about 2022-2025 (and then as one or two hulls of doubtful readiness). EMPLOYMENT: surface-strike and gunfire-support partner to the Udaloy ASW ships within a mixed surface action group, and escort for amphibious forces. The eight Moskit sea-skimmers (Mach 2+ at low level) were its main threat; the organic Mineral radar gives only limited over-the-horizon targeting (active surface-duct and passive modes), so long-range shots need a helicopter or external cue. WEAKNESSES: the high-pressure boiler plant demanded skilled crews and clean feed water and proved the class's undoing - several ships were retired early with propulsion problems and Admiral Ushakov herself was nearly scrapped in 2018-20; short range (about 3,900 nmi); negligible ASW capability; arm-launcher SAM with a slow firing cycle and only 4 x AK-630 for close-in defence. The four Chinese ships (Hangzhou class) have since been rebuilt with YJ-12 and HQ-16 VLS and are a different platform.",
+      "sources": [
+        "rsi-project-956",
+        "navtech-sovremenny",
+        "defexpress-nastoychivy-2025",
+        "tendernews-severomorsk",
+        "wiki-sovremenny-class",
+        "wiki-admiral-ushakov-ddg",
+        "wiki-nastoychivy",
+        "missilery-uragan"
+      ]
+    },
+    {
+      "id": "RU_DDG_UDALOY",
+      "country": "RU",
+      "kind": "surface",
+      "type": "DDG",
+      "class_name": "Project 1155 Fregat",
+      "nato_name": "Udaloy I",
+      "display_name": "Project 1155 Fregat (Udaloy I-class) large anti-submarine ship",
+      "variant_modelled": "Unmodernised Project 1155 as serving in 2026 (e.g. Severomorsk, Admiral Tributs): Rastrub-B, Kinzhal, 2 x AK-100. The rebuilt Marshal Shaposhnikov is RU_DDG_UDALOY_MOD.",
+      "role": "Large anti-submarine ship (BPK), a destroyer-sized ocean ASW escort roughly analogous to the US Spruance class: big low-frequency bow sonar and variable-depth sonar, eight Rastrub-B stand-off ASW missiles (with a secondary anti-ship mode), two Ka-27PL helicopters, and only self-defence air defence (Kinzhal). Designed to operate with Sovremenny-class destroyers providing the anti-surface and area-air-defence punch. Today the workhorse of Russian blue-water deployments.",
+      "status": {
+        "in_service": {
+          "value": 5,
+          "unit": "count",
+          "min": 4,
+          "max": 6,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "barents-nf-drills-2026",
+            "wiki-active-ru-ships",
+            "wiki-udaloy-class",
+            "rsi-project-1155",
+            "tendernews-severomorsk"
+          ],
+          "note": "Only Admiral Levchenko's 2026 activity was confirmed in a B-rated source opened for this file (Barents Observer, April 2026); the other hulls rest on Wikipedia's fleet list and its citations (USNI News, August 2025, for the Pacific ships - page not retrievable). Vice-Admiral Kulakov has no 2026 citation, hence min 4. Unmodernised Project 1155 ships listed active: Vice-Admiral Kulakov (Northern, 'active as of 2025'), Severomorsk (Northern, operating regularly in the Baltic and reported as Baltic Fleet flagship in 2026), Admiral Levchenko (Northern), Admiral Tributs and Admiral Panteleyev (Pacific), the last three 'active as of 2026'. Admiral Vinogradov (Pacific) is in a long refit to the 1155M standard with status unclear - counted under RU_DDG_UDALOY_MOD. Admiral Chabanenko, the sole Project 11551 Udaloy II (Moskit, AK-130, Kashtan), has been in overhaul since the mid-2010s and is listed 'inactive; future status unclear'; it is not modelled by this entry."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navtech-udaloy",
+            "armyrec-1155-upgrade-2019",
+            "rsi-project-1155",
+            "wiki-udaloy-class"
+          ],
+          "note": "No new construction. Russia announced plans in 2015-2020 to modernise most of the class on the Marshal Shaposhnikov pattern, but only one conversion has been completed."
+        },
+        "first_commissioned": 1980,
+        "fleets": "Northern Fleet (Kulakov, Severomorsk, Levchenko); Pacific Fleet (Tributs, Panteleyev)",
+        "note": "12 Project 1155 and one Project 11551 completed 1980-1999 at Yantar (Kaliningrad) and Zhdanov/Severnaya Verf (Leningrad). Admiral Kharlamov was decommissioned on 1 December 2020."
+      },
+      "hull_names": [
+        {
+          "name": "Vice-Admiral Kulakov",
+          "pennant": "626",
+          "status": "active, Northern Fleet"
+        },
+        {
+          "name": "Severomorsk",
+          "pennant": "619",
+          "status": "active, Northern Fleet (operating in the Baltic 2026)"
+        },
+        {
+          "name": "Admiral Levchenko",
+          "pennant": "605",
+          "status": "active, Northern Fleet"
+        },
+        {
+          "name": "Admiral Tributs",
+          "pennant": "564",
+          "status": "active, Pacific Fleet"
+        },
+        {
+          "name": "Admiral Panteleyev",
+          "pennant": "548",
+          "status": "active, Pacific Fleet"
+        },
+        {
+          "name": "Admiral Vinogradov",
+          "pennant": "572",
+          "status": "in refit to Project 1155M standard, status unclear"
+        },
+        {
+          "name": "Admiral Chabanenko (Project 11551 Udaloy II)",
+          "pennant": "650",
+          "status": "inactive, long-term overhaul"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 163,
+          "unit": "m",
+          "min": 163,
+          "max": 163.5,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-udaloy",
+            "rsi-project-1155",
+            "wiki-udaloy-class"
+          ],
+          "note": "163 m (Naval Technology, RussianShips.info, Wikipedia); 163.5 m (Army Recognition)."
+        },
+        "beam_m": {
+          "value": 19.3,
+          "unit": "m",
+          "min": 19,
+          "max": 19.7,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-udaloy",
+            "wiki-udaloy-class",
+            "rsi-project-1155"
+          ],
+          "note": "19.3 m (Naval Technology text, Wikipedia); 19 m (RussianShips.info, Army Recognition); Naval Technology's header gives 19-19.7 m."
+        },
+        "draft_m": {
+          "value": 7.8,
+          "unit": "m",
+          "min": 5.2,
+          "max": 7.9,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-udaloy",
+            "navtech-udaloy",
+            "rsi-project-1155",
+            "wiki-udaloy-class"
+          ],
+          "note": "Maximum draught over the bow sonar dome: 7.8 m (Army Recognition), 7.9 m (Naval Technology), 7.58 m (RussianShips.info). Hull draught 5.2 m (RussianShips.info); Wikipedia gives 6.2 m."
+        },
+        "displacement_full_t": {
+          "value": 7570,
+          "unit": "t",
+          "min": 7570,
+          "max": 8400,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1155",
+            "wiki-udaloy-class",
+            "armyrec-udaloy"
+          ],
+          "note": "7,570 t full load (RussianShips.info, Wikipedia, Army Recognition); Naval Technology's header gives 8,200-8,400 t. Standard 6,840-6,930 t."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for mast height above waterline.",
+          "unit": "m"
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 29,
+          "unit": "kn",
+          "min": 28,
+          "max": 29.5,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-udaloy",
+            "rsi-project-1155",
+            "armyrec-udaloy",
+            "wiki-udaloy-class"
+          ],
+          "note": "29 kn (Naval Technology), 29.3 kn (RussianShips.info), 29.5 kn (Army Recognition), 'in excess of 28 kn' (Wikipedia)."
+        },
+        "cruise_speed_kn": {
+          "value": 14,
+          "unit": "kn",
+          "min": 14,
+          "max": 18,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1155",
+            "navtech-udaloy"
+          ],
+          "note": "Ranges are quoted at 14 kn and 18 kn."
+        },
+        "range_nm": {
+          "value": 7120,
+          "unit": "nm",
+          "min": 4000,
+          "max": 10500,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1155",
+            "navtech-udaloy",
+            "armyrec-udaloy",
+            "wiki-udaloy-class"
+          ],
+          "note": "Sources disagree widely: RussianShips.info gives 7,120 nmi at 14 kn, 4,000 nmi at 18 kn and 2,650 nmi at full speed; Naval Technology and Wikipedia give 10,500 nmi at 14 kn; Army Recognition 7,700 nmi at 18 kn. The Russian-derived figure is preferred."
+        },
+        "endurance_days": {
+          "value": 30,
+          "unit": "days",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1155",
+            "armyrec-udaloy"
+          ]
+        },
+        "propulsion": "COGAG: 2 x M-9 gas-turbine units, each with 1 x M-62 cruise turbine (7,500-8,500 hp) and 1 x M-8KF boost turbine (22,500 hp); about 60,000-62,000 shp on 2 shafts with fixed-pitch propellers."
+      },
+      "crew": {
+        "value": 300,
+        "unit": "count",
+        "min": 220,
+        "max": 318,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-udaloy-class",
+          "rsi-project-1155",
+          "navtech-udaloy",
+          "armyrec-udaloy"
+        ],
+        "note": "300 (Wikipedia); 318 incl. 37 officers (RussianShips.info); 220-249 (Naval Technology, Army Recognition)."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "163 m conventional hull with four lattice masts/towers, twin helicopter hangars and exposed box launchers; no shaping. Analyst judgement from configuration; no measured signature data is public.",
+        "acoustic_class": "average",
+        "acoustic_basis": "Purpose-built ASW ship with gas-turbine propulsion, so quieter than the steam-powered ships in this file, but a 1970s design with no published signature data. Analyst judgement from configuration; no measured signature data is public."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_MR710",
+          "count": 1,
+          "note": "MR-760 Fregat-MA ('Top Plate') 3D air search on the mainmast (the first two ships had MR-320 Topaz 'Strut Pair' instead)."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR350",
+          "count": 1,
+          "note": "MR-350 Podkat low-altitude search radar on later hulls (RussianShips.info); earlier ships carry MR-320M Topaz-V ('Strut Pair') air/surface search. Coined id."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR360",
+          "count": 2,
+          "note": "2 x K-12-1 control systems with 3R95 ('Cross Sword') for Kinzhal, one forward above the bridge and one aft on the hangar. Some hulls ran for years with only one."
+        },
+        {
+          "sensor_id": "RU_RADAR_PUMA",
+          "count": 1,
+          "note": "MR-145 Lev ('Kite Screech') for the two AK-100 guns."
+        },
+        {
+          "sensor_id": "RU_RADAR_VYMPEL",
+          "count": 2,
+          "note": "2 x MR-123 Vympel-A ('Bass Tilt') for the four AK-630M."
+        },
+        {
+          "sensor_id": "RU_RADAR_VAYGACH",
+          "count": 3,
+          "note": "MR-212/201 Vaygach-U ('Palm Frond') navigation radars (three per Army Recognition)."
+        },
+        {
+          "sensor_id": "RU_SONAR_POLINOM",
+          "count": 1,
+          "note": "MGK-355 Polinom integrated suite: large low-frequency bow array ('Horse Jaw') plus low-frequency variable-depth sonar ('Horse Tail') streamed from the transom."
+        },
+        {
+          "sensor_id": "RU_ESM_TK25",
+          "count": 1,
+          "note": "MP-401S Start and MP-407 Start-2 ('Bell Shroud', 'Bell Squat', 'Bell Crown')."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_ASW_RASTRUB",
+          "launcher": "2 x quadruple KT-100 fixed box launchers beneath the bridge wings",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-udaloy",
+              "rsi-project-1155",
+              "armyrec-udaloy"
+            ]
+          },
+          "note": "URK-5 Rastrub-B (85RU): command-guided missile carrying a homing torpedo, with a secondary anti-ship mode - the ships' only anti-ship missile and a weak one. Guidance via the two 'Eye Bowl' (Drakon/Musson) directors. No reloads."
+        },
+        {
+          "weapon_id": "RU_SAM_KINZHAL",
+          "launcher": "8 x 3S95 eight-round rotary cold-launch modules (four on the forecastle, four aft)",
+          "rounds": {
+            "value": 64,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-udaloy",
+              "rsi-project-1155",
+              "armyrec-udaloy"
+            ],
+            "note": "64 x 9M330. Some hulls had only half the system for much of their lives (RussianShips.info: ships 113, 114, 733 completed with 32 missiles and one director; the first two with none)."
+          }
+        },
+        {
+          "weapon_id": "RU_GUN_AK100",
+          "launcher": "2 x single 100 mm AK-100 forward",
+          "mounts": {
+            "value": 2,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-udaloy",
+              "rsi-project-1155",
+              "armyrec-udaloy"
+            ]
+          },
+          "rounds": {
+            "value": 600,
+            "unit": "count",
+            "min": 600,
+            "max": 1200,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1155"
+            ],
+            "note": "RussianShips.info lists '2 x 1 (600 rounds)'; it is unclear whether this is per gun or total, so the maximum allows for 600 per gun."
+          }
+        },
+        {
+          "weapon_id": "RU_CIWS_AK630",
+          "launcher": "4 x AK-630M amidships (two each side)",
+          "mounts": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-udaloy",
+              "rsi-project-1155",
+              "armyrec-udaloy"
+            ]
+          },
+          "rounds": {
+            "value": 24000,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1155"
+            ],
+            "note": "RussianShips.info only."
+          }
+        },
+        {
+          "weapon_id": "RU_TORP_5365",
+          "launcher": "2 x quadruple 533 mm CHTA-53-1155 tube mounts amidships",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "navtech-udaloy",
+              "rsi-project-1155",
+              "armyrec-udaloy"
+            ],
+            "note": "Eight tubes with eight Type 53 torpedoes (Naval Technology); RussianShips.info lists 53-65K anti-ship and SET-53 / SET-65 ASW torpedoes."
+          }
+        },
+        {
+          "weapon_id": "RU_ASW_RBU6000",
+          "launcher": "2 x 12-tube RBU-6000 Smerch-2",
+          "rounds": {
+            "value": 96,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1155",
+              "navtech-udaloy"
+            ],
+            "note": "96 RGB-60 rockets (RussianShips.info)."
+          }
+        },
+        {
+          "weapon_id": "RU_MINE_NAVAL",
+          "launcher": "Deck mine rails",
+          "rounds": {
+            "value": 26,
+            "unit": "count",
+            "min": 22,
+            "max": 26,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1155"
+            ],
+            "note": "26 mines (KSM, RM-2, PMR-1/2) or 22 RM-1 (RussianShips.info)."
+          }
+        },
+        {
+          "weapon_id": "RU_DECOY_PK10",
+          "launcher": "2 x PK-2M (ZIF-121) and 8-10 x PK-10 Smely on later ships",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Decoy round totals not stated."
+          }
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 64,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-udaloy",
+            "rsi-project-1155",
+            "wiki-udaloy-class"
+          ],
+          "note": "8 x 8-round Kinzhal rotary modules. Dedicated short-range SAM launchers, not universal cells."
+        },
+        "type": "3S95 eight-round rotary cold-launch modules (Kinzhal only)",
+        "split": "32 forward (forecastle), 32 aft (between the RBU-6000s and on the hangar)",
+        "compatible": [
+          "RU_SAM_KINZHAL"
+        ],
+        "typical_loadout_note": "Kinzhal only."
+      },
+      "aviation": {
+        "hangar": 2,
+        "aircraft": [
+          {
+            "platform_id": "RU_HELO_KA27",
+            "count": 2,
+            "note": "Two Ka-27PL in side-by-side hangars with ramps down to the flight deck. Army Recognition lists helicopter stores of 4 ASW torpedoes, 72 rocket-propelled depth charges and 20 depth charges."
+          }
+        ],
+        "note": "The two helicopters are central to the ship's ASW reach."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-udaloy",
+            "rsi-project-1155"
+          ],
+          "note": "No area SAM. The ship depends on consorts (historically Sovremenny or a cruiser) for area air defence."
+        },
+        "point_defence_channels": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-tor",
+            "rsi-project-1155"
+          ],
+          "note": "Derived: 2 Kinzhal directors x 4 targets / 8 missiles each within a 60-degree sector (Wikipedia Tor article). One director faces forward and one aft, so only one normally bears on a given raid axis (4 targets)."
+        },
+        "note": "Kinzhal: command-guided, 1.5-12 km, 10-6,000 m altitude (Wikipedia); Naval Technology gives a 12 km intercept range. AK-630s provide the last layer."
+      },
+      "notes": "EMPLOYMENT: ocean ASW escort and, since the 1990s, the Russian Navy's default out-of-area ship - counter-piracy patrols, Mediterranean squadron rotations, joint patrols with the Chinese Navy and flag-showing visits; Severomorsk has been operating in the Baltic and was reported as that fleet's flagship in 2026. STRENGTHS: the Polinom bow and variable-depth sonars were the best Soviet surface-ship ASW sensors; two helicopters; good seakeeping and endurance; reliable gas-turbine plant compared with the steam ships. WEAKNESSES: no anti-ship missile worth the name (Rastrub's anti-ship mode is short-ranged and subsonic), no land attack, no area air defence, and point defence limited to two 4-target Kinzhal directors with a quadrant each plus 1970s gun systems - against a modern sea-skimmer raid the ship can protect itself only marginally and nothing else. The electronics are original 1980s equipment on most hulls. Hull-to-hull differences in radars and the completeness of the Kinzhal fit are significant (see sensor/armament notes). The single Udaloy II (Admiral Chabanenko: 8 Moskit, twin AK-130, 2 Kashtan, Udav-1, Vodopad, Zvezda-M2 sonar) is inactive and not modelled here.",
+      "sources": [
+        "rsi-project-1155",
+        "navtech-udaloy",
+        "armyrec-udaloy",
+        "armyrec-1155-upgrade-2019",
+        "barents-nf-drills-2026",
+        "tendernews-severomorsk",
+        "wiki-udaloy-class",
+        "wiki-active-ru-ships",
+        "wiki-tor"
+      ]
+    },
+    {
+      "id": "RU_DDG_UDALOY_MOD",
+      "country": "RU",
+      "kind": "surface",
+      "type": "DDG",
+      "class_name": "Project 1155M",
+      "nato_name": "Udaloy I (modernised)",
+      "display_name": "Project 1155M Marshal Shaposhnikov (modernised Udaloy I, reclassified frigate)",
+      "variant_modelled": "Marshal Shaposhnikov as recommissioned 27 April 2021: 16 UKSK cells, 8 Kh-35 Uran, A-190 gun, Kinzhal and ASW suite retained.",
+      "role": "Udaloy-class ASW ship rebuilt as a general-purpose missile ship and officially reclassified from 'large anti-submarine ship' to frigate: the second AK-100 mount gave way to 16 UKSK strike cells (Kalibr land-attack and anti-ship, Oniks, Tsirkon, Otvet ASW missile), the Rastrub box launchers to eight Kh-35 Uran, while the big sonar, two helicopters and Kinzhal point defence were kept. Gives the Pacific Fleet a long-legged hull with land-attack and credible anti-ship capability.",
+      "status": {
+        "in_service": {
+          "value": 1,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "tass-shaposhnikov-service-2021",
+            "rsi-project-1155",
+            "wiki-marshal-shaposhnikov",
+            "wiki-active-ru-ships"
+          ],
+          "note": "Marshal Shaposhnikov (Pacific Fleet) entered the fleet's constant-readiness forces on 27 April 2021 (TASS) and is listed 'active as of 2026' (attended the International Fleet Review at Visakhapatnam in February 2026)."
+        },
+        "building_or_planned": {
+          "value": 1,
+          "unit": "count",
+          "min": 1,
+          "max": 1,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-admiral-vinogradov",
+            "rsi-project-1155",
+            "wiki-active-ru-ships"
+          ],
+          "note": "Admiral Vinogradov has been in refit at Dalzavod since 2020 to a similar or more ambitious standard (RussianShips.info describes a planned fit adding Shtil-1 VLS, Paket-NK and new radars); expected back in 2024-25 but status is unclear as of 2026. Earlier plans to convert most of the class have not been funded."
+        },
+        "first_commissioned": 1985,
+        "fleets": "Pacific Fleet (Vladivostok)",
+        "note": "Originally commissioned 30 December 1985. Modernised at Dalzavod, Vladivostok from 2016; a fire broke out aboard during the work on 16 February 2018; sea trials from 10 July 2020; reclassified as a frigate in 2020; recommissioned 27 April 2021."
+      },
+      "hull_names": [
+        {
+          "name": "Marshal Shaposhnikov",
+          "pennant": "543",
+          "status": "active, Pacific Fleet"
+        },
+        {
+          "name": "Admiral Vinogradov",
+          "pennant": "572",
+          "status": "under conversion at Dalzavod since 2020; status unclear"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 163,
+          "unit": "m",
+          "min": 163,
+          "max": 163.5,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-udaloy",
+            "rsi-project-1155",
+            "wiki-udaloy-class"
+          ],
+          "note": "163 m (Naval Technology, RussianShips.info, Wikipedia); 163.5 m (Army Recognition). Pre-refit class figure; no post-modernisation figure has been published."
+        },
+        "beam_m": {
+          "value": 19.3,
+          "unit": "m",
+          "min": 19,
+          "max": 19.7,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-udaloy",
+            "wiki-udaloy-class",
+            "rsi-project-1155"
+          ],
+          "note": "19.3 m (Naval Technology text, Wikipedia); 19 m (RussianShips.info, Army Recognition); Naval Technology's header gives 19-19.7 m."
+        },
+        "draft_m": {
+          "value": 7.8,
+          "unit": "m",
+          "min": 5.2,
+          "max": 7.9,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-udaloy",
+            "navtech-udaloy",
+            "rsi-project-1155",
+            "wiki-udaloy-class"
+          ],
+          "note": "Maximum draught over the bow sonar dome: 7.8 m (Army Recognition), 7.9 m (Naval Technology), 7.58 m (RussianShips.info). Hull draught 5.2 m (RussianShips.info); Wikipedia gives 6.2 m."
+        },
+        "displacement_full_t": {
+          "value": 7570,
+          "unit": "t",
+          "min": 7570,
+          "max": 8400,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1155",
+            "wiki-udaloy-class",
+            "armyrec-udaloy"
+          ],
+          "note": "7,570 t full load (RussianShips.info, Wikipedia, Army Recognition); Naval Technology's header gives 8,200-8,400 t. Standard 6,840-6,930 t. Pre-refit class figure; no post-modernisation figure has been published."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for mast height above waterline.",
+          "unit": "m"
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 29,
+          "unit": "kn",
+          "min": 28,
+          "max": 29.5,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navtech-udaloy",
+            "rsi-project-1155",
+            "armyrec-udaloy",
+            "wiki-udaloy-class"
+          ],
+          "note": "29 kn (Naval Technology), 29.3 kn (RussianShips.info), 29.5 kn (Army Recognition), 'in excess of 28 kn' (Wikipedia)."
+        },
+        "cruise_speed_kn": {
+          "value": 14,
+          "unit": "kn",
+          "min": 14,
+          "max": 18,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1155",
+            "navtech-udaloy"
+          ],
+          "note": "Ranges are quoted at 14 kn and 18 kn."
+        },
+        "range_nm": {
+          "value": 7120,
+          "unit": "nm",
+          "min": 4000,
+          "max": 10500,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1155",
+            "navtech-udaloy",
+            "armyrec-udaloy",
+            "wiki-udaloy-class"
+          ],
+          "note": "Sources disagree widely: RussianShips.info gives 7,120 nmi at 14 kn, 4,000 nmi at 18 kn and 2,650 nmi at full speed; Naval Technology and Wikipedia give 10,500 nmi at 14 kn; Army Recognition 7,700 nmi at 18 kn. The Russian-derived figure is preferred."
+        },
+        "endurance_days": {
+          "value": 30,
+          "unit": "days",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "rsi-project-1155",
+            "armyrec-udaloy"
+          ]
+        },
+        "propulsion": "COGAG: 2 x M-9 gas-turbine units, each with 1 x M-62 cruise turbine (7,500-8,500 hp) and 1 x M-8KF boost turbine (22,500 hp); about 60,000-62,000 shp on 2 shafts with fixed-pitch propellers."
+      },
+      "crew": {
+        "value": 300,
+        "unit": "count",
+        "min": 220,
+        "max": 318,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-udaloy-class",
+          "rsi-project-1155"
+        ],
+        "note": "Pre-refit class figures (300 Wikipedia; 318 RussianShips.info); post-modernisation complement not published."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Hull and superstructure unchanged from Project 1155; no signature reduction in the refit. Analyst judgement from configuration; no measured signature data is public.",
+        "acoustic_class": "average",
+        "acoustic_basis": "Unchanged gas-turbine plant and hull of an ASW-optimised 1970s design. Analyst judgement from configuration; no measured signature data is public."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_MR710",
+          "count": 2,
+          "note": "MR-710 Fregat-M replaced the MR-760 as main 3D air search, and a 5P-30N2 Fregat-N2 was added (RussianShips.info)."
+        },
+        {
+          "sensor_id": "RU_RADAR_MR360",
+          "count": 2,
+          "note": "Kinzhal directors upgraded from 3R95 to 3R95MR (RussianShips.info)."
+        },
+        {
+          "sensor_id": "RU_RADAR_VYMPEL",
+          "count": 1,
+          "note": "MR-123-02/3 Bagira (a development of the Vympel family) replaced the MR-145 Lev as gun fire control for the A-190; the two original MR-123 Vympel directors for the AK-630s are presumed retained (not restated by the sources)."
+        },
+        {
+          "sensor_id": "RU_RADAR_VAYGACH",
+          "count": 2,
+          "note": "Navigation radars; an MR-231 PAL set was added (RussianShips.info)."
+        },
+        {
+          "sensor_id": "RU_SONAR_POLINOM",
+          "count": 1,
+          "note": "MGK-355 Polinom bow and variable-depth sonar presumed retained - no replacement is listed by RussianShips.info, although Russian statements in 2019 spoke of a 'modern acoustic system'. MG-757.3 Anapa-M anti-diver sonar added."
+        },
+        {
+          "sensor_id": "RU_ESM_TK25",
+          "count": 1,
+          "note": "TK-25-2 electronic-warfare complex and Sirius ELINT set added (RussianShips.info)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_LACM_3M14",
+          "launcher": "2 x 3S14 UKSK eight-cell modules (16 cells) in place of the second 100 mm gun, 3R14N fire control",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 16 UKSK cells; the per-type split is not public."
+          },
+          "note": "In April 2021 the ship fired Kalibr at a coastal target more than 1,000 km away and at a sea target at 100 km in the Sea of Japan (TASS)."
+        },
+        {
+          "weapon_id": "RU_ASM_3M54",
+          "launcher": "3S14 UKSK",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 16 UKSK cells; the per-type split is not public."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_P800",
+          "launcher": "3S14 UKSK",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 16 UKSK cells; the per-type split is not public."
+          },
+          "note": "Listed as compatible; no Oniks firing from the ship is recorded in the sources consulted."
+        },
+        {
+          "weapon_id": "RU_ASM_3M22",
+          "launcher": "3S14 UKSK",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 16 UKSK cells; the per-type split is not public."
+          },
+          "note": "Listed as compatible; no Tsirkon firing from the ship is recorded in the sources consulted."
+        },
+        {
+          "weapon_id": "RU_ASW_91R",
+          "launcher": "3S14 UKSK",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 16 UKSK cells; the per-type split is not public."
+          },
+          "note": "Otvet fired against a submerged target in December 2021 (TASS via Wikipedia). Replaces Rastrub-B as the stand-off ASW weapon."
+        },
+        {
+          "weapon_id": "RU_ASM_KH35",
+          "launcher": "2 x quadruple KT-184 (3S24) inclined launchers in the former Rastrub positions under the bridge wings",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1155",
+              "wiki-marshal-shaposhnikov"
+            ],
+            "note": "8 x 3M24 Uran. TASS (April 2021) confirms the Uran system was fitted but gives no count; the 2 x 4 figure rests on C-rated sources."
+          }
+        },
+        {
+          "weapon_id": "RU_SAM_KINZHAL",
+          "launcher": "8 x 3S95 eight-round rotary cold-launch modules (retained)",
+          "rounds": {
+            "value": 64,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-marshal-shaposhnikov",
+              "rsi-project-1155"
+            ],
+            "note": "64 cells per the Wikipedia infobox; RussianShips.info confirms the Kinzhal directors were upgraded rather than removed, and TASS reported a Kinzhal firing at an air target during the 2021 post-refit trials."
+          }
+        },
+        {
+          "weapon_id": "RU_GUN_A190",
+          "launcher": "1 x single 100 mm A-190 forward (replacing the AK-100)",
+          "mounts": {
+            "value": 1,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1155",
+              "wiki-marshal-shaposhnikov"
+            ],
+            "note": "TASS says only that the ship received 'the most advanced artillery armament'; the A-190 identification is from C-rated sources."
+          },
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Magazine capacity not published."
+          }
+        },
+        {
+          "weapon_id": "RU_CIWS_AK630",
+          "launcher": "4 x AK-630M (retained)",
+          "mounts": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-marshal-shaposhnikov"
+            ]
+          },
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not stated for the refitted ship; 24,000 rounds before refit per RussianShips.info."
+          }
+        },
+        {
+          "weapon_id": "RU_TORP_5365",
+          "launcher": "2 x quadruple 533 mm tube mounts (retained)",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-marshal-shaposhnikov"
+            ],
+            "note": "Eight tubes per Wikipedia infobox."
+          }
+        },
+        {
+          "weapon_id": "RU_ASW_RBU6000",
+          "launcher": "2 x 12-tube RBU-6000 (retained)",
+          "rounds": {
+            "value": 96,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rsi-project-1155",
+              "wiki-marshal-shaposhnikov"
+            ],
+            "note": "Pre-refit load of 96 RGB-60 (RussianShips.info); launchers retained per Wikipedia."
+          }
+        },
+        {
+          "weapon_id": "RU_DECOY_PK10",
+          "launcher": "PK-10 Smely decoy launchers",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Decoy round totals not stated."
+          }
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 16,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "tass-shaposhnikov-service-2021",
+            "rsi-project-1155",
+            "wiki-marshal-shaposhnikov"
+          ],
+          "note": "16 UKSK strike cells (2 x 8); TASS: 'two versatile shipborne launchers' with 16 Kalibr-NK and Oniks missiles, Tsirkon planned later. The 64 Kinzhal rounds are in separate dedicated rotary launchers and are not counted here."
+        },
+        "type": "2 x 3S14 UKSK eight-cell universal strike modules",
+        "split": "All 16 forward, in the former No. 2 gun position",
+        "compatible": [
+          "RU_LACM_3M14",
+          "RU_ASM_3M54",
+          "RU_ASM_P800",
+          "RU_ASM_3M22",
+          "RU_ASW_91R"
+        ],
+        "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption. With only 16 cells any Otvet or Oniks carried comes directly out of the Kalibr load; a mostly-Kalibr load with a few Otvet is a reasonable analyst assumption for this ASW-rooted hull."
+      },
+      "aviation": {
+        "hangar": 2,
+        "aircraft": [
+          {
+            "platform_id": "RU_HELO_KA27",
+            "count": 2,
+            "note": "Two Ka-27 in the original twin hangars."
+          }
+        ],
+        "note": "Unchanged from Project 1155."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "tass-shaposhnikov-service-2021",
+            "rsi-project-1155",
+            "wiki-marshal-shaposhnikov"
+          ],
+          "note": "Still no area SAM - the refit did not add Shtil-1 or Redut (a Shtil-1 fit is described only in plans for Admiral Vinogradov)."
+        },
+        "point_defence_channels": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-tor",
+            "rsi-project-1155"
+          ],
+          "note": "Derived: 2 Kinzhal directors (3R95MR) x 4 targets each, one forward and one aft; whether the MR upgrade changed channel capacity is not public."
+        },
+        "note": "Kh-35 over-the-horizon targeting relies on the ship's helicopters or external cues; RussianShips.info does not list a dedicated Mineral/Monolit-type targeting radar for this hull (one appears only in the plan for Admiral Vinogradov)."
+      },
+      "notes": "EMPLOYMENT: Pacific Fleet general-purpose escort and distant-waters flag-shower (Manila and Cam Ranh 2022, joint patrols and exercises with the Chinese Navy 2022, Doha 2024, Cochin 2024 with Varyag, Visakhapatnam fleet review February 2026). WHAT THE REFIT BOUGHT: a land-attack and long-range anti-ship capability (Kalibr proven in April 2021 at more than 1,000 km against a land target) and a modern medium anti-ship missile (8 Kh-35), on a hull that keeps the Udaloy's strong ASW suite (Polinom sonar, two Ka-27, torpedoes, RBU-6000) and now adds the Otvet missile. WHAT IT DID NOT FIX: air defence is still only Kinzhal and AK-630 - the ship cannot defend a group and is no better protected against a saturation sea-skimmer attack than an unmodernised Udaloy; only 16 strike cells; 1980s hull and machinery (the refit suffered a fire in 2018 and took five years). Tsirkon and Oniks are compatible on paper via the UKSK and its 3R14N fire control but no firings are recorded. The programme has stalled at one completed ship, with Admiral Vinogradov's conversion years late.",
+      "sources": [
+        "rsi-project-1155",
+        "tass-shaposhnikov-service-2021",
+        "tass-shaposhnikov-kalibr-2021",
+        "wiki-marshal-shaposhnikov",
+        "wiki-admiral-vinogradov",
+        "wiki-active-ru-ships",
+        "wiki-udaloy-class",
+        "armyrec-1155-upgrade-2019",
+        "navtech-udaloy",
+        "armyrec-udaloy",
+        "wiki-tor"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rsi-project-11435",
+      "title": "Heavy aircraft-carrying cruiser - Project 11435",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_11435.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C",
+      "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+    },
+    {
+      "id": "rsi-project-1144",
+      "title": "Heavy nuclear-powered missile cruisers - Project 1144 / 11442",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_1144.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C",
+      "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+    },
+    {
+      "id": "rsi-project-1164",
+      "title": "Missile cruisers - Project 1164",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_1164.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C",
+      "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+    },
+    {
+      "id": "rsi-project-956",
+      "title": "Destroyers - Project 956",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_956.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C",
+      "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+    },
+    {
+      "id": "rsi-project-1155",
+      "title": "Large anti-submarine ships - Project 1155 / 11551 / 1155M",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_1155.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C",
+      "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+    },
+    {
+      "id": "navtech-kuznetsov",
+      "title": "Kuznetsov Class (Type 1143.5) Heavy Aircraft Carrying Cruiser",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/kuznetsov/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-kirov",
+      "title": "Kirov Class (Type 1144.2) (Peter the Great) nuclear-powered cruiser",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/kirov/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-slava",
+      "title": "Slava Class Guided Missile Cruiser",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/slavaclassguidedmiss/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-sovremenny",
+      "title": "Sovremenny Class (Type 956) Destroyer",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/sovremenny/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-udaloy",
+      "title": "Udaloy Class Anti-Submarine Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/udaloy-class/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-nakhimov-2025",
+      "title": "Russia's Upgraded Nuclear Battlecruiser Back At Sea After Nearly Three Decades",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/sea/russias-upgraded-nuclear-battlecruiser-back-at-sea-after-nearly-three-decades",
+      "published": "2025-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-nakhimov-2026",
+      "title": "Russian nuclear battlecruiser Admiral Nakhimov enters final sea trials",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/navy-news/2026/admiral-nakhimov-sea-trials-russian-nuclear-battlecruiser",
+      "published": "2026-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-nakhimov-2025",
+      "title": "Russia's upgraded nuclear battlecruiser Admiral Nakhimov returns to sea for first time since 1997",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-news-navy-2025/russias-upgraded-nuclear-battlecruiser-admiral-nakhimov-returns-to-sea-for-first-time-since-1997",
+      "published": "2025-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-pyotr-velikiy-2026",
+      "title": "Russian Navy rejects modernization of nuclear cruiser Pyotr Velikiy due to poor condition",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/navy-news/2026/russian-navy-rejects-modernization-of-nuclear-cruiser-pyotr-velikiy-due-to-poor-condition",
+      "published": "2026-10-30",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-udaloy",
+      "title": "Udaloy I class (Project 1155R Fregat) anti-submarine destroyer datasheet",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/military-products/navy/destroyers-cruisers/udaloy-class",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-1155-upgrade-2019",
+      "title": "Russian Navy to get upgraded antisubmarine warfare ships",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2019/russian-navy-to-get-upgraded-antisubmarine-warfare-ships",
+      "published": "2019-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "barents-nakhimov-2026",
+      "title": "Refurbished Soviet-era giant undergoes speed trials in the White Sea",
+      "publisher": "The Barents Observer",
+      "url": "https://www.thebarentsobserver.com/security/refurbished-sovietera-giant-undergoes-speed-trials-in-the-white-sea/452123",
+      "published": "2026-06-07",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "barents-nakhimov-2025",
+      "title": "Nuclear powered battle cruiser sails again for the first time since 1997",
+      "publisher": "The Barents Observer",
+      "url": "https://www.thebarentsobserver.com/security/nuclear-powered-battle-cruiser-sails-again-for-the-first-time-since-1997/435204",
+      "published": "2025-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "meduza-pyotr-velikiy-2026",
+      "title": "Russia's most powerful warship, the nuclear-powered battlecruiser Pyotr Veliky, deemed too worn out to repair",
+      "publisher": "Meduza (citing TASS)",
+      "url": "https://meduza.io/en/news/2026/10/30/russia-s-most-powerful-warship-the-nuclear-powered-battlecruiser-pyotr-veliky-deemed-too-worn-out-to-repair",
+      "published": "2026-10-30",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-pyotr-velikiy-2026",
+      "title": "Russian Navy Cancels Modernization of Kirov-Class Battlecruiser Pyotr Velikiy",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2026/11/pyotr-velikiy-modernization-canceled/",
+      "published": "2026-11-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B",
+      "note": "Seen as a search result (headline and summary) only; the page returned HTTP 403 to direct fetch. Used only for the headline claim that the modernisation was cancelled."
+    },
+    {
+      "id": "marex-kuznetsov-2025",
+      "title": "Russia May Scrap its First and Only Aircraft Carrier",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/russia-may-scrap-its-first-and-only-aircraft-carrier",
+      "published": "2025-07-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "moscowtimes-kuznetsov-2025",
+      "title": "Russia Weighs Scrapping Its Only Aircraft Carrier After Years of Restoration Delays",
+      "publisher": "The Moscow Times (citing Izvestia)",
+      "url": "https://www.themoscowtimes.com/2025/07/11/russia-weighs-scrapping-its-only-aircraft-carrier-after-years-restoration-delays-a89776",
+      "published": "2025-07-11",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-fort",
+      "title": "S-300F Fort shipborne anti-aircraft missile system",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/fort",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-uragan",
+      "title": "M-22 Uragan shipborne anti-aircraft missile system",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/uragan",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "baird-varyag-2026",
+      "title": "Russian Navy ships arrive in China for joint exercises in Yellow Sea",
+      "publisher": "Baird Maritime",
+      "url": "https://www.bairdmaritime.com/security/naval/russian-navy-ships-arrive-in-china-for-joint-exercises-in-yellow-sea",
+      "published": "2026-07-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "barents-ustinov-2026",
+      "title": "Russia flexes muscles near NATO's northern flank ahead of Cold Response exercise",
+      "publisher": "The Barents Observer",
+      "url": "https://www.thebarentsobserver.com/security/russia-flexes-muscles-near-natos-northern-flank-ahead-of-cold-response-exercise/446030",
+      "published": "2026-03-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "barents-nf-drills-2026",
+      "title": "Warships begin missile drills in Barents Sea",
+      "publisher": "The Barents Observer",
+      "url": "https://www.thebarentsobserver.com/security/warships-begin-missile-drills-in-barents-sea/449080",
+      "published": "2026-04-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-shaposhnikov-service-2021",
+      "title": "Upgraded frigate enters service with Russian Pacific Fleet's constant alert forces",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1283581",
+      "published": "2021-04-27",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B",
+      "note": "Russian state news agency relaying a Pacific Fleet press-office statement."
+    },
+    {
+      "id": "tass-shaposhnikov-kalibr-2021",
+      "title": "Marshal Shaposhnikov frigate test-fires Kalibr missile in Sea of Japan",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1274881",
+      "published": "2021-04-07",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B",
+      "note": "Russian state news agency relaying a Pacific Fleet press-office statement."
+    },
+    {
+      "id": "defexpress-nastoychivy-2025",
+      "title": "Russia May Have Decommissioned One of Its Last Two Baltic Sea Destroyers",
+      "publisher": "Defense Express",
+      "url": "https://en.defence-ua.com/analysis/russia_may_have_decommissioned_one_of_its_last_two_baltic_sea_destroyers-13720.html",
+      "published": "2025-09-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B",
+      "note": "Ukrainian defence outlet; treats the decommissioning report as unconfirmed."
+    },
+    {
+      "id": "tendernews-severomorsk",
+      "title": "Severomorsk Becomes Baltic Fleet Flagship, Boosting Anti-Submarine Warfare",
+      "publisher": "TenderNews (relaying MilitaryRussia reports)",
+      "url": "https://global.tendernews.com/newsdetails.aspx?s=4892&t=Severomorsk-Becomes-Baltic-Fleet-Flagship,-Boosting-Anti-Submarine-Warfare",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C",
+      "note": "Aggregator; the page date read as March 2025 while Wikipedia cites it as 2026 - date uncertain."
+    },
+    {
+      "id": "armyrec-kuznetsov-2025",
+      "title": "Analysis: Does Russia remain a naval superpower if its only aircraft carrier Admiral Kuznetsov is retired?",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-news-navy-2025/analysis-does-russia-remain-a-naval-superpower-if-its-only-aircraft-carrier-admiral-kuznetsov-is-retired",
+      "published": "2025-09",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-admiral-kuznetsov",
+      "title": "Russian aircraft carrier Admiral Kuznetsov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_aircraft_carrier_Admiral_Kuznetsov",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kuznetsov-class",
+      "title": "Kuznetsov-class aircraft carrier",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kuznetsov-class_aircraft_carrier",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kirov-class",
+      "title": "Kirov-class battlecruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kirov-class_battlecruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-admiral-nakhimov",
+      "title": "Russian battlecruiser Admiral Nakhimov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_battlecruiser_Admiral_Nakhimov",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-pyotr-velikiy",
+      "title": "Russian battlecruiser Pyotr Velikiy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_battlecruiser_Pyotr_Velikiy",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-slava-class",
+      "title": "Slava-class cruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-moskva",
+      "title": "Russian cruiser Moskva",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_cruiser_Moskva",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-marshal-ustinov",
+      "title": "Russian cruiser Marshal Ustinov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_cruiser_Marshal_Ustinov",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-varyag",
+      "title": "Russian cruiser Varyag (1983)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_cruiser_Varyag_(1983)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sovremenny-class",
+      "title": "Sovremenny-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sovremenny-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-admiral-ushakov-ddg",
+      "title": "Russian destroyer Admiral Ushakov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_destroyer_Admiral_Ushakov",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-nastoychivy",
+      "title": "Russian destroyer Nastoychivy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_destroyer_Nastoychivy",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-udaloy-class",
+      "title": "Udaloy-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Udaloy-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-marshal-shaposhnikov",
+      "title": "Russian destroyer Marshal Shaposhnikov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_destroyer_Marshal_Shaposhnikov",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-admiral-vinogradov",
+      "title": "Russian destroyer Admiral Vinogradov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_destroyer_Admiral_Vinogradov",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-active-ru-ships",
+      "title": "List of active Russian Navy ships",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_active_Russian_Navy_ships",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-s300",
+      "title": "S-300 missile system (naval S-300F / S-300FM sections)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/S-300_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-tor",
+      "title": "Tor missile system (3K95 Kinzhal naval section)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tor_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

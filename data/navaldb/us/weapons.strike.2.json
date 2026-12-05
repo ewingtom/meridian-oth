@@ -1,0 +1,1992 @@
+{
+  "country": "US",
+  "category": "weapons.strike",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "US_ASM_JSOW",
+      "country": "US",
+      "category": "ASM_TACTICAL",
+      "designation": "AGM-154C-1 Joint Standoff Weapon (JSOW C-1, originally AGM-154C Block III)",
+      "nato_name": null,
+      "display_name": "AGM-154C-1 JSOW",
+      "export_name": null,
+      "variants_note": "AGM-154A: GPS/INS dispenser with 145 BLU-97/B bomblets (USAF buys ended FY2005). AGM-154B (BLU-108 anti-armour): cancelled. AGM-154C: unitary BROACH penetrator with an imaging-infrared terminal seeker, Navy only, in service February 2005. AGM-154C-1 (modelled here): C Block II airframe plus a Link 16 / strike common weapon data link and new seeker algorithms for moving ships; IOC 2016. JSOW-ER (turbojet-powered, about 560 km) was dropped in the FY2022 budget in favour of a JASSM-ER derivative.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 130,
+        "unit": "km",
+        "min": 110,
+        "max": 130,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "raytheon-jsowc1-ot-2015",
+          "wiki-agm154",
+          "asf-wpn-jsow",
+          "twz-jsow-2018"
+        ],
+        "note": "High-altitude release. Raytheon: launch ranges 'up to 70 nautical miles' (130 km) from fourth- and fifth-generation fighters; Wikipedia infobox 130 km (70 nmi) but 110 km in its body text; Air & Space Forces data page '73 miles' (117 km); The War Zone 'up to 70 miles' (113 km). The spread looks like statute-mile / nautical-mile confusion between sources. It is an unpowered glider, so reach depends entirely on release height and speed."
+      },
+      "range_low_altitude_release_km": {
+        "value": 22,
+        "unit": "km",
+        "min": 22,
+        "max": 28,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "asf-wpn-jsow",
+          "wiki-agm154",
+          "twz-jsow-2018",
+          "dsys-agm154"
+        ],
+        "note": "Low-altitude release. Air & Space Forces 13.8 miles (22 km); Wikipedia infobox 22 km (12 nmi) and 28 km in the body; The War Zone 'approximately 15 miles' (24 km); designation-systems 28 km (15 nm) for the AGM-154A."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Unpowered glide weapon; flies at high-subsonic speed decaying along the glide. No numeric speed appears in the sources consulted."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "flight_profile": {
+        "type": "unpowered_glide",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Glides down from release altitude; no fixed cruise altitude."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Selectable: shallow glide or steep dive on to the target."
+        },
+        "note": "Pop-out wings; pre-planned waypoints can route the weapon around defences; attack geometry is selectable between a shallow glide and a diving strike from above. Low-observable airframe shape. Not a sea-skimmer and has no terminal sprint - by the end of a long glide it is slow and has little energy for manoeuvre."
+      },
+      "guidance": {
+        "midcourse": "GPS-aided inertial navigation with waypoints; in-flight target updates and retargeting over a two-way Link 16 / strike common weapon data link (C-1 only)",
+        "terminal": "Imaging-infrared seeker with automatic target acquisition (scene/target matching, no operator in the loop); C-1 seeker algorithms let it hit a moving ship",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "datalink": true,
+        "salvo_cooperation": "None published.",
+        "note": "Passive throughout - there is no radar emission to warn the target. Against a moving ship it depends on third-party or launch-aircraft track updates over Link 16 to put the target inside the seeker basket; in Raytheon's tests updates came from the launching F/A-18's ATFLIR pod, a hand-off between two F/A-18E/Fs and a post-launch retarget were demonstrated, and the weapon reports in-flight track and bomb-hit-indication messages back over the link. The War Zone notes that, unlike JASSM/LRASM, JSOW lacks the features to press on after loss of GPS or a jammed link; its GPS anti-jam fit (Block II) reflects the mid-2000s threat."
+      },
+      "warhead_kg": {
+        "value": 245,
+        "unit": "kg",
+        "min": 225,
+        "max": 245,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-jsow-2018",
+          "wiki-agm154"
+        ],
+        "note": "BROACH tandem warhead: The War Zone gives a 220 lb (100 kg) initial shaped charge plus a 320 lb (145 kg) follow-through bomb, 540 lb / 245 kg in all; Wikipedia calls it a two-stage 225 kg (500 lb) warhead."
+      },
+      "warhead_type": "BROACH two-stage penetrator (BAE Systems): WDU-44 shaped augmenting charge followed by a WDU-45 follow-through blast/fragmentation bomb; fuzing selectable between tandem penetration and simultaneous detonation",
+      "launch_weight_kg": {
+        "value": 483,
+        "unit": "kg",
+        "min": 483,
+        "max": 497,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "dsys-agm154",
+          "wiki-agm154"
+        ],
+        "note": "designation-systems gives 483 kg (1,065 lb) for the AGM-154A; Wikipedia gives 483-497 kg (1,065-1,095 lb) for the family without saying which variant is heaviest. No C-1-specific weight was found; The War Zone calls it a '1,000-pound class weapon'."
+      },
+      "length_m": {
+        "value": 4.1,
+        "unit": "m",
+        "min": 4.05,
+        "max": 4.26,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-agm154",
+          "asf-wpn-jsow",
+          "dsys-agm154"
+        ],
+        "note": "Wikipedia 4.1 m; Air & Space Forces 13.3 ft (4.05 m); designation-systems 4.26 m for the AGM-154A."
+      },
+      "diameter_m": {
+        "value": 0.33,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "asf-wpn-jsow",
+          "dsys-agm154",
+          "wiki-agm154"
+        ],
+        "note": "Box-section body, so this is body width: 13 in / 33.8 cm."
+      },
+      "wingspan_m": {
+        "value": 2.7,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "dsys-agm154",
+          "wiki-agm154"
+        ]
+      },
+      "ioc_year": {
+        "value": 2016,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "asf-wpn-jsow",
+          "wiki-agm154"
+        ],
+        "note": "AGM-154C-1: IOC 22 June 2016, full operational capability declared 11 October 2017 (Wikipedia, citing NAVAIR). The baseline AGM-154C entered Navy service in February 2005; the AGM-154A reached IOC in 1999."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_FTR_FA18E",
+        "US_FTR_F35C"
+      ],
+      "notes": "The Navy's medium-range stand-off glide weapon and, in C-1 form, its cheap complement to Harpoon and LRASM against ships: a quiet, low-observable, passive-IR glider with a 245 kg-class tandem penetrator that a Super Hornet can release from roughly 100-130 km at altitude (only about 20-28 km if released low). Employment notes for a sim: (1) range is a function of release height and speed, not a fixed number; (2) the launch aircraft or another Link 16 participant must keep tracking a moving ship and feed updates until the IR seeker acquires - without that, C-1 is a fixed-target weapon; (3) it is slow and unpowered in the terminal phase, so it is easy prey for a working point-defence system once detected, and its strength is that it emits nothing and has a small signature; (4) as an imaging-infrared weapon its terminal phase is weather-dependent (analyst caution, not a sourced figure). Raytheon's development testing ended with a hit on a small manoeuvring ship target after release at 35 nmi. Platforms: F/A-18E/F (and legacy F/A-18C/D); the F-35C carries it internally (operational flight testing on the F-35C completed 2019 per Air & Space Forces), while the F-35B's shorter bays cannot take it. USAF aircraft (F-15E, F-16, B-1B, B-2, B-52) were cleared for JSOW but the Air Force stopped buying it in FY2005 and no longer employs it, so only Navy carriers are listed in carried_by. Combat record: first used 17 December 1998 (Desert Fox); at least 400 expended since, in Southern Watch, Allied Force, Enduring Freedom, Iraqi Freedom and, per Wikipedia, the 2025 strikes on Yemen (Operation Rough Rider). A February 2001 strike on Iraqi air-defence sites saw nearly every JSOW miss because of a software fault that was later fixed. All of that combat use was against land targets; no anti-ship combat use is recorded.",
+      "sources": [
+        "wiki-agm154",
+        "dsys-agm154",
+        "raytheon-jsowc1-ot-2015",
+        "raytheon-jsowc1-firstflight-2011",
+        "asf-wpn-jsow",
+        "twz-jsow-2018",
+        "usna-fa18-factfile"
+      ]
+    },
+    {
+      "id": "US_ASM_QUICKSINK",
+      "country": "US",
+      "category": "ASM_TACTICAL",
+      "designation": "QUICKSINK - AFRL maritime seeker kit on the GBU-31 (2,000 lb) and GBU-38 (500 lb) JDAM",
+      "nato_name": null,
+      "display_name": "QUICKSINK anti-ship JDAM",
+      "export_name": null,
+      "variants_note": "2,000 lb class version on the GBU-31 JDAM (tested 2021, 2022, RIMPAC 2024, Norway 2025) and a 500 lb class version on the GBU-38 (tested from a B-2 in April 2025, announced 4 June 2025). Not to be confused with Quickstrike, the JDAM-guided air-dropped naval mine. Joint Capability Technology Demonstration run by the Air Force Research Laboratory, funded by OUSD(R&E).",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 24,
+        "unit": "km",
+        "min": 24,
+        "max": 28,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "asf-wpn-jdam",
+          "twz-quicksink-first-vessel-2022",
+          "wiki-jdam"
+        ],
+        "note": "No Quicksink-specific range has been published; this is the unpowered JDAM's published reach from high altitude - Air & Space Forces 'up to 15 miles' (24 km), The War Zone 'about 15 miles', Wikipedia 'up to 15 nautical miles (28 km)'. One Aviationist article quotes 45-55 miles, which matches winged extended-range JDAM kits rather than the bombs seen in Quicksink tests and is not adopted here."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Unpowered guided bomb; no speed figure published."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "flight_profile": {
+        "type": "guided_free_fall",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Ballistic/glide fall from release altitude."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Aims for the waterline / just under the hull."
+        },
+        "note": "The JDAM tail kit flies the bomb to the target area; the added seeker then steers it to detonate close to the hull below the waterline, so the blast breaks the ship's back in the way an under-keel torpedo does (AFRL: 'torpedo-like' kills; 'classic girder-whipping' in Experiment 2). On 28 April 2022 a single 2,000 lb weapon broke a full-scale target ship in two."
+      },
+      "guidance": {
+        "midcourse": "GPS-aided inertial (standard JDAM tail kit)",
+        "terminal": "AFRL Weapon Open Systems Architecture (WOSA) maritime seeker in the nose; reported as a radar seeker plus an imaging-infrared camera in a side fairing. Engages stationary or moving ships.",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "AFRL has confirmed only that it built a modular, plug-and-play WOSA seeker able to engage static and moving maritime targets; the radar-plus-IIR description is from trade press (The Aviationist), and The War Zone's 2021-22 coverage could only speculate (millimetre-wave radar plus IIR). No weapon data link has been confirmed in public sources ('datalink: false' means 'none confirmed'). In the September 2025 Norwegian Sea demonstration a P-8A located and tracked the target and relayed data to the B-2, with Norwegian F-35As as escort and electronic surveillance - the bomber needs an off-board or own-sensor cue to get the bomb into the seeker basket."
+      },
+      "warhead_kg": {
+        "value": 907,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "afrl-quicksink-tech",
+          "asf-wpn-jdam",
+          "wiki-paveway"
+        ],
+        "note": "This is the bomb class, not the explosive fill: the baseline weapon is a '2,000-pound class' (907 kg) GBU-31 on a Mk 84 or BLU-109 body. The smaller variant uses the 500 lb (227 kg) class GBU-38."
+      },
+      "warhead_type": "General-purpose blast/fragmentation bomb body (Mk 84 for GBU-31, Mk 82 for GBU-38); under-hull detonation",
+      "launch_weight_kg": {
+        "value": 925,
+        "unit": "kg",
+        "min": 925,
+        "max": 961,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-jdam"
+        ],
+        "note": "Wikipedia's launch weight for a standard GBU-31 is 925-961 kg (2,040-2,120 lb) and 254 kg (559 lb) for a GBU-38; the weight of the added Quicksink seeker is not public."
+      },
+      "length_m": {
+        "value": 3.7,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "asf-wpn-jdam"
+        ],
+        "note": "Standard GBU-31 with JDAM kit is 'about 12 ft' (3.7 m); GBU-38 about 7.8 ft (2.4 m). The Quicksink nose seeker's effect on length is not published."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not stated in the sources consulted (Mk 84 body)."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not fielded as of the sources consulted: described as a technology demonstration in July 2024 and still as a Joint Capability Technology Demonstration in September 2025; Newsweek (2025) says it is unclear whether the weapon has been officially fielded."
+      },
+      "seeker_unit_cost_usd": {
+        "value": 200000,
+        "unit": "USD",
+        "min": 50000,
+        "max": 200000,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "aviationist-b2-quicksink-500lb-2025"
+        ],
+        "note": "AFRL officials quoted via The War Zone, as relayed by The Aviationist: seeker 'around $200,000', falling to about $50,000 in volume production, on top of a JDAM kit of roughly $25,000. Compare LRASM at roughly $2-3 million."
+      },
+      "status": "in development",
+      "carried_by": [
+        "US_BMR_B2",
+        "US_FTR_F15E"
+      ],
+      "notes": "The Air Force's attempt to turn its commonest bomb into a cheap ship-killer, so that bombers can sink ships in volume instead of spending scarce LRASMs or waiting for a submarine torpedo. For a sim the trade is stark: lethality per hit is very high (a 2,000 lb bomb exploding under the keel is a torpedo-class effect, shown against a full-scale freighter in 2022 and in the ex-USS Tarawa SINKEX at RIMPAC 2024), unit cost is tiny, and a B-2 can carry 16 GBU-31 or 80 GBU-38 - but release range is only about 24-28 km from altitude, far inside any area-defence SAM envelope, and a falling bomb is a non-manoeuvring target for point defences. It is therefore a weapon for a stealth bomber against poorly defended or already-suppressed ships (amphibious shipping, auxiliaries, merchant and paramilitary vessels, cripples), not for attacking an alert air-defence destroyer; The Aviationist judges it best suited to smaller or less defended vessels. Test history: 2020 B-52H JDAM drops to study maritime impact conditions; August 2021 three F-15Es released modified GBU-31s; 28 April 2022 an F-15E sank a full-scale ship in the Gulf of Mexico; 19 July 2024 a B-2 employed it against ex-USS Tarawa at RIMPAC (the ship was also struck by an LRASM from an F/A-18F); April 2025 a B-2 tested the 500 lb variant off Eglin; 3 September 2025 a B-2 dropped GBU-31 Quicksinks on a target off Andoya, Norway, cued by a P-8A. The Air Force itself calls the laser-guided GBU-24 'less than ideal' against ships because the designating aircraft must hold line of sight to impact - Quicksink is the fire-and-forget replacement for that method. An AFRL concept video also showed internal carriage on an F-35. carried_by lists only the aircraft that have released the seeker-equipped weapon in tests; operational stocks, if any, are not public, so treat availability as a scenario option.",
+      "sources": [
+        "afrl-quicksink-tech",
+        "twz-quicksink-first-vessel-2022",
+        "twz-quicksink-concept-2021",
+        "asf-b2-quicksink-rimpac-2024",
+        "navytimes-tarawa-sinkex-2024",
+        "newsweek-b2-quicksink-2025",
+        "aviationist-b2-quicksink-500lb-2025",
+        "aviationist-b2-norway-quicksink-2025",
+        "wiki-jdam",
+        "asf-wpn-jdam",
+        "wiki-paveway"
+      ]
+    },
+    {
+      "id": "US_HGV_CPS",
+      "country": "US",
+      "category": "HGV",
+      "designation": "Conventional Prompt Strike (CPS / IRCPS) - Navy sea-based boost-glide missile; same all-up round as the Army's Long-Range Hypersonic Weapon (LRHW) 'Dark Eagle'",
+      "nato_name": null,
+      "display_name": "Conventional Prompt Strike (CPS) / LRHW Dark Eagle",
+      "export_name": null,
+      "variants_note": "One missile, two launch methods. Navy CPS (also written IRCPS, Intermediate-Range Conventional Prompt Strike): cold-gas ejected from large-diameter tubes on Zumwalt-class destroyers and, later, Virginia Payload Module tubes on Block V Virginia-class submarines. Army LRHW 'Dark Eagle' (name adopted 24 April 2025): hot-launched from trailer-mounted transporter-erector-launchers, two rounds per launcher, four launchers and up to eight rounds per battery. Both use the Common Hypersonic Glide Body (C-HGB, built by Dynetics/Leidos, development led by the Navy) on a Lockheed Martin two-stage solid booster. Plans for Ohio-class SSGNs were dropped in 2022.",
+      "launch_platforms": [
+        "surface",
+        "submarine",
+        "coastal"
+      ],
+      "range_km": {
+        "value": 2775,
+        "unit": "km",
+        "min": 2775,
+        "max": 3500,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "breakingdefense-lrhw-range-2021",
+          "crs-r45811-2025",
+          "crs-if11991-2026",
+          "wiki-lrhw"
+        ],
+        "note": "The only official figure is a floor: an Army spokesman gave LRHW range as 'greater than 2,775 km' (1,725 miles), repeated by CRS ('over 1,725 miles') and assumed to apply to the identical Navy round. The 28 June 2024 end-to-end test flew from Kauai to the Marshall Islands, 'more than 2,000 miles' (over 3,200 km), and Wikipedia lists 3,500 km. GAO says tests show the missile meets its minimum range and accuracy requirements, which are classified."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 5,
+        "unit": "mach",
+        "min": 5,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "crs-if11991-2026",
+          "breakingdefense-darkeagle-fielded-2026",
+          "crs-r45811-2025"
+        ],
+        "note": "Stated only as a threshold: CRS says the glide body travels at 'Mach 5 or higher'; Breaking Defense quotes 'over 3,800 miles per hour'. CRS notes the glide body derives from a Mach 6 Army prototype (the Alternate Re-Entry System). Actual glide and terminal speeds are not public and are probably well above Mach 5 for much of the flight."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "flight_profile": {
+        "type": "boost_glide",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Glide altitude not public; boosted 'to the edge of space' before the glide body separates (GAO)."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "note": "Two-stage solid rocket boosts the payload to the edge of space; the unpowered glide body separates, then uses aerodynamic lift to extend range and manoeuvre to the target on a path less predictable than a ballistic trajectory (GAO-26-107974). Navy rounds are ejected from the tube by compressed gas and ignite at a safe height above the ship; Army rounds ignite in the launcher."
+      },
+      "guidance": {
+        "midcourse": "Not public",
+        "terminal": "Not public",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No seeker has been publicly described."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "Guidance is undisclosed. Nothing in the sources consulted confirms a terminal seeker or any ability to hit a moving ship: GAO and the Navy describe the mission as striking 'valuable, heavily defended targets' with a non-nuclear payload, and The War Zone says the missiles are reserved for 'very high-value, well-defended targets'. A November 2026 remark by the Army's fires acquisition chief that future qualification testing should cover 'seekers' hints at later variants. Model the current weapon as a land-attack / fixed-target system; 'datalink: false' means none confirmed."
+      },
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public."
+      },
+      "warhead_type": "Conventional (non-nuclear); described as a kinetic-energy projectile warhead (Wikipedia, citing a House Armed Services Committee statement)",
+      "launch_weight_kg": {
+        "value": 7400,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-lrhw"
+        ],
+        "note": "Wikipedia: 16,300 lb (7,400 kg). Not confirmed by an official source opened for this entry."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No numeric figure in the sources consulted; GAO says CPS missiles are 'nearly four stories tall'."
+      },
+      "diameter_m": {
+        "value": 0.88,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-lrhw"
+        ],
+        "note": "Wikipedia: 34.5 in (0.88 m), 'reportedly'."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Navy: not fielded as of December 2026. The first launch from USS Zumwalt slipped about 24 months from 2025 to the third quarter of FY2027; Virginia-class testing depends on delivery of the first Block V boat with the Virginia Payload Module and an underwater test launch facility, expected in FY2029 and FY2030. Army: prototype ground equipment delivered from 2021; the first battery was described as 'fully fielded' by the Army's fires acquisition chief on 19 November 2026, weeks after the programme office said fielding activities were continuing."
+      },
+      "unit_cost_usd_million": {
+        "value": 67,
+        "unit": "USD million",
+        "min": 63,
+        "max": 71,
+        "confidence": "high",
+        "estimate": true,
+        "sources": [
+          "gao-26-107974"
+        ],
+        "note": "GAO, as of April 2026: about $63-71 million per missile, average about $67 million (the 2021 planning figure was nearly $50 million). Wikipedia cites $41 million from an earlier CBO estimate."
+      },
+      "production_rate_per_year": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "gao-26-107974"
+        ],
+        "note": "12 rounds a year is the production goal for the shared Navy/Army line; GAO says quality and production problems put the actual rate 'well below' that goal, and that the Army and Navy paused production to address testing problems."
+      },
+      "launchers": [
+        {
+          "platform_id": "US_DDG_ZUMWALT",
+          "launcher": "Four large-diameter vertical launch tubes (Advanced Payload Module canisters) in place of the forward 155 mm Advanced Gun System, three missiles per tube, cold-gas ejection; the after gun position is left empty for future use",
+          "rounds": {
+            "value": 12,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "crs-rl32109-2025",
+              "marinelink-zumwalt-2025",
+              "twz-zumwalt-refloat-2024"
+            ],
+            "note": "Capacity, not load: four tubes of three. Installed on DDG-1000 (undocked 6 December 2024, builder's sea trials completed January 2026, 94 percent complete as of January 2026); DDG-1002 was receiving CPS at Ingalls in 2026 and DDG-1001 is to follow in a later availability. No missile has been fired from a ship, so the realistic embarked load in a December 2026 scenario is zero."
+          }
+        },
+        {
+          "platform_id": "US_SSN_VIRGINIA_V",
+          "launcher": "Virginia Payload Module large-diameter tubes",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Rounds per tube and per boat not stated in the sources consulted. Not available before about 2029-2031."
+          }
+        },
+        {
+          "launcher": "Army LRHW battery: battery operations centre plus four trailer-mounted transporter-erector-launchers, two all-up rounds each",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "crs-if11991-2026",
+              "breakingdefense-darkeagle-fielded-2026"
+            ],
+            "note": "Up to eight rounds per battery. First battery: 5th Battalion, 3rd Field Artillery Regiment, 1st Multi-Domain Task Force, Joint Base Lewis-McChord. Second battery delayed to Q2 FY2027; third 'over halfway through production'."
+          }
+        }
+      ],
+      "status": "in development",
+      "status_note": "Navy CPS: in development, installed on one ship but never launched from one. Army LRHW: limited service - one battery declared fully fielded in November 2026 with very few rounds. CRS notes DoD has no hypersonic programme of record; these are operational prototypes.",
+      "carried_by": [
+        "US_DDG_ZUMWALT",
+        "US_SSN_VIRGINIA_V"
+      ],
+      "notes": "The United States' first hypersonic strike weapon and the reason the Zumwalt class lost its guns: a very large, very expensive (about $67 million a round) conventional boost-glide missile for prompt strikes on high-value, heavily defended fixed targets at 2,800 km or more. Flight-test record of the common all-up round: glide-body flight experiments in October 2017 (over 2,000 nmi, Hawaii to the Marshall Islands) and March 2020 (successful); October 2021 booster failure ('no test'); June 2022 first full-missile test failed; three 2023 attempts were scrubbed on pre-flight checks and a launcher mechanical problem; successful end-to-end flights on 28 June 2024 (Kauai, over 2,000 miles), 12 December 2024 (Cape Canaveral, first shot from the Army launcher and operations centre), April 2025 (first cold-gas ejection launch, proving the ship launch method) and 26 March 2026. DOT&E said in its FY2024 report that data were insufficient to judge effectiveness, lethality or suitability. Constraints a sim should respect: (1) as of December 2026 no ship or submarine has launched one - the first Zumwalt shot is planned for Q3 FY2027 and USS Zumwalt was still in its modernisation period at Ingalls in April 2026, when a fire aboard injured three sailors; (2) inventory is tiny - the line builds well under 12 rounds a year and is shared with the Army, and the Navy requested no CPS procurement funding in FY2025 or FY2026; (3) 12 rounds per destroyer and three destroyers is the whole surface force, so each round is a strategic-level decision; (4) there is no confirmed anti-ship capability - do not let it engage moving ships unless a scenario explicitly assumes a later seeker-equipped variant; (5) CRS records analysts' concern that use of such weapons risks unintended escalation through warhead ambiguity - the target state cannot tell a conventional boost-glide weapon from a nuclear one in flight. In April 2026 CENTCOM reportedly asked for Dark Eagle to be sent to the Middle East during the Iran war (Wikipedia, citing Bloomberg), which would have been its first operational deployment.",
+      "sources": [
+        "crs-r45811-2025",
+        "crs-if11991-2026",
+        "gao-26-107974",
+        "crs-rl32109-2025",
+        "breakingdefense-lrhw-range-2021",
+        "breakingdefense-darkeagle-fielded-2026",
+        "wiki-lrhw",
+        "marinelink-zumwalt-2025",
+        "twz-zumwalt-refloat-2024",
+        "hii-zumwalt-trials-2026",
+        "wiki-uss-zumwalt",
+        "defensescoop-cps-test-dec2024"
+      ]
+    },
+    {
+      "id": "US_ASM_HACM",
+      "country": "US",
+      "category": "LACM",
+      "designation": "Hypersonic Attack Cruise Missile (HACM, reported designation AHM-4) - USAF/RAAF; with the cancelled Navy HALO (OASuW Increment 2)",
+      "nato_name": null,
+      "display_name": "HACM hypersonic cruise missile (and cancelled HALO)",
+      "export_name": null,
+      "variants_note": "Two separate programmes share this roster id. HACM: US Air Force scramjet-powered air-launched hypersonic cruise missile, Raytheon prime with a Northrop Grumman scramjet, developed with Australia under SCIFiRE; in flight test in 2026 and not fielded. HALO (Hypersonic Air-Launched Offensive Anti-Surface Warfare, OASuW Increment 2): the Navy's carrier-based high-speed anti-ship missile for the F/A-18E/F, cancelled on 10 April 2025 on cost grounds in favour of continuing LRASM (OASuW Increment 1). The figures below are for HACM; HALO never flew.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 1900,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-hacm"
+        ],
+        "note": "Wikipedia infobox: 1,000 nmi (1,900 km). The Air Force has released no range figure and The War Zone's October 2026 report gives none; treat as an unconfirmed estimate."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 5,
+        "unit": "mach",
+        "min": 5,
+        "max": 8,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "twz-hacm-first-release-2026",
+          "wiki-hacm"
+        ],
+        "note": "Peak speed is not public. 'Hypersonic' means above Mach 5 (The War Zone); Wikipedia's infobox says Mach 8. Value is the definitional floor, max the unconfirmed Wikipedia figure."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "flight_profile": {
+        "type": "hypersonic_cruise",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not public (scramjet cruise is a high-altitude regime)."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "note": "Two stages per GAO as reported by The War Zone: a rocket booster accelerates the weapon after release, then a scramjet-powered cruiser separates from the booster, cruises and dives on to the target."
+      },
+      "guidance": {
+        "midcourse": "Not public",
+        "terminal": "Not public",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No seeker has been publicly described."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "No guidance details released; 'datalink: false' means none confirmed. HACM is described as a strike weapon against high-value targets - no anti-ship capability has been stated in the sources consulted."
+      },
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public."
+      },
+      "warhead_type": "Not public",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public; described only as smaller than the AGM-183 ARRW and sized for fighter carriage."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public."
+      },
+      "ioc_year": {
+        "value": 2027,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "defensescoop-hacm-gao-2025",
+          "twz-hacm-first-release-2026"
+        ],
+        "note": "Plan, not fact: rapid fielding is to start in FY2027 with a small number of operational rounds from the 13-missile prototyping batch; a production programme is to start in FY2029. GAO said in 2026 there was 'effectively zero margin left in the schedule'; first flight slipped from 2024 to 2026 and the flight-test count was cut from seven to five."
+      },
+      "prototype_missiles_planned": {
+        "value": 13,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "defensescoop-hacm-gao-2025",
+          "twz-hacm-first-release-2026"
+        ],
+        "note": "13 missiles in the rapid-prototyping effort, covering test assets, spares and rounds for initial operational capability."
+      },
+      "halo": {
+        "designation": "HALO - Hypersonic Air-Launched Offensive Anti-Surface Warfare weapon (OASuW Increment 2)",
+        "status": "cancelled",
+        "cancelled": "2025-04-10",
+        "platform_id": "US_FTR_FA18E",
+        "planned_ioc_year": {
+          "value": 2029,
+          "unit": "year",
+          "min": 2028,
+          "max": 2029,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "defensescoop-halo-2023",
+            "breakingdefense-halo-2022",
+            "wiki-halo"
+          ],
+          "note": "DefenseScoop (2023): fielding aimed at FY2029, IOC 'before the end of this decade'; Breaking Defense (2022) said FY2028 and Wikipedia says 2028."
+        },
+        "planned_speed_mach": {
+          "value": 4,
+          "unit": "mach",
+          "min": 4,
+          "max": 5,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "defensescoop-halo-2023",
+            "wiki-halo"
+          ],
+          "note": "NAVAIR's programme executive said in April 2023 that 'hypersonic' was 'a little bit of a misnomer' and that peak speed would be 'probably in the high Mach 4-plus category'."
+        },
+        "note": "Raytheon and Lockheed Martin held competing propulsion-maturation contracts worth $116 million in total (March 2023, ramjet or scramjet); external carriage on the F/A-18E/F, too large for the F-35 bay. The Navy cancelled it on 10 April 2025 and stays with LRASM. No range was ever published."
+      },
+      "status": "in development",
+      "carried_by": [
+        "US_FTR_F15E"
+      ],
+      "notes": "Include this only as a future-option weapon. HACM is the Air Force's sole remaining hypersonic strike programme after ARRW procurement was dropped in 2023: a fighter-sized, scramjet-powered missile (two stages - booster plus air-breathing cruiser) that an F-15E can carry in numbers; CRS quotes Air Force officials that a B-52 could carry 20 or more and a B-1 up to 36. Status as of late 2026: the Air Force confirmed in October 2026 that at least one release of a HACM flight-test unit had taken place over an Australian range, flown by the RAAF; whether the missile then flew under its own power was not disclosed (Wikipedia says the carrier was an RAAF F/A-18F, The War Zone says the aircraft is not known). Development cost is close to $2 billion and Raytheon is projected to overrun its cost baseline. FY2026 request $802.8 million. Planned integration: F-15E first, then F/A-18F (for Australia), with RAAF F/A-18F, EA-18G, F-35A and P-8A named as Australian candidates by Wikipedia. It is not a US Navy weapon and not an anti-ship missile in any published description, so the roster's 'ASM' prefix is a misnomer; the Navy's own high-speed anti-ship project, HALO, was cancelled in April 2025 and the carrier air wing's long-range anti-ship missile remains LRASM (US_ASM_LRASM). For a December 2026 scenario neither HACM nor HALO is available; a 2028+ scenario could give a handful of HACM rounds to F-15E units. Range (1,900 km) and Mach 8 are unconfirmed Wikipedia figures.",
+      "sources": [
+        "twz-hacm-first-release-2026",
+        "defensescoop-hacm-gao-2025",
+        "wiki-hacm",
+        "wiki-halo",
+        "breakingdefense-halo-2022",
+        "defensescoop-halo-2023",
+        "crs-r45811-2025"
+      ]
+    },
+    {
+      "id": "US_CDS_NMESIS",
+      "country": "US",
+      "category": "ASCM",
+      "designation": "NMESIS (Navy/Marine Expeditionary Ship Interdiction System, USMC, Naval Strike Missile) and Typhon / Mid-Range Capability, now Strategic Mid-range Fires (US Army, SM-6 and Tomahawk)",
+      "nato_name": null,
+      "display_name": "NMESIS (USMC coastal NSM) and Typhon (Army SM-6 / Tomahawk)",
+      "export_name": null,
+      "variants_note": "Two unrelated land-based launch systems grouped by the roster. NMESIS: two Naval Strike Missiles on an unmanned JLTV-based ROGUE-Fires carrier, operated by the Medium-Range Missile Battery of a Marine Littoral Regiment; Block 0 fielded 2024, Block I (digital fires) replacing it from 2026. Typhon: US Army trailer-mounted four-cell launcher derived from the Navy Mk 41 VLS, firing SM-6 and Tomahawk; four launchers per battery, assigned to Multi-Domain Task Forces. Top-level performance fields describe NMESIS with NSM; Typhon's missiles are covered by their own entries (US_ASM_SM6, US_ASM_MST, US_LACM_TLAM).",
+      "launch_platforms": [
+        "coastal"
+      ],
+      "range_km": {
+        "value": 185,
+        "unit": "km",
+        "min": 185,
+        "max": 300,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-nsm",
+          "kongsberg-nsm"
+        ],
+        "note": "NMESIS with NSM. Wikipedia's text gives 'more than 185 km' (100 nmi, the long-standing US/Norwegian public figure) and its infobox over 200 km, 250 km for NSM 1A; Kongsberg's current product page states '>300 km (162 nm)'. All are floors, and reach depends on flight profile. Which NSM standard the Marine Corps rounds are built to is not stated in the sources consulted, so the conservative figure is used as the value."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.93,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-nsm",
+          "kongsberg-nsm"
+        ],
+        "note": "Wikipedia: Mach 0.93. Kongsberg says only 'High Subsonic'."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Subsonic throughout; no separate terminal figure."
+      },
+      "flight_profile": {
+        "type": "sea_skimming",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure; can fly over land using terrain following."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Sea-skimming; no public figure."
+        },
+        "note": "Low-observable airframe, sea-skimming approach and terminal evasive manoeuvres (Kongsberg: 'advanced terminal manoeuvres'); terrain-reference navigation allows overland routing, and Kongsberg states it can engage targets on sea and land."
+      },
+      "guidance": {
+        "midcourse": "GPS-aided inertial navigation with laser altimeter and terrain reference",
+        "terminal": "Passive imaging-infrared seeker with autonomous target recognition against an on-board target database",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "Kongsberg: 'The missile is completely passive' - no radar emissions, and the seeker picks the intended ship and aim point by image matching. 'datalink: false' reflects that no in-flight data link is described in the sources consulted. The firing unit needs an external track: 3d MLR integrates the battery through its Fire Support Coordination Center and the 'Maritime Dynamic Targeting Process'."
+      },
+      "warhead_kg": {
+        "value": 120,
+        "unit": "kg",
+        "min": 120,
+        "max": 125,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-nsm"
+        ],
+        "note": "Wikipedia infobox 120 kg (260 lb); its text says 125 kg. Titanium-cased penetrating blast/controlled-fragmentation warhead."
+      },
+      "warhead_type": "Titanium-cased penetrating blast and controlled-fragmentation",
+      "launch_weight_kg": {
+        "value": 407,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "kongsberg-nsm",
+          "wiki-nsm"
+        ],
+        "note": "Kongsberg: 407 kg (897 lb). Wikipedia: 400 kg with booster, 350 kg without."
+      },
+      "length_m": {
+        "value": 3.96,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "kongsberg-nsm",
+          "wiki-nsm"
+        ],
+        "note": "With booster."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Non-circular body; Wikipedia gives a stowed width of 0.70 m."
+      },
+      "ioc_year": {
+        "value": 2024,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "dvids-3mlr-nmesis-2024",
+          "mctimes-nmesis-2025"
+        ],
+        "note": "First fielding, not a formally declared IOC: 3d Marine Littoral Regiment received NMESIS on 26 November 2024 and became 'the first U.S. Marine Corps unit to field the system'."
+      },
+      "systems": [
+        {
+          "name": "NMESIS",
+          "operator": "US Marine Corps - Medium-Range Missile Battery, 3d Littoral Combat Team, 3d Marine Littoral Regiment (Hawaii); 12th Marine Littoral Regiment (Okinawa) next",
+          "launcher": "ROGUE-Fires (Remotely Operated Ground Unit for Expeditionary Fires): an unmanned, remotely operated / semi-autonomous Joint Light Tactical Vehicle chassis without a cab, carrying a Kongsberg-derived twin NSM launcher",
+          "weapon_id": "US_ASM_NSM",
+          "rounds_per_launcher": {
+            "value": 2,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "twz-nmesis-2021"
+            ],
+            "note": "Two ready-to-fire NSM in sealed canisters per vehicle."
+          },
+          "launchers_fielded": {
+            "value": 6,
+            "unit": "count",
+            "min": 6,
+            "max": 12,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "mctimes-nmesis-2025"
+            ],
+            "note": "Six Block 0 systems fielded to 3d MLR in November 2024. A further six were due to begin fielding to 12th MLR in March 2026, and the 3d MLR's six are to be replaced by Block I systems from 2026; completion of those 2026 deliveries was not confirmed in the sources consulted, hence max 12."
+          },
+          "systems_planned": {
+            "value": 261,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "mctimes-nmesis-2025",
+              "wiki-nsm"
+            ],
+            "note": "Marine Corps plan: 261 systems in inventory by 2033."
+          },
+          "status": "limited service",
+          "note": "First test firing from the unmanned launcher November 2020; Wikipedia cites NMESIS taking part in an August 2021 sinking exercise. Deployed with 3d MLR to the Luzon Strait during Balikatan 2025 (Wikipedia, citing Naval News) - positioned to cover the strait between Luzon and Taiwan. No live missile has been reported fired on such deployments."
+        },
+        {
+          "name": "Typhon / Mid-Range Capability (Strategic Mid-range Fires, SMRF)",
+          "operator": "US Army - Strategic Fires battalions of the Multi-Domain Task Forces (1st MDTF, Joint Base Lewis-McChord; 3rd MDTF, Hawaii)",
+          "launcher": "Trailer-mounted launcher with four strike-length Mk 41-derived cells in a 40-ft ISO-container footprint, erected to fire; M983A4 tractor; a reload trailer carries at least four canistered missiles",
+          "missiles": [
+            {
+              "weapon_id": "US_ASM_SM6",
+              "note": "SM-6 in surface-strike mode; sank a maritime target on 15 July 2025 (Talisman Sabre 25, Northern Territory) - the first MRC live fire outside the continental US."
+            },
+            {
+              "weapon_id": "US_LACM_TLAM",
+              "note": "Ground-launched Tomahawk; first launch from Typhon 27 June 2023. FY2025 budget funded 32 Tactical Tomahawks with Mk 14 canisters for the Army."
+            },
+            {
+              "weapon_id": "US_ASM_MST",
+              "note": "Maritime Strike Tomahawk would give Typhon a long-range anti-ship round; Army procurement of that variant is not confirmed in the sources consulted."
+            }
+          ],
+          "cells_per_launcher": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "crs-if12135-2026",
+              "twz-typhon-2021",
+              "wiki-typhon"
+            ]
+          },
+          "launchers_per_battery": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "crs-if12135-2026",
+              "twz-typhon-2021",
+              "wiki-typhon"
+            ],
+            "note": "Four launchers (16 ready rounds) plus a battery operations centre and support vehicles."
+          },
+          "batteries_fielded": {
+            "value": 2,
+            "unit": "count",
+            "min": 2,
+            "max": 3,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "crs-if12135-2026",
+              "wiki-typhon"
+            ],
+            "note": "First battery accepted December 2022; a second activated at Joint Base Lewis-McChord (D Battery, 5-3 FA, January 2024) and reported assigned to 3rd MDTF in Hawaii during 2025. Three more planned FY2026-FY2028, the next for 2nd MDTF in Europe; whether the FY2026 battery has been delivered is not confirmed."
+          },
+          "system_range_km": {
+            "value": 1800,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "breakingdefense-lrhw-range-2021"
+            ],
+            "note": "Breaking Defense (2021) put the Mid-Range Capability at 'around 1,800 km', i.e. the Tomahawk's reach; CRS says only that it covers the gap between PrSM (about 500 km) and LRHW (about 2,775 km). SM-6 surface-strike range is far shorter - see US_ASM_SM6."
+          },
+          "status": "limited service",
+          "note": "Deployed to northern Luzon, Philippines, in April 2024 (first overseas deployment) and kept there, relocated within Luzon in January 2025 and not fired there as of March 2025; to Australia for Talisman Sabre 25; operational training without launches at MCAS Iwakuni, Japan, announced August 2025; episodic deployments to Germany planned from 2026. The Navy's containerised Mk 70 Payload Delivery System is a close relative."
+        }
+      ],
+      "status": "limited service",
+      "carried_by": [],
+      "notes": "Land-based sea-denial fires that a Pacific scenario should place on islands in the first island chain. NMESIS is the Marine Corps' stand-in-force weapon under Force Design: small, unmanned two-missile launchers on a light tactical vehicle chassis that disperse and hide in island terrain, fire passive, sea-skimming NSMs at ships out to roughly 185 km (possibly much more with newer missiles) and relocate. Strengths: very hard to find and to pre-empt, no radar emission from launcher or missile, and a seeker that discriminates ship classes. Limits: only two rounds per vehicle and (as of the sources) six to twelve launchers in service, a 120 kg-class warhead on a subsonic missile, which by analyst judgement will mission-kill rather than sink a large combatant, total dependence on off-board targeting fed through the regiment's maritime dynamic targeting process, and (again analyst judgement) reload and resupply across contested water. Typhon is a different animal: an Army theatre asset with 16 cells per battery firing Tomahawk (about 1,800 km, land attack and, with Maritime Strike Tomahawk, ships) and SM-6 (fast, shorter-ranged, anti-ship and anti-air capable). It is far larger and less mobile than NMESIS - tractor-trailers with 40-ft-container-sized launchers - and it has been kept on Luzon since April 2024. The single anti-ship firing on record is the SM-6 shot that sank a target in July 2025. Battery magazines beyond the 16 ready rounds are not public; treat any reload count as an assumption. Neither system is ship-mounted, so carried_by is empty.",
+      "sources": [
+        "mctimes-nmesis-2025",
+        "dvids-3mlr-nmesis-2024",
+        "twz-nmesis-2021",
+        "wiki-nsm",
+        "kongsberg-nsm",
+        "wiki-3mlr",
+        "wiki-typhon",
+        "army-typhon-ts25-2025",
+        "crs-if12135-2026",
+        "twz-typhon-2021",
+        "breakingdefense-lrhw-range-2021"
+      ]
+    },
+    {
+      "id": "US_ASM_MAVERICK",
+      "country": "US",
+      "category": "ASM_TACTICAL",
+      "designation": "AGM-65F Maverick (Navy imaging-infrared) and AGM-65E/E2/L (laser); reference entry also covering Paveway laser-guided bombs and JDAM",
+      "nato_name": null,
+      "display_name": "AGM-65 Maverick / guided bombs (JDAM, Paveway) reference",
+      "export_name": null,
+      "variants_note": "This is the database's catch-all for short-range direct-attack precision weapons; sibling aircraft files use this id for JDAM and laser-guided bomb loads. Top-level fields are the AGM-65F (D-model imaging-infrared seeker with ship-optimised software plus the E-model 136 kg warhead and motor, with a safe/arm device for shipboard handling). AGM-65E / E2 / L: semi-active laser homing, mainly Marine Corps. AGM-65A/B/D/H carry a 57 kg shaped charge and are Air Force weapons. JDAM, Laser JDAM and Paveway are summarised under reference_weapons.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 25,
+        "unit": "km",
+        "min": 22,
+        "max": 27,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-agm65",
+          "dsys-agm65"
+        ],
+        "note": "Wikipedia infobox 'greater than 22 km (12 nmi)' and 25 km in its text; designation-systems '> 27 km (17 miles)'. Aerodynamic maximum from altitude; practical launch range is set by seeker lock-on, which against anything but a large ship in clear air is much shorter."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": 0.93,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-agm65",
+          "dsys-agm65"
+        ],
+        "note": "Wikipedia gives 1,150 km/h (620 kn), about Mach 0.93 at sea level (conversion by this database); designation-systems simply says 'supersonic'. The sources conflict and neither gives an authoritative Mach number."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "flight_profile": {
+        "type": "direct_attack",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Line-of-sight shot from launch altitude."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Direct impact."
+        },
+        "note": "Rocket-boosted line-of-sight missile that flies a direct (or, in later models, selectable lower) trajectory to the point the seeker is locked on. Not a sea-skimmer."
+      },
+      "guidance": {
+        "midcourse": "None - lock-on before launch",
+        "terminal": "AGM-65F: imaging infrared, fire-and-forget. AGM-65E/E2/L: semi-active laser homing (needs a laser designator on the target until impact; not fire-and-forget)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None.",
+        "note": "The pilot must find the target, point the seeker and obtain lock before launch, so the launch aircraft has to close to visual / targeting-pod range. The laser versions can be designated by the launch aircraft, another aircraft or a ground or ship party, and are the better choice against small, fast boats."
+      },
+      "warhead_kg": {
+        "value": 136,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "dsys-agm65",
+          "wiki-agm65"
+        ],
+        "note": "WDU-24/B penetrating blast-fragmentation, 300 lb (136 kg), with a delayed-impact fuze (E/F/G/J/K). Wikipedia's infobox rounds this to 140 kg. The A/B/D/H models carry a 57 kg (126 lb) WDU-20/B shaped charge instead."
+      },
+      "warhead_type": "WDU-24/B penetrating blast-fragmentation with FMU-135/B delay fuze",
+      "launch_weight_kg": {
+        "value": 304,
+        "unit": "kg",
+        "min": 304,
+        "max": 306,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "dsys-agm65",
+          "wiki-agm65"
+        ],
+        "note": "AGM-65F/G: 304 kg (670 lb) per designation-systems, 306 kg (675 lb) per Wikipedia. AGM-65E: 285-293 kg."
+      },
+      "length_m": {
+        "value": 2.49,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "dsys-agm65",
+          "wiki-agm65"
+        ]
+      },
+      "diameter_m": {
+        "value": 0.305,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "dsys-agm65",
+          "wiki-agm65"
+        ]
+      },
+      "wingspan_m": {
+        "value": 0.72,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "dsys-agm65",
+          "wiki-agm65"
+        ]
+      },
+      "ioc_year": {
+        "value": 1985,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "dsys-agm65",
+          "wiki-agm65"
+        ],
+        "note": "AGM-65E (laser) entered Marine Corps service in 1985. No in-service year for the Navy's AGM-65F is given in the sources consulted; it was first launched from a P-3C in 1989. The original AGM-65A entered USAF service in August 1972."
+      },
+      "reference_weapons": [
+        {
+          "name": "JDAM - GBU-31 (2,000 lb), GBU-32 (1,000 lb), GBU-38 (500 lb)",
+          "guidance": "GPS-aided inertial tail kit on a general-purpose or penetrator bomb body; fixed coordinates only",
+          "range_km": {
+            "value": 24,
+            "unit": "km",
+            "min": 24,
+            "max": 28,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "asf-wpn-jdam",
+              "wiki-jdam"
+            ],
+            "note": "Air & Space Forces 'up to 15 miles' (24 km); Wikipedia 'up to 15 nautical miles (28 km)'. From high-altitude release."
+          },
+          "cep_m": {
+            "value": 5,
+            "unit": "m",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "asf-wpn-jdam",
+              "wiki-jdam"
+            ],
+            "note": "16.4 ft (5 m) with GPS; 98 ft (30 m) on inertial guidance alone if GPS is lost or jammed."
+          },
+          "note": "The most-expended US air-to-ground munition; kit cost about $21,000-$22,000 (FY2021). A plain JDAM cannot hit a ship that is under way - it needs the Laser JDAM seeker or the QUICKSINK seeker (see US_ASM_QUICKSINK). Winged JDAM-ER reaches about 72-80 km and a new GBU-75 JDAM-LR was tested by the Navy from an F/A-18E in April 2026 (Wikipedia)."
+        },
+        {
+          "name": "Laser JDAM - GBU-54 (500 lb) and larger",
+          "guidance": "GPS/INS plus a DSU-38/B semi-active laser nose seeker for moving targets",
+          "range_km": {
+            "value": 24,
+            "unit": "km",
+            "min": 24,
+            "max": 28,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "asf-wpn-jdam",
+              "wiki-jdam"
+            ],
+            "note": "Assumed equal to the standard JDAM; no separate figure in the sources consulted."
+          },
+          "note": "Combat debut August 2008 against a moving vehicle; Navy full-rate production from September 2012 (more than 2,300 kits). This is the Navy's normal guided bomb against moving small craft: it needs a targeting-pod or third-party laser spot on the target until impact."
+        },
+        {
+          "name": "Paveway II - GBU-12 (500 lb), GBU-16 (1,000 lb), GBU-10 (2,000 lb); Paveway III GBU-24 (2,000 lb)",
+          "guidance": "Semi-active laser homing; Paveway II uses 'bang-bang' full-deflection control (short glide range), Paveway III proportional guidance with considerably longer glide range; Enhanced/dual-mode kits (GBU-48/49/50) add GPS",
+          "range_km": {
+            "value": 14.8,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-gbu12"
+            ],
+            "note": "GBU-12 only, from Wikipedia. No numeric range was found for GBU-16, GBU-10 or GBU-24."
+          },
+          "cep_m": {
+            "value": 1.1,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-gbu12"
+            ],
+            "note": "GBU-12: 3.6 ft (1.1 m) over 99 guided deliveries, per Wikipedia."
+          },
+          "note": "Laser-guided bombs need line of sight from a designator to the ship until impact; the Air Force calls the GBU-24 'less than ideal' for anti-ship work for that reason (The War Zone, 2021), which is what QUICKSINK is meant to fix."
+        }
+      ],
+      "status": "limited service",
+      "carried_by": [
+        "US_FTR_FA18E",
+        "US_FTR_F35C",
+        "US_FTR_F35B",
+        "US_BMR_B1B",
+        "US_BMR_B52H",
+        "US_BMR_B2",
+        "US_FTR_F15E"
+      ],
+      "notes": "Reference entry for the short-range, direct-attack end of the US anti-surface armoury - weapons that require the aircraft to fly to within about 15-25 km of the target, i.e. inside the engagement envelope of any ship with a medium-range SAM. Use them against small combatants, fast attack and paramilitary craft, landing craft, merchant ships and ships whose air defences are already destroyed; against a defended warship they are a last resort. Maverick itself: a 300 kg rocket missile with a 136 kg penetrating warhead, suited (analyst judgement) to craft up to corvette size and able to damage rather than sink larger ships. The Navy's AGM-65F is fire-and-forget imaging infrared with software tuned for ships; the Marine laser versions need continuous designation. Maverick is on the Navy fact-file armament list for the F/A-18 (page updated July 2025), and The War Zone listed it in active service in 2020, but new-build production ended around 1999 and the sources consulted do not confirm how much AGM-65F stock the Navy still holds or loads in 2026 - hence 'limited service'; by analyst judgement Super Hornets would more usually carry Laser JDAM, JSOW, Harpoon or LRASM for these jobs, and helicopters Hellfire/JAGM (US_ASM_HELLFIRE). Combat record against ships: Iranian F-4s used Mavericks to sink Iraqi Osa II missile boats and P-6 craft in Operation Morvarid (1980); on 28 March 2011 a US Navy P-3C fired AGM-65s at the Libyan coast guard vessel Vittoria off Misrata, the first P-3 Maverick shot at a hostile vessel. Overall more than 5,000 were fired in Desert Storm with 80-90 percent (USAF) and about 60 percent (USMC laser) hit rates. carried_by caveat: the Maverick missile itself applies only to US_FTR_FA18E among the listed platforms; the other platforms are listed because sibling aircraft files use this id for their JDAM / laser-guided-bomb loads (JDAM is cleared on the B-52H, B-2A, B-1B, F-15E and F-35 per Air & Space Forces).",
+      "sources": [
+        "wiki-agm65",
+        "dsys-agm65",
+        "usna-fa18-factfile",
+        "wiki-jdam",
+        "asf-wpn-jdam",
+        "wiki-paveway",
+        "wiki-gbu12",
+        "twz-munitions-cost-2020",
+        "twz-quicksink-concept-2021"
+      ]
+    },
+    {
+      "id": "US_ASM_PRSM",
+      "country": "US",
+      "category": "ASBM",
+      "designation": "Precision Strike Missile (PrSM) Increment 2 - Land-Based Anti-Ship Missile (LBASM) multi-mode seeker",
+      "nato_name": null,
+      "display_name": "PrSM Increment 2 (land-based anti-ship ballistic missile)",
+      "export_name": null,
+      "variants_note": "Increment 1: GPS/INS land-attack ballistic missile replacing ATACMS, range at least 500 km; first deliveries December 2023, Milestone C July 2025, first combat use March 2026 against Iran. Increment 2 (modelled here): adds a multi-mode radio-frequency plus imaging-infrared seeker - the Land-Based Anti-Ship Missile seeker - to hit moving ships and relocatable land targets; first flight announced 12 March 2026, IOC planned FY2028. Increment 3: enhanced-lethality payloads / submunitions. Increment 4: 1,000 km or more (Lockheed Martin vs a Raytheon-Northrop Grumman team). Increment 5: 1,000 km-plus round for an autonomous launcher. US Army weapon; Australia is a co-development partner and selected Increment 2 in April 2026; the UK joined in 2026.",
+      "launch_platforms": [
+        "coastal"
+      ],
+      "range_km": {
+        "value": 500,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "breakingdefense-prsm-combat-2026",
+          "breakingdefense-lrhw-range-2021",
+          "wiki-prsm",
+          "lm-prsm-inc2-2026"
+        ],
+        "note": "A floor, and strictly an Increment 1 figure: 'at least 500 kilometers' (Breaking Defense 2026), 'over 500 km' (Army, 2021), 500 km or more (Wikipedia). No separate range has been published for Increment 2 - the added seeker may cost some reach - and its first flight test covered 350 km. Increment 4 is to exceed 1,000 km."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_cruise_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No speed figure appears in the sources consulted. It is a short-range ballistic missile, so high-supersonic flight can be inferred but not quantified from them."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Apogee not public."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Steep terminal dive; no public figure."
+        },
+        "note": "Solid-rocket short-range ballistic missile. In the Increment 2 flight the missile ejected protective covers from the seeker during flight (Lockheed Martin)."
+      },
+      "guidance": {
+        "midcourse": "Inertial with GPS",
+        "terminal": "Increment 2: multi-mode seeker (radio-frequency and imaging infrared) that locks on to moving maritime targets and relocatable land targets. Increment 1 has no seeker (GPS/INS to fixed coordinates).",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "Whether the radio-frequency channel is active radar, passive emitter homing or both is not stated in the sources consulted. No in-flight target-update link is described ('datalink: false' means none confirmed), so the launch unit needs a fresh ship track at launch; the short time of flight of a ballistic missile (an inference, no figure published) limits how far the ship can move before the seeker opens."
+      },
+      "warhead_kg": {
+        "value": 91,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-prsm"
+        ],
+        "note": "Wikipedia: 200 lb (91 kg) HE blast-fragmentation. Not confirmed by an official source opened for this entry."
+      },
+      "warhead_type": "HE blast-fragmentation",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public (Wikipedia lists the mass as unknown)."
+      },
+      "length_m": {
+        "value": 4.0,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-prsm"
+        ],
+        "note": "Wikipedia: 13 ft (4.0 m)."
+      },
+      "diameter_m": {
+        "value": 0.43,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-prsm"
+        ],
+        "note": "Wikipedia: 17 in (430 mm)."
+      },
+      "rounds_per_launcher": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "army-prsm-ts25-2026",
+          "wiki-prsm"
+        ],
+        "note": "Two PrSM per launch pod, so two on an M142 HIMARS where one ATACMS fitted. The tracked M270A2 carries two pods, i.e. four missiles (inference from the pod count, consistent with Wikipedia's 'doubling the capacity'). Increment 2 is stated to fit both launchers unchanged."
+      },
+      "ioc_year": {
+        "value": 2028,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-prsm",
+          "lm-prsm-inc2-2026"
+        ],
+        "note": "Planned: Wikipedia gives Increment 2 IOC as FY2028. In March 2026 Lockheed Martin said the programme was in technology maturation with the Preliminary Design Review under way and more flight tests due later in 2026. Increment 1 has been in service since late 2023."
+      },
+      "status": "in development",
+      "status_note": "Increment 2 (anti-ship) is in flight test and not fielded as of December 2026. Increment 1 (land attack only) is operational with US Army HIMARS units and was used in combat in March 2026; low inventory limited its use.",
+      "carried_by": [],
+      "notes": "The US Army's entry into sea denial: a 500 km-class ballistic missile fired two-at-a-time from an air-transportable HIMARS truck, which with the Increment 2 seeker becomes a land-based anti-ship ballistic missile. For a sim: a HIMARS can be flown to an island by C-130 or C-17 (Australian HIMARS were lifted to Christmas Island during Talisman Sabre 2025), fire and displace, and the missile arrives on a steep ballistic trajectory - by analyst judgement a harder target for ship defences than NMESIS's subsonic NSM, though not immune to ships with ballistic-missile-defence interceptors. Warhead is small (about 91 kg), so expect mission kills on destroyers and frigates and serious damage to amphibious ships rather than sinkings. Availability is the catch: as of December 2026 only Increment 1 exists in units, it has no seeker and cannot hit a ship under way, and stocks were low enough to limit its combat use in the 2026 Iran war. On 17 June 2024 a PrSM was used against the decommissioned ex-USS Cleveland in a Pacific sinking exercise, described by Wikipedia as apparently the first PrSM test against a moving target - the sources consulted do not say what guidance that round used or whether it hit. Increment 2's first flight (announced 12 March 2026) was a 350 km HIMARS shot that Lockheed Martin says met its objectives and exercised the new seeker. A 2028+ scenario can give US Army and Australian Army HIMARS batteries a genuine anti-ship ballistic missile; a 2026 scenario cannot. It sits below Typhon (about 1,800 km) and Dark Eagle (about 2,775 km) in the Army's three-tier long-range fires structure. Not ship-launched, so carried_by is empty.",
+      "sources": [
+        "wiki-prsm",
+        "lm-prsm-inc2-2026",
+        "breakingdefense-prsm-combat-2026",
+        "army-prsm-ts25-2026",
+        "twz-prsm-test-2021",
+        "breakingdefense-lrhw-range-2021"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-agm154",
+      "title": "AGM-154 Joint Standoff Weapon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AGM-154_Joint_Standoff_Weapon",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "dsys-agm154",
+      "title": "Raytheon (Texas Instruments) AGM-154 JSOW",
+      "publisher": "Directory of U.S. Military Rockets and Missiles (designation-systems.net, Andreas Parsch)",
+      "url": "https://www.designation-systems.net/dusrm/m-154.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "raytheon-jsowc1-ot-2015",
+      "title": "Raytheon's newest JSOW variant enters operational testing",
+      "publisher": "Raytheon (press release)",
+      "url": "https://raytheon.mediaroom.com/2015-04-15-Raytheons-newest-JSOW-variant-enters-operational-testing",
+      "published": "2015-04-15",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "raytheon-jsowc1-firstflight-2011",
+      "title": "Raytheon Joint Standoff Weapon C-1 Completes First Free-Flight Test",
+      "publisher": "Raytheon (press release)",
+      "url": "https://raytheon.mediaroom.com/index.php?s=43&item=1887",
+      "published": "2011",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "asf-wpn-jsow",
+      "title": "AGM-154 Joint Standoff Weapon (weapons and platforms data page)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/agm-154-jsow/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-jsow-2018",
+      "title": "The Navy's Stealthy Glide Bomb Is About To Get Way More Capable",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/20446/jassm-is-grabbing-headlines-but-the-navys-own-stealthy-weapon-is-set-to-get-way-more-capable",
+      "published": "2018-04-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "usna-fa18-factfile",
+      "title": "F/A-18 Hornet Strike Fighter (Navy fact-file text: C/D and E/F general characteristics)",
+      "publisher": "U.S. Naval Academy, Naval Aviation pages (official U.S. Navy site)",
+      "url": "https://usna.edu/NavalAviation/FixedWingAircraft/FA18_Hornet.php",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "afrl-quicksink-tech",
+      "title": "QUICKSINK (technology page)",
+      "publisher": "Air Force Research Laboratory",
+      "url": "https://afresearchlab.com/technology/quicksink/",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "twz-quicksink-first-vessel-2022",
+      "title": "The Air Force's New Ship-Killing Smart Bomb Has Sunk Its First Vessel",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/the-air-forces-new-ship-killing-smart-bomb-has-sunk-its-first-vessel",
+      "published": "2022-04-30",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-quicksink-concept-2021",
+      "title": "The Air Force Is Developing Smart Bombs With 'Torpedo-Like' Ship Killing Capability",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/42234/the-air-force-is-developing-smart-bombs-with-torpedo-like-ship-killing-capability",
+      "published": "2021-09-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-b2-quicksink-rimpac-2024",
+      "title": "B-2 Test Launches New Low-Cost Anti-Ship Weapon at Warship in the Pacific",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/b-2-low-cost-anti-ship-weapon-quicksink/",
+      "published": "2024-07-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navytimes-tarawa-sinkex-2024",
+      "title": "USS Tarawa sent to ocean floor in Rim of the Pacific exercise",
+      "publisher": "Navy Times",
+      "url": "https://www.navytimes.com/news/your-navy/2024/07/25/uss-tarawa-sent-to-ocean-floor-in-rim-of-the-pacific-exercise/",
+      "published": "2024-07-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "newsweek-b2-quicksink-2025",
+      "title": "'Game-Changing' Anti-Ship Weapon Tested by US Stealth Bomber",
+      "publisher": "Newsweek",
+      "url": "https://www.newsweek.com/us-news-b-2-bomber-quicksink-anti-ship-bomb-2081253",
+      "published": "2025",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-b2-quicksink-500lb-2025",
+      "title": "USAF Tests 500 lb QUICKSINK Bomb in B-2 Stealth Bomber's Maritime Strike Test",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/06/08/b-2-500-lb-quicksink/",
+      "published": "2025-06-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-b2-norway-quicksink-2025",
+      "title": "USAF B-2 Spirit Teams Up with Norwegian F-35s and P-8 for QUICKSINK Strike",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/09/10/usaf-b-2-spirit-norway-quicksink/",
+      "published": "2025-09-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-jdam",
+      "title": "Joint Direct Attack Munition",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Joint_Direct_Attack_Munition",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "asf-wpn-jdam",
+      "title": "GBU-31/32/38 JDAM (weapons and platforms data page)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/gbu-31-32-38-jdam/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "crs-r45811-2025",
+      "title": "Hypersonic Weapons: Background and Issues for Congress (R45811, updated 27 August 2025)",
+      "publisher": "Congressional Research Service (via Federation of American Scientists)",
+      "url": "https://sgp.fas.org/crs/weapons/R45811.pdf",
+      "published": "2025-08-27",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-if11991-2026",
+      "title": "The U.S. Army's Long-Range Hypersonic Weapon (LRHW): Dark Eagle (IF11991, updated 1 December 2026)",
+      "publisher": "Congressional Research Service (via EveryCRSReport)",
+      "url": "https://www.everycrsreport.com/reports/IF11991.html",
+      "published": "2026-12-01",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "gao-26-107974",
+      "title": "Navy Ship Modernization: DOD Needs Comprehensive Strategy to Field Hypersonic Missile Capability (GAO-26-107974)",
+      "publisher": "US Government Accountability Office",
+      "url": "https://files.gao.gov/assets/gao-26-107974.pdf",
+      "published": "2026-07",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-rl32109-2025",
+      "title": "Navy DDG-51 and DDG-1000 Destroyer Programs: Background and Issues for Congress (RL32109, updated 5 December 2025)",
+      "publisher": "Congressional Research Service (via EveryCRSReport)",
+      "url": "https://www.everycrsreport.com/files/2025-12-05_RL32109_6621cc81ef26f13a96a96019be1dad8d063c37b6.html",
+      "published": "2025-12-05",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "breakingdefense-lrhw-range-2021",
+      "title": "Army Discloses Hypersonic LRHW Range Of 1,725 Miles; Watch Out China",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2021/05/army-discloses-hypersonic-lrhw-range-of-1725-miles-watch-out-china/",
+      "published": "2021-05-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-darkeagle-fielded-2026",
+      "title": "First Dark Eagle hypersonic battery fully fielded, Lozano says",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/11/first-dark-eagle-hypersonic-battery-fully-fielded-lozano-says/",
+      "published": "2026-11-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-lrhw",
+      "title": "Long-Range Hypersonic Weapon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Long-Range_Hypersonic_Weapon",
+      "published": "2026-11-27",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "marinelink-zumwalt-2025",
+      "title": "Ship Conversion: USS Zumwalt Modified for Hypersonic Missiles",
+      "publisher": "MarineLink / Maritime Reporter",
+      "url": "https://www.marinelink.com/news/ship-conversion-uss-zumwalt-modified-521318",
+      "published": "2025-01-20",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-zumwalt-refloat-2024",
+      "title": "USS Zumwalt Returns To The Water With A Hypersonic Missile Launcher Upgrade",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/sea/uss-zumwalt-returns-to-the-water-with-a-hypersonic-missile-launcher-upgrade",
+      "published": "2024-12-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "hii-zumwalt-trials-2026",
+      "title": "HII Completes Builder's Sea Trials for USS Zumwalt (DDG 1000)",
+      "publisher": "HII (Huntington Ingalls Industries)",
+      "url": "https://hii.com/news/hii-completes-builders-sea-trials-for-uss-zumwalt-ddg-1000",
+      "published": "2026-01-21",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "wiki-uss-zumwalt",
+      "title": "USS Zumwalt",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_Zumwalt",
+      "published": "2026-11-15",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "defensescoop-cps-test-dec2024",
+      "title": "Army, Navy conduct second successful hypersonic missile test of 2024 (all-up round, LRHW Dark Eagle / CPS)",
+      "publisher": "DefenseScoop",
+      "url": "https://defensescoop.com/2024/12/13/army-navy-second-hypersonic-missile-test-2024-aur-lrhw-dark-eagle-cps/",
+      "published": "2024-12-13",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-hacm-first-release-2026",
+      "title": "First Release Of USAF's New HACM Hypersonic Cruise Missile Has Happened Over A Test Range In Australia",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/first-release-of-usafs-new-hacm-hypersonic-cruise-missile-has-happened-over-a-test-range-in-australia",
+      "published": "2026-10-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "defensescoop-hacm-gao-2025",
+      "title": "GAO report: Air Force's HACM hypersonic cruise missile behind schedule",
+      "publisher": "DefenseScoop",
+      "url": "https://defensescoop.com/2025/06/11/gao-report-air-force-hacm-hypersonic-cruise-missile-behind-schedule/",
+      "published": "2025-06-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-hacm",
+      "title": "AHM-4 HACM (Hypersonic Attack Cruise Missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hypersonic_Attack_Cruise_Missile",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-halo",
+      "title": "Hypersonic Air Launched Offensive Anti-Surface (HALO)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hypersonic_Air_Launched_Offensive_Anti-Surface",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "breakingdefense-halo-2022",
+      "title": "Navy's next-gen ship-killing missile will be a hypersonic weapon dubbed HALO",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2022/04/navys-next-gen-ship-killing-missile-will-be-a-hypersonic-weapon-dubbed-halo/",
+      "published": "2022-04-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "defensescoop-halo-2023",
+      "title": "Navy's future HALO 'hypersonic' missile might not actually be hypersonic",
+      "publisher": "DefenseScoop",
+      "url": "https://defensescoop.com/2023/04/03/navys-future-halo-hypersonic-missile-might-not-actually-be-hypersonic/",
+      "published": "2023-04-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "mctimes-nmesis-2025",
+      "title": "This unit will be the next to field the Corps' ship-killing missile",
+      "publisher": "Marine Corps Times",
+      "url": "https://www.marinecorpstimes.com/land/2025/04/29/this-unit-will-be-the-next-to-field-the-corps-ship-killing-missile",
+      "published": "2025-04-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "dvids-3mlr-nmesis-2024",
+      "title": "3d Marine Littoral Regiment Receives NMESIS",
+      "publisher": "US Marine Corps (DVIDS)",
+      "url": "https://www.dvidshub.net/news/486229/3d-marine-littoral-regiment-receives-nmesis",
+      "published": "2024-11-26",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "twz-nmesis-2021",
+      "title": "The Marines' New Unmanned Ship Killing Missile Launcher Truck Breaks Cover",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/40390/the-marines-new-unmanned-ship-killing-missile-launcher-truck-breaks-cover",
+      "published": "2021-04-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-nsm",
+      "title": "Naval Strike Missile",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Naval_Strike_Missile",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "kongsberg-nsm",
+      "title": "NSM - Naval Strike Missile (product page)",
+      "publisher": "Kongsberg Defence & Aerospace",
+      "url": "https://www.kongsberg.com/kda/what-we-do/defence-and-security/missile-systems/nsm-naval-strike-missile-nsm/",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "wiki-3mlr",
+      "title": "3rd Marine Littoral Regiment",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/3rd_Marine_Littoral_Regiment",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-typhon",
+      "title": "Typhon missile system",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Typhon_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "army-typhon-ts25-2025",
+      "title": "Army deploys, fires Mid-Range Capability during Talisman Sabre 25",
+      "publisher": "US Army (US Army Pacific Public Affairs)",
+      "url": "https://www.army.mil/article/287282/army_deploys_fires_midrange_capability_during_talisman_sabre_25",
+      "published": "2025-07-24",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-if12135-2026",
+      "title": "The U.S. Army's Typhon Mid-Range Capability (MRC) System (IF12135, updated 20 April 2026)",
+      "publisher": "Congressional Research Service (via EveryCRSReport)",
+      "url": "https://www.everycrsreport.com/reports/IF12135.html",
+      "published": "2026-04-20",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "twz-typhon-2021",
+      "title": "The Army Plans To Fire Its Version Of The Navy's SM-6 Missile From This Launcher",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/42712/the-army-plans-to-fire-its-version-of-the-navys-sm-6-missile-from-this-launcher",
+      "published": "2021-10-13",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-agm65",
+      "title": "AGM-65 Maverick",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AGM-65_Maverick",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "dsys-agm65",
+      "title": "Raytheon (Hughes) AGM-65 Maverick",
+      "publisher": "Directory of U.S. Military Rockets and Missiles (designation-systems.net, Andreas Parsch)",
+      "url": "https://www.designation-systems.net/dusrm/m-65.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-paveway",
+      "title": "Paveway",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paveway",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-gbu12",
+      "title": "GBU-12 Paveway II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GBU-12_Paveway_II",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-munitions-cost-2020",
+      "title": "Here Is What Each Of The Pentagon's Air-Launched Missiles And Bombs Actually Cost",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/32277/here-is-what-each-of-the-pentagons-air-launched-missiles-and-bombs-actually-cost",
+      "published": "2020-02-18",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-prsm",
+      "title": "Precision Strike Missile",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Precision_Strike_Missile",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "lm-prsm-inc2-2026",
+      "title": "PrSM Increment 2 Takes Flight and Advances Army's Moving Target and Maritime Capability",
+      "publisher": "Lockheed Martin (press release)",
+      "url": "https://news.lockheedmartin.com/2026-03-12-PrSM-Increment-2-Takes-Flight-and-Advances-Army-s-Moving-Target-and-maritime-capability",
+      "published": "2026-03-12",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "breakingdefense-prsm-combat-2026",
+      "title": "CENTCOM confirms first combat use of PrSM in Iran",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/03/centcom-confirms-first-combat-use-of-prsm-in-iran/",
+      "published": "2026-03-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "army-prsm-ts25-2026",
+      "title": "Precision Strike Missile success at Talisman Sabre: accelerating Army long range precision fires modernization",
+      "publisher": "US Army",
+      "url": "https://www.army.mil/article/291029/precision_strike_missile_success_at_talisman_sabre_accelerating_army_long_range_precision_fires_modernization",
+      "published": "2026-04-13",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "twz-prsm-test-2021",
+      "title": "The Army Just Tested Its New Ballistic Missiles That Takes Aim At Previously Prohibited Ranges (Updated)",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/42750/the-army-just-tested-its-new-ballistic-missiles-that-takes-aim-at-previously-prohibited-ranges",
+      "published": "2021-10-14",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    }
+  ]
+}

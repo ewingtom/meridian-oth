@@ -1,0 +1,3974 @@
+{
+  "country": "RU",
+  "category": "platforms.aircraft",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_FTR_SU33",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "Su-33 (Su-27K, T-10K)",
+      "nato_name": "Flanker-D",
+      "display_name": "Su-33 Flanker-D carrier fighter",
+      "variant_modelled": "Su-33 as operated by the 279th Shipborne Fighter Aviation Regiment (some airframes with SVP-24 bombing computer and AL-31F series 3 engines)",
+      "role": "Single-seat, folding-wing, canard-equipped STOBAR derivative of the Su-27 built for fleet air defence from the carrier Admiral Kuznetsov. In practice a long-range air-defence fighter with a secondary unguided-bomb strike capability; with the carrier laid up it flies from shore in defence of the Kola bases.",
+      "status": {
+        "in_service": {
+          "value": 18,
+          "unit": "count",
+          "min": 18,
+          "max": 19,
+          "note": "No current official count. Wikipedia text gives about 19 aircraft (2015) and reports United Engine Corporation in 2017 resuming AL-31F series 3 production for \"the remaining 18 Su-33s\"; one more was lost in December 2016 before that statement. The same page also carries an operators line of \"40+ in service as of 2022\", which cannot be right for a type of which only 24 production aircraft were built and is disregarded. Serviceable numbers are certainly lower than airframes held.",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-su33"
+          ]
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "note": "Production ended in the 1990s after about 24 series aircraft (Aerospaceweb: roughly 18 delivered against an order of 24, plus converted pre-production airframes).",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aerospaceweb-su33",
+            "wiki-su33"
+          ]
+        },
+        "first_commissioned": 1998,
+        "fleets": "Northern Fleet — 279th Shipborne Fighter Aviation Regiment, Severomorsk-3 (45th Air and Air Defence Forces Army)",
+        "note": "Officially accepted into service 31 August 1998 (Aerospaceweb gives 1994 for first regimental service). Admiral Kuznetsov has not deployed since the 2016-17 Syria cruise and has been in overhaul since 2017 (floating-dock sinking 2018, fires 2019 and 2022). Izvestia reported in July 2025 that repair work was suspended, and the head of the shipbuilding holding said the ship would likely be sold or scrapped; no formal decision had been published in the sources consulted as of April 2026. Treat the carrier air wing as a land-based force. Hardened aircraft shelters sized for Su-33 and MiG-29K were reported under construction at Severomorsk-3 in September 2026."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 21.19,
+          "unit": "m",
+          "min": 21.19,
+          "max": 21.94,
+          "note": "Sources split: 21.19 m (Wikipedia, and several data sites seen in search results) versus 21.94 m (Aerospaceweb, DefenceTalk). 21.94 m is the standard Su-27 length; the Su-33 has a shortened tail sting, so 21.19 m is taken as the better value.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su33",
+            "aerospaceweb-su33",
+            "defencetalk-su33"
+          ]
+        },
+        "wingspan_m": {
+          "value": 14.7,
+          "unit": "m",
+          "note": "Spread. Folded width 7.40 m (Wikipedia, DefenceTalk).",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aerospaceweb-su33",
+            "wiki-su33",
+            "defencetalk-su33"
+          ]
+        },
+        "folded_span_m": {
+          "value": 7.4,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su33",
+            "defencetalk-su33"
+          ]
+        },
+        "height_m": {
+          "value": 5.93,
+          "unit": "m",
+          "note": "Aerospaceweb 5.92 m.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-su33",
+            "aerospaceweb-su33",
+            "defencetalk-su33"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 18400,
+          "unit": "kg",
+          "min": 16000,
+          "max": 18400,
+          "note": "Aerospaceweb gives 16,000 kg, which looks like the land-based Su-27 figure; 18,400 kg reflects the strengthened naval airframe.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su33",
+            "defencetalk-su33",
+            "aerospaceweb-su33"
+          ]
+        },
+        "mtow_kg": {
+          "value": 33000,
+          "unit": "kg",
+          "min": 32000,
+          "max": 33000,
+          "note": "Wikipedia/DefenceTalk 33,000 kg; Aerospaceweb 32,000 kg. Loaded (gross) weight 29,940 kg. Ski-jump launches from the short forward positions are flown well below MTOW — a real payload/fuel limit, though no published figure was found.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-su33",
+            "defencetalk-su33",
+            "aerospaceweb-su33"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2300,
+          "unit": "km/h",
+          "note": "Mach 2.17 at 10,000 m, clean. 1,400 km/h (Mach 1.1) at sea level per Aerospaceweb.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aerospaceweb-su33",
+            "wiki-su33",
+            "defencetalk-su33"
+          ]
+        },
+        "max_speed_sea_level_kmh": {
+          "value": 1400,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aerospaceweb-su33"
+          ]
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No credible economical-cruise figure found (Aerospaceweb lists 1,400 km/h at 10,000 m, which is a dash figure, not a cruise speed)."
+        },
+        "ceiling_m": {
+          "value": 17000,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aerospaceweb-su33",
+            "wiki-su33",
+            "defencetalk-su33"
+          ]
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced combat-radius figure found; only a 3,000 km maximum range is published."
+        },
+        "ferry_range_km": {
+          "value": 3000,
+          "unit": "km",
+          "note": "Published as maximum/typical range on internal fuel at altitude (Aerospaceweb: internal fuel 9,400 kg). Capable of aerial refuelling (DefenceTalk); no separate ferry figure published.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aerospaceweb-su33",
+            "wiki-su33",
+            "defencetalk-su33"
+          ]
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "g_limit": {
+          "value": 8,
+          "unit": "g",
+          "min": 8,
+          "max": 9,
+          "note": "Wikipedia/DefenceTalk +8; Aerospaceweb +9.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su33",
+            "defencetalk-su33",
+            "aerospaceweb-su33"
+          ]
+        },
+        "propulsion": "2 x Saturn AL-31F series 3 afterburning turbofans, 74.5 kN dry / about 122.6-125.5 kN with afterburner each"
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aerospaceweb-su33",
+          "wiki-su33"
+        ]
+      },
+      "basing": "carrier_and_land",
+      "hardpoints": {
+        "value": 12,
+        "unit": "count",
+        "note": "Ten pylons plus two wingtip rails; maximum external load 6,500 kg.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aerospaceweb-su33",
+          "wiki-su33",
+          "defencetalk-su33"
+        ]
+      },
+      "max_payload_kg": {
+        "value": 6500,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aerospaceweb-su33",
+          "wiki-su33",
+          "defencetalk-su33"
+        ]
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Qualitative assessment: large twin-engine Flanker airframe with canards and external stores, no signature-reduction measures described in any source consulted."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_N001",
+          "count": 1,
+          "note": "N001 (N001K) pulse-Doppler radar; Wikipedia notes it is thought to have poor multi-target tracking. Essentially an air-to-air radar — no sea-search/anti-ship targeting mode is documented for the in-service aircraft."
+        },
+        {
+          "sensor_id": "RU_EO_OEPS27",
+          "count": 1,
+          "note": "OEPS-27 electro-optical sighting system (IRST plus laser rangefinder)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_GUN_GSH301",
+          "launcher": "internal",
+          "rounds": {
+            "value": 150,
+            "unit": "count",
+            "note": "30 mm GSh-30-1; Aerospaceweb says 149 rounds.",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-su33",
+              "defencetalk-su33",
+              "aerospaceweb-su33"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R27",
+          "launcher": "underwing / fuselage / nacelle pylons",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "note": "Maximum carriage, R-27R/ER/T/ET mix.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su33"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R73",
+          "launcher": "outer wing and wingtip rails",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su33"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R77",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Listed by Aerospaceweb among carried weapons but not by Wikipedia; R-77 integration on in-service Su-33s is doubtful with the original N001."
+          },
+          "note": "Do not assume active-radar AAMs on the Su-33 without better evidence."
+        },
+        {
+          "weapon_id": "RU_ASM_P270",
+          "launcher": "not specified in sources",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Kh-41 (air-launched Moskit) is listed in reference armament lists, but no evidence of operational carriage was found."
+          },
+          "note": "Kh-41 Moskit appears in Wikipedia and Aerospaceweb weapon lists; treat as a design option, not a fielded capability."
+        },
+        {
+          "weapon_id": "RU_ASM_KH31",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Kh-31A/P are listed by Wikipedia and Aerospaceweb; no count and no evidence of routine use."
+          }
+        },
+        {
+          "weapon_id": "RU_BOMB_FAB",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Free-fall bombs up to 500 kg and RBK-500 cluster bombs, S-8/S-13/S-25 rockets; count not published."
+          },
+          "note": "Delivered with the SVP-24 computer on upgraded aircraft."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "CAP",
+          "name": "Fleet / base air defence",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "RU_AAM_R27",
+              "count": 8
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 4
+            }
+          ],
+          "basis": "Maximum air-to-air load as listed in reference sources (up to 8 R-27, 4 R-73). From the ski-jump short runs a lighter load is likely — analyst caveat.",
+          "sources": [
+            "wiki-su33"
+          ]
+        },
+        {
+          "id": "CAP_LIGHT",
+          "name": "Deck-launched patrol (reduced load)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "RU_AAM_R27",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Analyst assumption for ski-jump launches from the forward positions; counts are not from a source.",
+          "sources": [
+            "wiki-su33"
+          ]
+        },
+        {
+          "id": "STRIKE_BOMB",
+          "name": "Unguided bomb strike with SVP-24 (Syria 2016 pattern)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_BOMB_FAB",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Type of weapon documented (500 kg-class free-fall bombs aimed with SVP-24 over Idlib and Homs, November 2016); the counts are an analyst assumption.",
+          "sources": [
+            "wiki-su33"
+          ]
+        }
+      ],
+      "notes": "Doctrine and employment: designed as the outer air-defence layer of a Northern Fleet surface group, not as a strike aircraft — the weapon system is R-27/R-73 with a 1980s N001 radar, so it fights with semi-active radar and IR missiles and must keep illuminating for radar shots. There is no documented stand-off anti-ship capability in service; the Kh-41 and Kh-31 that appear in armament lists should be treated as paper options. Strike capability is free-fall bombs and rockets; at least six aircraft received the Gefest SVP-24 computer before the 2016 Syria cruise to improve unguided-bomb accuracy. Combat record: first combat sorties 15 November 2016 against targets in Idlib and Homs from Admiral Kuznetsov; one Su-33 was lost in early December 2016 when an arrester wire parted on recovery (pilot ejected), after which the air wing moved ashore to Syria while the arresting gear problem was dealt with. Earlier losses include a 2001 air-show crash and a 2005 arrester-cable failure. Limitations: STOBAR operation (no catapult) restricts launch weight; small fleet (24 built) with ageing airframes and a shortage of carrier-qualified pilots; no carrier to fly from since 2017. For scenarios dated 2018 or later model it as a shore-based interceptor at Severomorsk-3. Admiral Kuznetsov has not deployed since the 2016-17 Syria cruise and has been in overhaul since 2017 (floating-dock sinking 2018, fires 2019 and 2022). Izvestia reported in July 2025 that repair work was suspended, and the head of the shipbuilding holding said the ship would likely be sold or scrapped; no formal decision had been published in the sources consulted as of April 2026. Treat the carrier air wing as a land-based force.",
+      "sources": [
+        "wiki-su33",
+        "aerospaceweb-su33",
+        "defencetalk-su33",
+        "wiki-severomorsk3",
+        "wiki-ru-naval-aviation",
+        "maritime-exec-kuznetsov-2025",
+        "moscowtimes-kuznetsov-2025",
+        "19fortyfive-kuznetsov-2026"
+      ]
+    },
+    {
+      "id": "RU_FTR_MIG29K",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "MiG-29K / MiG-29KUB (izdeliye 9.41 / 9.47); Russian Navy designation MiG-29KR / MiG-29KUBR",
+      "nato_name": "Fulcrum-D",
+      "display_name": "MiG-29KR/KUBR Fulcrum-D carrier fighter",
+      "variant_modelled": "MiG-29KR single-seater (Russian Navy standard); KUBR two-seater is combat-capable with the same systems",
+      "role": "Multirole STOBAR carrier fighter bought to give Admiral Kuznetsov a precision strike and anti-ship capability the Su-33 lacks: active-radar AAMs, Kh-35 and Kh-31 anti-ship missiles, guided bombs. Now shore-based with the Northern Fleet.",
+      "status": {
+        "in_service": {
+          "value": 22,
+          "unit": "count",
+          "min": 22,
+          "max": 23,
+          "note": "19 MiG-29KR + 3 MiG-29KUBR per IISS Military Balance 2022 as relayed by Wikipedia; 24 were delivered (20 KR + 4 KUBR) and one KUBR was lost off Syria on 13 November 2016. Later attrition, if any, was not found in the sources consulted.",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-mig29k",
+            "wiki-ru-active-aircraft"
+          ]
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "note": "No follow-on Russian order found; Wikipedia gives the MiG-29K production run as 2005-2020.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mig29k"
+          ]
+        },
+        "first_commissioned": 2013,
+        "fleets": "Northern Fleet — 100th Independent Shipborne Fighter Aviation Regiment, Severomorsk-3 (re-formed 1 December 2015 at Yeysk, moved north by 2016)",
+        "note": "Russian order of 20 KR + 4 KUBR dated 2012 (Naval Technology gives late 2009 for a 24-aircraft order); regiment aircraft were built 2013-2015 and all were delivered by early 2016. First Russian service year is therefore approximate. Admiral Kuznetsov has not deployed since the 2016-17 Syria cruise and has been in overhaul since 2017 (floating-dock sinking 2018, fires 2019 and 2022). Izvestia reported in July 2025 that repair work was suspended, and the head of the shipbuilding holding said the ship would likely be sold or scrapped; no formal decision had been published in the sources consulted as of April 2026. Treat the carrier air wing as a land-based force."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 17.3,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-mig29k",
+            "wiki-mig29k"
+          ]
+        },
+        "wingspan_m": {
+          "value": 11.99,
+          "unit": "m",
+          "note": "Naval Technology rounds to 11.9 m.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-mig29k",
+            "navaltech-mig29k"
+          ]
+        },
+        "height_m": {
+          "value": 4.4,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-mig29k",
+            "wiki-mig29k"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 12000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mig29k"
+          ]
+        },
+        "mtow_kg": {
+          "value": 24500,
+          "unit": "kg",
+          "note": "Normal (gross) take-off weight 18,550 kg per Wikipedia.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-mig29k",
+            "wiki-mig29k"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2200,
+          "unit": "km/h",
+          "note": "High altitude (Mach 2+); 1,400 km/h (Mach 1.13) at low altitude.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mig29k"
+          ]
+        },
+        "max_speed_sea_level_kmh": {
+          "value": 1400,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mig29k"
+          ]
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Wikipedia lists a 1,500 km/h \"cruise\", which is not a plausible economical cruise; no reliable figure."
+        },
+        "ceiling_m": {
+          "value": 17500,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mig29k"
+          ]
+        },
+        "combat_radius_km": {
+          "value": 850,
+          "unit": "km",
+          "note": "Quoted as combat range/radius without a stated profile or load; assume high-altitude, air-to-air load, land-runway take-off. Deck launches reduce it.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mig29k"
+          ]
+        },
+        "ferry_range_km": {
+          "value": 3000,
+          "unit": "km",
+          "min": 2000,
+          "max": 3000,
+          "note": "2,000 km on internal fuel; 3,000 km with three drop tanks; 5,500 km with three tanks and one air refuelling (Wikipedia).",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-mig29k",
+            "wiki-mig29k"
+          ]
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "g_limit": {
+          "value": 8,
+          "unit": "g",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mig29k"
+          ]
+        },
+        "propulsion": "2 x Klimov RD-33MK afterburning turbofans with FADEC, 52.96 kN dry / 88.3 kN with afterburner each"
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "note": "MiG-29KUBR: 2. Undisputed, but the only source consulted that states it is Wikipedia.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-mig29k"
+        ]
+      },
+      "basing": "carrier_and_land",
+      "hardpoints": {
+        "value": 9,
+        "unit": "count",
+        "note": "Nine stations per Wikipedia, which notes multi-lock bomb carriers can be fitted. Maximum load 4,500 kg.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-mig29k"
+        ]
+      },
+      "max_payload_kg": {
+        "value": 4500,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-mig29k"
+        ]
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Naval Technology: about 15% composites and radar signature reduced four to five times compared with the basic MiG-29 (manufacturer claim)."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_ZHUK",
+          "count": 1,
+          "note": "Zhuk-ME pulse-Doppler radar: tracks up to 10 air targets and engages 4 (Naval Technology); export detection range up to 120 km against a 5 m2 target (Wikipedia). It is the targeting sensor for the Kh-35 and Kh-31A anti-ship missiles listed for the type."
+        },
+        {
+          "sensor_id": "RU_EO_OEPS27",
+          "count": 1,
+          "note": "Multichannel IRST with target designation (Naval Technology); Wikipedia names the electro-optical system OEPS-29 — same sensor family as the id, different model."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_GUN_GSH301",
+          "launcher": "internal",
+          "rounds": {
+            "value": 150,
+            "unit": "count",
+            "min": 100,
+            "max": 150,
+            "note": "Wikipedia 150 rounds; Naval Technology 100 rounds.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig29k",
+              "navaltech-mig29k"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R77",
+          "launcher": "underwing pylons",
+          "rounds": {
+            "value": 6,
+            "unit": "count",
+            "note": "RVV-AE, maximum carriage.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig29k"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R73",
+          "launcher": "underwing pylons",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "note": "R-73E, stated maximum.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig29k"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH35",
+          "launcher": "underwing pylons",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "note": "Kh-35U/UE; Naval Technology lists Kh-35E.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig29k"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH31",
+          "launcher": "underwing pylons",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "note": "Kh-31A/AD anti-ship or Kh-31P/PD anti-radiation.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig29k"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_BOMB_KAB500",
+          "launcher": "underwing pylons",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "note": "KAB-500Kr (TV) or KAB-500L (laser).",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig29k"
+            ]
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "CAP",
+          "name": "Air defence",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Analyst assumption within the stated maxima (6 RVV-AE / 8 R-73), leaving the centreline and inboard stations for drop tanks.",
+          "sources": [
+            "wiki-mig29k",
+            "navaltech-mig29k"
+          ]
+        },
+        {
+          "id": "ASUW_KH35",
+          "name": "Subsonic sea-skimmer anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH35",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Four Kh-35U/UE is the stated maximum; self-defence missiles are an analyst assumption. A deck-launched load is more likely two missiles plus tanks.",
+          "sources": [
+            "wiki-mig29k",
+            "navaltech-mig29k"
+          ]
+        },
+        {
+          "id": "ASUW_KH31",
+          "name": "Supersonic anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH31",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Four Kh-31A/AD is the stated maximum; self-defence missiles are an analyst assumption.",
+          "sources": [
+            "wiki-mig29k",
+            "navaltech-mig29k"
+          ]
+        },
+        {
+          "id": "SEAD",
+          "name": "Anti-radiation",
+          "role": "SEAD",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH31",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Kh-31P/PD carriage stated by references (up to four); mix is an analyst assumption.",
+          "sources": [
+            "wiki-mig29k"
+          ]
+        },
+        {
+          "id": "STRIKE_PGM",
+          "name": "Guided-bomb strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_BOMB_KAB500",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Four KAB-500Kr/L is the stated maximum; escorts are an analyst assumption.",
+          "sources": [
+            "wiki-mig29k"
+          ]
+        }
+      ],
+      "notes": "The only Russian carrier aircraft with a genuine multirole and anti-ship fit: Zhuk-ME multimode radar, RVV-AE active-radar missiles (no need to illuminate), Kh-35U sea-skimmers and Kh-31A supersonic anti-ship missiles, Kh-31P anti-radiation missiles and KAB-500 guided bombs. Short-legged compared with the Su-33 (about 2,000 km on internal fuel), so drop tanks eat stations; STOBAR launch further limits fuel and stores. Combat record: embarked for the 2016 Syria cruise, where a MiG-29KUBR was lost on 13 November 2016 while waiting to recover (reported as fuel exhaustion while the deck was fouled by an arresting-gear problem); the pilot was rescued. A shortage of carrier-qualified pilots limited the air wing in that deployment. With Kuznetsov inactive the regiment flies from Severomorsk-3 as a shore-based fighter/strike unit; model it as land-based for any scenario after 2017. The Indian Navy operates the same basic type from INS Vikramaditya (about 40 in service), which is the best open evidence of deck performance. Admiral Kuznetsov has not deployed since the 2016-17 Syria cruise and has been in overhaul since 2017 (floating-dock sinking 2018, fires 2019 and 2022). Izvestia reported in July 2025 that repair work was suspended, and the head of the shipbuilding holding said the ship would likely be sold or scrapped; no formal decision had been published in the sources consulted as of April 2026. Treat the carrier air wing as a land-based force.",
+      "sources": [
+        "wiki-mig29k",
+        "navaltech-mig29k",
+        "wiki-100th-regiment",
+        "wiki-ru-active-aircraft",
+        "wiki-severomorsk3",
+        "19fortyfive-kuznetsov-2026",
+        "maritime-exec-kuznetsov-2025",
+        "moscowtimes-kuznetsov-2025"
+      ]
+    },
+    {
+      "id": "RU_FTR_SU30SM",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "Su-30SM / Su-30SM2",
+      "nato_name": "Flanker-H",
+      "display_name": "Su-30SM / SM2 Flanker-H (Naval Aviation)",
+      "variant_modelled": "Su-30SM with N011M Bars radar and AL-31FP thrust-vectoring engines; Su-30SM2 differences (Irbis radar, AL-41F-1S engines, R-37M) given in notes",
+      "role": "Two-seat, thrust-vectoring, canard-equipped multirole fighter that is the main land-based fighter and maritime strike aircraft of Russian Naval Aviation, replacing the Su-24M in the fleet assault regiments: air defence of fleet operating areas, anti-ship strike with Kh-31, anti-radiation strike, and bombing.",
+      "status": {
+        "in_service": {
+          "value": 27,
+          "unit": "count",
+          "min": 22,
+          "max": 34,
+          "note": "Naval Aviation only. Wikipedia: about 17 Su-30SM and 8+ Su-30SM2 in 2024, with 2 more delivered in 2025 (sum 27). Other figures: 22 Su-30SM (IISS 2022) and 12 Su-30SM2 delivered by July 2023 (sum 34) before wartime losses. Not included in the value: a further Su-30SM2 batch announced 21 November 2025 (size unpublished) and losses after mid-2025 (Black Sea, 14 August 2025; friendly fire over Crimea, 16 October 2025; Kaliningrad-area crashes reported in 2026). The Aerospace Forces separately hold about 110 Su-30SM/M2 (World Air Forces 2025 via Wikipedia).",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-su30",
+            "wiki-ru-active-aircraft",
+            "militarnyi-43rd-su30sm-2025"
+          ]
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "21 Su-30SM2 were contracted for Naval Aviation on 25 August 2020 and about 50 naval aircraft were planned in total (Wikipedia); how many remain undelivered is not public. Existing Su-30SM are reportedly to be raised to SM2 standard."
+        },
+        "first_commissioned": 2012,
+        "fleets": "Black Sea Fleet — 43rd Naval Assault Aviation Regiment, Saki (Crimea); Baltic Fleet — 4th Guards Naval Assault Aviation Regiment, Chernyakhovsk; Northern Fleet — shore-based element with the 279th regiment, Severomorsk-3",
+        "note": "First serial aircraft handed to the Air Force in November 2012; the Navy contract dates from January 2014 and naval deliveries followed. The 43rd regiment began the 2022 invasion with 12 Su-30SM and had irretrievably lost seven by 15 August 2025, with others damaged at Saki (Militarnyi)."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 21.935,
+          "unit": "m",
+          "note": "Generic Su-30 airframe figure.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su30"
+          ]
+        },
+        "wingspan_m": {
+          "value": 14.7,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su30"
+          ]
+        },
+        "height_m": {
+          "value": 6.36,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su30"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 17700,
+          "unit": "kg",
+          "note": "Generic Su-30 figure; the SM with canards and TVC is somewhat heavier.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su30"
+          ]
+        },
+        "mtow_kg": {
+          "value": 34500,
+          "unit": "kg",
+          "note": "Army Recognition gives about 34.5 t for the Su-30SM2; Wikipedia 34,500 kg for the family.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "armyrec-su30sm2-navy-2025",
+            "wiki-su30"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2120,
+          "unit": "km/h",
+          "note": "Mach 2 at altitude (Airforce Technology, Army Recognition); Wikipedia notes Mach 1.9 for canard-equipped variants.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-su30",
+            "aft-su30sm",
+            "armyrec-su30sm2-navy-2025"
+          ]
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced figure."
+        },
+        "ceiling_m": {
+          "value": 17300,
+          "unit": "m",
+          "note": "Army Recognition: \"above 17 km\".",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-su30",
+            "armyrec-su30sm2-navy-2025"
+          ]
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced radius found; 3,000 km unrefuelled range and 3.5 h endurance are the published figures."
+        },
+        "ferry_range_km": {
+          "value": 3000,
+          "unit": "km",
+          "note": "Maximum unrefuelled range at altitude on internal fuel (9,400-9,600 kg). Wikipedia quotes 5,200 km with one air refuelling for the Su-30MK family.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su30sm",
+            "wiki-su30"
+          ]
+        },
+        "endurance_h": {
+          "value": 3.5,
+          "unit": "h",
+          "note": "Unrefuelled.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su30sm"
+          ]
+        },
+        "g_limit": {
+          "value": 9,
+          "unit": "g",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su30"
+          ]
+        },
+        "propulsion": "Su-30SM: 2 x AL-31FP thrust-vectoring afterburning turbofans (about 122.6 kN each; 25,000 kgf total). Su-30SM2: 2 x AL-41F-1S as in the Su-35S"
+      },
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "aft-su30sm",
+          "armyrec-su30sm2-navy-2025"
+        ]
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-su30"
+        ]
+      },
+      "max_payload_kg": {
+        "value": 8000,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-su30sm",
+          "armyrec-su30sm2-navy-2025",
+          "wiki-su30"
+        ]
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Qualitative assessment: large Flanker airframe with canards and external stores; no signature reduction claimed in sources consulted."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_N011M",
+          "count": 1,
+          "note": "N011M Bars PESA on the Su-30SM; Wikipedia quotes a 400 km maximum detection range and 200 km search range (target not stated — treat as a large-target brochure figure)."
+        },
+        {
+          "sensor_id": "RU_RADAR_IRBIS",
+          "count": 1,
+          "note": "Su-30SM2 only: Irbis radar from the Su-35S replaces Bars, improving detection of air and maritime targets."
+        },
+        {
+          "sensor_id": "RU_EO_OEPS27",
+          "count": 1,
+          "note": "Infrared search-and-track / laser sight of the Flanker family (same family as the id); the SM2 has a modernised electro-optical sight (Army Recognition)."
+        },
+        {
+          "sensor_id": "RU_ECM_KHIBINY",
+          "count": 1,
+          "note": "Su-30SM2 carries an evolved Khibiny-family EW suite with digital jammers (Army Recognition); the jammer fit of the baseline SM was not described in the sources consulted."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_GUN_GSH301",
+          "launcher": "internal",
+          "rounds": {
+            "value": 150,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su30"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R77",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "RVV-AE/R-77 listed; maximum count for the SM not found."
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R27",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "R-27 family listed; count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R73",
+          "launcher": "outer pylons / wingtips",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Listed; count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R37M",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Su-30SM2 only (Wikipedia; Army Recognition says \"reportedly compatible\"); count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH31",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Kh-31A anti-ship and Kh-31P anti-radiation both listed; count for the SM not found."
+          },
+          "note": "RUSI: Su-30SM regularly fired Kh-31P against Ukrainian SAM radars."
+        },
+        {
+          "weapon_id": "RU_ASM_KH59MK",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Kh-59M/ME listed by Wikipedia and \"Kh-59 series\" by Army Recognition; Kh-59MK anti-ship carriage on naval aircraft not confirmed in sources consulted."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH29",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Listed; count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_BOMB_KAB500",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Guided bombs (KAB family, incl. KAB-250 on SM2) and free-fall bombs/rockets listed; count not found."
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "CAP",
+          "name": "Air defence / escort",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 6
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Analyst assumption; weapon types are source-listed, counts are not.",
+          "sources": [
+            "wiki-su30",
+            "armyrec-su30sm2-navy-2025"
+          ]
+        },
+        {
+          "id": "CAP_SM2",
+          "name": "Long-range air defence (Su-30SM2)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "RU_AAM_R37M",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Analyst assumption; R-37M is reported for the SM2 only.",
+          "sources": [
+            "wiki-su30",
+            "armyrec-su30sm2-navy-2025"
+          ]
+        },
+        {
+          "id": "ASUW",
+          "name": "Anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH31",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Kh-31A is the documented anti-ship weapon of the naval Su-30SM; the count of four is an analyst assumption, not a sourced figure.",
+          "sources": [
+            "wiki-su30",
+            "armyrec-su30sm2-navy-2025"
+          ]
+        },
+        {
+          "id": "SEAD",
+          "name": "Anti-radiation",
+          "role": "SEAD",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH31",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Kh-31P use by Su-30SM in Ukraine documented by RUSI; counts are an analyst assumption.",
+          "sources": [
+            "rusi-air-war-2022"
+          ]
+        }
+      ],
+      "notes": "Employment: the workhorse of the Black Sea and Baltic Fleet assault regiments, flying escort, maritime patrol with Kh-31A, Kh-31P defence-suppression shots and air cover for ships. The second crew member and the Bars PESA make it a better maritime strike platform than single-seat Flankers. Su-30SM2 (12 with the Navy by July 2023, further batch announced November 2025) replaces Bars with the Irbis radar, fits AL-41F-1S engines and adds the R-37M very-long-range AAM, an updated EW suite and KAB-250 bombs. Kh-35U carriage is widely assumed for the naval aircraft but was not confirmed in the sources consulted. Combat record and vulnerability: heavy attrition in the Black Sea theatre — one shot down near Bashtanka on 5 March 2022; three destroyed and one damaged on the ground at Saki on 9 August 2022; one shot down with a MANPADS near Sevastopol on 11 September 2024; one shot down on 2 May 2025 about 50 km west of Novorossiysk by an AIM-9 fired from a Ukrainian Magura naval drone (first recorded kill of an aircraft by an uncrewed surface vessel); another lost with its crew on 14 August 2025; one lost to friendly fire over Crimea on 16 October 2025. Design lesson for the sim: low-level overwater patrols against drone boats expose the aircraft to short-range IR missiles, and forward bases such as Saki are within reach of Ukrainian strike drones.",
+      "sources": [
+        "wiki-su30",
+        "aft-su30sm",
+        "armyrec-su30sm2-navy-2025",
+        "militarnyi-43rd-su30sm-2025",
+        "rusi-air-war-2022",
+        "wiki-ru-active-aircraft",
+        "wiki-ru-naval-aviation"
+      ]
+    },
+    {
+      "id": "RU_FTR_SU35S",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "Su-35S (T-10BM)",
+      "nato_name": "Flanker-E",
+      "display_name": "Su-35S Flanker-E",
+      "variant_modelled": "Su-35S, Russian Aerospace Forces standard",
+      "role": "Single-seat, thrust-vectoring air-superiority fighter of the Aerospace Forces (VKS) with a real multirole fit. Relevant at sea as escort for maritime strike packages, as a long-range interceptor over fleet bastions, and as a carrier of Kh-31, Kh-35U and Kh-59MK anti-ship missiles and Kh-58 anti-radiation missiles.",
+      "status": {
+        "in_service": {
+          "value": 118,
+          "unit": "count",
+          "min": 110,
+          "max": 155,
+          "note": "118+ per World Air Forces 2025 as relayed by Wikipedia; 110 in inventory at December 2022; 155+ built per the Wikipedia infobox, with deliveries continuing into 2026. Losses in Ukraine: IISS counted more than five by May 2023, and about ten loss incidents or Ukrainian claims are listed through July 2026 (including losses over Bryansk in May 2023 attributed to Patriot and two to Russian friendly fire in autumn 2023).",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-ru-active-aircraft",
+            "wiki-su35"
+          ]
+        },
+        "building_or_planned": {
+          "value": 30,
+          "unit": "count",
+          "note": "30 on order per the Wikipedia list (source year not clear); deliveries are described as continuing through early 2026.",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-ru-active-aircraft"
+          ]
+        },
+        "first_commissioned": 2014,
+        "fleets": "Aerospace Forces (VKS) only — not operated by Naval Aviation. VKS Su-35S regiments support the fleets (for example fighter cover from Yelizovo, Kamchatka, alongside the naval MiG-31BM unit).",
+        "note": "First deliveries December 2012; introduced February 2014; full operational capability late 2018."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 21.9,
+          "unit": "m",
+          "note": "redstar.gr 21.95 m.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su35",
+            "wiki-su35",
+            "redstargr-su35s"
+          ]
+        },
+        "wingspan_m": {
+          "value": 15.3,
+          "unit": "m",
+          "min": 14.75,
+          "max": 15.3,
+          "note": "15.3 m (Airforce Technology, Wikipedia) includes wingtip pods/launchers; 14.75 m (redstar.gr) is the bare wing.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su35",
+            "wiki-su35",
+            "redstargr-su35s"
+          ]
+        },
+        "height_m": {
+          "value": 5.9,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su35",
+            "wiki-su35"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 19000,
+          "unit": "kg",
+          "min": 18400,
+          "max": 19000,
+          "note": "Airforce Technology body text gives about 18,400 kg.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su35",
+            "redstargr-su35s"
+          ]
+        },
+        "mtow_kg": {
+          "value": 34500,
+          "unit": "kg",
+          "note": "Normal take-off weight 25,300 kg (two medium- and two short-range AAMs).",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "roe-su35",
+            "fsvts-su35",
+            "aft-su35",
+            "wiki-su35"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2400,
+          "unit": "km/h",
+          "min": 2390,
+          "max": 2500,
+          "note": "Mach 2.25 at altitude (Airforce Technology 2,390 km/h; redstar.gr 2,500 km/h). 1,400 km/h at sea level.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-su35",
+            "aft-su35",
+            "redstargr-su35s"
+          ]
+        },
+        "max_speed_sea_level_kmh": {
+          "value": 1400,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su35",
+            "redstargr-su35s"
+          ]
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No economical-cruise figure found. Wikipedia credits a supersonic cruise of about 1,170 km/h (Mach 1.1+) at medium altitude without afterburner."
+        },
+        "ceiling_m": {
+          "value": 18000,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su35",
+            "wiki-su35",
+            "redstargr-su35s"
+          ]
+        },
+        "combat_radius_km": {
+          "value": 1600,
+          "unit": "km",
+          "note": "Wikipedia \"combat range about 1,600 km\", profile and load unstated; roughly consistent with half of the 3,600 km internal-fuel range less reserves for an air-to-air load.",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-su35"
+          ]
+        },
+        "ferry_range_km": {
+          "value": 4500,
+          "unit": "km",
+          "min": 4200,
+          "max": 4500,
+          "note": "With two external tanks (PTB-2000). Airforce Technology table gives 4,200 km. Internal fuel only: 3,600 km at altitude, 1,580 km at low level (Rosoboronexport / FSVTS catalogue figures).",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-su35",
+            "aft-su35",
+            "redstargr-su35s"
+          ]
+        },
+        "range_internal_km": {
+          "value": 3600,
+          "unit": "km",
+          "note": "At cruising altitude on 11,500 kg internal fuel; 1,580 km at low altitude.",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "roe-su35",
+            "fsvts-su35",
+            "aft-su35",
+            "wiki-su35"
+          ]
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "g_limit": {
+          "value": 9,
+          "unit": "g",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su35",
+            "wiki-su35",
+            "redstargr-su35s"
+          ]
+        },
+        "propulsion": "2 x Saturn AL-41F-1S (izdeliye 117S) thrust-vectoring afterburning turbofans, 86.3 kN dry / 137.3 kN with afterburner (142.2 kN emergency) each"
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-su35",
+          "wiki-su35"
+        ]
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 12,
+        "unit": "count",
+        "note": "Four per wing (one wingtip, three underwing), two on the fuselage centreline, one under each engine nacelle. Rosoboronexport quotes up to 14 air-to-air missiles using twin racks.",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "roe-su35",
+          "aft-su35",
+          "wiki-su35"
+        ]
+      },
+      "max_payload_kg": {
+        "value": 8000,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "roe-su35",
+          "fsvts-su35",
+          "aft-su35",
+          "wiki-su35"
+        ]
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Qualitative assessment: Flanker airframe without canards; no quantified signature figure in the sources consulted. With external stores it should be treated as a conventional, non-stealthy fighter."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_IRBIS",
+          "count": 1,
+          "note": "Irbis-E X-band PESA on a two-axis mechanical mount (60 deg electronic, 120 deg with mechanical steering): tracks 30 air targets and engages 8; quoted detection of a 3 m2 target at up to 400 km in a narrow search sector and a 0.01 m2 target at up to 90 km (manufacturer-derived figures via Airforce Technology)."
+        },
+        {
+          "sensor_id": "RU_EO_OLS35",
+          "count": 1,
+          "note": "OLS-35 IRST: acquisition of a non-afterburning target about 50 km head-on / 90 km tail-on; laser rangefinder 20 km air, 30 km ground (Airforce Technology)."
+        },
+        {
+          "sensor_id": "RU_ECM_KHIBINY",
+          "count": 1,
+          "note": "L175M Khibiny-M electronic countermeasures system, wingtip pods."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_GUN_GSH301",
+          "launcher": "internal, starboard wing root",
+          "rounds": {
+            "value": 150,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-su35",
+              "wiki-su35",
+              "redstargr-su35s"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R77",
+          "launcher": "pylons (twin racks possible)",
+          "rounds": {
+            "value": 12,
+            "unit": "count",
+            "note": "R-77-1 / RVV-AE family, stated maximum.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su35"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R37M",
+          "launcher": "centreline / inboard pylons",
+          "rounds": {
+            "value": 2,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su35"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R27",
+          "launcher": "pylons",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "note": "R-27ER/ET, legacy.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su35"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R73",
+          "launcher": "outer pylons / wingtips",
+          "rounds": {
+            "value": 6,
+            "unit": "count",
+            "note": "R-73 / R-74.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su35"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH31",
+          "launcher": "pylons",
+          "rounds": {
+            "value": 6,
+            "unit": "count",
+            "note": "Kh-31A/AD anti-ship or Kh-31P/PD anti-radiation.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su35"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH35",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Kh-35U listed by Wikipedia without a count."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH59MK",
+          "launcher": "pylons",
+          "rounds": {
+            "value": 5,
+            "unit": "count",
+            "note": "Also listed by Airforce Technology and redstar.gr (no count).",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su35"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ARM_KH58",
+          "launcher": "pylons",
+          "rounds": {
+            "value": 5,
+            "unit": "count",
+            "note": "Kh-58UShE. RUSI: Su-35S regularly fired Kh-58 against Ukrainian SAM radars.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su35"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_P800",
+          "launcher": "centreline",
+          "rounds": {
+            "value": 1,
+            "unit": "count",
+            "note": "Brochure option only (air-launched Oniks/Yakhont and Kalibr-A are named by Airforce Technology and Wikipedia); no evidence of service use.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su35"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH29",
+          "launcher": "pylons",
+          "rounds": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su35"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_BOMB_KAB500",
+          "launcher": "pylons",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "note": "KAB-500Kr/L/OD/S-E; alternatively 3 x KAB-1500.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su35"
+            ]
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "CAP_LR",
+          "name": "Long-range air superiority / escort",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "RU_AAM_R37M",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 6
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Analyst assumption within stated maxima (2 R-37M, 12 R-77, 6 R-73/74), leaving the wingtips for Khibiny-M pods. RUSI credits the Su-35S with high lethality using the R-77-1.",
+          "sources": [
+            "wiki-su35",
+            "rusi-air-war-2022"
+          ]
+        },
+        {
+          "id": "ASUW_KH31",
+          "name": "Supersonic anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH31",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Kh-31A/AD stated (maximum six); mix is an analyst assumption.",
+          "sources": [
+            "wiki-su35",
+            "aft-su35"
+          ]
+        },
+        {
+          "id": "ASUW_KH35",
+          "name": "Sea-skimmer anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH35",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Kh-35U is listed for the type without a count; four is an analyst assumption.",
+          "sources": [
+            "wiki-su35"
+          ]
+        },
+        {
+          "id": "ASUW_KH59MK",
+          "name": "Stand-off anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH59MK",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Kh-59MK stated (maximum five); two is an analyst assumption given missile weight.",
+          "sources": [
+            "wiki-su35",
+            "aft-su35"
+          ]
+        },
+        {
+          "id": "SEAD",
+          "name": "Defence suppression",
+          "role": "SEAD",
+          "weapons": [
+            {
+              "weapon_id": "RU_ARM_KH58",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Kh-58 use by Su-35S in Ukraine documented by RUSI; counts are an analyst assumption.",
+          "sources": [
+            "rusi-air-war-2022",
+            "wiki-su35"
+          ]
+        }
+      ],
+      "notes": "Not a Naval Aviation aircraft — it is in the database as the VKS fighter most likely to escort or conduct maritime strike. Strengths: very long legs on internal fuel (3,600 km), a powerful PESA radar with long narrow-sector detection range, a good IRST for passive engagements, R-77-1 and R-37M missiles, thrust vectoring and an integral jamming suite. In Ukraine it has mostly flown high-altitude patrols firing R-77-1 and R-37M at Ukrainian aircraft from within Russian-held airspace and Kh-58/Kh-31P at radars; RUSI rates it as highly effective and lethal against Ukrainian aircraft near the front, while noting Russian fighter crews have been cautious and unable to operate at medium altitude over Ukrainian-held ground because of SAMs. Weaknesses: PESA rather than AESA, large signature, reliance on off-board cueing for the longest-range shots (analyst judgement), and demonstrated vulnerability to long-range SAM ambush (Patriot, May 2023) and to Russian fratricide. Anti-ship use has not been publicly documented in combat; Kh-31A/AD, Kh-35U and Kh-59MK are cleared weapons and the Oniks/Kalibr air-launched options are brochure items only. Most performance figures are manufacturer or export-catalogue figures.",
+      "sources": [
+        "wiki-su35",
+        "aft-su35",
+        "roe-su35",
+        "fsvts-su35",
+        "redstargr-su35s",
+        "rusi-air-war-2022",
+        "wiki-ru-active-aircraft",
+        "wiki-ru-naval-aviation"
+      ]
+    },
+    {
+      "id": "RU_FTR_MIG31",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "MiG-31BM / BSM (interceptor); MiG-31K and MiG-31I (Kinzhal carriers)",
+      "nato_name": "Foxhound",
+      "display_name": "MiG-31BM Foxhound interceptor (and MiG-31K/I Kinzhal carrier)",
+      "variant_modelled": "MiG-31BM with Zaslon-AM radar and R-37M; the MiG-31K/I strike conversion is modelled as a separate loadout because it cannot carry air-to-air missiles",
+      "role": "Two-seat, Mach 2.8 long-range interceptor built to defend very large areas against bombers and cruise missiles, working in datalinked groups. The BM upgrade adds the R-37M very-long-range missile. Naval Aviation flies it from Kamchatka and the Kola Peninsula to cover the SSBN bastions. The MiG-31K (and newer MiG-31I) is a dedicated launch aircraft for the Kh-47M2 Kinzhal air-launched ballistic missile.",
+      "status": {
+        "in_service": {
+          "value": 128,
+          "unit": "count",
+          "min": 85,
+          "max": 247,
+          "note": "All Russian operators, BM/BSM/K. World Air Forces 2025 (via Wikipedia) gives 128, with an alternative source up to 247 including stored/unmodernised airframes; Wikipedia separately gives 85-131 MiG-31BM in Aerospace Forces inventory as of 2020. Naval Aviation: 10 MiG-31B/BS + 22 MiG-31BM (IISS 2022 / 2020 data). MiG-31K: six converted per 2018 reports (CSIS) or ten by May 2018 (Wikipedia); the current number is not public. At least three MiG-31BM confirmed lost by September 2024, two of them in the 15 May 2024 strike on Belbek.",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-ru-active-aircraft",
+            "wiki-mig31"
+          ]
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No new production (about 500 built in the Soviet era); the programme is conversion of stored airframes to BM/BSM/K/I standard, with deliveries of upgraded aircraft continuing as of 2024."
+        },
+        "first_commissioned": 1982,
+        "fleets": "Aerospace Forces interceptor regiments; Naval Aviation — Pacific Fleet at Yelizovo, Kamchatka (865th Fighter Aviation Regiment / 7060th Air Base) and Northern Fleet at Monchegorsk (174th Guards Fighter Aviation Regiment, re-formed 2019). MiG-31K: trials unit at Akhtubinsk",
+        "note": "Year is for the baseline MiG-31. Kinzhal on MiG-31K entered trial service in December 2017; MiG-31I flight tests completed April 2024."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 22.62,
+          "unit": "m",
+          "min": 21.5,
+          "max": 22.62,
+          "note": "Wikipedia 22.62 m (with nose probe); Airforce Technology 21.5 m (21.6 m for the MiG-31E), apparently fuselage only.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mig31",
+            "aft-mig31"
+          ]
+        },
+        "wingspan_m": {
+          "value": 13.46,
+          "unit": "m",
+          "min": 13.45,
+          "max": 14,
+          "note": "Wikipedia 13.456 m; Airforce Technology 13.45 m for the MiG-31E and a rounded 14 m in its table.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-mig31",
+            "aft-mig31"
+          ]
+        },
+        "height_m": {
+          "value": 6.46,
+          "unit": "m",
+          "min": 6.45,
+          "max": 6.6,
+          "note": "Wikipedia 6.456 m; Airforce Technology 6.6 m (6.45 m for the MiG-31E).",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mig31",
+            "aft-mig31"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 21820,
+          "unit": "kg",
+          "min": 21820,
+          "max": 22000,
+          "note": "Airforce Technology 22,000 kg (21,825 kg MiG-31E).",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-mig31",
+            "aft-mig31"
+          ]
+        },
+        "mtow_kg": {
+          "value": 46200,
+          "unit": "kg",
+          "note": "Normal loaded weight about 36,720-41,000 kg.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-mig31",
+            "wiki-mig31"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 3000,
+          "unit": "km/h",
+          "note": "Mach 2.83 at high altitude; 1,500 km/h (Mach 1.23) at low altitude.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-mig31",
+            "wiki-mig31"
+          ]
+        },
+        "max_speed_sea_level_kmh": {
+          "value": 1500,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-mig31",
+            "wiki-mig31"
+          ]
+        },
+        "cruise_speed_kmh": {
+          "value": 2500,
+          "unit": "km/h",
+          "note": "Supersonic cruise at Mach 2.35 — the speed at which the 720 km radius is quoted. Subsonic patrol is flown at about Mach 0.8.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mig31",
+            "aft-mig31"
+          ]
+        },
+        "ceiling_m": {
+          "value": 20600,
+          "unit": "m",
+          "min": 20600,
+          "max": 25000,
+          "note": "Airforce Technology 20,600 m service ceiling; Wikipedia \"25,000 m+\" (dynamic/zoom).",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-mig31",
+            "wiki-mig31"
+          ]
+        },
+        "combat_radius_km": {
+          "value": 720,
+          "unit": "km",
+          "min": 720,
+          "max": 1450,
+          "note": "720 km at Mach 2.35 (supersonic intercept at about 18,000 m); 1,450 km at Mach 0.8 and 10,000 m (Wikipedia). Use 1,450 km for subsonic barrier patrols and Kinzhal carriage.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-mig31",
+            "wiki-mig31"
+          ]
+        },
+        "ferry_range_km": {
+          "value": 3300,
+          "unit": "km",
+          "min": 3000,
+          "max": 3300,
+          "note": "3,300 km ferry (Airforce Technology); 3,000 km with four R-33 and two drop tanks; 5,400 km with one air refuelling.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-mig31",
+            "wiki-mig31"
+          ]
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced figure found."
+        },
+        "g_limit": {
+          "value": 5,
+          "unit": "g",
+          "note": "Not a manoeuvring fighter.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-mig31",
+            "wiki-mig31"
+          ]
+        },
+        "propulsion": "2 x Soloviev D-30F6 afterburning turbofans, 93 kN dry / 152 kN with afterburner each"
+      },
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-mig31",
+          "wiki-mig31"
+        ]
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 8,
+        "unit": "count",
+        "note": "Four semi-recessed stations under the fuselage (R-33 / R-37M) and four underwing pylons; maximum ordnance up to 9,000 kg (Wikipedia). MiG-31K: a single centreline Kinzhal station.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-mig31",
+          "aft-mig31"
+        ]
+      },
+      "max_payload_kg": {
+        "value": 9000,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-mig31"
+        ]
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "Qualitative assessment: very large steel/titanium airframe with big square intakes, flown high and fast; also a very strong infrared source in supersonic cruise."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_ZASLON_M",
+          "count": 1,
+          "note": "Zaslon-AM PESA on the BM. Published figures conflict: detection range raised to 320 km with 24 targets tracked and up to 8 engaged, or 400 km against a 19-20 m2 target with 24 tracked and 6 engaged (both Wikipedia); Airforce Technology says the BM can handle 24 targets simultaneously. Baseline Zaslon: 200 km scan range, 10 tracked, 4 engaged."
+        }
+      ],
+      "fire_control": {
+        "simultaneous_engagements": {
+          "value": 8,
+          "unit": "count",
+          "min": 4,
+          "max": 8,
+          "note": "Baseline Zaslon engages 4; BM figures of 6 or 8 are quoted. A group of MiG-31s shares tracks by datalink — Airforce Technology credits the export MiG-31E with scanning a 900-1,000 km wide front without ground control.",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-mig31",
+            "aft-mig31"
+          ]
+        }
+      },
+      "armament": [
+        {
+          "weapon_id": "RU_GUN_GSH623",
+          "launcher": "internal",
+          "rounds": {
+            "value": 260,
+            "unit": "count",
+            "note": "GSh-6-23M 23 mm rotary cannon. Whether upgraded BM aircraft retain a usable gun is not stated in the sources consulted.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig31"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R37M",
+          "launcher": "semi-recessed fuselage stations",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "note": "MiG-31BM only.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig31"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R33",
+          "launcher": "semi-recessed fuselage stations",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "note": "Legacy long-range SARH missile; the original primary weapon.",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-mig31",
+              "wiki-mig31"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R77",
+          "launcher": "underwing pylons",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "note": "MiG-31BM (R-77 / R-77-1).",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig31",
+              "aft-mig31"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R73",
+          "launcher": "underwing pylons",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "note": "Replaces the older R-60 (four) / R-40TD (two) on the wing pylons.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig31"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ALBM_KINZHAL",
+          "launcher": "centreline (MiG-31K / MiG-31I only)",
+          "rounds": {
+            "value": 1,
+            "unit": "count",
+            "note": "The K conversion removes the air-to-air missile launch equipment, leaving a strike-only aircraft.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig31"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ARM_KH58",
+          "launcher": "underwing pylons",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "note": "Kh-58UShKE listed for the BM; Airforce Technology also names the Kh-31P. No evidence of routine use.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-mig31"
+            ]
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "INTERCEPT_BM",
+          "name": "Very-long-range intercept (MiG-31BM)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "RU_AAM_R37M",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Four R-37M is the stated BM load and R-37M use from MiG-31BM over Ukraine is documented by RUSI; the two R-73 are an analyst assumption (wing pylons often carry drop tanks instead).",
+          "sources": [
+            "wiki-mig31",
+            "rusi-air-war-2022"
+          ]
+        },
+        {
+          "id": "INTERCEPT_BM_FULL",
+          "name": "Maximum air-to-air load (MiG-31BM)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "RU_AAM_R37M",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R77",
+              "count": 4
+            }
+          ],
+          "basis": "Stated maxima for each station group; combination is an analyst assumption.",
+          "sources": [
+            "wiki-mig31"
+          ]
+        },
+        {
+          "id": "INTERCEPT_LEGACY",
+          "name": "Legacy intercept (MiG-31B/BS, older naval aircraft)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "RU_AAM_R33",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Four R-33 is the standard documented load; short-range missiles on unmodernised aircraft were R-60/R-40TD, shown here as R-73 for want of roster ids — analyst simplification.",
+          "sources": [
+            "aft-mig31",
+            "wiki-mig31"
+          ]
+        },
+        {
+          "id": "KINZHAL",
+          "name": "Kinzhal strike (MiG-31K / MiG-31I)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ALBM_KINZHAL",
+              "count": 1
+            }
+          ],
+          "basis": "One Kh-47M2 on the centreline, stated by references; no air-to-air armament in this configuration.",
+          "sources": [
+            "wiki-mig31",
+            "csis-mt-kinzhal"
+          ]
+        }
+      ],
+      "notes": "Interceptor (BM): flies high and fast to give the R-37M maximum kinematic range; RUSI reports the MiG-31BM with the R-37 was highly effective against Ukrainian aircraft near the front from late 2022, typically launching from high altitude inside Russian-controlled airspace where it could not be threatened. It is not a dogfighter (5 g limit) and has a very large radar and infrared signature. Works in datalinked groups sharing radar tracks to cover a wide front (Airforce Technology credits the export MiG-31E with scanning a 900-1,000 km wide area without ground control). In a naval scenario it is the outer layer of bastion air defence against maritime patrol aircraft, bombers, tankers and cruise missiles from Kamchatka and the Kola. Kinzhal carrier (K/I): a separate role — the aircraft is a first stage that releases a 4,300 kg ballistic missile at high speed and altitude; the conversion deletes air-to-air capability. CSIS gives Kinzhal a 1,500-2,000 km reach from the MiG-31K and treats an anti-ship capability as possible but unconfirmed (it was depicted striking ships in the 2018 presentation); there is no public evidence of a demonstrated capability against a moving ship. The MiG-31I adds in-flight refuelling and other changes. Losses: at least three MiG-31BM confirmed by September 2024, including two destroyed on the ground at Belbek (Crimea) on 15 May 2024; later strikes on the MiG-31 bases at Savasleyka and Khotilovo are also reported. Fleet size figures vary widely (85 to about 250) because sources count stored airframes differently.",
+      "sources": [
+        "wiki-mig31",
+        "aft-mig31",
+        "csis-mt-kinzhal",
+        "rusi-air-war-2022",
+        "wiki-ru-active-aircraft",
+        "wiki-ru-naval-aviation"
+      ]
+    },
+    {
+      "id": "RU_STK_SU34",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "STRIKE",
+      "class_name": "Su-34 / Su-34M (Su-34NVO)",
+      "nato_name": "Fullback",
+      "display_name": "Su-34 Fullback strike aircraft",
+      "variant_modelled": "Su-34 series aircraft of the Aerospace Forces; Su-34M differences in notes",
+      "role": "Two-seat side-by-side, long-range tactical bomber derived from the Su-27, the principal Russian strike aircraft and the successor to the Su-24M. Carries the full range of tactical air-to-surface weapons including Kh-31A/AD, Kh-35U and Kh-59MK anti-ship missiles, and is a principal carrier of UMPK glide bombs. Originally also promoted as a shore-based naval strike aircraft (Su-32FN).",
+      "status": {
+        "in_service": {
+          "value": 140,
+          "unit": "count",
+          "min": 140,
+          "max": 163,
+          "note": "About 140 in service including Su-34M as of 22 October 2026 per the Defence Intelligence of Ukraine (a belligerent estimate). World Air Forces 2025 via Wikipedia: 142-163+. Losses since February 2022 per DIU: 43 destroyed and 7 damaged; Oryx had 41 destroyed or damaged by July 2025.",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "pravda-su34-fleet-2026",
+            "wiki-su34",
+            "wiki-ru-active-aircraft"
+          ]
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "In continuous production at an estimated 14-18 aircraft a year (DIU via Ukrainska Pravda); outstanding order quantity is not public."
+        },
+        "first_commissioned": 2014,
+        "fleets": "Aerospace Forces (VKS) bomber regiments in all military districts — not operated by Naval Aviation",
+        "note": "Formally accepted into service 20 March 2014 after deliveries from 2006. 131 operational aircraft had been received by December 2020 (plus seven pre-production); production continues to replace losses."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 23.34,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su34",
+            "wiki-su34"
+          ]
+        },
+        "wingspan_m": {
+          "value": 14.7,
+          "unit": "m",
+          "min": 14.05,
+          "max": 14.7,
+          "note": "Wikipedia 14.7 m (the Flanker-family span); Airforce Technology prints 14.05 m.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su34",
+            "aft-su34"
+          ]
+        },
+        "height_m": {
+          "value": 6.09,
+          "unit": "m",
+          "min": 6.09,
+          "max": 6.36,
+          "note": "Airforce Technology 6.36 m.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su34",
+            "aft-su34"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 22500,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su34"
+          ]
+        },
+        "mtow_kg": {
+          "value": 45100,
+          "unit": "kg",
+          "note": "Normal take-off weight about 39,000-40,000 kg.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su34",
+            "wiki-su34"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1900,
+          "unit": "km/h",
+          "note": "Mach 1.8 at altitude; 1,300 km/h (Mach 1.2) at low altitude.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su34",
+            "wiki-su34"
+          ]
+        },
+        "max_speed_sea_level_kmh": {
+          "value": 1300,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su34",
+            "wiki-su34"
+          ]
+        },
+        "cruise_speed_kmh": {
+          "value": 900,
+          "unit": "km/h",
+          "note": "The mission speed at which Airforce Technology quotes combat radius.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su34"
+          ]
+        },
+        "ceiling_m": {
+          "value": 14000,
+          "unit": "m",
+          "min": 14000,
+          "max": 17000,
+          "note": "Airforce Technology 14,000 m; Wikipedia about 17,000 m. The lower figure is preferred for a loaded bomber.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "aft-su34",
+            "wiki-su34"
+          ]
+        },
+        "combat_radius_km": {
+          "value": 1100,
+          "unit": "km",
+          "min": 600,
+          "max": 1130,
+          "note": "At 900 km/h with a normal 4,000 kg load: 600 km on internal fuel, 1,130 km with external tanks (Airforce Technology). Wikipedia quotes about 1,100 km.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su34",
+            "wiki-su34"
+          ]
+        },
+        "ferry_range_km": {
+          "value": 4500,
+          "unit": "km",
+          "min": 4000,
+          "max": 4500,
+          "note": "With external tanks; Airforce Technology text also gives 4,000 km. Internal fuel about 12,100 kg; up to three 3,000 l external tanks.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su34",
+            "wiki-su34"
+          ]
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced figure."
+        },
+        "g_limit": {
+          "value": 7,
+          "unit": "g",
+          "min": 7,
+          "max": 9,
+          "note": "Airforce Technology 7 g; Wikipedia +9.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "aft-su34",
+            "wiki-su34"
+          ]
+        },
+        "propulsion": "2 x Saturn AL-31FM1 afterburning turbofans, about 132 kN each with afterburner"
+      },
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-su34",
+          "wiki-su34"
+        ]
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 12,
+        "unit": "count",
+        "min": 10,
+        "max": 12,
+        "note": "Wikipedia 12; Airforce Technology 10 (probably excluding the wingtip stations normally occupied by jamming pods).",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-su34",
+          "aft-su34"
+        ]
+      },
+      "max_payload_kg": {
+        "value": 8000,
+        "unit": "kg",
+        "min": 8000,
+        "max": 14000,
+        "note": "Airforce Technology: 8,000 kg maximum, 4,000 kg normal. Wikipedia quotes 12,000-14,000 kg, which is not supported by the B-grade source.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-su34",
+          "wiki-su34"
+        ]
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Qualitative assessment: Flanker-sized airframe with canards, broad flattened nose and heavy external stores."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_V004",
+          "count": 1,
+          "note": "V004 passive electronically scanned radar (Airforce Technology: a Leninets passive phased array with terrain-following/avoidance modes): up to 200-250 km against large surface targets and up to 120 km against fighter-size targets (Wikipedia)."
+        },
+        {
+          "sensor_id": "RU_ECM_KHIBINY",
+          "count": 1,
+          "note": "Khibiny ECM system; SAP-14 / SAP-518 jammers and the L150 Pastel radar warning receiver are also listed, together with a rear-facing Kopyo-DL warning radar (Wikipedia)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_GUN_GSH301",
+          "launcher": "internal",
+          "rounds": {
+            "value": 180,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-su34",
+              "wiki-su34"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH31",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Kh-31A/AD anti-ship and Kh-31P/PD anti-radiation listed; maximum count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH35",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Kh-35U listed; count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH59MK",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Kh-59ME/MK/MK2 listed; count not found."
+          },
+          "note": "RUSI: the Su-34 fleet regularly fired Kh-29 and Kh-59 stand-off missiles at fixed targets in Ukraine."
+        },
+        {
+          "weapon_id": "RU_ARM_KH58",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Listed; count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH29",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Listed; count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_P800",
+          "launcher": "centreline",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "P-800 Oniks is listed by Wikipedia as \"not officially in service\" on the type, and Kh-41 Moskit as an option; treat both as unfielded."
+          }
+        },
+        {
+          "weapon_id": "RU_ALBM_KINZHAL",
+          "launcher": "centreline",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Wikipedia lists Kh-47M2 among Su-34 weapons; no count and no confirmation in better sources."
+          }
+        },
+        {
+          "weapon_id": "RU_BOMB_UMPK",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "FAB-250/500/1500/3000 with UMPK glide-and-guidance kits; count per sortie not found in the sources consulted."
+          }
+        },
+        {
+          "weapon_id": "RU_BOMB_KAB500",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "KAB-500 and KAB-1500 guided bombs listed; count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R77",
+          "launcher": "outer pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "R-77 (RVV-AE) listed for self-defence; count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R73",
+          "launcher": "outer pylons / wingtips",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Listed; count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R27",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Listed; count not found."
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASUW_KH31",
+          "name": "Supersonic anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH31",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Weapon type source-listed; counts are an analyst assumption.",
+          "sources": [
+            "wiki-su34"
+          ]
+        },
+        {
+          "id": "ASUW_KH35",
+          "name": "Sea-skimmer anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH35",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Weapon type source-listed; counts are an analyst assumption.",
+          "sources": [
+            "wiki-su34"
+          ]
+        },
+        {
+          "id": "STANDOFF_KH59",
+          "name": "Stand-off missile strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH59MK",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Kh-59 family use by Su-34 documented by RUSI; counts are an analyst assumption.",
+          "sources": [
+            "rusi-air-war-2022",
+            "wiki-su34"
+          ]
+        },
+        {
+          "id": "GLIDE_BOMB",
+          "name": "UMPK glide-bomb strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_BOMB_UMPK",
+              "count": 4
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "UMPK carriage on Su-34 is source-listed (FAB-250/500/1500/3000 kits); four 500 kg-class bombs is an analyst assumption.",
+          "sources": [
+            "wiki-su34"
+          ]
+        },
+        {
+          "id": "SEAD",
+          "name": "Anti-radiation",
+          "role": "SEAD",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH31",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_ARM_KH58",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Weapon types source-listed; mix is an analyst assumption.",
+          "sources": [
+            "wiki-su34"
+          ]
+        }
+      ],
+      "notes": "The most important Russian tactical strike aircraft and, by weapon clearance, a capable maritime striker: the V004 radar is quoted at 200-250 km against large surface targets, and Kh-31A/AD, Kh-35U and Kh-59MK are all listed weapons. It is nevertheless a VKS aircraft with no dedicated naval regiments; the Su-32FN shore-based naval variant was only a 1990s proposal. Employment in Ukraine: early low-level bombing proved prohibitively costly and stopped by April 2022; the fleet then fired Kh-29/Kh-59 stand-off missiles at fixed targets (RUSI). UMPK glide kits for FAB-250/500/1500/3000 bombs are listed for the type; release from altitude at stand-off range, outside short- and medium-range SAM cover, is the pattern to model (analyst description, not taken from a source consulted here). Su-34M (Su-34NVO) has updated avionics, a wider weapon set and can carry reconnaissance pods (UKR-RT electronic intelligence listed); an armed-reconnaissance version reportedly entered service in July 2025. Attrition is heavy: Ukrainian intelligence counts 43 destroyed and 7 damaged to October 2026, roughly 2.5-3 years of production at 14-18 a year, though many individual Ukrainian claims are unverified. Published payload figures vary widely (8,000 kg in the better source against 12,000-14,000 kg elsewhere), as do ceiling and g-limit; see the individual datums.",
+      "sources": [
+        "wiki-su34",
+        "aft-su34",
+        "pravda-su34-fleet-2026",
+        "rusi-air-war-2022",
+        "wiki-ru-active-aircraft"
+      ]
+    },
+    {
+      "id": "RU_STK_SU24M",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "STRIKE",
+      "class_name": "Su-24M / Su-24M2 (strike) and Su-24MR (reconnaissance)",
+      "nato_name": "Fencer-D (Su-24M) / Fencer-E (Su-24MR)",
+      "display_name": "Su-24M/MR Fencer (Naval Aviation)",
+      "variant_modelled": "Su-24M with PNS-M nav/attack system (SVP-24 Gefest fitted from 2013); Su-24MR described in notes",
+      "role": "Two-seat side-by-side, variable-geometry low-level strike aircraft of the 1970s-80s. In Naval Aviation it is the legacy maritime strike and reconnaissance type of the fleet assault regiments, being replaced by the Su-30SM; the Su-24MR is an unarmed tactical reconnaissance version with side-looking radar, IR and camera sensors.",
+      "status": {
+        "in_service": {
+          "value": 40,
+          "unit": "count",
+          "note": "Naval Aviation only, and an upper bound: \"up to 30 Su-24M plus 10 Su-24MR\" in 2024 per Wikipedia. Serviceable numbers are lower; the Black Sea Fleet squadron lost five destroyed and three damaged at Saki on 9 August 2022 (Militarnyi) and the type is being replaced by Su-30SM. The Aerospace Forces separately list about 260 Su-24M/M2 (World Air Forces 2025 via Wikipedia), a figure that includes many aircraft of doubtful serviceability.",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-su24"
+          ]
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "note": "Long out of production; the last Su-24M2 upgrades were handed over in 2009. Being replaced by the Su-34 (VKS) and Su-30SM (Navy).",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su24"
+          ]
+        },
+        "first_commissioned": null,
+        "fleets": "Black Sea Fleet — 43rd Naval Assault Aviation Regiment, Saki (Su-24M/MR); Baltic Fleet — 4th Guards Naval Assault Aviation Regiment, Chernyakhovsk (Su-24M); Northern Fleet — 98th Guards Composite Aviation Regiment, Monchegorsk (Su-24M/MR). Unit holdings per a 2019 order of battle.",
+        "note": "Service-entry year for the Su-24M was not found in the sources consulted and is left null rather than quoted from memory."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 22.67,
+          "unit": "m",
+          "min": 22.53,
+          "max": 22.67,
+          "note": "Airforce Technology 22.67 m (Su-24M); Wikipedia 22.53 m (Su-24MK).",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su24",
+            "wiki-su24"
+          ]
+        },
+        "wingspan_m": {
+          "value": 17.64,
+          "unit": "m",
+          "note": "Fully spread. Fully swept: 10.36-10.37 m.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-su24",
+            "aft-su24"
+          ]
+        },
+        "wingspan_swept_m": {
+          "value": 10.37,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-su24",
+            "aft-su24"
+          ]
+        },
+        "height_m": {
+          "value": 6.19,
+          "unit": "m",
+          "min": 5.92,
+          "max": 6.19,
+          "note": "Airforce Technology 5.92 m.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su24",
+            "aft-su24"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 22300,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su24"
+          ]
+        },
+        "mtow_kg": {
+          "value": 39700,
+          "unit": "kg",
+          "min": 39700,
+          "max": 43755,
+          "note": "Airforce Technology 39,700 kg (Su-24M; normal 35,910 kg); Wikipedia 43,755 kg (Su-24MK maximum; gross 38,040 kg).",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su24",
+            "wiki-su24"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1550,
+          "unit": "km/h",
+          "min": 1550,
+          "max": 1654,
+          "note": "Airforce Technology 1,550 km/h at 11 km; Wikipedia 1,654 km/h (Mach 1.6). Sea level: 1,315-1,340 km/h.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su24",
+            "wiki-su24"
+          ]
+        },
+        "max_speed_sea_level_kmh": {
+          "value": 1340,
+          "unit": "km/h",
+          "min": 1315,
+          "max": 1340,
+          "note": "Wikipedia 1,315 km/h (Mach 1.06).",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su24",
+            "wiki-su24"
+          ]
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No sourced cruise figure."
+        },
+        "ceiling_m": {
+          "value": 11000,
+          "unit": "m",
+          "note": "FAS (2000) lists 16,500 m, which is out of line with both other sources.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "aft-su24",
+            "wiki-su24"
+          ]
+        },
+        "combat_radius_km": {
+          "value": 615,
+          "unit": "km",
+          "note": "Lo-lo-lo attack with 3,000 kg of ordnance and external tanks. A hi-lo-hi profile gives materially more; no sourced figure found.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su24"
+          ]
+        },
+        "ferry_range_km": {
+          "value": 2775,
+          "unit": "km",
+          "min": 2775,
+          "max": 3055,
+          "note": "Wikipedia 2,775 km; Airforce Technology 3,055 km with external tanks (two 3,000 l and one 2,000 l). Air-refuelling probe fitted.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-su24",
+            "aft-su24"
+          ]
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "g_limit": {
+          "value": 6,
+          "unit": "g",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-su24"
+          ]
+        },
+        "propulsion": "2 x Lyulka AL-21F-3A afterburning turbojets, 75 kN dry / 109.8 kN (11,200 kgf) with afterburner each"
+      },
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "aft-su24",
+          "wiki-su24",
+          "fas-su24"
+        ]
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 9,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-su24"
+        ]
+      },
+      "max_payload_kg": {
+        "value": 8000,
+        "unit": "kg",
+        "note": "Normal combat load 3,000 kg.",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "aft-su24",
+          "fas-su24",
+          "wiki-su24"
+        ]
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Qualitative assessment: 1970s swing-wing bomber with slab-sided fuselage and external stores."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_ORION_A",
+          "count": 1,
+          "note": "Orion-A attack radar with separate Relyef terrain-clearance radar (PNS-M system); Kaira-24 laser/TV designator on the Su-24M. No published detection ranges found."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_GUN_GSH623",
+          "launcher": "internal",
+          "rounds": {
+            "value": 500,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-su24",
+              "aft-su24"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH31",
+          "launcher": "wing-glove / fuselage pylons",
+          "rounds": {
+            "value": 2,
+            "unit": "count",
+            "note": "Kh-31P anti-radiation (up to two; Airforce Technology prints a 180 km range) or Kh-31A anti-ship (listed by Wikipedia; standard on Su-24M2).",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-su24",
+              "wiki-su24"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ARM_KH58",
+          "launcher": "wing-glove pylons",
+          "rounds": {
+            "value": 2,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-su24",
+              "wiki-su24"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH59MK",
+          "launcher": "wing-glove pylons",
+          "rounds": {
+            "value": 2,
+            "unit": "count",
+            "note": "Two Kh-59/Kh-59ME TV-command missiles (range quoted 90 km); Kh-59MK anti-ship version cleared on Su-24M2 only.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "aft-su24",
+              "wiki-su24"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH29",
+          "launcher": "pylons",
+          "rounds": {
+            "value": 3,
+            "unit": "count",
+            "note": "Kh-29L/T. Also up to four Kh-25ML.",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-su24",
+              "wiki-su24"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_BOMB_KAB500",
+          "launcher": "pylons",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "KAB-500Kr/L/OD/S-E and KAB-1500Kr/L listed; count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_BOMB_FAB",
+          "launcher": "pylons and fuselage racks",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "7.5-8 t of free-fall bombs, up to six rocket pods or three gun pods (Airforce Technology); individual counts not published there."
+          }
+        },
+        {
+          "weapon_id": "RU_AAM_R73",
+          "launcher": "outer wing pylons",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "note": "Self-defence: R-60MK (four) or R-73E (four) per Wikipedia; Airforce Technology says up to two R-60.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-su24"
+            ]
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASUW_KH31",
+          "name": "Anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH31",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Two Kh-31 is the source-stated carriage (given for Kh-31P); the Kh-31A anti-ship fit is assumed identical. Self-defence missiles are an analyst assumption.",
+          "sources": [
+            "aft-su24",
+            "wiki-su24"
+          ]
+        },
+        {
+          "id": "SEAD",
+          "name": "Anti-radiation",
+          "role": "SEAD",
+          "weapons": [
+            {
+              "weapon_id": "RU_ARM_KH58",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Two Kh-58 stated by references.",
+          "sources": [
+            "aft-su24",
+            "wiki-su24"
+          ]
+        },
+        {
+          "id": "STRIKE_PGM",
+          "name": "Precision strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH29",
+              "count": 2
+            },
+            {
+              "weapon_id": "RU_BOMB_KAB500",
+              "count": 2
+            }
+          ],
+          "basis": "Weapon types and Kh-29 maximum (three) are source-stated; mix is an analyst assumption.",
+          "sources": [
+            "aft-su24",
+            "wiki-su24"
+          ]
+        },
+        {
+          "id": "STRIKE_BOMB",
+          "name": "Free-fall bombing with SVP-24",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_BOMB_FAB",
+              "count": 6
+            }
+          ],
+          "basis": "Analyst assumption equal to the 3,000 kg normal combat load in 500 kg bombs; maximum is 7.5-8 t.",
+          "sources": [
+            "aft-su24"
+          ]
+        },
+        {
+          "id": "RECON_MR",
+          "name": "Su-24MR reconnaissance",
+          "role": "RECON",
+          "weapons": [
+            {
+              "weapon_id": "RU_AAM_R73",
+              "count": 2
+            }
+          ],
+          "basis": "Su-24MR carries no strike weapons (sensor fit: Shtik side-looking radar, Aist-M TV, Zima infrared, panoramic cameras); self-defence missiles are an analyst assumption.",
+          "sources": [
+            "wiki-su24"
+          ]
+        }
+      ],
+      "notes": "A low-level, terrain-following penetrator from the Cold War: fast on the deck, good payload (8 t maximum, 3 t normal), but short-ranged with a useful load (about 615 km lo-lo-lo), with 1970s sensors, no stand-off anti-ship weapon beyond the Kh-31A, and little self-defence beyond jammers and short-range IR missiles. The SVP-24 Gefest computer, fitted from 2013, improved free-fall bombing accuracy. In Naval Aviation its maritime roles are anti-ship strike with Kh-31A, defence suppression with Kh-31P/Kh-58 and, with the Su-24MR, radar/IR/photo reconnaissance of surface groups. Peacetime use that matters for scenario design: Russian Su-24s are the aircraft that flew close low passes over US destroyers — USS Ross in the Black Sea (May 2015) and USS Donald Cook in the Baltic (April 2016, within about 30 m). Combat record: a Russian Su-24M was shot down by Turkish F-16s near the Syrian border on 24 November 2015; in the Ukraine war the type has suffered losses in the air and on the ground, including five destroyed and three damaged at Saki on 9 August 2022, gutting the Black Sea Fleet squadron. Treat remaining naval aircraft as a declining, second-line force largely supplanted by Su-30SM. FAS data (2000) for this type is internally inconsistent and was used only to corroborate payload.",
+      "sources": [
+        "wiki-su24",
+        "aft-su24",
+        "fas-su24",
+        "militarnyi-43rd-su30sm-2025",
+        "wiki-ru-naval-aviation",
+        "wiki-ru-active-aircraft"
+      ]
+    },
+    {
+      "id": "RU_BMR_TU22M3",
+      "country": "RU",
+      "kind": "aircraft",
+      "type": "BOMBER",
+      "class_name": "Tu-22M3 / Tu-22M3M",
+      "nato_name": "Backfire-C",
+      "display_name": "Tu-22M3 Backfire-C bomber",
+      "variant_modelled": "Tu-22M3 as in service (PN-A radar family, Kh-22 / Kh-32, no refuelling probe); Tu-22M3M upgrade in notes",
+      "role": "Supersonic variable-geometry medium bomber and missile carrier, the classic Soviet anti-carrier strike aircraft. Launches Kh-22 / Kh-32 heavy supersonic missiles against ships or land targets from several hundred kilometres and can also carry up to 24 t of free-fall bombs or mines. Since 2011 all aircraft belong to Long-Range Aviation, which retains the maritime strike mission.",
+      "status": {
+        "in_service": {
+          "value": 55,
+          "unit": "count",
+          "min": 41,
+          "max": 60,
+          "note": "Airframes on strength, not serviceable aircraft. IISS Military Balance 2025: 55 Tu-22M3 (57 in the 2024 edition) as relayed by Wikipedia; FlightGlobal World Air Forces 2026 lists 56 (seen in search results); TWZ: about 60 at the start of the 2022 invasion; Defense Express via Euromaidan Press: 41 nominal. Confirmed losses after the IISS 2025 count include at least four destroyed at Belaya on 1 June 2025 (Ukraine claims 12 across three bases) and a crash on 15 June 2026, so the true airframe count is probably about 50. Operable aircraft are far fewer: Ukrainian intelligence estimated 27 in 2023 and Defense Express 9-10 in mid-2026 (both adversary estimates).",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-tu22m",
+            "wiki-ru-active-aircraft",
+            "twz-spiderweb-bombers-2025",
+            "euromaidan-tu22m3-2026"
+          ]
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "note": "Production ended in 1993 (268 Tu-22M3 built per TWZ); no replacement programme. The Tu-22M3M upgrade was planned for up to 30 aircraft but only two prototypes are documented as flown (2018, 2020) and progress is slow.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "twz-spiderweb-bombers-2025",
+            "euromaidan-tu22m3-2026"
+          ]
+        },
+        "first_commissioned": 1983,
+        "fleets": "Long-Range Aviation (VKS): 40th Mixed Aviation Regiment, Olenya (Kola); 200th Heavy Bomber Aviation Regiment, Belaya (Irkutsk); 52nd Heavy Bomber Aviation Regiment, Shaykovka (Kaluga); training centre at Dyagilevo (Ryazan)",
+        "note": "Naval Aviation Tu-22M3 regiments (Northern Fleet at Olenya, Pacific Fleet at Kamenny Ruchey) were transferred to Long-Range Aviation in 2011. Tu-22M3 first flew 20 June 1977 and entered the inventory in 1983."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 42.46,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-tu22m",
+            "wiki-tu22m"
+          ]
+        },
+        "wingspan_m": {
+          "value": 34.28,
+          "unit": "m",
+          "note": "Fully spread (20 deg sweep). Fully swept (65 deg): 23.3 m.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-tu22m",
+            "wiki-tu22m"
+          ]
+        },
+        "wingspan_swept_m": {
+          "value": 23.3,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-tu22m",
+            "wiki-tu22m"
+          ]
+        },
+        "height_m": {
+          "value": 11.05,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-tu22m",
+            "wiki-tu22m"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 58000,
+          "unit": "kg",
+          "min": 53500,
+          "max": 58000,
+          "note": "FAS table 53,500 kg (variant attribution unclear).",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-tu22m",
+            "fas-tu22m"
+          ]
+        },
+        "mtow_kg": {
+          "value": 126000,
+          "unit": "kg",
+          "min": 126000,
+          "max": 126400,
+          "note": "126,400 kg with rocket-assisted take-off (FAS quotes this as the maximum). Normal 112,000 kg; internal fuel 54,000 kg.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-tu22m",
+            "fas-tu22m"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2000,
+          "unit": "km/h",
+          "min": 1997,
+          "max": 2300,
+          "note": "Wikipedia 1,997 km/h (Mach 1.88) at 9,140 m; FAS 2,300 km/h. With external Kh-22s the usable dash speed is lower.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-tu22m",
+            "fas-tu22m"
+          ]
+        },
+        "cruise_speed_kmh": {
+          "value": 900,
+          "unit": "km/h",
+          "note": "FAS table value; variant attribution in the table is unclear.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "fas-tu22m"
+          ]
+        },
+        "ceiling_m": {
+          "value": 13300,
+          "unit": "m",
+          "min": 13300,
+          "max": 14000,
+          "note": "FAS 14,000 m.",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-tu22m",
+            "fas-tu22m"
+          ]
+        },
+        "combat_radius_km": {
+          "value": 2500,
+          "unit": "km",
+          "min": 2500,
+          "max": 5000,
+          "note": "Wikipedia: 2,500 km with a typical 10,000 kg load (profile unstated; described as \"combat range\"). Cold War US estimates of unrefuelled Backfire radius were much higher — 3,360-3,960 km (CIA) and 4,000-5,000 km (DIA) per FAS — and were the subject of the SALT dispute. Use the lower figure; a three-missile overload or a supersonic dash cuts it further.",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-tu22m",
+            "fas-tu22m"
+          ]
+        },
+        "ferry_range_km": {
+          "value": 7000,
+          "unit": "km",
+          "min": 6800,
+          "max": 7000,
+          "note": "6,800 km range / about 7,000 km ferry. No in-flight refuelling: probes were removed under the SALT II understanding (the Tu-22M3M is to restore them).",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-tu22m",
+            "wiki-tu22m"
+          ]
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "propulsion": "2 x Kuznetsov NK-25 afterburning turbofans, 247.9 kN (25,000 kgf) each with afterburner"
+      },
+      "crew": {
+        "value": 4,
+        "unit": "count",
+        "note": "Pilot, co-pilot, navigator, weapon systems officer.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-tu22m",
+          "wiki-tu22m"
+        ]
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No single published hardpoint count found. Missile stations: three for Kh-22 / Kh-32 (in the weapons bay and on wing pylons, per Wikipedia); plus the internal bomb bay and external bomb racks."
+      },
+      "max_payload_kg": {
+        "value": 24000,
+        "unit": "kg",
+        "note": "Maximum; FAS gives 6,000 kg as the normal load.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-tu22m",
+          "wiki-tu22m"
+        ]
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "Qualitative assessment: 42 m bomber with large intakes and very large externally carried missiles."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_PNA",
+          "count": 1,
+          "note": "PN-A / PN-AD navigation-attack radar family used to find and designate ship targets for the Kh-22; the Tu-22M3M replaces it with the NV-45 phased-array radar (first flown 2008; four aircraft refitted 2014-15 per Butowski via Wikipedia). No published detection ranges found in the sources consulted."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "RU_GUN_GSH23",
+          "launcher": "remotely controlled tail turret",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "One twin-barrel 23 mm GSh-23; ammunition count not found."
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH22",
+          "launcher": "weapons-bay station and wing pylons",
+          "rounds": {
+            "value": 3,
+            "unit": "count",
+            "note": "Maximum (overload) carriage.",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "fas-tu22m",
+              "wiki-tu22m"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ASM_KH32",
+          "launcher": "as Kh-22",
+          "rounds": {
+            "value": 3,
+            "unit": "count",
+            "note": "Kh-32 uses the Kh-22 airframe; Wikipedia associates it with the Tu-22M3M, though missiles built in 2023 have been recovered in Ukraine, implying use from aircraft in the operational fleet.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-tu22m",
+              "wiki-kh32"
+            ]
+          }
+        },
+        {
+          "weapon_id": "RU_ALBM_KINZHAL",
+          "launcher": "external",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Up to four Kinzhal are attributed to the Tu-22M3M (Wikipedia); TASS in 2018 claimed a range above 3,000 km from the Tu-22M3 (CSIS). No evidence of operational carriage."
+          }
+        },
+        {
+          "weapon_id": "RU_BOMB_FAB",
+          "launcher": "internal bay and external racks",
+          "rounds": {
+            "value": 69,
+            "unit": "count",
+            "note": "69 x FAB-250, or up to 18 x FAB-500, or 8 x FAB-1500; sea mines can be carried instead. FAS: 24,000 kg of 250-9,000 kg free-fall bombs.",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-tu22m"
+            ]
+          }
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASUW_LONG",
+          "name": "Long-range anti-ship strike (one missile)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH22",
+              "count": 1
+            }
+          ],
+          "basis": "Analyst assumption: a single centreline missile is the maximum-radius fit; count is not from a source consulted in this task.",
+          "sources": [
+            "wiki-tu22m",
+            "fas-tu22m"
+          ]
+        },
+        {
+          "id": "ASUW_STANDARD",
+          "name": "Anti-ship strike (two missiles)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH22",
+              "count": 2
+            }
+          ],
+          "basis": "Analyst assumption for a medium-radius sortie using the wing pylons; maximum is three.",
+          "sources": [
+            "wiki-tu22m",
+            "fas-tu22m"
+          ]
+        },
+        {
+          "id": "ASUW_MAX",
+          "name": "Anti-ship strike, overload (three missiles)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH22",
+              "count": 3
+            }
+          ],
+          "basis": "Stated maximum (FAS, Wikipedia); short-radius only.",
+          "sources": [
+            "fas-tu22m",
+            "wiki-tu22m"
+          ]
+        },
+        {
+          "id": "ASUW_KH32",
+          "name": "Anti-ship strike with Kh-32",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_ASM_KH32",
+              "count": 2
+            }
+          ],
+          "basis": "Up to three Kh-32 stated for the Tu-22M3M; two is an analyst assumption.",
+          "sources": [
+            "wiki-tu22m",
+            "wiki-kh32"
+          ]
+        },
+        {
+          "id": "BOMB",
+          "name": "Conventional bombing",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "RU_BOMB_FAB",
+              "count": 69
+            }
+          ],
+          "basis": "Stated typical maximum of 69 x FAB-250 (alternatively 8 x FAB-1500).",
+          "sources": [
+            "wiki-tu22m"
+          ]
+        }
+      ],
+      "notes": "Doctrine (general description of the Soviet-era concept): the Backfire regiment attack on a carrier group is the scenario this aircraft was built for — a large formation runs in at high subsonic or supersonic speed, uses its own radar (and outside cueing from maritime reconnaissance aircraft, satellites or submarines) to find the formation, and releases Kh-22s from high altitude at several hundred kilometres before turning away. FAS notes that a significant share of the force was targeted on US naval vessels and that many aircraft served with the naval air arm until the 2011 transfer. Limits that matter for a simulation: (1) it needs a targeting solution before launch and the legacy radar/missile seeker combination is old and jammable — the Kh-32 was developed partly because the Kh-22 seeker operates on fixed frequencies; (2) no in-flight refuelling on the standard aircraft, so radius is a hard constraint and falls sharply with two or three missiles; (3) the carrier aircraft is large, non-stealthy and must fly high to get maximum missile range, which exposes it to long-range fighters and SAMs before release; (4) defensive armament is a single tail gun plus electronic countermeasures. Force state: no production since 1993, slow Tu-22M3M upgrade (new NV-45 radar, SVP-24-22 computer, about 80% new avionics, restored refuelling probe, Kh-32 and possibly Kinzhal), limited spares, and steady attrition — a bomber damaged at Dyagilevo (December 2022), one destroyed at Soltsy-2 (August 2023), one lost near Stavropol on 19 April 2024 (Ukraine claims an S-200 shootdown; Russia a malfunction), at least four destroyed at Belaya in the Ukrainian drone operation of 1 June 2025, and crashes in Irkutsk Oblast including 15 June 2026. In the Ukraine war the type has been used to fire Kh-22 / Kh-32 at land targets — inaccurate in that role (TWZ); no anti-ship use was reported in the sources consulted. A realistic 2026 regiment-scale raid is probably beyond the serviceable force; raids of four to eight aircraft are a more defensible planning figure (analyst judgement, not a sourced number).",
+      "sources": [
+        "wiki-tu22m",
+        "fas-tu22m",
+        "twz-spiderweb-bombers-2025",
+        "euromaidan-tu22m3-2026",
+        "wiki-kh32",
+        "csis-mt-kinzhal",
+        "wiki-ru-active-aircraft",
+        "wiki-ru-naval-aviation"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-su33",
+      "title": "Sukhoi Su-33",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-33",
+      "published": "2026-11-20",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aerospaceweb-su33",
+      "title": "Sukhoi Su-33 (Su-27K) Flanker-D naval air superiority fighter — data",
+      "publisher": "Aerospaceweb.org",
+      "url": "https://aerospaceweb.org/aircraft/fighter/su33/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "defencetalk-su33",
+      "title": "Sukhoi-33 Naval Flanker",
+      "publisher": "DefenceTalk",
+      "url": "https://defencetalk.com/sukhoi-33-naval-flanker-27242",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-mig29k",
+      "title": "Mikoyan MiG-29K",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29K",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-mig29k",
+      "title": "MiG-29K carrier-based multirole fighter",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/mig-29k/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-su30",
+      "title": "Sukhoi Su-30 (article reached via the Su-30SM title)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-30SM",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-su30sm",
+      "title": "Su-30SM multirole fighter aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/su-30sm-multirole-fighter-aircraft/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-su30sm2-navy-2025",
+      "title": "Russia fields latest Su-30SM2 fighters to Naval Aviation as strikes increase over Ukraine",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/focus-analysis-conflicts/army/conflicts-in-the-world/russia-ukraine-war-2022/russia-fields-latest-su-30sm2-fighters-to-naval-aviation-as-strikes-increase-over-ukraine",
+      "published": "2025-11-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "militarnyi-43rd-su30sm-2025",
+      "title": "Russia Lost More Than Half of Su-30SMs in the 43rd Air Regiment of the Black Sea Fleet Since 2022",
+      "publisher": "Militarnyi",
+      "url": "https://militarnyi.com/en/news/russia-lost-more-than-half-of-su-30sms-in-the-43rd-air-regiment-of-the-black-sea-fleet-since-2022/",
+      "published": "2025-08-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-su35",
+      "title": "Sukhoi Su-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-35",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-su35",
+      "title": "Su-35 Flanker-E multirole fighter",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/Su-35/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "roe-su35",
+      "title": "Su-35 multipurpose super-manoeuvrable fighter (export catalogue page)",
+      "publisher": "Rosoboronexport",
+      "url": "https://roe.ru/en/production/multipurpose-fighters-and-fighter-bombers/su-35/",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A",
+      "note": "Direct fetch failed on the site TLS certificate; the figures cited (34,500 kg MTOW, 8,000 kg payload, 12 hardpoints / up to 14 AAMs, 3,600 km range) were read from the web-search result summary of this page, not from the page itself. Export-brochure figures."
+    },
+    {
+      "id": "fsvts-su35",
+      "title": "Su-35 multirole fighter (catalogue entry)",
+      "publisher": "Federal Service for Military-Technical Cooperation of Russia (FSVTS)",
+      "url": "https://esp.fsvts.gov.ru/catalog/680.en.html",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A",
+      "note": "Direct fetch timed out; the figures cited (34,500 kg, 8,000 kg, 3,600 km at altitude, 1,580 km at low altitude) were read from the web-search result summary of this page. Export-catalogue figures."
+    },
+    {
+      "id": "redstargr-su35s",
+      "title": "Su-35S multipurpose fighter",
+      "publisher": "redstar.gr",
+      "url": "https://www.redstar.gr/en/russian-aerial-means/aircraft/sukhoi/su-35s-multipurpose-fighter.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-mig31",
+      "title": "Mikoyan MiG-31",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-mig31",
+      "title": "MiG-31 Foxhound interceptor aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/mig-31/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "csis-mt-kinzhal",
+      "title": "Kh-47M2 Kinzhal",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/kinzhal/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "wiki-su34",
+      "title": "Sukhoi Su-34",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-34",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-su34",
+      "title": "Su-34 (Su-27IB) Fullback fighter bomber",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/su34/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "pravda-su34-fleet-2026",
+      "title": "Ukrainian intelligence reveals the size of Russia's Su-34 fighter-bomber fleet",
+      "publisher": "Ukrainska Pravda",
+      "url": "https://www.pravda.com.ua/eng/news/2026/10/29/8060288/",
+      "published": "2026-10-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-su24",
+      "title": "Sukhoi Su-24",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-su24",
+      "title": "Su-24 Fencer strike aircraft / Su-24M front-line bomber",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/su24/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-su24",
+      "title": "Su-24 FENCER (Sukhoi)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/row/su-24.htm",
+      "published": "2000-06",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-tu22m",
+      "title": "Tupolev Tu-22M",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-22M",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-tu22m",
+      "title": "Tu-22M BACKFIRE (Tupolev)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/bomber/tu-22m.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-spiderweb-bombers-2025",
+      "title": "What Ukraine's Unprecedented Drone Attack Means For Russia's Bomber Force",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/what-ukraines-unprecedented-drone-attack-means-for-russian-bomber-force",
+      "published": "2025-06-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "euromaidan-tu22m3-2026",
+      "title": "Russia started war with 41 Tu-22M3 irreplaceable bombers. It may have nine left",
+      "publisher": "Euromaidan Press (citing Defense Express)",
+      "url": "https://euromaidanpress.com/2026/06/16/russia-started-war-with-41-tu-22m3-irreplaceble-bombers-it-may-have-nine-left/",
+      "published": "2026-06-16",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "rusi-air-war-2022",
+      "title": "The Russian Air War and Ukrainian Requirements for Air Defence (summary page)",
+      "publisher": "RUSI (Bronk, Reynolds, Watling)",
+      "url": "https://www.rusi.org/explore-our-research/publications/special-resources/russian-air-war-and-ukrainian-requirements-air-defence",
+      "published": "2022-11-07",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "wiki-ru-active-aircraft",
+      "title": "List of active Russian military aircraft",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_active_Russian_military_aircraft",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-naval-aviation",
+      "title": "Russian Naval Aviation",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_Naval_Aviation",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-100th-regiment",
+      "title": "100th Independent Shipborne Fighter Aviation Regiment",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/100th_Independent_Shipborne_Fighter_Aviation_Regiment",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-severomorsk3",
+      "title": "Severomorsk-3 (air base)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Severomorsk-3_(air_base)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "maritime-exec-kuznetsov-2025",
+      "title": "Russia May Scrap its First and Only Aircraft Carrier",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/russia-may-scrap-its-first-and-only-aircraft-carrier",
+      "published": "2025-07-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "moscowtimes-kuznetsov-2025",
+      "title": "Russia Weighs Scrapping Its Only Aircraft Carrier After Years of Restoration Delays",
+      "publisher": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2025/07/11/russia-weighs-scrapping-its-only-aircraft-carrier-after-years-restoration-delays-a89776",
+      "published": "2025-07-11",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "19fortyfive-kuznetsov-2026",
+      "title": "Russia's Only Aircraft Carrier Will Likely Be Sold or Scrapped — Moscow May Never Operate a Carrier Again",
+      "publisher": "19FortyFive",
+      "url": "https://www.19fortyfive.com/2026/04/russias-only-aircraft-carrier-will-likely-be-sold-or-scrapped-moscow-may-never-operate-a-carrier-again/",
+      "published": "2026-04-03",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kh32",
+      "title": "Kh-32",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kh-32",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}
