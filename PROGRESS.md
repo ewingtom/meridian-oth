@@ -15,12 +15,13 @@ Branch: `real-fleets-database` (nothing pushed, no PR). Newest entries at the bo
 | Stage | State |
 |---|---|
 | Schema, roster, validator | done |
-| Russia research + judge + fix | running (platforms, strike and air-defence weapons landed; guns, torpedoes, sensors, visual notes in progress; judge reports not in yet) |
-| China research + judge + fix | running (platforms and strike weapons landed) |
-| US research + judge + fix | running in parallel (platforms, strike and air-defence weapons landed) |
-| Game integration | runs: every scenario plays against either navy in the headless test and in the browser. Submarine torpedoes and most radars are still missing because their research files have not landed |
-| Integration judge | not started |
-| Aesthetics rounds | started early while waiting on research: a generator for per-class 3D hulls, two classes done, 23 more being built and judged |
+| Russia research | written for every category except visual notes and one sensor file (being written now). **Not yet judged**: see the 8 December entry |
+| China research | written for every category; visual notes four-fifths missing (being written now). **Not yet judged** |
+| US research | written except one visual file. Three files judged, fixes for those three in progress; the rest **not yet judged** |
+| Independent judge | second pass running now over all 67 files, most simulation-critical first (anti-ship and air-defence weapons, then ships and submarines) |
+| Game integration | done for all three navies: every unit, weapon and sensor in play is generated from the database. `game-data-check` reports 0 errors; every scenario plays against either opposing navy |
+| Integration judge | not started (waits for the data judges) |
+| Aesthetics | generator for per-class 3D hulls; 12 Russian classes built, 6 of them unjudged; 13 more Russian and Chinese classes being built and judged now |
 | Simulator research write-up | done: `docs/SIMULATOR-RESEARCH.md` |
 
 ## Log
@@ -58,3 +59,33 @@ Known gaps so far (will be revisited when all files are in):
 - **Per-class 3D hulls.** Until now every real class borrowed one of three stand-in models. `tools/models/shipgen.py` builds a hull from a short JSON description (real length, beam and draught; deck line; superstructure blocks; masts, radars, funnels and weapons placed along the deck) in headless Blender; `tools/models/README.md` documents the format. The models carry no textures; the renderer paints and weathers them by material name. Slava-class cruiser and Akula-class submarine are done and load in the game. A second multi-agent run is building 23 more Russian and Chinese classes; each is checked by a separate judge agent that looks at the renders and compares them with the real class, then corrected.
 - Navies now wear their own greys (US haze grey, darker Russian grey with red-brown decks, paler Chinese grey).
 - `scripts/shot-server.mjs` is the small local receiver the game's screenshot hooks post to (it used to live outside the repo).
+
+### 2026-12-08 — the usage limit stopped the judges; restarted
+
+**What went wrong.** During the night of 4-5 December the account hit its usage limit for the model the agents run on (it reset on 7 December). Every agent still queued at that moment failed. The researchers had mostly finished, so the data files exist, but the judges ran last and almost all of them were lost:
+
+- Russia: 19 of 23 files written, **0 judged**. Missing: `sensors.2` and all four visual-notes files.
+- China: 20 of 24 files written, **0 judged**. Missing: visual notes 1-4.
+- United States: 19 of 20 files written, **3 judged** (`platforms.submarines.1`, `.2`, `platforms.surface.3`; reports in `data/navaldb/judge/`), their fixes not applied. Missing: `visual.3`.
+- Hull models: 6 built and never judged, 4 half-written, 13 never started.
+
+So as of this entry **the database is researched and sourced, but not independently verified**, apart from three US files. Nothing in it should be read as checked until the judge column below is filled in.
+
+**What is running now** (both on a different model, so the judge is not the model that did the research, and so a second limit does not stop this session):
+
+1. A second pass over all 67 database files: research for the 10 missing ones, an independent judge for each, then a fix pass. Order: anti-ship/strike weapons, air-defence weapons, surface ships, submarines, anti-submarine weapons, sensors, aircraft, visual notes — so if it is cut short again, what the simulation depends on most is done first.
+2. Hull models: judges for the 8 finished Russian classes (including the two I built by hand), builders for the 4 half-written and 13 new ones, each followed by a judge and a fix pass.
+
+**A limitation the judges will report.** The researchers ran out of the shared web-search allowance within minutes and worked by opening pages directly. Several of the best sources (US Navy fact files, USNI News, Naval News, GlobalSecurity, the ONI PDFs) refuse automated readers. The result is that 3,206 of 6,095 figures are graded *low* confidence, mostly because the only page that could be opened was Wikipedia or an enthusiast site. The figures are generally the widely published ones; the grade reflects what could be opened, as the schema requires. A person with a browser could raise many of these quickly.
+
+**Done since the last entry**
+
+- **The US fleet is generated from the database** like the other two. 26 US classes (the ten the game already had, under their old ids so scenarios still work, plus 16 more: Ticonderoga, Burke Flight I and III, Zumwalt, both littoral combat ship classes, America, Wasp, Whidbey Island, Nimitz, three replenishment classes, Los Angeles, Seawolf, Virginia Block V). Launch-cell loads are design choices recorded with reasons in `data/navaldb/game/mapping.mjs`; none is public.
+- Chinese submarines now carry torpedoes (their research file had landed late); both scouts have radar.
+- Hull generator extended with what the model builders said they lacked: bulwarks that follow the deck edge, hangar doors, rectangular launcher hatches, Cross Sword / Front Dome style directors, Palash, Duet and RAM-type mounts, framed box launchers, canted funnels, array faces let into a mast. A hull shared between navies (Sovremenny, Kilo) is painted in each navy's own deck colour.
+- Database now: 57 files, 455 entries, 6,095 figures, validator clean (0 errors).
+
+**Known open questions for the integration judge**
+
+- In the 90-minute headless runs the opposing force loses at most one unit in any scenario, and the submarine scenario ends with nobody firing. Either the test is too short or the balance is off.
+- 13 US sensors named by ship entries have no database entry yet (towed arrays, electronic-support sets, electro-optics); four US radars have no published range and use a class default.
