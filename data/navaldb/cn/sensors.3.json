@@ -1,0 +1,1652 @@
+{
+ "country": "CN",
+ "category": "sensors",
+ "generated": "2026-12-04",
+ "entries": [
+  {
+   "id": "CN_RADAR_J20",
+   "country": "CN",
+   "category": "RADAR_AIRBORNE",
+   "designation": "Type 1475 (KLJ-5) AESA - designation reported by Janes but not officially confirmed; the enthusiast reference Chinese Military Aviation gives \"Type 149x?\"",
+   "nato_name": null,
+   "display_name": "J-20 AESA fire-control radar (reported Type 1475 / KLJ-5)",
+   "technology": "AESA (active electronically scanned array), fixed nose array; reported to be a wide-band design from CETC 14th Institute; a gallium-nitride upgrade on the J-20A is speculated but unconfirmed",
+   "band": "Not stated in any source opened. X-band is the normal choice for a fighter fire-control AESA and is an assumption here, not a sourced fact.",
+   "role": "Primary active sensor of the J-20 / J-20A / J-20S: long-range air-to-air search, track and missile support for PL-15 and PL-10 class weapons, intended to be used sparingly alongside passive electro-optical sensors and off-board data so the aircraft need not radiate.",
+   "status": "operational",
+   "instrumented_range_km": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure. China has released no performance data for the J-20 radar; RUSI (2020) notes that Beijing keeps an extremely close hold on J-20 information and that the claimed sensor suite is very hard to assess. Figures in circulation on the open web are enthusiast extrapolations from array size and were not found on any reliable page opened for this entry.",
+    "unit": "km"
+   },
+   "range_vs_targets": [
+    {
+     "target": "fighter-size air target",
+     "range_km": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "No reliable public figure (see instrumented_range_km note). A simulation should derive this from array size / module count relative to a better documented radar and label the result as a game abstraction.",
+      "unit": "km"
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure.",
+    "unit": "count"
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure. PL-15 is an active-radar missile with a two-way mid-course datalink, so engagements are limited by datalink/track capacity rather than by an illuminator; the capacity is not public.",
+    "unit": "count"
+   },
+   "tr_modules": {
+    "value": 1856,
+    "unit": "count",
+    "min": 1856,
+    "max": 2200,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-chengdu-j20"
+    ],
+    "note": "Wikipedia, citing Janes, describes the radar as a \"Type 1475 (KLJ-5) 100kW\" AESA with 1,856 transmit/receive modules. The same article reports other analysts arguing from the nose cross-section and a displayed J-16 AESA module that the J-20 could accept an array of 2,000-2,200 modules. None of this is officially confirmed; treat as an analyst estimate. The 100 kW figure is quoted the same way and is equally unconfirmed."
+   },
+   "companion_sensors": [
+    "Chin-mounted electro-optical targeting system (EOTS; Wikipedia names EOTS-89). Early aircraft had a forward field of view for air-to-air use; J-20A and J-20S have a new 360-degree unit under the nose (Wikipedia; Chinese Military Aviation).",
+    "EORD-31 infra-red search and track - listed with EOTS-89 as passive sensors under development by Beijing A-Star in 2015 (Wikipedia). RUSI (2020) describes China as claiming a retractable IRST ahead of the cockpit.",
+    "Six passive electro-optical apertures around the fuselage giving spherical coverage, compared by sources to the F-35 AN/AAQ-37 DAS (Wikipedia; CSIS ChinaPower: \"360-degree spherical coverage\").",
+    "Smaller side-looking AESA arrays on either side of the nose - a Chinese claim reported by RUSI (2020) and speculated by Chinese Military Aviation; unconfirmed.",
+    "Directional datalink apertures on fuselage and wing surfaces for networking with other J-20s and KJ-200/500/2000 AEW&C (enthusiast reporting); J-20S adds a conformal datalink array behind the cockpit. See CN_DATALINK."
+   ],
+   "fitted_to": [
+    "CN_FTR_J20"
+   ],
+   "notes": "WHAT IS KNOWN. Every source opened agrees only that the J-20 carries an AESA radar (RUSI 2020 and 2026, CSIS ChinaPower, Wikipedia). The designation, module count, power and range are not officially published. Janes is reported as believing it to be the Type 1475 (KLJ-5) with 1,856 T/R modules; the Huitong enthusiast site gives \"Type 149x?\", calls it a wide-band AESA from the 14th Institute derived from the less powerful J-10C set and \"comparable to\" the F-22 AN/APG-77 - an unverifiable enthusiast comparison. The roster name \"Type 1475\" is therefore plausible but not confirmed. HOW IT IS USED. RUSI (2020) judges that China has understood the need to fight in predominantly passive sensor states so as not to give away a low-observable aircraft to US ESM, and that Chengdu had probably not yet solved true sensor fusion at that date but was closing the gap quickly; the combination of passive sensors, AESA, low observability, internal fuel and long-range missiles makes the J-20 \"a qualitatively greater threat than any previous non-Western combat aircraft\". CSIS ChinaPower notes that with long-range air-to-air missiles the J-20 could be used against ISR and tanker aircraft, and that it is likely to datalink with friendly platforms. PL-15 supports a two-way mid-course datalink that can be led by an AEW&C aircraft (Wikipedia citing a China Aerospace Studies Institute study), so a J-20 can in principle launch on a KJ-500 track without radiating. RUSI (2026) says six folding-fin PL-16 can be carried internally. VARIANTS. J-20A (WS-15, new 360-degree EOTS; a GaN radar upgrade is speculated). J-20S two-seater: DoD (CMPR 2025) notes a two-seat J-20 model shown at Zhuhai 2024 as able to control loyal-wingman UAVs; the enthusiast press describes it as a mini airborne command post fusing AEW&C, UAV and fighter data. NUMBERS. Wikipedia infobox: about 500 J-20 built by mid-2026; in service since March 2017. MODELLING ADVICE. Treat range and track numbers as unknown: model as a large modern fighter AESA with low-probability-of-intercept modes, strong passive EO/IR companion sensors, and the ability to shoot on third-party (KJ-500 / KJ-600) tracks. Do not credit it with any sourced maritime surface-search capability: no source opened describes air-to-sea modes for the J-20.",
+   "sources": [
+    "wiki-chengdu-j20",
+    "rusi-bronk-combat-air-trends-2020",
+    "rusi-bronk-air-power-threats-2026",
+    "csis-chinapower-j20",
+    "cma-fighters-stealth",
+    "wiki-pl-15",
+    "dod-cmpr-2025"
+   ]
+  },
+  {
+   "id": "CN_RADAR_J16",
+   "country": "CN",
+   "category": "RADAR_AIRBORNE",
+   "designation": "J-16 AESA fire-control radar (designation not public)",
+   "nato_name": null,
+   "display_name": "J-16 AESA multi-mode radar",
+   "technology": "AESA. Enthusiast reporting attributes the original set to the 607 Institute (tested on a J-11B radar testbed in 2014) and reports a rumour that a 14th Institute AESA replaced it from the second production batch; neither is confirmed.",
+   "band": "Not stated in any source opened. X-band assumed (normal for a fighter fire-control radar).",
+   "role": "Multi-mode fire-control radar of the two-seat J-16 strike fighter: air-to-air search/track for PL-15 and the very-long-range PL-17, plus air-to-ground and air-to-sea modes for stand-off weapons (YJ-83K, YJ-12, KD-88).",
+   "status": "operational",
+   "instrumented_range_km": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure. None of RUSI, DoD, Wikipedia (English or Chinese), MilitaryFactory or the Huitong site gives a detection range for the J-16 radar.",
+    "unit": "km"
+   },
+   "range_vs_targets": [
+    {
+     "target": "fighter-size air target",
+     "range_km": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "No reliable public figure.",
+      "unit": "km"
+     }
+    },
+    {
+     "target": "destroyer-size surface target",
+     "range_km": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "No reliable public figure. An air-to-sea mode is reported (Chinese Military Aviation) and the aircraft has been photographed with YJ-83K (Janes, via Wikipedia), but no range is published; in practice the limit is the radar horizon from the launch altitude.",
+      "unit": "km"
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure. Chinese Wikipedia says only that the radar can engage several targets at once.",
+    "unit": "count"
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure.",
+    "unit": "count"
+   },
+   "companion_sensors": [
+    "IRST / laser rangefinder ball offset to starboard ahead of the windscreen (deleted on the J-16D).",
+    "YINGS-III targeting pod, \"roughly comparable to the US Sniper pod\" (RUSI 2020); also reported as K/JDC03A / Type 390, plus a CHW-13 / YINGS-II navigation FLIR (enthusiast reporting).",
+    "KL700A ECM pod under the intake (enthusiast reporting); active and passive self-protection suite.",
+    "J-16D: wingtip ESM/ELINT pods, a new AESA optimised for offensive electronic warfare, an internal EW suite displacing the cannon and IRST, and RKZ930-series jamming pods (RUSI 2020; Chinese Military Aviation)."
+   ],
+   "fitted_to": [
+    "CN_FTR_J16"
+   ],
+   "notes": "WHAT IS KNOWN. RUSI (2020) states plainly that the J-16 \"features an AESA radar\", a full glass cockpit for both crew, compatibility with the full range of Chinese precision-guided munitions and the YINGS-III pod, and judges that the J-16 and J-11D show Chinese Flanker derivatives have surpassed Russian ones in multirole capability, missiles and operational AESA radars. RUSI (2026) lists the J-16 among the types whose primary sensor is now an AESA. Beyond that the radar is undocumented: no designation, module count, range or track capacity is published by any reliable source opened. The Huitong site describes \"an AESA fire-control radar inside a gray radome with multiple air-to-ground and air-to-sea modes\". EMPLOYMENT. DoD (CMPR 2024) calls the J-16 a fourth-generation-plus multirole fighter that will carry the very-long-range PL-17, with over 225 in service in 2023; CMPR 2025 lists \"J-16 with PL-17\" with a total operational reach of 1,400 km against high-value air assets (HVAA), built from a J-16 combat radius of about 1,000 km plus the missile - i.e. the J-16 is the PLA's AWACS/tanker killer. RUSI (2026) notes PL-17 is carried only externally and only by the J-16. A PL-17 shot at several hundred kilometres is beyond what any fighter radar can support alone and depends on off-board targeting (KJ-500, other fighters, possibly space-based sensors). Chinese Wikipedia claims a J-16 flight lead can datalink and direct 10-15 fighters, with wingmen firing on passed data without radiating, and that the type can act as a small airborne early-warning aircraft; this is unverified Chinese-media material. MARITIME STRIKE. Wikipedia (citing Janes, February 2020) records a PLAAF J-16 photographed with YJ-83K, and lists YJ-12 (citing SCMP) and KD-88. The roster name mentions PLANAF: no source opened shows J-16s in PLAN service - IISS Military Balance 2026 (via Wikipedia) lists 430 J-16 and 20 J-16D, all PLAAF - and DoD reports the PLAN transferred its land-based strike aircraft to the PLAAF, which keeps the maritime-strike mission. MODELLING ADVICE. Model as a large-aperture Flanker-nose AESA broadly of the same generation as the J-20 set, with air-to-surface modes; treat all ranges as unknown and horizon-limited against ships.",
+   "sources": [
+    "rusi-bronk-combat-air-trends-2020",
+    "rusi-bronk-air-power-threats-2026",
+    "dod-cmpr-2024",
+    "dod-cmpr-2025",
+    "cma-attack-aircraft",
+    "wiki-shenyang-j16",
+    "wiki-zh-j16",
+    "militaryfactory-j16"
+   ]
+  },
+  {
+   "id": "CN_RADAR_H6K",
+   "country": "CN",
+   "category": "RADAR_AIRBORNE",
+   "designation": "H-6K / H-6J nose-mounted attack and surface-search radar (designation not public)",
+   "nato_name": null,
+   "display_name": "H-6K / H-6J nose radar and targeting suite",
+   "technology": "Large-aperture radar in a solid nose radome replacing the glazed navigator station. Enthusiast reporting attributes it to the 607 Institute and suggests a passive phased array with synthetic-aperture and terrain-following/avoidance modes; none of this is confirmed.",
+   "band": "Not stated in any source opened.",
+   "role": "Navigation, ground mapping and surface-search/targeting radar for the H-6K, H-6J and H-6N missile carriers. Its job is to find or confirm a surface target for YJ-12 / YJ-83K / KD-63 and to update navigation; for long-range shots the aircraft depends on off-board targeting.",
+   "status": "operational",
+   "instrumented_range_km": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure. Air Power Australia, Wikipedia and the Huitong site describe the radar only as a \"large aperture attack radar\" / \"modern air-to-ground radar\" / \"large ground scanning radar\" with no model number or range.",
+    "unit": "km"
+   },
+   "range_vs_targets": [
+    {
+     "target": "large surface combatant / carrier",
+     "range_km": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "No public figure. Against ships the practical limit is the radar horizon from cruise altitude, and a bomber that closes to its own radar range of a carrier group is inside the defenders' fighter and SAM envelope - which is why the type relies on external cueing.",
+      "unit": "km"
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure.",
+    "unit": "count"
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure. Not a fire-control radar in the SAM sense: missiles are inertially guided with their own active seekers; salvo size is set by pylons (six on H-6K/J).",
+    "unit": "count"
+   },
+   "companion_sensors": [
+    "Chin electro-optical turret with FLIR, CCD TV camera and laser designator (Chinese Military Aviation); Air Power Australia calls it a ventral thermal-imager turret; Wikipedia an electro-optical targeting system under the nose.",
+    "H-6J: two large external reconnaissance / ESM pods on the outer wing stations. A PLA bomber-unit officer told CCTV the two pods extend detection of maritime targets over wider areas and longer ranges, giving target cueing beyond the onboard radar (Asia Times). The same pods have been seen on later H-6K.",
+    "Missile datalink pod under the rear fuselage for KD-63 / KD-63B man-in-the-loop guidance (enthusiast reporting).",
+    "Defensive aids: nose ECM antennas, a large ECM antenna under the rear fuselage, RWR/ECM antennas on the fin, ESM/ECM antennas outside the intakes on later batches, nose and tail missile-approach warners; a large RKZ930-type ECM pod has been reported (enthusiast reporting).",
+    "Dorsal SATCOM antenna (larger on the H-6J), which is how off-board targeting reaches the aircraft beyond line of sight."
+   ],
+   "variants": [
+    {
+     "variant": "H-6K",
+     "note": "PLAAF. Six underwing pylons; six KD-20 or YJ-12, or four KD-63; four KD-21 air-launched ballistic missiles seen from 2024. DoD: PLAAF H-6Ks have trained for maritime strike since 2020."
+    },
+    {
+     "variant": "H-6J",
+     "note": "Built for the PLAN as the H-6G replacement; up to six YJ-12 (normally four) or four YJ-83K. DoD (CMPR 2024): the PLAN transferred all its H-6J to the PLAAF, where they remain available for maritime strike. Carries the two wing reconnaissance/ESM pods."
+    },
+    {
+     "variant": "H-6N",
+     "note": "Refuelling probe, recessed belly station for one large air-launched ballistic missile; no published detail on its nose radar."
+    },
+    {
+     "variant": "H-6D / H-6G (legacy naval)",
+     "note": "Earlier naval variants used the Type 245 attack radar in a chin radome (Air Power Australia); H-6G/L are the aircraft the H-6J replaced."
+    }
+   ],
+   "fitted_to": [
+    "CN_BMR_H6K",
+    "CN_BMR_H6J",
+    "CN_BMR_H6N"
+   ],
+   "notes": "WHAT IS KNOWN. The radar itself is essentially undocumented in reliable open sources: every description is qualitative. What is well documented is the weapon and the reach. Six YJ-12 per aircraft (Wikipedia citing DoD; Asia Times), about 400 km missile range per Chinese media; a regiment of 18 bombers can therefore launch 108 supersonic missiles in one raid, the saturation logic the type exists for. DoD (CMPR 2025) credits \"H-6 with YJ-12, YJ-83\" with a total operational reach of 3,100-4,000 km and \"H-6 with YJ-21, CJ-20\" with 4,000-5,500 km, combining missile range with an H-6K/N combat radius of about 3,500 km. THE KILL CHAIN IS THE SENSOR. For a simulation the important point is that an H-6 does not find its own targets at those ranges. DoD (CMPR 2024) says the PLA recognises that long-range anti-ship missiles need \"a robust, over-the-horizon targeting capability\" and is investing in joint reconnaissance, surveillance, command, control and communications to provide high-fidelity targeting to launch platforms. Analysts quoted by Asia Times make the consequences explicit: the PLA kill chain depends on space-based ISR, airborne sensors, datalinks, electronic warfare and centralised command (Dahm); if those are disrupted bombers must fly closer to gather targeting themselves and are exposed to carrier fighters (Filipoff, who puts the danger zone for massed bombers at roughly 480 km from the carrier); delayed or wrong targeting data sends a salvo into empty water, and the bombers are large, slow and easily detected (Kazianis). Model the H-6 as a shooter cued by CN_SAT_YAOGAN, CN_OTH_SKYWAVE, CN_RADAR_KJ500 and maritime patrol/UAV tracks over CN_DATALINK, with its own radar and the H-6J pods used for final target confirmation. LIMITATIONS. Non-stealthy, subsonic, needs fighter escort and tanker support beyond the First Island Chain; the H-6J reconnaissance pods are passive/ESM aids whose performance is not public.",
+   "sources": [
+    "cma-attack-aircraft",
+    "apa-badger",
+    "wiki-h6",
+    "asiatimes-h6j-killchain-2026",
+    "dod-cmpr-2024",
+    "dod-cmpr-2025"
+   ]
+  },
+  {
+   "id": "CN_RADAR_KJ500",
+   "country": "CN",
+   "category": "RADAR_AEW",
+   "designation": "KJ-500 digital array radar (designation not public); CETC 38th Research Institute",
+   "nato_name": null,
+   "display_name": "KJ-500 three-face digital AESA",
+   "technology": "AESA / digital array radar: three fixed phased-array faces in a triangle inside a non-rotating dorsal radome, each covering 120 degrees for 360-degree coverage. Chinese sources call it the first airborne early-warning radar to use digital array technology.",
+   "band": "Not stated in any source opened. For reference only, the KJ-2000 radar that preceded it (same three-face layout) is given as 1.2-1.4 GHz (L-band); the KJ-500 band is unconfirmed.",
+   "role": "Primary sensor of the KJ-500 / KJ-500A (PLAAF) and KJ-500H (PLAN) AEW&C aircraft: wide-area air surveillance, fighter control and extension of the land- and ship-based air-defence network; believed to provide mid-course targeting for long-range air-to-air missiles.",
+   "status": "operational; in production (KJ-500A is the current production standard)",
+   "developer": "CETC 38th Research Institute, Hefei (Chinese Wikipedia citing China Science and Technology Network; The War Zone: \"allegedly\")",
+   "ioc_year": {
+    "value": 2015,
+    "unit": "year",
+    "min": 2014,
+    "max": 2015,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "jhuapl-dahm-sma-2020",
+     "twz-aew-fleet-2023"
+    ],
+    "note": "JHU/APL (citing Jane's): the PLAAF received its first KJ-500 in 2015. The War Zone: first series aircraft entered PLAAF service at the end of 2014 and PLAN service around late 2015."
+   },
+   "instrumented_range_km": {
+    "value": 470,
+    "unit": "km",
+    "min": 470,
+    "max": 480,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-zh-kj500",
+     "cma-surveillance-aircraft-2"
+    ],
+    "note": "Chinese-media claim, not a declared specification. Chinese Wikipedia (citing China Daily and China Military Online) gives a detection range of 470 km without stating the target; the Huitong enthusiast site gives 480 km against a 1 m2 target. Note that 470 km is also the figure long quoted for the older and much larger KJ-2000 against fighter-size targets (Wikipedia; The War Zone), so the KJ-500 number may simply be the KJ-2000 figure recycled. Both sources are reliability C. Against low-flying targets the limit is the radar horizon from patrol altitude, not this figure."
+   },
+   "range_vs_targets": [
+    {
+     "target": "1 m2 air target (enthusiast / Chinese-media claim)",
+     "range_km": {
+      "value": 480,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": true,
+      "sources": [
+       "cma-surveillance-aircraft-2"
+      ],
+      "note": "Chinese Military Aviation: \"detection range of 480 km against a 1 m2 target\". Single enthusiast source."
+     }
+    },
+    {
+     "target": "surface ship",
+     "range_km": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "No public figure. JHU/APL assesses the dorsal array is most likely optimised for air search, though a surface-search capability cannot be ruled out, and that a separate surface-search radar is probably housed in the nose. Horizon-limited.",
+      "unit": "km"
+     }
+    },
+    {
+     "target": "low-observable aircraft",
+     "range_km": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "No public figure. The Huitong site says the KJ-500A radar was \"upgraded to detect stealth aircraft\"; this is an unverified claim.",
+      "unit": "km"
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure for the KJ-500. For reference only, Wikipedia (citing a 2013 Sina article) credits the KJ-2000 with 60-100 simultaneous tracks and The War Zone says it \"reportedly tracks hundreds of aerial targets\".",
+    "unit": "count"
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable in the SAM sense; the number of intercepts it can control is not public.",
+    "unit": "count"
+   },
+   "antenna_diameter_m": {
+    "value": 7.8,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-zh-kj500"
+    ],
+    "note": "Chinese Wikipedia: radome about 7.8 m in diameter. Single reliability-C source."
+   },
+   "on_station_endurance_h": {
+    "value": 10,
+    "unit": "h",
+    "min": 10,
+    "max": 12,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "uscc-dahm-c4isr-2024",
+     "wiki-zh-kj500"
+    ],
+    "note": "Dahm (2024): the Y-9 airframe has a reported range of over 5,000 km, about ten hours of mission endurance. Chinese Wikipedia gives a maximum cruise time of 12 hours. KJ-500A adds a refuelling probe."
+   },
+   "units_in_service": {
+    "value": 60,
+    "unit": "count",
+    "min": 40,
+    "max": 65,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "wiki-kj500",
+     "rusi-bronk-air-power-threats-2026",
+     "twz-aew-fleet-2023"
+    ],
+    "note": "IISS Military Balance 2025 (via Wikipedia): over 60 built - 40 KJ-500 with the PLAAF and 20+ KJ-500H with PLAN aviation. RUSI (Bronk, January 2026): about 40 by mid-2023 and \"closer to 50\" in service by late 2025. The War Zone (April 2023): about 18-20 confirmed PLAAF and about 25 naval, with satellite imagery suggesting more than 40 built. FlightGlobal (2026, via Wikipedia) estimates about half the fleet is now the KJ-500A."
+   },
+   "companion_sensors": [
+    "Probable surface-search radar in the nose radome, and an enlarged tail radome that may hold a further antenna (JHU/APL; The War Zone).",
+    "Probable ELINT arrays in rectangular fairings on both sides of the aft fuselage, identical to those on the Y-9JB; Chinese sources sometimes call these \"passive radar\" (JHU/APL).",
+    "ESM antennas on wingtips, tail and above the nose for all-round threat warning (JHU/APL); KJ-500H carries only missile-approach warners aft of the cabin door and ahead of the tail (The War Zone).",
+    "Communications: SATCOM dome on top of the radome, two HF wire antennas, and as many as eighteen VHF/UHF blade antennas for voice and datalinks (JHU/APL). A further datalink antenna on the radome behind the SATCOM dome was reported in November 2026 (enthusiast reporting)."
+   ],
+   "variants": [
+    {
+     "variant": "KJ-500",
+     "note": "Baseline, PLAAF, from 2014-15."
+    },
+    {
+     "variant": "KJ-500H",
+     "note": "PLAN aviation; one regiment per fleet (The War Zone)."
+    },
+    {
+     "variant": "KJ-500A",
+     "note": "Refuelling probe above the cockpit; better processing, improved cooling, new antennas and enhanced satellite systems (FlightGlobal via Wikipedia). First seen April 2018, in service from late 2020; shown at Zhuhai 2022. DoD (CMPR 2024) notes at least one KJ-500 with a refuelling probe, improving persistent coverage."
+    }
+   ],
+   "fitted_to": [
+    "CN_AEW_KJ500"
+   ],
+   "notes": "ROLE IN THE KILL CHAIN. DoD (CMPR 2024) calls the KJ-500 the PRC's most advanced AEW&C aircraft, in rapid production, which amplifies the ability \"to detect, track, and target threats in varying conditions, in larger volumes, and at greater distances\" and extends the range of the integrated air defence network well beyond ground-based radar coverage; CMPR 2025 notes its ISR contribution during surge operations around Taiwan. PL-15 supports a two-way mid-course datalink led by AEW&C aircraft (Wikipedia citing a China Aerospace Studies Institute study), so the KJ-500 is the natural off-board sensor for radar-silent J-20 / J-16 / J-10C shots. Chinese state television claimed that with aircraft like the KJ-500 air-defence efficiency rises 15-30 times; JHU/APL calls this a probable exaggeration but agrees special-mission aircraft are major force multipliers. BASING AND PATTERN. Turboprop KJ-500s suit dispersed and austere bases and are regular visitors to the South China Sea outposts and the Taiwan Strait (The War Zone); a KJ-500 and a KQ-200 were imaged on Fiery Cross Reef in April-May 2020 (JHU/APL). JHU/APL publishes a line-of-sight coverage figure for a KJ-500 at 25,000 ft; SIGINT/ELINT line-of-sight ranges are the same as radar coverage ranges, subject to signal strength. WHAT IS NOT KNOWN. Band, power, track capacity and true range are unpublished; the only range numbers (470-480 km) are Chinese-media / enthusiast claims. The three-face fixed array gives continuous 360-degree coverage without a rotation period, so track update is not tied to a scan rate. VULNERABILITIES. A large, slow turboprop that must radiate to do its job: detectable at long range by ESM, a priority target for long-range air-to-air missiles, and dependent on fighter escort. Its loss removes the off-board targeting on which radar-silent fighter tactics and very-long-range missile shots depend.",
+   "sources": [
+    "jhuapl-dahm-sma-2020",
+    "twz-aew-fleet-2023",
+    "dod-cmpr-2024",
+    "dod-cmpr-2025",
+    "uscc-dahm-c4isr-2024",
+    "rusi-bronk-air-power-threats-2026",
+    "wiki-kj500",
+    "wiki-zh-kj500",
+    "wiki-kj2000",
+    "cma-surveillance-aircraft-2",
+    "wiki-pl-15"
+   ]
+  },
+  {
+   "id": "CN_RADAR_KJ600",
+   "country": "CN",
+   "category": "RADAR_AEW",
+   "designation": "KJ-600 rotodome radar (designation not public; reported to be based on the CETC 14th Institute KLC-7)",
+   "nato_name": null,
+   "display_name": "KJ-600 rotodome AESA",
+   "technology": "Active electronically scanned array in a mechanically rotating dorsal rotodome. Sources disagree on the array arrangement: Wikipedia (citing H I Sutton, 2020) and the Huitong site describe two back-to-back arrays; The War Zone describes a single rotating antenna; Chinese Wikipedia says the service aircraft was simplified to a single-face array. The Huitong site calls it a gallium-nitride digital array radar. None of this is officially confirmed.",
+   "band": "Not stated in any source opened.",
+   "role": "Primary sensor of the KJ-600 catapult-launched carrier AEW&C aircraft: organic over-the-horizon air and surface surveillance and fighter control for the Fujian (and later CATOBAR carrier) air wing, replacing the helicopter AEW used by the ski-jump carriers.",
+   "status": "operational on Fujian (limited numbers); unveiled at the 3 September 2025 parade",
+   "developer": "Reported as CETC 14th Research Institute (The War Zone: \"allegedly the KLC-7\"; Chinese Military Aviation: \"reportedly ... based on the KLC-7\"). Aircraft by Xi'an Aircraft Industrial Corporation.",
+   "instrumented_range_km": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure for the service radar. Chinese Wikipedia quotes a display-model export radar (KLC-7 \"Silk Road Eye\") at about 600 km against air targets and says the service version is believed to be less capable; a Ming Pao headline it cites gives 500 km for the aircraft. See range_vs_targets.",
+    "unit": "km"
+   },
+   "range_vs_targets": [
+    {
+     "target": "air target - KLC-7 export display-model claim, NOT the service radar",
+     "range_km": {
+      "value": 600,
+      "unit": "km",
+      "min": 500,
+      "max": 600,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [
+       "wiki-zh-kj600"
+      ],
+      "note": "Chinese Wikipedia (radar paragraph uncited; specification section references GlobalSecurity): the export display model with two back-to-back arrays was stated to detect air targets at about 600 km; the same article cites a Ming Pao report of 500 km and says the fielded radar is believed to have shorter range and fewer tracks. Target size not stated. Brochure/media claim, reliability C."
+     }
+    },
+    {
+     "target": "surface ship / sea-skimming missile",
+     "range_km": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "No public figure; horizon-limited from patrol altitude.",
+      "unit": "km"
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure. Chinese Wikipedia attributes \"2,000 targets tracked, 100+ high-threat targets given denser updates\" to the export display model, uncited, and says the service radar is believed to be lower.",
+    "unit": "count"
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not public.",
+    "unit": "count"
+   },
+   "units_in_service": {
+    "value": 6,
+    "unit": "count",
+    "min": 4,
+    "max": 10,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-kj600",
+     "cma-surveillance-aircraft-2",
+     "aviationist-fujian-flight-ops-2025"
+    ],
+    "note": "Wikipedia (citing FlightGlobal, April 2026): at least six prototypes built and in use on carriers, with serial production likely under way. The Huitong site lists six prototypes (7101-7106) plus PLAN aircraft coded 10, 11, 12 and 82, with 10 and 11 photographed aboard Fujian in November 2025. The Aviationist counted at least three airframes in the September 2025 Fujian footage. Chinese Wikipedia: \"7+\" built. Number embarked per deployment is not public."
+   },
+   "first_flight_year": {
+    "value": 2020,
+    "unit": "year",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "wiki-kj600",
+     "twz-aew-fleet-2023",
+     "dod-cmpr-2024"
+    ],
+    "note": "First flight 29 August 2020 (Wikipedia; The War Zone). DoD (CMPR 2024): prototypes in flight test since 2020."
+   },
+   "fitted_to": [
+    "CN_AEW_KJ600"
+   ],
+   "notes": "WHAT IS KNOWN. The aircraft is an E-2 look-alike that first flew on 29 August 2020 (initially without radar, per the Huitong site); DoD (CMPR 2024) described it as a carrier AEW aircraft still being refined, with prototypes in test since 2020; CMPR 2025 lists it in Fujian's planned air wing. Chinese media showed KJ-600, J-35 and J-15T making electromagnetic catapult launches and arrested landings on Fujian on 22 September 2025, and the type flew in the 3 September 2025 parade. AeroTime (2021) says only that it \"should be fitted with an AESA-type radar\". No official radar data exists: designation, band, power, range and track capacity are all unpublished, and even the number of array faces is disputed between sources. ASSESSMENT. Japan's NIDS (October 2025) judges that the KJ-600 gives the carrier group high-altitude, long-range surveillance for the first time - Chinese media call it the group's \"flying eyes\" and \"brain\" - and has \"significantly improved China's maritime combat environment\", but that its capabilities \"still fall short of the U.S. Navy's E-2D in terms of operational reach\", and that Fujian's achievement is a starting point rather than completed operational deployment. RUSI (January 2026) describes the KJ-600 as at least in active testing if not initial service, with a large AESA primary radar, datalinks and satellite communications. COOPERATIVE ENGAGEMENT. Chinese Wikipedia speculates that the nose radar may have fire-control and cooperative-engagement functions; no reliable source opened confirms a Chinese equivalent of the US NIFC-CA (E-2D cueing ship-launched SM-6 beyond the ship's horizon). Treat any KJ-600-cued HHQ-9B engagement beyond the firing ship's radar horizon as an unconfirmed capability. MODELLING ADVICE. Model as a rotating-rotodome AEW radar of roughly E-2C/D class with unknown specifics; only CATOBAR carriers can operate it (Liaoning and Shandong cannot); with a handful of airframes, continuous 24-hour coverage is not assured. Rotodome scan period is not published.",
+   "sources": [
+    "wiki-kj600",
+    "wiki-zh-kj600",
+    "twz-aew-fleet-2023",
+    "cma-surveillance-aircraft-2",
+    "nids-commentary-400-fujian",
+    "dod-cmpr-2024",
+    "dod-cmpr-2025",
+    "aerotime-kj600-2021",
+    "aviationist-fujian-flight-ops-2025",
+    "rusi-bronk-air-power-threats-2026",
+    "jhuapl-dahm-sma-2020"
+   ]
+  },
+  {
+   "id": "CN_RADAR_KQ200",
+   "country": "CN",
+   "category": "RADAR_AIRBORNE",
+   "designation": "KQ-200 (Y-8Q / Y-9Q, GX-6) mission suite: chin surface-search radar, tail MAD boom, sonobuoy system and EO/IR turret (equipment designations not public)",
+   "nato_name": null,
+   "display_name": "KQ-200 surface-search radar and MAD",
+   "technology": "Mechanically or electronically scanned maritime search radar in a large chin radome (type not public; an older enthusiast suggestion that it derives from the British Skymaster is unconfirmed), with a second rear-facing search antenna reported in the base of the MAD sting and a side-looking ISAR mode reported by one Chinese site; passive magnetic anomaly detector in an extended tail boom.",
+   "band": "Not stated in any source opened.",
+   "role": "Sensor suite of the PLAN's only fixed-wing ASW / maritime patrol aircraft: surface search and periscope detection by radar, localisation by sonobuoys, confirmation by MAD, identification by EO/IR, attack with lightweight torpedoes and depth charges.",
+   "status": "operational",
+   "instrumented_range_km": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure for the search radar. JHU/APL publishes a line-of-sight coverage chart for two KQ-200 at 10,000 ft but no radar performance data.",
+    "unit": "km"
+   },
+   "range_vs_targets": [
+    {
+     "target": "surface ship",
+     "range_km": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "No public figure; horizon-limited from patrol altitude.",
+      "unit": "km"
+     }
+    },
+    {
+     "target": "submarine periscope / mast",
+     "range_km": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "No public figure. Erickson (2026) and the CMSI 2023 conference summary list \"periscope-detecting surface search radar\" among PLAN ASW aircraft sensors without performance data.",
+      "unit": "km"
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure.",
+    "unit": "count"
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable.",
+    "unit": "count"
+   },
+   "mad": "Magnetic anomaly detector in an elongated tail boom, the aircraft's main recognition feature; DoD compares it to that of the US P-3. No range is published - MAD is inherently a very short-range (overflight) confirmation sensor, which forces low-altitude passes over a datum.",
+   "sonobuoy_capacity": {
+    "value": 100,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-kq200",
+     "cma-surveillance-aircraft-1"
+    ],
+    "note": "Wikipedia, citing CMSI China Maritime Report 38 (Tirk and Salisbury, 2024, p. 12): 100 SQ-4 / SQ-5 sonobuoys carried in four internal rotary launchers. The CMSI PDF itself could not be opened (HTTP 403; only its abstract page was read), so this rests on Wikipedia's citation. The Huitong site describes four launch tubes aft of the weapons bay plus four rotary launchers (A-D) without a total."
+   },
+   "eo_ir": "Small EO/IR turret under the forward fuselage just behind the nose wheel (DoD), reported to contain FLIR, CCD TV camera and laser rangefinder (enthusiast reporting).",
+   "esm_comms": "At least nineteen VHF/UHF blade antennas above and below the fuselage for voice, datalinks and sonobuoy reception, possibly also direction finding; HF wire antennas longer than those of the KJ-500, giving lower-frequency (longer-range) HF; SATCOM (JHU/APL; DoD: multiple blade antennas \"probably for electronic surveillance\").",
+   "crew": {
+    "value": 13,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-kq200"
+    ],
+    "note": "Wikipedia citing CMSI Report 38 p. 10: two pilots plus eleven mission crew."
+   },
+   "on_station_endurance_h": {
+    "value": 8,
+    "unit": "h",
+    "min": 8,
+    "max": 10,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-kq200",
+     "cma-surveillance-aircraft-1",
+     "uscc-dahm-c4isr-2024"
+    ],
+    "note": "Wikipedia citing CMSI Report 38: endurance 8+ hours, ferry range 5,000 km, maximum speed 600 km/h. The Huitong site: up to 10 hours patrol and 5,000 km. Dahm (2024): the Y-9 family offers about ten hours of mission endurance."
+   },
+   "units_in_service": {
+    "value": 30,
+    "unit": "count",
+    "min": 30,
+    "max": 40,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "wiki-kq200",
+     "uscc-dahm-c4isr-2024"
+    ],
+    "note": "IISS Military Balance 2026 (via Wikipedia): 30+ with PLAN aviation. Dahm (2024): \"dozens of KQ-200\" fielded. One may have been lost in the Gulf of Tonkin in March 2022."
+   },
+   "ioc_year": {
+    "value": 2015,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "jhuapl-dahm-sma-2020",
+     "defnews-y8q-2017"
+    ],
+    "note": "JHU/APL: the PLAN received its first KQ-200 in 2015. Defense News: production aircraft seen at Hanzhong in early 2015, service entry believed later that year but unconfirmed."
+   },
+   "fitted_to": [
+    "CN_MPA_KQ200"
+   ],
+   "notes": "IDENTITY. KQ-200 is the service designation (\"KQ\" = kong qian, air-submarine); the airframe is called Y-8Q, Y-8FQ or Y-9Q in different sources and \"High New 6\" (GX-6) in the special-mission series. DoD refers to \"a variant of the Y-9 for ASW and maritime patrol\". SENSOR FIT (official description). DoD (CMPR 2024): a magnetic anomaly detector boom similar to the P-3's, a surface-search radar under the nose, multiple blade antennas probably for electronic surveillance, a small EO/IR turret behind the nose wheel, and an internal weapons bay ahead of the main gear. Weapons (not sensors): Wikipedia citing CMSI lists 10 Yu-7 lightweight torpedoes; the Huitong site up to six Yu-7K or up to twelve depth charges; anti-ship missiles on wing hardpoints are rumoured but JHU/APL and Defense News found no confirmation. BASING AND USE. First seen on Hainan (Lingshui) in May 2017 - four aircraft (Defense News); seven at Qionghai-Bo'ao in July 2020 and one forward on Fiery Cross Reef in mid-2020 (JHU/APL); in all three theatre navies by 2023 (Wikipedia citing CMSI). Japan routinely reports them transiting the Miyako Strait. CMSI Report 38 (abstract) says PLAN academic and operational communities are working out best practice for combining fixed- and rotary-wing ASW assets. ASSESSMENT. Dahm (2024): PLA ASW technology and proficiency are unlikely to shift the undersea advantage away from US submarines in the near term, but the PLA has gained in capacity - dozens of KQ-200, the Z-20 helicopter and many more ships with variable-depth and towed-array sonar - and sheer volume may offset technology. Erickson (2026): PLAN ASW remains limited further afield \"due to fewer deployed sensors, limited patrol aviation, and constrained logistics infrastructure\". The CMSI 2023 summary judges that none of these technologies is likely to shift the undersea balance in the near term. MODELLING ADVICE. No acoustic processing or radar performance figures are public. Model as a P-3C-generation platform: good surface search, a large buoy load, short-range MAD, about 8-10 hours endurance, effective mainly inside the First Island Chain under friendly air cover; highly vulnerable without escort.",
+   "sources": [
+    "dod-cmpr-2024",
+    "jhuapl-dahm-sma-2020",
+    "uscc-dahm-c4isr-2024",
+    "uscc-erickson-2026",
+    "cmsi-undersea-quicklook-2023",
+    "cmsi-cmr38",
+    "defnews-y8q-2017",
+    "wiki-kq200",
+    "wiki-y8",
+    "cma-surveillance-aircraft-1"
+   ]
+  },
+  {
+   "id": "CN_SAT_YAOGAN",
+   "country": "CN",
+   "category": "SATELLITE_TARGETING",
+   "designation": "Yaogan (\"remote sensing\") military reconnaissance satellites - ELINT triplets, SAR and electro-optical - with Gaofen, Ludi Tance and commercial Jilin-1 imaging satellites and GEO SIGINT (TJS / Qianshao)",
+   "nato_name": null,
+   "display_name": "Yaogan / Gaofen / Jilin-1 space-based ocean surveillance",
+   "technology": "Layered constellation: (1) LEO ELINT formations that geolocate ship radars and communications by time-difference-of-arrival; (2) LEO synthetic-aperture radar and electro-optical imaging satellites; (3) LEO \"multi-INT trains\" of three satellites that tip and cue one another; (4) persistent electro-optical, SAR and SIGINT satellites in geostationary orbit; (5) Tianlian data-relay satellites and a national ground segment; (6) more than 100 nominally commercial Jilin-1 imaging satellites.",
+   "band": "Passive RF (ELINT/SIGINT), radar (SAR; L-band reported for the earliest Yaogan SAR), visible / infra-red / hyperspectral imaging",
+   "role": "Wide-area detection, geolocation, identification and tracking of ships (above all carrier groups) to cue and target long-range weapons: DF-21D, DF-26 and DF-17 ballistic and glide missiles, YJ-21, and bomber- and ship-launched cruise missiles. Also battle-damage assessment.",
+   "status": "operational and expanding rapidly",
+   "instrumented_range_km": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable: space-based, global coverage. Persistent (staring) coverage from geostationary orbit spans roughly one-third of the Earth, from western Africa to the mid-Pacific, degrading at the edges (Dahm 2024).",
+    "unit": "km"
+   },
+   "range_vs_targets": [],
+   "simultaneous_tracks": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not public.",
+    "unit": "count"
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable.",
+    "unit": "count"
+   },
+   "constellation": {
+    "isr_satellites_total": {
+     "value": 500,
+     "unit": "count",
+     "min": 359,
+     "max": 500,
+     "confidence": "high",
+     "estimate": true,
+     "sources": [
+      "dod-cmpr-2025",
+      "uscc-dahm-c4isr-2024"
+     ],
+     "note": "DoD (CMPR 2025): China launched 67 ISR-capable satellites in 2024, \"making its total number of ISR-capable satellites more than 500\"; the value is a floor at end-2024 and the 2025-26 total will be higher. The same report and US Space Command (quoted by Dahm) give \"more than 359 systems\" as of January 2024, more than triple the 2018 figure. Counts include civil and commercial ISR-capable satellites."
+    },
+    "geo_isr_satellites": {
+     "value": 14,
+     "unit": "count",
+     "confidence": "medium",
+     "estimate": true,
+     "sources": [
+      "uscc-dahm-c4isr-2024"
+     ],
+     "note": "Dahm (March 2024): PLA ISR satellites in geostationary orbit rose from six in 2020 to fourteen. Includes at least three probable SIGINT satellites (TJS-1, -4, -9, \"Qianshao\"), two Gaofen-13 optical, Yaogan-41 optical and Ludi Tance-4 01 SAR."
+    },
+    "leo_isr_satellites_launched_since_2018": {
+     "value": 213,
+     "unit": "count",
+     "confidence": "medium",
+     "estimate": true,
+     "sources": [
+      "uscc-dahm-c4isr-2024"
+     ],
+     "note": "Dahm (March 2024) identifies 213 LEO ISR satellites in over a dozen constellations launched since 2018 that could support counter-intervention; 162 of them (76 percent) launched since 2021. Later launches are not included."
+    },
+    "yaogan30_elint_satellites": {
+     "value": 30,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "uscc-dahm-c4isr-2024",
+      "wiki-yaogan"
+     ],
+     "note": "Yaogan-30 (Chuangxin-5): ten launches of three satellites each, 29 September 2017 to 19 July 2021, into roughly 590-610 km orbits inclined 35 degrees (Wikipedia launch table). Dahm: the thirty satellites are evenly spaced to give \"rolling, but near-constant\" ELINT coverage of East Asia and the Western Pacific."
+    },
+    "yaogan30_orbit_altitude_km": {
+     "value": 600,
+     "unit": "km",
+     "min": 590,
+     "max": 610,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "wiki-yaogan"
+     ],
+     "note": "Wikipedia launch table: roughly 590-610 km at 35.0 degrees inclination."
+    },
+    "noss_type_triplet_satellites": {
+     "value": 15,
+     "unit": "count",
+     "confidence": "medium",
+     "estimate": true,
+     "sources": [
+      "uscc-dahm-c4isr-2024",
+      "wiki-yaogan"
+     ],
+     "note": "Dahm (March 2024): fifteen Yaogan-31 and Yaogan-40 satellites in five tight-formation triplets, similar to the US Naval Ocean Surveillance System, giving global coverage at a much lower daily revisit rate than Yaogan-30 but reaching high latitudes. Wikipedia: Yaogan-31 at about 1,050-1,140 km / 63.4 degrees (launched 2018-2021); Yaogan-40 at about 800-860 km / 86 degrees, with further triplets listed on 11 May 2025, 6 September 2025 and 24 September 2026, so the 2026 total is higher than fifteen. Predecessor triplets (Yaogan-9, -16, -17, -20, -25; 2010-2014) flew at about 780-1,410 km / 63.4 degrees."
+    },
+    "multi_int_train_satellites": {
+     "value": 45,
+     "unit": "count",
+     "confidence": "medium",
+     "estimate": true,
+     "sources": [
+      "uscc-dahm-c4isr-2024"
+     ],
+     "note": "Dahm (March 2024): Yaogan-35, -36 and -39, launched 2021-2023, five triplets per series (45 satellites), flying in line 400-1,000 km apart - probably an ELINT satellite leading EO/IR/SAR satellites that are automatically cued to image the emitter's location (\"tipping and cuing\")."
+    },
+    "leo_sar_satellites": {
+     "value": 8,
+     "unit": "count",
+     "confidence": "medium",
+     "estimate": true,
+     "sources": [
+      "uscc-dahm-c4isr-2024"
+     ],
+     "note": "Dahm (March 2024): beyond legacy systems, the PLA operates eight SAR satellites in LEO (four Yaogan-33, four Yaogan-34) and four high-resolution electro-optical satellites; SAR resolution is not public. Later launches not included."
+    },
+    "jilin1_satellites": {
+     "value": 100,
+     "unit": "count",
+     "min": 100,
+     "max": 130,
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "dod-cmpr-2025",
+      "uscc-dahm-c4isr-2024",
+      "wiki-jilin-1"
+     ],
+     "note": "DoD (CMPR 2025): \"over 100\" Jilin-1 imaging satellites on orbit. Wikipedia: 130 as of June 2023 after 25 launches; goal raised in 2022 to 300. Operated by Chang Guang Satellite Technology, mostly government-owned but styled commercial (Dahm)."
+    }
+   },
+   "imaging_resolution_m": {
+    "yaogan41_geo_optical": {
+     "value": 2.5,
+     "unit": "m",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [
+      "uscc-dahm-c4isr-2024"
+     ],
+     "note": "Dahm: Yaogan-41 (launched to geostationary orbit 15 December 2023) \"reportedly offers a 2.5-meter EO image resolution\"; if true it could both detect and classify ship types. Cannot see through cloud."
+    },
+    "gaofen13_geo_optical": {
+     "value": 15,
+     "unit": "m",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [
+      "uscc-dahm-c4isr-2024"
+     ],
+     "note": "Dahm: the two Gaofen-13 satellites (2020, 2023) reportedly offer 15 m resolution - probably enough to detect and track ships but not to identify type."
+    },
+    "ludi_tance4_geo_sar": {
+     "value": 20,
+     "unit": "m",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [
+      "uscc-dahm-c4isr-2024"
+     ],
+     "note": "Dahm: Ludi Tance-4 01 (August 2023), believed the first SAR satellite in geostationary orbit, reportedly 20 m resolution in all weather - enough to detect and track ships."
+    },
+    "jilin1_standard": {
+     "value": 0.75,
+     "unit": "m",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "uscc-dahm-c4isr-2024",
+      "wiki-jilin-1"
+     ],
+     "note": "Dahm: most Jilin-1 satellites offer 75 cm resolution. Jilin-1 Kuanfu-02A (August 2023) purportedly gives 0.5 m resolution over a 150 km swath."
+    },
+    "gaofen11_leo_optical": {
+     "value": 0.1,
+     "unit": "m",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [
+      "uscc-dahm-c4isr-2024"
+     ],
+     "note": "Dahm: Gaofen-11 (probable PLA designator Jianbing-16) is \"purported\" to have 10 cm resolution."
+    }
+   },
+   "revisit_time_h": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable overall figure. Qualitatively: Yaogan-30 gives near-constant ELINT coverage of the Western Pacific; geostationary satellites stare continuously (optical ones only in daylight and clear weather); a Chang Guang spokesman has claimed Jilin-1 will soon image any point on Earth within ten minutes (Dahm). What matters for targeting is not revisit but latency - see notes.",
+    "unit": "h"
+   },
+   "supports_weapons": "Cueing and targeting support for CN_ASBM_DF21D, CN_ASBM_DF26, CN_HGV_DF17, CN_ASBM_DF27, CN_ASBM_YJ21, CN_ASM_YJ18, CN_ASM_YJ12 and bomber-launched weapons (CN_ASM_KD21). Wikipedia's DF-21 article lists Yaogan-7 (optical, December 2009), Yaogan-8 (SAR, December 2009), the Yaogan-9 triplet (March 2010) and the Yaogan-16 triplet (November 2012) as launched in support of the anti-ship ballistic missile effort.",
+   "fitted_to": [],
+   "notes": "OFFICIAL ASSESSMENT. DoD (CMPR 2025): space-based ISR is what \"largely\" enables persistent air and maritime domain awareness for the PLA; the ISR fleet exceeded 359 systems in January 2024 and 500 ISR-capable satellites by the end of 2024; the PLA is fielding \"a persistent imaging capability from geostationary orbit\" and \"automated detection and tracking from LEO satellites\"; together these have \"dramatically increased its ability to monitor, track, and target U.S. and allied forces\" and \"provide targeting support to long-range kill chains\". The same report judges that PLA kinetic strikes would probably be effective within 1,500-2,000 nautical miles of the mainland, and says C4ISR architecture \"largely defines the scope and limits of PLA operational reach\". CMPR 2024: ISR satellites provide EO and SAR imagery and electronic/signals intelligence, and data-relay satellites \"could convey critical targeting data to PRC military operation centers\". HOW THE LAYERS WORK TOGETHER (Dahm 2024). ELINT is the all-weather, day-night wide-area sensor: it finds anything that radiates. Yaogan-30 covers the Western Pacific almost continuously; NOSS-type triplets (Yaogan-31/-40) cover the globe less often. Low-resolution geostationary imaging (Gaofen-13) can hold a persistent track on ships but not identify them, so it would be cross-cued with SIGINT to separate combatants from merchant traffic; Yaogan-41 may classify ship types. The multi-INT trains appear designed to defeat decoys: if an emitter is geolocated but the trailing imaging satellite sees no ship, the bluff is exposed. Tasking runs through the Xi'an Satellite Control Center and its tracking stations; analysis sat with the former Strategic Support Force's Aerospace Reconnaissance Bureau (the SSF was dissolved in 2024; its space arm is now the Aerospace Force). Tianlian relay satellites pass tasking and data when a LEO satellite is out of view of China. LIMITATIONS A SIMULATION SHOULD MODEL. (1) Emission control defeats ELINT: a silent ship is invisible to the largest and most persistent layer. (2) Optical sensors do not see through cloud or (in the visible) at night. (3) Latency: Dahm judges that with current technology the PLA \"would probably be challenged to use imagery satellites for real-time targeting of weapons against moving targets\" because of the time to downlink and interpret images; LEO imagery is better against fixed or relocatable targets, ships in port and aircraft on the ground. (4) Resolution from geostationary orbit is coarse. (5) Dahm doubts Chinese ISR satellites match US NRO technology; the strength is density and layering. (6) Every node - satellites, relay links, ground stations - is targetable by jamming, cyber or kinetic means; CRS notes that the US Navy's options against anti-ship ballistic missiles include disabling or jamming long-range maritime surveillance and targeting systems, emission control and deception emitters. A ship moving at 30 knots travels about 15 km in the flight time of a medium-range ballistic missile salvo decision cycle, so a satellite fix is a cue, not a firing solution, unless updated in flight. NAMING. \"Yaogan\" is a cover name applied to several unrelated military satellite families (Jianbing series); Wikipedia's launch table records 149 successful Yaogan launches and one failure and lists series up to Yaogan-56 by late 2026, including new medium-Earth-orbit satellites (Yaogan-45/-46, about 7,500 km, 20 degrees) and further 35- and 45-degree ELINT groups. The roster's \"Gaofen\" reference covers both the state CHEOS Gaofen satellites and the unrelated \"Gaofen\"-branded Jilin-1 high-resolution satellites.",
+   "sources": [
+    "dod-cmpr-2025",
+    "dod-cmpr-2024",
+    "uscc-dahm-c4isr-2024",
+    "wiki-yaogan",
+    "wiki-jilin-1",
+    "wiki-df21",
+    "crs-rl33153",
+    "rusi-bronk-air-power-threats-2026"
+   ]
+  },
+  {
+   "id": "CN_OTH_SKYWAVE",
+   "country": "CN",
+   "category": "OTH_SKYWAVE",
+   "designation": "Skywave over-the-horizon backscatter (OTH-B) radar (system designation not public; GlobalSecurity uses the name \"Project 2319 Tianbo\")",
+   "nato_name": null,
+   "display_name": "PLA skywave over-the-horizon backscatter radar",
+   "technology": "Bistatic high-frequency radar refracting off the ionosphere; very large fixed transmit and receive arrays (a receive array can be up to about 2.5 km long, sited about 100 km from the transmitter). China also operates shorter-range HF surface-wave (ground-wave) radars on the coast.",
+   "band": "HF, 3-30 MHz",
+   "role": "Wide-area early warning and coarse tracking of ships and aircraft far beyond the radar horizon - the strategic cueing sensor for the anti-ship ballistic missile force and for bombers. Tracks are passed to the national command system. It cues other sensors; it does not by itself produce a weapons-quality fix.",
+   "status": "operational (at least one skywave system; operated by the PLAAF according to Dahm)",
+   "instrumented_range_km": {
+    "value": 3000,
+    "unit": "km",
+    "min": 1000,
+    "max": 3000,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "project2049-stokes-asbm-2009",
+     "uscc-dahm-c4isr-2024",
+     "dod-cmpr-2025"
+    ],
+    "note": "Stokes (Project 2049, 2009): skywave detection ranges for wide-area surveillance \"can extend out to 3,000km\", a generic figure for the technology. Dahm (2024): depending on ionospheric height the radar \"may be able to detect ships and aircraft to ranges up to 3000 kilometers (1600 nautical miles) from the Chinese coast\", while the known transmitter and receiver sites are about 1,000 km inland. The two statements differ by up to 1,000 km depending on whether range is measured from the radar or the coast; the stored value is range from the radar. DoD (CMPR 2025) gives no number but says skywave OTH radars \"can probably detect ships and aircraft between the first and second island chains\". Stokes also records an experimental Chinese skywave radar tracking aircraft at 1,000 km. Performance varies with time of day, season and solar activity."
+   },
+   "min_range_km": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No figure in the sources opened. A skywave radar has an inner \"skip zone\" of several hundred kilometres it cannot see, which is why inland siting is used and why surface-wave radars cover the near seas.",
+    "unit": "km"
+   },
+   "range_vs_targets": [
+    {
+     "target": "aircraft carrier / large ship",
+     "range_km": {
+      "value": 3000,
+      "unit": "km",
+      "min": 1000,
+      "max": 3000,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [
+       "project2049-stokes-asbm-2009",
+       "uscc-dahm-c4isr-2024"
+      ],
+      "note": "No ship-specific figure is published. Chinese engineers are reported confident of detecting carriers within the radar's range despite sea-clutter and resolution problems (Stokes); Dahm and DoD assess probable detection of ships between the First and Second Island Chains. Detection is not classification: resolution may be too poor to tell a combatant from a tanker."
+     }
+    },
+    {
+     "target": "aircraft",
+     "range_km": {
+      "value": 3000,
+      "unit": "km",
+      "min": 1000,
+      "max": 3000,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [
+       "project2049-stokes-asbm-2009",
+       "uscc-dahm-c4isr-2024"
+      ],
+      "note": "As above; an experimental set tracked aircraft at 1,000 km (Stokes)."
+     }
+    },
+    {
+     "target": "ship or low-flying missile - HF SURFACE-WAVE radar (separate coastal system)",
+     "range_km": {
+      "value": 400,
+      "unit": "km",
+      "confidence": "medium",
+      "estimate": true,
+      "sources": [
+       "project2049-stokes-asbm-2009",
+       "uscc-dahm-c4isr-2024"
+      ],
+      "note": "Stokes: surface-wave systems \"usually have a surveillance range no more than 400km\" and are used for local defence against low-flying missiles and ship-traffic monitoring. Dahm: China is believed to operate several, which \"probably only provide detection and tracking capabilities a few hundred miles offshore\" and would not matter much in counter-intervention. Generic figure, not a Chinese specification."
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not public.",
+    "unit": "count"
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable - surveillance and cueing only.",
+    "unit": "count"
+   },
+   "sites": "Not officially published. Dahm (2024): the known skywave transmitter and receiver sites are about 1,000 km inland. Wikipedia (citing GlobalSecurity): an additional OTH-B set was added in Inner Mongolia after THAAD was deployed to South Korea. Stokes (2009): China \"is said to have at least one skywave and one surface wave OTH radar system\".",
+   "fitted_to": [],
+   "notes": "ROLE. Stokes (2009) argues an OTH-B radar \"would be a central element\" of the anti-ship ballistic missile cueing architecture, alongside space-based and airborne sensors, and that the OTH radar \"could well define the range limits of China's maritime precision strike capability\". The existing network is described as strategic, passing air tracks directly to the PLA national operations command centre, with civil scientific use as well. DoD (CMPR 2025) lists skywave OTH radar among the land-based sensors of the PLA's multi-domain C4ISR architecture. HISTORY. Chinese OTH work began in November 1967 under Qian Xuesen with a ground-wave radar meant to detect targets at 250 km for the early anti-ship cruise missile programme; an experimental ground-wave set with a 2,300 m antenna was deployed at Xinxiang in the 1970s; the Harbin Institute of Technology tested a new HF radar against low-altitude, sea-skimming and naval targets in 1995; later work concentrated on electronic counter-countermeasures and digitisation, with interest in a mobile version (Stokes). CETC entities develop and operate the systems. LIMITATIONS (important for modelling). (1) Resolution is poor - one US study cited by Stokes judged it hard to distinguish a naval combatant from a tanker - and position accuracy is far too coarse for missile targeting; Wikipedia's DF-21 article (citing Air Force Magazine) says OTH radars \"cannot pinpoint a carrier's exact location\" and must be combined with reconnaissance satellites or other assets. Use it as a cue that narrows the search area for CN_SAT_YAOGAN, UAVs and maritime patrol aircraft. (2) Sea clutter makes ship discrimination difficult. (3) Performance depends on the ionosphere and is degraded at night, at sunrise/sunset transitions and during solar disturbances. (4) HF radars are probably susceptible to jamming. (5) The arrays are huge, fixed and unhardened - priority targets if a conflict extends to strikes on the mainland. (6) Coverage is a fixed sector set by the array boresight, not 360 degrees; the sector width is not given in the sources opened. INTERFERENCE. Wikipedia notes that transmissions from Chinese OTH radars cause substantial interference to other licensed HF users, which also means their operation is observable.",
+   "sources": [
+    "project2049-stokes-asbm-2009",
+    "uscc-dahm-c4isr-2024",
+    "dod-cmpr-2025",
+    "wiki-oth-radar",
+    "wiki-df21"
+   ]
+  },
+  {
+   "id": "CN_SOSUS_UGW",
+   "country": "CN",
+   "category": "SONAR_SEABED",
+   "designation": "\"Underwater Great Wall\" (水下长城) / Underwater Observation Network (水下观测网) / undersea early-warning and detection system; associated CETC \"Blue Ocean Information Network\"",
+   "nato_name": null,
+   "display_name": "Underwater Great Wall seabed sensor network",
+   "technology": "Cabled seabed observation network: passive hydrophone arrays and other sensors on the seabed linked by fibre-optic/power cable to shore stations, supplemented in the published concept by active sonar, unmanned underwater and surface vehicles, satellite-linked buoys and acoustic gliders.",
+   "frequency": "Not published (passive seabed surveillance arrays are by nature low-frequency)",
+   "mode": "passive (active sonar elements are part of the published concept)",
+   "role": "Fixed undersea surveillance of the approaches to Chinese bases and of chokepoints - above all the northern South China Sea around Hainan/Yulin, where the SSBN force is based - to detect and track foreign submarines and cue ASW aircraft, ships and submarines. Also collects the oceanographic data needed to predict sonar performance.",
+   "status": "partially deployed and under development; extent and effectiveness not public",
+   "detection_range_km": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure for detection of a submarine by any Chinese seabed array. The only number in circulation - more than about 1,000 km - is a Chinese Academy of Sciences claim for two deep-ocean research sensors and unspecified acoustic signatures (see claimed_range_deep_ocean_sensors_km); it is not a submarine detection range and should not be used as one.",
+    "unit": "km"
+   },
+   "claimed_range_deep_ocean_sensors_km": {
+    "value": 1000,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "twz-guam-listening-2018",
+     "wiki-great-underwater-wall"
+    ],
+    "note": "The War Zone, reporting a South China Morning Post article of January 2018: two acoustic sensors operated by the Chinese Academy of Sciences since 2016 - one in the Challenger Deep at the southern end of the Marianas Trench, one near Yap - \"reportedly can pick up acoustic signatures more than 620 miles away\", which puts Guam and Apra Harbor within range. Official purpose is scientific (earthquakes, typhoons, whales); military double duty is the reporters' inference. The signal type is unspecified; loud low-frequency sources in the deep sound channel carry this far, a quiet nuclear submarine does not."
+   },
+   "range_vs_targets": [
+    {
+     "target": "surface ship, 50-190 m, 8-15 kn - detected by a \"Dolphin\" acoustic glider with vector sensor (January 2020 trials; mobile node, not the fixed array)",
+     "range_km": {
+      "value": 11,
+      "unit": "km",
+      "min": 6.5,
+      "max": 14.4,
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "cimsec-gliders-with-ears-2022"
+      ],
+      "note": "Martinson (CIMSEC, 2022), from Chinese technical papers: maximum detection ranges of 6.5 km (50 m research ship at 8 kn), 11.4 km (60 m merchant ship at 11.7 kn), 11.2 km (192 m container ship at 15 kn) and 14.4 km (99 m rescue ship at 14 kn), in deep water north-west of the Paracels. All targets were surface ships; the researchers had not yet tested against submarines, against which ranges would be far shorter."
+     }
+    },
+    {
+     "target": "modern nuclear submarine",
+     "range_km": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "No public figure.",
+      "unit": "km"
+     }
+    }
+   ],
+   "max_sensor_depth_m": {
+    "value": 2000,
+    "unit": "m",
+    "min": 2000,
+    "max": 3000,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "hisutton-underwater-great-wall-2018",
+     "wiki-great-underwater-wall"
+    ],
+    "note": "H I Sutton (2018): planned South China Sea network with sensors to depths of up to 2,000 m. Wikipedia: seabed sensors at up to 3,000 m. Martinson reports Chinese deep-water vector sensors tested at 800 m and 1,200 m in 2019 and a patent for a sensor rated to 4,000 m."
+   },
+   "programme_cost_cny_billion": {
+    "value": 2,
+    "unit": "CNY billion",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "hisutton-underwater-great-wall-2018",
+     "twz-guam-listening-2018"
+    ],
+    "note": "Reported cost of the national seabed observation network about 2 billion yuan (roughly US$313 million at the time), per H I Sutton and The War Zone; The War Zone cautions the dollar conversion understates it."
+   },
+   "simultaneous_tracks": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not public.",
+    "unit": "count"
+   },
+   "components": [
+    "2013 Sanya \"Subsea Observing and Demonstration System\": laid in 20 m of water, shore base at Lingshui County, Hainan supplying 10 kV DC; a 2 km optical cable to a junction box with three observation equipment sets and one hydrophone; a second junction box tested an alternative technology (H I Sutton). CMSI scholar Ryan Martinson has since published a study of \"the Lingshui array\" as a case of civil-military fusion (cited by Erickson 2026).",
+    "China State Shipbuilding Corporation's \"Underwater Great Wall\" proposal, reported by Jane's in May 2016: a network of ship and subsurface sensors to erode US and Russian undersea advantages in the South China Sea, with seabed passive and active sonar, UUVs (a 2016 exhibition model showed a UUV docking port) and unmanned surface craft.",
+    "Seabed observation networks for the South China Sea and East China Sea announced by Chinese institutions in May 2017 (The War Zone).",
+    "Chinese Academy of Sciences deep-ocean acoustic sensors in the Challenger Deep and near Yap, operating since 2016 and disclosed in January 2018; built by the National Ocean Acoustics Research Base / CAS Institute of Acoustics.",
+    "CETC \"Blue Ocean Information Network\": fixed and anchored floating \"Ocean E-Station\" platforms integrating space, air, shore, sea and undersea systems; they host X-band search radar, troposcatter communications and UAV relay (Jamestown). ONI describes the network as integrating fixed and floating platforms, satellite-linked buoys, mobile UUVs and underwater sonar arrays.",
+    "Acoustic gliders (\"Dolphin\", based on the Haiyan glider, PLAN Submarine Academy with Tianjin University, from 2014) to cover deep water in the Philippine Sea and northern South China Sea where China has no islands on which to terminate fixed arrays (Martinson).",
+    "Type 816 Dongjian-class ocean surveillance ships (seven launched since 2017) with towed arrays - the mobile complement to fixed arrays (Erickson 2026)."
+   ],
+   "fitted_to": [],
+   "notes": "WHAT OFFICIAL SOURCES SAY. The Commander of ONI (March 2026): \"China is building layered undersea surveillance networks to erode U.S. undersea advantages\"; central to this is a seabed sensor architecture, including the Blue Ocean Information Network, that integrates fixed and floating platforms, satellite-linked buoys, mobile UUVs and underwater sonar arrays, gathering hydrographic data to optimise sonar and \"enable persistent surveillance of submarines transiting critical waterways like the South China Sea\"; the PLA is integrating air, surface, seabed and undersea sensors into an ASW system-of-systems, and substantial investment in seabed sensors is expected to continue. Erickson (2026) describes a \"SOSUS-like Underwater Great Wall / Underwater Observation Network\" and undersea early-warning system that China \"is deploying, with special focus on strategic approaches likely of disproportionate importance to enemy submarines\", while stressing that these networks \"remain under development\". THE SCEPTICAL VIEW. Dahm (USCC, March 2024): \"There is also very little open-source evidence to suggest that the PRC has developed and deployed a large-scale undersea acoustic array for ISR similar to the U.S. Navy SOSUS.\" The CMSI 2023 conference summary lists seabed sensor arrays among PLAN ASW initiatives and judges that none \"is likely to shift the undersea balance in the near term\". Erickson notes PLAN experts believe their oceanographic knowledge lags the US Navy's badly, a major impediment beyond the First Island Chain. H I Sutton notes it is unclear whether published footage shows the early test systems or the main network. ROSTER NOTE. \"Underwater Great Wall\" is the name of a 2016 CSSC proposal and a journalistic label, not a confirmed PLAN system designation; \"SOSUS\" in the id is an analogy. The id is kept. The category SONAR_SEABED is not in the SCHEMA.md list (which has no fixed-array category); it follows the sibling RU_SOSUS_GARMONIYA entry. MODELLING ADVICE. Represent as a set of fixed passive detection barriers of unknown but modest performance in the approaches to Yulin/Sanya (Hainan) and plausibly other base approaches and Paracel/Spratly outposts where cables can come ashore; give them a real chance of detecting a noisy or fast-moving submarine at short-to-medium range and little chance against a slow modern SSN; outputs are cues for KQ-200 (CN_RADAR_KQ200), helicopters and towed-array ships, not firing solutions. Treat the deep-ocean sensors near Guam as research installations with at most an intelligence (port-departure) function. Cables, shore stations and the surface/buoy nodes are vulnerable to cutting, jamming and strike. Do not assign numeric detection ranges from this entry: none is sourced.",
+   "sources": [
+    "oni-brookes-uscc-2026",
+    "uscc-erickson-2026",
+    "uscc-dahm-c4isr-2024",
+    "cmsi-undersea-quicklook-2023",
+    "hisutton-underwater-great-wall-2018",
+    "twz-guam-listening-2018",
+    "cimsec-gliders-with-ears-2022",
+    "jamestown-rigging-the-game-2025",
+    "wiki-great-underwater-wall"
+   ]
+  },
+  {
+   "id": "CN_DATALINK",
+   "country": "CN",
+   "category": "DATALINK",
+   "designation": "PLA tactical datalink family: HN-900 (Link 11 class), JIDS / JSIDLS (Link 16 class), NCTDL (naval common tactical datalink), XS-3 (fighter / AEW&C link), DTS-03 (new-generation mesh link), with SATCOM, BeiDou short-message and troposcatter bearers",
+   "nato_name": null,
+   "display_name": "PLA / PLAN tactical datalinks (HN-900, JIDS, XS-3, DTS-03)",
+   "technology": "HF/UHF netted link (HN-900); L-band-class frequency-hopping time-division link modelled on Link 16 / JTIDS (JIDS, also reported as JSIDLS); newer ad-hoc mesh networking link (DTS-03); weapon mid-course two-way links (PL-15); satellite, troposcatter and fibre backbones.",
+   "band": "Not published. HF and V/UHF antennas are visible on ships and special-mission aircraft; JIDS is described as a frequency-hopping link \"similar to, if not based on\" Link 16 (which operates in L-band) - the Chinese frequency plan is not public.",
+   "role": "Shares the tactical picture and passes targeting between ships, aircraft, shore command posts and weapons: AEW&C control of fighters, third-party targeting for long-range air-to-air and anti-ship missiles, over-the-horizon targeting for ship- and bomber-launched weapons, and the links that tie satellites, OTH radar and the missile force into one kill chain.",
+   "status": "operational",
+   "functions": [
+    "HN-900: the PLAN's first-generation ship datalink, described as the Chinese equivalent of Link 11A/B (Wikipedia, Type 054A infobox - uncited there) and as the \"older HN-900\" being replaced on newer ships (Wikipedia citing Bussert, AFCEA Signal, 2013).",
+    "JIDS (Joint Information Distribution System, 联合信息分发系统): fielded from 2007; \"similar to, if not based on\" Link 16 / JTIDS; frequency-hopping, resistant to intercept and jamming (Dahm 2024). Wikipedia (citing Bussert 2013) reports the same class of system under the name JSIDLS (joint service integrated datalink system), \"equivalent to Link 16 and ... certified in June 2012\", possibly fitted to the Type 052D.",
+    "NCTDL (naval common tactical data link): \"a next-generation two-way encrypted data link with support for electro-optic and laser pod UAVs; it replaces the older HN-900\" (Wikipedia citing Bussert 2013).",
+    "XS-3: tactical datalink named in a 2025 reconstruction of the May 2025 India-Pakistan air battle, in which PL-15s fired by J-10Cs were said to be guided by AEW&C aircraft \"via XS-3 tactical data links\" instead of the fighters' own radars (The Diplomat, via Wikipedia). A competing Reuters account credits Pakistan's Erieye aircraft and a Pakistani-integrated network. Either way it is the first combat evidence for Chinese-built off-board missile guidance.",
+    "DTS-03: new-generation tactical datalink from CETC that the PLA \"may now be incorporating\", with a significantly higher data rate and much lower latency than Link 16 / JIDS and ad-hoc networking to form a dynamic, jam-resistant mesh (Dahm 2024).",
+    "Weapon links: PL-15 has a two-way mid-course datalink that can be led by AEW&C aircraft (Wikipedia citing a China Aerospace Studies Institute study); KD-63 uses a man-in-the-loop datalink pod on the H-6.",
+    "Beyond line of sight: shipboard SATCOM (SNTI-240 and Ku-band AKD5000S listed for the Type 054A), SATCOM domes on KJ-500 / KQ-200 / H-6K/J and UAVs (DoD: many UAVs operate in SATCOM mode, extending datalink range well past line of sight), Tianlian relay satellites, BeiDou two-way short messages, HF, troposcatter links that US electronic warfare probably has \"little-to-no\" capability against, and dedicated fibre-optic cable to the South China Sea outposts (Dahm 2024; DoD CMPR 2025)."
+   ],
+   "instrumented_range_km": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not published. V/UHF and L-band links are line-of-sight (extended by airborne relay); longer ranges use HF, troposcatter or satellite.",
+    "unit": "km"
+   },
+   "range_vs_targets": [],
+   "simultaneous_tracks": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not published (net capacity / participant numbers unknown).",
+    "unit": "count"
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not published.",
+    "unit": "count"
+   },
+   "jids_fielding_year": {
+    "value": 2007,
+    "unit": "year",
+    "min": 2007,
+    "max": 2012,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "uscc-dahm-c4isr-2024"
+    ],
+    "note": "Dahm (2024): \"In 2007, the PLA began fielding a joint datalink system that is similar to, if not based on, the U.S. Link-16/JTIDS\". Wikipedia (citing Bussert 2013) gives June 2012 for certification of the equivalent \"JSIDLS\"."
+   },
+   "cooperative_engagement": "No reliable public confirmation of an operational Chinese equivalent to the US Cooperative Engagement Capability (sensor-level composite tracking and launch/engage on remote data) was found in any source opened. DoD describes the goal - a \"network information system-of-systems\" for Multi-Domain Precision Warfare, and investment in C4ISR to give launch platforms high-fidelity over-the-horizon targeting - but not a fielded CEC. Chinese Wikipedia only speculates that the KJ-600 may have such a function. A simulation should treat track sharing (Link 16-class) as real and sensor-netted engage-on-remote for ship SAMs as unconfirmed.",
+   "fitted_to": [
+    "CN_DDG_052D",
+    "CN_FFG_054A",
+    "CN_AEW_KJ500",
+    "CN_AEW_KJ600",
+    "CN_MPA_KQ200",
+    "CN_BMR_H6K",
+    "CN_BMR_H6J",
+    "CN_FTR_J20",
+    "CN_FTR_J16",
+    "CN_FTR_J10"
+   ],
+   "fitted_to_note": "This id is a family placeholder: every modern PLAN combatant, PLA combat aircraft, special-mission aircraft and large UAV carries some member of the family. The platforms listed are those for which a source opened names or describes a link (Type 052D: JSIDLS/NCTDL; Type 054A: HN-900 and SATCOM; KJ-500 / KQ-200: SATCOM, HF and 18-19 V/UHF blade antennas; KJ-600: datalinks and SATCOM per RUSI; H-6K/J: SATCOM and missile datalink pod; J-20: directional datalink apertures per enthusiast reporting; J-16: flight-lead datalink per Chinese Wikipedia; J-10C: XS-3 per The Diplomat via Wikipedia). Other platform files reference CN_DATALINK generically.",
+   "notes": "WHY IT MATTERS. DoD (CMPR 2025): \"C4ISR system architecture largely defines the scope and limits of PLA operational reach and the ability to rapidly close long-range kill chains\"; in 2024 the PLA's C4ISR \"probably defines PLA conventional military power projection to the Western Pacific\". CMPR 2024 describes the core operational concept, Multi-Domain Precision Warfare, as using a \"network information system-of-systems\" with big data and AI to find and strike key vulnerabilities, and notes that the PLAN \"recognizes that long-range ASCMs require a robust, over-the-horizon targeting capability\". Dahm (2024) traces the backbone: the Qu Dian theatre electronic information system (all military regions by 2008), the Integrated Command Platform enterprise architecture, and a national fibre network; links run from HF up to EHF satellite communications. WHAT IS AND IS NOT KNOWN. Names and rough equivalences are public; waveforms, data rates, ranges, net sizes and crypto are not. Open sources do not even agree on names (JIDS vs JSIDLS for the Link 16 analogue). The roster name lists \"HN-900, JIDS / DTS-03, XS-3\": HN-900, JIDS and DTS-03 are attested in the sources opened (DTS-03 only as something the PLA \"may now be incorporating\"); XS-3 appears only through a press reconstruction quoted by Wikipedia and should be treated as weakly sourced. TACTICAL CONSEQUENCES. (1) Radar-silent launches: a fighter can fire PL-15 on an AEW&C track and let the AEW&C aircraft (or another fighter) supply mid-course updates - reported in combat in May 2025. Chinese Wikipedia claims a J-16 lead can direct 10-15 aircraft whose wingmen fire without radiating (unverified). (2) Over-the-horizon anti-ship fire by ships, submarines and bombers depends on a third party (helicopter, UAV, KJ-500/KQ-200, satellite or OTH radar) and a working link. (3) J-20S / two-seat aircraft are being advertised as controllers for loyal-wingman UAVs (DoD CMPR 2025). VULNERABILITIES. Analysts argue that denying information flow is more decisive than destroying shooters: the PLA kill chain depends on space-based ISR, airborne sensors, datalinks, electronic warfare and centralised command, and each node can be attacked by counter-reconnaissance, electronic warfare, cyber, deception or strike (Dahm, quoted by Asia Times). Centralised command is itself a weakness if links are cut. Against that, frequency-hopping and mesh links, troposcatter and buried fibre are hard to jam, and proliferated LEO communications constellations (Guowang, Qianfan) will add redundancy (DoD CMPR 2025). The PLA in turn plans to open a conflict with \"information-centric\" strikes on US and allied C4ISR (Dahm). MODELLING ADVICE. Model three tiers: line-of-sight tactical links (robust, short range, relayable via AEW&C); beyond-line-of-sight links via satellite/HF (longer latency, jammable or attackable); and shore fibre/tropo (robust). Let third-party targeting succeed only while a sensor holds the target and a link path exists, and apply a track-age penalty to weapons fired on relayed data.",
+   "sources": [
+    "uscc-dahm-c4isr-2024",
+    "dod-cmpr-2025",
+    "dod-cmpr-2024",
+    "wiki-type052d",
+    "wiki-type-054a",
+    "wiki-pl-15",
+    "jhuapl-dahm-sma-2020",
+    "asiatimes-h6j-killchain-2026",
+    "rusi-bronk-air-power-threats-2026",
+    "wiki-zh-j16",
+    "wiki-zh-kj600",
+    "cma-fighters-stealth",
+    "cma-attack-aircraft"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dod-cmpr-2025",
+   "title": "Annual Report to Congress: Military and Security Developments Involving the People's Republic of China 2025",
+   "publisher": "US Department of War / Department of Defense (copy hosted by andrewerickson.com)",
+   "url": "https://www.andrewerickson.com/wp-content/uploads/2025/12/China-Military-Power-Report_20251223.pdf",
+   "published": "2025-12-23",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "dod-cmpr-2024",
+   "title": "Military and Security Developments Involving the People's Republic of China 2024 (Annual Report to Congress)",
+   "publisher": "US Department of Defense (full-text copy hosted by andrewerickson.com)",
+   "url": "https://www.andrewerickson.com/wp-content/uploads/2024/12/DoD_China-Report_2024.pdf",
+   "published": "2024-12-18",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "oni-brookes-uscc-2026",
+   "title": "Testimony of RADM Mike Brookes, Commander, Office of Naval Intelligence, to the U.S.-China Economic and Security Review Commission hearing 'Part of Your World: U.S.-China Competition Under the Sea'",
+   "publisher": "Office of Naval Intelligence (via USCC)",
+   "url": "https://www.uscc.gov/sites/default/files/2026-03/RADM_Brookes_Testimony.pdf",
+   "published": "2026-03-02",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "crs-rl33153",
+   "title": "China Naval Modernization: Implications for U.S. Navy Capabilities - Background and Issues for Congress (RL33153, version updated 24 April 2025)",
+   "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+   "url": "https://www.everycrsreport.com/reports/RL33153.html",
+   "published": "2025-04-24",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "uscc-dahm-c4isr-2024",
+   "title": "China C4ISR and Counter-Intervention: testimony of J. Michael Dahm (Mitchell Institute for Aerospace Studies) before the USCC hearing on China's Evolving Counter-Intervention Capabilities",
+   "publisher": "U.S.-China Economic and Security Review Commission / Mitchell Institute for Aerospace Studies",
+   "url": "https://www.uscc.gov/sites/default/files/2024-03/J.Michael_Dahm_Testimony.pdf",
+   "published": "2024-03-21",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "jhuapl-dahm-sma-2020",
+   "title": "Special Mission Aircraft and Unmanned Systems (South China Sea Military Capability Series), J. Michael Dahm",
+   "publisher": "Johns Hopkins University Applied Physics Laboratory",
+   "url": "https://www.jhuapl.edu/sites/default/files/2022-12/SpecialMissionAircraftandUnmannedSystems.pdf",
+   "published": "2020",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "uscc-erickson-2026",
+   "title": "Andrew S. Erickson, Statement for the Record, USCC hearing \"Part of Your World: U.S.-China Competition Under the Sea\"",
+   "publisher": "U.S.-China Economic and Security Review Commission (author: Naval War College China Maritime Studies Institute, personal views)",
+   "url": "https://www.uscc.gov/sites/default/files/2026-03/Andrew_Erickson_Statement_for_the_Record.pdf",
+   "published": "2026-03-02",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "cmsi-undersea-quicklook-2023",
+   "title": "Quick Look Report: Chinese Undersea Warfare: Development, Capabilities, Trends (conference of 11-13 April 2023)",
+   "publisher": "U.S. Naval War College, China Maritime Studies Institute",
+   "url": "https://usnwc.edu/_images/portals/0/NWCDepartments/China-Maritime-Studies-Institute/Naval-War-College_China-Maritime-Studies-Institute_CHINESE-UNDERSEA-WARFARE_CONFERENCE-SUMMARY_20230505cb9e.pdf",
+   "published": "2023-05-05",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "cmsi-cmr38",
+   "title": "China Maritime Report No. 38: PLAN Anti-Submarine Warfare Aircraft - Sensors, Weapons, and Operational Concepts (Tirk and Salisbury) - repository landing page and abstract",
+   "publisher": "US Naval War College China Maritime Studies Institute",
+   "url": "https://digital-commons.usnwc.edu/cmsi-maritime-reports/38/",
+   "published": "2024-05",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "project2049-stokes-asbm-2009",
+   "title": "China's Evolving Conventional Strategic Strike Capability: The anti-ship ballistic missile challenge to U.S. maritime operations in the Western Pacific and beyond (Mark Stokes)",
+   "publisher": "Project 2049 Institute",
+   "url": "https://project2049.net/wp-content/uploads/2018/06/chinese_anti_ship_ballistic_missile_asbm.pdf",
+   "published": "2009-09-14",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "rusi-bronk-combat-air-trends-2020",
+   "title": "Russian and Chinese Combat Air Trends: Current Capabilities and Future Threat Outlook (Justin Bronk), Whitehall Report",
+   "publisher": "Royal United Services Institute (RUSI)",
+   "url": "https://static.rusi.org/russian_and_chinese_combat_air_trends_whr_final_web_version.pdf",
+   "published": "2020",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "rusi-bronk-air-power-threats-2026",
+   "title": "The Evolution of Russian and Chinese Air Power Threats (Justin Bronk)",
+   "publisher": "Royal United Services Institute (RUSI)",
+   "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/evolution-russian-and-chinese-air-power-threats",
+   "published": "2026-01-08",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "csis-chinapower-j20",
+   "title": "Does China's J-20 Rival Other Stealth Fighters?",
+   "publisher": "CSIS ChinaPower Project",
+   "url": "https://chinapower.csis.org/china-chengdu-j-20/",
+   "published": "2020-08-26",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "nids-commentary-400-fujian",
+   "title": "China's Aircraft Carrier Fujian: Milestone Achieved, Challenges Ahead in Carrier Aviation (NIDS Commentary No. 400)",
+   "publisher": "National Institute for Defense Studies, Japan Ministry of Defense",
+   "url": "https://www.nids.mod.go.jp/english/publication/commentary/pdf/commentary400e.pdf",
+   "published": "2025-10-03",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "cimsec-gliders-with-ears-2022",
+   "title": "Gliders with Ears: A New Tool in China's Quest for Undersea Security (Ryan D. Martinson)",
+   "publisher": "Center for International Maritime Security (CIMSEC)",
+   "url": "https://cimsec.org/gliders-with-ears-a-new-tool-in-chinas-quest-for-undersea-security/",
+   "published": "2022-03-21",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "jamestown-rigging-the-game-2025",
+   "title": "Rigging the Game: PRC Oil Structures Encroach on Taiwan's Pratas Island (Erickson, Wang, Wu, Bernardo), China Brief",
+   "publisher": "The Jamestown Foundation",
+   "url": "https://jamestown.org/rigging-the-game-prc-oil-structures-encroach-on-taiwans-pratas-island/",
+   "published": "2025-09-02",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "twz-aew-fleet-2023",
+   "title": "China's Massive Fleet Of Radar Planes And The Strategy Behind It",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/chinas-massive-fleet-of-radar-planes-and-the-strategy-behind-it",
+   "published": "2023-04-05",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "twz-guam-listening-2018",
+   "title": "China Reveals It Has Two Underwater Listening Devices Within Range of Guam (Joseph Trevithick)",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/17903/china-reveals-it-has-two-underwater-listening-devices-within-range-of-guam",
+   "published": "2018-01-23",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "hisutton-underwater-great-wall-2018",
+   "title": "Good Wind Ears: China's Underwater Great Wall",
+   "publisher": "Covert Shores (H I Sutton)",
+   "url": "http://www.hisutton.com/Cn_Underwater_Great_Wall.html",
+   "published": "2018-05-27",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "asiatimes-h6j-killchain-2026",
+   "title": "China's ship-hunting H-6J has a vulnerable kill chain",
+   "publisher": "Asia Times",
+   "url": "https://asiatimes.com/2026/01/chinas-ship-hunting-h-6j-has-a-vulnerable-kill-chain/",
+   "published": "2026-01-22",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "defnews-y8q-2017",
+   "title": "China deploys new anti-submarine aircraft to fringes of South China Sea",
+   "publisher": "Defense News",
+   "url": "https://www.defensenews.com/space/2017/06/22/china-deploys-new-anti-submarine-aircraft-to-fringes-of-south-china-sea/",
+   "published": "2017-06-22",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "aerotime-kj600-2021",
+   "title": "KJ-600, China's Hawkeye, successfully completes flight test",
+   "publisher": "AeroTime",
+   "url": "https://www.aerotime.aero/articles/27336-kj-600-china-s-hawkeye-successfully-completes-flight-test",
+   "published": "2021-02-25",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "aviationist-fujian-flight-ops-2025",
+   "title": "J-35, J-15 and KJ-600 Shown Operating Off PLA Navy's Fujian Carrier",
+   "publisher": "The Aviationist",
+   "url": "https://theaviationist.com/2025/09/22/j-35-j-15-kj-600-fujian-flight-ops/",
+   "published": "2025-09-22",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "apa-badger",
+   "title": "XAC (Xian) H-6 Badger (Technical Report APA-TR-2007-0705), Carlo Kopp",
+   "publisher": "Air Power Australia",
+   "url": "https://www.ausairpower.net/APA-Badger.html",
+   "published": "2011-01",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "militaryfactory-j16",
+   "title": "Shenyang (AVIC) J-16",
+   "publisher": "MilitaryFactory.com",
+   "url": "https://www.militaryfactory.com/aircraft/detail.php?aircraft_id=1157",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "C"
+  },
+  {
+   "id": "cma-fighters-stealth",
+   "title": "Chinese Military Aviation - front page (J-20, J-20A, J-20S, J-35/FC-31 sections)",
+   "publisher": "Chinese Military Aviation (Huitong) blog",
+   "url": "https://chinese-military-aviation.blogspot.com/",
+   "published": "2026-12-04",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "cma-attack-aircraft",
+   "title": "Chinese Military Aviation - Attack Aircraft (JH-7A/A2, H-6 family, Su-30MKK, J-16, J-16D sections; last updated Nov 2026)",
+   "publisher": "Chinese Military Aviation (Huitong) blog",
+   "url": "https://chinese-military-aviation.blogspot.com/p/attack-aircraft.html",
+   "published": "2026-11-26",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "cma-surveillance-aircraft-1",
+   "title": "Chinese Military Aviation - Surveillance Aircraft I (KJ-200, Y-8FQ/Y-8Q maritime patrol and other Y-8 special-mission sections)",
+   "publisher": "Chinese Military Aviation (Huitong) blog",
+   "url": "https://chinese-military-aviation.blogspot.com/p/surveillance-aircraft-i.html",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "cma-surveillance-aircraft-2",
+   "title": "Chinese Military Aviation - Surveillance Aircraft II (KJ-500/KJ-500A/KJ-500H, KJ-600, KJ-3000 sections)",
+   "publisher": "Chinese Military Aviation (Huitong) blog",
+   "url": "https://chinese-military-aviation.blogspot.com/p/surveillance-aircraft-ii.html",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-chengdu-j20",
+   "title": "Chengdu J-20",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-shenyang-j16",
+   "title": "Shenyang J-16",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shenyang_J-16",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-zh-j16",
+   "title": "歼-16 (J-16)",
+   "publisher": "Wikipedia (Chinese)",
+   "url": "https://zh.wikipedia.org/wiki/歼-16",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-h6",
+   "title": "Xi'an H-6",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xi%27an_H-6",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-kj500",
+   "title": "Shaanxi KJ-500",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shaanxi_KJ-500",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-zh-kj500",
+   "title": "空警-500 (KJ-500)",
+   "publisher": "Wikipedia (Chinese)",
+   "url": "https://zh.wikipedia.org/wiki/空警-500",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-kj2000",
+   "title": "KJ-2000",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/KJ-2000",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-kj600",
+   "title": "Xi'an KJ-600",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xi%27an_KJ-600",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-zh-kj600",
+   "title": "空警-600 (KJ-600)",
+   "publisher": "Wikipedia (Chinese)",
+   "url": "https://zh.wikipedia.org/wiki/空警-600",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-kq200",
+   "title": "Shaanxi KQ-200",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shaanxi_KQ-200",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-y8",
+   "title": "Shaanxi Y-8",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shaanxi_Y-8",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-yaogan",
+   "title": "Yaogan",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yaogan",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-jilin-1",
+   "title": "Jilin-1",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jilin-1",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-df21",
+   "title": "DF-21",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/DF-21",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-oth-radar",
+   "title": "Over-the-horizon radar",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Over-the-horizon_radar",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-great-underwater-wall",
+   "title": "Great Underwater Wall",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Underwater_Wall",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type052d",
+   "title": "Type 052D destroyer",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Type_052D_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type-054a",
+   "title": "Type 054A frigate",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_054A_frigate",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-pl-15",
+   "title": "PL-15",
+   "publisher": "Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/PL-15",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  }
+ ]
+}
