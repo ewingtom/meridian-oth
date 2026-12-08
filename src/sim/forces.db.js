@@ -87,25 +87,25 @@ export const BLUE_CATALOGUE = [
   { cls: 'LPD', label: 'San Antonio LPD', role: 'HVU', max: 2, hint: 'The landing force. Cannot defend herself, cannot outrun anything.' },
   { cls: 'AOE', label: 'Lewis and Clark T-AKE', role: 'HVU', max: 2, hint: 'Replenishment. Without her you have four days of missiles and a parade.' },
   { cls: 'SSN_VIRGINIA', label: 'Virginia SSN', role: 'SUB', max: 2, hint: 'The unit they cannot find — and cannot be reached quickly either.' },
-  // The rest of the fleet, from the database. Hints are the first sentence of each class's own entry.
+  // The rest of the fleet, from the database.
   ...[
-    ['US_CG_TICONDEROGA', 'Ticonderoga CG', 'ESCORT', 1, 2],
-    ['US_DDG_BURKE_III', 'Burke Flight III DDG', 'ESCORT', 1, 3],
-    ['US_DDG_BURKE_I', 'Burke Flight I DDG', 'ESCORT', 1, 3],
-    ['US_DDG_ZUMWALT', 'Zumwalt DDG', 'ESCORT', 1, 2],
-    ['US_LCS_FREEDOM', 'Freedom LCS', 'ESCORT', 0, 3],
-    ['US_LCS_INDEPENDENCE', 'Independence LCS', 'ESCORT', 0, 3],
-    ['US_CVN_NIMITZ', 'Nimitz-class carrier', 'INNER', null, 2],
-    ['US_LHA_AMERICA', 'America LHA', 'HVU', null, 2],
-    ['US_LHD_WASP', 'Wasp LHD', 'HVU', null, 2],
-    ['US_LSD_WHIDBEY', 'Whidbey Island LSD', 'HVU', null, 2],
-    ['US_TAO_LEWIS', 'John Lewis T-AO', 'HVU', null, 2],
-    ['US_TAOE_SUPPLY', 'Supply T-AOE', 'HVU', null, 2],
-    ['US_SSN_VIRGINIA_V', 'Virginia Block V SSN', 'SUB', null, 2],
-    ['US_SSN_LA', 'Los Angeles SSN', 'SUB', null, 2],
-    ['US_SSN_SEAWOLF', 'Seawolf SSN', 'SUB', null, 1],
-  ].filter(([cls]) => PLATFORMS[cls]).map(([cls, label, role, screen, max]) => ({
-    cls, label, role, max, ...(screen != null ? { screen } : {}), hint: firstSentence(PLATFORMS[cls].role || PLATFORMS[cls].display),
+    ['US_CG_TICONDEROGA', 'Ticonderoga CG', 'ESCORT', 1, 2, 'The air-defence commander\'s ship: 122 cells and four illuminators. Old, and it shows in the engineering.'],
+    ['US_DDG_BURKE_III', 'Burke Flight III DDG', 'ESCORT', 1, 3, 'The newest destroyer. Her SPY-6 radar sees smaller things further out than anything else you have.'],
+    ['US_DDG_BURKE_I', 'Burke Flight I DDG', 'ESCORT', 1, 3, 'The original Aegis destroyer: 90 cells, a towed array, and no hangar.'],
+    ['US_DDG_ZUMWALT', 'Zumwalt DDG', 'ESCORT', 1, 2, 'Very hard to see on radar, 80 big cells, and no area air defence to speak of.'],
+    ['US_LCS_FREEDOM', 'Freedom LCS', 'ESCORT', 0, 3, 'Fast and lightly armed. A helicopter, a 57 mm gun and a point-defence launcher.'],
+    ['US_LCS_INDEPENDENCE', 'Independence LCS', 'ESCORT', 0, 3, 'Fast trimaran with eight Naval Strike Missiles and a big flight deck. Thin-skinned.'],
+    ['US_CVN_NIMITZ', 'Nimitz-class carrier', 'INNER', null, 2, 'The backbone of the carrier force. Steam catapults: a slightly slower deck than a Ford.'],
+    ['US_LHA_AMERICA', 'America LHA', 'HVU', null, 2, 'Big-deck amphibious flagship. Point defence only.'],
+    ['US_LHD_WASP', 'Wasp LHD', 'HVU', null, 2, 'Big-deck amphibious assault ship with a well deck. Point defence only.'],
+    ['US_LSD_WHIDBEY', 'Whidbey Island LSD', 'HVU', null, 2, 'Carries the landing craft. Slow, old and nearly unarmed.'],
+    ['US_TAO_LEWIS', 'John Lewis T-AO', 'HVU', null, 2, 'Fleet oiler, civilian-crewed. No weapons at all.'],
+    ['US_TAOE_SUPPLY', 'Supply T-AOE', 'HVU', null, 2, 'The one replenishment ship fast enough to keep up with a carrier.'],
+    ['US_SSN_VIRGINIA_V', 'Virginia Block V SSN', 'SUB', null, 2, 'A Virginia lengthened to carry 40 Tomahawks.'],
+    ['US_SSN_LA', 'Los Angeles SSN', 'SUB', null, 2, 'The Cold War attack boat, still most of the force. Louder than a Virginia.'],
+    ['US_SSN_SEAWOLF', 'Seawolf SSN', 'SUB', null, 1, 'The quietest and best-armed attack boat built: eight tubes, fifty weapons. There are three.'],
+  ].filter(([cls]) => PLATFORMS[cls]).map(([cls, label, role, screen, max, hint]) => ({
+    cls, label, role, max, ...(screen != null ? { screen } : {}), hint,
   })),
 ];
 
@@ -143,8 +143,16 @@ export function redOther(nation) {
 }
 
 function firstSentence(t) {
-  const m = String(t || '').match(/^[^.!?]+[.!?]/);
-  return m ? m[0] : String(t || '');
+  // The database's role text is written for the manual; a pick-list wants one line. Take the first
+  // sentence, drop asides in brackets, and if it still runs on, stop at the last natural break.
+  const m = String(t || '').match(/^.*?[.!?](?=\s+[A-Z]|$)/);
+  let out = (m ? m[0] : String(t || '')).replace(/\s*\([^)]*\)/g, '').replace(/\s+,/g, ',');
+  if (out.length > 110) {
+    const head = out.slice(0, 110);
+    const cut = Math.max(head.indexOf(': '), head.indexOf('; '), head.indexOf(' — '));
+    out = cut > 30 ? head.slice(0, cut).replace(/[,:;\s]+$/, '') + '.' : head.replace(/\s+\S*$/, '') + ' …';
+  }
+  return out;
 }
 
 /**
