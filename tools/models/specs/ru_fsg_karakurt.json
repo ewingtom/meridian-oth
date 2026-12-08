@@ -1,0 +1,60 @@
+{
+  "name": "RU_FSG_KARAKURT",
+  "class": "Project 22800 Karakurt (series ships with Pantsir-M, Odintsovo onward)",
+  "basis": "Dimensions, armament and sensor fit from the database entry (variant modelled: series ships with the Pantsir-M module). Layout from memory of photographs and published profile views of Odintsovo / Tsiklon; no drawing was measured, so stations are good to a few metres. Signature features: short, beamy flush-decked hull with a strongly raked stem, a chine and inward-sloping topsides that run straight up into a full-beam deckhouse; low faceted AK-176MA on the forecastle; bridge with a very tall plated pyramid mast on its roof carrying fixed flat array panels on all four faces; eight UKSK hatches in the superstructure roof directly behind the mast; Pantsir-M gun/missile mount on the after end of the superstructure; short open quarterdeck; no funnel (diesel exhausts through the hull sides aft).",
+  "hull": {
+    "L": 67.0, "B": 11.0, "T": 3.3,
+    "deck": [[0, 3.3], [0.4, 3.4], [0.6, 3.9], [0.8, 5.2], [1.0, 7.2]],
+    "beam": { "transom": 0.86, "max_from": 0.3, "max_to": 0.5, "stern_pow": 2.0, "bow_pow": 2.0 },
+    "flare": 0.4, "tumblehome": 0.07,
+    "knuckle": [1.9, 1.0],
+    "rake_bow": 7.5, "rake_stern": 0.4, "boot": 0.5,
+    "deck_mat": "DeckRed"
+  },
+  "blocks": [
+    { "id": "base_aft", "t": [0.215, 0.52], "z0": 3.3, "w": 10.0, "w_top": 8.8, "h": 2.5, "rake_a": 0.5, "mat": "Hull", "top_mat": "DeckRed" },
+    { "id": "base_fwd", "t": [0.52, 0.685], "z0": 3.3, "w": 10.0, "w_f": 8.6, "w_top": 8.8, "w_top_f": 7.5, "h": 2.5, "rake_f": 0.8, "mat": "Hull", "top_mat": "DeckRed" },
+    { "id": "bridge", "t": [0.555, 0.668], "on": "base_fwd", "w": 7.5, "w_top": 6.7, "h": 2.8, "rake_f": 1.3,
+      "windows": { "at": 0.68, "h": 0.9, "len": 3.2 } },
+    { "id": "mid", "t": [0.33, 0.555], "on": "base_aft", "w": 8.0, "w_top": 7.2, "h": 2.2, "top_mat": "DeckRed" },
+    { "id": "aft_house", "t": [0.24, 0.33], "on": "base_aft", "w": 6.6, "w_top": 6.0, "h": 2.2, "rake_a": 0.4 }
+  ],
+  "fittings": [
+    { "type": "pole", "t": 0.985, "h": 2.4, "r": 0.06 },
+    { "type": "net", "t": 0.80, "y": 3.15, "mirror": true, "l": 6.85, "h": 0.8, "yaw": -11.4, "pitch": 9.3, "mat": "Hull" },
+    { "type": "net", "t": 0.90, "y": 1.8, "mirror": true, "l": 6.25, "h": 0.8, "yaw": -14.9, "pitch": 9.4, "mat": "Hull" },
+    { "type": "cyl", "t": 0.90, "y": 0.6, "mirror": true, "p0": [0, 0, 0], "p1": [0, 0, 0.5], "r": 0.28, "mat": "DarkMetal" },
+
+    { "type": "gun", "t": 0.775, "w": 3.0, "l": 3.8, "h": 2.0, "taper": 0.5, "cal": 0.076, "barrel": 3.6, "elev": 5 },
+
+    { "type": "director", "t": 0.637, "on": "bridge", "r": 0.6, "ped": 1.0 },
+    { "type": "tower", "t": 0.592, "on": "bridge", "h": 7.8, "w": 4.2, "l": 4.6, "taper": 0.5, "lean": -0.3, "platforms": [[0.5, 0.5]] },
+    { "type": "array_face", "t": 0.6094, "z": 13.68, "w": 1.5, "h": 2.0, "tilt": 10.5 },
+    { "type": "array_face", "t": 0.5676, "z": 13.68, "w": 1.5, "h": 2.0, "tilt": 6.2, "yaw": 180 },
+    { "type": "array_face", "t": 0.5885, "z": 13.68, "y": 1.281, "mirror": true, "w": 1.5, "h": 2.0, "tilt": 7.7, "yaw": 90 },
+    { "type": "array_face", "t": 0.6198, "z": 10.34, "w": 1.2, "h": 1.2, "tilt": 10.5 },
+    { "type": "array_face", "t": 0.5907, "z": 10.34, "y": 1.785, "mirror": true, "w": 1.2, "h": 1.2, "tilt": 7.7, "yaw": 90 },
+    { "type": "radar_bar", "t": 0.622, "z": 12.75, "w": 1.8, "ped": 0.5 },
+    { "type": "pole", "t": 0.5875, "z": 16.4, "h": 3.6, "r": 0.2, "yards": [[0.45, 3.2]] },
+    { "type": "radar_bar", "t": 0.598, "z": 16.4, "w": 1.5, "ped": 0.5 },
+    { "type": "dome", "t": 0.577, "z": 16.4, "r": 0.5, "ped": 0.3 },
+    { "type": "ball", "t": 0.575, "on": "bridge", "y": 2.7, "mirror": true, "r": 0.45, "ped": 0.7 },
+
+    { "type": "vls", "t": 0.48, "on": "mid", "rows": 2, "cols": 4, "cell": 1.05, "gap": 0.25, "raise": 0.25, "base_mat": "Super" },
+    { "type": "box", "t": 0.44, "on": "base_aft", "lift": 0.5, "y": 3.86, "mirror": true, "l": 3.2, "w": 0.12, "h": 1.2, "mat": "DarkMetal" },
+    { "type": "whips", "t": 0.40, "on": "mid", "y": 3.0, "mirror": true, "n": 1, "h": 7 },
+    { "type": "rafts", "t": 0.37, "on": "mid", "y": 2.6, "mirror": true, "n": 2 },
+
+    { "type": "cyl", "t": 0.283, "on": "aft_house", "p0": [0, 0, 0], "p1": [0, 0, 0.4], "r": 1.8 },
+    { "type": "ciws", "style": "pantsir", "t": 0.283, "on": "aft_house", "lift": 0.4, "yaw": 180 },
+    { "type": "tubes", "t": 0.30, "on": "base_aft", "y": 3.85, "mirror": true, "n": 1, "r": 0.3, "len": 1.1, "elev": 35, "yaw": 60, "boxed": true, "cradle": false },
+    { "type": "tubes", "t": 0.27, "on": "base_aft", "y": 3.85, "mirror": true, "n": 1, "r": 0.3, "len": 1.1, "elev": 35, "yaw": 120, "boxed": true, "cradle": false },
+
+    { "type": "box", "t": 0.17, "z": 0.95, "y": 5.3, "mirror": true, "l": 1.4, "w": 0.16, "h": 0.5, "mat": "DarkMetal" },
+    { "type": "boat", "t": 0.11, "y": -2.2, "l": 5.5, "w": 2.0, "lift": 0.3 },
+    { "type": "crane", "t": 0.16, "y": -3.6, "h": 2.4, "jib": 4.5, "elev": 20, "yaw": 180 },
+    { "type": "cyl", "t": 0.06, "y": 2.2, "p0": [0, 0, 0], "p1": [0, 0, 0.6], "r": 0.35, "mat": "DarkMetal" },
+    { "type": "net", "t": 0.005, "y": 4.3, "mirror": true, "l": 13.6, "h": 0.5, "yaw": 2.7 },
+    { "type": "pole", "t": 0.006, "h": 2.6, "r": 0.06 }
+  ]
+}

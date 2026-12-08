@@ -37,7 +37,11 @@ const OWN_MODELS = new Map();
     const model = f.replace(/\.json$/, '');
     if (!fs.existsSync(path.join(REPO, 'public/assets/models', `${model}.glb`))) continue;
     const length = spec.kind === 'submarine' ? spec.sub.L : spec.hull.L;
-    for (const id of [spec.name, ...(spec.also || [])]) OWN_MODELS.set(id, { model, length });
+    // Weather-deck height amidships: the renderer starts rust weeps at the deck edge.
+    const dk = spec.hull?.deck;
+    let deck = 0;
+    if (dk) { for (let i = 1; i < dk.length; i++) if (dk[i][0] >= 0.5) { const [t0, z0] = dk[i - 1], [t1, z1] = dk[i]; deck = +(z0 + (z1 - z0) * (0.5 - t0) / Math.max(1e-6, t1 - t0)).toFixed(1); break; } }
+    for (const id of [spec.name, ...(spec.also || [])]) OWN_MODELS.set(id, { model, length, deck });
   }
 }
 
@@ -458,7 +462,7 @@ function derivePlatform(id, m, weaponsOut) {
   // A class with its own generated hull (tools/models/specs) uses it in place of
   // the stand-in the mapping names.
   const own = OWN_MODELS.get(id);
-  if (own) { p.model = own.model; p.modelAxes = { len: 'z', up: 'y', beam: 'x', upSign: 1, lenSign: 1, waterline: true, length: own.length }; }
+  if (own) { p.model = own.model; p.modelAxes = { len: 'z', up: 'y', beam: 'x', upSign: 1, lenSign: 1, waterline: true, length: own.length, ...(own.deck ? { deck: own.deck } : {}) }; }
   if (m.hvu) p.hvu = true;
   if (m.softHvu) p.softHvu = true;
   if (m.relay) p.relay = true;

@@ -1,0 +1,316 @@
+{
+ "name": "CN_FSG_056A",
+ "also": [
+  "CN_FSG_056"
+ ],
+ "basis": "Dimensions from the database entry (90 m x 11.14 m x 4.0 m). Layout from published photographs and profile drawings of the Type 056/056A, as remembered (Wikipedia only confirms the YJ-83 pairs are amidships and there is no hangar): long forecastle with a bow bulwark and the single 76 mm H/PJ-26 well forward; a slab-sided stealthy superstructure running flush with the hull sides from abaft the gun to the start of the flight deck; a two-level faceted bridge carrying the Type 347G director and a short enclosed pyramidal mast topped by the Type 360 search radar; the two twin YJ-83 canister launchers cross-deck in a well amidships between the mast block and the funnel; a low angular funnel; H/PJ-17 30 mm mounts either side; the 8-cell HHQ-10 box launcher facing aft on the after end of the superstructure over a long open flight deck; the 056A's VDS gantry in the transom.",
+ "hull": {
+  "L": 90.0,
+  "B": 11.14,
+  "T": 4.0,
+  "deck": [
+   [
+    0,
+    3.9
+   ],
+   [
+    0.3,
+    4.1
+   ],
+   [
+    0.6,
+    4.7
+   ],
+   [
+    0.8,
+    5.6
+   ],
+   [
+    1.0,
+    7.0
+   ]
+  ],
+  "beam": {
+   "transom": 0.86,
+   "max_from": 0.28,
+   "max_to": 0.58,
+   "stern_pow": 2.0,
+   "bow_pow": 1.8
+  },
+  "flare": 0.3,
+  "tumblehome": 0.0,
+  "knuckle": [
+   2.6,
+   0.6
+  ],
+  "rake_bow": 6.5,
+  "rake_stern": 0.6,
+  "boot": 0.7,
+  "sonar_dome": {
+   "t": 0.93,
+   "r": 1.3,
+   "len": 4.5,
+   "proud": -0.3
+  }
+ },
+ "blocks": [
+  {
+   "id": "main",
+   "t": [
+    0.3,
+    0.715
+   ],
+   "w": 10.8,
+   "w_f": 9.0,
+   "w_top": 10.0,
+   "h": 2.6,
+   "rake_f": 0.9,
+   "walk": true,
+   "rake_a": 0.6
+  },
+  {
+   "id": "bridge1",
+   "t": [
+    0.555,
+    0.695
+   ],
+   "on": "main",
+   "w": 9.8,
+   "w_top": 9.0,
+   "h": 2.5,
+   "rake_f": 0.8
+  },
+  {
+   "id": "bridge",
+   "t": [
+    0.57,
+    0.675
+   ],
+   "on": "bridge1",
+   "w": 8.8,
+   "w_top": 7.8,
+   "h": 2.6,
+   "rake_f": 1.0,
+   "walk": true,
+   "windows": {
+    "at": 0.6,
+    "h": 0.9,
+    "len": 4.5
+   }
+  },
+  {
+   "id": "funnel_base",
+   "t": [
+    0.37,
+    0.47
+   ],
+   "on": "main",
+   "w": 8.6,
+   "w_top": 7.8,
+   "h": 1.8,
+   "rake_a": 0.4
+  },
+  {
+   "id": "ram_base",
+   "t": [
+    0.3,
+    0.345
+   ],
+   "on": "main",
+   "w": 3.6,
+   "w_top": 3.2,
+   "h": 1.0,
+   "rake_a": 0.3
+  }
+ ],
+ "fittings": [
+  {
+   "type": "bulwark",
+   "t": [
+    0.84,
+    1.0
+   ],
+   "h": 1.0,
+   "h_aft": 0.2,
+   "flare": 0.1
+  },
+  {
+   "type": "gun",
+   "t": 0.785,
+   "w": 2.8,
+   "l": 3.8,
+   "h": 1.8,
+   "taper": 0.55,
+   "cal": 0.06,
+   "barrel": 3.8,
+   "elev": 6
+  },
+  {
+   "type": "dome",
+   "t": 0.655,
+   "on": "bridge",
+   "r": 0.85,
+   "ped": 1.0,
+   "drum": 0.7
+  },
+  {
+   "type": "tower",
+   "t": 0.605,
+   "on": "bridge",
+   "h": 6.0,
+   "w": 3.6,
+   "l": 4.0,
+   "taper": 0.5,
+   "platforms": [
+    [
+     0.6,
+     0.4
+    ]
+   ],
+   "yards": [
+    [
+     0.75,
+     4.5
+    ]
+   ]
+  },
+  {
+   "type": "radar_planar",
+   "t": 0.605,
+   "on": "bridge",
+   "lift": 6.0,
+   "w": 3.6,
+   "h": 1.8,
+   "ped": 0.7,
+   "tilt": 20
+  },
+  {
+   "type": "radar_bar",
+   "t": 0.63,
+   "on": "bridge",
+   "lift": 3.6,
+   "y": 1.3,
+   "mirror": true,
+   "w": 1.8,
+   "ped": 0.4
+  },
+  {
+   "type": "gun",
+   "t": 0.535,
+   "on": "main",
+   "y": 3.7,
+   "mirror": true,
+   "w": 1.7,
+   "l": 2.2,
+   "h": 1.2,
+   "taper": 0.6,
+   "cal": 0.025,
+   "barrel": 2.4,
+   "elev": 8
+  },
+  {
+   "type": "tubes",
+   "t": 0.52,
+   "on": "main",
+   "y": -1.1,
+   "n": 2,
+   "rows": 1,
+   "r": 0.4,
+   "len": 5.4,
+   "elev": 10,
+   "yaw": 72,
+   "boxed": true
+  },
+  {
+   "type": "tubes",
+   "t": 0.495,
+   "on": "main",
+   "y": 1.1,
+   "n": 2,
+   "rows": 1,
+   "r": 0.4,
+   "len": 5.4,
+   "elev": 10,
+   "yaw": -72,
+   "boxed": true
+  },
+  {
+   "type": "funnel",
+   "t": 0.42,
+   "on": "funnel_base",
+   "l": 6.0,
+   "w": 4.6,
+   "h": 3.4,
+   "rake": 0.9,
+   "taper": 0.75,
+   "cap": 0.7
+  },
+  {
+   "type": "pole",
+   "t": 0.44,
+   "on": "funnel_base",
+   "lift": 3.2,
+   "h": 2.5,
+   "r": 0.1
+  },
+  {
+   "type": "boat",
+   "t": 0.385,
+   "on": "main",
+   "y": 3.6,
+   "mirror": true,
+   "l": 5.5,
+   "w": 2.0,
+   "lift": 0.0
+  },
+  {
+   "type": "ciws",
+   "style": "ram",
+   "cells": 8,
+   "t": 0.322,
+   "on": "ram_base",
+   "yaw": 180,
+   "elev": 15
+  },
+  {
+   "type": "helipad",
+   "t": 0.14,
+   "r": 4.6
+  },
+  {
+   "type": "box",
+   "t": 0.015,
+   "l": 1.0,
+   "w": 3.2,
+   "h": 2.2,
+   "mat": "DarkMetal"
+  },
+  {
+   "type": "pole",
+   "t": 0.985,
+   "h": 2.5,
+   "r": 0.07
+  },
+  {
+   "type": "box",
+   "t": 0.33,
+   "y": 5.42,
+   "mirror": true,
+   "lift": 0.6,
+   "l": 3.0,
+   "w": 0.12,
+   "h": 1.4,
+   "mat": "DarkMetal"
+  },
+  {
+   "type": "whips",
+   "t": 0.59,
+   "on": "bridge",
+   "n": 2,
+   "gap": 1.4,
+   "h": 5.0,
+   "y": 3.2,
+   "mirror": true
+  }
+ ]
+}

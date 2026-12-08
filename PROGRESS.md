@@ -21,7 +21,8 @@ Branch: `real-fleets-database` (nothing pushed, no PR). Newest entries at the bo
 | Independent judge | second pass running now over all 67 files, most simulation-critical first (anti-ship and air-defence weapons, then ships and submarines) |
 | Game integration | done for all three navies: every unit, weapon and sensor in play is generated from the database. `game-data-check` reports 0 errors; every scenario plays against either opposing navy |
 | Integration judge | not started (waits for the data judges) |
-| Aesthetics | generator for per-class 3D hulls; 12 Russian classes built, 6 of them unjudged; 13 more Russian and Chinese classes being built and judged now |
+| Aesthetics | **paused at the user's request after round 18** (independent judge: 3/10 overall on a class-recognition rubric; findings and what is left are in the round 18 entry). Per-class hulls: 12 Russian and 11 Chinese classes built, judges still running |
+| Kill-chain teaching research | running: `docs/C5ISRT-TEACHING-DESIGN.md` (new priority from the user) |
 | Simulator research write-up | done: `docs/SIMULATOR-RESEARCH.md` |
 
 ## Log
@@ -89,3 +90,42 @@ So as of this entry **the database is researched and sourced, but not independen
 
 - In the 90-minute headless runs the opposing force loses at most one unit in any scenario, and the submarine scenario ends with nobody firing. Either the test is too short or the balance is off.
 - 13 US sensors named by ship entries have no database entry yet (towed arrays, electronic-support sets, electro-optics); four US radars have no published range and use a class default.
+
+### 2026-12-08 — aesthetics round 18, then paused
+
+The user asked to stop aesthetics after this round and research how to teach kill-chain integration instead.
+
+**Judge.** A separate agent on a different model, given only screenshots and told to compare each ship with photographs of the real class. Its report is `.review/judge-r18.md` (that folder is not in git). Scores out of 10:
+
+| Subject | Score | Main reason |
+|---|---|---|
+| Slava-class cruiser | 5 | Launch tubes flat instead of angled; Top Pair radar not readable |
+| Udaloy-class destroyer | 6 | Needed paired funnels and the Rastrub launcher boxes |
+| Steregushchiy-class corvette | 4 | Forecastle too short; superstructure broken up |
+| Arleigh Burke | 2 | "Does not look like a Burke": the old stand-in model reads as a British Type 45 |
+| Gerald R. Ford | 4 | Deck markings, island position, no parked aircraft, no "78" |
+| Surface treatment | 3 | The same evenly spaced grey streaks on every surface; rust in the wrong places |
+| Water | 3 | Too saturated a blue, no whitecaps or swell, weak wakes |
+| Sky and lighting | 4 | Soft clouds, no real sun shadows |
+| **Overall** | **3** | |
+
+Earlier rounds (4 to 17) had reached 8.5 with a different judge whose rubric was about rendering quality. This judge marked mainly on whether a class is recognisable, which is the right test now that the ships are real ones, and the score is the honest starting point for that test.
+
+**Fixed in this round**
+
+- Pennant numbers painted on both sides of every generated hull, in each navy's style and position (Russian 055, 626, 619, 550, 531 confirmed in the game).
+- Stains on hull sides no longer draw as evenly spaced vertical stripes (they were sampled from above, so they could not vary with height). Salt bloom and touch-up patches are softer.
+- Rust weeps start at the deck edge, at scattered points, instead of everywhere.
+- Russian decks darkened to the red-brown the judge asked for.
+- Udaloy rebuilt with paired funnels and Rastrub boxes (by the model builders).
+
+**Not done: the list for when aesthetics resumes**
+
+1. US hull models. Every US class still borrows an old stand-in. Burke first (SPY-1 faces, raked mast, twin funnels), then Ford and Nimitz (angled deck, island, parked aircraft), Ticonderoga, Constellation, San Antonio, Wasp and America.
+2. Slava: tubes angled 8 to 10 degrees, visible Top Pair, rising bow. Steregushchiy: longer forecastle, one continuous superstructure.
+3. Sea: regrade to slate blue, whitecaps, swell; rebuilt wakes, bow wave and waterline foam.
+4. Real sun shadows; one consistent grey per navy; navigation lights off by day.
+5. Ensigns and jacks; sharper clouds.
+6. Pennant numbers are smaller than on real Russian ships; size them from photographs.
+
+None of the fixes above has been re-scored by the judge.

@@ -1,0 +1,60 @@
+{
+  "name": "RU_FSG_STEREGUSHCHIY",
+  "class": "Project 20380 (Steregushchiy class)",
+  "also": ["RU_FSG_GREMYASHCHIY"],
+  "basis": "Dimensions, armament and sensor fit from the database entry (series ships from Soobrazitelny: Redut, Furke-2). Layout from memory of published profile drawings and photographs of Soobrazitelny / Boikiy; no drawing was measured, so stations are good to a few metres. Signature features: flush-decked stealth hull with a knuckle and inward-sloping topsides that run straight up into a full-beam deckhouse; faceted A-190 gun; 12 Redut hatches on a raised deck ahead of the bridge; a broad faceted enclosed mast on the bridge roof carrying a radome (Monument / Garpun targeting set) and the Furke-2 plate at the top; a well amidships with two quad Uran racks firing athwartships; aft house with twin low exhausts, a small second mast, hangar with an AK-630M on each after corner, and a flight deck to the transom.",
+  "hull": {
+    "L": 104.5, "B": 13.0, "T": 3.7,
+    "deck": [[0, 5.3], [0.5, 5.3], [0.7, 5.8], [0.85, 6.9], [1.0, 8.6]],
+    "beam": { "transom": 0.86, "max_from": 0.25, "max_to": 0.55, "stern_pow": 2.0, "bow_pow": 2.2 },
+    "flare": 0.32, "tumblehome": 0.10,
+    "knuckle": [3.2, 1.0],
+    "rake_bow": 9.0, "rake_stern": -0.5, "boot": 0.6,
+    "deck_mat": "DeckRed",
+    "sonar_dome": { "t": 0.9, "r": 1.4, "len": 6.0 }
+  },
+  "blocks": [
+    { "id": "base_aft", "t": [0.235, 0.47], "w": 11.7, "w_top": 10.4, "h": 2.6, "mat": "Hull", "top_mat": "DeckRed" },
+    { "id": "aft2", "t": [0.235, 0.462], "on": "base_aft", "w": 10.4, "w_top": 9.0, "h": 3.0, "rake_f": 0.8 },
+    { "id": "stack_house", "t": [0.385, 0.455], "on": "aft2", "w": 8.6, "w_top": 7.8, "h": 1.2, "rake_f": 0.6, "rake_a": 0.4 },
+
+    { "id": "base_mid", "t": [0.55, 0.66], "z0": 5.4, "w": 11.7, "w_f": 11.1, "w_top": 10.4, "w_top_f": 9.8, "h": 2.6, "mat": "Hull", "top_mat": "DeckRed" },
+    { "id": "base_fwd", "t": [0.66, 0.78], "z0": 5.4, "w": 11.1, "w_f": 9.0, "w_top": 9.8, "w_top_f": 7.7, "h": 2.6, "rake_f": 1.5, "mat": "Hull", "top_mat": "DeckRed" },
+    { "id": "bridge", "t": [0.595, 0.705], "on": "base_fwd", "w": 9.2, "w_top": 8.0, "h": 5.2, "rake_f": 2.2, "rake_a": 0.6,
+      "windows": { "at": 0.78, "h": 0.9, "len": 4.5 } }
+  ],
+  "fittings": [
+    { "type": "pole", "t": 0.992, "h": 3.0, "r": 0.07 },
+    { "type": "net", "t": 0.8622, "y": 3.0, "z": 7.1, "mirror": true, "l": 14.3, "h": 0.8, "yaw": -12.0, "pitch": 5.7, "mat": "Hull" },
+    { "type": "cyl", "t": 0.915, "y": 0.8, "mirror": true, "p0": [0, 0, 0], "p1": [0, 0, 0.6], "r": 0.35, "mat": "DarkMetal" },
+    { "type": "gun", "t": 0.82, "w": 3.6, "l": 4.6, "h": 2.3, "taper": 0.55, "cal": 0.1, "barrel": 5.4, "elev": 5 },
+    { "type": "vls", "t": 0.74, "on": "base_fwd", "rows": 3, "cols": 4, "cell": 1.0, "gap": 0.25, "raise": 0.3 },
+
+    { "type": "director", "t": 0.676, "on": "bridge", "r": 0.7, "ped": 1.2 },
+    { "type": "tower", "t": 0.636, "on": "bridge", "h": 6.0, "w": 6.5, "l": 6.4, "taper": 0.6, "platforms": [[0.5, 0.6], [0.97, 0.5]] },
+    { "type": "radar_bar", "t": 0.662, "z": 16.45, "w": 2.2, "ped": 0.6 },
+    { "type": "box", "t": 0.636, "z": 16.9, "y": 2.75, "mirror": true, "l": 1.4, "w": 0.9, "h": 1.3 },
+    { "type": "dome", "t": 0.653, "z": 19.25, "r": 1.25, "ped": 0.5 },
+    { "type": "tower", "t": 0.632, "z": 19.2, "h": 4.5, "w": 2.2, "l": 2.2, "taper": 0.65, "yards": [[0.45, 5.0]] },
+    { "type": "radar_planar", "t": 0.632, "z": 23.7, "w": 3.4, "h": 2.0, "ped": 1.0, "tilt": 15, "double": false },
+
+    { "type": "tubes", "t": 0.525, "y": -1.9, "yaw": 90, "n": 2, "rows": 2, "r": 0.32, "len": 4.4, "elev": 35 },
+    { "type": "tubes", "t": 0.497, "y": 1.9, "yaw": -90, "n": 2, "rows": 2, "r": 0.32, "len": 4.4, "elev": 35 },
+    { "type": "net", "t": 0.47, "y": 5.78, "mirror": true, "l": 8.4, "h": 1.4, "mat": "Hull" },
+
+    { "type": "funnel", "t": 0.425, "on": "stack_house", "y": 2.3, "mirror": true, "l": 4.6, "w": 2.4, "h": 2.2, "rake": 0.5, "taper": 0.8, "cap": 0.7 },
+    { "type": "tower", "t": 0.372, "on": "aft2", "h": 6.0, "w": 2.4, "l": 2.8, "taper": 0.45, "platforms": [[0.6, 0.4]], "yards": [[0.8, 4.0]], "pole": 3.0 },
+    { "type": "radar_bar", "t": 0.376, "z": 14.75, "w": 1.8, "ped": 0.5 },
+    { "type": "ball", "t": 0.33, "on": "aft2", "y": 3.0, "mirror": true, "r": 0.7, "ped": 1.0 },
+    { "type": "ciws", "style": "ak630", "t": 0.252, "on": "aft2", "y": 3.5, "mirror": true, "yaw": 180 },
+    { "type": "box", "t": 0.2345, "l": 0.2, "w": 5.6, "h": 4.9, "mat": "DarkMetal" },
+
+    { "type": "helipad", "t": 0.115, "r": 4.6 },
+    { "type": "stripe", "t": 0.012, "y": 4.3, "mirror": true, "l": 22.5, "w": 0.25, "yaw": 1.8 },
+    { "type": "net", "t": 0.006, "y": 4.95, "mirror": true, "l": 23.0, "h": 0.5, "yaw": 1.8 },
+    { "type": "rafts", "t": 0.573, "on": "base_mid", "y": 3.7, "mirror": true, "n": 2 },
+    { "type": "whips", "t": 0.60, "on": "bridge", "y": 3.4, "mirror": true, "n": 1, "h": 8 },
+    { "type": "box", "t": 0.002, "z": 1.3, "l": 0.3, "w": 2.6, "h": 1.7, "mat": "DarkMetal" },
+    { "type": "pole", "t": 0.004, "h": 3.0, "r": 0.07 }
+  ]
+}

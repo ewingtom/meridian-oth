@@ -692,9 +692,66 @@ export class UnitView {
     }
 
     this.model = template.clone(true);
+    this._paintHullNumber(this.model, u);
     this.group.add(this.model);
     this._measureBridgeEye(this.model);
     this.ready = true;
+  }
+
+  /**
+   * Pennant numbers.
+   *
+   * A generated hull is shared by every ship of its class, so the number cannot
+   * be in the model; it is painted on here, per ship, from the hull number the
+   * database gives the name. Each navy wears it differently and that is itself
+   * a recognition feature: Russian ships carry three large white digits on the
+   * hull side below the bridge; Chinese ships carry them forward, white with a
+   * dark shadow; American ships carry small shaded numerals at the bow.
+   *
+   * The spot is found by firing a ray at the hull side, so the number lies on
+   * the plating whatever the flare is at that station.
+   */
+  _paintHullNumber(model, u) {
+    const ax = u.cls?.modelAxes;
+    if (!ax?.waterline || !ax.deck || u.isSub) return;         // generated surface hulls only
+    const digits = (String(u.hullNo || '').match(/(\d{2,4})\s*$/) || [])[1];
+    if (!digits) return;
+    const nat = u.cls.nation;
+    const L = ax.length || u.cls.length || 100;
+    const style = nat === 'RU' ? { at: 0.12, h: THREE.MathUtils.clamp(ax.deck * 0.42, 1.5, 3.0), y: 0.52, shadow: false }
+      : nat === 'CN' ? { at: 0.33, h: THREE.MathUtils.clamp(ax.deck * 0.40, 1.5, 2.8), y: 0.62, shadow: true }
+        : { at: 0.37, h: THREE.MathUtils.clamp(ax.deck * 0.30, 1.2, 2.2), y: 0.66, shadow: true };
+    const cv = document.createElement('canvas');
+    cv.width = 64 * digits.length + 32; cv.height = 128;
+    const g = cv.getContext('2d');
+    g.font = '900 104px "Arial Narrow", "Helvetica Neue", Arial, sans-serif';
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    if (style.shadow) { g.fillStyle = 'rgba(18,20,24,0.92)'; g.fillText(digits, cv.width / 2 + 5, 70 + 5); }
+    g.fillStyle = 'rgba(226,228,226,0.96)';
+    g.fillText(digits, cv.width / 2, 70);
+    const tex = new THREE.CanvasTexture(cv);
+    tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+    const mat = new THREE.MeshStandardMaterial({ map: tex, transparent: true, alphaTest: 0.35, roughness: 0.85, metalness: 0,
+      polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4, name: 'Mark_HullNumber' });
+    const w = style.h * cv.width / cv.height;
+    model.updateMatrixWorld(true);
+    const ray = new THREE.Raycaster();
+    const meshes = [];
+    model.traverse((o) => { if (o.isMesh) meshes.push(o); });
+    for (const side of [1, -1]) {
+      // Bow is +z in the game's hull frame; `at` is measured from amidships as a fraction of length.
+      const origin = new THREE.Vector3(side * L, ax.deck * style.y, L * style.at);
+      ray.set(origin, new THREE.Vector3(-side, 0, 0));
+      const hit = ray.intersectObjects(meshes, false)[0];
+      if (!hit || !hit.face) continue;
+      const n = hit.face.normal.clone().transformDirection(hit.object.matrixWorld);
+      if (n.x * side < 0) n.negate();
+      const plane = new THREE.Mesh(new THREE.PlaneGeometry(w, style.h), mat);
+      plane.position.copy(hit.point).addScaledVector(n, 0.05);
+      plane.lookAt(hit.point.clone().addScaledVector(n, 10));
+      plane.renderOrder = 2;
+      model.add(plane);
+    }
   }
 
   /**
@@ -790,7 +847,7 @@ export class UnitView {
           } else if (/keel|antifoul/.test(n)) {
             set(0x6b3026, 0.88, 0.02, 0.7);            // red anti-fouling below the waterline
           } else if (/deckred/.test(n) && u.cls?.nation === 'RU') {
-            set(0x5e352a, 0.92, 0.03, 0.55);           // Russian weather decks: red-brown oxide paint
+            set(0x4f3229, 0.92, 0.03, 0.55);           // Russian weather decks: red-brown oxide paint
           } else if (/deckgreen/.test(n)) {
             set(0x3c5546, 0.92, 0.03, 0.55);           // green deck coating
           } else if (/nonskid|deckred/.test(n)) {      // a Russian-built hull in another navy wears that navy's grey
@@ -921,6 +978,8 @@ export class UnitView {
         shader.uniforms.uSurfCtr = { value: new THREE.Vector3(...ctr) };
         shader.uniforms.uSurfHull = { value: isHull ? 1 : 0 };
         shader.uniforms.uSurfBaked = { value: baked ? 1 : 0 };
+        // Generated hulls know where their weather deck is, so their rust can start where rust starts.
+        shader.uniforms.uSurfDeck = { value: this.unit.cls?.modelAxes?.deck || 0 };
         shader.vertexShader = shader.vertexShader
           .replace('#include <common>', '#include <common>\nvarying vec3 vObjPos;\nvarying vec3 vWorldNrm;')
           .replace('#include <begin_vertex>',
@@ -932,6 +991,7 @@ varying vec3 vWorldNrm;
 uniform float uSurfSeed;
 uniform float uSurfHull;
 uniform float uSurfBaked;
+uniform float uSurfDeck;
 uniform vec3 uSurfHalf;
 uniform vec3 uSurfCtr;
 float shHash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
@@ -996,7 +1056,12 @@ float shSeam(float x, float period, float width) {
   float aft = clamp(lenQ * 0.5 + 0.5, 0.0, 1.0);
 
   // ── grime and salt ──────────────────────────────────────────────────────
-  float grime = shFbm(P.xz * 0.55 + uSurfSeed * 20.0);
+  // Stains are patches on a SURFACE. Sampled from P.xz alone they are constant with height on any
+  // vertical plate, which drew every one of them as an evenly spaced vertical stripe down the hull
+  // side (an art review: "the same evenly spaced grey streaks cover every surface"). On plating
+  // that faces sideways, sample along the hull and up it instead.
+  vec2 W = mix(vec2(P.z + P.x * 0.6, P.y * 1.6), P.xz, step(0.5, up));
+  float grime = shFbm(W * 0.55 + uSurfSeed * 20.0);
   /*
    * Salt bloom. Recentred, like everything else below.
    *
@@ -1007,7 +1072,7 @@ float shSeam(float x, float period, float width) {
    * take it green, and it is heaviest forward where the bow throws it.
    */
   float spray = mix(0.35, 1.0, 1.0 - aft) * (0.35 + 0.65 * sideness);
-  float salt = smoothstep(0.30, 0.62, shFbm(P.xz * 0.55 + 7.0)) * spray * 0.085;
+  float salt = smoothstep(0.30, 0.62, shFbm(W * vec2(0.16, 0.34) + 7.0)) * spray * 0.085;
   salt *= 1.0 - smoothstep(0.10, 0.55, Q.y);          // low down, where spray reaches
 
   /*
@@ -1073,11 +1138,15 @@ float shSeam(float x, float period, float width) {
    * Three metres, in world units, whatever the ship.
    */
   float srcYm = uSurfCtr.y + uSurfHalf.y * (0.22 + 0.56 * shHash(vec2(col, 41.0)));
+  // A hull that knows its deck height weeps from the deck edge and the scuppers just under it,
+  // not from a random height on the plating: that is where water stands and where rust starts.
+  float onSide = step(0.5, uSurfDeck) * (1.0 - step(uSurfDeck + 0.4, P.y));
+  srcYm = mix(srcYm, uSurfDeck + 0.3 - 1.3 * shHash(vec2(col, 41.0)), onSide);
   float belowM = srcYm - P.y;
   // Every weep runs a different distance — a long one has been running since the
   // last docking, a short one since the last rain. All the same length reads as
   // a pattern.
-  float runLen = 1.5 + 3.2 * shHash(vec2(col, 73.0));
+  float runLen = 1.5 + 3.2 * shHash(vec2(col, 73.0)) + onSide * 1.5;
   float runOut = smoothstep(0.0, 0.14, belowM)
                * (1.0 - smoothstep(runLen * 0.35, runLen, belowM));
   float below = clamp(belowM / max(0.5, runLen), 0.0, 1.0);
@@ -1088,6 +1157,9 @@ float shSeam(float x, float period, float width) {
   float mottle = 0.70 + 0.30 * shFbm(vec2(horiz * 3.0, P.y * 0.10 + uSurfSeed * 9.0));
   float dripAge = below;
   float rust = colProf * runOut * mottle * sideness * 0.72;
+  // On flat untextured plating a weep at full strength reads as orange confetti; thin them out
+  // (one column in three) and let them be stains rather than marks.
+  rust *= mix(1.0, 0.62 * step(0.72, shHash(vec2(col, 5.0))) * 1.6, step(0.5, uSurfDeck));
   // Heavier aft, where the uptake acid and the boat davits are.
   rust *= mix(0.80, 1.25, aft);
 
@@ -1115,9 +1187,9 @@ float shSeam(float x, float period, float width) {
    * few metres across, which is most of what breaks up a real hull side.
    */
   // NB: the name patch is RESERVED in GLSL ES. Do not call it that.
-  float touchUp = shFbm(P.xz * 0.09 + uSurfSeed * 71.0 + 90.0);
+  float touchUp = shFbm(W * 0.09 + uSurfSeed * 71.0 + 90.0);
   float patchAmt = (smoothstep(0.46, 0.60, touchUp) - smoothstep(0.62, 0.78, touchUp));
-  float patchTone = (shHash(floor(P.xz * 0.09 + 90.0)) - 0.5) * 0.14;
+  float patchTone = (shHash(floor(W * 0.09 + 90.0)) - 0.5) * 0.07;
 
   // ── non-skid: everything you can walk on is dark, matte and worn ─────────
   float nonskid = smoothstep(0.72, 0.93, up) * uSurfHull;
@@ -1158,7 +1230,7 @@ float shSeam(float x, float period, float width) {
   // calibrated 150 to 164, undoing two rounds of light-budget work by the back
   // door. Mix toward a pale, slightly cool film instead, so it can lighten a
   // surface without ever making it brighter than the film itself.
-  c = mix(c, vec3(0.62, 0.63, 0.65), clamp(salt * 2.2, 0.0, 0.30));
+  c = mix(c, vec3(0.62, 0.63, 0.65), clamp(salt * 2.2, 0.0, 0.17));
   // Rust is the one warm thing on a grey ship. Two tones, because a fresh weep is
   // orange and an old one has gone brown and been rained on.
   // Corrosion product on a grey ship is a dull iron oxide, not traffic-cone
