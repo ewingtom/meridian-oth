@@ -555,7 +555,8 @@ function derivePlatform(id, m, weaponsOut) {
     // Named in the mapping, or else the first anti-ship load the entry lists, or its first load of any kind.
     const los = e.loadouts || [];
     const isAsm = (l) => (l.weapons || []).some(x => weaponsOut[gidOf(x.weapon_id)]?.category === 'ASM');
-    const lo = los.find(l => l.id === m.loadout) || (m.loadout ? undefined : (los.find(isAsm) || los[0] || null));
+    const lo = m.noLoad ? null : (los.find(l => l.id === m.loadout) || (m.loadout ? undefined : (los.find(isAsm) || los[0] || null)));
+    if (m.noLoad) rep.set('weapons', 'none aboard', typeof m.noLoad === 'string' ? m.noLoad : 'armed when launched');
     if (m.loadout && !lo) warn(`${id}: load-out "${m.loadout}" is not in the database entry (has: ${(e.loadouts || []).map(l => l.id).join(', ') || 'none'})`);
     for (const wl of lo?.weapons || []) {
       const gid = gidOf(wl.weapon_id);
@@ -609,7 +610,11 @@ function derivePlatform(id, m, weaponsOut) {
       const gid = gidOf(dbId);
       const wdef = weaponsOut[gid];
       if (!wdef) { warn(`${id}: VLS load names ${dbId}, which is not in the generated weapon set`); continue; }
-      if (!compat.has(dbId) && !arm.has(dbId)) warn(`${id}: VLS load includes ${dbId}, which the database entry does not list for this class`);
+      const also = (m.vlsAlso || {})[dbId];
+      if (!compat.has(dbId) && !arm.has(dbId)) {
+        if (also) rep.set(`fits the launcher: ${wdef.name}`, 'yes', `${also} (the class entry does not list it)`);
+        else warn(`${id}: VLS load includes ${dbId}, which the database entry does not list for this class`);
+      }
       const per = (mapping.WEAPONS[gid] || {}).perCell || 1;
       cellUse += n / per;
       const max = arm.get(dbId) ? val(arm.get(dbId).rounds) : null;

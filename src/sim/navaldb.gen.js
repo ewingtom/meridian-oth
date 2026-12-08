@@ -1655,6 +1655,391 @@ export const GEN_WEAPONS = {
     "cyclesToFire": 1,
     "vls": true,
     "blurb": "For simulation purposes treat CY-5 and Yu-8 as aliases of one capability: a roughly 30 km vertically launched rocket-assisted lightweight torpedo. A ship should be given one or the other, never both stacked."
+  },
+  "LRASM": {
+    "id": "LRASM",
+    "name": "AGM-158C LRASM",
+    "category": "ASM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_ASM_LRASM",
+    "range": 370000,
+    "cruiseAlt": 12000,
+    "terminalAlt": 15,
+    "speed": 267,
+    "terminalSpeed": 267,
+    "seekerRange": 60000,
+    "seekerWidth": 24000,
+    "rcs": 0.16,
+    "stealth": 0.63,
+    "pkTerminal": 0.8,
+    "warhead": 454,
+    "datalink": true,
+    "discriminates": true,
+    "cyclesToFire": 3,
+    "blurb": "Stealthy, autonomous, long legs, and it flies low. Low observability plus a sea-skimming profile means the defender is fighting both the radar equation and the horizon at once. Air-launched: it comes off a Super Hornet, a P-8 or a bomber, not out of a ship."
+  },
+  "NSM": {
+    "id": "NSM",
+    "name": "RGM-184A Naval Strike Missile",
+    "category": "ASM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_ASM_NSM",
+    "range": 185000,
+    "cruiseAlt": 15,
+    "terminalAlt": 5,
+    "speed": 316,
+    "terminalSpeed": 316,
+    "seekerRange": 40000,
+    "seekerWidth": 16000,
+    "rcs": 0.1,
+    "stealth": 0.5,
+    "pkTerminal": 0.8200000000000001,
+    "warhead": 125,
+    "datalink": false,
+    "discriminates": true,
+    "cyclesToFire": 2,
+    "passive": true,
+    "blurb": "Passive imaging-infrared seeker: it never radiates, so the target gets no warning from ESM. Sea-skimming the whole way."
+  },
+  "HARPOON": {
+    "id": "HARPOON",
+    "name": "Harpoon (Block IC / II / II+)",
+    "category": "ASM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_ASM_HARPOON",
+    "range": 124000,
+    "cruiseAlt": 15,
+    "terminalAlt": 5,
+    "speed": 289,
+    "terminalSpeed": 289,
+    "seekerRange": 25000,
+    "seekerWidth": 10000,
+    "rcs": 0.24,
+    "stealth": 0.77,
+    "pkTerminal": 0.58,
+    "warhead": 221,
+    "datalink": false,
+    "discriminates": false,
+    "cyclesToFire": 2,
+    "blurb": "The workhorse. Active radar seeker turns on at a set range from the aim point: early turn-on finds a stale track, but announces the shot."
+  },
+  "US_ASM_MST": {
+    "id": "US_ASM_MST",
+    "name": "Maritime Strike Tomahawk (Block Va)",
+    "category": "ASM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_ASM_MST",
+    "range": 1600000,
+    "cruiseAlt": 40,
+    "terminalAlt": 5,
+    "speed": 245,
+    "terminalSpeed": 245,
+    "seekerRange": 40000,
+    "seekerWidth": 16000,
+    "rcs": 0.54,
+    "stealth": 1.16,
+    "pkTerminal": 0.8,
+    "warhead": 310,
+    "datalink": true,
+    "discriminates": true,
+    "cyclesToFire": 3,
+    "vls": true,
+    "blurb": "A Tomahawk with a seeker. It outranges every sensor in the task force many times over, flies for the better part of two hours to get there, and arrives subsonic. Whether there is still a ship where it was sent is the whole question."
+  },
+  "US_ASM_JSM": {
+    "id": "US_ASM_JSM",
+    "name": "Joint Strike Missile (AGM-184A)",
+    "category": "ASM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_ASM_JSM",
+    "range": 350000,
+    "cruiseAlt": 12000,
+    "terminalAlt": 15,
+    "speed": 267,
+    "terminalSpeed": 267,
+    "seekerRange": 40000,
+    "seekerWidth": 16000,
+    "rcs": 0.1,
+    "stealth": 0.5,
+    "pkTerminal": 0.66,
+    "warhead": 120,
+    "datalink": true,
+    "discriminates": true,
+    "cyclesToFire": 3,
+    "passive": true,
+    "blurb": "ROSTER NOTE: JSM is not a US Navy weapon. 7 billion in June 2026 with delivery by end-2029."
+  },
+  "US_ARM_AARGMER": {
+    "id": "US_ARM_AARGMER",
+    "name": "AGM-88E AARGM / AGM-88G AARGM-ER",
+    "category": "ASM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_ARM_AARGMER",
+    "range": 148000,
+    "cruiseAlt": 20000,
+    "terminalAlt": 400,
+    "speed": 594,
+    "terminalSpeed": 594,
+    "seekerRange": 25000,
+    "seekerWidth": 10000,
+    "rcs": 0.13,
+    "stealth": 0.57,
+    "pkTerminal": 0.8200000000000001,
+    "warhead": 68,
+    "datalink": true,
+    "discriminates": true,
+    "cyclesToFire": 2,
+    "passive": true,
+    "blurb": "The Navy's suppression/destruction-of-enemy-air-defence missile, and a useful quick-reaction supersonic weapon against a ship's radars: an anti-radiation hit will not sink a warship but can blind its fire-control and search radars (the 68 kg fragmentation warhead is designed to shred antennas). In a naval scenario it is typically fired by Growlers and Super Hornets ahead of or alongside a subsonic LRASM/Harpoon raid to force the defender to choose between radiating and being hit or shutting down."
+  },
+  "SM2": {
+    "id": "SM2",
+    "name": "SM-2MR Block IIIA / IIIB / IIIC (RIM-66)",
+    "category": "SAM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_SAM_SM2",
+    "range": 167000,
+    "speed": 1120,
+    "seekerRange": 30000,
+    "rcs": 0.12,
+    "pkSingle": 0.6,
+    "maxAlt": 19800,
+    "needsIllum": true,
+    "guidance": "SARH",
+    "cyclesToFire": 1,
+    "vls": true,
+    "blurb": "Area air defence. Reaches far, but only as far as the ship can see, and it needs an illuminator for its last seconds. A sea-skimmer stays under the horizon until about 30 km."
+  },
+  "US_SAM_SM6": {
+    "id": "US_SAM_SM6",
+    "name": "SM-6 Block I / IA / IB (RIM-174 ERAM)",
+    "category": "SAM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_SAM_SM6",
+    "range": 370000,
+    "speed": 1120,
+    "seekerRange": 30000,
+    "rcs": 0.12,
+    "pkSingle": 0.79,
+    "maxAlt": 33500,
+    "fireAndForget": true,
+    "guidance": "ARH",
+    "cyclesToFire": 1,
+    "vls": true,
+    "blurb": "The long arm. Its own active seeker means no illuminator, and with another unit's track it can be fired at something the ship itself cannot see."
+  },
+  "ESSM": {
+    "id": "ESSM",
+    "name": "RIM-162 ESSM Block 1 / Block 2",
+    "category": "SAM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_SAM_ESSM",
+    "range": 50000,
+    "speed": 1280,
+    "seekerRange": 20000,
+    "rcs": 0.05,
+    "pkSingle": 0.71,
+    "maxAlt": 15000,
+    "fireAndForget": true,
+    "guidance": "ARH",
+    "cyclesToFire": 1,
+    "quadPacked": true,
+    "vls": true,
+    "blurb": "Quad-packed point defence. Four to a VLS cell, which is how a destroyer survives a saturation raid instead of running dry."
+  },
+  "RAM": {
+    "id": "RAM",
+    "name": "RIM-116 RAM Block 2 / SeaRAM",
+    "category": "SAM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_SAM_RAM",
+    "range": 14000,
+    "speed": 640,
+    "seekerRange": 12000,
+    "rcs": 0.05,
+    "pkSingle": 0.79,
+    "maxAlt": 6000,
+    "fireAndForget": true,
+    "guidance": "RF_IR",
+    "cyclesToFire": 0.5,
+    "blurb": "Last-ditch, fire-and-forget. Passive RF/IR homing: no illuminator needed, so it works when the fire-control channels are saturated."
+  },
+  "AMRAAM": {
+    "id": "AMRAAM",
+    "name": "AIM-120C-7 / D AMRAAM",
+    "category": "SAM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_AAM_AIM120",
+    "range": 160000,
+    "speed": 1280,
+    "seekerRange": 30000,
+    "rcs": 0.12,
+    "pkSingle": 0.79,
+    "maxAlt": 25000,
+    "fireAndForget": true,
+    "guidance": "ARH",
+    "cyclesToFire": 1,
+    "blurb": "The reason a fighter on station is worth more than another cell of SM-2: it carries its own launcher three hundred miles from the ship and shoots the archer instead of the arrow."
+  },
+  "SIDEWINDER": {
+    "id": "SIDEWINDER",
+    "name": "AIM-9X Block II Sidewinder",
+    "category": "SAM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_AAM_AIM9X",
+    "range": 35000,
+    "speed": 800,
+    "seekerRange": 20000,
+    "rcs": 0.05,
+    "pkSingle": 0.71,
+    "maxAlt": 15000,
+    "fireAndForget": true,
+    "guidance": "IR",
+    "cyclesToFire": 1,
+    "blurb": "Short-range infrared. No radar warning for the target until it is far too late to matter."
+  },
+  "US_AAM_AIM174": {
+    "id": "US_AAM_AIM174",
+    "name": "AIM-174B Gunslinger (air-launched SM-6)",
+    "category": "SAM",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_AAM_AIM174",
+    "range": 240000,
+    "speed": 1120,
+    "seekerRange": 30000,
+    "rcs": 0.12,
+    "pkSingle": 0.79,
+    "maxAlt": 25000,
+    "fireAndForget": true,
+    "guidance": "ARH",
+    "cyclesToFire": 1,
+    "blurb": "The longest-ranged air-to-air missile the US has fielded and the first dedicated long-range Navy AAM since the AIM-54 Phoenix retired in 2004. Only the F/A-18E/F is confirmed to carry it."
+  },
+  "CIWS": {
+    "id": "CIWS",
+    "name": "Mk 15 Phalanx Block 1B CIWS",
+    "category": "CIWS",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_CIWS_PHALANX",
+    "range": 1490,
+    "rate": 75,
+    "pkSingle": 0.5,
+    "cyclesToFire": 0.2,
+    "blurb": "Twenty millimetres of last resort, closed-loop spotting. If it is shooting, everything upstream has already failed."
+  },
+  "GUN127": {
+    "id": "GUN127",
+    "name": "Mk 45 Mod 4 5-inch/62 gun",
+    "category": "GUN",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_GUN_MK45",
+    "range": 23700,
+    "rate": 0.33,
+    "shellSpeed": 831,
+    "pkSingle": 0.2,
+    "blurb": "Naval gunfire: still the cheapest way to kill a small boat or a merchant hull."
+  },
+  "US_GUN_MK110": {
+    "id": "US_GUN_MK110",
+    "name": "Mk 110 57 mm gun",
+    "category": "GUN",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_GUN_MK110",
+    "range": 8500,
+    "rate": 3.67,
+    "shellSpeed": 1035,
+    "pkSingle": 0.2,
+    "blurb": "Main gun of both littoral combat ship variants (one each), the Coast Guard's Legend- and Heritage-class cutters, and the planned gun of the Constellation-class frigate (NavWeaps lists the class; it is building, not in service). Its value is rate of fire and the 3P round: each shell carries thousands of tungsten pellets and can be set for proximity or air-burst against missiles, aircraft, UAVs and boat swarms, with two ammunition types selectable instantly from the dual feed."
+  },
+  "NULKA": {
+    "id": "NULKA",
+    "name": "Mk 53 Nulka active decoy",
+    "category": "DECOY",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_DECOY_NULKA",
+    "seduceChance": 0.42,
+    "cyclesToFire": 0.2,
+    "range": 4000,
+    "blurb": "Soft kill. A hovering rocket radiating a false ship-sized return. Cheaper than a SAM and it does not need a fire-control channel."
+  },
+  "US_DECOY_SRBOC": {
+    "id": "US_DECOY_SRBOC",
+    "name": "Mk 36 SRBOC / Mk 137 launcher",
+    "category": "DECOY",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_DECOY_SRBOC",
+    "seduceChance": 0.36,
+    "cyclesToFire": 0.2,
+    "range": 4000,
+    "blurb": "Baseline passive decoy system of the US surface fleet and of at least 19 navies (over 1,000 systems in use as of 2010). Rounds: Mk 182 seduction chaff; NATO Sea Gnat Mk 214 seduction and Mk 216 distraction chaff (longer range and larger payload than basic SRBOC rounds, not directly interchangeable with them); Mk 186 TORCH and Mk 245 GIANT infrared decoys."
+  },
+  "MK48": {
+    "id": "MK48",
+    "name": "Mk 48 ADCAP heavyweight torpedo (Mod 6 / Mod 7 CBASS)",
+    "category": "TORPEDO",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_TORP_MK48",
+    "range": 38000,
+    "speed": 28.3,
+    "warhead": 293,
+    "seekerRange": 4000,
+    "pkTerminal": 0.77,
+    "wireGuided": true,
+    "cyclesToFire": 2,
+    "blurb": "Heavyweight, wire-guided. The submarine keeps steering it from the firing point, which is why a submarine must stay quiet and stay close."
+  },
+  "MK54": {
+    "id": "MK54",
+    "name": "Mk 54 lightweight torpedo",
+    "category": "TORPEDO",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_TORP_MK54",
+    "range": 9100,
+    "speed": 20.6,
+    "warhead": 44,
+    "seekerRange": 2200,
+    "pkTerminal": 0.6,
+    "airDropped": true,
+    "shipTube": true,
+    "cyclesToFire": 1,
+    "blurb": "Dropped by helo or MPA onto a datum, or fired over the side. Runs a search pattern; a stale datum means it searches empty water."
+  },
+  "VLA": {
+    "id": "VLA",
+    "name": "RUM-139 Vertical Launch ASROC",
+    "category": "TORPEDO",
+    "side": "BLUE",
+    "nation": "US",
+    "ref": "US_ASW_VLA",
+    "range": 22000,
+    "speed": 330,
+    "warhead": 44,
+    "seekerRange": 2200,
+    "pkTerminal": 0.55,
+    "rocketThrown": true,
+    "cyclesToFire": 1,
+    "vls": true,
+    "blurb": "A lightweight torpedo flown to the datum on a rocket. Puts a weapon in the water a dozen miles away a minute after the sonar contact."
   }
 };
 
@@ -1681,25 +2066,66 @@ export const GEN_PLATFORMS = {
     "hp": 305,
     "accelTime": 121,
     "turnRate": 0.028,
-    "model": "carrier_cvn",
+    "model": "ru_cv_kuznetsov",
     "modelAxes": {
       "len": "z",
       "up": "y",
       "beam": "x",
       "upSign": 1,
-      "lenSign": 1
+      "lenSign": 1,
+      "waterline": true,
+      "length": 305
     },
     "hvu": true,
     "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR710",
+        "name": "Fregat-M / Fregat-MA 3D air search radar family (Top Steer / Top Plate)",
+        "ref": "RU_RADAR_MR710",
+        "height": 64,
+        "refRange": 300000,
+        "refAir": 230000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR360",
+        "name": "3R95 / K-12-1 (Cross Sword) Kinzhal fire-control radar",
+        "ref": "RU_RADAR_MR360",
+        "height": 51,
+        "refRange": 45000,
+        "refAir": 45000,
+        "emitPower": 0.27,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "3R95 CROSS SWORD"
+      },
       {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 59,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -1711,7 +2137,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO3",
         "name": "Lookouts / optical directors",
         "height": 47,
         "refRange": 26000,
@@ -1786,14 +2212,110 @@ export const GEN_PLATFORMS = {
     },
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR800",
+        "name": "MR-800 Flag (Top Pair) long-range 3D air search radar",
+        "ref": "RU_RADAR_MR800",
+        "height": 52,
+        "refRange": 450000,
+        "refAir": 396000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-800 TOP PAIR (TOP SAIL + BIG NET)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR710",
+        "name": "Fregat-M / Fregat-MA 3D air search radar family (Top Steer / Top Plate)",
+        "ref": "RU_RADAR_MR710",
+        "height": 52,
+        "refRange": 300000,
+        "refAir": 230000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "30N6",
+        "name": "30N6E-series (Tomb Stone) S-300FM Fort-M fire-control radar",
+        "ref": "RU_RADAR_30N6",
+        "height": 42,
+        "refRange": 200000,
+        "refAir": 176000,
+        "emitPower": 0.75,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "S-300FM TOMB STONE"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "3R41",
+        "name": "3R41 Volna (Top Dome) S-300F fire-control radar",
+        "ref": "RU_RADAR_3R41",
+        "height": 42,
+        "refRange": 100000,
+        "refAir": 75000,
+        "emitPower": 0.46,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "3R41 TOP DOME"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR360",
+        "name": "3R95 / K-12-1 (Cross Sword) Kinzhal fire-control radar",
+        "ref": "RU_RADAR_MR360",
+        "height": 42,
+        "refRange": 45000,
+        "refAir": 45000,
+        "emitPower": 0.27,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "3R95 CROSS SWORD"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 48,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -1805,7 +2327,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO6",
         "name": "Lookouts / optical directors",
         "height": 39,
         "refRange": 26000,
@@ -1895,14 +2417,108 @@ export const GEN_PLATFORMS = {
     },
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "PODBEREZOVIK",
+        "name": "MR-650 Podberezovik-ET long-range 3D air search radar (Flat Screen)",
+        "ref": "RU_RADAR_PODBEREZOVIK",
+        "height": 52,
+        "refRange": 450000,
+        "refAir": 240000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-650 FLAT SCREEN"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR710",
+        "name": "Fregat-M / Fregat-MA 3D air search radar family (Top Steer / Top Plate)",
+        "ref": "RU_RADAR_MR710",
+        "height": 52,
+        "refRange": 300000,
+        "refAir": 230000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "POLIMENT",
+        "name": "5P-20K Poliment four-face phased-array fire-control radar",
+        "ref": "RU_RADAR_POLIMENT",
+        "height": 45,
+        "refRange": 250000,
+        "refAir": 220000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "5P-20K POLIMENT"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MONOLIT",
+        "name": "Mineral-M / Monolit (Band Stand) active-passive over-the-horizon targeting radar complex",
+        "ref": "RU_RADAR_MONOLIT",
+        "height": 39,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "KRS-27 BAND STAND"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "30N6",
+        "name": "30N6E-series (Tomb Stone) S-300FM Fort-M fire-control radar",
+        "ref": "RU_RADAR_30N6",
+        "height": 42,
+        "refRange": 200000,
+        "refAir": 176000,
+        "emitPower": 0.75,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "S-300FM TOMB STONE"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 48,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -1914,10 +2530,11 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
-        "name": "Lookouts / optical directors",
+        "id": "SANDAL",
+        "name": "MTK-201 / Sandal-V / Sfera-02 electro-optical directors",
+        "ref": "RU_EO_SANDAL",
         "height": 39,
-        "refRange": 26000,
+        "refRange": 24000,
         "domains": [
           "SURFACE",
           "AIR",
@@ -1994,14 +2611,91 @@ export const GEN_PLATFORMS = {
     },
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR800",
+        "name": "MR-800 Flag (Top Pair) long-range 3D air search radar",
+        "ref": "RU_RADAR_MR800",
+        "height": 39,
+        "refRange": 450000,
+        "refAir": 396000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-800 TOP PAIR (TOP SAIL + BIG NET)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "PODBEREZOVIK",
+        "name": "MR-650 Podberezovik-ET long-range 3D air search radar (Flat Screen)",
+        "ref": "RU_RADAR_PODBEREZOVIK",
+        "height": 39,
+        "refRange": 450000,
+        "refAir": 240000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-650 FLAT SCREEN"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR710",
+        "name": "Fregat-M / Fregat-MA 3D air search radar family (Top Steer / Top Plate)",
+        "ref": "RU_RADAR_MR710",
+        "height": 39,
+        "refRange": 300000,
+        "refAir": 230000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "3R41",
+        "name": "3R41 Volna (Top Dome) S-300F fire-control radar",
+        "ref": "RU_RADAR_3R41",
+        "height": 31,
+        "refRange": 100000,
+        "refAir": 75000,
+        "emitPower": 0.46,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "3R41 TOP DOME"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 36,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2013,7 +2707,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO5",
         "name": "Lookouts / optical directors",
         "height": 29,
         "refRange": 26000,
@@ -2092,14 +2786,70 @@ export const GEN_PLATFORMS = {
     },
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR710",
+        "name": "Fregat-M / Fregat-MA 3D air search radar family (Top Steer / Top Plate)",
+        "ref": "RU_RADAR_MR710",
+        "height": 32,
+        "refRange": 300000,
+        "refAir": 230000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MONOLIT",
+        "name": "Mineral-M / Monolit (Band Stand) active-passive over-the-horizon targeting radar complex",
+        "ref": "RU_RADAR_MONOLIT",
+        "height": 24,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "KRS-27 BAND STAND"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR90",
+        "name": "MR-90 Orekh (Front Dome) Uragan / Shtil target illuminator",
+        "ref": "RU_RADAR_MR90",
+        "height": 26,
+        "refRange": 30000,
+        "refAir": 25000,
+        "emitPower": 0.2,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "3R90 FRONT DOME"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 30,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2111,7 +2861,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO4",
         "name": "Lookouts / optical directors",
         "height": 24,
         "refRange": 25000,
@@ -2191,14 +2941,53 @@ export const GEN_PLATFORMS = {
     },
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR710",
+        "name": "Fregat-M / Fregat-MA 3D air search radar family (Top Steer / Top Plate)",
+        "ref": "RU_RADAR_MR710",
+        "height": 34,
+        "refRange": 300000,
+        "refAir": 230000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR360",
+        "name": "3R95 / K-12-1 (Cross Sword) Kinzhal fire-control radar",
+        "ref": "RU_RADAR_MR360",
+        "height": 27,
+        "refRange": 45000,
+        "refAir": 45000,
+        "emitPower": 0.27,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "3R95 CROSS SWORD"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 32,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2210,7 +2999,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO3",
         "name": "Lookouts / optical directors",
         "height": 25,
         "refRange": 26000,
@@ -2289,14 +3078,53 @@ export const GEN_PLATFORMS = {
     },
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR710",
+        "name": "Fregat-M / Fregat-MA 3D air search radar family (Top Steer / Top Plate)",
+        "ref": "RU_RADAR_MR710",
+        "height": 34,
+        "refRange": 300000,
+        "refAir": 230000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR360",
+        "name": "3R95 / K-12-1 (Cross Sword) Kinzhal fire-control radar",
+        "ref": "RU_RADAR_MR360",
+        "height": 27,
+        "refRange": 45000,
+        "refAir": 45000,
+        "emitPower": 0.27,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "3R95 CROSS SWORD"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 32,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2308,7 +3136,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO3",
         "name": "Lookouts / optical directors",
         "height": 25,
         "refRange": 26000,
@@ -2402,14 +3230,70 @@ export const GEN_PLATFORMS = {
     },
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "POLIMENT",
+        "name": "5P-20K Poliment four-face phased-array fire-control radar",
+        "ref": "RU_RADAR_POLIMENT",
+        "height": 25,
+        "refRange": 250000,
+        "refAir": 220000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "5P-20K POLIMENT"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MONOLIT",
+        "name": "Mineral-M / Monolit (Band Stand) active-passive over-the-horizon targeting radar complex",
+        "ref": "RU_RADAR_MONOLIT",
+        "height": 21,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "KRS-27 BAND STAND"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "FURKE",
+        "name": "5P-27 Furke / Furke-2 / Furke-4 3D air and surface search radar",
+        "ref": "RU_RADAR_FURKE",
+        "height": 29,
+        "refRange": 150000,
+        "refAir": 120000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "5P-27 FURKE (5P-27M FURKE-2 ON PROJECT 20380; FURKE-4 ON PROJECT 22350; EXPORT FURKE-E VARIANTS 1-3)"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 26,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2421,8 +3305,9 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
-        "name": "Lookouts / optical directors",
+        "id": "SANDAL",
+        "name": "MTK-201 / Sandal-V / Sfera-02 electro-optical directors",
+        "ref": "RU_EO_SANDAL",
         "height": 21,
         "refRange": 24000,
         "domains": [
@@ -2505,14 +3390,53 @@ export const GEN_PLATFORMS = {
     },
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR710",
+        "name": "Fregat-M / Fregat-MA 3D air search radar family (Top Steer / Top Plate)",
+        "ref": "RU_RADAR_MR710",
+        "height": 26,
+        "refRange": 300000,
+        "refAir": 230000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR90",
+        "name": "MR-90 Orekh (Front Dome) Uragan / Shtil target illuminator",
+        "ref": "RU_RADAR_MR90",
+        "height": 21,
+        "refRange": 30000,
+        "refAir": 25000,
+        "emitPower": 0.2,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "3R90 FRONT DOME"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 24,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2524,7 +3448,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO3",
         "name": "Lookouts / optical directors",
         "height": 19,
         "refRange": 23000,
@@ -2599,14 +3523,72 @@ export const GEN_PLATFORMS = {
     "model": "escort_hull",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR710",
+        "name": "Fregat-M / Fregat-MA 3D air search radar family (Top Steer / Top Plate)",
+        "ref": "RU_RADAR_MR710",
+        "height": 28,
+        "refRange": 300000,
+        "refAir": 230000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "POZITIV",
+        "name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
+        "ref": "RU_RADAR_POZITIV",
+        "height": 28,
+        "refRange": 128000,
+        "refAir": 112640,
+        "emitPower": 0.55,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-352 CROSS DOME"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR360",
+        "name": "3R95 / K-12-1 (Cross Sword) Kinzhal fire-control radar",
+        "ref": "RU_RADAR_MR360",
+        "height": 22,
+        "refRange": 45000,
+        "refAir": 45000,
+        "emitPower": 0.27,
+        "domains": [
+          "AIR",
+          "MISSILE"
+        ],
+        "fireControl": true,
+        "fingerprint": "3R95 CROSS SWORD"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 26,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2618,7 +3600,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO4",
         "name": "Lookouts / optical directors",
         "height": 20,
         "refRange": 23000,
@@ -2687,10 +3669,11 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 24,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2771,14 +3754,53 @@ export const GEN_PLATFORMS = {
     },
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "ZASLON",
+        "name": "MF RLK Zaslon integrated-mast multifunction radar complex",
+        "ref": "RU_RADAR_ZASLON",
+        "height": 19,
+        "refRange": 200000,
+        "refAir": 75000,
+        "emitPower": 0.75,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MF RLK ZASLON (MULTIFUNCTIONAL RADAR COMPLEX; EXPORT MF RLK \"ZASLON\")"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "FURKE",
+        "name": "5P-27 Furke / Furke-2 / Furke-4 3D air and surface search radar",
+        "ref": "RU_RADAR_FURKE",
+        "height": 22,
+        "refRange": 150000,
+        "refAir": 120000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "5P-27 FURKE (5P-27M FURKE-2 ON PROJECT 20380; FURKE-4 ON PROJECT 22350; EXPORT FURKE-E VARIANTS 1-3)"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 20,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2790,10 +3812,11 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
-        "name": "Lookouts / optical directors",
+        "id": "SANDAL",
+        "name": "MTK-201 / Sandal-V / Sfera-02 electro-optical directors",
+        "ref": "RU_EO_SANDAL",
         "height": 16,
-        "refRange": 21000,
+        "refRange": 24000,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2864,14 +3887,34 @@ export const GEN_PLATFORMS = {
     },
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "ZASLON",
+        "name": "MF RLK Zaslon integrated-mast multifunction radar complex",
+        "ref": "RU_RADAR_ZASLON",
+        "height": 19,
+        "refRange": 200000,
+        "refAir": 75000,
+        "emitPower": 0.75,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MF RLK ZASLON (MULTIFUNCTIONAL RADAR COMPLEX; EXPORT MF RLK \"ZASLON\")"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 20,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2883,10 +3926,11 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
-        "name": "Lookouts / optical directors",
+        "id": "SANDAL",
+        "name": "MTK-201 / Sandal-V / Sfera-02 electro-optical directors",
+        "ref": "RU_EO_SANDAL",
         "height": 16,
-        "refRange": 21000,
+        "refRange": 24000,
         "domains": [
           "SURFACE",
           "AIR",
@@ -2950,14 +3994,42 @@ export const GEN_PLATFORMS = {
     "hp": 26,
     "accelTime": 64,
     "turnRate": 0.08,
-    "model": "escort_hull",
+    "model": "ru_fsg_buyanm",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 74.1
+    },
     "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "POZITIV",
+        "name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
+        "ref": "RU_RADAR_POZITIV",
+        "height": 15,
+        "refRange": 128000,
+        "refAir": 112640,
+        "emitPower": 0.55,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-352 CROSS DOME"
+      },
       {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM intercept",
         "height": 14,
         "sensitivity": 0.9,
@@ -2972,7 +4044,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Lookouts / optical directors",
         "height": 11,
         "refRange": 19000,
@@ -3029,17 +4101,63 @@ export const GEN_PLATFORMS = {
     "hp": 24,
     "accelTime": 63,
     "turnRate": 0.08,
-    "model": "escort_hull",
+    "model": "ru_fsg_karakurt",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 67
+    },
     "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MONOLIT",
+        "name": "Mineral-M / Monolit (Band Stand) active-passive over-the-horizon targeting radar complex",
+        "ref": "RU_RADAR_MONOLIT",
+        "height": 11,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "KRS-27 BAND STAND"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "POZITIV",
+        "name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
+        "ref": "RU_RADAR_POZITIV",
+        "height": 14,
+        "refRange": 128000,
+        "refAir": 112640,
+        "emitPower": 0.55,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-352 CROSS DOME"
+      },
       {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 13,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -3051,10 +4169,11 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
-        "name": "Lookouts / optical directors",
+        "id": "SANDAL",
+        "name": "MTK-201 / Sandal-V / Sfera-02 electro-optical directors",
+        "ref": "RU_EO_SANDAL",
         "height": 11,
-        "refRange": 19000,
+        "refRange": 24000,
         "domains": [
           "SURFACE",
           "AIR",
@@ -3126,14 +4245,32 @@ export const GEN_PLATFORMS = {
     "model": "escort_hull",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MONOLIT",
+        "name": "Mineral-M / Monolit (Band Stand) active-passive over-the-horizon targeting radar complex",
+        "ref": "RU_RADAR_MONOLIT",
+        "height": 9,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "KRS-27 BAND STAND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 11,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -3145,7 +4282,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Lookouts / optical directors",
         "height": 9,
         "refRange": 18000,
@@ -3215,14 +4352,32 @@ export const GEN_PLATFORMS = {
     "model": "escort_hull",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MONOLIT",
+        "name": "Mineral-M / Monolit (Band Stand) active-passive over-the-horizon targeting radar complex",
+        "ref": "RU_RADAR_MONOLIT",
+        "height": 8,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "KRS-27 BAND STAND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 11,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -3234,7 +4389,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Lookouts / optical directors",
         "height": 8,
         "refRange": 18000,
@@ -3299,14 +4454,34 @@ export const GEN_PLATFORMS = {
     "model": "escort_hull",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "MR710",
+        "name": "Fregat-M / Fregat-MA 3D air search radar family (Top Steer / Top Plate)",
+        "ref": "RU_RADAR_MR710",
+        "height": 15,
+        "refRange": 300000,
+        "refAir": 230000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM intercept",
+        "id": "TK25",
+        "name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+        "ref": "RU_ESM_TK25",
         "height": 14,
-        "sensitivity": 0.9,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
           "AIR",
@@ -3318,7 +4493,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Lookouts / optical directors",
         "height": 11,
         "refRange": 19000,
@@ -3393,11 +4568,30 @@ export const GEN_PLATFORMS = {
     "model": "lpd",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "POZITIV",
+        "name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
+        "ref": "RU_RADAR_POZITIV",
+        "height": 24,
+        "refRange": 128000,
+        "refAir": 112640,
+        "emitPower": 0.55,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-352 CROSS DOME"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM intercept",
         "height": 22,
         "sensitivity": 0.9,
@@ -3412,7 +4606,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Lookouts / optical directors",
         "height": 18,
         "refRange": 22000,
@@ -3467,11 +4661,30 @@ export const GEN_PLATFORMS = {
     "model": "lpd",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "POZITIV",
+        "name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
+        "ref": "RU_RADAR_POZITIV",
+        "height": 29,
+        "refRange": 128000,
+        "refAir": 112640,
+        "emitPower": 0.55,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "MR-352 CROSS DOME"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM intercept",
         "height": 26,
         "sensitivity": 0.9,
@@ -3486,7 +4699,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Lookouts / optical directors",
         "height": 21,
         "refRange": 24000,
@@ -3595,29 +4808,55 @@ export const GEN_PLATFORMS = {
     "hp": 77,
     "accelTime": 130,
     "turnRate": 0.043,
-    "model": "enemy_submarine",
+    "model": "ru_ssgn_yasenm",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 130
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM mast",
+        "id": "SUB",
+        "name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+        "ref": "RU_ESM_SUB",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "IRTYSH",
+        "name": "MGK-600 Irtysh-Amfora sonar suite",
+        "ref": "RU_SONAR_IRTYSH",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
       },
       {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -3676,29 +4915,55 @@ export const GEN_PLATFORMS = {
     "hp": 77,
     "accelTime": 130,
     "turnRate": 0.04,
-    "model": "enemy_submarine",
+    "model": "ru_ssgn_yasenm",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 130
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM mast",
+        "id": "SUB",
+        "name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+        "ref": "RU_ESM_SUB",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "IRTYSH",
+        "name": "MGK-600 Irtysh-Amfora sonar suite",
+        "ref": "RU_SONAR_IRTYSH",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
       },
       {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -3759,13 +5024,15 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM mast",
+        "id": "SUB",
+        "name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+        "ref": "RU_ESM_SUB",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
       },
@@ -3844,13 +5111,15 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM mast",
+        "id": "SUB",
+        "name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+        "ref": "RU_ESM_SUB",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
       },
@@ -3920,13 +5189,15 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM mast",
+        "id": "SUB",
+        "name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+        "ref": "RU_ESM_SUB",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
       },
@@ -3991,13 +5262,15 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM mast",
+        "id": "SUB",
+        "name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+        "ref": "RU_ESM_SUB",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
       },
@@ -4068,22 +5341,39 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM mast",
+        "id": "SUB",
+        "name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+        "ref": "RU_ESM_SUB",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "IRTYSH",
+        "name": "MGK-600 Irtysh-Amfora sonar suite",
+        "ref": "RU_SONAR_IRTYSH",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
       },
       {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -4135,13 +5425,15 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM mast",
+        "id": "SUB",
+        "name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+        "ref": "RU_ESM_SUB",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
       },
@@ -4201,22 +5493,39 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM mast",
+        "id": "SUB",
+        "name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+        "ref": "RU_ESM_SUB",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "RUBIKON",
+        "name": "MGK-400 Rubikon / MGK-400EM Rubikon-M",
+        "ref": "RU_SONAR_RUBIKON",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
       },
       {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -4277,22 +5586,39 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM mast",
+        "id": "SUB",
+        "name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+        "ref": "RU_ESM_SUB",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "RUBIKON",
+        "name": "MGK-400 Rubikon / MGK-400EM Rubikon-M",
+        "ref": "RU_SONAR_RUBIKON",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
       },
       {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -4358,22 +5684,39 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
-        "name": "ESM mast",
+        "id": "SUB",
+        "name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+        "ref": "RU_ESM_SUB",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "LIRA",
+        "name": "Lira sonar complex (Lada)",
+        "ref": "RU_SONAR_LIRA",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 20000,
+        "activeRange": 30000,
+        "emitPower": 1.3
       },
       {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -4437,11 +5780,31 @@ export const GEN_PLATFORMS = {
     "relay": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "KORSHUN",
+        "name": "Korshun-K / Korshun-KN-N search-and-targeting system (Tu-142MK / MZ)",
+        "ref": "RU_RADAR_KORSHUN",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 132000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "KORSHUN WET EYE (ATTRIBUTION UNCERTAIN - THE SAME NATO NAME IS ALSO APPLIED TO THE IL-38 BERKUT RADAR)",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 1.2,
@@ -4496,11 +5859,31 @@ export const GEN_PLATFORMS = {
     "relay": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "NOVELLA",
+        "name": "Novella-P-38 / Sea Dragon mission system (Il-38N)",
+        "ref": "RU_RADAR_NOVELLA",
+        "height": 0,
+        "refRange": 320000,
+        "refAir": 90000,
+        "emitPower": 1.05,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "NOVELLA-P-38 SEARCH-AND-TARGETING SYSTEM (IL-38N); EXPORT NAME SEA DRAGON (IL-38SD)",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 1.2,
@@ -4543,11 +5926,31 @@ export const GEN_PLATFORMS = {
     "model": "aircraft_backfire",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "PNA",
+        "name": "PNA \"Down Beat\" navigation/attack radar (Tu-22M3) and NV-45 (Tu-22M3M)",
+        "ref": "RU_RADAR_PNA",
+        "height": 0,
+        "refRange": 345000,
+        "refAir": 300000,
+        "emitPower": 1.1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "PNA DOWN BEAT",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -4809,11 +6212,51 @@ export const GEN_PLATFORMS = {
     "strike": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "N011M",
+        "name": "N011M Bars PESA (Su-30SM)",
+        "ref": "RU_RADAR_N011M",
+        "height": 0,
+        "refRange": 400000,
+        "refAir": 140000,
+        "emitPower": 1.22,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "N011M BARS",
+        "isar": true
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "IRBIS",
+        "name": "N035 Irbis-E PESA (Su-35S, Su-30SM2)",
+        "ref": "RU_RADAR_IRBIS",
+        "height": 0,
+        "refRange": 400000,
+        "refAir": 400000,
+        "emitPower": 1.22,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "N035 IRBIS-E",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM2",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -4873,11 +6316,31 @@ export const GEN_PLATFORMS = {
     "strike": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "IRBIS",
+        "name": "N035 Irbis-E PESA (Su-35S, Su-30SM2)",
+        "ref": "RU_RADAR_IRBIS",
+        "height": 0,
+        "refRange": 400000,
+        "refAir": 400000,
+        "emitPower": 1.22,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "N035 IRBIS-E",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -4936,11 +6399,30 @@ export const GEN_PLATFORMS = {
     "model": "aircraft_fa18",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "N001",
+        "name": "N001 Mech (Su-33)",
+        "ref": "RU_RADAR_N001",
+        "height": 0,
+        "refRange": 140000,
+        "refAir": 90000,
+        "emitPower": 0.59,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "N001 SLOT BACK"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -4995,11 +6477,31 @@ export const GEN_PLATFORMS = {
     "strike": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "ZHUK",
+        "name": "Zhuk-ME (MiG-29K/KUB)",
+        "ref": "RU_RADAR_ZHUK",
+        "height": 0,
+        "refRange": 300000,
+        "refAir": 120000,
+        "emitPower": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "ZHUK-ME (N010 FAMILY; EXPORT DESIGNATION OF ZHUK-M)",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -5053,11 +6555,30 @@ export const GEN_PLATFORMS = {
     "model": "aircraft_fa18",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "ZASLON_M",
+        "name": "Zaslon-AM PESA (MiG-31BM)",
+        "ref": "RU_RADAR_ZASLON_M",
+        "height": 0,
+        "refRange": 320000,
+        "refAir": 320000,
+        "emitPower": 1.05,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "ZASLON-AM (UPGRADED N007 / RP-31 ZASLON OF THE MIG-31BM, BAGET-55 PROCESSOR); FREQUENTLY CALLED \"ZASLON-M\" IN SECONDARY SOURCES"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -5112,11 +6633,30 @@ export const GEN_PLATFORMS = {
     "relay": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SHMEL",
+        "name": "Shmel-M airborne early warning radar complex (A-50U)",
+        "ref": "RU_RADAR_SHMEL",
+        "height": 0,
+        "refRange": 450000,
+        "refAir": 480000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "SHMEL-M RADIO-TECHNICAL COMPLEX (A-50U); SHMEL ON THE A-50, SHMEL-2 ON THE A-50M; RADAR ALSO REFERRED TO AS VEGA-M"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 1.2,
@@ -5160,11 +6700,31 @@ export const GEN_PLATFORMS = {
     "model": "aircraft_mh60",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "OSMINOG",
+        "name": "Osminog suite / Initsiativa-2KM radar (Ka-27PL) and Kopyo-A AESA (Ka-27M)",
+        "ref": "RU_RADAR_OSMINOG",
+        "height": 0,
+        "refRange": 28750,
+        "refAir": 25000,
+        "emitPower": 0.19,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "INITSIATIVA-2KM RADAR OF THE OSMINOG (\"OCTOPUS\") SEARCH-AND-SIGHTING SYSTEM (KA-27PL); KOPYO-A (ALSO REPORTED AS FH-A) AESA RADAR OF THE PHAZOTRON-NIIR RADAR COMMAND-TACTICAL SYSTEM (KA-27M)",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM2",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -5173,6 +6733,21 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "VGS3",
+        "name": "VGS-3 Ros-V dipping sonar",
+        "ref": "RU_SONAR_VGS3",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 12000,
+        "activeRange": 16000,
+        "emitPower": 1,
+        "dipping": true
       }
     ],
     "weapons": [
@@ -5215,11 +6790,31 @@ export const GEN_PLATFORMS = {
     "relay": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "E801",
+        "name": "E-801 Oko AEW radar (Ka-31)",
+        "ref": "RU_RADAR_E801",
+        "height": 0,
+        "refRange": 126500,
+        "refAir": 110000,
+        "emitPower": 0.55,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "E-801 OKO (\"EYE\")",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -8406,7 +10001,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "ESM mast",
         "height": 6,
         "sensitivity": 0.95,
@@ -8417,11 +10012,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "RUBIKON",
+        "name": "MGK-400 Rubikon / MGK-400EM Rubikon-M",
+        "ref": "RU_SONAR_RUBIKON",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -8474,11 +10084,31 @@ export const GEN_PLATFORMS = {
     "relay": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "KQ200",
+        "name": "KQ-200 surface-search radar and MAD",
+        "ref": "CN_RADAR_KQ200",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 132000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "KQ-200 (Y-8Q / Y-9Q, GX-6) MISSION SUITE: CHIN SURFACE-SEARCH RADAR, TAIL MAD BOOM, SONOBUOY SYSTEM AND EO/IR TURRET (EQUIPMENT DESIGNATIONS NOT PUBLIC)",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 1.2,
@@ -8527,11 +10157,31 @@ export const GEN_PLATFORMS = {
     "model": "aircraft_backfire",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "H6K",
+        "name": "H-6K / H-6J nose radar and targeting suite",
+        "ref": "CN_RADAR_H6K",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 132000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H-6K / H-6J NOSE-MOUNTED ATTACK AND SURFACE-SEARCH RADAR (DESIGNATION NOT PUBLIC)",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -8580,11 +10230,31 @@ export const GEN_PLATFORMS = {
     "model": "aircraft_backfire",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "H6K",
+        "name": "H-6K / H-6J nose radar and targeting suite",
+        "ref": "CN_RADAR_H6K",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 132000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H-6K / H-6J NOSE-MOUNTED ATTACK AND SURFACE-SEARCH RADAR (DESIGNATION NOT PUBLIC)",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -8633,11 +10303,31 @@ export const GEN_PLATFORMS = {
     "model": "aircraft_backfire",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "H6K",
+        "name": "H-6K / H-6J nose radar and targeting suite",
+        "ref": "CN_RADAR_H6K",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 132000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H-6K / H-6J NOSE-MOUNTED ATTACK AND SURFACE-SEARCH RADAR (DESIGNATION NOT PUBLIC)",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -8740,11 +10430,31 @@ export const GEN_PLATFORMS = {
     "strike": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "J16",
+        "name": "J-16 AESA multi-mode radar",
+        "ref": "CN_RADAR_J16",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 132000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "J-16 AESA FIRE-CONTROL RADAR (DESIGNATION NOT PUBLIC)",
+        "isar": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -9037,11 +10747,30 @@ export const GEN_PLATFORMS = {
     "model": "aircraft_fa18",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "J20",
+        "name": "J-20 AESA fire-control radar (reported Type 1475 / KLJ-5)",
+        "ref": "CN_RADAR_J20",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 132000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "TYPE 1475 (KLJ-5) AESA - DESIGNATION REPORTED BY JANES BUT NOT OFFICIALLY CONFIRMED; THE ENTHUSIAST REFERENCE CHINESE MILITARY AVIATION GIVES \"TYPE 149X?\""
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 0.9,
@@ -9230,11 +10959,30 @@ export const GEN_PLATFORMS = {
     "relay": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "KJ500",
+        "name": "KJ-500 three-face digital AESA",
+        "ref": "CN_RADAR_KJ500",
+        "height": 0,
+        "refRange": 450000,
+        "refAir": 480000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "KJ-500 DIGITAL ARRAY RADAR (DESIGNATION NOT PUBLIC); CETC 38TH RESEARCH INSTITUTE"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 1.2,
@@ -9277,11 +11025,30 @@ export const GEN_PLATFORMS = {
     "relay": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "KJ600",
+        "name": "KJ-600 rotodome AESA",
+        "ref": "CN_RADAR_KJ600",
+        "height": 0,
+        "refRange": 450000,
+        "refAir": 480000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "KJ-600 ROTODOME RADAR (DESIGNATION NOT PUBLIC; REPORTED TO BE BASED ON THE CETC 14TH INSTITUTE KLC-7)"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM0",
+        "id": "ESM1",
         "name": "Radar warning / ESM",
         "height": 0,
         "sensitivity": 1.2,
@@ -9543,6 +11310,3051 @@ export const GEN_PLATFORMS = {
         "id": "CN_TORP_YU7",
         "count": 2,
         "launcher": "pylon"
+      }
+    ],
+    "fireControlChannels": 1
+  },
+  "CVN_FORD": {
+    "id": "CVN_FORD",
+    "type": "CVN",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_CVN_FORD",
+    "display": "Gerald R. Ford-class carrier",
+    "role": "The task force's reach. Everything else here shoots as far as it can see; she puts armed aircraft six hundred kilometres away and brings them back for another one.",
+    "length": 337,
+    "beam": 40.8,
+    "draft": 12,
+    "displacement": 100000,
+    "crew": 4540,
+    "maxSpeed": 15.4,
+    "mastHeight": 64,
+    "rcs": 52000,
+    "acoustic": 1.9,
+    "hp": 420,
+    "accelTime": 131,
+    "turnRate": 0.026,
+    "model": "carrier_cvn",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1
+    },
+    "hvu": true,
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPY3",
+        "name": "AN/SPY-3 Multi-Function Radar",
+        "ref": "US_RADAR_SPY3",
+        "height": 52,
+        "refRange": 320000,
+        "refAir": 281600,
+        "emitPower": 1.05,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPY-3 MULTI-FUNCTION RADAR (MFR)"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "SLQ32",
+        "name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+        "ref": "US_ESM_SLQ32",
+        "height": 56,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO2",
+        "name": "Lookouts / optical directors",
+        "height": 45,
+        "refRange": 26000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "ESSM",
+        "count": 16,
+        "launcher": "2 x Mk 29 8-cell trainable launchers"
+      },
+      {
+        "id": "RAM",
+        "count": 42,
+        "launcher": "2 x Mk 49 21-cell launchers"
+      },
+      {
+        "id": "CIWS",
+        "count": 3,
+        "launcher": "Mk 15 Phalanx mounts"
+      }
+    ],
+    "aircraft": [
+      {
+        "type": "FA18E",
+        "count": 24
+      },
+      {
+        "type": "AEW_E2D",
+        "count": 4
+      },
+      {
+        "type": "MH60R",
+        "count": 6
+      }
+    ],
+    "flightDeck": {
+      "catapults": 4,
+      "spots": 12,
+      "cycleTime": 32,
+      "recoverTime": 46
+    },
+    "fireControlChannels": 4
+  },
+  "US_CVN_NIMITZ": {
+    "id": "US_CVN_NIMITZ",
+    "type": "CVN",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_CVN_NIMITZ",
+    "display": "Nimitz-class carrier",
+    "role": "Nuclear-powered CATOBAR fleet carrier; the numerical backbone of the US carrier force. Embarks a carrier air wing of roughly 65-75 aircraft for strike, fleet air defence, AEW, electronic attack and ASW helicopter operations, and serves as the strike-group command ship.",
+    "length": 332.8,
+    "beam": 40.8,
+    "draft": 11.3,
+    "displacement": 100000,
+    "crew": 5680,
+    "maxSpeed": 15.4,
+    "mastHeight": 73,
+    "rcs": 52000,
+    "acoustic": 1.9,
+    "hp": 420,
+    "accelTime": 131,
+    "turnRate": 0.026,
+    "model": "carrier_cvn",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1
+    },
+    "hvu": true,
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS48",
+        "name": "AN/SPS-48E/G 3D air search radar",
+        "ref": "US_RADAR_SPS48",
+        "height": 69,
+        "refRange": 450000,
+        "refAir": 396000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPS-48E AND AN/SPS-48G"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS49",
+        "name": "AN/SPS-49(V) 2D long-range air search radar",
+        "ref": "US_RADAR_SPS49",
+        "height": 69,
+        "refRange": 450000,
+        "refAir": 417000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPS-49(V) (US SERVICE VARIANTS (V)5, (V)8, A(V)1)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPQ9B",
+        "name": "AN/SPQ-9B horizon search and fire control radar",
+        "ref": "US_RADAR_SPQ9B",
+        "height": 53,
+        "refRange": 37000,
+        "emitPower": 0.23,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPQ-9B"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS67",
+        "name": "AN/SPS-67(V) surface search radar / AN/SPS-73(V)",
+        "ref": "US_RADAR_SPS67",
+        "height": 53,
+        "refRange": 104100,
+        "emitPower": 0.48,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "SLQ32",
+        "name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+        "ref": "US_ESM_SLQ32",
+        "height": 64,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO5",
+        "name": "Lookouts / optical directors",
+        "height": 51,
+        "refRange": 26000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "ESSM",
+        "count": 16,
+        "launcher": "Mk 29 8-cell trainable launchers"
+      },
+      {
+        "id": "RAM",
+        "count": 42,
+        "launcher": "2 x Mk 49 21-cell launchers"
+      },
+      {
+        "id": "CIWS",
+        "count": 3,
+        "launcher": "Mk 15 Phalanx mounts"
+      },
+      {
+        "id": "US_DECOY_SRBOC",
+        "count": 16,
+        "launcher": "4 x Mk 36 SRBOC six-barrel launchers"
+      }
+    ],
+    "aircraft": [
+      {
+        "type": "FA18E",
+        "count": 24
+      },
+      {
+        "type": "AEW_E2D",
+        "count": 4
+      },
+      {
+        "type": "MH60R",
+        "count": 6
+      }
+    ],
+    "flightDeck": {
+      "catapults": 4,
+      "spots": 12,
+      "cycleTime": 38,
+      "recoverTime": 46
+    },
+    "fireControlChannels": 4
+  },
+  "US_CG_TICONDEROGA": {
+    "id": "US_CG_TICONDEROGA",
+    "type": "CG",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_CG_TICONDEROGA",
+    "display": "Ticonderoga-class cruiser",
+    "role": "Aegis guided-missile cruiser with 122 VLS cells: traditionally the air and missile defence command-and-control ship of a carrier strike group, plus Tomahawk land attack, ASW (hull sonar, towed array, two MH-60R) and anti-surface capability. The class is in its final years.",
+    "length": 173,
+    "beam": 16.8,
+    "draft": 10.2,
+    "displacement": 9800,
+    "crew": 330,
+    "maxSpeed": 16.7,
+    "mastHeight": 38,
+    "rcs": 6700,
+    "acoustic": 0.95,
+    "hp": 104,
+    "accelTime": 91,
+    "turnRate": 0.05,
+    "model": "player_ship",
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS49",
+        "name": "AN/SPS-49(V) 2D long-range air search radar",
+        "ref": "US_RADAR_SPS49",
+        "height": 36,
+        "refRange": 450000,
+        "refAir": 417000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPS-49(V) (US SERVICE VARIANTS (V)5, (V)8, A(V)1)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPY1B",
+        "name": "AN/SPY-1B(V) Aegis multi-function radar (Ticonderoga class)",
+        "ref": "US_RADAR_SPY1B",
+        "height": 31,
+        "refRange": 324000,
+        "refAir": 370000,
+        "emitPower": 1.06,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPY-1A AND AN/SPY-1B / SPY-1B(V)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPQ9B",
+        "name": "AN/SPQ-9B horizon search and fire control radar",
+        "ref": "US_RADAR_SPQ9B",
+        "height": 27,
+        "refRange": 37000,
+        "emitPower": 0.23,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPQ-9B"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS67",
+        "name": "AN/SPS-67(V) surface search radar / AN/SPS-73(V)",
+        "ref": "US_RADAR_SPS67",
+        "height": 27,
+        "refRange": 104100,
+        "emitPower": 0.48,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "SLQ32",
+        "name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+        "ref": "US_ESM_SLQ32",
+        "height": 33,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SQS53",
+        "name": "AN/SQS-53C/D bow-mounted hull sonar (AN/SQQ-89A(V)15)",
+        "ref": "US_SONAR_SQS53",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 20000,
+        "activeRange": 30000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "TB37",
+        "name": "TB-37/U Multi-Function Towed Array (MFTA)",
+        "ref": "US_SONAR_TB37",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 68000,
+        "towed": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO7",
+        "name": "Lookouts / optical directors",
+        "height": 27,
+        "refRange": 26000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "US_ASM_MST",
+        "count": 16,
+        "launcher": "Mk 41 Vertical Launching System"
+      },
+      {
+        "id": "HARPOON",
+        "count": 8,
+        "launcher": "2 x Mk 141 quad canister launchers on the fantai"
+      },
+      {
+        "id": "US_SAM_SM6",
+        "count": 16,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "SM2",
+        "count": 60,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "ESSM",
+        "count": 32,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "VLA",
+        "count": 6,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "MK54",
+        "count": 6,
+        "launcher": "2 x Mk 32 Mod 14 triple 324 mm tubes"
+      },
+      {
+        "id": "CIWS",
+        "count": 2,
+        "launcher": "2 x Mk 15 Phalanx Block 1B"
+      },
+      {
+        "id": "GUN127",
+        "count": 2,
+        "launcher": "2 x Mk 45 5-inch"
+      },
+      {
+        "id": "US_DECOY_SRBOC",
+        "count": 14,
+        "launcher": "Mk 36 SRBOC"
+      },
+      {
+        "id": "NULKA",
+        "count": 14,
+        "launcher": "Mk 53 Nulka"
+      },
+      {
+        "id": "SONOBUOY",
+        "count": 60,
+        "launcher": "aviation stores"
+      }
+    ],
+    "aircraft": [
+      {
+        "type": "MH60R",
+        "count": 2
+      }
+    ],
+    "fireControlChannels": 16
+  },
+  "DDG_FLIGHT_IIA": {
+    "id": "DDG_FLIGHT_IIA",
+    "type": "DDG",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_DDG_BURKE_IIA",
+    "display": "Arleigh Burke-class destroyer (Flight IIA)",
+    "role": "Guided missile destroyer: the fleet's air defence spine and its longest reach.",
+    "length": 155.3,
+    "beam": 20.1,
+    "draft": 9.4,
+    "displacement": 9650,
+    "crew": 323,
+    "maxSpeed": 15.9,
+    "mastHeight": 34,
+    "rcs": 2200,
+    "acoustic": 0.95,
+    "hp": 103,
+    "accelTime": 91,
+    "turnRate": 0.055,
+    "model": "player_ship",
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPY1D",
+        "name": "AN/SPY-1D(V) Aegis multi-function radar",
+        "ref": "US_RADAR_SPY1D",
+        "height": 28,
+        "refRange": 324000,
+        "refAir": 370000,
+        "emitPower": 1.06,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPY-1D AND AN/SPY-1D(V)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPQ9B",
+        "name": "AN/SPQ-9B horizon search and fire control radar",
+        "ref": "US_RADAR_SPQ9B",
+        "height": 24,
+        "refRange": 37000,
+        "emitPower": 0.23,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPQ-9B"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS67",
+        "name": "AN/SPS-67(V) surface search radar / AN/SPS-73(V)",
+        "ref": "US_RADAR_SPS67",
+        "height": 24,
+        "refRange": 104100,
+        "emitPower": 0.48,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "SLQ32",
+        "name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+        "ref": "US_ESM_SLQ32",
+        "height": 30,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SQS53",
+        "name": "AN/SQS-53C/D bow-mounted hull sonar (AN/SQQ-89A(V)15)",
+        "ref": "US_SONAR_SQS53",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 20000,
+        "activeRange": 30000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "TB37",
+        "name": "TB-37/U Multi-Function Towed Array (MFTA)",
+        "ref": "US_SONAR_TB37",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 68000,
+        "towed": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO6",
+        "name": "Lookouts / optical directors",
+        "height": 24,
+        "refRange": 25000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "US_ASM_MST",
+        "count": 16,
+        "launcher": "Mk 41 Vertical Launching System"
+      },
+      {
+        "id": "US_SAM_SM6",
+        "count": 16,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "SM2",
+        "count": 32,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "ESSM",
+        "count": 32,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "VLA",
+        "count": 8,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "MK54",
+        "count": 6,
+        "launcher": "2 x Mk 32 triple 324 mm tubes"
+      },
+      {
+        "id": "CIWS",
+        "count": 1,
+        "launcher": "Mk 15 Phalanx Block 1B"
+      },
+      {
+        "id": "GUN127",
+        "count": 1,
+        "launcher": "1 x Mk 45 5-inch: Mod 1/2 5-inch/54 on DDG-79 an"
+      },
+      {
+        "id": "US_DECOY_SRBOC",
+        "count": 14,
+        "launcher": "Mk 36 SRBOC"
+      },
+      {
+        "id": "NULKA",
+        "count": 14,
+        "launcher": "Mk 53 Nulka"
+      },
+      {
+        "id": "SONOBUOY",
+        "count": 60,
+        "launcher": "aviation stores"
+      }
+    ],
+    "aircraft": [
+      {
+        "type": "MH60R",
+        "count": 2
+      }
+    ],
+    "fireControlChannels": 12
+  },
+  "US_DDG_BURKE_I": {
+    "id": "US_DDG_BURKE_I",
+    "type": "DDG",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_DDG_BURKE_I",
+    "display": "Arleigh Burke-class destroyer (Flight I/II)",
+    "role": "Aegis multi-mission destroyer with emphasis on area air defence and, for most of this group, ballistic missile defence (SM-3/SM-6). Also Tomahawk land attack, ASW with hull sonar and towed array, and the only US destroyers still carrying canister anti-ship missiles (Harpoon; NSM on Fitzgerald).",
+    "length": 153.9,
+    "beam": 20.1,
+    "draft": 9.4,
+    "displacement": 8430,
+    "crew": 303,
+    "maxSpeed": 15.9,
+    "mastHeight": 34,
+    "rcs": 2200,
+    "acoustic": 0.95,
+    "hp": 95,
+    "accelTime": 89,
+    "turnRate": 0.056,
+    "model": "player_ship",
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPY1D",
+        "name": "AN/SPY-1D(V) Aegis multi-function radar",
+        "ref": "US_RADAR_SPY1D",
+        "height": 28,
+        "refRange": 324000,
+        "refAir": 370000,
+        "emitPower": 1.06,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPY-1D AND AN/SPY-1D(V)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS67",
+        "name": "AN/SPS-67(V) surface search radar / AN/SPS-73(V)",
+        "ref": "US_RADAR_SPS67",
+        "height": 24,
+        "refRange": 104100,
+        "emitPower": 0.48,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "SLQ32",
+        "name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+        "ref": "US_ESM_SLQ32",
+        "height": 30,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SQS53",
+        "name": "AN/SQS-53C/D bow-mounted hull sonar (AN/SQQ-89A(V)15)",
+        "ref": "US_SONAR_SQS53",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 20000,
+        "activeRange": 30000,
+        "emitPower": 1.3
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO4",
+        "name": "Lookouts / optical directors",
+        "height": 24,
+        "refRange": 25000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "US_ASM_MST",
+        "count": 12,
+        "launcher": "Mk 41 Vertical Launching System"
+      },
+      {
+        "id": "HARPOON",
+        "count": 8,
+        "launcher": "2 x Mk 141 quad canister launchers"
+      },
+      {
+        "id": "US_SAM_SM6",
+        "count": 12,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "SM2",
+        "count": 34,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "ESSM",
+        "count": 24,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "VLA",
+        "count": 8,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "MK54",
+        "count": 6,
+        "launcher": "2 x Mk 32 Mod 14 triple 324 mm tubes"
+      },
+      {
+        "id": "CIWS",
+        "count": 2,
+        "launcher": "Mk 15 Phalanx"
+      },
+      {
+        "id": "GUN127",
+        "count": 1,
+        "launcher": "1 x Mk 45 Mod 1/2 5-inch/54"
+      },
+      {
+        "id": "US_DECOY_SRBOC",
+        "count": 12,
+        "launcher": "Mk 36 SRBOC"
+      },
+      {
+        "id": "NULKA",
+        "count": 12,
+        "launcher": "Mk 53 Nulka"
+      }
+    ],
+    "fireControlChannels": 12
+  },
+  "US_DDG_BURKE_III": {
+    "id": "US_DDG_BURKE_III",
+    "type": "DDG",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_DDG_BURKE_III",
+    "display": "Arleigh Burke-class destroyer (Flight III)",
+    "role": "Large multi-mission surface combatant optimised for integrated air and missile defence.",
+    "length": 155.3,
+    "beam": 20,
+    "draft": 9.4,
+    "displacement": 9900,
+    "crew": 0,
+    "maxSpeed": 15.9,
+    "mastHeight": 34,
+    "rcs": 4300,
+    "acoustic": 1.4,
+    "hp": 105,
+    "accelTime": 92,
+    "turnRate": 0.055,
+    "model": "player_ship",
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPY6V1",
+        "name": "AN/SPY-6(V)1 AMDR",
+        "ref": "US_RADAR_SPY6V1",
+        "height": 28,
+        "refRange": 250000,
+        "refAir": 220000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPY-6(V)1 AIR AND MISSILE DEFENSE RADAR (AMDR)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPQ9B",
+        "name": "AN/SPQ-9B horizon search and fire control radar",
+        "ref": "US_RADAR_SPQ9B",
+        "height": 24,
+        "refRange": 37000,
+        "emitPower": 0.23,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPQ-9B"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "SLQ32",
+        "name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+        "ref": "US_ESM_SLQ32",
+        "height": 30,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SQS53",
+        "name": "AN/SQS-53C/D bow-mounted hull sonar (AN/SQQ-89A(V)15)",
+        "ref": "US_SONAR_SQS53",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 20000,
+        "activeRange": 30000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "TB37",
+        "name": "TB-37/U Multi-Function Towed Array (MFTA)",
+        "ref": "US_SONAR_TB37",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 68000,
+        "towed": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "MK20",
+        "name": "Mk 20 EOSS, SPEIR and AN/BVS-1 photonics mast",
+        "ref": "US_EO_MK20",
+        "height": 24,
+        "refRange": 24000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "US_ASM_MST",
+        "count": 16,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "US_SAM_SM6",
+        "count": 24,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "SM2",
+        "count": 24,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "ESSM",
+        "count": 32,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "VLA",
+        "count": 8,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "MK54",
+        "count": 6,
+        "launcher": "2 x Mk 32 triple 324 mm torpedo tubes"
+      },
+      {
+        "id": "CIWS",
+        "count": 1,
+        "launcher": "1 x Mk 15 Phalanx 20 mm"
+      },
+      {
+        "id": "GUN127",
+        "count": 1,
+        "launcher": "1 x 5-inch/62 Mk 45 Mod 4"
+      },
+      {
+        "id": "NULKA",
+        "count": 14,
+        "launcher": "Mk 53 decoy launching system"
+      },
+      {
+        "id": "US_DECOY_SRBOC",
+        "count": 14,
+        "launcher": "Mk 36 Mod 12 decoy launching system"
+      },
+      {
+        "id": "SONOBUOY",
+        "count": 60,
+        "launcher": "aviation stores"
+      }
+    ],
+    "aircraft": [
+      {
+        "type": "MH60R",
+        "count": 2
+      }
+    ],
+    "fireControlChannels": 12
+  },
+  "US_DDG_ZUMWALT": {
+    "id": "US_DDG_ZUMWALT",
+    "type": "DDG",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_DDG_ZUMWALT",
+    "display": "Zumwalt-class destroyer",
+    "role": "Three-ship class of large, very low-observable destroyers originally built for naval surface fire support and re-roled in 2017 to offensive surface strike.",
+    "length": 186,
+    "beam": 24.6,
+    "draft": 8.4,
+    "displacement": 15907,
+    "crew": 175,
+    "maxSpeed": 15.4,
+    "mastHeight": 41,
+    "rcs": 550,
+    "acoustic": 0.95,
+    "hp": 139,
+    "accelTime": 99,
+    "turnRate": 0.046,
+    "model": "player_ship",
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPY3",
+        "name": "AN/SPY-3 Multi-Function Radar",
+        "ref": "US_RADAR_SPY3",
+        "height": 34,
+        "refRange": 320000,
+        "refAir": 281600,
+        "emitPower": 1.05,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPY-3 MULTI-FUNCTION RADAR (MFR)"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM2",
+        "name": "ESM intercept",
+        "height": 36,
+        "sensitivity": 0.9,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "TB37",
+        "name": "TB-37/U Multi-Function Towed Array (MFTA)",
+        "ref": "US_SONAR_TB37",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 68000,
+        "towed": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO3",
+        "name": "Lookouts / optical directors",
+        "height": 29,
+        "refRange": 26000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "US_ASM_MST",
+        "count": 24,
+        "launcher": "Mk 57 Peripheral Vertical Launch System"
+      },
+      {
+        "id": "SM2",
+        "count": 24,
+        "launcher": "Mk 57 PVLS"
+      },
+      {
+        "id": "ESSM",
+        "count": 64,
+        "launcher": "Mk 57 PVLS"
+      },
+      {
+        "id": "VLA",
+        "count": 8,
+        "launcher": "Mk 57 PVLS"
+      },
+      {
+        "id": "MK54",
+        "count": 6,
+        "launcher": "aviation magazine"
+      },
+      {
+        "id": "SONOBUOY",
+        "count": 40,
+        "launcher": "aviation stores"
+      }
+    ],
+    "aircraft": [
+      {
+        "type": "MH60R",
+        "count": 1
+      }
+    ],
+    "fireControlChannels": 8
+  },
+  "FFG_CONSTELLATION": {
+    "id": "FFG_CONSTELLATION",
+    "type": "FFG",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_FFG_CONSTELLATION",
+    "display": "Constellation-class frigate (building)",
+    "role": "Multi-mission escort built around a variable-depth sonar. The programme was cut back and no ship is yet in service; she is here as the escort the Navy intended to have.",
+    "length": 151.2,
+    "beam": 19.8,
+    "draft": 0,
+    "displacement": 8000,
+    "crew": 200,
+    "maxSpeed": 13.4,
+    "mastHeight": 33,
+    "rcs": 2100,
+    "acoustic": 0.95,
+    "hp": 92,
+    "accelTime": 89,
+    "turnRate": 0.057,
+    "model": "escort_hull",
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPY6V2",
+        "name": "AN/SPY-6(V)2 / (V)3 EASR",
+        "ref": "US_RADAR_SPY6V2",
+        "height": 31,
+        "refRange": 250000,
+        "refAir": 220000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPY-6(V)2 AND AN/SPY-6(V)3 ENTERPRISE AIR SURVEILLANCE RADAR (EASR)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS67",
+        "name": "AN/SPS-67(V) surface search radar / AN/SPS-73(V)",
+        "ref": "US_RADAR_SPS67",
+        "height": 24,
+        "refRange": 104100,
+        "emitPower": 0.48,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "SLQ32",
+        "name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+        "ref": "US_ESM_SLQ32",
+        "height": 29,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "CAPTAS4",
+        "name": "CAPTAS-4 variable depth sonar (Constellation class)",
+        "ref": "US_SONAR_CAPTAS4",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 47000,
+        "activeRange": 45000,
+        "emitPower": 1.6,
+        "towed": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "TB37",
+        "name": "TB-37/U Multi-Function Towed Array (MFTA)",
+        "ref": "US_SONAR_TB37",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 68000,
+        "towed": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO5",
+        "name": "Lookouts / optical directors",
+        "height": 23,
+        "refRange": 25000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "NSM",
+        "count": 16,
+        "launcher": "Deck-mounted box"
+      },
+      {
+        "id": "US_SAM_SM6",
+        "count": 8,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "SM2",
+        "count": 16,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "ESSM",
+        "count": 32,
+        "launcher": "Mk 41 VLS"
+      },
+      {
+        "id": "RAM",
+        "count": 21,
+        "launcher": "1 x Mk 49 21-cell RAM launcher"
+      },
+      {
+        "id": "MK54",
+        "count": 6,
+        "launcher": "aviation magazine"
+      },
+      {
+        "id": "US_GUN_MK110",
+        "count": 1,
+        "launcher": "1 x Mk 110 57 mm"
+      },
+      {
+        "id": "NULKA",
+        "count": 11,
+        "launcher": "4 x Mk 53 Nulka launchers"
+      },
+      {
+        "id": "SONOBUOY",
+        "count": 60,
+        "launcher": "aviation stores"
+      }
+    ],
+    "aircraft": [
+      {
+        "type": "MH60R",
+        "count": 1
+      }
+    ],
+    "fireControlChannels": 4,
+    "outOfService": true
+  },
+  "US_LCS_FREEDOM": {
+    "id": "US_LCS_FREEDOM",
+    "type": "LCS",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_LCS_FREEDOM",
+    "display": "Freedom-class littoral combat ship",
+    "role": "Fast, shallow-draft, lightly armed steel monohull combatant built around a reconfigurable mission bay and a large flight deck.",
+    "length": 115.3,
+    "beam": 17.5,
+    "draft": 3.9,
+    "displacement": 3500,
+    "crew": 70,
+    "maxSpeed": 23.1,
+    "mastHeight": 25,
+    "rcs": 2800,
+    "acoustic": 1.9,
+    "hp": 56,
+    "accelTime": 78,
+    "turnRate": 0.075,
+    "model": "escort_hull",
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "TRS4D",
+        "name": "TRS-4D (AN/SPS-80) / Sea Giraffe AMB (AN/SPS-77) LCS air and surface search radars",
+        "ref": "US_RADAR_TRS4D",
+        "height": 21,
+        "refRange": 250000,
+        "refAir": 100000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "HENSOLDT TRS-4D ROTATOR (AN/SPS-80) ON FREEDOM-VARIANT LCS; SAAB SEA GIRAFFE AMB (AN/SPS-77(V)) ON INDEPENDENCE-VARIANT LCS"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM1",
+        "name": "ESM intercept",
+        "height": 22,
+        "sensitivity": 0.9,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO2",
+        "name": "Lookouts / optical directors",
+        "height": 18,
+        "refRange": 22000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "NSM",
+        "count": 8,
+        "launcher": "2 x quad canister launchers"
+      },
+      {
+        "id": "RAM",
+        "count": 21,
+        "launcher": "1 x Mk 49 21-cell RAM launcher above the hangar"
+      },
+      {
+        "id": "MK54",
+        "count": 4,
+        "launcher": "aviation magazine"
+      },
+      {
+        "id": "US_GUN_MK110",
+        "count": 1,
+        "launcher": "1 x Mk 110 57 mm"
+      },
+      {
+        "id": "US_DECOY_SRBOC",
+        "count": 5,
+        "launcher": "Terma SKWS soft-kill decoy launching system"
+      },
+      {
+        "id": "SONOBUOY",
+        "count": 25,
+        "launcher": "aviation stores"
+      }
+    ],
+    "aircraft": [
+      {
+        "type": "MH60R",
+        "count": 1
+      }
+    ],
+    "fireControlChannels": 2
+  },
+  "US_LCS_INDEPENDENCE": {
+    "id": "US_LCS_INDEPENDENCE",
+    "type": "LCS",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_LCS_INDEPENDENCE",
+    "display": "Independence-class littoral combat ship",
+    "role": "Fast aluminium trimaran with a very large flight deck and mission bay.",
+    "length": 127.4,
+    "beam": 31.6,
+    "draft": 4.3,
+    "displacement": 3104,
+    "crew": 70,
+    "maxSpeed": 22.6,
+    "mastHeight": 28,
+    "rcs": 5600,
+    "acoustic": 1.9,
+    "hp": 52,
+    "accelTime": 77,
+    "turnRate": 0.068,
+    "model": "escort_hull",
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "TRS4D",
+        "name": "TRS-4D (AN/SPS-80) / Sea Giraffe AMB (AN/SPS-77) LCS air and surface search radars",
+        "ref": "US_RADAR_TRS4D",
+        "height": 23,
+        "refRange": 250000,
+        "refAir": 100000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "HENSOLDT TRS-4D ROTATOR (AN/SPS-80) ON FREEDOM-VARIANT LCS; SAAB SEA GIRAFFE AMB (AN/SPS-77(V)) ON INDEPENDENCE-VARIANT LCS"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM1",
+        "name": "ESM intercept",
+        "height": 25,
+        "sensitivity": 0.9,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO2",
+        "name": "Lookouts / optical directors",
+        "height": 20,
+        "refRange": 23000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "NSM",
+        "count": 8,
+        "launcher": "2 x quad canister launchers on the foredeck"
+      },
+      {
+        "id": "RAM",
+        "count": 11,
+        "launcher": "1 x SeaRAM"
+      },
+      {
+        "id": "US_GUN_MK110",
+        "count": 1,
+        "launcher": "1 x Mk 110 57 mm"
+      },
+      {
+        "id": "NULKA",
+        "count": 4,
+        "launcher": "2 x Nulka launchers"
+      },
+      {
+        "id": "US_DECOY_SRBOC",
+        "count": 4,
+        "launcher": "Super RBOC chaff/IR launchers"
+      }
+    ],
+    "fireControlChannels": 2
+  },
+  "US_LHA_AMERICA": {
+    "id": "US_LHA_AMERICA",
+    "type": "LHA",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_LHA_AMERICA",
+    "display": "America-class assault ship",
+    "role": "Big-deck amphibious assault ship and flagship of an amphibious ready group, carrying the aviation combat element of a Marine Expeditionary Unit (F-35B, MV-22B, CH-53, AH-1Z/UH-1Y).",
+    "length": 257.2,
+    "beam": 32.3,
+    "draft": 7.9,
+    "displacement": 45693,
+    "crew": 1059,
+    "maxSpeed": 11.3,
+    "mastHeight": 57,
+    "rcs": 32000,
+    "acoustic": 1.4,
+    "hp": 263,
+    "accelTime": 116,
+    "turnRate": 0.033,
+    "model": "lpd",
+    "hvu": true,
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS48",
+        "name": "AN/SPS-48E/G 3D air search radar",
+        "ref": "US_RADAR_SPS48",
+        "height": 54,
+        "refRange": 450000,
+        "refAir": 396000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPS-48E AND AN/SPS-48G"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS49",
+        "name": "AN/SPS-49(V) 2D long-range air search radar",
+        "ref": "US_RADAR_SPS49",
+        "height": 54,
+        "refRange": 450000,
+        "refAir": 417000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPS-49(V) (US SERVICE VARIANTS (V)5, (V)8, A(V)1)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPQ9B",
+        "name": "AN/SPQ-9B horizon search and fire control radar",
+        "ref": "US_RADAR_SPQ9B",
+        "height": 41,
+        "refRange": 37000,
+        "emitPower": 0.23,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPQ-9B"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "SLQ32",
+        "name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+        "ref": "US_ESM_SLQ32",
+        "height": 50,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO4",
+        "name": "Lookouts / optical directors",
+        "height": 40,
+        "refRange": 26000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "ESSM",
+        "count": 16,
+        "launcher": "2 x Mk 29 8-cell trainable launchers"
+      },
+      {
+        "id": "RAM",
+        "count": 42,
+        "launcher": "2 x Mk 49 21-cell launchers"
+      },
+      {
+        "id": "CIWS",
+        "count": 2,
+        "launcher": "Mk 15 Phalanx mounts"
+      },
+      {
+        "id": "NULKA",
+        "count": 16,
+        "launcher": "2 x Mk 53 Nulka launchers"
+      }
+    ],
+    "fireControlChannels": 2
+  },
+  "US_LHD_WASP": {
+    "id": "US_LHD_WASP",
+    "type": "LHD",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_LHD_WASP",
+    "display": "Wasp-class assault ship",
+    "role": "Big-deck amphibious assault ship with a well deck: lands a Marine Expeditionary Unit by helicopter/tiltrotor and by landing craft (3 LCAC), provides STOVL close air support (F-35B/AV-8B), a 600-bed hospital and ARG command facilities.",
+    "length": 257,
+    "beam": 32,
+    "draft": 8.1,
+    "displacement": 41150,
+    "crew": 1070,
+    "maxSpeed": 11.3,
+    "mastHeight": 57,
+    "rcs": 31000,
+    "acoustic": 1.9,
+    "hp": 247,
+    "accelTime": 114,
+    "turnRate": 0.033,
+    "model": "lpd",
+    "hvu": true,
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS48",
+        "name": "AN/SPS-48E/G 3D air search radar",
+        "ref": "US_RADAR_SPS48",
+        "height": 54,
+        "refRange": 450000,
+        "refAir": 396000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPS-48E AND AN/SPS-48G"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS49",
+        "name": "AN/SPS-49(V) 2D long-range air search radar",
+        "ref": "US_RADAR_SPS49",
+        "height": 54,
+        "refRange": 450000,
+        "refAir": 417000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPS-49(V) (US SERVICE VARIANTS (V)5, (V)8, A(V)1)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS67",
+        "name": "AN/SPS-67(V) surface search radar / AN/SPS-73(V)",
+        "ref": "US_RADAR_SPS67",
+        "height": 41,
+        "refRange": 104100,
+        "emitPower": 0.48,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "SLQ32",
+        "name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+        "ref": "US_ESM_SLQ32",
+        "height": 50,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO4",
+        "name": "Lookouts / optical directors",
+        "height": 40,
+        "refRange": 26000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "ESSM",
+        "count": 16,
+        "launcher": "2 x Mk 29 8-cell trainable launchers"
+      },
+      {
+        "id": "RAM",
+        "count": 42,
+        "launcher": "2 x Mk 49 21-cell launchers"
+      },
+      {
+        "id": "CIWS",
+        "count": 2,
+        "launcher": "Mk 15 Phalanx mounts"
+      },
+      {
+        "id": "US_DECOY_SRBOC",
+        "count": 16,
+        "launcher": "4-6 x Mk 36 SRBOC launchers"
+      }
+    ],
+    "fireControlChannels": 2
+  },
+  "LPD": {
+    "id": "LPD",
+    "type": "LPD",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_LPD_SANANTONIO",
+    "display": "San Antonio-class amphibious transport dock",
+    "role": "HIGH VALUE UNIT. Carries the landing force. She cannot defend herself beyond her own decks and she cannot outrun anything.",
+    "length": 208.5,
+    "beam": 31.9,
+    "draft": 7,
+    "displacement": 25300,
+    "crew": 361,
+    "maxSpeed": 11.3,
+    "mastHeight": 46,
+    "rcs": 15000,
+    "acoustic": 1.4,
+    "hp": 184,
+    "accelTime": 106,
+    "turnRate": 0.041,
+    "model": "lpd",
+    "hvu": true,
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS48",
+        "name": "AN/SPS-48E/G 3D air search radar",
+        "ref": "US_RADAR_SPS48",
+        "height": 44,
+        "refRange": 450000,
+        "refAir": 396000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPS-48E AND AN/SPS-48G"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPY6V2",
+        "name": "AN/SPY-6(V)2 / (V)3 EASR",
+        "ref": "US_RADAR_SPY6V2",
+        "height": 44,
+        "refRange": 250000,
+        "refAir": 220000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPY-6(V)2 AND AN/SPY-6(V)3 ENTERPRISE AIR SURVEILLANCE RADAR (EASR)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPQ9B",
+        "name": "AN/SPQ-9B horizon search and fire control radar",
+        "ref": "US_RADAR_SPQ9B",
+        "height": 33,
+        "refRange": 37000,
+        "emitPower": 0.23,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPQ-9B"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS67",
+        "name": "AN/SPS-67(V) surface search radar / AN/SPS-73(V)",
+        "ref": "US_RADAR_SPS67",
+        "height": 33,
+        "refRange": 104100,
+        "emitPower": 0.48,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "SLQ32",
+        "name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+        "ref": "US_ESM_SLQ32",
+        "height": 40,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO5",
+        "name": "Lookouts / optical directors",
+        "height": 32,
+        "refRange": 26000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "RAM",
+        "count": 42,
+        "launcher": "2 x Mk 31 guided missile weapon systems"
+      },
+      {
+        "id": "NULKA",
+        "count": 16,
+        "launcher": "Mk 53 Nulka decoy launching system"
+      },
+      {
+        "id": "US_DECOY_SRBOC",
+        "count": 16,
+        "launcher": "Mk 36 SRBOC"
+      }
+    ],
+    "fireControlChannels": 2
+  },
+  "US_LSD_WHIDBEY": {
+    "id": "US_LSD_WHIDBEY",
+    "type": "LSD",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_LSD_WHIDBEY",
+    "display": "Whidbey Island-class dock landing ship",
+    "role": "Dock landing ship: transports Marines, vehicles and above all landing craft, launching up to four air-cushion landing craft (LCAC) from a long well deck. The Harpers Ferry sub-class trades half the well deck for extra vehicle and cargo space.",
+    "length": 185.9,
+    "beam": 25.6,
+    "draft": 6.4,
+    "displacement": 16360,
+    "crew": 413,
+    "maxSpeed": 10.3,
+    "mastHeight": 41,
+    "rcs": 11000,
+    "acoustic": 1.9,
+    "hp": 142,
+    "accelTime": 99,
+    "turnRate": 0.046,
+    "model": "lpd",
+    "hvu": true,
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS49",
+        "name": "AN/SPS-49(V) 2D long-range air search radar",
+        "ref": "US_RADAR_SPS49",
+        "height": 39,
+        "refRange": 450000,
+        "refAir": 417000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/SPS-49(V) (US SERVICE VARIANTS (V)5, (V)8, A(V)1)"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS67",
+        "name": "AN/SPS-67(V) surface search radar / AN/SPS-73(V)",
+        "ref": "US_RADAR_SPS67",
+        "height": 30,
+        "refRange": 104100,
+        "emitPower": 0.48,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "SLQ32",
+        "name": "AN/SLQ-32(V)6 SEWIP Block 2 electronic support (receive side)",
+        "ref": "US_ESM_SLQ32",
+        "height": 36,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO3",
+        "name": "Lookouts / optical directors",
+        "height": 29,
+        "refRange": 26000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "RAM",
+        "count": 42,
+        "launcher": "Mk 49 RAM launchers"
+      },
+      {
+        "id": "CIWS",
+        "count": 2,
+        "launcher": "2 x Mk 15 Phalanx 20 mm"
+      },
+      {
+        "id": "US_DECOY_SRBOC",
+        "count": 16,
+        "launcher": "6 x Mk 36 SRBOC launchers"
+      }
+    ],
+    "fireControlChannels": 2
+  },
+  "AOE": {
+    "id": "AOE",
+    "type": "T-AKE",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_TAKE_LEWISCLARK",
+    "display": "Lewis and Clark-class dry cargo ship",
+    "role": "Fleet replenishment. Without her the task force has what is in its magazines and then it is a very expensive parade.",
+    "length": 210,
+    "beam": 32.2,
+    "draft": 9.1,
+    "displacement": 41000,
+    "crew": 135,
+    "maxSpeed": 10.3,
+    "mastHeight": 46,
+    "rcs": 26000,
+    "acoustic": 1.4,
+    "hp": 184,
+    "accelTime": 171,
+    "turnRate": 0.041,
+    "model": "take",
+    "hvu": true,
+    "softHvu": true,
+    "sensors": [
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM0",
+        "name": "ESM intercept",
+        "height": 40,
+        "sensitivity": 0.9,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO1",
+        "name": "Lookouts / optical directors",
+        "height": 32,
+        "refRange": 26000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [],
+    "fireControlChannels": 0
+  },
+  "US_TAO_LEWIS": {
+    "id": "US_TAO_LEWIS",
+    "type": "T-AO",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_TAO_LEWIS",
+    "display": "John Lewis-class fleet oiler",
+    "role": "Civilian-crewed Military Sealift Command fleet oiler: carries diesel fuel marine and JP-5 aviation fuel, plus a modest quantity of dry and refrigerated stores, and transfers them to warships under way. The John Lewis class is a double-hulled replacement, of similar capability, for the 1980s Henry J.",
+    "length": 227.3,
+    "beam": 32.2,
+    "draft": 10.2,
+    "displacement": 49850,
+    "crew": 125,
+    "maxSpeed": 10.3,
+    "mastHeight": 50,
+    "rcs": 28000,
+    "acoustic": 1.9,
+    "hp": 207,
+    "accelTime": 176,
+    "turnRate": 0.038,
+    "model": "take",
+    "hvu": true,
+    "softHvu": true,
+    "sensors": [
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM0",
+        "name": "ESM intercept",
+        "height": 44,
+        "sensitivity": 0.9,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO1",
+        "name": "Lookouts / optical directors",
+        "height": 35,
+        "refRange": 26000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [],
+    "fireControlChannels": 0
+  },
+  "US_TAOE_SUPPLY": {
+    "id": "US_TAOE_SUPPLY",
+    "type": "T-AOE",
+    "domain": "SURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_TAOE_SUPPLY",
+    "display": "Supply-class fast combat support ship",
+    "role": "The Navy's largest and only fast combat logistics ship: a one-stop station ship that carries fuel, ammunition and stores and has the speed (25 kn, gas turbine) to travel with a carrier strike group, taking deliveries from shuttle ships and redistributing them to the group.",
+    "length": 229.9,
+    "beam": 32.6,
+    "draft": 11.9,
+    "displacement": 49600,
+    "crew": 219,
+    "maxSpeed": 12.9,
+    "mastHeight": 51,
+    "rcs": 28000,
+    "acoustic": 1.9,
+    "hp": 207,
+    "accelTime": 176,
+    "turnRate": 0.037,
+    "model": "take",
+    "hvu": true,
+    "softHvu": true,
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "SPS67",
+        "name": "AN/SPS-67(V) surface search radar / AN/SPS-73(V)",
+        "ref": "US_RADAR_SPS67",
+        "height": 37,
+        "refRange": 104100,
+        "emitPower": 0.48,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM1",
+        "name": "ESM intercept",
+        "height": 45,
+        "sensitivity": 0.9,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO2",
+        "name": "Lookouts / optical directors",
+        "height": 36,
+        "refRange": 26000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [],
+    "fireControlChannels": 0
+  },
+  "SSN_VIRGINIA": {
+    "id": "SSN_VIRGINIA",
+    "type": "SSN",
+    "domain": "SUBSURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_SSN_VIRGINIA",
+    "display": "Virginia-class attack submarine",
+    "role": "The one unit the enemy cannot find. Slow, silent, and lethal, but she is only in your kill web when she comes shallow.",
+    "length": 114.9,
+    "beam": 10.4,
+    "draft": 9.8,
+    "displacement": 7800,
+    "crew": 134,
+    "maxSpeed": 12.9,
+    "mastHeight": 0,
+    "sub": true,
+    "rcs": 90,
+    "acoustic": 0.12,
+    "maxDepth": 240,
+    "periscopeDepth": 18,
+    "hp": 55,
+    "accelTime": 119,
+    "turnRate": 0.049,
+    "model": "enemy_submarine",
+    "sensors": [
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "BLQ10",
+        "name": "AN/BLQ-10 submarine ESM",
+        "ref": "US_ESM_BLQ10",
+        "height": 6,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "needsShallow": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "BQQ10",
+        "name": "AN/BQQ-10 A-RCI sonar suite (bow array, wide aperture flank arrays, HF arrays, towed arrays)",
+        "ref": "US_SONAR_BQQ10",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 59000,
+        "activeRange": 32000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "TB29",
+        "name": "TB-29A / TB-29C thin-line and TB-34A fat-line submarine towed arrays",
+        "ref": "US_SONAR_TB29",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 75000,
+        "towed": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "MK20",
+        "name": "Mk 20 EOSS, SPEIR and AN/BVS-1 photonics mast",
+        "ref": "US_EO_MK20",
+        "height": 6,
+        "refRange": 24000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "needsShallow": true
+      }
+    ],
+    "weapons": [
+      {
+        "id": "US_ASM_MST",
+        "count": 6,
+        "launcher": "Same 12 vertical launch positions"
+      },
+      {
+        "id": "MK48",
+        "count": 25,
+        "launcher": "4 x 533 mm"
+      }
+    ],
+    "fireControlChannels": 4
+  },
+  "US_SSN_VIRGINIA_V": {
+    "id": "US_SSN_VIRGINIA_V",
+    "type": "SSGN",
+    "domain": "SUBSURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_SSN_VIRGINIA_V",
+    "display": "Virginia-class submarine (Block V)",
+    "role": "A Virginia-class boat lengthened by an 84 ft mid-body section carrying four large-diameter vertical payload tubes, raising Tomahawk capacity from 12 to 40.",
+    "length": 140.5,
+    "beam": 10.4,
+    "draft": 0,
+    "displacement": 10200,
+    "crew": 0,
+    "maxSpeed": 12.9,
+    "mastHeight": 0,
+    "sub": true,
+    "rcs": 90,
+    "acoustic": 0.12,
+    "maxDepth": 240,
+    "periscopeDepth": 18,
+    "hp": 64,
+    "accelTime": 124,
+    "turnRate": 0.04,
+    "model": "enemy_submarine",
+    "sensors": [
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "BLQ10",
+        "name": "AN/BLQ-10 submarine ESM",
+        "ref": "US_ESM_BLQ10",
+        "height": 6,
+        "sensitivity": 1,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "needsShallow": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "BQQ10",
+        "name": "AN/BQQ-10 A-RCI sonar suite (bow array, wide aperture flank arrays, HF arrays, towed arrays)",
+        "ref": "US_SONAR_BQQ10",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 59000,
+        "activeRange": 32000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "TB29",
+        "name": "TB-29A / TB-29C thin-line and TB-34A fat-line submarine towed arrays",
+        "ref": "US_SONAR_TB29",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 75000,
+        "towed": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "MK20",
+        "name": "Mk 20 EOSS, SPEIR and AN/BVS-1 photonics mast",
+        "ref": "US_EO_MK20",
+        "height": 6,
+        "refRange": 24000,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "needsShallow": true
+      }
+    ],
+    "weapons": [
+      {
+        "id": "US_ASM_MST",
+        "count": 16,
+        "launcher": "Same 40 positions"
+      },
+      {
+        "id": "MK48",
+        "count": 25,
+        "launcher": "4 x 533 mm torpedo tubes"
+      }
+    ],
+    "fireControlChannels": 4,
+    "outOfService": true
+  },
+  "US_SSN_LA": {
+    "id": "US_SSN_LA",
+    "type": "SSN",
+    "domain": "SUBSURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_SSN_LA",
+    "display": "Los Angeles-class attack submarine",
+    "role": "Cold War fast attack submarine designed to hunt Soviet submarines; 62 built 1972-1996, the largest US submarine class by number.",
+    "length": 109.7,
+    "beam": 10.1,
+    "draft": 9.4,
+    "displacement": 6927,
+    "crew": 129,
+    "maxSpeed": 16.5,
+    "mastHeight": 0,
+    "sub": true,
+    "rcs": 90,
+    "acoustic": 0.24,
+    "maxDepth": 290,
+    "periscopeDepth": 18,
+    "hp": 51,
+    "accelTime": 117,
+    "turnRate": 0.051,
+    "model": "enemy_submarine",
+    "sensors": [
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM3",
+        "name": "ESM mast",
+        "height": 6,
+        "sensitivity": 0.95,
+        "domains": [
+          "SURFACE",
+          "AIR"
+        ],
+        "needsShallow": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "BQQ5",
+        "name": "AN/BQQ-5 bow spherical array sonar (Los Angeles class)",
+        "ref": "US_SONAR_BQQ5",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "BQQ10",
+        "name": "AN/BQQ-10 A-RCI sonar suite (bow array, wide aperture flank arrays, HF arrays, towed arrays)",
+        "ref": "US_SONAR_BQQ10",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 59000,
+        "activeRange": 32000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "TB29",
+        "name": "TB-29A / TB-29C thin-line and TB-34A fat-line submarine towed arrays",
+        "ref": "US_SONAR_TB29",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 75000,
+        "towed": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO4",
+        "name": "Periscope",
+        "height": 6,
+        "refRange": 14000,
+        "domains": [
+          "SURFACE"
+        ],
+        "needsShallow": true
+      }
+    ],
+    "weapons": [
+      {
+        "id": "US_ASM_MST",
+        "count": 6,
+        "launcher": "12 bow vertical launch tubes"
+      },
+      {
+        "id": "MK48",
+        "count": 26,
+        "launcher": "4 x 533 mm torpedo tubes"
+      }
+    ],
+    "fireControlChannels": 4
+  },
+  "US_SSN_SEAWOLF": {
+    "id": "US_SSN_SEAWOLF",
+    "type": "SSN",
+    "domain": "SUBSURFACE",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_SSN_SEAWOLF",
+    "display": "Seawolf-class attack submarine",
+    "role": "The last Cold War US attack submarine design: large, very fast and very quiet, intended as the successor to the Los Angeles class, with under-ice capability, eight large torpedo tubes and a 50-weapon torpedo room but no vertical launch system. Cut from 29 planned to three built.",
+    "length": 107.6,
+    "beam": 12.2,
+    "draft": 10.7,
+    "displacement": 9138,
+    "crew": 140,
+    "maxSpeed": 18,
+    "mastHeight": 0,
+    "sub": true,
+    "rcs": 90,
+    "acoustic": 0.12,
+    "maxDepth": 490,
+    "periscopeDepth": 18,
+    "hp": 60,
+    "accelTime": 122,
+    "turnRate": 0.052,
+    "model": "enemy_submarine",
+    "sensors": [
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM2",
+        "name": "ESM mast",
+        "height": 6,
+        "sensitivity": 0.95,
+        "domains": [
+          "SURFACE",
+          "AIR"
+        ],
+        "needsShallow": true
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "BQQ10",
+        "name": "AN/BQQ-10 A-RCI sonar suite (bow array, wide aperture flank arrays, HF arrays, towed arrays)",
+        "ref": "US_SONAR_BQQ10",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 59000,
+        "activeRange": 32000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "TB29",
+        "name": "TB-29A / TB-29C thin-line and TB-34A fat-line submarine towed arrays",
+        "ref": "US_SONAR_TB29",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 75000,
+        "towed": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "EO3",
+        "name": "Periscope",
+        "height": 6,
+        "refRange": 14000,
+        "domains": [
+          "SURFACE"
+        ],
+        "needsShallow": true
+      }
+    ],
+    "weapons": [
+      {
+        "id": "MK48",
+        "count": 50,
+        "launcher": "8 x 660 mm torpedo tubes"
+      }
+    ],
+    "fireControlChannels": 4
+  },
+  "FA18E": {
+    "id": "FA18E",
+    "type": "VFA",
+    "domain": "AIR",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_FTR_FA18E",
+    "display": "F/A-18E Super Hornet",
+    "role": "Strike fighter. What it is carrying decides what it is: the airframe is the same one whether it is holding a CAP station or putting two anti-ship missiles into a cruiser.",
+    "length": 18.3,
+    "beam": 13.6,
+    "draft": 0,
+    "mastHeight": 0,
+    "crew": 1,
+    "air": true,
+    "maxSpeed": 530,
+    "cruiseSpeed": 318,
+    "maxAlt": 15240,
+    "cruiseAlt": 10500,
+    "endurance": 8100,
+    "rcs": 1,
+    "acoustic": 0,
+    "hp": 10,
+    "accelTime": 14,
+    "turnRate": 0.22,
+    "model": "aircraft_fa18",
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "APG79",
+        "name": "AN/APG-79 AESA radar (Super Hornet / Growler)",
+        "ref": "US_RADAR_APG79",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 150000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/APG-79 (AND AN/APG-79(V)4)",
+        "isar": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM1",
+        "name": "Radar warning / ESM",
+        "height": 0,
+        "sensitivity": 0.9,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [],
+    "fireControlChannels": 0
+  },
+  "AEW_E2D": {
+    "id": "AEW_E2D",
+    "type": "AEW",
+    "domain": "AIR",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_AEW_E2D",
+    "display": "E-2D Advanced Hawkeye",
+    "role": "Airborne early warning. Lifts the air picture off the sea surface: the only way to see a sea-skimmer before it is ninety seconds out.",
+    "length": 17.6,
+    "beam": 24.6,
+    "draft": 0,
+    "mastHeight": 0,
+    "crew": 5,
+    "air": true,
+    "maxSpeed": 180,
+    "cruiseSpeed": 132,
+    "maxAlt": 10577,
+    "cruiseAlt": 7500,
+    "endurance": 21600,
+    "rcs": 45,
+    "acoustic": 0,
+    "hp": 18,
+    "accelTime": 45,
+    "turnRate": 0.06,
+    "model": "aircraft_e2d",
+    "relay": true,
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "APY9",
+        "name": "AN/APY-9 UHF airborne early warning radar (E-2D)",
+        "ref": "US_RADAR_APY9",
+        "height": 0,
+        "refRange": 450000,
+        "refAir": 480000,
+        "emitPower": 1.33,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/APY-9",
+        "airPriority": true,
+        "isar": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM1",
+        "name": "Radar warning / ESM",
+        "height": 0,
+        "sensitivity": 1.2,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [],
+    "fireControlChannels": 0
+  },
+  "MPA_P8": {
+    "id": "MPA_P8",
+    "type": "MPA",
+    "domain": "AIR",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_MPA_P8A",
+    "display": "P-8A Poseidon",
+    "role": "Maritime patrol. Puts a radar horizon hundreds of miles wide over the ocean: the difference between a task force that can see and one that cannot.",
+    "length": 39.5,
+    "beam": 37.6,
+    "draft": 0,
+    "mastHeight": 0,
+    "crew": 9,
+    "air": true,
+    "maxSpeed": 252,
+    "cruiseSpeed": 226,
+    "maxAlt": 12496,
+    "cruiseAlt": 8500,
+    "endurance": 24613,
+    "rcs": 96,
+    "acoustic": 0,
+    "hp": 24,
+    "accelTime": 45,
+    "turnRate": 0.045,
+    "model": "aircraft_p8",
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "APY10",
+        "name": "AN/APY-10 maritime surveillance radar and AN/APS-154 AAS (P-8A)",
+        "ref": "US_RADAR_APY10",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 132000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/APY-10 (WITH AN/APS-154 ADVANCED AIRBORNE SENSOR ON SOME AIRCRAFT)",
+        "isar": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM1",
+        "name": "Radar warning / ESM",
+        "height": 0,
+        "sensitivity": 1.2,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      }
+    ],
+    "weapons": [
+      {
+        "id": "LRASM",
+        "count": 4,
+        "launcher": "pylon"
+      },
+      {
+        "id": "MK54",
+        "count": 5,
+        "launcher": "weapons bay"
+      },
+      {
+        "id": "SONOBUOY",
+        "count": 120,
+        "launcher": "rotary launchers"
+      }
+    ],
+    "fireControlChannels": 1
+  },
+  "MH60R": {
+    "id": "MH60R",
+    "type": "HELO",
+    "domain": "AIR",
+    "nation": "US",
+    "side": "BLUE",
+    "ref": "US_HELO_MH60R",
+    "display": "MH-60R Seahawk",
+    "role": "Embarked ASW and surface-search helicopter. Short legs, but she can put a dipping sonar exactly where the towed array heard something.",
+    "length": 19.8,
+    "beam": 16.4,
+    "draft": 0,
+    "mastHeight": 0,
+    "crew": 3,
+    "air": true,
+    "helo": true,
+    "maxSpeed": 74,
+    "cruiseSpeed": 47,
+    "maxAlt": 3438,
+    "cruiseAlt": 2500,
+    "endurance": 10800,
+    "rcs": 12,
+    "acoustic": 0,
+    "hp": 8,
+    "accelTime": 20,
+    "turnRate": 0.28,
+    "model": "aircraft_mh60",
+    "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "APS153",
+        "name": "AN/APS-153(V) multi-mode radar (MH-60R)",
+        "ref": "US_RADAR_APS153",
+        "height": 0,
+        "refRange": 150000,
+        "refAir": 132000,
+        "emitPower": 0.62,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "AN/APS-153(V)",
+        "isar": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "ESM",
+        "emits": false,
+        "scan": 1,
+        "id": "ESM2",
+        "name": "Radar warning / ESM",
+        "height": 0,
+        "sensitivity": 0.9,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "AQS22",
+        "name": "AN/AQS-22 ALFS dipping sonar",
+        "ref": "US_SONAR_AQS22",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 12000,
+        "activeRange": 16000,
+        "emitPower": 1,
+        "dipping": true
+      }
+    ],
+    "weapons": [
+      {
+        "id": "MK54",
+        "count": 2,
+        "launcher": "pylon"
+      },
+      {
+        "id": "SONOBUOY",
+        "count": 25,
+        "launcher": "sonobuoy launcher"
       }
     ],
     "fireControlChannels": 1
@@ -10898,6 +15710,1032 @@ export const GEN_HULL_NAMES = {
     [
       "YUAN ZHENG 75 HAO",
       "375"
+    ]
+  ],
+  "CVN_FORD": [
+    [
+      "GERALD R. FORD",
+      "CVN-78"
+    ],
+    [
+      "JOHN F. KENNEDY",
+      "CVN-79"
+    ],
+    [
+      "ENTERPRISE",
+      "CVN-80"
+    ],
+    [
+      "DORIS MILLER",
+      "CVN-81"
+    ]
+  ],
+  "US_CVN_NIMITZ": [
+    [
+      "DWIGHT D. EISENHOWER",
+      "CVN-69"
+    ],
+    [
+      "CARL VINSON",
+      "CVN-70"
+    ],
+    [
+      "THEODORE ROOSEVELT",
+      "CVN-71"
+    ],
+    [
+      "ABRAHAM LINCOLN",
+      "CVN-72"
+    ],
+    [
+      "GEORGE WASHINGTON",
+      "CVN-73"
+    ],
+    [
+      "JOHN C. STENNIS",
+      "CVN-74"
+    ],
+    [
+      "HARRY S. TRUMAN",
+      "CVN-75"
+    ],
+    [
+      "RONALD REAGAN",
+      "CVN-76"
+    ],
+    [
+      "GEORGE H. W. BUSH",
+      "CVN-77"
+    ]
+  ],
+  "US_CG_TICONDEROGA": [
+    [
+      "PRINCETON",
+      "CG-59"
+    ],
+    [
+      "GETTYSBURG",
+      "CG-64"
+    ],
+    [
+      "CHOSIN",
+      "CG-65"
+    ],
+    [
+      "CAPE ST. GEORGE",
+      "CG-71"
+    ]
+  ],
+  "DDG_FLIGHT_IIA": [
+    [
+      "OSCAR AUSTIN",
+      "DDG-79"
+    ],
+    [
+      "ROOSEVELT",
+      "DDG-80"
+    ],
+    [
+      "WINSTON S. CHURCHILL",
+      "DDG-81"
+    ],
+    [
+      "LASSEN",
+      "DDG-82"
+    ],
+    [
+      "HOWARD",
+      "DDG-83"
+    ],
+    [
+      "BULKELEY",
+      "DDG-84"
+    ],
+    [
+      "MCCAMPBELL",
+      "DDG-85"
+    ],
+    [
+      "SHOUP",
+      "DDG-86"
+    ],
+    [
+      "MASON",
+      "DDG-87"
+    ],
+    [
+      "PREBLE",
+      "DDG-88"
+    ],
+    [
+      "MUSTIN",
+      "DDG-89"
+    ],
+    [
+      "CHAFEE",
+      "DDG-90"
+    ],
+    [
+      "PINCKNEY",
+      "DDG-91"
+    ],
+    [
+      "MOMSEN",
+      "DDG-92"
+    ],
+    [
+      "CHUNG-HOON",
+      "DDG-93"
+    ],
+    [
+      "NITZE",
+      "DDG-94"
+    ],
+    [
+      "JAMES E. WILLIAMS",
+      "DDG-95"
+    ],
+    [
+      "BAINBRIDGE",
+      "DDG-96"
+    ],
+    [
+      "HALSEY",
+      "DDG-97"
+    ],
+    [
+      "FORREST SHERMAN",
+      "DDG-98"
+    ],
+    [
+      "FARRAGUT",
+      "DDG-99"
+    ],
+    [
+      "KIDD",
+      "DDG-100"
+    ],
+    [
+      "GRIDLEY",
+      "DDG-101"
+    ],
+    [
+      "SAMPSON",
+      "DDG-102"
+    ],
+    [
+      "TRUXTUN",
+      "DDG-103"
+    ],
+    [
+      "STERETT",
+      "DDG-104"
+    ],
+    [
+      "DEWEY",
+      "DDG-105"
+    ],
+    [
+      "STOCKDALE",
+      "DDG-106"
+    ],
+    [
+      "GRAVELY",
+      "DDG-107"
+    ],
+    [
+      "WAYNE E. MEYER",
+      "DDG-108"
+    ],
+    [
+      "JASON DUNHAM",
+      "DDG-109"
+    ],
+    [
+      "WILLIAM P. LAWRENCE",
+      "DDG-110"
+    ],
+    [
+      "SPRUANCE",
+      "DDG-111"
+    ],
+    [
+      "MICHAEL MURPHY",
+      "DDG-112"
+    ],
+    [
+      "JOHN FINN",
+      "DDG-113"
+    ],
+    [
+      "RALPH JOHNSON",
+      "DDG-114"
+    ],
+    [
+      "RAFAEL PERALTA",
+      "DDG-115"
+    ],
+    [
+      "THOMAS HUDNER",
+      "DDG-116"
+    ],
+    [
+      "PAUL IGNATIUS",
+      "DDG-117"
+    ],
+    [
+      "DANIEL INOUYE",
+      "DDG-118"
+    ],
+    [
+      "DELBERT D. BLACK",
+      "DDG-119"
+    ],
+    [
+      "CARL M. LEVIN",
+      "DDG-120"
+    ],
+    [
+      "FRANK E. PETERSEN JR.",
+      "DDG-121"
+    ],
+    [
+      "JOHN BASILONE",
+      "DDG-122"
+    ],
+    [
+      "LENAH SUTCLIFFE HIGBEE",
+      "DDG-123"
+    ],
+    [
+      "HARVEY C. BARNUM JR.",
+      "DDG-124"
+    ],
+    [
+      "PATRICK GALLAGHER",
+      "DDG-127"
+    ]
+  ],
+  "US_DDG_BURKE_I": [
+    [
+      "ARLEIGH BURKE",
+      "DDG-51"
+    ],
+    [
+      "BARRY",
+      "DDG-52"
+    ],
+    [
+      "JOHN PAUL JONES",
+      "DDG-53"
+    ],
+    [
+      "CURTIS WILBUR",
+      "DDG-54"
+    ],
+    [
+      "STOUT",
+      "DDG-55"
+    ],
+    [
+      "JOHN S. MCCAIN",
+      "DDG-56"
+    ],
+    [
+      "MITSCHER",
+      "DDG-57"
+    ],
+    [
+      "LABOON",
+      "DDG-58"
+    ],
+    [
+      "RUSSELL",
+      "DDG-59"
+    ],
+    [
+      "PAUL HAMILTON",
+      "DDG-60"
+    ],
+    [
+      "RAMAGE",
+      "DDG-61"
+    ],
+    [
+      "FITZGERALD",
+      "DDG-62"
+    ],
+    [
+      "STETHEM",
+      "DDG-63"
+    ],
+    [
+      "CARNEY",
+      "DDG-64"
+    ],
+    [
+      "BENFOLD",
+      "DDG-65"
+    ],
+    [
+      "GONZALEZ",
+      "DDG-66"
+    ],
+    [
+      "COLE",
+      "DDG-67"
+    ],
+    [
+      "THE SULLIVANS",
+      "DDG-68"
+    ],
+    [
+      "MILIUS",
+      "DDG-69"
+    ],
+    [
+      "HOPPER",
+      "DDG-70"
+    ],
+    [
+      "ROSS",
+      "DDG-71"
+    ],
+    [
+      "MAHAN",
+      "DDG-72"
+    ],
+    [
+      "DECATUR",
+      "DDG-73"
+    ],
+    [
+      "MCFAUL",
+      "DDG-74"
+    ],
+    [
+      "DONALD COOK",
+      "DDG-75"
+    ],
+    [
+      "HIGGINS",
+      "DDG-76"
+    ],
+    [
+      "O'KANE",
+      "DDG-77"
+    ],
+    [
+      "PORTER",
+      "DDG-78"
+    ]
+  ],
+  "US_DDG_BURKE_III": [
+    [
+      "JACK H. LUCAS",
+      "DDG-125"
+    ],
+    [
+      "TED STEVENS",
+      "DDG-128"
+    ],
+    [
+      "GEORGE M. NEAL",
+      "DDG-131"
+    ],
+    [
+      "WILLIAM CHARETTE",
+      "DDG-130"
+    ],
+    [
+      "QUENTIN WALSH",
+      "DDG-132"
+    ],
+    [
+      "SAM NUNN",
+      "DDG-133"
+    ]
+  ],
+  "US_DDG_ZUMWALT": [
+    [
+      "ZUMWALT",
+      "DDG-1000"
+    ],
+    [
+      "MICHAEL MONSOOR",
+      "DDG-1001"
+    ],
+    [
+      "LYNDON B. JOHNSON",
+      "DDG-1002"
+    ]
+  ],
+  "FFG_CONSTELLATION": [
+    [
+      "CONGRESS",
+      "FFG-63"
+    ]
+  ],
+  "US_LCS_FREEDOM": [
+    [
+      "WICHITA",
+      "LCS-13"
+    ],
+    [
+      "BILLINGS",
+      "LCS-15"
+    ],
+    [
+      "INDIANAPOLIS",
+      "LCS-17"
+    ],
+    [
+      "ST. LOUIS",
+      "LCS-19"
+    ],
+    [
+      "MINNEAPOLIS-SAINT PAUL",
+      "LCS-21"
+    ],
+    [
+      "COOPERSTOWN",
+      "LCS-23"
+    ],
+    [
+      "MARINETTE",
+      "LCS-25"
+    ],
+    [
+      "NANTUCKET",
+      "LCS-27"
+    ],
+    [
+      "BELOIT",
+      "LCS-29"
+    ],
+    [
+      "CLEVELAND",
+      "LCS-31"
+    ]
+  ],
+  "US_LCS_INDEPENDENCE": [
+    [
+      "JACKSON",
+      "LCS-6"
+    ],
+    [
+      "MONTGOMERY",
+      "LCS-8"
+    ],
+    [
+      "GABRIELLE GIFFORDS",
+      "LCS-10"
+    ],
+    [
+      "OMAHA",
+      "LCS-12"
+    ],
+    [
+      "MANCHESTER",
+      "LCS-14"
+    ],
+    [
+      "TULSA",
+      "LCS-16"
+    ],
+    [
+      "CHARLESTON",
+      "LCS-18"
+    ],
+    [
+      "CINCINNATI",
+      "LCS-20"
+    ],
+    [
+      "KANSAS CITY",
+      "LCS-22"
+    ],
+    [
+      "OAKLAND",
+      "LCS-24"
+    ],
+    [
+      "MOBILE",
+      "LCS-26"
+    ],
+    [
+      "SAVANNAH",
+      "LCS-28"
+    ],
+    [
+      "CANBERRA",
+      "LCS-30"
+    ],
+    [
+      "SANTA BARBARA",
+      "LCS-32"
+    ],
+    [
+      "AUGUSTA",
+      "LCS-34"
+    ],
+    [
+      "KINGSVILLE",
+      "LCS-36"
+    ],
+    [
+      "PIERRE",
+      "LCS-38"
+    ]
+  ],
+  "US_LHA_AMERICA": [
+    [
+      "AMERICA",
+      "LHA-6"
+    ],
+    [
+      "TRIPOLI",
+      "LHA-7"
+    ],
+    [
+      "FALLUJAH",
+      "LHA-9"
+    ],
+    [
+      "HELMAND PROVINCE",
+      "LHA-10"
+    ]
+  ],
+  "US_LHD_WASP": [
+    [
+      "WASP",
+      "LHD-1"
+    ],
+    [
+      "ESSEX",
+      "LHD-2"
+    ],
+    [
+      "KEARSARGE",
+      "LHD-3"
+    ],
+    [
+      "BOXER",
+      "LHD-4"
+    ],
+    [
+      "BATAAN",
+      "LHD-5"
+    ],
+    [
+      "IWO JIMA",
+      "LHD-7"
+    ],
+    [
+      "MAKIN ISLAND",
+      "LHD-8"
+    ]
+  ],
+  "LPD": [
+    [
+      "SAN ANTONIO",
+      "LPD-17"
+    ],
+    [
+      "NEW ORLEANS",
+      "LPD-18"
+    ],
+    [
+      "MESA VERDE",
+      "LPD-19"
+    ],
+    [
+      "GREEN BAY",
+      "LPD-20"
+    ],
+    [
+      "NEW YORK",
+      "LPD-21"
+    ],
+    [
+      "SAN DIEGO",
+      "LPD-22"
+    ],
+    [
+      "ANCHORAGE",
+      "LPD-23"
+    ],
+    [
+      "ARLINGTON",
+      "LPD-24"
+    ],
+    [
+      "SOMERSET",
+      "LPD-25"
+    ],
+    [
+      "JOHN P. MURTHA",
+      "LPD-26"
+    ],
+    [
+      "PORTLAND",
+      "LPD-27"
+    ],
+    [
+      "FORT LAUDERDALE",
+      "LPD-28"
+    ],
+    [
+      "RICHARD M. MCCOOL JR.",
+      "LPD-29"
+    ]
+  ],
+  "US_LSD_WHIDBEY": [
+    [
+      "GUNSTON HALL",
+      "LSD-44"
+    ],
+    [
+      "COMSTOCK",
+      "LSD-45"
+    ],
+    [
+      "TORTUGA",
+      "LSD-46"
+    ],
+    [
+      "RUSHMORE",
+      "LSD-47"
+    ],
+    [
+      "ASHLAND",
+      "LSD-48"
+    ],
+    [
+      "HARPERS FERRY",
+      "LSD-49"
+    ],
+    [
+      "CARTER HALL",
+      "LSD-50"
+    ],
+    [
+      "OAK HILL",
+      "LSD-51"
+    ],
+    [
+      "PEARL HARBOR",
+      "LSD-52"
+    ]
+  ],
+  "AOE": [
+    [
+      "LEWIS AND CLARK",
+      null
+    ],
+    [
+      "SACAGAWEA",
+      null
+    ],
+    [
+      "ALAN SHEPARD",
+      null
+    ],
+    [
+      "RICHARD E. BYRD",
+      null
+    ],
+    [
+      "ROBERT E. PEARY",
+      null
+    ],
+    [
+      "AMELIA EARHART",
+      null
+    ],
+    [
+      "CARL BRASHEAR",
+      null
+    ],
+    [
+      "WALLY SCHIRRA",
+      null
+    ],
+    [
+      "MATTHEW PERRY",
+      null
+    ],
+    [
+      "CHARLES DREW",
+      null
+    ],
+    [
+      "WASHINGTON CHAMBERS",
+      null
+    ],
+    [
+      "WILLIAM MCLEAN",
+      null
+    ],
+    [
+      "MEDGAR EVERS",
+      null
+    ],
+    [
+      "CESAR CHAVEZ",
+      null
+    ]
+  ],
+  "US_TAO_LEWIS": [
+    [
+      "JOHN LEWIS",
+      null
+    ],
+    [
+      "OSCAR V. PETERSON",
+      null
+    ],
+    [
+      "EARL WARREN",
+      null
+    ],
+    [
+      "ROBERT F. KENNEDY",
+      null
+    ],
+    [
+      "LUCY STONE",
+      null
+    ],
+    [
+      "SOJOURNER TRUTH",
+      null
+    ],
+    [
+      "THURGOOD MARSHALL",
+      null
+    ],
+    [
+      "RUTH BADER GINSBURG",
+      null
+    ],
+    [
+      "HARRIET TUBMAN",
+      null
+    ],
+    [
+      "DOLORES HUERTA",
+      null
+    ],
+    [
+      "JOSHUA L. GOLDBERG",
+      null
+    ],
+    [
+      "THOMAS D. PARHAM JR.",
+      null
+    ]
+  ],
+  "US_TAOE_SUPPLY": [
+    [
+      "SUPPLY",
+      null
+    ],
+    [
+      "ARCTIC",
+      null
+    ]
+  ],
+  "SSN_VIRGINIA": [
+    [
+      "VIRGINIA",
+      "SSN-774"
+    ],
+    [
+      "TEXAS",
+      "SSN-775"
+    ],
+    [
+      "HAWAII",
+      "SSN-776"
+    ],
+    [
+      "NORTH CAROLINA",
+      "SSN-777"
+    ],
+    [
+      "NEW HAMPSHIRE",
+      "SSN-778"
+    ],
+    [
+      "NEW MEXICO",
+      "SSN-779"
+    ],
+    [
+      "MISSOURI",
+      "SSN-780"
+    ],
+    [
+      "CALIFORNIA",
+      "SSN-781"
+    ],
+    [
+      "MISSISSIPPI",
+      "SSN-782"
+    ],
+    [
+      "MINNESOTA",
+      "SSN-783"
+    ],
+    [
+      "NORTH DAKOTA",
+      "SSN-784"
+    ],
+    [
+      "JOHN WARNER",
+      "SSN-785"
+    ],
+    [
+      "ILLINOIS",
+      "SSN-786"
+    ],
+    [
+      "WASHINGTON",
+      "SSN-787"
+    ],
+    [
+      "COLORADO",
+      "SSN-788"
+    ],
+    [
+      "INDIANA",
+      "SSN-789"
+    ],
+    [
+      "SOUTH DAKOTA",
+      "SSN-790"
+    ],
+    [
+      "DELAWARE",
+      "SSN-791"
+    ],
+    [
+      "VERMONT",
+      "SSN-792"
+    ],
+    [
+      "OREGON",
+      "SSN-793"
+    ],
+    [
+      "MONTANA",
+      "SSN-794"
+    ],
+    [
+      "HYMAN G. RICKOVER",
+      "SSN-795"
+    ],
+    [
+      "NEW JERSEY",
+      "SSN-796"
+    ],
+    [
+      "IOWA",
+      "SSN-797"
+    ],
+    [
+      "MASSACHUSETTS",
+      "SSN-798"
+    ],
+    [
+      "IDAHO",
+      "SSN-799"
+    ]
+  ],
+  "US_SSN_VIRGINIA_V": [
+    [
+      "OKLAHOMA",
+      "SSN-802"
+    ],
+    [
+      "BARB",
+      "SSGN-804"
+    ],
+    [
+      "TANG",
+      "SSGN-805"
+    ],
+    [
+      "WAHOO",
+      "SSGN-806"
+    ],
+    [
+      "SILVERSIDES",
+      "SSGN-807"
+    ],
+    [
+      "JOHN H. DALTON",
+      "SSGN-808"
+    ],
+    [
+      "LONG ISLAND",
+      "SSGN-809"
+    ],
+    [
+      "SAN FRANCISCO",
+      "SSGN-810"
+    ],
+    [
+      "MIAMI",
+      "SSGN-811"
+    ],
+    [
+      "BALTIMORE",
+      "SSGN-812"
+    ],
+    [
+      "ATLANTA",
+      "SSGN-813"
+    ]
+  ],
+  "US_SSN_LA": [
+    [
+      "ALBANY",
+      "SSN-753"
+    ],
+    [
+      "ASHEVILLE",
+      "SSN-758"
+    ],
+    [
+      "JEFFERSON CITY",
+      "SSN-759"
+    ],
+    [
+      "ANNAPOLIS",
+      "SSN-760"
+    ],
+    [
+      "SPRINGFIELD",
+      "SSN-761"
+    ],
+    [
+      "COLUMBUS",
+      "SSN-762"
+    ],
+    [
+      "SANTA FE",
+      "SSN-763"
+    ],
+    [
+      "MONTPELIER",
+      "SSN-765"
+    ],
+    [
+      "CHARLOTTE",
+      "SSN-766"
+    ],
+    [
+      "HAMPTON",
+      "SSN-767"
+    ],
+    [
+      "HARTFORD",
+      "SSN-768"
+    ],
+    [
+      "TOLEDO",
+      "SSN-769"
+    ],
+    [
+      "TUCSON",
+      "SSN-770"
+    ],
+    [
+      "COLUMBIA",
+      "SSN-771"
+    ],
+    [
+      "GREENEVILLE",
+      "SSN-772"
+    ],
+    [
+      "CHEYENNE",
+      "SSN-773"
+    ]
+  ],
+  "US_SSN_SEAWOLF": [
+    [
+      "SEAWOLF",
+      "SSN-21"
+    ],
+    [
+      "CONNECTICUT",
+      "SSN-22"
+    ],
+    [
+      "JIMMY CARTER",
+      "SSN-23"
     ]
   ]
 };

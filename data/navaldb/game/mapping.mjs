@@ -133,6 +133,48 @@ torp(CN, 'CN_TORP_YU11', { light: true, shipTube: true, airDropped: true,
 torp(CN, 'CN_ASW_YU8', { light: true, rocketThrown: true, vls: true });
 torp(CN, 'CN_ASW_CY5', { light: true, rocketThrown: true, vls: true });
 
+// United States. The ids the game already used (SM2, ESSM, LRASM ...) are kept,
+// because the interface, the air plan and saved games name them; every number
+// now comes from the database like everyone else's.
+asm(US, 'US_ASM_LRASM', { id: 'LRASM', lowObservable: true,
+  blurb: 'Stealthy, autonomous, long legs, and it flies low. Low observability plus a sea-skimming profile means the defender is fighting both the radar equation and the horizon at once. Air-launched: it comes off a Super Hornet, a P-8 or a bomber, not out of a ship.' });
+asm(US, 'US_ASM_NSM', { id: 'NSM', lowObservable: true, passive: true,
+  blurb: 'Passive imaging-infrared seeker: it never radiates, so the target gets no warning from ESM. Sea-skimming the whole way.' });
+asm(US, 'US_ASM_HARPOON', { id: 'HARPOON',
+  blurb: 'The workhorse. Active radar seeker turns on at a set range from the aim point: early turn-on finds a stale track, but announces the shot.' });
+asm(US, 'US_ASM_MST', { vls: true,
+  blurb: 'A Tomahawk with a seeker. It outranges every sensor in the task force many times over, flies for the better part of two hours to get there, and arrives subsonic. Whether there is still a ship where it was sent is the whole question.' });
+asm(US, 'US_ASM_JSM', { lowObservable: true, passive: true });
+asm(US, 'US_ARM_AARGMER', { passive: true });
+sam(US, 'US_SAM_SM2', 'SARH', { id: 'SM2', vls: true,
+  blurb: 'Area air defence. Reaches far, but only as far as the ship can see, and it needs an illuminator for its last seconds. A sea-skimmer stays under the horizon until about 30 km.' });
+sam(US, 'US_SAM_SM6', 'ARH', { vls: true,
+  blurb: 'The long arm. Its own active seeker means no illuminator, and with another unit\'s track it can be fired at something the ship itself cannot see.' });
+sam(US, 'US_SAM_ESSM', 'ARH', { id: 'ESSM', vls: true, perCell: 4, quadPacked: true,
+  blurb: 'Quad-packed point defence. Four to a VLS cell, which is how a destroyer survives a saturation raid instead of running dry.' });
+sam(US, 'US_SAM_RAM', 'RF_IR', { id: 'RAM',
+  blurb: 'Last-ditch, fire-and-forget. Passive RF/IR homing: no illuminator needed, so it works when the fire-control channels are saturated.' });
+sam(US, 'US_AAM_AIM120', 'ARH', { id: 'AMRAAM',
+  blurb: 'The reason a fighter on station is worth more than another cell of SM-2: it carries its own launcher three hundred miles from the ship and shoots the archer instead of the arrow.' });
+sam(US, 'US_AAM_AIM9X', 'IR', { id: 'SIDEWINDER',
+  blurb: 'Short-range infrared. No radar warning for the target until it is far too late to matter.' });
+sam(US, 'US_AAM_AIM174', 'ARH');
+ciws(US, 'US_CIWS_PHALANX', { id: 'CIWS',
+  blurb: 'Twenty millimetres of last resort, closed-loop spotting. If it is shooting, everything upstream has already failed.' });
+gun(US, 'US_GUN_MK45', { id: 'GUN127',
+  blurb: 'Naval gunfire: still the cheapest way to kill a small boat or a merchant hull.' });
+gun(US, 'US_GUN_MK110');
+decoy(US, 'US_DECOY_NULKA', { id: 'NULKA',
+  set: { seduceChance: 0.42 }, why: { seduceChance: 'an active hovering repeater holds a seeker better than a chaff cloud does; credited 0.42 against 0.36 for chaff' },
+  blurb: 'Soft kill. A hovering rocket radiating a false ship-sized return. Cheaper than a SAM and it does not need a fire-control channel.' });
+decoy(US, 'US_DECOY_SRBOC');
+torp(US, 'US_TORP_MK48', { id: 'MK48', wireGuided: true,
+  blurb: 'Heavyweight, wire-guided. The submarine keeps steering it from the firing point, which is why a submarine must stay quiet and stay close.' });
+torp(US, 'US_TORP_MK54', { id: 'MK54', light: true, shipTube: true, airDropped: true,
+  blurb: 'Dropped by helo or MPA onto a datum, or fired over the side. Runs a search pattern; a stale datum means it searches empty water.' });
+torp(US, 'US_ASW_VLA', { id: 'VLA', light: true, rocketThrown: true, vls: true,
+  blurb: 'A lightweight torpedo flown to the datum on a rocket. Puts a weapon in the water a dozen miles away a minute after the sonar contact.' });
+
 export const WEAPONS = W;
 
 /** Hand-written United States weapon ids, and what kind each is, for classes that carry them. */
@@ -190,6 +232,20 @@ export const SENSORS = {
   CN_SONAR_SJG311: { tier: 2, why: 'current low-frequency active/passive towed set' },
   CN_SONAR_SUB: { tier: 1.5, why: 'ONI places Chinese submarine sonar behind Russian and US contemporaries' },
   CN_SONAR_DIP: { tier: 2 },
+  // United States
+  US_RADAR_SPG62: { skip: 'missile illuminator: not a search sensor (it is what the fire-control channel count is built on)' },
+  US_RADAR_SPS67: { nav: true },
+  US_RADAR_NAV_COMMERCIAL: { nav: true },
+  US_SONAR_SQS53: { tier: 2, why: 'the benchmark hull set the scale is anchored on' },
+  US_SONAR_SQS60: { tier: 2, why: 'dual-band hull set of the Zumwalt class' },
+  US_SONAR_SQR19: { tier: 2, why: 'tactical towed array of the 1980s' },
+  US_SONAR_TB37: { tier: 2.5, why: 'current multi-function towed array' },
+  US_SONAR_CAPTAS4: { tier: 2.5, why: 'low-frequency variable-depth set: gets below the layer, which a hull sonar cannot' },
+  US_SONAR_BQQ10: { tier: 2.5, why: 'the benchmark submarine suite, with regular processing refreshes' },
+  US_SONAR_BQQ5: { tier: 2, why: 'the previous generation of spherical-array suite' },
+  US_SONAR_TB29: { tier: 3, why: 'thin-line towed array: the longest-reaching passive sensor in any navy' },
+  US_SONAR_TB16: { skip: 'second towed array; the game streams one' },
+  US_SONAR_AQS22: { tier: 2 },
 };
 
 // ─────────────────────────────────────────────────────────────── platforms ──
@@ -389,6 +445,94 @@ plat('CN_HELO_Z9C', 'HELO', 'aircraft_mh60', { helo: true });
 plat('CN_HELO_Z20F', 'HELO', 'aircraft_mh60', { helo: true });
 plat('CN_HELO_Z18F', 'HELO', 'aircraft_mh60', { helo: true });
 
+// ───────────────────────────────────────────────────────── United States ──
+// The classes the game shipped with keep their ids (scenarios, the air plan and
+// saved games name them); the rest take their database ids.
+const AEGIS = (n) => ({ fc: n * 4, fcBasis: `${n} SPG-62 illuminators (sourced). An SM-2 needs one only for the last seconds of its flight, so each illuminator is credited with four engagements in hand at once; SM-6 and ESSM Block 2 home by themselves and take no channel` });
+const MK41 = (used, cells) => `load-out mix is not public; an analyst-typical fleet-action load using ${used} of the ${cells} cells. The rest hold Tomahawk land-attack missiles and ballistic-missile interceptors, which the game does not model`;
+const MST_NOTE = 'Maritime Strike Tomahawk (Block Va) fits any strike-length Mk 41 cell that takes a Tomahawk';
+const AVIATION = (buoys, torps) => [
+  { id: 'SONOBUOY', n: buoys, launcher: 'aviation stores', why: 'sonobuoy stock for the embarked helicopters; the quantity carried is not published' },
+  ...(torps ? [{ id: 'MK54', n: torps, launcher: 'aviation magazine', why: 'air-launched torpedoes for the embarked helicopters; the quantity carried is not published' }] : []),
+];
+const NOT_MODELLED = ['US_SAM_SM3', 'US_LACM_TLAM', 'US_GUN_MK38', 'US_DECOY_NIXIE', 'US_ECM_SLQ32', 'US_LASER_HELIOS', 'US_ASM_HELLFIRE', 'US_HGV_CPS', 'US_GUN_AGS', 'US_GUN_M2_50CAL', 'US_ASM_SM6'];
+const CVAXES_US = { len: 'z', up: 'y', beam: 'x', upSign: 1, lenSign: 1 };
+const US_WING = [{ type: 'FA18E', count: 24 }, { type: 'AEW_E2D', count: 4 }, { type: 'MH60R', count: 6 }];
+const WING_WHY = 'the part of the air wing the game flies: two strike-fighter squadrons\' worth of the 44 Super Hornets the class entry lists, four of the five Hawkeyes, six Seahawks';
+
+plat('US_CVN_FORD', 'CVN', CVM, { id: 'CVN_FORD', hvu: true, modelAxes: CVAXES_US, omit: NOT_MODELLED,
+  aircraft: US_WING, flightDeck: { catapults: 4, spots: 12, cycleTime: 32, recoverTime: 46 },
+  fc: 4, fcBasis: 'two Mk 29 launchers under a radar that illuminates for itself; no channel count is public, four assumed',
+  role: 'The task force\'s reach. Everything else here shoots as far as it can see; she puts armed aircraft six hundred kilometres away and brings them back for another one.' });
+plat('US_CVN_NIMITZ', 'CVN', CVM, { hvu: true, modelAxes: CVAXES_US, omit: NOT_MODELLED,
+  aircraft: US_WING, flightDeck: { catapults: 4, spots: 12, cycleTime: 38, recoverTime: 46 },
+  fc: 4, fcBasis: 'two Mk 29 launchers with their own directors; no channel count is public, four assumed' });
+plat('US_CG_TICONDEROGA', 'CG', 'player_ship', { ...AEGIS(4), omit: NOT_MODELLED,
+  vls: { US_SAM_SM2: 60, US_SAM_SM6: 16, US_SAM_ESSM: 32, US_ASM_MST: 16, US_ASW_VLA: 6, why: MK41(106, 122) }, vlsAlso: { US_ASM_MST: MST_NOTE },
+  aircraft: [{ type: 'MH60R', count: 2 }], extraWeapons: AVIATION(60) });
+plat('US_DDG_BURKE_IIA', 'DDG', 'player_ship', { id: 'DDG_FLIGHT_IIA', ...AEGIS(3), omit: [...NOT_MODELLED, 'US_SAM_RAM'],
+  vls: { US_SAM_SM2: 32, US_SAM_SM6: 16, US_SAM_ESSM: 32, US_ASM_MST: 16, US_ASW_VLA: 8, why: MK41(80, 96) }, vlsAlso: { US_ASM_MST: MST_NOTE },
+  aircraft: [{ type: 'MH60R', count: 2 }], extraWeapons: AVIATION(60),
+  role: 'Guided missile destroyer: the fleet\'s air defence spine and its longest reach.' });
+plat('US_DDG_BURKE_I', 'DDG', 'player_ship', { ...AEGIS(3), omit: [...NOT_MODELLED, 'US_SAM_RAM', 'US_ASM_NSM'],
+  vls: { US_SAM_SM2: 34, US_SAM_SM6: 12, US_SAM_ESSM: 24, US_ASM_MST: 12, US_ASW_VLA: 8, why: MK41(72, 90) }, vlsAlso: { US_ASM_MST: MST_NOTE } });
+plat('US_DDG_BURKE_III', 'DDG', 'player_ship', { omit: NOT_MODELLED,
+  fc: 12, fcBasis: 'three SPG-62 illuminators as in the earlier flights (the class entry gives no figure), four engagements each',
+  vls: { US_SAM_SM6: 24, US_SAM_SM2: 24, US_SAM_ESSM: 32, US_ASM_MST: 16, US_ASW_VLA: 8, why: MK41(80, 96) },
+  counts: { US_GUN_MK45: [1, 'one 5-inch gun, as in every Burke (the class entry gives no mount count)'], US_CIWS_PHALANX: [1, 'one Phalanx aft, as in Flight IIA (the class entry gives no mount count)'] },
+  aircraft: [{ type: 'MH60R', count: 2 }], extraWeapons: AVIATION(60) });
+plat('US_DDG_ZUMWALT', 'DDG', 'player_ship', { omit: NOT_MODELLED,
+  fc: 8, fcBasis: 'the SPY-3 illuminates for itself; no channel count is public, eight assumed',
+  vls: { US_SAM_ESSM: 64, US_SAM_SM2: 24, US_ASM_MST: 24, US_ASW_VLA: 8, why: MK41(72, 80).replace('ballistic-missile interceptors', 'the hypersonic strike missiles in their own tubes') }, vlsAlso: { US_ASM_MST: 'Maritime Strike Tomahawk fits the Mk 57 cells that take a Tomahawk' },
+  aircraft: [{ type: 'MH60R', count: 1 }], extraWeapons: AVIATION(40, 6) });
+plat('US_FFG_CONSTELLATION', 'FFG', ESC, { id: 'FFG_CONSTELLATION', omit: NOT_MODELLED,
+  fc: 4, fcBasis: 'no illuminator count is public for the class; four engagements assumed',
+  vls: { US_SAM_ESSM: 32, US_SAM_SM2: 16, US_SAM_SM6: 8, why: 'load-out mix is not public; all 32 cells used' },
+  counts: { US_GUN_MK110: [1, 'one 57 mm gun forward (the class entry gives no mount count)'] },
+  aircraft: [{ type: 'MH60R', count: 1 }], extraWeapons: AVIATION(60, 6),
+  role: 'Multi-mission escort built around a variable-depth sonar. The programme was cut back and no ship is yet in service; she is here as the escort the Navy intended to have.' });
+plat('US_LCS_FREEDOM', 'LCS', ESC, { omit: NOT_MODELLED, fc: 2, fcBasis: 'RAM homes by itself after launch, so no channel count exists; two targets at once is this game\'s limit for a ship with no fire-control radar for missiles',
+  counts: { US_GUN_MK110: [1, 'one 57 mm gun forward (the class entry gives no mount count)'] },
+  aircraft: [{ type: 'MH60R', count: 1 }], extraWeapons: AVIATION(25, 4) });
+plat('US_LCS_INDEPENDENCE', 'LCS', ESC, { omit: NOT_MODELLED, fc: 2, fcBasis: 'RAM homes by itself after launch, so no channel count exists; two targets at once is this game\'s limit for a ship with no fire-control radar for missiles',
+  counts: { US_GUN_MK110: [1, 'one 57 mm gun forward (the class entry gives no mount count)'] } });
+plat('US_LHA_AMERICA', 'LHA', AMPH, { hvu: true, omit: NOT_MODELLED,
+  fc: 2, fcBasis: 'two Mk 29 launchers; no channel count is public, two assumed' });
+plat('US_LHD_WASP', 'LHD', AMPH, { hvu: true, omit: NOT_MODELLED,
+  fc: 2, fcBasis: 'two Mk 29 launchers; no channel count is public, two assumed' });
+plat('US_LPD_SANANTONIO', 'LPD', AMPH, { id: 'LPD', hvu: true, omit: NOT_MODELLED, fc: 2, fcBasis: 'RAM homes by itself after launch, so no channel count exists; two targets at once is this game\'s limit for a ship with no fire-control radar for missiles',
+  role: 'HIGH VALUE UNIT. Carries the landing force. She cannot defend herself beyond her own decks and she cannot outrun anything.' });
+plat('US_LSD_WHIDBEY', 'LSD', AMPH, { hvu: true, omit: NOT_MODELLED, fc: 2, fcBasis: 'RAM homes by itself after launch, so no channel count exists; two targets at once is this game\'s limit for a ship with no fire-control radar for missiles' });
+plat('US_TAKE_LEWISCLARK', 'T-AKE', AUX, { id: 'AOE', hvu: true, softHvu: true, auxiliary: true, omit: NOT_MODELLED,
+  role: 'Fleet replenishment. Without her the task force has what is in its magazines and then it is a very expensive parade.' });
+plat('US_TAO_LEWIS', 'T-AO', AUX, { hvu: true, softHvu: true, auxiliary: true, omit: NOT_MODELLED });
+plat('US_TAOE_SUPPLY', 'T-AOE', AUX, { hvu: true, softHvu: true, auxiliary: true, omit: NOT_MODELLED });
+
+plat('US_SSN_VIRGINIA', 'SSN', SUBM, { id: 'SSN_VIRGINIA', omit: NOT_MODELLED,
+  vls: { US_ASM_MST: 6, why: 'load-out of the twelve vertical tubes is not public; half Maritime Strike Tomahawk here, half land-attack' },
+  role: 'The one unit the enemy cannot find. Slow, silent, and lethal, but she is only in your kill web when she comes shallow.' });
+plat('US_SSN_VIRGINIA_V', 'SSGN', SUBM, { omit: NOT_MODELLED,
+  vls: { US_ASM_MST: 16, why: 'load-out of the forty vertical tubes is not public; sixteen Maritime Strike Tomahawk here, the rest land-attack' } });
+plat('US_SSN_LA', 'SSN', SUBM, { omit: [...NOT_MODELLED, 'US_ASM_HARPOON'],
+  vls: { US_ASM_MST: 6, why: 'load-out of the twelve vertical tubes is not public; half Maritime Strike Tomahawk here, half land-attack' } });
+plat('US_SSN_SEAWOLF', 'SSN', SUBM, { omit: [...NOT_MODELLED, 'US_ASM_HARPOON'] });
+
+plat('US_FTR_FA18E', 'VFA', 'aircraft_fa18', { id: 'FA18E', noLoad: 'armed from the air plan when it launches',
+  sensors: { US_RADAR_APG79: { extra: { isar: true } } },
+  role: 'Strike fighter. What it is carrying decides what it is: the airframe is the same one whether it is holding a CAP station or putting two anti-ship missiles into a cruiser.' });
+plat('US_AEW_E2D', 'AEW', 'aircraft_e2d', { id: 'AEW_E2D', relay: true,
+  sensors: { US_RADAR_APY9: { extra: { airPriority: true, isar: true } } },
+  role: 'Airborne early warning. Lifts the air picture off the sea surface: the only way to see a sea-skimmer before it is ninety seconds out.' });
+plat('US_MPA_P8A', 'MPA', 'aircraft_p8', { id: 'MPA_P8', loadout: 'ASUW_LRASM',
+  extraWeapons: [
+    { id: 'MK54', n: 5, launcher: 'weapons bay', why: 'the entry\'s anti-submarine load (five in the bay), carried together with the wing-pylon load: the bay and the pylons are separate stations' },
+    { id: 'SONOBUOY', n: 120, launcher: 'rotary launchers', why: 'sonobuoy load; the entry gives no count' },
+  ],
+  role: 'Maritime patrol. Puts a radar horizon hundreds of miles wide over the ocean: the difference between a task force that can see and one that cannot.' });
+plat('US_HELO_MH60R', 'HELO', 'aircraft_mh60', { id: 'MH60R', helo: true, loadout: 'ASW',
+  extraWeapons: [{ id: 'SONOBUOY', n: 25, launcher: 'sonobuoy launcher', why: 'the 25-tube launcher' }],
+  role: 'Embarked ASW and surface-search helicopter. Short legs, but she can put a dipping sonar exactly where the towed array heard something.' });
+
 /*
  * What the game calls each class. The database's display names are written for
  * a reference book ("Project 1164 Atlant (Slava-class) missile cruiser"); the
@@ -471,6 +615,31 @@ const DISPLAY = {
   CN_SSP_039A: 'Type 039A Yuan-class submarine',
   CN_SSP_039C: 'Type 039C Yuan-class submarine (angled sail)',
   CN_SSK_KILO: 'Kilo-class submarine (Project 636M, PLAN)',
+  CVN_FORD: 'Gerald R. Ford-class carrier',
+  US_CVN_NIMITZ: 'Nimitz-class carrier',
+  US_CG_TICONDEROGA: 'Ticonderoga-class cruiser',
+  DDG_FLIGHT_IIA: 'Arleigh Burke-class destroyer (Flight IIA)',
+  US_DDG_BURKE_I: 'Arleigh Burke-class destroyer (Flight I/II)',
+  US_DDG_BURKE_III: 'Arleigh Burke-class destroyer (Flight III)',
+  US_DDG_ZUMWALT: 'Zumwalt-class destroyer',
+  FFG_CONSTELLATION: 'Constellation-class frigate (building)',
+  US_LCS_FREEDOM: 'Freedom-class littoral combat ship',
+  US_LCS_INDEPENDENCE: 'Independence-class littoral combat ship',
+  US_LHA_AMERICA: 'America-class assault ship',
+  US_LHD_WASP: 'Wasp-class assault ship',
+  LPD: 'San Antonio-class amphibious transport dock',
+  US_LSD_WHIDBEY: 'Whidbey Island-class dock landing ship',
+  AOE: 'Lewis and Clark-class dry cargo ship',
+  US_TAO_LEWIS: 'John Lewis-class fleet oiler',
+  US_TAOE_SUPPLY: 'Supply-class fast combat support ship',
+  SSN_VIRGINIA: 'Virginia-class attack submarine',
+  US_SSN_VIRGINIA_V: 'Virginia-class submarine (Block V)',
+  US_SSN_LA: 'Los Angeles-class attack submarine',
+  US_SSN_SEAWOLF: 'Seawolf-class attack submarine',
+  FA18E: 'F/A-18E Super Hornet',
+  AEW_E2D: 'E-2D Advanced Hawkeye',
+  MPA_P8: 'P-8A Poseidon',
+  MH60R: 'MH-60R Seahawk',
 };
 for (const [id, name] of Object.entries(DISPLAY)) if (P[id]) P[id].display = name;
 
