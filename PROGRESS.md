@@ -22,7 +22,7 @@ Branch: `real-fleets-database` (nothing pushed, no PR). Newest entries at the bo
 | Game integration | done for all three navies: every unit, weapon and sensor in play is generated from the database. `game-data-check` reports 0 errors; every scenario plays against either opposing navy |
 | Integration judge | not started (waits for the data judges) |
 | Aesthetics | **paused at the user's request after round 18** (independent judge: 3/10 overall on a class-recognition rubric; findings and what is left are in the round 18 entry). Per-class hulls: 12 Russian and 11 Chinese classes built, judges still running |
-| Kill-chain teaching research | running: `docs/C5ISRT-TEACHING-DESIGN.md` (new priority from the user) |
+| Kill-chain teaching research | **partly done, then stopped by a safety filter**: two research notes and one design proposal are in `docs/c5isrt/`; the doctrine, adversary, targeting-mechanics and code-audit research, the second proposal, the combined document and both critiques were not written. See the last entry |
 | Simulator research write-up | done: `docs/SIMULATOR-RESEARCH.md` |
 
 ## Log
@@ -129,3 +129,31 @@ Earlier rounds (4 to 17) had reached 8.5 with a different judge whose rubric was
 6. Pennant numbers are smaller than on real Russian ships; size them from photographs.
 
 None of the fixes above has been re-scored by the judge.
+
+### 2026-12-08, evening — kill-chain teaching research: what exists and what was stopped
+
+The user's new priority: research how to make the game primarily educational, still playable and fun, teaching C5ISRT kill-chain integration and long-range fire coordination.
+
+The plan was six researchers, two independent design proposals, one combined document, two independent critics, and a revision. The agents ran on Opus 5.5. Its safety filter stopped eight of the eleven, each with the same message:
+
+> Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, normal conversations. Claude Code can't respond to this message with Opus 5.5. Try rephrasing the request in a new session or change your model. Details: `[general_harms]`
+
+Stopped: the researchers on doctrine, on adversary systems and historical cases, on targeting mechanics, and on the code audit; the reference-games researcher at its final report (its notes file was already complete); the play-first design proposal; both critics. I began re-running the four research topics on the session's own model, then stopped that run before it wrote anything, because the notice that came with the failures says not to do the flagged work by another route. **Whether and how to continue those parts is the user's decision.**
+
+**What exists** (`docs/c5isrt/`):
+
+- `notes/pedagogy.md` (320 lines): what the evidence says about teaching with games. Main points: one session teaches almost nothing and several do; the debrief is where most learning happens; grade the player's process against what they could see at the time, never the result; one new idea per lesson with help that fades; a 20-rule checklist with sources. Web search was unavailable, so it rests on about 30 pages opened directly and lists what it could not verify.
+- `notes/refgames.md` (273 lines): how about 30 existing games and trainers handle this subject. Main point: the best naval games simulate the kill chain and none teaches it; reviewers ask for tutorials. Its agent was stopped at its final report, so nobody has reviewed this file.
+- `proposal-curriculum.md` (368 lines): a complete, buildable design that starts from the learner. Not critiqued by anyone independent. I checked its 22 references to functions and constants in the game's code and all exist. Its doctrine claims rest on the earlier `docs/SIMULATOR-RESEARCH.md`, because the doctrine notes were never written.
+
+**What the proposal recommends**
+
+- Keep the simulation and put a course in front of it. The simulation already models the chain honestly (tracks are estimates, missiles fly at the estimate, someone must keep watching the target); nothing on screen teaches it.
+- 17 learning objectives written as things the player can be seen to do: 11 about building your own chain, 6 about breaking the enemy's.
+- 17 drills of 6 to 10 minutes, one link of the chain each, each in three tiers: watch, finish, solo. Seven capstone scenarios, four of which already exist.
+- Six new mechanics and no more: a six-cell "chain ribbon" showing which link holds; data links that can be cut; a timed satellite report that goes stale; a box showing what the enemy knows about you; a silent log of what the player did; a replay recorder.
+- An after-action review that shows each shot with the chain as it stood at launch, replays the plot as "what you knew / what he knew / the truth", and re-runs key decisions on 20 new seeds to separate judgement from luck.
+- Deliberately not modelled: cyber as a mechanic, orbits, electronic-warfare detail, escalation politics. Every displayed number carries the database's confidence mark.
+- First two weeks: the log, the chain ribbon, a course screen, four drills that need no new simulation (CROSS THE BEARINGS, THE BASKET, CUSTODY, TIME ON TOP), a short review, and a test with three people who are not naval officers.
+
+**Balance note from earlier, resolved.** The headless test showed the opposing force losing at most one unit. The test has no player and Blue has no commander of its own, so Blue never attacks. It is not evidence about balance.
