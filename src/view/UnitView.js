@@ -789,11 +789,11 @@ export class UnitView {
             set(0x121619, 0.42, 0.04, 1.0);            // glossy black boot topping
           } else if (/keel|antifoul/.test(n)) {
             set(0x6b3026, 0.88, 0.02, 0.7);            // red anti-fouling below the waterline
-          } else if (/deckred/.test(n)) {
+          } else if (/deckred/.test(n) && u.cls?.nation === 'RU') {
             set(0x5e352a, 0.92, 0.03, 0.55);           // Russian weather decks: red-brown oxide paint
           } else if (/deckgreen/.test(n)) {
             set(0x3c5546, 0.92, 0.03, 0.55);           // green deck coating
-          } else if (/nonskid/.test(n)) {
+          } else if (/nonskid|deckred/.test(n)) {      // a Russian-built hull in another navy wears that navy's grey
             set(0x353d44, 0.94, 0.03, 0.55);           // weather-deck non-skid, dead matte
           } else if (/radome|dome/.test(n)) {
             set(0xc4c9cd, 0.82, 0.0, 0.62);            // glass-reinforced plastic, not chrome

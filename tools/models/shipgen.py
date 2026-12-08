@@ -310,6 +310,41 @@ class Ship:
             self.cyl(fr, (nose - sd.get('len', 8.0), 0, 0), (nose, 0, 0), r * 0.8, r, 12, 'Keel_Antifoul')
         # bulwark / bow anchor: left to fittings
 
+    def deck_edge(self, t):
+        """Where the deck edge really is at station t, after the stem and transom rake: (s, y, z)."""
+        H = self.H
+        t = clamp(t, 0.0, 0.9992)
+        h = self.deck_z(t); hb = self.deck_z(1.0)
+        wb = smooth(0.62, 1.0, t); ws = 1 - smooth(0.0, 0.14, t)
+        ds = H.get('rake_bow', 8.0) * wb * wb * (h / hb - 1) - H.get('rake_stern', 1.5) * ws
+        return (t * self.L + ds, self.section(t)[-1][0], h)
+
+    def fit_bulwark(self, f):
+        """A solid bulwark standing on the deck edge and following it, both sides, from t[0] to t[1].
+        Run it to t = 1 and the two sides meet at the stem. h is its height at the forward end,
+        h_aft at the after end (so it can fade out); flare leans the top outboard."""
+        t0, t1 = f['t']
+        hf = f.get('h', 1.1); ha = f.get('h_aft', hf)
+        th = f.get('thick', 0.14); fl = f.get('flare', 0.0)
+        mat = f.get('mat', 'Hull')
+        n = max(2, int(round((t1 - t0) / 0.012)))
+        for sg in ([1, -1] if f.get('sides', 'both') == 'both' else [1 if f.get('sides') == 'starboard' else -1]):
+            prev = None
+            for i in range(n + 1):
+                u = i / n
+                s_, y, z = self.deck_edge(lerp(t0, t1, u))
+                hh = lerp(ha, hf, u)
+                yo = y + hh * fl
+                yi = max(0.0, y - th)
+                cur = [self.bm.verts.new(self.P(s_, sg * y, z - 0.05)), self.bm.verts.new(self.P(s_, sg * yo, z + hh)),
+                       self.bm.verts.new(self.P(s_, sg * max(0.0, yo - th), z + hh)), self.bm.verts.new(self.P(s_, sg * yi, z - 0.05))]
+                if prev:
+                    for k in range(4):
+                        j = (k + 1) % 4
+                        q = (prev[k], prev[j], cur[j], cur[k])
+                        self.face(q if sg > 0 else tuple(reversed(q)), mat)
+                prev = cur
+
     def half_beam_at(self, t, z=None):
         sec = self.section(t)
         return sec[-1][0]
@@ -362,12 +397,27 @@ class Ship:
                 zc = h * win.get('at', 0.72)
                 wh = win.get('h', 1.1)
                 k = zc / h
-                wk = lerp(w, wt, k) / 2 + 0.04
+                wf_ = b.get('w_f', w); wtf_ = b.get('w_top_f', wt * wf_ / w)
+                def hw(a):
+                    u = clamp(a / max(ln, 0.01), 0, 1)
+                    return lerp(lerp(w, wf_, u), lerp(wt, wtf_, u), k) / 2 + 0.04
                 a_f = ln - rf * k + 0.04
                 a_b = a_f - win.get('len', ln * 0.5)
-                self.box(fr, a_b, a_f, -wk, wk, zc - wh / 2, zc + wh / 2, 'Glass')
+                lo = [self.bm.verts.new(fr(a, sg * hw(a), zc - wh / 2)) for (a, sg) in ((a_b, -1), (a_f, -1), (a_f, 1), (a_b, 1))]
+                hi = [self.bm.verts.new(fr(a, sg * hw(a), zc + wh / 2)) for (a, sg) in ((a_b, -1), (a_f, -1), (a_f, 1), (a_b, 1))]
+                for q in range(4):
+                    j = (q + 1) % 4
+                    self.face((lo[q], lo[j], hi[j], hi[q]), 'Glass')
+                self.face(hi, 'Glass'); self.face(list(reversed(lo)), 'Glass')
             for d in b.get('doors', []):
-                pass
+                # a panel lying on the fore or aft face of the block: hangar door, roller shutter
+                dw, dh = d.get('w', w * 0.6), d.get('h', h * 0.8)
+                dy = d.get('y', 0.0); zc = d.get('z', 0.0) + dh / 2
+                if d.get('face', 'aft') == 'aft':
+                    a = ra * (zc / h) - 0.05; tilt = -math.degrees(math.atan2(ra, h))
+                else:
+                    a = ln - rf * (zc / h) + 0.05; tilt = math.degrees(math.atan2(rf, h))
+                self.plate(fr, (a, dy, zc), dw, dh, 0.1, d.get('mat', 'DarkMetal'), tilt=tilt)
 
     def build_flight_deck(self):
         """A carrier's or assault ship's flight deck: a slab whose plan is given station by station.
@@ -422,6 +472,8 @@ class Ship:
         for f in self.spec.get('fittings', []):
             kind = f['type']
             fn = getattr(self, 'fit_' + kind, None)
+            if kind == 'bulwark':
+                self.fit_bulwark(f); continue
             if not fn:
                 print('shipgen: unknown fitting', kind); continue
             ys = [f.get('y', 0.0)]
@@ -429,7 +481,8 @@ class Ship:
             for k, y in enumerate(ys):
                 yaw = f.get('yaw', 0.0)
                 if k == 1: yaw = -yaw
-                fr = self.frame(f['t'], y, self.base_z(f), yaw=yaw, pitch=f.get('pitch', 0.0))
+                roll = f.get('roll', 0.0) * (-1 if k == 1 else 1)
+                fr = self.frame(f['t'], y, self.base_z(f), yaw=yaw, pitch=f.get('pitch', 0.0), roll=roll)
                 fn(fr, f, -1 if k == 1 else 1)
 
     # masts ----------------------------------------------------------------
@@ -447,6 +500,26 @@ class Ship:
         for yz in f.get('yards', []):
             z = h * yz[0]; span = yz[1]
             self.cyl(fr, (sh * yz[0], -span / 2, z), (sh * yz[0], span / 2, z), 0.12, n=6, mat='DarkMetal')
+        fc = f.get('faces')
+        if fc:
+            # fixed array faces let into the mast's own sloping sides, at a fraction of its height
+            at = fc.get('at', 0.6); fw, fh = fc.get('w', 2.2), fc.get('h', 2.2)
+            kk = lerp(1, k, at); z = h * at
+            tf = math.degrees(math.atan2(l / 2 - (l * k / 2 + sh), h))
+            ta = math.degrees(math.atan2(l / 2 - (l * k / 2 - sh), h))
+            ts_ = math.degrees(math.atan2(w / 2 - w * k / 2, h))
+            mat = fc.get('mat', 'ArrayFace')
+            for (c, yaw, tl) in (((l * kk / 2 + sh * at + 0.06, 0, z), 0, tf), ((-l * kk / 2 + sh * at - 0.06, 0, z), 180, ta),
+                                 ((sh * at, w * kk / 2 + 0.06, z), 90, ts_), ((sh * at, -w * kk / 2 - 0.06, z), -90, ts_)):
+                if fc.get('sides') == 'fore_aft' and yaw in (90, -90): continue
+                if fc.get('sides') == 'beam' and yaw in (0, 180): continue
+                g = self._sub(fr, c, yaw=yaw, pitch=tl)
+                self.box(g, -0.05, 0.05, -fw / 2, fw / 2, -fh / 2, fh / 2, mat)
+        lt = f.get('lattice_top')
+        if lt:
+            g = self._sub(fr, (sh, 0, h))
+            self.fit_lattice(g, {'h': lt.get('h', 5.0), 'w': lt.get('w', w * k), 'l': lt.get('l', l * k), 'taper': lt.get('taper', 0.5),
+                                 'bays': lt.get('bays', 3), 'platforms': lt.get('platforms', []), 'yards': lt.get('yards', []), 'pole': lt.get('pole')}, side)
         if f.get('pole'):
             self.cyl(fr, (sh, 0, h), (sh, 0, h + f['pole']), 0.22, 0.1, 8, 'Super')
 
@@ -557,6 +630,24 @@ class Ship:
         """A fire-control director: a drum on a pedestal carrying a dish."""
         r, ped = f.get('r', 1.0), f.get('ped', 1.2)
         self._pedestal(fr, ped, r * 0.5)
+        style = f.get('style', 'dish')
+        if style == 'dome':
+            # a hemispherical illuminator on a trainable yoke: 'Front Dome', Type 345
+            self.box(fr, -r * 0.5, r * 0.3, -r * 0.7, r * 0.7, ped, ped + r * 0.9, 'Super')
+            g = self._sub(fr, (r * 0.1, 0, ped + r * 0.9), pitch=-f.get('elev', 25) + 90)
+            self.dome(g, (0, 0, 0), r, f.get('mat', 'Radome'), n=12, rings=4)
+            return
+        if style == 'slab':
+            # a trainable turret with a flat phased-array face: 'Cross Sword', 'Tomb Stone', 'Flap Lid'
+            w_, h_, l_ = f.get('w', r * 2.2), f.get('h', r * 2.4), f.get('l', r * 1.6)
+            self.frustum(fr, -l_ / 2, l_ / 2, -w_ / 2, w_ / 2, ped, ped + h_, 'Super', top=(-l_ / 2, l_ / 2 - h_ * 0.25, -w_ / 2, w_ / 2))
+            tl = math.degrees(math.atan2(h_ * 0.25, h_))
+            self.plate(fr, (l_ / 2 - h_ * 0.125 + 0.05, 0, ped + h_ / 2), w_ * 0.82, h_ * 0.82, 0.08, f.get('mat', 'ArrayFace'), tilt=tl)
+            if f.get('top'):
+                # the search antenna some carry on the roof
+                self._pedestal(self._sub(fr, (-l_ * 0.15, 0, ped + h_)), 0.6, 0.18)
+                self.box(fr, -l_ * 0.15 - 0.15, -l_ * 0.15 + 0.15, -f['top'] / 2, f['top'] / 2, ped + h_ + 0.6, ped + h_ + 1.2, 'DarkMetal')
+            return
         self.box(fr, -r * 0.6, r * 0.6, -r * 0.8, r * 0.8, ped, ped + r * 1.2, 'Super')
         self.cyl(fr, (r * 0.6, 0, ped + r * 0.6), (r * 0.95, 0, ped + r * 0.6), r * 0.9, r * 1.0, 12, f.get('mat', 'Radome'))
         if f.get('twin'):
@@ -566,7 +657,7 @@ class Ship:
         """A fixed phased-array face let into a sloping bulkhead."""
         w, h = f.get('w', 4.0), f.get('h', 4.0)
         c = f.get('cut', 0.0)
-        g = self._sub(fr, (0, 0, h / 2), pitch=-f.get('tilt', 12.0))
+        g = self._sub(fr, (0, 0, h / 2), pitch=f.get('tilt', 12.0))
         if c > 0:
             pts = [(-w / 2 + c, -h / 2), (w / 2 - c, -h / 2), (w / 2, -h / 2 + c), (w / 2, h / 2 - c), (w / 2 - c, h / 2), (-w / 2 + c, h / 2), (-w / 2, h / 2 - c), (-w / 2, -h / 2 + c)]
         else:
@@ -585,9 +676,10 @@ class Ship:
         rake = f.get('rake', 1.5)
         k = f.get('taper', 0.8)
         ch = min(f.get('chamfer', w * 0.25), w * 0.45, l * 0.45)
+        cant = math.tan(math.radians(f.get('cant', 0.0))) * side      # degrees the funnel leans outboard (paired funnels)
         def ring(a0, a1, hw, z, cc):
             pts = [(a0 + cc, -hw), (a1 - cc, -hw), (a1, -hw + cc), (a1, hw - cc), (a1 - cc, hw), (a0 + cc, hw), (a0, hw - cc), (a0, -hw + cc)]
-            return [self.bm.verts.new(fr(a, bb, z)) for (a, bb) in pts]
+            return [self.bm.verts.new(fr(a, bb + cant * z, z)) for (a, bb) in pts]
         cap_h = f.get('cap', 0.9)
         lo = ring(-l / 2, l / 2, w / 2, 0, ch)
         mid = ring(-l * k / 2 - rake, l * k / 2 - rake, w * k / 2, h - cap_h, ch * k)
@@ -641,6 +733,30 @@ class Ship:
             self.dome(fr, (-0.2, 0, 2.7), 0.6, 'Radome', n=10, rings=4, hemi=False)
             g = self._sub(fr, (1.0, 0, 1.6), pitch=8)
             self.cyl(g, (0, 0, 0), (2.6, 0, 0), 0.24 if style == '1130' else 0.18, n=8, mat='DarkMetal')
+        elif style == 'palash':
+            # Palash / Palma: two six-barrel guns either side of a pedestal, an electro-optical ball above, no radar
+            self.cyl(fr, (0, 0, 0), (0, 0, 0.6), 1.1, n=12, mat='Super')
+            self.box(fr, -0.6, 0.6, -0.55, 0.55, 0.6, 2.2, 'Super')
+            self.dome(fr, (0.1, 0, 2.2 + 0.4), 0.4, 'DarkMetal', n=10, rings=4, hemi=False)
+            for sg in (-1, 1):
+                self.box(fr, -0.7, 0.5, sg * 0.55, sg * 1.25, 0.9, 1.8, 'Super')
+                g = self._sub(fr, (0.5, sg * 0.9, 1.35), pitch=10)
+                self.cyl(g, (0, 0, 0), (2.0, 0, 0), 0.19, n=8, mat='DarkMetal')
+        elif style == 'duet':
+            # AK-630M-2 Duet: a low faceted stealth turret with two guns one above the other
+            self.cyl(fr, (0, 0, 0), (0, 0, 0.4), 1.2, n=12, mat='Super')
+            self.frustum(fr, -1.4, 1.5, -1.2, 1.2, 0.4, 2.3, 'Super', top=(-0.9, 0.5, -0.6, 0.6))
+            for zz in (1.0, 1.6):
+                g = self._sub(fr, (0.9, 0, zz), pitch=6)
+                self.cyl(g, (0, 0, 0), (2.0, 0, 0), 0.17, n=8, mat='DarkMetal')
+        elif style == 'ram':
+            # RAM / HHQ-10 / SeaRAM-style box launcher on a trainable mount
+            n_ = f.get('cells', 21)
+            w_ = 1.5 if n_ <= 11 else 2.0 if n_ <= 21 else 2.3
+            self.cyl(fr, (0, 0, 0), (0, 0, 1.0), 0.6, n=10, mat='Super')
+            g = self._sub(fr, (0, 0, 1.0 + w_ * 0.45), pitch=f.get('elev', 20))
+            self.box(g, -1.3, 1.3, -w_ / 2, w_ / 2, -w_ * 0.4, w_ * 0.4, 'Super')
+            self.box(g, 1.3, 1.36, -w_ / 2 * 0.88, w_ / 2 * 0.88, -w_ * 0.34, w_ * 0.34, 'DarkMetal')
         else:   # phalanx
             self.cyl(fr, (0, 0, 0), (0, 0, 1.2), 0.8, n=10, mat='Super')
             self.cyl(fr, (0, 0, 1.2), (0, 0, 3.3), 0.62, n=12, mat='Radome')
@@ -658,6 +774,16 @@ class Ship:
         gap = f.get('gap', r * 2.15)
         g = self._sub(fr, (0, 0, f.get('lift0', r + 0.3)), pitch=el)
         box = f.get('boxed', False)
+        if f.get('framed'):
+            # one box launcher holding all the tubes (KT-100 Rastrub, KT-190 Moskit quads), muzzle ends showing
+            y0, y1 = -(n - 1) / 2 * gap - r * 1.1, (n - 1) / 2 * gap + r * 1.1
+            self.box(g, 0, ln, y0, y1, -r * 1.1, (rows - 1) * gap + r * 1.1, f.get('mat', 'Super'))
+            for j in range(rows):
+                for i in range(n):
+                    y = (i - (n - 1) / 2) * gap
+                    self.cyl(g, (ln, y, j * gap), (ln + 0.1, y, j * gap), r * 0.88, n=12, mat='DarkMetal')
+                    self.cyl(g, (-0.1, y, j * gap), (0, y, j * gap), r * 0.88, n=12, mat='DarkMetal')
+            rows = 0
         for j in range(rows):
             for i in range(n):
                 y = (i - (n - 1) / 2) * gap
@@ -679,21 +805,22 @@ class Ship:
         """A field of flush launcher hatches: rows fore-and-aft by cols athwartships."""
         rows, cols = f['rows'], f['cols']
         cs = f.get('cell', 0.95)
+        cl, cw = f.get('cell_l', cs), f.get('cell_w', cs)       # hatch length fore-and-aft and width, if not square
         gap = f.get('gap', 0.12)
         gg = f.get('group_gap', 0.0)
         gs = f.get('group', 0)
-        W = cols * (cs + gap) + (gg * ((cols - 1) // gs) if gs else 0)
-        Lr = rows * (cs + gap)
+        W = cols * (cw + gap) + (gg * ((cols - 1) // gs) if gs else 0)
+        Lr = rows * (cl + gap)
         up = f.get('raise', 0.25)
         self.box(fr, -Lr / 2 - 0.3, Lr / 2 + 0.3, -W / 2 - 0.3, W / 2 + 0.3, 0, up, f.get('base_mat', 'Deck_NonSkid'))
         for i in range(rows):
             for j in range(cols):
-                a = -Lr / 2 + i * (cs + gap) + gap / 2
-                b = -W / 2 + j * (cs + gap) + gap / 2 + (gg * (j // gs) if gs else 0)
+                a = -Lr / 2 + i * (cl + gap) + gap / 2
+                b = -W / 2 + j * (cw + gap) + gap / 2 + (gg * (j // gs) if gs else 0)
                 if f.get('round'):
-                    self.cyl(fr, (a + cs / 2, b + cs / 2, up), (a + cs / 2, b + cs / 2, up + 0.1), cs / 2, n=12, mat='VLS_Hatch')
+                    self.cyl(fr, (a + cl / 2, b + cw / 2, up), (a + cl / 2, b + cw / 2, up + 0.1), min(cl, cw) / 2, n=12, mat='VLS_Hatch')
                 else:
-                    self.box(fr, a, a + cs, b, b + cs, up, up + 0.07, 'VLS_Hatch')
+                    self.box(fr, a, a + cl, b, b + cw, up, up + 0.07, 'VLS_Hatch')
 
     def fit_rbu(self, fr, f, side):
         """An anti-submarine rocket launcher: a horseshoe of tubes on a training mount."""

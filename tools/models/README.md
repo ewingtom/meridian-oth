@@ -10,6 +10,9 @@ node scripts/models-build.mjs ru_cg_slava --preview   # one spec, plus check ren
 node scripts/navaldb-build.mjs                # classes pick up their new hulls
 ```
 
+A hull shared with another navy through `"also"` keeps one spec: the renderer paints `DeckRed`
+red-brown only on Russian ships and as grey non-skid on anyone else's.
+
 A spec file is named after the class id in lower case (`ru_cg_slava.json` models `RU_CG_SLAVA`).
 `"also": ["ID", ...]` lets sister classes share the hull. A class with no spec keeps the stand-in
 model its mapping entry names.
@@ -22,7 +25,8 @@ Everything is placed by `t`, `y`, `z`:
 - `y` — metres to starboard of the centreline (`"mirror": true` adds the port twin)
 - `z` — metres above the waterline; normally left out, in which case the fitting sits on the
   weather deck at that station, or on top of the block named by `"on"`; `"lift"` raises it further
-- `yaw` — degrees, turning the fitting to starboard (180 faces it aft); `pitch` — degrees, nose up
+- `yaw` — degrees, turning the fitting to starboard (180 faces it aft); `pitch` — degrees, nose up;
+  `roll` — degrees about its own fore-and-aft axis (to lay a panel on a sloping side)
 
 Fittings point **forward** by default.
 
@@ -65,27 +69,32 @@ Fittings point **forward** by default.
 Block keys: `t` [aft, fwd]; `w`, `w_top` (sloped sides); `w_f`, `w_top_f` (narrower at the forward
 end); `h`; `y` (offset, e.g. a carrier island); `on` (id of the block it stands on; `"flight_deck"`
 for an island) or `z0`; `rake_f` / `rake_a` (metres the fore and aft faces lean in); `chamfer`
-(cut corners in plan); `windows`; `walk` (non-skid top) or `top_mat`; `mat`.
+(cut corners in plan); `windows` (the band follows a house that narrows forward); `walk` (non-skid
+top) or `top_mat`; `mat`; `doors` — panels lying on the fore or aft face, for hangar doors and
+shutters: `[{ "face": "aft", "w": 6, "h": 5, "y": -3.3, "z": 0 }]`.
+
+`sonar_dome` also takes `proud` (how far the dome stands below the keel, as a fraction of its radius).
 
 ### Fittings
 
 | type | what it is | main keys |
 |---|---|---|
-| `tower` | plated tapering mast (Soviet pyramid, enclosed stealth mast) | `h w l taper lean platforms[[frac, overhang]] yards[[frac, span]] pole` |
+| `bulwark` | solid bulwark standing on the deck edge and following its curve, both sides; run to `t` 1 and it closes at the stem | `t [from, to]`, `h` (forward end), `h_aft`, `flare`, `sides` |
+| `tower` | plated tapering mast (Soviet pyramid, enclosed stealth mast) | `h w l taper lean platforms[[frac, overhang]] yards[[frac, span]] pole`; `faces {at, w, h, sides}` lets fixed array faces into its four sloping sides; `lattice_top {h, taper, bays, yards, pole}` stands a lattice on top |
 | `lattice` | open lattice mast | `h w l taper bays platforms yards pole` |
 | `pole`, `whips` | pole mast; whip aerials | `h r` / `n h gap` |
 | `radar_planar` | flat array(s) on a turning pedestal (Fregat "Top Plate", Type 382) | `w h ped tilt double` |
 | `radar_mesh` | big open-mesh antenna ("Top Pair", "Top Sail", SPS-49) | `w h ped double` |
 | `radar_bar` | small navigation / surface-search bar | `w ped` |
 | `radar_yagi` | long-wave dipole array (Type 517) | `w h n` |
-| `array_face` | fixed phased-array face on a bulkhead | `w h tilt cut` (use `yaw` 45 + `mirror`) |
+| `array_face` | fixed phased-array face on a bulkhead | `w h tilt cut` (use `yaw` 45 + `mirror`); positive `tilt` leans the face **back** |
 | `dome`, `ball` | radome on a drum; ball radome on a stalk | `r ped` |
-| `director` | fire-control director with dish | `r ped twin` |
-| `funnel` | funnel with black cap | `l w h rake taper uptakes[]` |
+| `director` | fire-control director | `r ped twin`; `style`: `dish` (default), `dome` (hemispherical illuminator: Front Dome, Type 345), `slab` (turret with a flat array face: Cross Sword, Tomb Stone, Flap Lid; `w h l`, `top` = span of a search antenna on its roof) |
+| `funnel` | funnel with black cap | `l w h rake taper uptakes[]`; `cant` = degrees leaning outboard (paired funnels) |
 | `gun` | gun house and barrel(s) | `w l h barrel cal twin round elev` |
-| `ciws` | close-in weapon | `style`: `ak630`, `kashtan`, `pantsir`, `730`, `1130`, `phalanx` |
-| `tubes` | inclined launch canisters | `n rows r len elev boxed` |
-| `vls` | field of launcher hatches | `rows cols cell gap round group group_gap` |
+| `ciws` | close-in weapon | `style`: `ak630`, `duet` (AK-630M-2), `kashtan`, `pantsir`, `palash`, `730`, `1130`, `phalanx`, `ram` (RAM / HHQ-10 box launcher; `cells` 8, 21 or 24) |
+| `tubes` | inclined launch canisters | `n rows r len elev`; `boxed` (square canisters) or `framed` (one box launcher with the muzzles showing: Rastrub, Moskit) |
+| `vls` | field of launcher hatches | `rows cols cell gap round group group_gap`; `cell_l` / `cell_w` for hatches that are not square |
 | `arm_launcher` | single / twin-arm missile launcher | `twin elev` |
 | `rbu`, `torpedo_tubes` | ASW rocket launcher; deck torpedo tubes | `n` |
 | `box`, `cyl` | plain shapes for anything else | `l w h` / `p0 p1 r`; `mat` |
