@@ -2117,6 +2117,24 @@ export const GEN_PLATFORMS = {
         "fingerprint": "3R95 CROSS SWORD"
       },
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 48,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -2133,11 +2151,39 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "POLINOM",
+        "name": "MGK-355 Polinom (Horse Jaw / Horse Tail) sonar suite",
+        "ref": "RU_SONAR_POLINOM",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "ZVEZDA",
+        "name": "MGK-365 Zvezda-M1 / Zvezda-2 (Ox Yoke / Ox Tail) sonar",
+        "ref": "RU_SONAR_ZVEZDA",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO3",
+        "id": "EO6",
         "name": "Lookouts / optical directors",
         "height": 47,
         "refRange": 26000,
@@ -2307,6 +2353,24 @@ export const GEN_PLATFORMS = {
         "fingerprint": "3R95 CROSS SWORD"
       },
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 40,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -2323,11 +2387,25 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "POLINOM",
+        "name": "MGK-355 Polinom (Horse Jaw / Horse Tail) sonar suite",
+        "ref": "RU_SONAR_POLINOM",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO6",
+        "id": "EO8",
         "name": "Lookouts / optical directors",
         "height": 39,
         "refRange": 26000,
@@ -2510,6 +2588,24 @@ export const GEN_PLATFORMS = {
         "fingerprint": "S-300FM TOMB STONE"
       },
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 40,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -2524,6 +2620,19 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "MINOTAVR",
+        "name": "Minotavr-ISPN-M towed array sonar",
+        "ref": "RU_SONAR_MINOTAVR",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 60000,
+        "towed": true
       },
       {
         "mode": "PASSIVE",
@@ -2687,6 +2796,24 @@ export const GEN_PLATFORMS = {
         "fingerprint": "3R41 TOP DOME"
       },
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 30,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -2703,11 +2830,39 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "PLATINA",
+        "name": "MGK-335 Platina (Bull Horn / Steer Hide) hull sonar",
+        "ref": "RU_SONAR_PLATINA",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 42000,
+        "activeRange": 22000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "ZARYA",
+        "name": "Zarya-M / Zarya-ME hull sonar complex",
+        "ref": "RU_SONAR_ZARYA",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO5",
+        "id": "EO8",
         "name": "Lookouts / optical directors",
         "height": 29,
         "refRange": 26000,
@@ -2841,6 +2996,24 @@ export const GEN_PLATFORMS = {
         "fingerprint": "3R90 FRONT DOME"
       },
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 24,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -2857,11 +3030,25 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "PLATINA",
+        "name": "MGK-335 Platina (Bull Horn / Steer Hide) hull sonar",
+        "ref": "RU_SONAR_PLATINA",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 42000,
+        "activeRange": 22000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO4",
+        "id": "EO6",
         "name": "Lookouts / optical directors",
         "height": 24,
         "refRange": 25000,
@@ -2979,6 +3166,24 @@ export const GEN_PLATFORMS = {
         "fingerprint": "3R95 CROSS SWORD"
       },
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 26,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -2995,11 +3200,25 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "POLINOM",
+        "name": "MGK-355 Polinom (Horse Jaw / Horse Tail) sonar suite",
+        "ref": "RU_SONAR_POLINOM",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO3",
+        "id": "EO5",
         "name": "Lookouts / optical directors",
         "height": 25,
         "refRange": 26000,
@@ -3116,6 +3335,24 @@ export const GEN_PLATFORMS = {
         "fingerprint": "3R95 CROSS SWORD"
       },
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 26,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -3132,11 +3369,25 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "POLINOM",
+        "name": "MGK-355 Polinom (Horse Jaw / Horse Tail) sonar suite",
+        "ref": "RU_SONAR_POLINOM",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO3",
+        "id": "EO5",
         "name": "Lookouts / optical directors",
         "height": 25,
         "refRange": 26000,
@@ -3301,6 +3552,33 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "ZARYA",
+        "name": "Zarya-M / Zarya-ME hull sonar complex",
+        "ref": "RU_SONAR_ZARYA",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "VINYETKA",
+        "name": "Vinyetka-EM LF active/passive towed array",
+        "ref": "RU_SONAR_VINYETKA",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 60000,
+        "towed": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
@@ -3413,6 +3691,23 @@ export const GEN_PLATFORMS = {
         "type": "RADAR",
         "emits": true,
         "scan": 4,
+        "id": "GARPUNB",
+        "name": "Garpun-B / Garpun-Bal (Plank Shave) active-passive target-designation radar",
+        "ref": "RU_RADAR_GARPUNB",
+        "height": 19,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "3TS-25 PLANK SHAVE"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
         "id": "MR90",
         "name": "MR-90 Orekh (Front Dome) Uragan / Shtil target illuminator",
         "ref": "RU_RADAR_MR90",
@@ -3426,6 +3721,24 @@ export const GEN_PLATFORMS = {
         ],
         "fireControl": true,
         "fingerprint": "3R90 FRONT DOME"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 19,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
       },
       {
         "mode": "PASSIVE",
@@ -3444,11 +3757,38 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "PLATINA",
+        "name": "MGK-335 Platina (Bull Horn / Steer Hide) hull sonar",
+        "ref": "RU_SONAR_PLATINA",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 42000,
+        "activeRange": 22000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "VINYETKA",
+        "name": "Vinyetka-EM LF active/passive towed array",
+        "ref": "RU_SONAR_VINYETKA",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 60000,
+        "towed": true
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO3",
+        "id": "EO7",
         "name": "Lookouts / optical directors",
         "height": 19,
         "refRange": 23000,
@@ -3580,6 +3920,24 @@ export const GEN_PLATFORMS = {
         "fingerprint": "3R95 CROSS SWORD"
       },
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 21,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -3596,11 +3954,25 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "ZVEZDA",
+        "name": "MGK-365 Zvezda-M1 / Zvezda-2 (Ox Yoke / Ox Tail) sonar",
+        "ref": "RU_SONAR_ZVEZDA",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO4",
+        "id": "EO6",
         "name": "Lookouts / optical directors",
         "height": 20,
         "refRange": 23000,
@@ -3665,6 +4037,24 @@ export const GEN_PLATFORMS = {
     "model": "escort_hull",
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 19,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -3685,7 +4075,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Lookouts / optical directors",
         "height": 19,
         "refRange": 23000,
@@ -3758,6 +4148,23 @@ export const GEN_PLATFORMS = {
         "type": "RADAR",
         "emits": true,
         "scan": 4,
+        "id": "GARPUNB",
+        "name": "Garpun-B / Garpun-Bal (Plank Shave) active-passive target-designation radar",
+        "ref": "RU_RADAR_GARPUNB",
+        "height": 17,
+        "refRange": 250000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "fingerprint": "3TS-25 PLANK SHAVE"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
         "id": "ZASLON",
         "name": "MF RLK Zaslon integrated-mast multifunction radar complex",
         "ref": "RU_RADAR_ZASLON",
@@ -3806,6 +4213,33 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "ZARYA",
+        "name": "Zarya-M / Zarya-ME hull sonar complex",
+        "ref": "RU_SONAR_ZARYA",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "MINOTAVR",
+        "name": "Minotavr-ISPN-M towed array sonar",
+        "ref": "RU_SONAR_MINOTAVR",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 60000,
+        "towed": true
       },
       {
         "mode": "PASSIVE",
@@ -3920,6 +4354,33 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ]
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "ZARYA",
+        "name": "Zarya-M / Zarya-ME hull sonar complex",
+        "ref": "RU_SONAR_ZARYA",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 52000,
+        "activeRange": 28000,
+        "emitPower": 1.3
+      },
+      {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "MINOTAVR",
+        "name": "Minotavr-ISPN-M towed array sonar",
+        "ref": "RU_SONAR_MINOTAVR",
+        "mode": "PASSIVE",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 60000,
+        "towed": true
       },
       {
         "mode": "PASSIVE",
@@ -4473,6 +4934,24 @@ export const GEN_PLATFORMS = {
         "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
       },
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 12,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -4489,11 +4968,25 @@ export const GEN_PLATFORMS = {
         ]
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "PLATINA",
+        "name": "MGK-335 Platina (Bull Horn / Steer Hide) hull sonar",
+        "ref": "RU_SONAR_PLATINA",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE"
+        ],
+        "passiveRange": 42000,
+        "activeRange": 22000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO2",
+        "id": "EO4",
         "name": "Lookouts / optical directors",
         "height": 11,
         "refRange": 19000,
@@ -4587,11 +5080,29 @@ export const GEN_PLATFORMS = {
         "fingerprint": "MR-352 CROSS DOME"
       },
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "VAYGACH",
+        "name": "MR-212 Vaygach (Palm Frond) navigation radar",
+        "ref": "RU_RADAR_VAYGACH",
+        "height": 18,
+        "refRange": 60000,
+        "emitPower": 0.32,
+        "domains": [
+          "SURFACE",
+          "MISSILE"
+        ],
+        "navRadar": true,
+        "fingerprint": "MR-212/201 PALM FROND"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM1",
+        "id": "ESM2",
         "name": "ESM intercept",
         "height": 22,
         "sensitivity": 0.9,
@@ -4606,7 +5117,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO2",
+        "id": "EO3",
         "name": "Lookouts / optical directors",
         "height": 18,
         "refRange": 22000,
@@ -4749,6 +5260,22 @@ export const GEN_PLATFORMS = {
     "model": "take",
     "softHvu": true,
     "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "NAV",
+        "name": "Navigation radar",
+        "height": 21,
+        "refRange": 40000,
+        "emitPower": 0.15,
+        "domains": [
+          "SURFACE"
+        ],
+        "navRadar": true,
+        "fingerprint": "COMMERCIAL NAV RADAR"
+      },
       {
         "mode": "PASSIVE",
         "type": "ESM",
@@ -5037,11 +5564,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SKAT3",
+        "name": "MGK-540 Skat-3 (Shark Gill) submarine sonar + towed array",
+        "ref": "RU_SONAR_SKAT3",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -5124,11 +5666,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SKAT3",
+        "name": "MGK-540 Skat-3 (Shark Gill) submarine sonar + towed array",
+        "ref": "RU_SONAR_SKAT3",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -5202,11 +5759,26 @@ export const GEN_PLATFORMS = {
         "needsShallow": true
       },
       {
+        "type": "SONAR",
+        "scan": 6,
+        "id": "SKAT3",
+        "name": "MGK-540 Skat-3 (Shark Gill) submarine sonar + towed array",
+        "ref": "RU_SONAR_SKAT3",
+        "mode": "DUAL",
+        "domains": [
+          "SUBSURFACE",
+          "SURFACE"
+        ],
+        "passiveRange": 18000,
+        "activeRange": 27000,
+        "emitPower": 1.3
+      },
+      {
         "mode": "PASSIVE",
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO1",
+        "id": "EO2",
         "name": "Periscope",
         "height": 6,
         "refRange": 14000,
@@ -7189,7 +7761,16 @@ export const GEN_PLATFORMS = {
     "hp": 123,
     "accelTime": 96,
     "turnRate": 0.048,
-    "model": "enemy_destroyer",
+    "model": "cn_cg_055",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 180
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -7373,7 +7954,16 @@ export const GEN_PLATFORMS = {
     "hp": 89,
     "accelTime": 88,
     "turnRate": 0.055,
-    "model": "enemy_destroyer",
+    "model": "cn_ddg_052d",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 157
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -7607,7 +8197,16 @@ export const GEN_PLATFORMS = {
     "hp": 90,
     "accelTime": 88,
     "turnRate": 0.053,
-    "model": "enemy_destroyer",
+    "model": "cn_ddg_052d",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 157
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -7822,7 +8421,16 @@ export const GEN_PLATFORMS = {
     "hp": 85,
     "accelTime": 87,
     "turnRate": 0.055,
-    "model": "enemy_destroyer",
+    "model": "cn_ddg_052c",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 155
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -8506,7 +9114,16 @@ export const GEN_PLATFORMS = {
     "hp": 61,
     "accelTime": 80,
     "turnRate": 0.064,
-    "model": "escort_hull",
+    "model": "cn_ffg_054a",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 134
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -8716,7 +9333,16 @@ export const GEN_PLATFORMS = {
     "hp": 74,
     "accelTime": 84,
     "turnRate": 0.059,
-    "model": "escort_hull",
+    "model": "cn_ffg_054b",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 147
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -8834,8 +9460,33 @@ export const GEN_PLATFORMS = {
     "hp": 34,
     "accelTime": 68,
     "turnRate": 0.08,
-    "model": "escort_hull",
+    "model": "cn_fsg_056a",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 90
+    },
     "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "NAV",
+        "name": "Navigation radar",
+        "height": 14,
+        "refRange": 40000,
+        "emitPower": 0.15,
+        "domains": [
+          "SURFACE"
+        ],
+        "navRadar": true,
+        "fingerprint": "COMMERCIAL NAV RADAR"
+      },
       {
         "mode": "PASSIVE",
         "type": "ESM",
@@ -8915,6 +9566,22 @@ export const GEN_PLATFORMS = {
     "turnRate": 0.08,
     "model": "escort_hull",
     "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "NAV",
+        "name": "Navigation radar",
+        "height": 6,
+        "refRange": 40000,
+        "emitPower": 0.15,
+        "domains": [
+          "SURFACE"
+        ],
+        "navRadar": true,
+        "fingerprint": "COMMERCIAL NAV RADAR"
+      },
       {
         "mode": "PASSIVE",
         "type": "ESM",
@@ -9192,6 +9859,22 @@ export const GEN_PLATFORMS = {
     "softHvu": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "NAV",
+        "name": "Navigation radar",
+        "height": 38,
+        "refRange": 40000,
+        "emitPower": 0.15,
+        "domains": [
+          "SURFACE"
+        ],
+        "navRadar": true,
+        "fingerprint": "COMMERCIAL NAV RADAR"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -9251,6 +9934,22 @@ export const GEN_PLATFORMS = {
     "softHvu": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "NAV",
+        "name": "Navigation radar",
+        "height": 28,
+        "refRange": 40000,
+        "emitPower": 0.15,
+        "domains": [
+          "SURFACE"
+        ],
+        "navRadar": true,
+        "fingerprint": "COMMERCIAL NAV RADAR"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -9309,7 +10008,16 @@ export const GEN_PLATFORMS = {
     "hp": 51,
     "accelTime": 117,
     "turnRate": 0.052,
-    "model": "enemy_submarine",
+    "model": "cn_ssn_093a",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 107
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -9395,7 +10103,16 @@ export const GEN_PLATFORMS = {
     "hp": 51,
     "accelTime": 117,
     "turnRate": 0.052,
-    "model": "enemy_submarine",
+    "model": "cn_ssn_093a",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 107
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -9481,7 +10198,16 @@ export const GEN_PLATFORMS = {
     "hp": 51,
     "accelTime": 117,
     "turnRate": 0.051,
-    "model": "enemy_submarine",
+    "model": "cn_ssn_093a",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 107
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -13464,6 +14190,22 @@ export const GEN_PLATFORMS = {
     "softHvu": true,
     "sensors": [
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "NAV",
+        "name": "Navigation radar",
+        "height": 33,
+        "refRange": 40000,
+        "emitPower": 0.15,
+        "domains": [
+          "SURFACE"
+        ],
+        "navRadar": true,
+        "fingerprint": "COMMERCIAL NAV RADAR"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
@@ -13522,6 +14264,22 @@ export const GEN_PLATFORMS = {
     "hvu": true,
     "softHvu": true,
     "sensors": [
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "NAV",
+        "name": "Navigation radar",
+        "height": 36,
+        "refRange": 40000,
+        "emitPower": 0.15,
+        "domains": [
+          "SURFACE"
+        ],
+        "navRadar": true,
+        "fingerprint": "COMMERCIAL NAV RADAR"
+      },
       {
         "mode": "PASSIVE",
         "type": "ESM",
@@ -14114,7 +14872,7 @@ export const GEN_PLATFORMS = {
       }
     ],
     "weapons": [],
-    "fireControlChannels": 0
+    "fireControlChannels": 2
   },
   "AEW_E2D": {
     "id": "AEW_E2D",

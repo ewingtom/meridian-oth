@@ -267,9 +267,7 @@ function spawnBlue(world, spec, scenario) {
       };
     }
     if (meta.role === 'HVU') hvus.push(u);
-    // Anti-ship rounds ride in the destroyers' cells as well as the flagship's.
-    if (h.cls === 'DDG_FLIGHT_IIA' && created.length) { u.mags.LRASM = 16; u.magsMax.LRASM = 16; }
-    if (h.cls === 'CVN_FORD') {
+    if (platform(h.cls).flightDeck?.catapults > 0) {
       // Aviation ordnance. The air wing draws from the ship's magazine, so this
       // is the real limit on how many anti-ship sorties she can fly.
       const load = { LRASM: 24, HARPOON: 16, AMRAAM: 96, SIDEWINDER: 48, MK54: 18, SONOBUOY: 400 };
@@ -656,7 +654,7 @@ export class Mission {
     }
     if (bestTq >= WEAPONS_QUALITY_TQ) {
       this.hint('CAN_SHOOT',
-        'Weapons quality on the SAG. LRASM will take eleven minutes to get there — whatever is holding that track has to keep holding it the whole way, or the missiles arrive at a memory.',
+        'Weapons quality on the SAG. Your missiles will take ten minutes or more to get there — whatever is holding that track has to keep holding it the whole way, or the missiles arrive at a memory.',
         { priority: 'FLASH' });
     }
     if (w.stats.asmFired >= 4 && w.stats.asmHit === 0 && now - this._firstStrikeAt > 900 && this._firstStrikeAt) {

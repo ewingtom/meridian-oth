@@ -517,6 +517,12 @@ function derivePlatform(id, m, weaponsOut) {
     if (!air && !haveEo) lines.push(sub
       ? { eo: 14000, name: 'Periscope', height: 6, domains: 'S', extra: { needsShallow: true } }
       : { eo: Math.round(clamp(14000 + mast * 320, 16000, 26000) / 1000) * 1000, name: 'Lookouts / optical directors', height: Math.round(mast * 0.7) });
+    if (!air && !sub && !lines.some(l => l.ref && (db.sensors.get(l.ref)?.category || '').startsWith('RADAR'))) {
+      // Every ship that goes to sea has a navigation set, whether or not anyone has published its name.
+      lines.push({ raw: { mode: 'ACTIVE', type: 'RADAR', emits: true, scan: 4, id: 'NAV', name: 'Navigation radar', height: Math.round(mast * 0.72),
+        refRange: 40000, emitPower: 0.15, domains: ['SURFACE'], navRadar: true, fingerprint: 'COMMERCIAL NAV RADAR' },
+        why: 'the class entry names no radar the database describes; a commercial-pattern navigation set is assumed (40 km, the legacy figure for auxiliaries)' });
+    }
     for (const x of m.addSensors || []) lines.push(x);
   }
   lines.forEach((ln, i) => { const out = deriveSensor(id, ln, rep, i); if (out) p.sensors.push(out); });
@@ -655,7 +661,7 @@ function derivePlatform(id, m, weaponsOut) {
       `**sourced** — \`fire_control.area_sam_channels\` = ${area ?? '—'}${point != null ? ` + \`point_defence_channels\` = ${point}` : ''}${isDatum(FC.area_sam_channels) ? ` [${FC.area_sam_channels.confidence}]` : ''}`]);
   } else {
     const hasSam = p.weapons.some(x => weaponsOut[x.id].category === 'SAM');
-    p.fireControlChannels = air ? (hasSam ? 2 : p.weapons.length ? 1 : 0) : sub ? 4 : hasSam ? 2 : 0;
+    p.fireControlChannels = air ? (hasSam || m.noLoad ? 2 : p.weapons.length ? 1 : 0) : sub ? 4 : hasSam ? 2 : 0;
     if (hasSam && !air) rep.gap('fireControlChannels', p.fireControlChannels, 'the entry gives no channel count; 2 assumed for a ship with missiles');
     else rep.abs('fireControlChannels', p.fireControlChannels, air ? 'targets one aircraft can prosecute at once' : sub ? 'fire-control solutions a submarine can hold at once' : 'no air-defence missiles');
   }

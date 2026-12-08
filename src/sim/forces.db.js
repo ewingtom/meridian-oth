@@ -52,6 +52,13 @@ const BLUE_HULL_NAMES = {
  * word. Aircraft get the reporting name their side would be called over the net.
  */
 export const HULL_NAMES = { ...GEN_HULL_NAMES, ...BLUE_HULL_NAMES };
+// American hulls are hailed with their prefix; the database stores the bare name.
+for (const [cls, pool] of Object.entries(GEN_HULL_NAMES)) {
+  const p = PLATFORMS[cls];
+  if (!p || p.nation !== 'US' || BLUE_HULL_NAMES[cls]) continue;
+  const prefix = p.auxiliary || /^T-/.test(p.type || '') ? 'USNS' : 'USS';
+  HULL_NAMES[cls] = pool.map(([name, hull]) => [`${prefix} ${name}`, hull]);
+}
 
 export const MERCHANT_NAMES = [
   'MV NORDIC AURORA', 'MV KESTREL TRADER', 'MV BALTIC PIONEER', 'MV STAR OF LEITH',
@@ -80,6 +87,26 @@ export const BLUE_CATALOGUE = [
   { cls: 'LPD', label: 'San Antonio LPD', role: 'HVU', max: 2, hint: 'The landing force. Cannot defend herself, cannot outrun anything.' },
   { cls: 'AOE', label: 'Lewis and Clark T-AKE', role: 'HVU', max: 2, hint: 'Replenishment. Without her you have four days of missiles and a parade.' },
   { cls: 'SSN_VIRGINIA', label: 'Virginia SSN', role: 'SUB', max: 2, hint: 'The unit they cannot find — and cannot be reached quickly either.' },
+  // The rest of the fleet, from the database. Hints are the first sentence of each class's own entry.
+  ...[
+    ['US_CG_TICONDEROGA', 'Ticonderoga CG', 'ESCORT', 1, 2],
+    ['US_DDG_BURKE_III', 'Burke Flight III DDG', 'ESCORT', 1, 3],
+    ['US_DDG_BURKE_I', 'Burke Flight I DDG', 'ESCORT', 1, 3],
+    ['US_DDG_ZUMWALT', 'Zumwalt DDG', 'ESCORT', 1, 2],
+    ['US_LCS_FREEDOM', 'Freedom LCS', 'ESCORT', 0, 3],
+    ['US_LCS_INDEPENDENCE', 'Independence LCS', 'ESCORT', 0, 3],
+    ['US_CVN_NIMITZ', 'Nimitz-class carrier', 'INNER', null, 2],
+    ['US_LHA_AMERICA', 'America LHA', 'HVU', null, 2],
+    ['US_LHD_WASP', 'Wasp LHD', 'HVU', null, 2],
+    ['US_LSD_WHIDBEY', 'Whidbey Island LSD', 'HVU', null, 2],
+    ['US_TAO_LEWIS', 'John Lewis T-AO', 'HVU', null, 2],
+    ['US_TAOE_SUPPLY', 'Supply T-AOE', 'HVU', null, 2],
+    ['US_SSN_VIRGINIA_V', 'Virginia Block V SSN', 'SUB', null, 2],
+    ['US_SSN_LA', 'Los Angeles SSN', 'SUB', null, 2],
+    ['US_SSN_SEAWOLF', 'Seawolf SSN', 'SUB', null, 1],
+  ].filter(([cls]) => PLATFORMS[cls]).map(([cls, label, role, screen, max]) => ({
+    cls, label, role, max, ...(screen != null ? { screen } : {}), hint: firstSentence(PLATFORMS[cls].role || PLATFORMS[cls].display),
+  })),
 ];
 
 /**

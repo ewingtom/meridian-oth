@@ -507,7 +507,7 @@ function clampAO(v) {
 /** Short tags, so a crowded screen still reads. */
 const SHORT = {
   DDG_FLIGHT_IIA: 'DDG', FFG_CONSTELLATION: 'FFG', CVN_FORD: 'CVN',
-  LPD: 'LPD', AOE: 'AOE', SSN_VIRGINIA: 'SSN',
+  LPD: 'LPD', AOE: 'T-AKE', SSN_VIRGINIA: 'SSN',
 };
 
 /** Drawn for orientation only — the real ones come from the scenario. */
