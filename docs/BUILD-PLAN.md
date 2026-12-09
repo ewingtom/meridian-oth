@@ -1,0 +1,199 @@
+# Build plan
+
+The working plan for turning the comparison with other games into changes. This is the file to come back to: each item has a status, what "done" means, and where it attaches. Update the status line when an item lands.
+
+- Source of the items: `docs/ACTION-PLAN.md` (sizes and reasons) and `docs/REVIEW-AGAINST-REFERENCE-GAMES.md` (file, function and line for every finding).
+- Two items are expanded here beyond the action plan, at the owner's request: the opponent (phase 6, item 6.1) and links with jamming (phase 6, item 6.2).
+- Sizes are estimates for one developer who knows the code.
+
+## Working rules
+
+- Branch `real-fleets-database`. Small commits, one item or a few related items each. Nothing pushed unless asked.
+- After every item: `node scripts/game-data-check.mjs`, `node scripts/sim-smoke.mjs 30 RU CN`, `npx vite build`, and a look at the change in the running game.
+- Anything the game shows as a number that is not from the database is labelled a game assumption.
+- Keep `PROGRESS.md` current.
+
+Status marks: `[ ]` not started, `[~]` in progress, `[x]` done, `[!]` blocked (say why).
+
+## Status at a glance
+
+| Phase | What | Items | Size | Status |
+|---|---|---|---|---|
+| 1 | First ten minutes | 8 | about 4 days | in progress |
+| 2 | The debrief explains | 4 | about 5 days | not started |
+| 3 | Repeatable sorties and what they unlock | 5 | about 2 weeks | not started |
+| 4 | Only show what is known | 4 | about 2 weeks | not started |
+| 5 | The course | 6 | about 4 weeks | not started |
+| 6 | Depth: opponent, links and jamming, replay, campaign | 5 | 3 months or more | not started |
+
+---
+
+## Phase 1: the first ten minutes
+
+Cheap fixes to what a newcomer meets first. None depends on anything else.
+
+- [ ] **1.1 Missions in order, with difficulty and length shown** (C4). Order the mission list easiest to hardest. Default to the first. Show each mission's existing difficulty text and its length on the card. Remember the last mission chosen.
+  - Where: `scenarios.db.js` (order), `main.js` (`missionId` default, `_buildMissionPicker`).
+  - Done when: a fresh browser opens on the shortest mission; every card shows difficulty and length; reloading keeps the last choice.
+- [ ] **1.2 The clock stops when a panel is open** (C5). Pause while the manual, the firing panel, the flight-deck panel or the save panel is open, and restore the earlier speed on close. Start each mission at 1×. Restore the earlier speed after a raid alert has slowed it.
+  - Where: `main.js` (`openEncyclopedia`, the raid handler, mission start), `Hud.js` (`openEngage`, `openDeck`, `openSaves`).
+  - Done when: opening any of the four panels at 32× leaves the game clock unchanged until it is closed.
+- [ ] **1.3 Objectives panel** (C6). Click the objective line to open a list of every goal with its explanation, a done mark and the time remaining. Put the same list in the briefing.
+  - Where: `Hud.js` (`update`), `main.js` (`_fillBrief`), `index.html`.
+  - Done when: every scored goal is visible before and during play, and the time limit counts down.
+- [ ] **1.4 Controls taught accurately** (C7). Correct the help line that says number keys set the time. Announce when a key press changes a ship's emission state.
+  - Where: `main.js` (`_fillHelp`, `_key`).
+- [ ] **1.5 Setup screen shows the selected mission's objective** (C16).
+  - Where: `SetupScreen.js` (`draw`), the spec passed in from `main.js`.
+- [ ] **1.6 No symbol before a sensor has measured a contact** (C8). The reviewer reproduced this as a bug.
+  - Where: `TacticalOverlay.js` (`_drawTracks`).
+- [ ] **1.7 Bearing-only contacts listed and announced like any other** (C10).
+  - Where: `Hud.js` (`_contacts`, header count), `Sensors.js` (`_contribute`).
+- [ ] **1.8 A one-line caution when firing on a poor or unidentified contact** (C15).
+  - Where: `Hud.js` (`confirmEngage`).
+
+## Phase 2: the debrief explains
+
+Most of the teaching value of a full replay for about a tenth of the work.
+
+- [ ] **2.1 Debrief ledgers** (C1). What became of every missile on each side; who first detected whom, when and with what; the cause of each loss; forecast against result for each salvo; interceptors used; a section in the opponent's own words from his decision log.
+  - Where: `World.js` (events, `stats`), `Ordnance.js` (results), `AI.js` (log), `main.js` (`showDebrief`).
+  - Done when: after any sortie the player can say why each salvo did what it did and how each loss came about, from the debrief alone.
+- [ ] **2.2 One result line per salvo during play** (C11). Printed when the last weapon of a salvo is gone. A sinking is announced only if the target is held. The "weapons in flight" marker clears.
+  - Where: `World.js`, `Ordnance.js`, `Hud.js`.
+- [ ] **2.3 "View chart" at the debrief** (C18). Lifts the fog on the final plot: true positions, and on a toggle the opponent's picture.
+  - Where: `main.js`, `TacticalOverlay.js`.
+- [ ] **2.4 No refilling of missile cells at sea** (C13). Replenishment gives fuel, decoys and gun rounds only; the supply ship must be alive and alongside.
+  - Where: `World.js`, `Signals.js`. Re-test every mission: this makes them harder.
+
+## Phase 3: repeatable sorties, and what they unlock
+
+- [ ] **3.1 A sortie is exactly repeatable from its seed** (B1). Fixed simulation step independent of frame rate. Every random stream seeded from the sortie seed. No unseeded random calls in `src/sim`. A headless test that runs one seed twice and compares the final state.
+  - Where: `main.js` frame loop, `World.step`, random sources in `Ordnance.js`, `Defense.js`, `Sensors.js`, `Unit.js`; new `scripts/sim-determinism.mjs`.
+  - Done when: the test passes for every mission against both navies.
+- [ ] **3.2 Run it again, and change one thing** (C2). "Run It Again" keeps seed and setup. Seed printed on the debrief and carried in the address. "Same sea, change one thing" opens setup pre-filled. Setup gains levers for patrol aircraft, early-warning aircraft and weather.
+- [ ] **3.3 Results kept** (C3). Best rank on each mission card, par values per mission, last five runs, a "next operation" button.
+- [ ] **3.4 Replay from a decision** (C19). Save automatically when each staff decision opens; "replay from here" on the debrief.
+- [ ] **3.5 Daily seeded sortie and a link to share** (C20).
+
+## Phase 4: only show what is known
+
+- [ ] **4.1 Alerts come from what is held** (C9). The raid banner, the phase indicator and the shadower pin use the player's contacts, not the true state.
+- [ ] **4.2 Forecast for the all-ships strike button**, with arm-then-fire (C12).
+- [ ] **4.3 The forecast before firing is the simulation's own rule** (B5). One shared function for the defence arithmetic; the same shooter list and timing the salvo will really use; error at arrival from the full estimate; only what the player's picture holds, with assumed values labelled.
+  - Done when: a headless test fires 200 seeded salvos and the forecast's expected hits fall within the spread of results.
+- [ ] **4.4 The 3D view shows only what has been detected** (B3). Opposing units and weapons appear in the scene only while held. The inset camera opens only on the player's own launches or on units held. The unrestricted view is kept for the debrief.
+
+## Phase 5: the course
+
+- [ ] **5.1 Coaching in every mission, and a newcomer or purist setting** (B7). General advice on everywhere, mission-specific advice per mission, important advice as a card that slows the clock the first time. One setting at setup controls coaching, forecasts and opponent difficulty (see 6.1).
+- [ ] **5.2 A ladder of short drills** (B2). Start with five of 10 to 15 minutes, one idea each, with per-mission lists of which staff signals fire and which controls show, and one mission-specific line at the top of each debrief. `docs/c5isrt/proposal-curriculum.md` is the fuller seventeen-drill version; these five are its first step.
+- [ ] **5.3 A "Doctrine" tab in the manual** (C14), one page per core idea, linked from coaching and the debrief.
+- [ ] **5.4 The chain as a strip on the contact panel** (B8). Six cells, each naming who supplies it, using shape and text as well as colour.
+- [ ] **5.5 What a found contact can do, and when** (B9). Reach rings for identified contacts, a dashed generic ring otherwise, time-to-arrival on inbound weapons held.
+- [ ] **5.6 Map details** (C17). Rings and arrows true to scale, own reach ring, order preview, what an identification rests on, intelligence boxes that visibly age.
+
+---
+
+## Phase 6: depth
+
+### 6.1 The opponent: doctrine-driven, with adjustable difficulty (expands B6)
+
+**Aim.** An opposing commander who fights the way his navy is described as fighting, makes his own decisions from his own picture, can win, differs from sortie to sortie, and can be set from forgiving to expert. Difficulty changes his judgement, never his information or his equipment.
+
+**What exists.** One `RedCommander` in `AI.js` with one plan, fixed thresholds, a capped salvo and a fixed wait between waves. He picks his main target from the true state of the player's force, which has to go. He keeps a decision log that nothing displays.
+
+**Design.**
+
+1. **His own picture only.** Every decision reads his contact table and nothing else. This is the precondition for everything below and for an honest debrief.
+2. **Doctrine as data.** A doctrine is a named set of preferences and thresholds in one file (`src/sim/doctrine.db.js`), not code:
+   - how he searches (which scouts, how far forward, whether they radiate);
+   - how sure he must be before he commits (contact quality, identification, how many confirming sources);
+   - how he strikes (one mass from one direction, or several groups timed to arrive together; how much he holds back);
+   - how he protects himself (emission discipline, stand-off distance, when he withdraws);
+   - whether he uses merchant traffic and decoys to hide.
+   Each navy gets two or three doctrines written from the open literature in `docs/c5isrt/notes/adversary.md`, described at the level of concept and stated as an interpretation. Four generic styles (hunter, ambusher, defender, gambler) are available to any navy. The doctrine is drawn from the seed or chosen at setup, named in the briefing as an intelligence estimate that may be wrong, and confirmed in the debrief.
+3. **Decisions by scoring plans.** On a decision cycle he lists the plans open to him (search, shadow, strike now, strike when better informed, set an ambush, hide, screen, withdraw), scores each from his picture using the doctrine's weights and a quick forecast with the same arithmetic the player's forecast uses (4.3), and takes the best. He records the reason for each choice in plain words for the debrief (2.1).
+4. **Looking ahead (the top two difficulty levels).** Before a major commitment he tries his two best plans forward for a few minutes in a copy of the simulation, built from his picture and not from the truth, and keeps the better. This needs 3.1.
+5. **Adapting within a sortie (top level only).** He notices the player's habits (always radiating after a signal, always striking from the same direction) and shifts his weights.
+6. **Difficulty, five levels.** One dial at setup (5.1). It changes:
+   - how often he reviews his decisions (reaction time);
+   - how well he judges the quality of his own information (a novice fires on poor contacts or waits too long);
+   - how well his groups coordinate their timing;
+   - how disciplined his emissions are;
+   - whether he uses deception;
+   - how often he takes the second-best plan;
+   - whether he looks ahead and adapts (items 4 and 5).
+   It never gives him information he has not detected, better weapons, or better luck.
+7. **He can win.** Every mission has a way for the player to lose to him. His salvo size comes from the doctrine, not a fixed cap.
+
+**Order of work.**
+
+- [ ] 6.1a His own picture only; decision log shown in the debrief. (3 days)
+- [ ] 6.1b Doctrine file and four generic styles; named in briefing and debrief. (4 days)
+- [ ] 6.1c Plan scoring replaces the fixed sequence; reactive behaviours. (6 days)
+- [ ] 6.1d Difficulty dial. (3 days)
+- [ ] 6.1e Navy-specific doctrines from the research notes. (3 days)
+- [ ] 6.1f Looking ahead and adapting. (5 days; needs 3.1)
+- [ ] 6.1g A scripted player for testing (`scripts/blue-autopilot.mjs`), so balance can be measured headless. (3 days; wanted before 6.1c)
+
+**Done when.** Against the scripted player, over 50 seeds per cell, the opponent's win rate rises with each difficulty level for every doctrine; the same seed gives the same decisions; nothing in `AI.js` reads the true state of the player's force; the debrief names his doctrine and gives his reasons.
+
+**Open question for the owner.** "AI-driven" is built here as a planning opponent that runs inside the game, offline and repeatably. A commander written by a language model at run time is possible as a later experiment, but it would need a network service and a key, would cost money per sortie, and would not be repeatable from a seed.
+
+### 6.2 Links, and jamming of communications and data links (expands B4)
+
+**Aim.** Information has to travel to be shared, the paths it travels on can fail, and either side can attack them. The player should feel the difference between holding a contact and being able to tell anyone.
+
+**What exists.** One contact table per side that every sensor writes into at once. A per-unit transmit flag that depends on its emission state and affects only updates to missiles in flight. Nothing can interrupt a link.
+
+**Design.** Everything here is a game model of the idea, not of any real system. Real figures for link ranges, capacities and resistance to interference are not public; every number is a labelled game assumption, and the model card says so.
+
+1. **Reports travel.** A unit that is not transmitting keeps what it sees to itself ("local holds") and passes it on when it transmits again. The flagship's picture is what has reached it.
+2. **Paths.** Three kinds of path, each with a simple rule:
+   - line of sight between units, limited by the horizon, fast;
+   - relay through an aircraft, which extends line of sight while the aircraft is up;
+   - long-haul (beyond the horizon), slower, and available only to units fitted for it.
+   A report reaches the shared picture if some path connects its holder to the flagship. Each path has a state: up, degraded (reports arrive late) or down.
+3. **Weapons in flight.** A mid-course update needs a path from a unit holding the target to the weapon. Lose the path and the weapon flies on its last information.
+4. **Jamming.** A unit fitted for it (from the database's electronic-warfare entries) can interfere with one kind of path over an area. The effect falls off with distance and is overcome at short range. It turns paths inside the area from up to degraded or down. Two costs make it a decision and not a button: the jammer is itself a strong emitter that can be found and attacked, and it affects the user's own links in the same area unless planned around.
+5. **Both sides.** The opponent's doctrine (6.1) decides whether and when he jams; the player can jam his links, including the one that updates his missiles in flight.
+6. **What the player sees.** Link lines on the map, drawn by state. Local holds marked "not on net" when their unit is selected. "Link degraded, cause unknown" until the jammer is itself detected, then named. The chain strip (5.4) shows which path each step depends on.
+7. **What the player can do about it.** Reroute through a relay, close the distance, find and remove the jammer, or rely on orders given in advance: each unit can carry a short standing instruction for loss of contact (continue, hold, withdraw, weapons tight).
+8. **Not modelled.** Cyber effects, waveforms, frequencies, power budgets and message formats. Stated on the model card.
+
+**Order of work.**
+
+- [ ] 6.2a Local holds: silent units do not share until they transmit. (4 days)
+- [ ] 6.2b Paths and their states; link lines on the map; mid-course updates need a path. (5 days)
+- [ ] 6.2c Standing instructions for loss of contact. (3 days)
+- [ ] 6.2d Jamming by the player and by the opponent. (6 days)
+- [ ] 6.2e Two drills: LINK DOWN and JAMMED (extends 5.2). (3 days)
+
+**Done when.** A headless test shows a silent unit's contact absent from the flagship's picture until it transmits; cutting the only path stops mid-course updates; a jammer inside range degrades the path and is detectable while it does; every mission still plays with links at their defaults; "purist" and "newcomer" settings (5.1) switch the whole model on and off.
+
+**Decision for the owner.** This changes how the game plays more than anything else on the list. The plan makes it part of the purist setting and off for newcomers until the drills in 6.2e have been played.
+
+### 6.3 Review replay with three layers (A1)
+
+- [ ] Recorder, review screen, time slider, toggle between the player's picture, the opponent's picture and the truth. Built on 2.3. (3 to 4 weeks)
+
+### 6.4 Campaign with carried-over consequences (A2)
+
+- [ ] Three to five missions chained, with magazines, aircraft and damage carried between them and one port call. Needs 2.4 and 3.1. (2 to 3 weeks)
+
+### 6.5 Playing the other side (A3)
+
+- [ ] Last, if at all. (4 weeks or more)
+
+---
+
+## Not in this plan
+
+- The two review lenses that never ran (assists, difficulty, accessibility and pace; the earlier write-up's recommendations).
+- The remaining database work listed in `PROGRESS.md`.
+- Aesthetics, paused at the owner's request.
+
+## Log
+
+Newest at the bottom. One line per item landed: date, item, commit.
