@@ -37,7 +37,10 @@ export function missionContext(w, m) {
     hvus: w.units.filter(u => u.side === SIDE.BLUE && u.hvu),
     bestTq: sagTracks.reduce((a, t) => Math.max(a, t.tq), 0),
     subTq: subTracks.reduce((a, t) => Math.max(a, t.tq), 0),
-    inbound: w.weapons.filter(o => o.alive && o.side === SIDE.RED && o.category === 'ASM').length,
+    // What the player's picture holds inbound, not what is truly in the air: the phase shown in
+    // the top bar and the staff's raid advice follow the plot.
+    inbound: w.heldInbound(SIDE.BLUE).missiles,
+    inboundTorpedoes: w.heldInbound(SIDE.BLUE).torpedoes,
     elapsed: w.time - m.startedAt,
   };
 }
@@ -251,7 +254,7 @@ export const SCENARIOS = [
         check: (w, m, c) => c.blueShips.every(u => u.alive) },
     ],
     phase: (w, m, c) => {
-      if (c.inbound > 0 || w.weapons.some(o => o.alive && o.category === 'TORPEDO' && o.side === SIDE.RED)) return 'DEFEND';
+      if (c.inbound > 0 || c.inboundTorpedoes > 0) return 'DEFEND';
       if (m.done('KILL')) return 'COMPLETE';
       if (!m.done('DETECT')) return 'SEARCH';
       if (!m.done('HOLD')) return 'DEVELOP';

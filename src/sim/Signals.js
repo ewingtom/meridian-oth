@@ -830,18 +830,31 @@ export const GENERATORS = [
   {
     kind: 'SHADOWER', cooldown: 18 * MIN,
     check(sys, w, now) {
+      // Raised from the player's own picture: an air contact they hold near the force that is in
+      // fact the opposing patrol aircraft. It used to be raised from the aircraft's true position
+      // whether or not anything held it, and the pin on the plot marked that true position.
       const g = w.blueGuide;
-      const bear = w.units.find(u => u.alive && u.side === SIDE.RED && u.isAir
-        && Math.hypot(u.x - g.x, u.z - g.z) < 130000);
-      if (!bear) return null;
-      const nm = (Math.hypot(bear.x - g.x, bear.z - g.z) / NM).toFixed(0);
+      const table = w.picture(SIDE.BLUE);
+      if (!table) return null;
+      const trk = table.list.find((t) => {
+        if (t.faded || t.domain !== DOMAIN.AIR || now - t.lastUpdate > 120) return false;
+        if (Math.hypot(t.x - g.x, t.z - g.z) >= 130000) return false;
+        const u = w.units.find(x => x.id === t.truthId);
+        return !!(u && u.alive && u.side === SIDE.RED && u.isAir);
+      });
+      if (!trk) return null;
+      const nm = (Math.hypot(trk.x - g.x, trk.z - g.z) / NM).toFixed(0);
+      const brg = String(Math.round(((Math.atan2(trk.x - g.x, trk.z - g.z) * 180 / Math.PI) + 360) % 360)).padStart(3, '0');
+      const who = trk.identity === IDENT.HOSTILE
+        ? `A ${w.scenario.lex.ADJ} ${w.scenario.lex.MPA}, track ${trk.id},`
+        : `Air contact ${trk.id}, not yet identified but flying like a ${w.scenario.lex.MPA},`;
       return new Signal({
-        kind: 'SHADOWER', from: 'TF-44 TAO', unit: bear, priority: 'FLASH', opened: now,
-        subject: 'HOSTILE MARITIME PATROL AIRCRAFT SHADOWING',
-        text: `A ${w.scenario.lex.ADJ} ${w.scenario.lex.MPA} is holding station ${nm} miles off our starboard quarter. He is not here to look at the weather — he is a targeting cue for a cruiser we have not found yet.`,
+        kind: 'SHADOWER', from: 'TF-44 TAO', track: trk, priority: 'FLASH', opened: now,
+        subject: 'MARITIME PATROL AIRCRAFT SHADOWING',
+        text: `${who} is holding station ${nm} miles from the guide, bearing ${brg}. He is not here to look at the weather — he is a targeting cue for a cruiser we have not found yet.`,
         detail: 'Killing him means going active with fire control, which tells the SAG exactly where you are. Leaving him means the SAG shoots first.',
         window: 240,
-        pin: { x: bear.x, z: bear.z },
+        pin: { x: trk.x, z: trk.z },
         choices: [
           {
             key: 'ENGAGE', label: 'TAKE THE SHOT',
@@ -850,8 +863,8 @@ export const GENERATORS = [
             apply(world, sig) {
               const shooter = blueCombatants(world)
                 .filter(u => u.ammo('SM2') > 0)
-                .sort((a, b) => Math.hypot(a.x - sig.unit.x, a.z - sig.unit.z)
-                  - Math.hypot(b.x - sig.unit.x, b.z - sig.unit.z))[0];
+                .sort((a, b) => Math.hypot(a.x - sig.track.x, a.z - sig.track.z)
+                  - Math.hypot(b.x - sig.track.x, b.z - sig.track.z))[0];
               if (!shooter) return;
               shooter.ordered.emcon = EMCON.FULL;
               shooter.ordered.roe = ROE.FREE;

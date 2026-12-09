@@ -257,3 +257,14 @@ All five items of phase 3 in `docs/BUILD-PLAN.md`.
 Limits, also written in the plan: a watch restored from a save is not an identical continuation (the random stream positions are not saved); par is one figure for all missions until there is a scripted player to measure each; a shared link does not carry a setup the player edited.
 
 Checked: `game-data-check` 0 errors; the headless runs; the repeatability test; the game builds; in the browser a full IRON RAIN sortie to its debrief, Run It Again (same seed), Replay From Here (clock back at the signal, the signal open again), Change One Thing (setup open on the same seed, early-warning aircraft removed and a gale held, both present in the sortie that followed), Today's Sortie (straight to the briefing), 1× and 64× keeping time at 59 frames a second, no frame errors.
+
+### 2026-12-08, later still — phase 4: only show what is known
+
+Three of the four items in phase 4 of `docs/BUILD-PLAN.md`; the fourth is blocked.
+
+- **Alerts come from what you hold.** The raid banner, the DEFEND phase in the top bar, the staff's raid advice and the shadower signal now come from the player's own picture. Before, the banner appeared with the exact count the moment the opposing side fired, at any range, while the plot was still empty.
+- **Alpha strike is two presses with its own forecast.** The first press shows rounds by type, arrival time, expected leakers and hits, and which units it empties; the second fires.
+- **The 3D view shows only what is held.** Opposing and neutral units, their weapons, and their smoke, flashes and sounds appear in the scene and the inset camera only while the player's picture holds them. Everything is shown after the sortie.
+- **Blocked: 4.3** (the forecast uses the simulation's own rule and only what the player holds). It is the same change as one in the code audit's list whose fix attempt was stopped by the model safety filter, so it was not attempted. The alpha forecast reuses the existing estimate and shares its fault.
+
+Checked: `game-data-check` 0 errors; all 20 headless runs ok; the repeatability test passes for all ten; the game builds. In the browser: IRON RAIN raised the banner with 8 held of 12 in the air and then "raid count now 12"; in NORTH ANCHOR (cold) the camera placed on an undetected cruiser showed empty sea, and the same view with the debrief rule on showed the ship; the alpha button armed without firing, showed its forecast, fired 56 on the second press, and the forecast reached the ledger. Headless: the shadower check returns a signal naming the held track with the pin on the track. Not confirmed by a clean screenshot: the armed alpha panel (the preview pane was in the background and its screenshots were stale; its layout was read from the page instead). Not seen in play: the shadower signal card itself.

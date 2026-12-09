@@ -1354,17 +1354,116 @@ export class Hud {
     // The alpha-strike button. Deliberately sitting next to the per-weapon
     // controls so the comparison is unavoidable: four rounds of one type, or
     // everything you own arriving in the same ten seconds.
-    const alphaCount = this._alphaCount(e.track);
-    const alpha = el('button', 'act danger',
-      `Alpha strike — commit all ${alphaCount} rounds in range`);
+    //
+    // Two presses. The first arms it and shows the forecast for THIS strike: how many rounds,
+    // when they arrive, how many should get through and hit, and which ships it leaves with no
+    // anti-ship rounds. Until now one press emptied every magazine in the force while the only
+    // forecast on screen was for the smaller salvo on the slider above.
+    const alphaCount = this.game.alphaPlan(e.track).total;
+    const idle = `Alpha strike — all ${alphaCount} rounds in range · press to see the forecast`;
+    const alpha = el('button', 'act danger', idle);
     alpha.disabled = alphaCount <= 0;
+    const alphaBox = el('div', 'solution alpha-forecast');
+    alphaBox.style.display = 'none';
+    let armed = null, disarmT = 0;
+    const disarm = () => {
+      armed = null; clearTimeout(disarmT);
+      alpha.textContent = idle; alpha.classList.remove('armed'); alphaBox.style.display = 'none';
+    };
     alpha.onclick = () => {
+      if (!armed) {
+        armed = this._alphaForecast(e.track);
+        if (!armed.total) { disarm(); return; }
+        alphaBox.innerHTML = armed.html;
+        alphaBox.style.display = '';
+        alpha.textContent = `Confirm alpha strike — fire all ${armed.total} rounds`;
+        alpha.classList.add('armed');
+        alphaBox.scrollIntoView?.({ block: 'nearest' });
+        clearTimeout(disarmT);
+        disarmT = setTimeout(disarm, 20000);     // an armed button left alone stands down
+        return;
+      }
+      const forecast = armed;
+      clearTimeout(disarmT);
       const res = this.game.alphaStrike(e.track);
+      if (res.fired && res.salvoId) {
+        this.world.noteForecast?.(res.salvoId, { hits: forecast.hits, leakers: forecast.leakers, pAcquire: forecast.pAcquire, salvo: forecast.total });
+      }
       this.closeEngage();
       this.pushAlert(res.fired ? `ALPHA STRIKE — ${res.fired} ROUNDS COMMITTED` : 'NOTHING IN RANGE', 'warn', 4);
     };
     body.appendChild(alpha);
+    body.appendChild(alphaBox);
     this._engageSolution();
+  }
+
+  /**
+   * The chance one round finds the target when it gets there, from the track's error grown over
+   * the flight against the width the seeker searches. Shared by the single-weapon solution and
+   * the alpha-strike forecast so the two cannot disagree.
+   */
+  _acquire(t, d, tof) {
+    const now = this.world.time;
+    const q = t.domain === DOMAIN.SURFACE ? 0.7 : t.domain === DOMAIN.AIR ? 26 : 0.35;
+    const grown = Math.sqrt(t.P[0] + (q * Math.pow(tof, 3)) / 3);
+    const basket = d.seekerWidth || 12000;
+    const custody = t.linked && (now - t.lastUpdate) < 60;
+    const midcourse = d.datalink && custody;
+    // Effective aim error: mid-course updates keep refreshing it, so the error
+    // that matters is the error at the LAST update, not at launch.
+    const effective = midcourse ? Math.sqrt(t.P[0] + (q * Math.pow(60, 3)) / 3) : grown;
+    const pAcquire = clamp(1 - Math.exp(-Math.pow(basket / Math.max(300, effective * 1.6), 1.6)), 0.02, 0.97);
+    return { pAcquire, effective, basket, midcourse };
+  }
+
+  /**
+   * The forecast for an alpha strike: every anti-ship round in range, arriving together.
+   *
+   * Built from the same list the strike will fire (game.alphaPlan) and the same estimates the
+   * single-weapon solution uses, applied to the whole raid: the defence held in company has one
+   * capacity, and every round of every type counts against it at once.
+   */
+  _alphaForecast(track) {
+    const { plan, slowest, total } = this.game.alphaPlan(track);
+    if (!total) return { total: 0 };
+    const kinds = new Map();
+    for (const p of plan) {
+      const k = kinds.get(p.id) || { d: weapon(p.id), n: 0, tof: 0 };
+      k.n += p.n; k.tof = Math.max(k.tof, p.tof);
+      kinds.set(p.id, k);
+    }
+    // The defence's capacity depends on the round (height and speed set how long it is exposed),
+    // so for a mixed raid take each type's figure in proportion to its share of the raid.
+    let capacity = 0, label = 'none held';
+    for (const k of kinds.values()) {
+      const est = this._estimateLeakers(track, total, k.d);
+      capacity += (est.capacity || 0) * (k.n / total);
+      if (est.capacity) label = est.label.replace(/ · .*/, '');
+    }
+    const leakers = Math.max(0, total - capacity);
+    let hits = 0, pSum = 0;
+    for (const k of kinds.values()) {
+      const a = this._acquire(track, k.d, k.tof);
+      hits += leakers * (k.n / total) * a.pAcquire * (k.d.pkTerminal || 0.7);
+      pSum += a.pAcquire * k.n;
+    }
+    const pAcquire = pSum / total;
+    const ships = [...new Set(plan.map(p => p.u.name))];
+    const mix = [...kinds.values()].map(k => `${k.n} × ${k.d.name}`).join(', ');
+    const col = (v, good, warn) => (v >= good ? 'var(--good)' : v >= warn ? 'var(--warn)' : 'var(--danger)');
+    const html = `
+      <div class="row"><span class="k">This strike</span><span class="v">${total} rounds from ${ships.length} ${ships.length === 1 ? 'unit' : 'units'}</span></div>
+      <div class="row"><span class="k">Rounds</span><span class="v">${mix}</span></div>
+      <div class="row"><span class="k">All arrive together in</span><span class="v">${fmt.dur(slowest + 45)}</span></div>
+      <div class="row"><span class="k">Track quality now</span><span class="v" style="color:${tqBand(track.tq).color}">TQ${track.tq} · ±${(track.sigma / NM).toFixed(1)} nm</span></div>
+      <div class="row"><span class="k">P(acquire) per round</span><span class="v">${Math.round(pAcquire * 100)}%</span></div>
+      <div class="row"><span class="k">Hostile air defence</span><span class="v">${capacity ? `${label} · ~${Math.round(capacity)} rds capacity` : 'none held'}</span></div>
+      <div class="row"><span class="k">Expected leakers</span><span class="v" style="color:${col(leakers, 4, 1.5)}">${leakers.toFixed(1)} of ${total}</span></div>
+      <div class="row"><span class="k">Expected hits</span><span class="v" style="color:${col(hits, 1.5, 0.7)}">${hits.toFixed(1)}</span></div>
+      <div class="warnline">⚠ Leaves no anti-ship rounds aboard: ${ships.join(', ')}. There is no reload at sea.</div>
+      ${track.tq < WEAPONS_QUALITY_TQ ? `<div class="warnline">⚠ Track quality is below weapons quality. Most of this strike will search empty water.</div>` : ''}
+      <div class="okline">Press again within 20 seconds to fire. Close the panel to stand down.</div>`;
+    return { total, leakers, hits, pAcquire, html };
   }
 
   /**
@@ -1385,17 +1484,8 @@ export class Hud {
     if (this._seekerOut) this._seekerOut.textContent = `${(seekerRange / NM).toFixed(0)} nm`;
 
     // Predicted ellipse at intercept: current covariance plus the process noise
-    // accumulated over the whole flight.
-    const q = t.domain === DOMAIN.SURFACE ? 0.7 : t.domain === DOMAIN.AIR ? 26 : 0.35;
-    const grown = Math.sqrt(t.P[0] + (q * Math.pow(tof, 3)) / 3);
-    const basket = d.seekerWidth || 12000;
-    const custody = t.linked && (now - t.lastUpdate) < 60;
-    const midcourse = d.datalink && custody;
-
-    // Effective aim error: mid-course updates keep refreshing it, so the error
-    // that matters is the error at the LAST update, not at launch.
-    const effective = midcourse ? Math.sqrt(t.P[0] + (q * Math.pow(60, 3)) / 3) : grown;
-    const pAcquire = clamp(1 - Math.exp(-Math.pow(basket / Math.max(300, effective * 1.6), 1.6)), 0.02, 0.97);
+    // accumulated over the whole flight. See _acquire.
+    const { pAcquire, effective, basket, midcourse } = this._acquire(t, d, tof);
 
     // Leakage through the defence.
     //
@@ -1469,7 +1559,7 @@ export class Hud {
       best = Math.max(best, Math.max(...sams.map(x => x.range)));
     }
     if (!channels) {
-      return { leakers: salvo, label: 'none held', detail: '' };
+      return { leakers: salvo, capacity: 0, label: 'none held', detail: '' };
     }
     // Terminal window: how long the raid is inside the defender's radar horizon.
     const mast = Math.max(...defenders.map(u => u.cls.mastHeight || 25));
@@ -1485,7 +1575,7 @@ export class Hud {
     const capacity = channels * cycles * pk;
     const leakers = Math.max(0, salvo - capacity);
     return {
-      leakers,
+      leakers, capacity,
       label: `${channels} FC channels held · ~${Math.round(capacity)} rds capacity`,
       detail: `The ${defenders.length} escort(s) you hold can service about ${Math.round(capacity)} rounds in the ${Math.round(horizon / NM)} nm you are visible to them.`,
     };
@@ -1506,22 +1596,6 @@ export class Hud {
       out.push(o);
     }
     return out;
-  }
-
-  /** How many anti-ship rounds the whole force could put on this track now. */
-  _alphaCount(track) {
-    let n = 0;
-    for (const u of this.world.units) {
-      if (!u.alive || u.side !== SIDE.BLUE) continue;
-      for (const w of u.cls.weapons || []) {
-        const d = weapon(w.id);
-        if (d.category !== 'ASM') continue;
-        if (u.ammo(w.id) <= 0) continue;
-        if (Math.hypot(track.x - u.x, track.z - u.z) > d.range * 0.95) continue;
-        n += u.ammo(w.id);
-      }
-    }
-    return n;
   }
 
   confirmEngage() {

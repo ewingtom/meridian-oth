@@ -250,13 +250,35 @@ class Game {
   }
 
   // ── world event → presentation ────────────────────────────────────────────
+  /**
+   * May the 3D scene and the inset camera show this unit or weapon?
+   *
+   * The player's own side always. Anything else only while the player's picture holds it: for a
+   * unit, a contact that has not faded; for a weapon, the same test the plot uses before it
+   * draws a hostile round. After the sortie (the debrief and its chart review) everything is
+   * shown, because by then the point is to see what was really there.
+   */
+  shown(x) {
+    if (this._showAll || !x) return true;
+    if (x.side === SIDE.BLUE) return true;
+    const t = this.world.picture(SIDE.BLUE)?.find(x.id);
+    if (!t || t.faded) return false;
+    return x.ordered ? true : (this.world.time - t.lastUpdate) < 25;
+  }
+
   _wireWorld() {
+    const see = (x) => this.shown(x);
+    this.view.shown = see;
+    this.pipDir.shown = see;
     this.world.on((ev) => {
       const cam = this.cam;
       const dist = (x, z) => Math.hypot(x - cam.focus.x, z - cam.focus.y);
+      // Smoke, flash and sound from something the player's picture does not hold are not shown
+      // either: a launch cloud on an empty sea gives away the ship under it.
       switch (ev.type) {
         case 'LAUNCH': {
           const o = ev.ord, u = ev.unit;
+          if (u && !see(u)) break;
           if (u) {
             this.view.launchCloud(u.x, u.z, u.isAir ? u.alt : 12, o.heading,
               o.category === 'ASM' ? 1.5 : 1, o.phase === 'VLAUNCH');
@@ -296,6 +318,7 @@ class Game {
         case 'CATSHOT': {
           // An aircraft off the bow. Worth the inset: it is the one moment that
           // shows what a carrier actually is.
+          if (!see(ev.unit)) break;
           this.view.launchCloud(ev.unit.x, ev.unit.z, 22, ev.unit.heading, 1.1, false);
           this.audio.launch('ASM', dist(ev.unit.x, ev.unit.z));
           this.pipDir.offer('CATSHOT', {
@@ -304,6 +327,8 @@ class Game {
           break;
         }
         case 'HIT': {
+          // Seen if the target is held, or the round was the player's own (they watched it go).
+          if (!see(ev.target) && !see(ev.ord)) break;
           // A 450 kg warhead going off inside a frigate is not a modest event.
           // Scale with the actual charge rather than a two-bucket guess.
           const wh = ev.ord.def.warhead || 200;
@@ -334,12 +359,14 @@ class Game {
           break;
         }
         case 'CIWS_KILL': {
+          if (ev.unit && !see(ev.unit) && !see(ev.ord)) break;
           this.view.boom(ev.x, ev.z, Math.max(8, ev.alt), { scale: 0.4, airburst: true });
           this.audio.ciws(dist(ev.x, ev.z));
           break;
         }
         case 'CIWS_FIRE': {
           const u = ev.unit, o = ev.ord;
+          if (!see(u)) break;
           if (Math.hypot(u.x - cam.focus.x, u.z - cam.focus.y) < 14000) {
             const dir = new THREE.Vector3(o.x - u.x, 0, o.z - u.z).normalize();
             this.view.fx.ciwsBurst(
@@ -352,6 +379,7 @@ class Game {
           break;
         }
         case 'DECOY': {
+          if (ev.unit && !see(ev.unit)) break;
           this.view.fx.launchCloud(
             new THREE.Vector3(cam.rx(ev.x), 14, cam.rz(ev.z)),
             new THREE.Vector3(0, 1, 0), { scale: 1.6, color: 0xd8dde2, hot: 0xfff0d0 },
@@ -360,19 +388,20 @@ class Game {
         }
         case 'SUNK': {
           const u = ev.unit;
-          if (!u.despawned) {
+          if (!u.despawned && see(u)) {
             this.view.boom(u.x, u.z, 14, { scale: 3.2 });
             this.audio.boom(true, dist(u.x, u.z));
             this.pipDir.offer('SUNK', { unit: u, x: u.x, z: u.z, orbit0: u.heading + 2.2 });
           }
           break;
         }
-        case 'SEEKER_ON': {
-          if (ev.ord.side === SIDE.RED) this.hud.pushAlert('HOSTILE SEEKER ACTIVE', 'danger', 3);
-          break;
-        }
-        case 'RED_STRIKE': {
-          this.hud.pushAlert(`VAMPIRE VAMPIRE VAMPIRE — ${ev.count} INBOUND`, 'danger', 8);
+        // A hostile seeker switching on is not announced from here: the warning is the
+        // 'SEEKER' event below, raised when one of the player's own receivers hears it.
+        case 'RAID_HELD': {
+          // Raised by the world when the player's own picture holds something inbound, with the
+          // number it holds. The opposing launch itself is no longer announced.
+          if (!ev.first) { this.hud.pushAlert(`RAID COUNT NOW ${ev.count} HELD`, 'danger', 5); break; }
+          this.hud.pushAlert(`VAMPIRE VAMPIRE VAMPIRE — ${ev.count} HELD INBOUND`, 'danger', 8);
           this.audio.alarm(7, 0.38);
           // Slow down for the raid, and give the speed back when it is over. It used to be
           // slowed and left there, which the decision cards never did.
@@ -1076,12 +1105,16 @@ class Game {
    * dialog can do — hands the defender three separate small raids to defeat in
    * sequence. This is the button that turns the lesson into an action.
    */
-  alphaStrike(track) {
-    if (!track) return { fired: 0 };
-    const now = this.world.time;
+  /**
+   * Who would fire what in an alpha strike on this track, without firing it.
+   *
+   * One list, used both by the strike itself and by the forecast the panel shows before the
+   * player confirms, so the preview is of exactly the strike that will be ordered.
+   */
+  alphaPlan(track) {
+    const out = { plan: [], slowest: 0, total: 0 };
+    if (!track) return out;
     const cats = track.domain === DOMAIN.SUBSURFACE ? ['TORPEDO'] : ['ASM'];
-    const plan = [];
-    let slowest = 0;
     for (const u of this.world.units) {
       if (!u.alive || u.side !== SIDE.BLUE) continue;
       for (const w of u.cls.weapons || []) {
@@ -1091,17 +1124,26 @@ class Game {
         if (n <= 0) continue;
         const r = Math.hypot(track.x - u.x, track.z - u.z);
         if (r > d.range * 0.95) continue;
-        plan.push({ u, id: w.id, n, tof: r / d.speed });
-        slowest = Math.max(slowest, r / d.speed);
+        out.plan.push({ u, id: w.id, n, tof: r / d.speed });
+        out.slowest = Math.max(out.slowest, r / d.speed);
+        out.total += n;
       }
     }
+    return out;
+  }
+
+  alphaStrike(track) {
+    if (!track) return { fired: 0 };
+    const now = this.world.time;
+    const { plan, slowest } = this.alphaPlan(track);
     if (!plan.length) return { fired: 0, reason: 'nothing in range' };
     const arrival = now + slowest + 45;
-    let fired = 0;
+    let fired = 0, salvoId = null;
     const kinds = new Set();
     for (const p of plan) {
       const res = this.world.engage([p.u], track, p.id, p.n, { timeOnTop: arrival });
       fired += res.fired;
+      salvoId = salvoId || res.salvoId;
       if (res.fired) kinds.add(weapon(p.id).name);
     }
     if (fired) {
@@ -1111,7 +1153,7 @@ class Game {
         text: `ALPHA STRIKE. ${fired} rounds committed on ${track.id} — ${[...kinds].join(', ')}. Every round arrives together in ${Math.round(slowest / 60)} minutes. Hold that track.`,
       });
     }
-    return { fired };
+    return { fired, salvoId };
   }
 
   setTimeScale(s) {
@@ -1195,11 +1237,12 @@ class Game {
     this.timeScale = h.was;
   }
 
-  /** Give back the speed a raid alert took, once nothing hostile is still inbound. */
+  /** Give back the speed a raid alert took, once nothing inbound has been held for a while. */
   _releaseTimeAfterRaid() {
     const h = this._raidHold;
     if (!h) return;
-    if (this.world.weapons.some(o => o.alive && o.side === SIDE.RED && o.category === 'ASM')) return;
+    const r = this.world.raid;
+    if (r && (r.held > 0 || this.world.time - r.lastHeldAt < 30)) return;
     this._raidHold = null;
     if (this.timeScale !== h.set) return;      // the player took the wheel; leave it
     this.setTimeScale(h.was);
@@ -1635,6 +1678,7 @@ class Game {
   }
 
   showDebrief(ev) {
+    this._showAll = true;       // the sortie is over: the scene and the chart may show everything
     const g = ev.grade;
     const w = this.world;
     const s = w.stats;

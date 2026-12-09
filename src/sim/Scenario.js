@@ -527,7 +527,7 @@ function applyPosture(world, spec, scenario) {
     if (fired) {
       world.comms.push({
         t: world.time, from: 'TF-44 TAO', priority: 'FLASH',
-        text: `VAMPIRE VAMPIRE VAMPIRE — ${fired} inbound. He shot first.`,
+        text: 'He shot first. A raid is on its way; the count is whatever we hold when it comes over the horizon.',
       });
     }
   }
@@ -738,7 +738,7 @@ export class Mission {
       && (u.emcon === 'SILENT' || u.emcon === 'PASSIVE'));
     if (inbound > 0 && passive.length >= 3) {
       this.hint('GO_ACTIVE',
-        'Sir — we are in EMCON BRAVO with vampires inbound. We cannot engage what we cannot see, and their seekers will not come up until they are ninety seconds out. SPY has to come up NOW, weapons free, or this raid arrives unopposed.',
+        'Sir — we are in EMCON BRAVO and we hold missile seekers inbound. All we have is their bearings: we cannot engage what our own radar has not seen. SPY has to come up NOW, weapons free, or this raid arrives unopposed.',
         { priority: 'FLASH', from: 'TF-44 AAW' });
     }
     const redFound = table.list.some(t => !t.faded && t.identity === 'HOSTILE'

@@ -20,7 +20,7 @@ Status marks: `[ ]` not started, `[~]` in progress, `[x]` done, `[!]` blocked (s
 | Phase | What | Items | Size | Status |
 |---|---|---|---|---|
 | 1 | First ten minutes | 8 | about 4 days | 5 done, 3 blocked |
-| 2 | The debrief explains | 4 | about 5 days | 3 done, 1 partly |
+| 2 | The debrief explains | 4 | about 5 days | 3 done, 1 blocked |
 | 3 | Repeatable sorties and what they unlock | 5 | about 2 weeks | 5 done |
 | 4 | Only show what is known | 4 | about 2 weeks | not started |
 | 5 | The course | 6 | about 4 weeks | not started |
@@ -97,11 +97,19 @@ Notes on phase 3 as built (2026-12-08):
 
 ## Phase 4: only show what is known
 
-- [ ] **4.1 Alerts come from what is held** (C9). The raid banner, the phase indicator and the shadower pin use the player's contacts, not the true state.
-- [ ] **4.2 Forecast for the all-ships strike button**, with arm-then-fire (C12).
-- [ ] **4.3 The forecast before firing is the simulation's own rule** (B5). One shared function for the defence arithmetic; the same shooter list and timing the salvo will really use; error at arrival from the full estimate; only what the player's picture holds, with assumed values labelled.
+- [x] **4.1 Alerts come from what is held** (C9). The raid banner, the phase indicator and the shadower pin use the player's contacts, not the true state.
+- [x] **4.2 Forecast for the all-ships strike button**, with arm-then-fire (C12).
+- [!] **4.3 The forecast before firing is the simulation's own rule** (B5). One shared function for the defence arithmetic; the same shooter list and timing the salvo will really use; error at arrival from the full estimate; only what the player's picture holds, with assumed values labelled.
   - Done when: a headless test fires 200 seeded salvos and the forecast's expected hits fall within the spread of results.
-- [ ] **4.4 The 3D view shows only what has been detected** (B3). Opposing units and weapons appear in the scene only while held. The inset camera opens only on the player's own launches or on units held. The unrestricted view is kept for the debrief.
+- [x] **4.4 The 3D view shows only what has been detected** (B3). Opposing units and weapons appear in the scene only while held. The inset camera opens only on the player's own launches or on units held. The unrestricted view is kept for the debrief.
+
+Notes on phase 4 as built (2026-12-08):
+
+- 4.1: the world now reports what the player's picture holds inbound (`World.heldInbound`, the same test the plot uses before drawing a hostile round). The raid banner is raised when that picture first holds a missile, gives the number held, and repeats when the number has grown by half and by four or more. The phase in the top bar and the staff's raid advice use the held number. The time-compression hold is released when nothing has been held for 30 seconds. The shadower signal is raised from an air contact the player holds near the force, names the track, says if it is not yet identified, and pins the track position. The hot opening no longer states the exact count. The alert on a hostile seeker switching on was removed: the warning is the existing one raised when one of the player's own receivers hears it.
+- 4.2: the alpha-strike button takes two presses. The first arms it and shows a forecast for that strike: rounds by type, the common arrival time, expected leakers and hits, and the units it leaves with no anti-ship rounds. The second fires; an armed button left for 20 seconds stands down. The strike and its forecast use one list (`game.alphaPlan`), and the forecast is recorded in the debrief ledger. For a mixed strike the defence's capacity is each round type's figure weighted by its share; this is an estimate added here, not something the simulation computes.
+- 4.3: **blocked, not attempted.** It is the same change as item 5 of the code audit's list in `PROGRESS.md` (the engagement panel's estimate reads the opposing side's true state and uses different arithmetic from the simulation), and the reply that began that list of fixes was stopped by the model safety filter. The new alpha forecast in 4.2 reuses the existing estimate unchanged, so it has the same fault.
+- 4.4: the 3D scene draws a unit that is not the player's own only while the player's picture holds a contact on it, and a weapon only while the plot would draw it. Neutral ships follow the same rule as opposing ones. Launch smoke, gunfire, decoys, explosions and their sounds are shown only if the unit is held or the round was the player's own. The inset camera films only what the scene may show. Everything is shown once the sortie ends (debrief and chart review). A hull already on screen when it is lost stays for its sinking. **Limit:** a held ship is drawn at its true position, so the scene is more exact than the contact on the plot.
+- Seen in passing, not looked into: in a headless WARM-posture run the shadowing aircraft is lost about 70 seconds in, before the staff scheduler asks the shadower question.
 
 ## Phase 5: the course
 
@@ -220,3 +228,4 @@ Newest at the bottom. One line per item landed: date, item, commit.
 - 2026-12-08 · 1.1, 1.2, 1.3, 1.4, 1.5 · see the commit "Phase 1" on `real-fleets-database`
 - 2026-12-08 · 2.1, 2.3, 2.4 and most of 2.2 · see the commit "Phase 2" on `real-fleets-database`
 - 2026-12-08 · 3.1, 3.2, 3.3, 3.4, 3.5 · see the commit "Phase 3" on `real-fleets-database`
+- 2026-12-08 · 4.1, 4.2, 4.4 (4.3 blocked) · see the commit "Phase 4" on `real-fleets-database`

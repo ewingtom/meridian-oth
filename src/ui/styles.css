@@ -1138,6 +1138,9 @@ body.cheap-ui #topbar {
   font-family: var(--mono); font-size: 10.5px; color: var(--txt); margin-top: 10px; text-align: center;
   user-select: all; word-break: break-all;
 }
+/* The alpha-strike button once armed, and the forecast shown under it. */
+.act.danger.armed { background: var(--danger); color: #0a0f14; border-color: var(--danger); }
+.solution.alpha-forecast { margin-top: 8px; border-color: var(--danger); }
 /* The player's best on this mission, at the foot of its card. */
 .mcard .mr {
   font-family: var(--mono); font-size: 9px; letter-spacing: .08em; text-transform: uppercase;

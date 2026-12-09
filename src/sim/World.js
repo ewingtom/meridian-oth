@@ -195,7 +195,10 @@ export class World {
       this._substep(SIM_STEP);
       this.tick++;
       // The mission's objective and outcome tests, twice a game second, on the same fixed beat.
-      if (this.mission && this.tick % MISSION_EVERY === 0) this.mission.tick();
+      if (this.tick % MISSION_EVERY === 0) {
+        this._watchRaid();
+        if (this.mission) this.mission.tick();
+      }
       // A frame that cannot afford every step it owes runs fewer and forgets the rest: the game
       // slows a little at the highest compression on a slow machine, and the result is the same.
       if (budgetMs && (++n & 7) === 0 && clockMs() - t0 > budgetMs) { this._owed = Math.min(this._owed, SIM_STEP); break; }
@@ -546,7 +549,52 @@ export class World {
   noteForecast(salvoId, forecast) { noteForecast(this, salvoId, forecast); }
 
   notifyRedStrike(shooter, count, wid, now) {
+    // Kept for the record of the sortie. The player's raid warning no longer comes from here:
+    // it comes from _watchRaid, when their own picture holds something inbound.
     this.emit({ type: 'RED_STRIKE', shooter, count, wid });
+  }
+
+  /**
+   * Hostile missiles and torpedoes that a side's picture holds at this moment.
+   *
+   * The same test the plot uses to decide whether to draw a hostile round (TacticalOverlay
+   * _drawOrdnance), so the warning, the phase and the plot can never disagree about a raid.
+   */
+  heldInbound(side = SIDE.BLUE) {
+    const out = { missiles: 0, torpedoes: 0 };
+    const table = this.picture(side);
+    if (!table) return out;
+    const now = this.time;
+    for (const o of this.weapons) {
+      if (!o.alive || o.side === side) continue;
+      if (o.category !== 'ASM' && o.category !== 'TORPEDO') continue;
+      const t = table.find(o.id);
+      if (!t || t.faded || now - t.lastUpdate >= 25) continue;
+      if (o.category === 'ASM') out.missiles++; else out.torpedoes++;
+    }
+    return out;
+  }
+
+  /**
+   * The raid warning, raised by the player's own picture.
+   *
+   * It used to be raised by the opposing commander's launch order, with the exact count, at the
+   * moment of firing and at any range, while the plot (which only draws what is held) stayed
+   * empty. Now the warning is raised when the picture first holds something inbound, says how
+   * many it holds, and says so again when that number has grown a good deal. A force that is
+   * not looking gets no warning until something of its own detects the raid.
+   */
+  _watchRaid() {
+    const r = this.raid || (this.raid = { held: 0, told: 0, lastHeldAt: -1e9 });
+    const n = this.heldInbound(SIDE.BLUE).missiles;
+    r.held = n;
+    if (n > 0) {
+      r.lastHeldAt = this.time;
+      if (r.told === 0) { r.told = n; this.emit({ type: 'RAID_HELD', count: n, first: true }); }
+      else if (n >= r.told + 4 && n >= r.told * 1.5) { r.told = n; this.emit({ type: 'RAID_HELD', count: n, first: false }); }
+    } else if (r.told && this.time - r.lastHeldAt > 60) {
+      r.told = 0;                       // nothing held for a minute: the next one is a new raid
+    }
   }
 
   // ─────────────────────────── player command API ───────────────────────────
