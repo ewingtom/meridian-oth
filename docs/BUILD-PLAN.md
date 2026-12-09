@@ -20,9 +20,9 @@ Status marks: `[ ]` not started, `[~]` in progress, `[x]` done, `[!]` blocked (s
 | Phase | What | Items | Size | Status |
 |---|---|---|---|---|
 | 1 | First ten minutes | 8 | about 4 days | 5 done, 3 blocked |
-| 2 | The debrief explains | 4 | about 5 days | 3 done, 1 blocked |
+| 2 | The debrief explains | 4 | about 5 days | 3 done, 1 partly |
 | 3 | Repeatable sorties and what they unlock | 5 | about 2 weeks | 5 done |
-| 4 | Only show what is known | 4 | about 2 weeks | not started |
+| 4 | Only show what is known | 4 | about 2 weeks | 3 done, 1 blocked |
 | 5 | The course | 6 | about 4 weeks | not started |
 | 6 | Depth: opponent, links and jamming, replay, campaign | 5 | 3 months or more | not started |
 
