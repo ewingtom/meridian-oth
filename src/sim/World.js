@@ -576,6 +576,36 @@ export class World {
   }
 
   /**
+   * For each inbound missile or torpedo a side's picture holds: how long until it reaches the
+   * nearest ship of that side, worked from the track's own position and speed (not the round's
+   * true ones). Returns a Map from the weapon's id to { eta, target, rough }; `rough` is set
+   * when the track has no speed yet and a typical one was assumed.
+   */
+  heldInboundEta(side = SIDE.BLUE) {
+    const out = new Map();
+    const table = this.picture(side);
+    if (!table) return out;
+    const now = this.time;
+    const ships = this.units.filter(u => u.alive && u.side === side && !u.isAir);
+    if (!ships.length) return out;
+    for (const o of this.weapons) {
+      if (!o.alive || o.side === side) continue;
+      if (o.category !== 'ASM' && o.category !== 'TORPEDO') continue;
+      const t = table.find(o.id);
+      if (!t || t.faded || now - t.lastUpdate >= 25) continue;
+      let best = null, bestD = Infinity;
+      for (const u of ships) {
+        const d = Math.hypot(u.x - t.x, u.z - t.z);
+        if (d < bestD) { bestD = d; best = u; }
+      }
+      const rough = !(t.speedEst > 5);
+      const speed = rough ? (o.category === 'TORPEDO' ? 25 : 270) : t.speedEst;
+      out.set(o.id, { eta: bestD / speed, target: best, rough, trackId: t.id });
+    }
+    return out;
+  }
+
+  /**
    * The raid warning, raised by the player's own picture.
    *
    * It used to be raised by the opposing commander's launch order, with the exact count, at the

@@ -571,6 +571,12 @@ export class Hud {
       }
     }
 
+    // When each inbound round will arrive, from its track. The list said how old the contact
+    // was and how good, and never the one thing that matters about a missile: how long.
+    const etas = w.heldInboundEta ? w.heldInboundEta(SIDE.BLUE) : new Map();
+    const mmss = (e) => { const s2 = Math.max(0, Math.round(e.eta)); return `${e.rough ? '~' : ''}${Math.floor(s2 / 60)}:${String(s2 % 60).padStart(2, '0')}`; };
+    let firstIn = null;
+    for (const e of etas.values()) if (!firstIn || e.eta < firstIn.eta) firstIn = e;
     for (const t of tracks) {
       const r = this._contactRows.get(t);
       if (!r) continue;
@@ -578,7 +584,7 @@ export class Hud {
         r.row.style.color = 'var(--hostile)';
         const idTxt = `${app6(IDENT.HOSTILE, t.domain)} + ${t.n} MORE INBOUND`;
         if (r.id._sig !== idTxt) { r.id._sig = idTxt; r.id.innerHTML = idTxt; }
-        const clTxt = `SATURATION RAID · nearest ${fmt.nm(t.nearest)}`;
+        const clTxt = `SATURATION RAID · nearest ${fmt.nm(t.nearest)}${firstIn ? ` · first arrives ${mmss(firstIn)}` : ''}`;
         if (r.cl.textContent !== clTxt) r.cl.textContent = clTxt;
         const tqTxt = `TQ${t.tq}`;
         if (r.tq.textContent !== tqTxt) { r.tq.textContent = tqTxt; r.tq.style.color = tqBand(t.tq).color; }
@@ -598,7 +604,10 @@ export class Hud {
       // conspicuous defect in the whole interface.
       const idTxt = `${app6(t.identity, t.domain)} ${t.id} ${t.label || ''}`;
       if (r.id._sig !== idTxt) { r.id._sig = idTxt; r.id.innerHTML = idTxt; }
-      const clTxt = `${t.classification}${age > 20 ? ` · ${fmt.dur(age)} old` : ''}`;
+      const arr = (t.domain === DOMAIN.MISSILE || t.domain === DOMAIN.TORPEDO) ? etas.get(t.truthId) : null;
+      const clTxt = arr && age <= 25
+        ? `${t.classification} · arrives ${mmss(arr)} · ${arr.target.name.replace(/^US[NS]S? /, '')}`
+        : `${t.classification}${age > 20 ? ` · ${fmt.dur(age)} old` : ''}`;
       if (r.cl.textContent !== clTxt) r.cl.textContent = clTxt;
       const tqTxt = `TQ${t.tq}`;
       if (r.tq.textContent !== tqTxt) { r.tq.textContent = tqTxt; r.tq.style.color = band.color; }
@@ -727,6 +736,7 @@ export class Hud {
     const quiet = t.silentSince ? ` · silent since ${fmt.clock ? fmt.clock(t.silentSince) : `${Math.round((now - t.silentSince) / 60)} min ago`}` : '';
     set(r.emit, (t.fingerprint || '—') + quiet, t.silentSince ? 'var(--warn)' : '');
     set(r.basis, this._idBasis(t));
+    if (r.basis && !r.basis.title) r.basis.title = 'What the identity shown rests on. Only a sighting (eye or camera, close in) gives a positive identification.';
     set(r.brg, `${fmt.brg(brg)}° / ${fmt.nm(rng)}`);
     set(r.crs, t.speedEst > 1 ? `${fmt.brg(t.courseEst)}° ${Math.round(t.speedEst / KNOT)} kt` : 'unresolved');
     if (r.alt) {
@@ -1410,18 +1420,18 @@ export class Hud {
    */
   _idBasis(t) {
     if (t.own) return 'own unit';
-    const by = t.identityLocked ? 'your designation; ' : '';
-    if (t.visualId) return `${by}seen by eye or camera: positive`;
+    const by = t.identityLocked ? 'your call · ' : '';
+    if (t.visualId) return `${by}seen: positive`;
     const has = [];
-    if (t.isarProfile) has.push('radar image of the hull');
-    if (t.fingerprint) has.push(t.emitters && t.emitters.size > 1 ? `${t.emitters.size} emitters heard` : 'one emitter heard');
+    if (t.isarProfile) has.push('radar image');
+    if (t.fingerprint) has.push(t.emitters && t.emitters.size > 1 ? `${t.emitters.size} emitters` : 'one emitter');
     if (!has.length) {
       const kinds = new Set([...t.contributors.values()].map(c => c.kind));
-      has.push(kinds.has('RADAR') ? 'radar return size only'
-        : (kinds.has('SONAR-P') || kinds.has('SONAR-A') || kinds.has('MAD')) ? 'sound or magnetic contact only'
-          : kinds.has('ESM') ? 'a bearing only' : 'an earlier report; nothing holds it now');
+      has.push(kinds.has('RADAR') ? 'radar size only'
+        : (kinds.has('SONAR-P') || kinds.has('SONAR-A') || kinds.has('MAD')) ? 'sound only'
+          : kinds.has('ESM') ? 'bearing only' : 'old report');
     }
-    return `${by}${has.join(' + ')} · not seen: needs eyes on for a positive ID`;
+    return `${by}${has.join(' + ')} · not seen`;
   }
 
   /**

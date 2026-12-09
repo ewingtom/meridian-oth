@@ -4,6 +4,7 @@ import {
   WEAPONS_QUALITY_TQ, AO_HALF,
 } from '../sim/constants.js';
 import { weapon } from '../sim/weapons.db.js';
+import { worstReach } from '../sim/forces.db.js';
 /*
  * Grid references have to be positions, not distances wearing hemisphere letters.
  *
@@ -253,6 +254,7 @@ export class TacticalOverlay {
       const mine = !this.review || this.review.yours;
       if (mine) this._drawSignalPins(ctx);
       if (mine && this.showRings) this._drawSensorRings(ctx, mpp);
+      if (mine && this.showRings) this._drawContactReach(ctx, mpp);
       if (mine && this.showWeb) this._drawKillWeb(ctx);
       if (mine) this._drawBearingCuts(ctx);
     }
@@ -864,6 +866,43 @@ export class TacticalOverlay {
     }
   }
 
+  /**
+   * What the selected contact can do: how far its weapons reach.
+   *
+   * A contact used to show a short course line and nothing about what it could do to you. If
+   * the class has been seen (a positive identification), the rings are that class's own
+   * longest anti-ship weapon and longest air-defence weapon. If not, one dashed ring at the
+   * longest reach of anything of that kind in this navy: until you know what it is, plan for
+   * the worst it could be.
+   */
+  _drawContactReach(ctx, mpp) {
+    const t = this.selectedTrack;
+    if (!t || t.own || t.faded) return;
+    if (t.identity === IDENT.FRIEND || t.identity === IDENT.NEUTRAL) return;
+    if (t.domain === DOMAIN.MISSILE || t.domain === DOMAIN.TORPEDO) return;
+    const nm = (r) => `${Math.round(r / NM)} NM`;
+    const short = (d) => d.name.replace(/\s*\(.*\)\s*$/, '').toUpperCase();
+    const cls = t.visualId && t.truthRef ? t.truthRef.cls : null;
+    if (cls) {
+      let asm = null, sam = null;
+      for (const w of cls.weapons || []) {
+        const d = weapon(w.id);
+        if (!d) continue;
+        if ((d.category === 'ASM' || d.category === 'TORPEDO') && (!asm || d.range > asm.range)) asm = d;
+        if (d.category === 'SAM' && (!sam || d.range > sam.range)) sam = d;
+      }
+      if (asm) this._seaRing(ctx, t.x, t.z, asm.range, 'rgba(255,110,90,0.75)', null, `${t.id} CAN STRIKE TO HERE · ${short(asm)} · ${nm(asm.range)}`, mpp);
+      if (sam) this._seaRing(ctx, t.x, t.z, sam.range, 'rgba(255,170,90,0.6)', [3, 4], `${t.id} AIR DEFENCE · ${short(sam)} · ${nm(sam.range)}`, mpp);
+      return;
+    }
+    // A hull the radar image says is a merchant gets no warship ring unless you have called it hostile.
+    if (/^MERCHANT/.test(t.classification || '') && t.identity !== IDENT.HOSTILE) return;
+    const group = t.domain === DOMAIN.SUBSURFACE ? 'subs' : t.domain === DOMAIN.AIR ? 'bombers' : 'surface';
+    const nation = this.world.scenario.nation;
+    const d = worstReach(nation, group, 'ASM') || worstReach(nation, group, 'TORPEDO');
+    if (d) this._seaRing(ctx, t.x, t.z, d.range, 'rgba(255,110,90,0.5)', [10, 8], `${t.id} CLASS NOT KNOWN · WORST CASE FOR THIS NAVY · ${nm(d.range)}`, mpp);
+  }
+
   _ring(ctx, c, r, color, dash, label) {
     if (r > 22000) return;
     ctx.save();
@@ -1262,6 +1301,10 @@ export class TacticalOverlay {
   _drawOrdnance(ctx, mpp) {
     const now = this.world.time;
     const table = this.world.picture(SIDE.BLUE);
+    // When each inbound round the picture holds will arrive. Labelled on the three soonest, so
+    // a raid of thirty reads as "first one in 1:10" and not as thirty stacked numbers.
+    const etas = this.world.heldInboundEta ? this.world.heldInboundEta(SIDE.BLUE) : new Map();
+    const soonest = new Set([...etas.entries()].sort((a, b) => a[1].eta - b[1].eta).slice(0, 3).map(e => e[0]));
     ctx.save();
     for (const o of this.world.weapons) {
       if (!o.alive) continue;
@@ -1308,6 +1351,17 @@ export class TacticalOverlay {
           ctx.strokeStyle = `rgba(255,80,70,${0.35 + pulse * 0.5})`;
           ctx.lineWidth = 1.4;
           ctx.beginPath(); ctx.arc(p.x, p.y, 10 + pulse * 4, 0, Math.PI * 2); ctx.stroke();
+          const e = soonest.has(o.id) ? etas.get(o.id) : null;
+          if (e) {
+            const s2 = Math.max(0, Math.round(e.eta));
+            const txt = `${e.rough ? '~' : ''}${Math.floor(s2 / 60)}:${String(s2 % 60).padStart(2, '0')} TO ${e.target.name.replace(/^US[NS]S? /, '')}`;
+            ctx.font = '600 10px ui-monospace, Menlo, monospace';
+            const tw = ctx.measureText(txt).width;
+            ctx.fillStyle = 'rgba(6,12,18,0.7)';
+            ctx.fillRect(p.x + 14, p.y - 18, tw + 8, 13);
+            ctx.fillStyle = '#ff8a7a';
+            ctx.fillText(txt, p.x + 18, p.y - 8);
+          }
         }
         if (o.seekerActive && o.side === SIDE.BLUE) {
           // Draw the seeker basket: the fan the missile can actually see. When it

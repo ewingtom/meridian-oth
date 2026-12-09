@@ -21,6 +21,7 @@
 import { PLATFORMS } from './platforms.db.js';
 import { GEN_HULL_NAMES } from './navaldb.gen.js';
 import { opfor, classesFor, shortName } from './opfor.js';
+import { weapon } from './weapons.db.js';
 
 const BLUE_HULL_NAMES = {
   DDG_FLIGHT_IIA: [
@@ -126,6 +127,22 @@ export function redCatalogue(nation) {
       max: big ? 3 : 4, hint: firstSentence(p.role),
     };
   });
+}
+
+/**
+ * The longest reach of any class of one kind in a navy's catalogue: the figure to assume for a
+ * contact whose class is not yet known. `group` is 'surface', 'subs', 'mpa' or 'bombers';
+ * `category` is the weapon category ('ASM', 'SAM', 'TORPEDO').
+ */
+export function worstReach(nation, group, category = 'ASM') {
+  let best = null;
+  for (const cls of classesFor(nation, group)) {
+    for (const w of PLATFORMS[cls]?.weapons || []) {
+      const d = weapon(w.id);
+      if (d && d.category === category && (!best || d.range > best.range)) best = d;
+    }
+  }
+  return best;
 }
 
 /**
