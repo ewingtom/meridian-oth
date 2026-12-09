@@ -7,6 +7,7 @@ import { SceneView } from './view/SceneView.js';
 import { preloadModels } from './view/UnitView.js';
 import { TacticalOverlay } from './ui/TacticalOverlay.js';
 import { Hud, fmt, objectivesHtml } from './ui/Hud.js';
+import { ledgerHtml } from './ui/DebriefLedger.js';
 import { GameAudio } from './audio/GameAudio.js';
 import { buildScenario, defaultSpec, Mission } from './sim/Scenario.js';
 import { SCENARIOS, scenarioById } from './sim/scenarios.db.js';
@@ -1041,16 +1042,17 @@ class Game {
       slowest = Math.max(slowest, Math.hypot(track.x - p.s.x, track.z - p.s.z) / d.speed);
     }
     const arrival = now + slowest + 45;
-    let fired = 0;
+    let fired = 0, salvoId = null;
     for (const p of per) {
       if (p.n <= 0) continue;
       const r = this.world.engage([p.s], track, weaponId, p.n, {
         seekerActivateRange: seekerRange, timeOnTop: arrival,
       });
       fired += r.fired;
+      salvoId = salvoId || r.salvoId;
     }
     if (fired) this._rodeSalvo = new Set();
-    return { fired };
+    return { fired, salvoId };
   }
 
   /**
@@ -1400,6 +1402,17 @@ class Game {
       this.audio.unlock();
       this._openingShot();
     };
+    $('btn-db-chart').onclick = () => this.openChartReview();
+    $('rv-back').onclick = () => this.closeChartReview();
+    for (const [id, key] of [['rv-yours', 'yours'], ['rv-truth', 'truth'], ['rv-his', 'his']]) {
+      $(id).onclick = () => {
+        const r = this.overlay.review;
+        if (!r) return;
+        r[key] = !r[key];
+        $(id).classList.toggle('on', r[key]);
+        this._reviewLegend();
+      };
+    }
     $('btn-db-again').onclick = () => { $('hud').style.opacity = ''; location.reload(); };
     $('btn-db-menu').onclick = () => location.reload();
   }
@@ -1635,6 +1648,7 @@ class Game {
       ${rows}
       ${moments ? `<h3 style="margin-top:22px">THE WATCH</h3>${moments}` : ''}
       ${decisionRows ? `<h3 style="margin-top:22px">DECISIONS THAT MATTERED</h3>${decisionRows}` : ''}
+      ${ledgerHtml(w)}
       <h3 style="margin-top:22px">AFTER ACTION</h3>
       ${lessons.map(l => `<p>${l}</p>`).join('')}
     `;
@@ -2000,6 +2014,53 @@ class Game {
     if (this.timeScale !== h.set) return;   // the player took the wheel; leave it
     this.setTimeScale(h.was);
     this.hud.pushAlert(`TIME ${h.was}× RESUMED`, 'info', 2.5);
+  }
+
+  /**
+   * The final plot with the fog lifted, opened from the debrief.
+   *
+   * The world is stopped where the mission ended. Three layers can be shown together: what
+   * the player's own plot held, where everything really was, and what the other commander's
+   * plot held, with a line from each of his contacts to the thing it really was. Seeing the
+   * three side by side is the short form of a full replay: it answers "where was he?" and
+   * "did he know where I was?", which the score and the ledgers can only describe.
+   *
+   * It is reachable only from the debrief, because this is the one view that reads the truth.
+   */
+  openChartReview() {
+    this._hideScreen('screen-debrief');
+    $('hud').style.display = 'none';
+    this.selection = []; this.selectedTrack = null; this.pendingOrder = null;
+    this.overlay.review = { yours: true, truth: true, his: false };
+    // The inset camera was left holding its last cut over the chart.
+    this._pipWasEnabled = this.pipDir.enabled;
+    this.pipDir.enabled = false;
+    for (const [id, on] of [['rv-yours', true], ['rv-truth', true], ['rv-his', false]]) $(id).classList.toggle('on', on);
+    $('review-bar').classList.add('on');
+    this._reviewLegend();
+    // Frame everything that was there, both sides, afloat or not.
+    const pts = this.world.units.filter(u => !u.despawned && u.side !== SIDE.NEUTRAL).map(u => ({ x: u.x, z: u.z }));
+    if (this.cam.mode !== CAM.TACTICAL) this.cam.setTactical();
+    this.cam.frameAll(pts);
+  }
+
+  closeChartReview() {
+    this.overlay.review = null;
+    this.pipDir.enabled = this._pipWasEnabled !== false;
+    $('review-bar').classList.remove('on');
+    $('hud').style.display = '';
+    this._showScreen('screen-debrief');
+  }
+
+  _reviewLegend() {
+    const r = this.overlay.review;
+    if (!r) return;
+    const adj = this.world.scenario.lex?.ADJ || 'opposing';
+    const parts = [];
+    if (r.yours) parts.push('<b style="color:var(--accent)">Your picture</b>: the usual symbols, where your plot put them.');
+    if (r.truth) parts.push(`<b style="color:#ff8b84">The truth</b>: solid diamonds are ${adj} units where they really were; a cross marks a unit lost.`);
+    if (r.his) parts.push('<b style="color:#ffc046">His picture</b>: hollow squares are his contacts, with his error ellipse; a dotted line runs to where the thing really was.');
+    $('rv-legend').innerHTML = parts.join(' &nbsp; ') || 'All layers are off.';
   }
 
   /** Switch graphics preset live. */

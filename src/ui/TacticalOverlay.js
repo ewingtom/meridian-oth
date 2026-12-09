@@ -174,16 +174,107 @@ export class TacticalOverlay {
       this._drawBuoys(ctx, mpp);
       this._drawGeography(ctx, mpp);
       this._drawWeather(ctx, mpp);
-      this._drawSignalPins(ctx);
-      if (this.showRings) this._drawSensorRings(ctx, mpp);
-      if (this.showWeb) this._drawKillWeb(ctx);
-      this._drawBearingCuts(ctx);
+      // In the debrief's chart these belong to the player's own picture and go with it.
+      const mine = !this.review || this.review.yours;
+      if (mine) this._drawSignalPins(ctx);
+      if (mine && this.showRings) this._drawSensorRings(ctx, mpp);
+      if (mine && this.showWeb) this._drawKillWeb(ctx);
+      if (mine) this._drawBearingCuts(ctx);
     }
-    this._drawTracks(ctx, chart, mpp);
+    if (!this.review || this.review.yours) this._drawTracks(ctx, chart, mpp);
     this._drawOrdnance(ctx, mpp);
+    if (this.review) this._drawReview(ctx, mpp);
     if (!cinematic) this._drawEngagePreview(ctx, mpp);
     this._drawDragBox(ctx);
     if (!cinematic) this._drawScaleBar(ctx, mpp);
+  }
+
+  /**
+   * The debrief's chart: the truth, and the other side's picture.
+   *
+   * Drawn only when `this.review` is set, which only the debrief does. Everything else on this
+   * overlay draws what the player's own plot holds; this is the one method that reads where
+   * things really were, and it must never be reachable during play.
+   */
+  _drawReview(ctx, mpp) {
+    const w = this.world, r = this.review;
+    const clockOf = (t) => `${String(Math.floor(t / 3600) % 24).padStart(2, '0')}:${String(Math.floor((t / 60) % 60)).padStart(2, '0')}`;
+    ctx.save();
+    ctx.font = '9.5px ui-monospace, monospace';
+    ctx.textAlign = 'left';
+
+    if (r.truth) {
+      for (const u of w.units) {
+        if (u.despawned) continue;
+        const p = this.project(u.x, u.z, 0);
+        if (!p || p.x < -40 || p.x > this.w + 40 || p.y < -40 || p.y > this.h + 40) continue;
+        if (u.side === SIDE.NEUTRAL) {
+          ctx.fillStyle = 'rgba(190,200,210,0.55)';
+          ctx.fillRect(p.x - 2, p.y - 2, 4, 4);
+          continue;
+        }
+        const red = u.side === SIDE.RED;
+        const col = red ? '#ff8b84' : '#5ec8ff';
+        if (!u.alive) {
+          // Lost: a cross where she went down, and when.
+          ctx.strokeStyle = col; ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.moveTo(p.x - 6, p.y - 6); ctx.lineTo(p.x + 6, p.y + 6);
+          ctx.moveTo(p.x + 6, p.y - 6); ctx.lineTo(p.x - 6, p.y + 6);
+          ctx.stroke();
+          ctx.fillStyle = this._alpha(col, 0.9);
+          ctx.fillText(`${u.name} · LOST${u.sunkAt ? ' ' + clockOf(u.sunkAt) : ''}`, p.x + 10, p.y + 3);
+          continue;
+        }
+        if (!red) continue;               // own units afloat are already on the player's picture
+        ctx.fillStyle = col;
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y - 6); ctx.lineTo(p.x + 6, p.y); ctx.lineTo(p.x, p.y + 6); ctx.lineTo(p.x - 6, p.y);
+        ctx.closePath(); ctx.fill();
+        ctx.fillStyle = 'rgba(255,205,200,0.95)';
+        ctx.fillText(u.name, p.x + 10, p.y - 1);
+        ctx.fillStyle = 'rgba(255,170,160,0.65)';
+        ctx.fillText(u.cls.short || u.cls.type || u.cls.display || '', p.x + 10, p.y + 10);
+      }
+    }
+
+    if (r.his) {
+      const table = w.picture(SIDE.RED);
+      const col = '#ffc046';
+      for (const t of (table ? table.list : [])) {
+        if (t.own) continue;
+        if (t.domain === DOMAIN.MISSILE || t.domain === DOMAIN.TORPEDO) continue;
+        const p = this.project(t.x, t.z, 0);
+        if (!p) continue;
+        if (t.ellipse) {
+          const rMaj = (t.ellipse.major * 2) / mpp, rMin = (t.ellipse.minor * 2) / mpp;
+          if (rMaj >= 3 && rMaj < 6000) {
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate(-t.ellipse.angle);
+            ctx.beginPath(); ctx.ellipse(0, 0, rMaj, rMin, 0, 0, Math.PI * 2);
+            ctx.strokeStyle = this._alpha(col, 0.45); ctx.setLineDash([4, 4]); ctx.lineWidth = 1; ctx.stroke();
+            ctx.restore();
+          }
+        }
+        // From what he believed to what was there.
+        const truth = t.truthRef;
+        if (truth && typeof truth.x === 'number') {
+          const q = this.project(truth.x, truth.z, 0);
+          if (q && Math.hypot(q.x - p.x, q.y - p.y) > 6) {
+            ctx.strokeStyle = this._alpha(col, 0.6); ctx.setLineDash([2, 4]); ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
+            ctx.setLineDash([]);
+          }
+        }
+        ctx.strokeStyle = this._alpha(col, t.faded ? 0.5 : 1); ctx.lineWidth = 1.5; ctx.setLineDash([]);
+        ctx.strokeRect(p.x - 5, p.y - 5, 10, 10);
+        ctx.fillStyle = this._alpha(col, t.faded ? 0.55 : 0.95);
+        const off = truth ? Math.hypot(truth.x - t.x, truth.z - t.z) : null;
+        ctx.fillText(`HIS ${t.id} · TQ${t.tq}${t.faded ? ' · STALE' : ''}${off != null ? ` · off by ${(off / NM).toFixed(off < 18520 ? 1 : 0)} nm` : ''}`, p.x + 9, p.y + 18);
+      }
+    }
+    ctx.restore();
   }
 
   /**

@@ -20,7 +20,7 @@ Status marks: `[ ]` not started, `[~]` in progress, `[x]` done, `[!]` blocked (s
 | Phase | What | Items | Size | Status |
 |---|---|---|---|---|
 | 1 | First ten minutes | 8 | about 4 days | 5 done, 3 blocked |
-| 2 | The debrief explains | 4 | about 5 days | not started |
+| 2 | The debrief explains | 4 | about 5 days | 3 done, 1 partly |
 | 3 | Repeatable sorties and what they unlock | 5 | about 2 weeks | not started |
 | 4 | Only show what is known | 4 | about 2 weeks | not started |
 | 5 | The course | 6 | about 4 weeks | not started |
@@ -60,15 +60,22 @@ Also fixed while checking phase 1 in the running game, and not on the original l
 
 Most of the teaching value of a full replay for about a tenth of the work.
 
-- [ ] **2.1 Debrief ledgers** (C1). What became of every missile on each side; who first detected whom, when and with what; the cause of each loss; forecast against result for each salvo; interceptors used; a section in the opponent's own words from his decision log.
+- [x] **2.1 Debrief ledgers** (C1). What became of every missile on each side; who first detected whom, when and with what; the cause of each loss; forecast against result for each salvo; interceptors used; a section in the opponent's own words from his decision log.
   - Where: `World.js` (events, `stats`), `Ordnance.js` (results), `AI.js` (log), `main.js` (`showDebrief`).
   - Done when: after any sortie the player can say why each salvo did what it did and how each loss came about, from the debrief alone.
-- [ ] **2.2 One result line per salvo during play** (C11). Printed when the last weapon of a salvo is gone. A sinking is announced only if the target is held. The "weapons in flight" marker clears.
+- [~] **2.2 One result line per salvo during play** (C11). Printed when the last weapon of a salvo is gone. A sinking is announced only if the target is held. The "weapons in flight" marker clears.
   - Where: `World.js`, `Ordnance.js`, `Hud.js`.
-- [ ] **2.3 "View chart" at the debrief** (C18). Lifts the fog on the final plot: true positions, and on a toggle the opponent's picture.
+- [x] **2.3 "View chart" at the debrief** (C18). Lifts the fog on the final plot: true positions, and on a toggle the opponent's picture.
   - Where: `main.js`, `TacticalOverlay.js`.
-- [ ] **2.4 No refilling of missile cells at sea** (C13). Replenishment gives fuel, decoys and gun rounds only; the supply ship must be alive and alongside.
+- [x] **2.4 No refilling of missile cells at sea** (C13). Replenishment gives fuel, decoys and gun rounds only; the supply ship must be alive and alongside.
   - Where: `World.js`, `Signals.js`. Re-test every mission: this makes them harder.
+
+Phase 2 notes (2026-12-08):
+
+- 2.1 is built on a new record, `src/sim/Ledger.js` (held in `world.stats.ledger`, plain data so it survives a save), shown by `src/ui/DebriefLedger.js`. The opponent's section is only as detailed as his log, which is four kinds of line plus one per strike; it fills out when 6.1 gives him reasons to record.
+- 2.2: the result line and the clearing of the "weapons in flight" marker are done. The part that changes how a sinking is announced is **not** done: it belongs to a group of changes that an earlier reply attempting them was stopped for by the model safety filter, and it was left alone.
+- 2.3 shows the end state only (your picture, the truth, his picture). Labels of units at the same position overlap until zoomed. A time slider is 6.3.
+- 2.4: a replenishment now restores decoys, gun rounds and sonobuoys, and only alongside a living supply ship. The request is triggered by those stores running low, and a ship says once when a missile magazine falls under a third. **The missions have not been re-balanced for this**, and the headless test cannot measure it because it has no player.
 
 ## Phase 3: repeatable sorties, and what they unlock
 
@@ -203,3 +210,4 @@ Most of the teaching value of a full replay for about a tenth of the work.
 Newest at the bottom. One line per item landed: date, item, commit.
 
 - 2026-12-08 · 1.1, 1.2, 1.3, 1.4, 1.5 · see the commit "Phase 1" on `real-fleets-database`
+- 2026-12-08 · 2.1, 2.3, 2.4 and most of 2.2 · see the commit "Phase 2" on `real-fleets-database`

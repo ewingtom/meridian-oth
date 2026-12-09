@@ -1409,6 +1409,7 @@ export class Hud {
     const leak = this._estimateLeakers(t, e.salvo, d);
     const pk = pAcquire * (d.pkTerminal || 0.7);
     const expected = pk * leak.leakers;
+    e.forecast = { hits: expected, leakers: leak.leakers, pAcquire, salvo: e.salvo };
 
     const bad = t.tq < WEAPONS_QUALITY_TQ || pAcquire < 0.4;
     this._solutionBox.className = `solution${bad ? ' bad' : ''}`;
@@ -1528,6 +1529,8 @@ export class Hud {
     if (!e || !e.weaponId) return;
     const d = weapon(e.weaponId);
     const res = this.game.fireSalvo(e.track, e.weaponId, e.salvo, (d.seekerRange || 25000) * e.seekerPct);
+    // Keep what the panel promised, so the debrief can put it beside what happened.
+    if (res.fired && res.salvoId && e.forecast) this.world.noteForecast?.(res.salvoId, e.forecast);
     this.closeEngage();
     if (res.fired) this.pushAlert(`${res.fired} × ${d.name.toUpperCase()} AWAY`, 'warn', 3);
     else this.pushAlert('UNABLE — ' + (res.reason || 'no rounds').toUpperCase(), 'warn', 3);

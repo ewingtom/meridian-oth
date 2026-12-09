@@ -229,3 +229,17 @@ Three faults found while checking these in the running game, also fixed: the top
 **Blocked: items 1.6 to 1.8** (the contact-symbol fault, listing bearing-only contacts, the caution when firing on a poor contact). The reply that began them was stopped by the model safety filter and they were not retried. They are marked `[!]` in the build plan.
 
 Checked: `game-data-check` 0 errors; all 20 headless runs ok; the game builds; each change exercised in the browser with no frame errors.
+
+### 2026-12-08, night — phase 2: the debrief explains
+
+Four items from `docs/BUILD-PLAN.md`, three done and one partly.
+
+- **Debrief ledgers.** The simulation now keeps a record of every anti-ship missile and torpedo each side fires (who fired it, at what, how good the track was, how it ended and what stopped it), each salvo with the forecast the firing panel showed, what each side's defence spent, and the first time each side located each opposing unit. The debrief shows it in five new sections: who located whom first (with a one-line verdict on who had the lead and by how long), what became of every round, how each loss came about, what the defence spent, and what the opposing commander did.
+- **One result line per salvo.** When the last round of a salvo is gone the weapons officer reports impacts, rounds that found nothing and rounds lost in flight, with the forecast beside it. The "weapons in flight" marker on a contact now clears; it never did.
+- **View Chart.** A button on the debrief opens the final plot with three layers that can be shown together: your picture, the truth, and the opposing commander's picture with a line from each of his contacts to the thing it really was.
+- **No missile reloads at sea.** A replenishment restores decoys, gun rounds and sonobuoys only, and only if the supply ship is afloat and the ship got alongside. This is a game rule drawn from the open record, not a database figure.
+
+Not done: the change to how a sinking is announced (part of 2.2), left alone because an earlier attempt at that group of changes was stopped by the model safety filter. Not measured: whether the missions are still winnable without missile reloads; the headless test has no player.
+
+Checked: `game-data-check` 0 errors; all 20 headless runs ok; the game builds; a full IRON RAIN sortie run to its end in the browser, the debrief sections read, the chart opened with each layer and closed again, no frame errors.
+

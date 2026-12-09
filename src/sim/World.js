@@ -1,3 +1,4 @@
+import { newLedger, noteLaunch, noteForecast, noteDefenceKill, noteFirstContact, sweep as sweepLedger, salvoResult } from './Ledger.js';
 import { SIDE, EMCON, ROE, DOMAIN, IDENT, clamp, NM, KNOT, Rng, WEAPONS_QUALITY_TQ, tqFromSigma } from './constants.js';
 import { Unit } from './Unit.js';
 import { TrackTable } from './Tracks.js';
@@ -8,7 +9,7 @@ import { RedCommander, BlueAutonomy } from './AI.js';
 import { weapon } from './weapons.db.js';
 import { FlightDeck } from './FlightDeck.js';
 import { Sonobuoy } from './Sonobuoy.js';
-import { SignalSystem } from './Signals.js';
+import { SignalSystem, reloadableAtSea, missileFraction } from './Signals.js';
 import { WeatherSystem } from './Weather.js';
 
 /**
@@ -68,6 +69,8 @@ export class World {
        * two-hour action produces thousands of events and about eight moments.
        */
       moments: [],
+      // Round by round, salvo by salvo, first contact by first contact: see Ledger.js.
+      ledger: newLedger(),
     };
     this.listeners = [];
     this.paused = false;
@@ -276,10 +279,13 @@ export class World {
     for (const e of this.sensors.drain()) this._onSensorEvent(e, now);
     for (const e of this.ordnance.drain()) this._onOrdnanceEvent(e, now);
     for (const e of this.defense.drain()) this._onDefenseEvent(e, now);
+    // After the events, so each finished round already carries what stopped it or what it hit.
+    this._closeSalvos(now);
   }
 
   _onSensorEvent(e, now) {
     const t = e.track;
+    if (e.kind === 'NEW_CONTACT') noteFirstContact(this, e, now);   // both sides, for the debrief
     if (e.unit && e.unit.side !== SIDE.BLUE) return;   // the player only hears his own net
     if (e.kind === 'NEW_CONTACT') {
       if (t.identity === IDENT.FRIEND) return;
@@ -303,6 +309,7 @@ export class World {
   _onOrdnanceEvent(e, now) {
     const o = e.ord;
     if (e.kind === 'LAUNCH') {
+      noteLaunch(this, o, e.shooter, now);
       if (o.category === 'ASM') {
         if (o.side === SIDE.BLUE) this.stats.asmFired++;
         else this.stats.redAsmFired++;
@@ -321,6 +328,10 @@ export class World {
       // about a mechanic (seekers taking the biggest return) that is doing
       // exactly what it should.
       tgt._lastHitBy = o.side;
+      // And which weapon, from whom: the debrief's account of a loss names its cause.
+      tgt._lastHitWith = o.def.name;
+      tgt._lastHitFrom = o.shooter ? o.shooter.name : null;
+      o._victim = tgt.side === SIDE.NEUTRAL ? `neutral ${tgt.name}` : tgt.name;
       if (o.category === 'ASM' && o.side === SIDE.BLUE) this.stats.asmHit++;
       this.emit({ type: 'HIT', ord: o, target: tgt, x: e.x, z: e.z, killed: e.killed, torpedo: e.torpedo });
       const isBlue = tgt.side === SIDE.BLUE;
@@ -356,6 +367,16 @@ export class World {
     } else if (e.kind === 'INTERCEPT') {
       this.emit({ type: 'INTERCEPT', ord: o, target: e.target, success: e.success, x: e.x, z: e.z, alt: e.alt });
       if (e.success && o.side === SIDE.BLUE) this.stats.samHit++;
+      if (e.success) {
+        noteDefenceKill(this, o);
+        if (e.target) e.target._stoppedBy = `${o.def.name} from ${o.shooter ? o.shooter.name : 'unknown'}`;
+        // An aircraft brought down by a missile raises no HIT, so its cause is noted here.
+        if (e.target && typeof e.target.applyDamage === 'function') {
+          e.target._lastHitBy = o.side;
+          e.target._lastHitWith = o.def.name;
+          e.target._lastHitFrom = o.shooter ? o.shooter.name : null;
+        }
+      }
     } else if (e.kind === 'DECOYED') {
       this.emit({ type: 'DECOYED', ord: o });
     }
@@ -369,6 +390,7 @@ export class World {
         this.comms.push({ t: now, from: e.unit.name, priority: 'FLASH', text: `Engaging inbound — birds away.` });
       }
     } else if (e.kind === 'CIWS_KILL') {
+      if (e.ord) e.ord._stoppedBy = `close-in guns of ${e.unit.name}`;
       this.emit({ type: 'CIWS_KILL', ord: e.ord, x: e.x, z: e.z, alt: e.alt, unit: e.unit });
     } else if (e.kind === 'CIWS_FIRE') {
       this.emit({ type: 'CIWS_FIRE', unit: e.unit, ord: e.ord });
@@ -424,7 +446,10 @@ export class World {
       if (u.despawned) continue;
       const list = u.side === SIDE.BLUE ? this.stats.blueLosses
         : u.side === SIDE.RED ? this.stats.redLosses : this.stats.neutralLosses;
-      list.push({ id: u.id, name: u.name, cls: u.cls.display, t: now, by: u._lastHitBy || 'UNKNOWN' });
+      list.push({
+        id: u.id, name: u.name, cls: u.cls.display, t: now, by: u._lastHitBy || 'UNKNOWN',
+        weapon: u._lastHitWith || null, from: u._lastHitFrom || null,
+      });
       this._dropTracksOn(u, now);
       this.emit({ type: 'SUNK', unit: u });
       if (u.side === SIDE.BLUE) {
@@ -442,6 +467,37 @@ export class World {
       }
     }
   }
+
+  /**
+   * Close the books on weapons that have finished, and say how each of our salvos ended.
+   *
+   * One line when the last round of a salvo is gone. The net used to carry a line per round
+   * ("round expended"), so the result of a twelve-round salvo was twelve lines spread over
+   * several minutes that nobody added up. What is reported is what the firing ship would know:
+   * impacts, rounds that searched and found nothing, and rounds that stopped answering. Which
+   * defence stopped them is in the debrief, where the other side's account is available.
+   */
+  _closeSalvos(now) {
+    for (const id of sweepLedger(this, now)) {
+      const s = this.stats.ledger.salvos[id];
+      if (!s || s.side !== SIDE.BLUE) continue;
+      const r = salvoResult(this, id);
+      const lost = r.shotDown + r.guns + r.decoyed + r.spent;
+      const parts = [`${r.hit} ${r.hit === 1 ? 'impact' : 'impacts'}`];
+      if (r.noAcq) parts.push(`${r.noAcq} searched and found nothing`);
+      if (lost) parts.push(`${lost} lost in flight`);
+      this.comms.push({
+        t: now, from: 'TF-44 WEAPONS', priority: r.hit ? 'PRIORITY' : 'ROUTINE',
+        text: `Salvo complete: ${r.n} × ${r.mixed ? 'mixed weapons' : s.w} on ${s.tgt || 'the aim point'} — ${parts.join(', ')}.`
+          + (s.forecast ? ` Forecast was ${s.forecast.hits.toFixed(1)}.` : ''),
+        trackId: s.tgt || undefined,
+      });
+      this.emit({ type: 'SALVO_DONE', salvoId: id, result: r, salvo: s });
+    }
+  }
+
+  /** The forecast the firing panel showed, kept beside the salvo it was shown for. */
+  noteForecast(salvoId, forecast) { noteForecast(this, salvoId, forecast); }
 
   notifyRedStrike(shooter, count, wid, now) {
     this.emit({ type: 'RED_STRIKE', shooter, count, wid });
@@ -488,7 +544,7 @@ export class World {
       });
       this.blueStrikeDetected = true;
     }
-    return { fired, reason: fired ? null : 'out of range or magazine empty' };
+    return { fired, salvoId: fired ? salvoId : null, reason: fired ? null : 'out of range or magazine empty' };
   }
 
   /**
@@ -542,9 +598,30 @@ export class World {
       }
       if (u._rasUntil && now > u._rasUntil) {
         u._rasUntil = null;
-        for (const k in u.magsMax) u.mags[k] = u.magsMax[k];
+        // Only what can be passed across alongside, and only if the supply ship is still there
+        // to pass it. See reloadableAtSea: missiles and torpedoes fired are gone for the sortie.
+        const supply = this.units.find(x => x.alive && x.side === SIDE.BLUE && x.cls.softHvu);
+        const alongside = supply && Math.hypot(supply.x - u.x, supply.z - u.z) < 6000;
+        if (alongside) {
+          for (const k in u.magsMax) if (reloadableAtSea(k)) u.mags[k] = u.magsMax[k];
+          if (u.cls.endurance) u.fuel = u.cls.endurance;
+        }
         this.rejoinScreen?.(u);
-        this.comms.push({ t: now, from: u.name, priority: 'ROUTINE', text: 'Replenishment complete, cells full. Rejoining the screen.' });
+        this.comms.push({
+          t: now, from: u.name, priority: 'ROUTINE',
+          text: alongside
+            ? 'Replenishment complete: decoys, gun rounds and sonobuoys topped up. No missiles taken on; cells are reloaded in port. Rejoining the screen.'
+            : supply ? `Could not get alongside ${supply.name} in the time. Nothing taken on. Rejoining the screen.`
+              : 'The supply ship is gone. Nothing taken on. Rejoining the screen.',
+        });
+      }
+      // Said once per ship, the first time a missile magazine runs low: there is no more coming.
+      if (!u._magWarned && !u.isAir && !u.isSub && u.cls.weapons && missileFraction(u) < 0.34) {
+        u._magWarned = true;
+        this.comms.push({
+          t: now, from: u.name, priority: 'PRIORITY',
+          text: `Down to ${Math.round(missileFraction(u) * 100)} percent on our lowest missile magazine. They cannot be reloaded at sea: what is left is what we have for the rest of this operation.`,
+        });
       }
       if (u._prosecuting && now > u._prosecuting) {
         u._prosecuting = null;

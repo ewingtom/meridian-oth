@@ -129,7 +129,7 @@ export class RedCommander {
 
   say(text, now) {
     this.log.push({ t: now, text });
-    if (this.log.length > 40) this.log.shift();
+    if (this.log.length > 200) this.log.shift();
   }
 
   _runSearch(red, now, best) {
@@ -359,6 +359,8 @@ export class RedCommander {
     if (fired) {
       this.lastStrike = now;
       this.strikesLaunched++;
+      // For the debrief: what he fired, at what, and how good his information was.
+      this.say(`Strike ${this.strikesLaunched}: ${fired} missiles fired at ${prize.truthRef?.name || 'a contact'}, held at track quality ${prize.tq}.`, now);
       this.world.notifyRedStrike(lead.u, fired, lead.def.id, now);
     }
   }

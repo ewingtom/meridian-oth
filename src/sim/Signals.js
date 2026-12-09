@@ -1,4 +1,5 @@
 import { SIDE, DOMAIN, EMCON, ROE, IDENT, NM, KNOT, clamp, Rng } from './constants.js';
+import { weapon } from './weapons.db.js';
 
 /*
  * Signal traffic — the thing that turns a sandbox into a watch.
@@ -407,15 +408,34 @@ export class SignalSystem {
 const blueCombatants = (w) => w.units.filter(u =>
   u.alive && u.side === SIDE.BLUE && !u.isAir && !u.isSub && !u.hvu && !u.cls.softHvu);
 
-function magFraction(u) {
+function magFraction(u, pick = () => true) {
   let worst = 1;
   for (const wd of u.cls.weapons || []) {
     const max = u.magsMax[wd.id] || 1;
-    if (max < 4) continue;
+    if (max < 4 || !pick(wd.id)) continue;
     worst = Math.min(worst, (u.mags[wd.id] || 0) / max);
   }
   return worst;
 }
+
+/**
+ * What a supply ship can hand over alongside: decoys, gun and close-in rounds, sonobuoys.
+ *
+ * NOT missiles. A replenishment used to refill every magazine in twenty minutes, vertical launch
+ * cells included, so a ship that had fired everything was whole again inside one raid cycle and
+ * magazine depth never mattered. The open record is that launch cells are reloaded in port, with
+ * a crane, and that reloading them under way remains experimental; the review of this game against
+ * others in the genre marked the refill as contrary to it. This is a game rule drawn from that
+ * record, not a figure from the database: missiles and torpedoes fired are gone for the sortie.
+ */
+const AT_SEA = new Set(['DECOY', 'GUN', 'CIWS', 'SONOBUOY']);
+export function reloadableAtSea(weaponId) {
+  const d = weapon(weaponId);
+  return !!d && AT_SEA.has(d.category);
+}
+/** The lowest of the stores a supply ship can refill, and the lowest of those it cannot. */
+const storesFraction = (u) => magFraction(u, reloadableAtSea);
+export const missileFraction = (u) => magFraction(u, id => !reloadableAtSea(id));
 
 /** The carrier, if she is still with us. */
 function flattop(w) {
@@ -540,21 +560,23 @@ export const GENERATORS = [
     check(sys, w, now) {
       const oiler = w.units.find(u => u.alive && u.side === SIDE.BLUE && u.cls.softHvu);
       if (!oiler) return null;
-      const cand = blueCombatants(w).find(u => magFraction(u) < 0.34 && !u._rasUntil);
+      // Asked for when the stores a supply ship CAN refill run low. Missiles are not among them.
+      const cand = blueCombatants(w).find(u => storesFraction(u) < 0.34 && !u._rasUntil);
       if (!cand) return null;
+      const missiles = Math.round(missileFraction(cand) * 100);
       return new Signal({
         kind: 'RAS', from: cand.name, unit: cand, priority: 'PRIORITY', opened: now,
         // Thirty-three percent is a request. Eight percent is a problem.
-        urgency: 0.6 + 2.2 * (1 - magFraction(cand) / 0.34),
+        urgency: 0.6 + 2.2 * (1 - storesFraction(cand) / 0.34),
         subject: 'REQUEST TO DETACH FOR REPLENISHMENT',
-        text: `${cand.name} is down to ${Math.round(magFraction(cand) * 100)} percent on her heaviest magazine. Request permission to detach and go alongside ${oiler.name} for a vertical replenishment.`,
-        detail: 'Twenty minutes off the screen. She comes back with full cells; until then that is one less shooter and one less SAM engagement channel.',
+        text: `${cand.name} is down to ${Math.round(storesFraction(cand) * 100)} percent on decoys and ready-use stores. Request permission to detach and go alongside ${oiler.name} to take them on.`,
+        detail: `Twenty minutes off the screen. She comes back with decoys, gun rounds and sonobuoys. Her missiles are not replaced: launch cells are reloaded in port, not at sea, and her lowest missile magazine stays at ${missiles} percent. Until she is back that is one less shooter and one less engagement channel.`,
         window: 300,
         choices: [
           {
             key: 'APPROVE', label: 'APPROVE — DETACH FOR RAS',
-            hint: 'Full magazines in ~20 min. She is out of the screen until then.',
-            reply: 'Detaching to close the oiler. Twenty minutes.',
+            hint: 'Decoys, gun rounds and sonobuoys in ~20 min. No missiles. She is out of the screen until then.',
+            reply: 'Detaching to close the supply ship. Twenty minutes.',
             credit: 1,
             apply(world, sig) {
               const u = sig.unit, o = world.units.find(x => x.alive && x.cls.softHvu);
