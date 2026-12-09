@@ -3,6 +3,7 @@ import {
   IDENT, DOMAIN, SIDE, NM, KNOT, clamp, tqBand, radarHorizon, EMCON_INFO,
   WEAPONS_QUALITY_TQ, AO_HALF,
 } from '../sim/constants.js';
+import { weapon } from '../sim/weapons.db.js';
 /*
  * Grid references have to be positions, not distances wearing hemisphere letters.
  *
@@ -139,6 +140,80 @@ export class TacticalOverlay {
     return d > 0.001 ? 1000 / d : 100;
   }
 
+  /*
+   * Shapes on the sea, drawn from projected points.
+   *
+   * The plot can be turned and tilted. Rings used to be perfect screen circles sized from one
+   * east-west measurement at the centre, ellipses and weapon arrows were rotated as if north
+   * were always up, and the seeker fan was mirrored north to south. Turn the plot a quarter
+   * turn and every missile pointed ninety degrees wrong. These helpers put each point through
+   * the same projection as the symbols, so a ring is where the range really is and an arrow
+   * points where the thing is really going.
+   */
+
+  /** Trace a true circle of `r` metres about (x, z). Returns the screen point of its top edge, or null. */
+  _seaCircle(ctx, x, z, r, n = 48) {
+    let top = null, any = false;
+    ctx.beginPath();
+    for (let i = 0; i <= n; i++) {
+      const a = (i / n) * Math.PI * 2;
+      const p = this.project(x + Math.sin(a) * r, z + Math.cos(a) * r, 0);
+      if (!p) { any = false; continue; }
+      if (any) ctx.lineTo(p.x, p.y); else ctx.moveTo(p.x, p.y);
+      any = true;
+      if (!top || p.y < top.y) top = p;
+    }
+    return top;
+  }
+
+  /** Trace an ellipse on the sea: semi-axes a and b in metres, `ang` measured in world XZ. */
+  _seaEllipse(ctx, x, z, a, b, ang, n = 40) {
+    const ca = Math.cos(ang), sa = Math.sin(ang);
+    let ok = true, first = true;
+    ctx.beginPath();
+    for (let i = 0; i <= n; i++) {
+      const t = (i / n) * Math.PI * 2;
+      const ex = a * Math.cos(t), ez = b * Math.sin(t);
+      const p = this.project(x + ex * ca - ez * sa, z + ex * sa + ez * ca, 0);
+      if (!p) { ok = false; break; }
+      if (first) { ctx.moveTo(p.x, p.y); first = false; } else ctx.lineTo(p.x, p.y);
+    }
+    return ok;
+  }
+
+  /** The screen direction (unit vector) of a compass heading at a point on the plot. */
+  _screenDir(x, z, heading, alt = 0) {
+    const a = this.project(x, z, alt);
+    const b = this.project(x + Math.sin(heading) * 800, z + Math.cos(heading) * 800, alt);
+    if (!a || !b) return { dx: Math.sin(heading), dy: -Math.cos(heading) };
+    const d = Math.hypot(b.x - a.x, b.y - a.y) || 1;
+    return { dx: (b.x - a.x) / d, dy: (b.y - a.y) / d };
+  }
+
+  /** A labelled range ring of `r` metres about (x, z), true to scale. */
+  _seaRing(ctx, x, z, r, color, dash, label, mpp) {
+    const px = r / mpp;
+    if (px < 6 || px > 22000) return;
+    ctx.save();
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 1.2;
+    if (dash) ctx.setLineDash(dash);
+    const top = this._seaCircle(ctx, x, z, r);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    if (label && top && px > 46) {
+      ctx.font = '600 9px ui-monospace, Menlo, monospace';
+      ctx.textAlign = 'center';
+      const w = ctx.measureText(label).width;
+      ctx.fillStyle = 'rgba(6,12,18,0.62)';
+      ctx.fillRect(top.x - w / 2 - 4, top.y - 13, w + 8, 12);
+      ctx.fillStyle = color;
+      ctx.fillText(label, top.x, top.y - 4);
+      ctx.textAlign = 'left';
+    }
+    ctx.restore();
+  }
+
   draw(dt) {
     const ctx = this.ctx;
     this.time += dt;
@@ -250,9 +325,7 @@ export class TacticalOverlay {
           const rMaj = (t.ellipse.major * 2) / mpp, rMin = (t.ellipse.minor * 2) / mpp;
           if (rMaj >= 3 && rMaj < 6000) {
             ctx.save();
-            ctx.translate(p.x, p.y);
-            ctx.rotate(-t.ellipse.angle);
-            ctx.beginPath(); ctx.ellipse(0, 0, rMaj, rMin, 0, 0, Math.PI * 2);
+            this._seaEllipse(ctx, t.x, t.z, t.ellipse.major * 2, t.ellipse.minor * 2, t.ellipse.angle);
             ctx.strokeStyle = this._alpha(col, 0.45); ctx.setLineDash([4, 4]); ctx.lineWidth = 1; ctx.stroke();
             ctx.restore();
           }
@@ -416,8 +489,7 @@ export class TacticalOverlay {
       if (c) {
         const rPix = box.r / this.metresPerPixel;
         if (rPix > 4 && rPix < 4000) {
-          ctx.beginPath();
-          ctx.arc(c.x, c.y, rPix, 0, Math.PI * 2);
+          const top = this._seaCircle(ctx, box.x, box.z, box.r) || { x: c.x, y: c.y - rPix };
           ctx.setLineDash([7, 5]);
           ctx.strokeStyle = 'rgba(255,209,102,0.42)';
           ctx.lineWidth = 1.3;
@@ -426,7 +498,9 @@ export class TacticalOverlay {
           ctx.font = '9px ui-monospace, monospace';
           ctx.fillStyle = 'rgba(255,209,102,0.8)';
           ctx.textAlign = 'center';
-          ctx.fillText('CUED DATUM · NATIONAL', c.x, c.y - rPix - 6);
+          // A cue is only good for a while, and says how long it has left.
+          const left = Math.max(0, Math.round((box.until - this.world.time) / 60));
+          ctx.fillText(`CUED DATUM · NATIONAL · GOOD FOR ${left} MIN`, top.x, top.y - 6);
         }
       }
     }
@@ -450,8 +524,7 @@ export class TacticalOverlay {
       const life = Math.max(0, Math.min(1, (b.expiresAt - now) / Math.max(1, b.expiresAt - b.droppedAt)));
       const rPix = b.range / mpp;
       if (rPix > 6 && rPix < 3000) {
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, rPix, 0, Math.PI * 2);
+        this._seaCircle(ctx, b.x, b.z, b.range, 28);
         ctx.strokeStyle = `rgba(120,214,255,${0.05 + 0.10 * life})`;
         ctx.setLineDash([2, 6]);
         ctx.lineWidth = 1;
@@ -611,11 +684,21 @@ export class TacticalOverlay {
     if (!b) return;
     const mission = this.world.mission;
     if (mission && mission.objectives[1].done) return;   // stop nagging once you have him
+    /*
+     * The report was already hours old at the start and gets older as the watch goes on. The
+     * label used to be a fixed "5.5 HRS OLD" whatever the opening and however long had passed.
+     * Now it counts up, and the box widens by how far a ship could have gone since the start at
+     * an assumed 18 knots: the same cue is worth less every hour, and looks it.
+     */
+    const elapsed = Math.max(0, this.world.time - (mission ? mission.startedAt : this.world.startedAt || this.world.time));
+    const ageH = ((b.age || 0) + elapsed) / 3600;
+    const grow = elapsed * 18 * KNOT;
+    const hw = b.w / 2 + grow, hh = b.h / 2 + grow;
     const pts = [
-      this.project(b.x - b.w / 2, b.z - b.h / 2),
-      this.project(b.x + b.w / 2, b.z - b.h / 2),
-      this.project(b.x + b.w / 2, b.z + b.h / 2),
-      this.project(b.x - b.w / 2, b.z + b.h / 2),
+      this.project(b.x - hw, b.z - hh),
+      this.project(b.x + hw, b.z - hh),
+      this.project(b.x + hw, b.z + hh),
+      this.project(b.x - hw, b.z + hh),
     ];
     if (pts.some(p => !p)) return;
     ctx.save();
@@ -633,7 +716,14 @@ export class TacticalOverlay {
     ctx.fill();
     ctx.fillStyle = 'rgba(255,150,120,0.85)';
     ctx.font = '600 11px ui-monospace, Menlo, monospace';
-    ctx.fillText('INTEL — PROBABLE SAG OPERATING AREA (5.5 HRS OLD)', pts[0].x + 8, pts[0].y + 18);
+    const ageTxt = ageH < 1 ? `${Math.round(ageH * 60)} MIN OLD` : `${ageH.toFixed(1)} HRS OLD`;
+    // Fresh intelligence is drawn firmly; it fades as it ages.
+    ctx.globalAlpha = clamp(1.15 - ageH / 9, 0.45, 1);
+    ctx.fillText(`INTEL — PROBABLE SAG OPERATING AREA · ${ageTxt} · ${b.confidence || 'MODERATE'} CONFIDENCE`, Math.min(...pts.map(q => q.x)) + 8, Math.min(...pts.map(q => q.y)) + 18);
+    if (grow > 4000) {
+      ctx.font = '9px ui-monospace, Menlo, monospace';
+      ctx.fillText(`widened ${Math.round(grow / NM)} nm since the start, at an assumed 18 kt`, Math.min(...pts.map(q => q.x)) + 8, Math.min(...pts.map(q => q.y)) + 32);
+    }
     ctx.restore();
   }
 
@@ -646,7 +736,8 @@ export class TacticalOverlay {
     ctx.strokeStyle = 'rgba(120,255,190,0.6)';
     ctx.lineWidth = 1.4;
     ctx.setLineDash([5, 5]);
-    ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2); ctx.stroke();
+    if (r > 8) this._seaCircle(ctx, o.x, o.z, o.radius); else { ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2); }
+    ctx.stroke();
     ctx.setLineDash([]);
     ctx.beginPath();
     ctx.moveTo(p.x - 7, p.y); ctx.lineTo(p.x + 7, p.y);
@@ -695,7 +786,9 @@ export class TacticalOverlay {
         const brg = ((Math.atan2(to.x - from.x, to.z - from.z) * 180 / Math.PI) + 360) % 360;
         ctx.fillStyle = '#dbe7f0';
         ctx.font = '600 11px ui-monospace, Menlo, monospace';
-        ctx.fillText(`${String(Math.round(brg)).padStart(3, '0')}° / ${(d / NM).toFixed(0)} nm`, b.x + 10, b.y - 8);
+        const spd = this.orderPreview.speed || 0;
+        const eta = spd > 0.5 ? ` · ${d / spd < 5400 ? `${Math.round(d / spd / 60)} min` : `${(d / spd / 3600).toFixed(1)} h`} at ${Math.round(spd / KNOT)} kt` : '';
+        ctx.fillText(`${String(Math.round(brg)).padStart(3, '0')}° / ${(d / NM).toFixed(d < 20 * NM ? 1 : 0)} nm${eta}`, b.x + 10, b.y - 8);
         ctx.restore();
       }
     }
@@ -706,8 +799,7 @@ export class TacticalOverlay {
     if (p.type === 'ORBIT') {
       const c = this.project(p.x, p.z);
       if (!c) return;
-      const r = p.radius / this.metresPerPixel;
-      ctx.beginPath(); ctx.arc(c.x, c.y, r, 0, Math.PI * 2); ctx.stroke();
+      this._seaCircle(ctx, p.x, p.z, p.radius, 36); ctx.stroke();
     } else if (p.type === 'LADDER' && p.legs) {
       ctx.beginPath();
       let first = true;
@@ -749,12 +841,26 @@ export class TacticalOverlay {
           esmHear = Math.max(esmHear, Math.min(260000 * (s.sensitivity || 1), radarHorizon(hs, 34)));
         } else if (s.type === 'SONAR' && s.passiveRange) {
           const r = s.passiveRange * u.sonarSelfNoiseFactor;
-          if (r / mpp > 6) this._ring(ctx, c, r / mpp, 'rgba(120,255,220,0.22)', [3, 4], 'PASSIVE SONAR');
+          this._seaRing(ctx, u.x, u.z, r, 'rgba(120,255,220,0.22)', [3, 4], 'PASSIVE SONAR', mpp);
         }
       }
-      if (esmHear / mpp > 8) this._ring(ctx, c, esmHear / mpp, 'rgba(150,215,255,0.40)', [2, 6], 'OWN ESM HORIZON');
-      if (detect / mpp > 6) this._ring(ctx, c, detect / mpp, 'rgba(110,230,255,0.62)', null, 'OWN RADAR HORIZON');
-      if (esmSeen / mpp > 6) this._ring(ctx, c, esmSeen / mpp, 'rgba(255,95,80,0.70)', [7, 5], 'HOSTILE ESM HOLDS US HERE');
+      if (esmHear / mpp > 8) this._seaRing(ctx, u.x, u.z, esmHear, 'rgba(150,215,255,0.40)', [2, 6], 'OWN ESM HORIZON', mpp);
+      this._seaRing(ctx, u.x, u.z, detect, 'rgba(110,230,255,0.62)', null, 'OWN RADAR HORIZON', mpp);
+      this._seaRing(ctx, u.x, u.z, esmSeen, 'rgba(255,95,80,0.70)', [7, 5], 'HOSTILE ESM HOLDS US HERE', mpp);
+
+      // How far this unit can strike: its longest-ranged anti-ship weapon with rounds left.
+      // "How far must I close before I can shoot" used to be found by opening the firing panel
+      // again and again until a row stopped saying out of range.
+      let reach = null;
+      for (const w of u.cls.weapons || []) {
+        const d = weapon(w.id);
+        if (!d || d.category !== 'ASM' || u.ammo(w.id) <= 0) continue;
+        if (!reach || d.range > reach.range) reach = d;
+      }
+      if (reach) {
+        const short = reach.name.replace(/\s*\(.*\)\s*$/, '').toUpperCase();
+        this._seaRing(ctx, u.x, u.z, reach.range * 0.95, 'rgba(255,190,90,0.55)', [12, 5], `OWN REACH · ${short}`, mpp);
+      }
     }
   }
 
@@ -902,11 +1008,9 @@ export class TacticalOverlay {
         if (rMaj < 3 || rMaj > 6000) continue;
         const col = identColor(t);
         ctx.save();
-        ctx.translate(p.x, p.y);
-        // The ellipse is expressed in world XZ; screen Y runs opposite world Z.
-        ctx.rotate(-t.ellipse.angle);
-        ctx.beginPath();
-        ctx.ellipse(0, 0, rMaj, rMin, 0, 0, Math.PI * 2);
+        // Traced on the sea point by point, so it lies along its own bearing line however the
+        // plot is turned.
+        if (!this._seaEllipse(ctx, ev.x, ev.z, t.ellipse.major * 2, t.ellipse.minor * 2, t.ellipse.angle)) { ctx.restore(); continue; }
         ctx.strokeStyle = col.replace(')', ',0.34)').replace('rgb', 'rgba').startsWith('#')
           ? this._alpha(col, 0.32) : col;
         ctx.setLineDash([4, 4]);
@@ -1174,9 +1278,11 @@ export class TacticalOverlay {
       const hostile = o.side !== SIDE.BLUE;
       const col = o.category === 'TORPEDO' ? COLORS.torpedo : (hostile ? COLORS.hostile : COLORS.missile);
       const s = o.category === 'SAM' ? 3.4 : 4.6;
+      // Which way it is going ON THE SCREEN, whatever way the plot is turned.
+      const dir = this._screenDir(o.x, o.z, o.heading, Math.max(0, o.alt));
       ctx.save();
       ctx.translate(p.x, p.y);
-      ctx.rotate(o.heading - Math.PI);
+      ctx.rotate(Math.atan2(-dir.dx, dir.dy));
       ctx.beginPath();
       ctx.moveTo(0, s * 1.5); ctx.lineTo(-s * 0.75, -s); ctx.lineTo(s * 0.75, -s); ctx.closePath();
       ctx.fillStyle = col; ctx.fill();
@@ -1195,7 +1301,7 @@ export class TacticalOverlay {
         ctx.lineWidth = 1.2;
         ctx.beginPath();
         ctx.moveTo(p.x, p.y);
-        ctx.lineTo(p.x + Math.sin(o.heading) * lead, p.y - Math.cos(o.heading) * lead);
+        ctx.lineTo(p.x + dir.dx * lead, p.y + dir.dy * lead);
         ctx.stroke();
         if (hostile) {
           const pulse = 0.5 + 0.5 * Math.sin(this.time * 8);
@@ -1212,9 +1318,16 @@ export class TacticalOverlay {
           if (r > 6 && r < 4000) {
             ctx.strokeStyle = 'rgba(255,190,90,0.5)';
             ctx.fillStyle = 'rgba(255,190,90,0.06)';
+            // The fan on the sea ahead of the round, point by point. It used to be drawn
+            // mirrored north to south, so it was right only for a round flying east or west.
+            const R = o.def.seekerRange || 25000;
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
-            ctx.arc(p.x, p.y, r, -o.heading + Math.PI / 2 - hw, -o.heading + Math.PI / 2 + hw);
+            for (let k = 0; k <= 12; k++) {
+              const h = o.heading - hw + (2 * hw * k) / 12;
+              const q = this.project(o.x + Math.sin(h) * R, o.z + Math.cos(h) * R, 0);
+              if (q) ctx.lineTo(q.x, q.y);
+            }
             ctx.closePath();
             ctx.fill(); ctx.stroke();
           }
@@ -1248,13 +1361,13 @@ export class TacticalOverlay {
       if (r > 3 && r < 4000) {
         ctx.strokeStyle = 'rgba(255,120,60,0.55)';
         ctx.setLineDash([3, 4]);
-        ctx.beginPath(); ctx.arc(ap.x, ap.y, r, 0, Math.PI * 2); ctx.stroke();
+        this._seaCircle(ctx, aim.x, aim.z, grow * 2, 36); ctx.stroke();
         ctx.setLineDash([]);
       }
       const basket = (e.def.seekerWidth || 12000) / mpp;
       if (basket > 3 && basket < 4000) {
         ctx.strokeStyle = 'rgba(120,255,180,0.5)';
-        ctx.beginPath(); ctx.arc(ap.x, ap.y, basket, 0, Math.PI * 2); ctx.stroke();
+        this._seaCircle(ctx, aim.x, aim.z, e.def.seekerWidth || 12000, 36); ctx.stroke();
       }
       ctx.fillStyle = '#ffcf7a';
       ctx.font = '600 11px ui-monospace, Menlo, monospace';

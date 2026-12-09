@@ -645,6 +645,7 @@ export class Hud {
           <div class="k">Identity</div><div class="v" data-f="ident"></div>
           <div class="k">Class</div><div class="v" data-f="cls"></div>
           <div class="k">Emitter</div><div class="v" data-f="emit"></div>
+          <div class="k">ID rests on</div><div class="v" data-f="basis"></div>
           <div class="k">Bearing</div><div class="v" data-f="brg"></div>
           <div class="k">Course/Spd</div><div class="v" data-f="crs"></div>
           <div class="k">Altitude</div><div class="v" data-f="alt"></div>
@@ -661,7 +662,7 @@ export class Hud {
       `;
       const q = (n) => body.querySelector(`[data-f="${n}"]`);
       this._detailRefs = {
-        ident: q('ident'), cls: q('cls'), emit: q('emit'), brg: q('brg'), crs: q('crs'),
+        ident: q('ident'), cls: q('cls'), emit: q('emit'), basis: q('basis'), brg: q('brg'), crs: q('crs'),
         alt: q('alt'), altRow: q('alt')?.previousElementSibling, age: q('age'), bar: q('bar'),
         sig: q('sig'), wq: q('wq'), web: q('web'), eng: q('eng'), webSig: '',
       };
@@ -721,7 +722,11 @@ export class Hud {
     };
     set(r.ident, t.identity);
     set(r.cls, t.classification);
-    set(r.emit, t.fingerprint || '—');
+    // The emitter, and when it went quiet: a radar that stops is the most telling thing an
+    // opponent does, and nothing on screen used to mark it.
+    const quiet = t.silentSince ? ` · silent since ${fmt.clock ? fmt.clock(t.silentSince) : `${Math.round((now - t.silentSince) / 60)} min ago`}` : '';
+    set(r.emit, (t.fingerprint || '—') + quiet, t.silentSince ? 'var(--warn)' : '');
+    set(r.basis, this._idBasis(t));
     set(r.brg, `${fmt.brg(brg)}° / ${fmt.nm(rng)}`);
     set(r.crs, t.speedEst > 1 ? `${fmt.brg(t.courseEst)}° ${Math.round(t.speedEst / KNOT)} kt` : 'unresolved');
     if (r.alt) {
@@ -1395,6 +1400,28 @@ export class Hud {
     body.appendChild(alpha);
     body.appendChild(alphaBox);
     this._engageSolution();
+  }
+
+  /**
+   * What the identity shown for a contact rests on, strongest evidence first, and what would
+   * make it firmer. The simulation has always kept these facts; the panel showed only the
+   * conclusion, so "HOSTILE · WARSHIP (EMITTER MATCH)" gave no hint that it stood on a single
+   * radar intercept and that nobody had laid eyes on the ship.
+   */
+  _idBasis(t) {
+    if (t.own) return 'own unit';
+    const by = t.identityLocked ? 'your designation; ' : '';
+    if (t.visualId) return `${by}seen by eye or camera: positive`;
+    const has = [];
+    if (t.isarProfile) has.push('radar image of the hull');
+    if (t.fingerprint) has.push(t.emitters && t.emitters.size > 1 ? `${t.emitters.size} emitters heard` : 'one emitter heard');
+    if (!has.length) {
+      const kinds = new Set([...t.contributors.values()].map(c => c.kind));
+      has.push(kinds.has('RADAR') ? 'radar return size only'
+        : (kinds.has('SONAR-P') || kinds.has('SONAR-A') || kinds.has('MAD')) ? 'sound or magnetic contact only'
+          : kinds.has('ESM') ? 'a bearing only' : 'an earlier report; nothing holds it now');
+    }
+    return `${by}${has.join(' + ')} · not seen: needs eyes on for a positive ID`;
   }
 
   /**

@@ -511,6 +511,20 @@ class Game {
       // Hover feedback
       const hit = this.overlay.pick(e.clientX, e.clientY);
       c.style.cursor = this.pendingOrder ? 'crosshair' : (hit ? 'pointer' : 'default');
+      // While an order is armed, a line from the lead unit to the cursor with the bearing,
+      // distance and time of the leg, before the click commits it. The drawing code was
+      // already there; nothing ever fed it.
+      let preview = null;
+      if (this.pendingOrder && !dragging && this.cam.mode !== CAM.BRIDGE && e.target === c) {
+        const lead = this.selection.find(u => u.alive && u.side === SIDE.BLUE);
+        const sea = lead && this.cam.screenToSea(
+          (e.clientX / window.innerWidth) * 2 - 1, -(e.clientY / window.innerHeight) * 2 + 1);
+        if (sea) {
+          preview = { from: lead, to: sea, kind: this.pendingOrder,
+            speed: lead.ordered?.speed > 0.5 ? lead.ordered.speed : lead.speed };
+        }
+      }
+      this.overlay.orderPreview = preview;
     });
 
     window.addEventListener('pointerup', (e) => {
