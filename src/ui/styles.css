@@ -1136,6 +1136,16 @@ body.cheap-ui #topbar {
   font-family: var(--mono); font-size: 10px; line-height: 1.55;
   color: var(--dim); margin-top: 7px;
 }
+/* The manual's "How it works" pages. The navy filter means nothing there, so it is hidden. */
+#enc-tabs.how .nat, #enc-tabs.how .enc-gap { display: none; }
+.enc-how { max-width: 720px; font-size: 12px; line-height: 1.7; color: var(--txt); }
+.enc-how h2 { margin: 0 0 2px; }
+.enc-how .pr-sub { color: var(--dim); margin-bottom: 14px; }
+.enc-how .pr-f { font-family: var(--mono); color: var(--txt-hi); padding: 6px 10px; border-left: 2px solid var(--accent); }
+.enc-how .pr-t { border-collapse: collapse; width: 100%; font-size: 11px; margin: 8px 0 12px; }
+.enc-how .pr-t th, .enc-how .pr-t td { text-align: left; vertical-align: top; padding: 4px 8px; border-bottom: 1px solid var(--line); }
+.enc-how .pr-d { color: var(--dim); font-size: 10px; }
+.enc-how .pr-rule { font-family: var(--mono); font-size: 10px; color: var(--dimmer); margin-top: 18px; }
 /* The drills: five small cards in one row above the missions. */
 .drill-row { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 4px; }
 .drill-row .drill-h { grid-column: 1 / -1; font-family: var(--mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--good); }

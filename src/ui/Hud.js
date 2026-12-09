@@ -1,3 +1,4 @@
+import { principle } from './principles.js';
 import { chainFor, chainSig, chainHtml } from './ChainStrip.js';
 import {
   EMCON, EMCON_ORDER, EMCON_INFO, ROE, IDENT, DOMAIN, SIDE, NM, KNOT, FT,
@@ -1453,7 +1454,7 @@ export class Hud {
     const ok = el('button', '', 'Understood');
     ok.onclick = close;
     opts.appendChild(ok);
-    if (ev.topic && this.game.openDoctrine) {
+    if (ev.topic && principle(ev.topic) && this.game.openDoctrine) {
       const why = el('button', '', 'Why? <span class="oh">Open the manual at this idea. The clock stays stopped while it is open.</span>');
       why.onclick = () => { this.game.openDoctrine(ev.topic); };
       opts.appendChild(why);

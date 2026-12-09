@@ -9,6 +9,7 @@ import { TacticalOverlay } from './ui/TacticalOverlay.js';
 import { Hud, fmt, objectivesHtml } from './ui/Hud.js';
 import { ledgerHtml } from './ui/DebriefLedger.js';
 import { recordResult, recordHtml, cardLine, dailyResult } from './ui/Results.js';
+import { principle } from './ui/principles.js';
 
 /** The three levels of help. One choice controls coaching, forecasts and (later) the opponent. */
 const ASSIST = {
@@ -1231,6 +1232,13 @@ class Game {
     this.holdTimeForPanel('manual');
   }
 
+  /** The manual at one of its "How it works" pages. False if there is no page on that topic. */
+  openDoctrine(topic) {
+    if (!principle(topic)) return false;
+    this.openEncyclopedia(`how:${topic}`);
+    return true;
+  }
+
   closeEncyclopedia() {
     this._hideScreen('screen-enc');
     this.releaseTimeAfterPanel('manual');
@@ -1930,6 +1938,7 @@ class Game {
     $('db-body').innerHTML = `
       ${defD.drill ? `<p class="drill-idea">${defD.drill.idea}</p>` : ''}
       ${lead ? `<p class="db-lead">${lead}</p>` : ''}
+      ${defD.drill && principle(defD.drill.topic) ? `<p style="text-align:center"><button class="ghost how-link" data-topic="${defD.drill.topic}">How it works: ${principle(defD.drill.topic).title}</button></p>` : ''}
       <div class="rank ${ev.status === 'SUCCESS' ? 'good' : 'bad'}">${g.rank}</div>
       <div class="rank-pts">${g.total > 0 ? '+' : ''}${g.total} POINTS</div>
       <p class="led-note" style="text-align:center">SORTIE ${w.scenario.seed} · ${this._restored?._fromDecision ? `replayed from the decision “${this._restored._fromDecision}”` : this._stock ? 'stock setup' : 'setup edited before sailing'} · help: ${(ASSIST[w.scenario.assist] || ASSIST.REGULAR).label.toLowerCase()} · Run It Again fights exactly this sortie from the start</p>
@@ -1942,6 +1951,7 @@ class Game {
       ${recordHtml(w.scenario.id, run, outcome)}
     `;
     for (const b of $('db-body').querySelectorAll('.replay-here')) b.onclick = () => this.replayFromDecision(b.dataset.sig);
+    for (const b of $('db-body').querySelectorAll('.how-link')) b.onclick = () => this.openDoctrine(b.dataset.topic);
     // Stop the world FIRST. The debrief used to fade in over a HUD that had
     // already reset itself to 04:10:00 with an empty roster, so two application
     // states were on screen at once for about a second.

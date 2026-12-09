@@ -13,6 +13,7 @@
  * page changes with it.
  */
 
+import { PRINCIPLES, principle } from './principles.js';
 import { PLATFORMS } from '../sim/platforms.db.js';
 import { WEAPONS } from '../sim/weapons.db.js';
 import { LOADOUTS } from '../sim/airwing.db.js';
@@ -40,6 +41,7 @@ const rng = (m) => `${nm(m)}  ·  ${km(m)}`;
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 const TABS = [
+  { id: 'HOW', label: 'How it works' },
   { id: 'SURFACE', label: 'Surface' },
   { id: 'SUB', label: 'Submarines' },
   { id: 'AIR', label: 'Aircraft' },
@@ -71,6 +73,7 @@ function loadRef() {
   return refPromise;
 }
 const refKey = (id) => `ref:${id}`;
+const isHowKey = (id) => typeof id === 'string' && id.startsWith('how:');
 const isRefKey = (id) => typeof id === 'string' && id.startsWith('ref:');
 const KIND_TAB = { surface: 'SURFACE', submarine: 'SUB', aircraft: 'AIR' };
 const CAT_WORDS = (c) => String(c || '').replace(/_/g, ' ').toLowerCase();
@@ -117,6 +120,7 @@ export class Encyclopedia {
   }
 
   _tabOf(id) {
+    if (isHowKey(id)) return principle(id.slice(4)) ? 'HOW' : null;
     if (isRefKey(id)) {
       const e = this._ref(id);
       if (!e) return null;
@@ -152,6 +156,9 @@ export class Encyclopedia {
     const out = [];
     const refs = REF ? Object.entries(REF.entries) : [];
 
+    if (this.tab === 'HOW') {
+      return PRINCIPLES.map(p => ({ id: `how:${p.topic}`, name: p.title, sub: p.sub, inPlay: true }));
+    }
     if (this.tab === 'SENSOR') {
       for (const [id, e] of refs) {
         if (e.b !== 'S' || !keep(e.cc)) continue;
@@ -208,7 +215,9 @@ export class Encyclopedia {
       b.onclick = () => { this.sel = b.dataset.id; this._render(); };
     });
 
-    this.detailEl.innerHTML = isRefKey(this.sel) ? this._refBody(this.sel)
+    this.tabsEl.classList.toggle('how', this.tab === 'HOW');
+    this.detailEl.innerHTML = isHowKey(this.sel) ? this._howBody(principle(this.sel.slice(4)))
+      : isRefKey(this.sel) ? this._refBody(this.sel)
       : WEAPONS[this.sel] ? this._weaponBody(WEAPONS[this.sel])
         : PLATFORMS[this.sel] ? this._platformBody(PLATFORMS[this.sel]) : '';
     this.detailEl.scrollTop = 0;
@@ -226,6 +235,13 @@ export class Encyclopedia {
         if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest' });
       };
     });
+  }
+
+  /** A "How it works" page: the idea, the numbers the game uses, and where the rule is. */
+  _howBody(p) {
+    if (!p) return '';
+    return `<div class="enc-how"><h2>${esc(p.title)}</h2><div class="pr-sub">${esc(p.sub)}</div>${p.body()}
+      <p class="pr-rule">The rule in the game: ${esc(p.rule)}.</p></div>`;
   }
 
   // ── the open-source record ──────────────────────────────────────────────

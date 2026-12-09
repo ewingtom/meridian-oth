@@ -8,6 +8,7 @@ import { layoutBlue, layoutRed } from './forces.db.js';
  * game down to the one idea it teaches:
  *
  *   order       its place on the ladder
+ *   topic       the manual page ("How it works") that explains it
  *   idea        the one sentence it teaches, shown on the card, the briefing and the debrief
  *   hide        controls the drill takes away ('engage': no offensive fire from the contact panel)
  *   signals     staff signal kinds that may fire (an empty list: none)
@@ -76,7 +77,7 @@ export const DRILLS = [
     timeLimit: 40 * MIN,
     difficulty: 'One idea, about ten minutes',
     drill: {
-      order: 1, idea: 'Listening is safe and cheap. It tells you where to look, not where he is.',
+      topic: 'bearing', order: 1, idea: 'Listening is safe and cheap. It tells you where to look, not where he is.',
       hide: ['engage'], signals: [], hints: [], redEmcon: 'FULL', redHoldFire: true, blueEmcon: 'PASSIVE',
     },
     briefing: [
@@ -143,7 +144,7 @@ export const DRILLS = [
     timeLimit: 12 * MIN,
     difficulty: 'One idea, about ten minutes',
     drill: {
-      order: 2, idea: 'Two bearings from well apart make a position. The wider the angle between them, the smaller the error.',
+      topic: 'bearing', order: 2, idea: 'Two bearings from well apart make a position. The wider the angle between them, the smaller the error.',
       hide: ['engage'], signals: [], hints: [], redEmcon: 'FULL', redHoldFire: true, blueEmcon: 'PASSIVE',
     },
     briefing: [
@@ -221,7 +222,7 @@ export const DRILLS = [
     timeLimit: 75 * MIN,
     difficulty: 'One idea, about ten minutes',
     drill: {
-      order: 3, idea: 'A report is about the past. The longer since it was true, the more sea it covers.',
+      topic: 'stale', order: 3, idea: 'A report is about the past. The longer since it was true, the more sea it covers.',
       hide: ['engage'], signals: [], hints: [], redEmcon: 'PASSIVE', redHoldFire: true, blueEmcon: 'PASSIVE', intelAgeH: 1,
     },
     briefing: [
@@ -285,7 +286,7 @@ export const DRILLS = [
     timeLimit: 3 * H,
     difficulty: 'One idea, about ten minutes at speed',
     drill: {
-      order: 4, idea: 'Whatever you radiate is heard further off than it can see. Silence is a defence.',
+      topic: 'emcon', order: 4, idea: 'Whatever you radiate is heard further off than it can see. Silence is a defence.',
       hide: ['engage'], signals: [], hints: ['EMCON_WARN', 'RED_MPA'], redHoldFire: true, blueEmcon: 'PASSIVE',
       // He searches by listening, as a patrol aircraft does when it does not want to be heard.
       redScoutEmcon: 'PASSIVE',
@@ -349,7 +350,7 @@ export const DRILLS = [
     timeLimit: 20 * MIN,
     difficulty: 'One idea, about five minutes',
     drill: {
-      order: 5, idea: 'Silence protects you until they have found you. Once the missiles are coming, the radar must come up.',
+      topic: 'defence', order: 5, idea: 'Silence protects you until they have found you. Once the missiles are coming, the radar must come up.',
       hide: ['engage'], signals: [], hints: ['INBOUND', 'GO_ACTIVE'], redHoldFire: true, blueEmcon: 'PASSIVE',
       openingRounds: 12,
     },
