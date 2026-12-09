@@ -186,3 +186,18 @@ These are corrections the curriculum proposal needs before anything is built on 
 - The play-first design proposal, the combined design document (`docs/C5ISRT-TEACHING-DESIGN.md`) and both independent critiques: stopped at their first message on both models.
 
 I have not tried a third time. The notice attached to the failures says to pass the message to the user and not to do the stopped work by another route.
+
+### 2026-12-08, late — database fixes; review against the reference-games research
+
+**Database.** All 64 second-pass files are judged (plus the three US files judged on 4 December), none failed. Fixes were applied to 19 files before the session restarted; a fix-only run over the remaining 48 is in progress. The validator is clean. The game data has not yet been rebuilt from the corrected database.
+
+**Review of the code against the research into comparable games** (`docs/REVIEW-AGAINST-REFERENCE-GAMES.md`). Six reviewers, one design lens each, each checked by a second agent. Four lenses completed: onboarding, map and panel readability, debrief and replay, reasons to play again. Two lenses (assists and accessibility; status of the earlier write-up's recommendations) and the written summary were stopped by the model safety filter on both models. The file is the four reviewers' checked findings laid out by a script, not a merged or ranked report. Counts after checking: 10 places where the game does the opposite of what the research recommends, 14 absent, 37 partly done, 1 done.
+
+Findings that recur across lenses:
+
+- The 3D view and several alerts show things the player's sensors have not found, which undercuts the map's honest fog.
+- The engagement panel's forecast does not use the same rules as the simulation.
+- The debrief says what happened but not what each side knew; the data for a missile-by-missile and detection ledger is mostly already recorded and never shown.
+- "Run It Again" throws away the seed, and the simulation is not deterministic (wall-clock step, fixed combat dice), so the same fight cannot be replayed or varied by one assumption.
+- The default path puts a newcomer into the full problem at 4x speed; each scenario's `difficulty` text is never shown.
+- Missile cells are refilled at sea in 20 minutes, against the open record.
