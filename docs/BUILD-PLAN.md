@@ -23,7 +23,7 @@ Status marks: `[ ]` not started, `[~]` in progress, `[x]` done, `[!]` blocked (s
 | 2 | The debrief explains | 4 | about 5 days | 3 done, 1 partly |
 | 3 | Repeatable sorties and what they unlock | 5 | about 2 weeks | 5 done |
 | 4 | Only show what is known | 4 | about 2 weeks | 3 done, 1 blocked |
-| 5 | The course | 6 | about 4 weeks | not started |
+| 5 | The course | 6 | about 4 weeks | 6 done |
 | 6 | Depth: opponent, links and jamming, replay, campaign | 5 | 3 months or more | not started |
 
 ---
@@ -113,12 +113,23 @@ Notes on phase 4 as built (2026-12-08):
 
 ## Phase 5: the course
 
-- [ ] **5.1 Coaching in every mission, and a newcomer or purist setting** (B7). General advice on everywhere, mission-specific advice per mission, important advice as a card that slows the clock the first time. One setting at setup controls coaching, forecasts and opponent difficulty (see 6.1).
-- [ ] **5.2 A ladder of short drills** (B2). Start with five of 10 to 15 minutes, one idea each, with per-mission lists of which staff signals fire and which controls show, and one mission-specific line at the top of each debrief. `docs/c5isrt/proposal-curriculum.md` is the fuller seventeen-drill version; these five are its first step.
-- [ ] **5.3 A "Doctrine" tab in the manual** (C14), one page per core idea, linked from coaching and the debrief.
-- [ ] **5.4 The chain as a strip on the contact panel** (B8). Six cells, each naming who supplies it, using shape and text as well as colour.
-- [ ] **5.5 What a found contact can do, and when** (B9). Reach rings for identified contacts, a dashed generic ring otherwise, time-to-arrival on inbound weapons held.
-- [ ] **5.6 Map details** (C17). Rings and arrows true to scale, own reach ring, order preview, what an identification rests on, intelligence boxes that visibly age.
+- [x] **5.1 Coaching in every mission, and a newcomer or purist setting** (B7). General advice on everywhere, mission-specific advice per mission, important advice as a card that slows the clock the first time. One setting at setup controls coaching, forecasts and opponent difficulty (see 6.1).
+- [x] **5.2 A ladder of short drills** (B2). Start with five of 10 to 15 minutes, one idea each, with per-mission lists of which staff signals fire and which controls show, and one mission-specific line at the top of each debrief. `docs/c5isrt/proposal-curriculum.md` is the fuller seventeen-drill version; these five are its first step.
+- [x] **5.3 A "Doctrine" tab in the manual** (C14), one page per core idea, linked from coaching and the debrief.
+- [x] **5.4 The chain as a strip on the contact panel** (B8). Six cells, each naming who supplies it, using shape and text as well as colour.
+- [x] **5.5 What a found contact can do, and when** (B9). Reach rings for identified contacts, a dashed generic ring otherwise, time-to-arrival on inbound weapons held.
+- [x] **5.6 Map details** (C17). Rings and arrows true to scale, own reach ring, order preview, what an identification rests on, intelligence boxes that visibly age.
+
+Notes on phase 5 as built (2026-12-09):
+
+- 5.1: staff advice was one function that ran in NORTH ANCHOR only. It is now split: general advice runs in every mission, and advice naming one mission's units stays with that mission (or drill). A help level is chosen on the menu or the setup screen and kept: **newcomer** (important advice also comes as a card; the first time a piece of advice is ever shown the clock stops until it is acknowledged; at most two cards on screen), **regular** (advice in the message log only), **purist** (no advice; the engagement and alpha panels show no forecast figures). The level is recorded with each result. It does not yet change the opponent; that waits for 6.1.
+- 5.2: five drills (`src/sim/drills.db.js`): LISTENING WATCH, CROSS THE BEARINGS, THE STALE BOX, DARK TRANSIT, LIGHT UP. Each names the staff signals and general advice it allows, removes offensive fire from the contact panel, can fix the opposing side's emissions, hold his fire, cap his opening salvo and place his scout, and writes the line at the top of its debrief. Each was played headlessly on three seeds against both navies with no input and with the one right move: every drill fails when its idea is ignored and succeeds when it is applied (LIGHT UP: with the ships left silent, rounds reached a ship in five runs of six; with radars up, in none). The drills come first in the list and sit in a row above the missions; the daily sortie draws from the missions only. Two from the curriculum were not used: BEFORE THE SEEKERS (the player cannot launch decoys; ships do it themselves) and SMALL CLEAN HANDS (close to items 1.6 to 1.8). The mission-specific debrief line exists for the drills only, not yet for the five missions.
+- 5.3: built as a **"How it works"** tab rather than "Doctrine": eight pages describing the game's own rules (horizon, bearings, old information, track quality, custody, emission control, defending against missiles, fire-control channels), each with its numbers taken from the code and the place the rule lives. No page on identification or on removing the opposing scout (close to the stopped items). Advice cards on these topics have a Why? button; each drill's debrief links to its page.
+- 5.4: the six steps (find, fix, track, target, engage, assess) as a strip on the contact panel, each naming who supplies it, with its state given by a shape and a word as well as colour, and a line naming the first step not held.
+- 5.5: reach rings for the selected contact: its class's longest anti-ship or torpedo weapon and longest air-defence weapon when the class is known by sight, one dashed worst-case ring for that navy otherwise (none for a hull the radar image calls a merchant unless designated hostile). Inbound weapons the picture holds show minutes and seconds to the ship they are heading for, on the plot and in the contact list; when their speed is not yet measured an assumed speed is used.
+- 5.6: rings, ellipses, weapon arrows and seeker fans drawn true to the sea at any camera angle (the seeker fan was mirrored before); own reach ring for the longest anti-ship weapon with rounds left; order preview line with time at speed; an "ID rests on" row on the contact panel; intelligence boxes that count up their age and grow at an assumed 18 knots.
+- Found and fixed in play: the menu could not scroll, so on most windows the lower mission cards and the start button were cut off.
+- **Limits:** advice cards do not yet say what the staff would recommend in the player's own words; the drills have no "watch" or "finish" tiers from the curriculum; DARK TRANSIT's hunter listens only because the drill tells him to (the opponent's choice of when to radiate is 6.1's).
 
 ---
 
@@ -229,3 +240,4 @@ Newest at the bottom. One line per item landed: date, item, commit.
 - 2026-12-08 · 2.1, 2.3, 2.4 and most of 2.2 · see the commit "Phase 2" on `real-fleets-database`
 - 2026-12-08 · 3.1, 3.2, 3.3, 3.4, 3.5 · see the commit "Phase 3" on `real-fleets-database`
 - 2026-12-08 · 4.1, 4.2, 4.4 (4.3 blocked) · see the commit "Phase 4" on `real-fleets-database`
+- 2026-12-09 · 5.1 to 5.6 · one commit per item on `real-fleets-database`, each titled with its number

@@ -268,3 +268,18 @@ Three of the four items in phase 4 of `docs/BUILD-PLAN.md`; the fourth is blocke
 - **Blocked: 4.3** (the forecast uses the simulation's own rule and only what the player holds). It is the same change as one in the code audit's list whose fix attempt was stopped by the model safety filter, so it was not attempted. The alpha forecast reuses the existing estimate and shares its fault.
 
 Checked: `game-data-check` 0 errors; all 20 headless runs ok; the repeatability test passes for all ten; the game builds. In the browser: IRON RAIN raised the banner with 8 held of 12 in the air and then "raid count now 12"; in NORTH ANCHOR (cold) the camera placed on an undetected cruiser showed empty sea, and the same view with the debrief rule on showed the ship; the alpha button armed without firing, showed its forecast, fired 56 on the second press, and the forecast reached the ledger. Headless: the shadower check returns a signal naming the held track with the pin on the track. Not confirmed by a clean screenshot: the armed alpha panel (the preview pane was in the background and its screenshots were stale; its layout was read from the page instead). Not seen in play: the shadower signal card itself.
+
+### 2026-12-09 — phase 5: the course
+
+All six items in phase 5 of `docs/BUILD-PLAN.md`, one commit each.
+
+- **Help level.** Newcomer, regular or purist, chosen on the menu or the setup screen. A newcomer gets important staff advice as a card; the first time a piece of advice is ever shown the clock stops until it is read. A purist gets no advice and no forecast figures. Staff advice now runs in every mission, not only NORTH ANCHOR.
+- **Five drills.** LISTENING WATCH, CROSS THE BEARINGS, THE STALE BOX, DARK TRANSIT and LIGHT UP, about ten minutes each, one idea each, first in the list. Each fails when its idea is ignored and succeeds when it is applied, checked headlessly on three seeds against both navies.
+- **How it works.** A new tab in the manual: eight short pages on the rules the game runs, with the code's numbers. Advice cards and drill debriefs link to them.
+- **The six steps on the contact panel**, from finding to assessing, each naming who supplies it.
+- **What a contact can do, and when.** Reach rings for the selected contact; time to arrival on inbound rounds the picture holds.
+- **Map details** drawn true to scale at any camera angle, plus an own reach ring, an order preview, what an identification rests on, and intelligence boxes that age.
+- **Fixed:** the menu could not scroll, so on most windows the lower cards and the start button were cut off.
+
+Checked after each item: `game-data-check` 0 errors; all 40 headless runs ok (now including the drills); the repeatability test passes for all 20; the game builds. In the browser: the help picker and the advice card that stops and releases the clock; the six-step strip on a held contact; drills in the menu, their briefing and debrief lines, no Engage button in a drill; every "How it works" page renders, and the Why? button and the debrief link open the right page. Not seen in play: a full drill played by hand at 1× speed, start to finish.
+
