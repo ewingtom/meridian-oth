@@ -124,3 +124,22 @@ There are also a few citations that do not themselves state the figure they are 
 8. **minor** RU_ASM_KH31.speed_cruise_mach max 3.5 / terminal 2.7 derive from the MA-31 target and Kopp, not from Kh-31AD data. The note discloses this; a lower confidence would be appropriate.
 
 Confirmed: all other checked figures, listed in the table above, agree with independent sources.
+
+## Resolution
+
+Resolved 2026-12-08. Every judge evidence URL and the relevant original citations were reopened with WebFetch. The shared WebSearch budget was used up partway through, so the rest of the checking used WebFetch on pages chosen directly (Wikipedia, CSIS, TWZ, Army Recognition, TASS, Missilery.info, Covert Shores, Militarnyi). Validator: 0 errors, 0 warnings.
+
+1. **RU_ALBM_KINZHAL.range_after_release_km: accepted.** Wikipedia gives an estimated 460-480 km. TWZ reports the Russian MoD claim of a launch from "more than 1,000 km" against Delatyn, plus launches from over Crimea at 186-249 miles (about 300-400 km). New datum: value 480, min 300, max 1,000 (labelled as a claim), confidence low, estimate true. The note now says the 1,000 km figure should not be used as the planning value.
+2. **RU_ALBM_KINZHAL.speed_cruise_mach: accepted.** CSIS gives Mach 4 after launch and says it "may reach" Mach 10. Militarnyi gives Mach 5.5 in the manoeuvring phase, roughly halving near the target. New datum: value 5.5 (mid-course), min 4, max 10 (claimed peak), confidence low. Militarnyi is now the lead source.
+3. **RU_ASM_KH59MK.status / carried_by / ioc_year: accepted, with carried_by caveated rather than emptied.** Army Recognition, Wikipedia and Missilery.info document only exports to China for the Su-30MK2 (from 2008, about 200 missiles by end-2015). Missilery.info says only that the missile is "part of the armament of Su-30 type aircraft systems", and none of the three shows Russian service. Changes:
+   - status is now "export only (China, Su-30MK2, from 2008); Russian service unconfirmed".
+   - carried_by is kept, because ru/platforms.aircraft.1.json loadouts reference this weapon. An explicit CARRIED_BY CAVEAT in notes says the list models a hypothetical fit, not a documented one.
+   - ioc_year 2008 is now estimate=true, with a note that it is the export-delivery start, not a Russian IOC.
+4. **RU_CDS_BASTION.range_km: accepted.** Army Recognition confirms Shoigu's official figures: 350 km against ships and almost 450 km against land targets (15 Nov 2016 strikes; article dated 6 Dec 2016). TASS (23 June 2023) gives about 500 km. New datum: value 350, min 300 (export Yakhont / declared figure), max 600 (unchanged; Wikipedia P-800 domestic Oniks). Two source records were added: armyrec-bastion-syria-2016 and tass-bastion-500km-2023. The note's incorrect claim that only reliability-C sources exceed 300 km has been removed.
+5. **RU_ASM_KH32.length_m / diameter_m: accepted in part.** wiki-kh32 does give no dimensions. However, it is the page that says the Kh-32 "uses the same body as the Kh-22 with externally identical dimensions" (tagged citation needed); the Kh-22 article does not say this. The judge's suggestion to cite wiki-kh22 for the shared-body statement is therefore wrong. Changes:
+   - wiki-kh22 (11.65 m, 92 cm, both confirmed) is now the lead source for the figures.
+   - wiki-kh32 is kept only for the shared-body statement, and the notes say which source gives what.
+   - Confidence stays low.
+6. **RU_ASM_KH31.range_km: accepted.** Wikipedia gives 120-160 km only for the Kh-31PK and no Kh-31AD range. wiki-kh31 has been removed from this datum, which now cites missilery-x31a alone (that page confirms 120-160 km for the AD). The stray "Wikipedia 70 km" aside has also been removed from the note.
+7. **RU_UUV_POSEIDON.launch_weight_kg: accepted.** Covert Shores gives "possibly 100 tons" only for the Skif seabed system. hisutton-poseidon has been removed from this datum, and the note explains why.
+8. **RU_ASM_KH31.speed_cruise_mach / speed_terminal_mach: accepted.** Missilery.info gives no AD speed: its 600-700 m/s average and 1,000 m/s maximum are not assigned to a variant. Mach 2.7 and 3.5 are MA-31 target-drone figures. Both data are now confidence low, and their notes state that the figures are Kh-31A/MA-31 derived. The values are unchanged.

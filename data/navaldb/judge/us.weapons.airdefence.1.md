@@ -109,3 +109,16 @@ This is a careful, well-sourced file. Almost every number checked matches the pa
 
 ## Completeness
 The file covers 12 of the 15 roster air-defence/gun/AAM ids. AIM-9X, AIM-174 and AIM-260 are presumably in weapons.airdefence.2.json. No entry describes a non-existent system. Nulls such as min_range and min_altitude reflect genuinely unpublished figures.
+
+## Resolution
+
+Resolved 2026-12-08. Validator after the fixes: 12 entries, 149 datums, 0 errors, 0 warnings. Research note: the shared WebSearch budget was used up after the first query, so the checks below used WebFetch on pages chosen directly (TWZ, designation-systems, NavWeaps, CSIS, and Wikipedia class and ship articles).
+
+1. **US_SAM_PAC3.min_range_km: accepted.** TWZ was re-opened. It gives no minimum range, only Mang's quote that the missile can be "on the deck in under a kilometer". The value is now null (low, estimate, no sources), and the quote has moved into the datum note and the entry notes.
+2. **US_SAM_SM2.warhead_kg: accepted.** ds-rim66 says Block IIIA has "a new MK 125 warhead" but gives no weight. The value 64 kg stays, but it now cites ds-rim174 only, with estimate=true and confidence low. The note says the figure is inferred from the shared Mk 125 and applies only from Block IIIA; earlier blocks used the Mk 115, whose weight is not given.
+3. **US_GUN_MK45.carried_by: accepted.** NavWeaps and Wikipedia ("DDG 81-112: Mod 4") both put the start of Mod 4 at DDG-81, so US_DDG_BURKE_I is removed. The notes now say Flight I/II ships and DDG-79/80 carry the 5"/54 Mod 2. US_CG_TICONDEROGA stays but is qualified: Mod 4 is fitted only to CG-52-73 ships that went through modernisation. NavWeaps confirms Cowpens and Gettysburg. Of the five cruisers Wikipedia lists as active in September 2026, only Gettysburg is confirmed. No separate Mod 2 entry was added.
+4. **US_SAM_SM3.ioc_year: accepted.** ioc_year is now 2019 (Block IIA, from the CSIS status table "IB, 2014; IIA, 2019"), which matches the entry's primary variant. The Block IB date of 2014 moves to a new ioc_year_block_ib datum.
+5. **Constellation status (SM-2 and Mk 110 notes): accepted.** Wikipedia says all but the first two ships were cancelled on 25 November 2025. FFG-62 is under construction with commissioning planned for 2029, and FFG-63 has been awarded. Both notes are updated, wiki-constellation-class is cited, and US_FFG_CONSTELLATION stays in carried_by as a planned two-ship fit only.
+6. **US_GUN_MK38.elevation_deg: accepted.** NavWeaps gives -20/+55 for the Mk 88 mounting only and "N/A" for Mod 2/3. The string now gives the sourced Mk 88 figure and says Mod 2/3 limits are not published. The unsourced "-15" has been removed.
+7. **US_SAM_SM3.max_altitude_m: no change.** The judge required none; the low/estimate label stays.
+8. **US_SAM_RAM.carried_by US_DDG_BURKE_IIA: rejected (kept).** Wikipedia articles for three Flight IIA, Rota-based ships each say the aft Phalanx was replaced by SeaRAM: Roosevelt (DDG-80), Bulkeley (DDG-84) and Paul Ignatius (DDG-117). These are now cited as wiki-ddg80, wiki-ddg84 and wiki-ddg117. They are Wikipedia-only (C) sources, but they back a fleet-fit fact rather than a performance figure.

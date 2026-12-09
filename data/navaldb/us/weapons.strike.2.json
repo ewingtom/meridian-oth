@@ -11,7 +11,7 @@
       "nato_name": null,
       "display_name": "AGM-154C-1 JSOW",
       "export_name": null,
-      "variants_note": "AGM-154A: GPS/INS dispenser with 145 BLU-97/B bomblets (USAF buys ended FY2005). AGM-154B (BLU-108 anti-armour): cancelled. AGM-154C: unitary BROACH penetrator with an imaging-infrared terminal seeker, Navy only, in service February 2005. AGM-154C-1 (modelled here): C Block II airframe plus a Link 16 / strike common weapon data link and new seeker algorithms for moving ships; IOC 2016. JSOW-ER (turbojet-powered, about 560 km) was dropped in the FY2022 budget in favour of a JASSM-ER derivative.",
+      "variants_note": "AGM-154A: GPS/INS dispenser with 145 BLU-97/B bomblets (USAF buys ended FY2005). AGM-154B (BLU-108 anti-armour): cancelled. AGM-154C: unitary BROACH penetrator with an imaging-infrared terminal seeker, Navy only, in service February 2005. AGM-154C-1 (modelled here): C Block II airframe plus a Link 16 / strike common weapon data link and new seeker algorithms for moving ships; IOC 2016. JSOW-ER (turbojet-powered; Wikipedia says range extended 'from 130 to 560 km', while The War Zone (2018) says the powered version 'reportedly had a maximum range nearly 265 miles', about 426 km - so roughly 426-560 km; designation-systems reports a 1995 powered test version at about 220 km) was dropped in the FY2022 budget in favour of a JASSM-ER derivative.",
       "launch_platforms": [
         "air"
       ],
@@ -28,7 +28,7 @@
           "asf-wpn-jsow",
           "twz-jsow-2018"
         ],
-        "note": "High-altitude release. Raytheon: launch ranges 'up to 70 nautical miles' (130 km) from fourth- and fifth-generation fighters; Wikipedia infobox 130 km (70 nmi) but 110 km in its body text; Air & Space Forces data page '73 miles' (117 km); The War Zone 'up to 70 miles' (113 km). The spread looks like statute-mile / nautical-mile confusion between sources. It is an unpowered glider, so reach depends entirely on release height and speed."
+        "note": "High-altitude release. Raytheon: launch ranges 'up to 70 nautical miles' (130 km) from fourth- and fifth-generation fighters; Wikipedia infobox 130 km (70 nmi) but 110 km in its body text; Air & Space Forces data page '73 miles' (117 km); The War Zone 'up to 70 miles' (113 km). The spread looks like statute-mile / nautical-mile confusion between sources. Designation-systems gives 74 km (40 nm) high-altitude range for the AGM-154A - an older A-model figure, not applied to the C-1. It is an unpowered glider, so reach depends entirely on release height and speed."
       },
       "range_low_altitude_release_km": {
         "value": 22,
@@ -148,14 +148,16 @@
       "diameter_m": {
         "value": 0.33,
         "unit": "m",
+        "min": 0.33,
+        "max": 0.338,
         "confidence": "high",
         "estimate": false,
         "sources": [
           "asf-wpn-jsow",
-          "dsys-agm154",
-          "wiki-agm154"
+          "wiki-agm154",
+          "dsys-agm154"
         ],
-        "note": "Box-section body, so this is body width: 13 in / 33.8 cm."
+        "note": "Box-section body, so this is body width. Air & Space Forces 'diameter 13 in' and Wikipedia 330 mm (13 in) give the value; designation-systems gives 'width 33.8 cm (13.3 in)' for the AGM-154A, cited for the max. Wikipedia also mentions an alternative 406 x 519 mm figure from another source, not used."
       },
       "wingspan_m": {
         "value": 2.7,
@@ -170,13 +172,12 @@
       "ioc_year": {
         "value": 2016,
         "unit": "year",
-        "confidence": "medium",
+        "confidence": "low",
         "estimate": false,
         "sources": [
-          "asf-wpn-jsow",
           "wiki-agm154"
         ],
-        "note": "AGM-154C-1: IOC 22 June 2016, full operational capability declared 11 October 2017 (Wikipedia, citing NAVAIR). The baseline AGM-154C entered Navy service in February 2005; the AGM-154A reached IOC in 1999."
+        "note": "AGM-154C-1: IOC 22 June 2016, full operational capability declared 11 October 2017 (Wikipedia, citing NAVAIR) - the only source consulted that dates the C-1 IOC, hence low. Air & Space Forces' data page says the AGM-154C (not C-1) 'reached IOC with the Navy in 2016', which conflicts with other accounts that the baseline AGM-154C entered Navy service in February 2005; it is not cited here. The AGM-154A reached IOC in 1999 (ASF gives a general 'IOC: 2000')."
       },
       "status": "operational",
       "carried_by": [
@@ -282,14 +283,15 @@
       "warhead_kg": {
         "value": 907,
         "unit": "kg",
-        "confidence": "high",
-        "estimate": false,
+        "min": 227,
+        "max": 907,
+        "confidence": "medium",
+        "estimate": true,
         "sources": [
           "afrl-quicksink-tech",
-          "asf-wpn-jdam",
-          "wiki-paveway"
+          "asf-wpn-jdam"
         ],
-        "note": "This is the bomb class, not the explosive fill: the baseline weapon is a '2,000-pound class' (907 kg) GBU-31 on a Mk 84 or BLU-109 body. The smaller variant uses the 500 lb (227 kg) class GBU-38."
+        "note": "Nominal bomb-body class mass, not explosive fill and not a figure any cited page states in kg: AFRL says only 'modified 2,000-pound class precision-guided bombs'; Air & Space Forces lists the GBU-31 warhead as '2,000-lb Mk 84/BLU-109' and the GBU-38 as '500-lb Mk 82/BLU-111'. 907 kg is the 2,000 lb conversion for the baseline GBU-31; min 227 kg (500 lb) covers the GBU-38 QUICKSINK variant tested from the B-2 in 2025."
       },
       "warhead_type": "General-purpose blast/fragmentation bomb body (Mk 84 for GBU-31, Mk 82 for GBU-38); under-hull detonation",
       "launch_weight_kg": {
@@ -513,14 +515,16 @@
         "note": "GAO, as of April 2026: about $63-71 million per missile, average about $67 million (the 2021 planning figure was nearly $50 million). Wikipedia cites $41 million from an earlier CBO estimate."
       },
       "production_rate_per_year": {
-        "value": 12,
+        "value": 6.5,
         "unit": "count",
-        "confidence": "medium",
+        "min": 6,
+        "max": 7,
+        "confidence": "high",
         "estimate": false,
         "sources": [
           "gao-26-107974"
         ],
-        "note": "12 rounds a year is the production goal for the shared Navy/Army line; GAO says quality and production problems put the actual rate 'well below' that goal, and that the Army and Navy paused production to address testing problems."
+        "note": "Actual capacity, not the goal. GAO-26-107974: the contractor facility 'is currently capable of producing a maximum of six to seven rounds a year out of the 12 rounds per year necessary to stabilize production'; the goal of 12 rounds/yr (shared Navy/Army missile-body line) is not being met, and the Army and Navy paused production to address testing problems. Value is the midpoint of GAO's 6-7 maximum; the real recent rate may be lower."
       },
       "launchers": [
         {
@@ -795,13 +799,13 @@
         "unit": "km",
         "min": 185,
         "max": 300,
-        "confidence": "medium",
-        "estimate": false,
+        "confidence": "low",
+        "estimate": true,
         "sources": [
           "wiki-nsm",
           "kongsberg-nsm"
         ],
-        "note": "NMESIS with NSM. Wikipedia's text gives 'more than 185 km' (100 nmi, the long-standing US/Norwegian public figure) and its infobox over 200 km, 250 km for NSM 1A; Kongsberg's current product page states '>300 km (162 nm)'. All are floors, and reach depends on flight profile. Which NSM standard the Marine Corps rounds are built to is not stated in the sources consulted, so the conservative figure is used as the value."
+        "note": "NMESIS with NSM. The 185 km value rests only on Wikipedia's text ('more than 185 km', 100 nmi, the long-standing public figure); its infobox gives >200 km for NSM, 250 km for NSM 1A and >300 km (2025). kongsberg-nsm is cited for the max only: Kongsberg's current product page states '>300 km (162 nm)' and does not support 185 km. All are floors and reach depends on flight profile. No US source consulted (TWZ 2021, Marine Corps Times 2025, DVIDS 2024) states a range for the Marine Corps rounds or which NSM standard they are built to, so the conservative floor is kept as the value; a sim should treat up to 300+ km as plausible for current-production rounds."
       },
       "min_range_km": {
         "value": null,
@@ -1013,7 +1017,7 @@
               "crs-if12135-2026",
               "wiki-typhon"
             ],
-            "note": "First battery accepted December 2022; a second activated at Joint Base Lewis-McChord (D Battery, 5-3 FA, January 2024) and reported assigned to 3rd MDTF in Hawaii during 2025. Three more planned FY2026-FY2028, the next for 2nd MDTF in Europe; whether the FY2026 battery has been delivered is not confirmed."
+            "note": "First battery accepted December 2022; CRS (IF12135, April 2026) identifies it as D Battery, 5th Battalion, 3rd Field Artillery Regiment, activated with 1st MDTF at Joint Base Lewis-McChord in January 2024. A second battery was activated at JBLM (reported March 2025; CRS gives no unit designation) and was to be assigned to the Hawaii-based 3rd MDTF later in 2025. Three more planned FY2026-FY2028, the next for 2nd MDTF in Europe; whether the FY2026 battery has been delivered is not confirmed."
           },
           "system_range_km": {
             "value": 1800,
@@ -1191,13 +1195,13 @@
       "ioc_year": {
         "value": 1985,
         "unit": "year",
-        "confidence": "medium",
-        "estimate": false,
+        "confidence": "low",
+        "estimate": true,
         "sources": [
           "dsys-agm65",
           "wiki-agm65"
         ],
-        "note": "AGM-65E (laser) entered Marine Corps service in 1985. No in-service year for the Navy's AGM-65F is given in the sources consulted; it was first launched from a P-3C in 1989. The original AGM-65A entered USAF service in August 1972."
+        "note": "Variant caveat: 1985 is the AGM-65E (laser) Marine Corps service entry per designation-systems; the top-level fields model the AGM-65F, for which no in-service year is given in the sources consulted (it reuses the AGM-65E warhead and propulsion sections; first launched from a P-3C in 1989). Used as a proxy lower bound for the F. The original AGM-65A entered USAF service in August 1972."
       },
       "reference_weapons": [
         {
@@ -1400,7 +1404,7 @@
         "note": "Not public (Wikipedia lists the mass as unknown)."
       },
       "length_m": {
-        "value": 4.0,
+        "value": 4,
         "unit": "m",
         "confidence": "low",
         "estimate": false,

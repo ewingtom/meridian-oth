@@ -98,3 +98,48 @@ This is a careful, well-hedged file. Almost every headline figure I re-derived m
 10. **MINOR: The CN_ASBM_YJ21 speed note cites CRS for the Mach 6/10 claim.** The CRS figures are for the ship-launched missile. Ta Kung Pao attributes Mach 6/10 to the air-launched YJ-21, so the datum survives on TKP (C-grade, PRC-affiliated) alone. Keep it low confidence.
 
 Confirmed with no change needed: CN_ASM_YJ18 (all critical figures), CN_ASM_YJ12, CN_ASM_YJ83 core data, CN_ASM_YJ82 (including the correct rejection of the C-802 conflation), CN_ASM_YJ91, CN_ASM_YJ100 (placeholder status justified; no 2025-2026 reporting of H-6 integration found), and CN_ASM_YJ17 (null performance and "in development" are justified; no YJ-17 launch has been reported).
+
+## Resolution
+
+- Resolved 2026-12-08. Validator: 0 errors, 0 warnings (high 0 / medium 27 / low 106).
+- Web access: WebFetch worked throughout. The shared WebSearch budget was already used up, so every check below used WebFetch on pages I chose: CRS RL33153, Ta Kung Pao, CHIP.pl, Defence Security Asia, both Aviationist articles, Wikipedia (YJ-62, Kh-31), Missilery.info, the Erickson DoD compilation at offsets 0-500k, and Carlson/DMN. Naval News was not fetched directly; I relied on the CHIP.pl relay.
+
+1. **CN_ASBM_YJ21 range_km: accepted.** CRS RL33153 ties the 1,500 km, Mach 6 and Mach 10 figures to launches "from a Type 055 destroyer". TKP gives the YJ-20 about 1,500 km and says only that the air-launched YJ-21's range was reduced. Changes:
+   - Value set to null.
+   - Low-confidence planning band of 500-1,500 km kept, sourced to TKP and DoD 2025 (the combined H-6 plus missile reach).
+   - crs-rl33153 removed from the datum, and the note now says the 1,500 km belongs to the YJ-20.
+   - The entry `notes` text updated to match.
+2. **CN_ASM_YJ19 status / ioc_year / carried_by: accepted.** CHIP.pl (17 Feb 2026) relays the Naval News report of service acceptance on Type 039B Yuan boats. It also relays the CCTV interview with a Type 039C captain, via a 15 Feb 2026 post, describing completed firing tests and final certification. Defence Security Asia (16 Feb 2026) confirms the state-media "major upgrade" claim but names no variant. Changes:
+   - Status set to "limited service".
+   - ioc_year set to 2026 (low confidence, estimate).
+   - carried_by now leads with CN_SSP_039A (which covers 039A/B) and CN_SSP_039C. The 093A/093B links are kept but described as an inference.
+   - Note rewritten, and two C-grade source records added.
+3. **CN_ASM_YJ15 carried_by: accepted.** The Aviationist (9 Feb 2026) gives these points:
+   - The J-15T image is dated 5 Feb 2026.
+   - It relays a 2022 J-16 image, which it does not verify.
+   - It states that the missile "also arms the H-6K".
+   - It attributes the 1,800 km body-size estimate to Janes.
+
+   The Aviationist (6 Aug 2026) reports four YJ-15 on H-6Ks in the 1 Aug 2026 Southern Theater Command exercise, plus a firing video. Changes:
+   - CN_FTR_J16 and CN_BMR_H6K added to carried_by at low confidence.
+   - J-15T sighting re-dated to 5 Feb 2026.
+   - Janes estimate added to the range note.
+
+   Caveat: the article I opened does not mention Global Times or the YJ-12. With search unavailable I could not re-verify the judge's Global Times conflict, so the note gives it as reported by the judge and unchecked.
+4. **CN_ASM_YJ62 warhead_kg: accepted.** The Wikipedia infobox gives 210 kg for the YJ-62 and 300 kg for the C-602. Changes:
+   - Value set to 210 (min 210, max 300).
+   - Confidence lowered to low, because the only source for the domestic figure is Wikipedia.
+   - Note explains which figure belongs to which variant.
+5. **YJ-62 / YJ-83 DoD range history: accepted.** The Erickson compilation gives:
+   - DoD 2016: YJ-62 120 nm (222 km); YJ-83 65 nm (120 km).
+   - DoD 2020: YJ-62 215 nm (400 km); YJ-83/YJ83J 97 nm (180 km); YJ-12A "250 nm, 285 km". The two YJ-12A numbers contradict each other, so the YJ-12 entry is unchanged.
+
+   Changes:
+   - YJ-62 range min set to 222. The note now gives all three DoD editions.
+   - YJ-83 range note cites DoD 2020's 180 km as corroboration, and min widened to 120 for the 2016 figure.
+   - Source records dod-cmpr-2020-via-erickson and dod-cmpr-2016-via-erickson added.
+6. **CN_ASM_YJ62 launch_weight_kg: accepted.** Missilery.info gives 1,350 kg launch weight and a 210 kg booster, and no 1,140 kg figure. The note now attributes 1,140 kg to Wikipedia only.
+7. **CN_ASM_YJ83 speed_cruise_mach: accepted.** Downgraded to medium. Carlson relays a CPMIEC brochure figure for the export C-802A (Mach 0.8-0.9); DoD says only "subsonic".
+8. **CN_ASM_YJ62 min_range_km: accepted.** estimate set to true. The value of 40 km stays, at low confidence, on the single C-grade source.
+9. **CN_ASM_YJ91 speed_cruise_mach: accepted.** Value set to Mach 3; the 2-3.5 range is kept. Wikipedia's Kh-31 article gives 2,160-2,520 km/h for the Kh-31A/P but also "capable of Mach 3.5" in its lead.
+10. **CN_ASBM_YJ21 speed_cruise_mach / speed_terminal_mach: accepted.** crs-rl33153 removed from both datums. They stay low confidence on Ta Kung Pao, which I confirmed states "6馬赫" cruise and "10馬赫" terminal for the YJ-21, with Militarnyi as a repeat.

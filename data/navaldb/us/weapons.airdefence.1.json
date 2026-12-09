@@ -1,7 +1,7 @@
 {
  "country": "US",
  "category": "weapons.airdefence",
- "generated": "2026-12-04",
+ "generated": "2026-12-08",
  "entries": [
   {
    "id": "US_SAM_SM2",
@@ -101,13 +101,12 @@
    "warhead_kg": {
     "value": 64,
     "unit": "kg",
-    "confidence": "medium",
-    "estimate": false,
+    "confidence": "low",
+    "estimate": true,
     "sources": [
-     "ds-rim66",
      "ds-rim174"
     ],
-    "note": "Inferred from two statements: Block IIIA and later carry the Mk 125 warhead (designation-systems RIM-66 page), and the Mk 125 is given as 64 kg / 140 lb on the SM-6 page, which uses the same warhead. No source opened states the SM-2 warhead weight directly."
+    "note": "Inferred, not stated for SM-2: designation-systems' RIM-66 page says 'Block IIIA has a new MK 125 warhead with heavier grain explosive' but gives no weight; its SM-6 (RIM-174) page gives the Mk 125 as 64 kg, so the figure applies only to Block IIIA and later. Earlier SM-2 blocks used the Mk 115, whose weight no source opened gives."
    },
    "warhead_type": "Mk 125 blast-fragmentation (directional), radar proximity and contact fuze",
    "launch_weight_kg": {
@@ -185,7 +184,7 @@
     "US_DDG_ZUMWALT",
     "US_FFG_CONSTELLATION"
    ],
-   "notes": "The US Navy's standard area-defence SAM since about 1980 and still the bulk of the fleet's VLS air-defence load; magazine mixes are not public. Fired from Mk 41 and from the Zumwalt class's Mk 57 (Raytheon). Raytheon reports more than 12,000 delivered to the US and allies and more than 2,800 successful flight tests; the line was closed in 2013, restarted from 2017, and the first new-production round flew in 2020. Employment: Aegis launches on SPY-1/SPY-6 track, uplinks midcourse commands, and assigns an SPG-62 illuminator for terminal homing, so SARH rounds (IIIA/IIIB) cannot be used beyond the illuminator's radar horizon and saturate when more targets arrive simultaneously in the terminal phase than there are illuminator time-slots. Block IIIC's active seeker is the fix and is to arm Arleigh Burke destroyers and the Constellation class (Wikipedia); treat it as present only in small numbers in 2026. Combat record: USS Mason fired two SM-2 (plus one ESSM) at Houthi anti-ship cruise missiles on 9 October 2016; USS Carney fired SM-2s on 19 October 2023 to down three land-attack cruise missiles and eight drones; from October 2023 several destroyers shot down dozens of Houthi missiles and drones in the Red Sea 'mainly with SM-2s' (Wikipedia), at roughly $2.4 million a shot, which drove concern about magazine depletion and cost-exchange against cheap drones. The German frigate Hessen fired two SM-2 at a US MQ-9 by mistake in February 2024 and both failed for a 'technical defect'. Wikipedia (citing Foreign Policy) also records SM-2 use in the 2026 Iran war - single-source, treat as low confidence. Lockheed Martin describes the SM-2 as 'obsolescing out' and is pitching PAC-3 MSE as its replacement (TWZ 2025; competitor's characterisation). Carried_by includes US_FFG_CONSTELLATION as a planned fit (class building, not in service).",
+   "notes": "The US Navy's standard area-defence SAM since about 1980 and still the bulk of the fleet's VLS air-defence load; magazine mixes are not public. Fired from Mk 41 and from the Zumwalt class's Mk 57 (Raytheon). Raytheon reports more than 12,000 delivered to the US and allies and more than 2,800 successful flight tests; the line was closed in 2013, restarted from 2017, and the first new-production round flew in 2020. Employment: Aegis launches on SPY-1/SPY-6 track, uplinks midcourse commands, and assigns an SPG-62 illuminator for terminal homing, so SARH rounds (IIIA/IIIB) cannot be used beyond the illuminator's radar horizon and saturate when more targets arrive simultaneously in the terminal phase than there are illuminator time-slots. Block IIIC's active seeker is the fix and is to arm Arleigh Burke destroyers and was planned for the Constellation class (Wikipedia); treat it as present only in small numbers in 2026. Combat record: USS Mason fired two SM-2 (plus one ESSM) at Houthi anti-ship cruise missiles on 9 October 2016; USS Carney fired SM-2s on 19 October 2023 to down three land-attack cruise missiles and eight drones; from October 2023 several destroyers shot down dozens of Houthi missiles and drones in the Red Sea 'mainly with SM-2s' (Wikipedia), at roughly $2.4 million a shot, which drove concern about magazine depletion and cost-exchange against cheap drones. The German frigate Hessen fired two SM-2 at a US MQ-9 by mistake in February 2024 and both failed for a 'technical defect'. Wikipedia (citing Foreign Policy) also records SM-2 use in the 2026 Iran war - single-source, treat as low confidence. Lockheed Martin describes the SM-2 as 'obsolescing out' and is pitching PAC-3 MSE as its replacement (TWZ 2025; competitor's characterisation). Carried_by includes US_FFG_CONSTELLATION only as a planned fit for a truncated programme: on 25 November 2025 all but the first two ships were cancelled; FFG-62 is under construction with commissioning planned for 2029 and FFG-63 awarded (Wikipedia) - no ship is in service in 2026.",
    "sources": [
     "rtx-sm2",
     "csis-mt-sm2",
@@ -195,7 +194,8 @@
     "wiki-rim66",
     "wiki-mk41",
     "twz-navy-missile-costs-2020",
-    "twz-pac3-sm2-2025"
+    "twz-pac3-sm2-2025",
+    "wiki-constellation-class"
    ]
   },
   {
@@ -577,6 +577,16 @@
     "note": "Block IIA is 21 in (0.53 m) for its full length. Block IA/IB have a 21 in booster and are 13.5 in (0.34 m) above it."
    },
    "ioc_year": {
+    "value": 2019,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm3"
+    ],
+    "note": "Block IIA, matching the entry's primary range, speed and diameter: CSIS status table 'In Service: Block IA, 2005; IB, 2014; IIA, 2019' (deployment predicted for FY2019; testing issues delayed some initial production; the undated MDA page still says deployment 'scheduled to begin' in 2021). Full-rate production October 2024. Block IB date is in ioc_year_block_ib."
+   },
+   "ioc_year_block_ib": {
     "value": 2014,
     "unit": "year",
     "confidence": "medium",
@@ -586,7 +596,7 @@
      "ds-rim161",
      "wiki-rim161"
     ],
-    "note": "Block IB: operational deployment began April 2014. Block IIA: in service 2019 per CSIS (the undated MDA page still says deployment 'scheduled to begin' in 2021); full-rate production October 2024."
+    "note": "Block IB: operational deployment began April 2014; CSIS says it was declared operationally ready after FTM-22 in 2013 and lists 2014 as its in-service year."
    },
    "unit_cost_usd": {
     "value": 28700000,
@@ -996,14 +1006,17 @@
     "US_DDG_BURKE_I",
     "US_DDG_BURKE_IIA"
    ],
-   "notes": "US-German inner-layer missile: a spinning 5-inch (6.25-inch on Block 2) airframe built from Sidewinder, Chaparral and Stinger components, fired at the last few kilometres of an anti-ship missile's flight. Raytheon says the Mk 49 and SeaRAM launchers are on more than 165 ships in 11 countries (the same page elsewhere says more than 100 ships), 'from fast patrol boats to aircraft carriers'. In US service the 21-round Mk 49 arms carriers, big-deck amphibious ships, LPD-17s, LSDs and Freedom-class LCS; SeaRAM (11 rounds, self-contained, drops into a Phalanx footprint) arms Independence-class LCS, later LCS and, from November 2015, the forward-deployed Arleigh Burke destroyers at Rota in place of one Phalanx (Wikipedia; Raytheon shows it aboard USS Porter) - so on US_DDG_BURKE_I/IIA it is a fit on a few hulls, not the class. Strengths for a simulator: fire-and-forget, no illuminator, fast reaction, salvo fire; Wikipedia cites a test hit rate above 95 percent. Weaknesses: short reach (one, at most two, engagement opportunities against a supersonic sea-skimmer), small warhead, dependence on the target's own emissions or IR signature, and a Mk 49 that is blind without the ship's sensors. Wikipedia records no specific combat engagement. Planned for the Constellation class (not in carried_by: no source opened here confirms it).",
+   "notes": "US-German inner-layer missile: a spinning 5-inch (6.25-inch on Block 2) airframe built from Sidewinder, Chaparral and Stinger components, fired at the last few kilometres of an anti-ship missile's flight. Raytheon says the Mk 49 and SeaRAM launchers are on more than 165 ships in 11 countries (the same page elsewhere says more than 100 ships), 'from fast patrol boats to aircraft carriers'. In US service the 21-round Mk 49 arms carriers, big-deck amphibious ships, LPD-17s, LSDs and Freedom-class LCS; SeaRAM (11 rounds, self-contained, drops into a Phalanx footprint) arms Independence-class LCS, later LCS and, from November 2015, the forward-deployed Arleigh Burke destroyers at Rota in place of one Phalanx (Wikipedia; Raytheon shows it aboard USS Porter) - so on US_DDG_BURKE_I/IIA it is a fit on a few hulls, not the class. Flight IIA examples confirmed: Roosevelt (DDG-80), Bulkeley (DDG-84) and Paul Ignatius (DDG-117), all Rota-based, each with the aft Phalanx replaced by SeaRAM (Wikipedia ship articles). Strengths for a simulator: fire-and-forget, no illuminator, fast reaction, salvo fire; Wikipedia cites a test hit rate above 95 percent. Weaknesses: short reach (one, at most two, engagement opportunities against a supersonic sea-skimmer), small warhead, dependence on the target's own emissions or IR signature, and a Mk 49 that is blind without the ship's sensors. Wikipedia records no specific combat engagement. Planned for the Constellation class (not in carried_by: no source opened here confirms it).",
    "sources": [
     "rtx-ram",
     "rtx-searam",
     "ds-rim116",
     "wiki-rim116",
     "wiki-mk41",
-    "twz-navy-missile-costs-2020"
+    "twz-navy-missile-costs-2020",
+    "wiki-ddg80",
+    "wiki-ddg84",
+    "wiki-ddg117"
    ]
   },
   {
@@ -1033,14 +1046,12 @@
     "note": "Wikipedia only (itself flagged as an estimate): about 120 km against aircraft and about 60 km against ballistic missiles. CSIS gives no number, saying only that MSE is meant to 'nearly double' PAC-3's range; Lockheed claims up to 50 percent more. For comparison designation-systems gives 20 km for the original PAC-3 (ERINT). Treat as a rough planning figure."
    },
    "min_range_km": {
-    "value": 1,
+    "value": null,
     "unit": "km",
     "confidence": "low",
     "estimate": true,
-    "sources": [
-     "twz-pac3-sm2-2025"
-    ],
-    "note": "Manufacturer claim, not a specification: Lockheed's Chris Mang says the missile can leave the launcher and get down to the deck 'in under a kilometer', i.e. it can engage very close-in, low targets."
+    "sources": [],
+    "note": "No reliable public figure. TWZ (2025) quotes Lockheed's Chris Mang that the missile can 'come out of the can and be on the deck in under a kilometer' - a statement about how quickly it descends to low altitude after launch, not a minimum engagement range."
    },
    "max_altitude_m": {
     "value": 36000,
@@ -1168,7 +1179,7 @@
    },
    "status": "in development",
    "carried_by": [],
-   "notes": "Roster entry is accurate: this is a programme, not a fielded naval weapon. Timeline from the sources opened: February 2023, Lockheed Martin showed PAC-3 MSE fitted to the Mk 41 VLS and said it was spending about $100 million of its own money on Aegis integration; 20 May 2024, at White Sands Missile Range, an MSE launched from a containerised Mk 70 launcher under the Virtualized Aegis Weapon System destroyed a cruise-missile target - the first launch in that configuration (land test, no ship involved); April 2025, the Navy had not decided to buy but 'seemed to be tracking in that direction' (TWZ); 21 April 2026, the US government awarded Lockheed a contract for 'development, integration and testing of PAC-3 MSE into the Aegis Combat System', with Lockheed describing the Navy as joining the Army and 16 partner nations as a user. No shipboard firing, fielding date or ship list has been published in the sources opened, so carried_by is empty and the weapon should not be available to in-service 2026 ships except in a what-if scenario. Rationale (Lockheed's, so treat as advocacy): hit-to-kill lethality against ballistic, cruise and hypersonic missiles; fills the low-altitude, short-range, manoeuvring-target gap that the lofting SM-6 covers badly; replaces the ageing SM-2 at about the price of an SM-6; and draws on a production line running at about 600 rounds a year in 2025 and being expanded under very large 2025-2026 Army and multiyear contracts. Counter-points: one missile per cell against four ESSM; competition with Army and export demand for the same rounds; and Wikipedia relays reporting that Russian missiles given terminal manoeuvres in 2025 sharply reduced Patriot interception rates in Ukraine. Combat record of the round itself (land-based): Ukrainian Patriot batteries are credited with shooting down Kinzhal air-launched ballistic missiles from May 2023.",
+   "notes": "Roster entry is accurate: this is a programme, not a fielded naval weapon. Timeline from the sources opened: February 2023, Lockheed Martin showed PAC-3 MSE fitted to the Mk 41 VLS and said it was spending about $100 million of its own money on Aegis integration; 20 May 2024, at White Sands Missile Range, an MSE launched from a containerised Mk 70 launcher under the Virtualized Aegis Weapon System destroyed a cruise-missile target - the first launch in that configuration (land test, no ship involved); April 2025, the Navy had not decided to buy but 'seemed to be tracking in that direction' (TWZ); 21 April 2026, the US government awarded Lockheed a contract for 'development, integration and testing of PAC-3 MSE into the Aegis Combat System', with Lockheed describing the Navy as joining the Army and 16 partner nations as a user. No shipboard firing, fielding date or ship list has been published in the sources opened, so carried_by is empty and the weapon should not be available to in-service 2026 ships except in a what-if scenario. Rationale (Lockheed's, so treat as advocacy): hit-to-kill lethality against ballistic, cruise and hypersonic missiles; fills the low-altitude, short-range, manoeuvring-target gap that the lofting SM-6 covers badly; replaces the ageing SM-2 at about the price of an SM-6; and draws on a production line running at about 600 rounds a year in 2025 and being expanded under very large 2025-2026 Army and multiyear contracts. Counter-points: one missile per cell against four ESSM; competition with Army and export demand for the same rounds; and Wikipedia relays reporting that Russian missiles given terminal manoeuvres in 2025 sharply reduced Patriot interception rates in Ukraine. Combat record of the round itself (land-based): Ukrainian Patriot batteries are credited with shooting down Kinzhal air-launched ballistic missiles from May 2023. Close-in agility claim (Lockheed via TWZ 2025): the round can be 'on the deck in under a kilometer' after leaving the launcher, credited to its attitude-control motors; no minimum engagement range is published.",
    "sources": [
     "lm-pac3-aegis-test-2024",
     "lm-pac3-aegis-contract-2026",
@@ -1335,7 +1346,7 @@
    "nato_name": null,
    "display_name": "Mk 45 Mod 4 5-inch/62 gun",
    "export_name": null,
-   "variants_note": "Mod 4 (designed 1995, in service 2000) has the 62-calibre barrel (7.874 m) and a faceted reduced-signature gun shield. It was first fitted to USS Winston S. Churchill (DDG-81) and arms DDG-81 onward; DDG-51 to DDG-80 carry the 54-calibre Mk 45 Mod 2, and Ticonderoga-class cruisers carried Mod 2 with CG-52-73 receiving Mod 4 under cruiser modernisation (Wikipedia). The roster id is used for the 5-inch gun on all these classes; figures below are for Mod 4.",
+   "variants_note": "Mod 4 (designed 1995, in service 2000) has the 62-calibre barrel (7.874 m) and a faceted reduced-signature gun shield. It was first fitted to USS Winston S. Churchill (DDG-81) and arms DDG-81 onward; DDG-51 to DDG-80 carry the 54-calibre Mk 45 Mod 2, and Ticonderoga-class cruisers carried Mod 2, with CG-52-73 receiving Mod 4 only when put through cruiser modernisation (Wikipedia); NavWeaps names Cowpens (CG-63, first) and Gettysburg (CG-64) and does not confirm the other hulls. Figures below are for Mod 4.",
    "launch_platforms": [
     "surface"
    ],
@@ -1450,13 +1461,13 @@
    "carried_by": [
     "US_DDG_BURKE_IIA",
     "US_DDG_BURKE_III",
-    "US_DDG_BURKE_I",
     "US_CG_TICONDEROGA"
    ],
-   "notes": "The standard US medium-calibre gun on Arleigh Burke destroyers and Ticonderoga cruisers (mount counts are in the platform entries). Primary roles are surface action and naval gunfire support; it is also a legitimate anti-air weapon with proximity-fuzed ammunition, and Wikipedia records US destroyers using their Mk 45s against one-way attack drones in the Red Sea in 2024-2025 - a cheap alternative to missiles against slow targets. At 16-20 rounds a minute and with a 20-round ready drum it is not a credible defence against fast anti-ship missiles. US_DDG_BURKE_I (DDG-51 to 80, which includes the first Flight IIA ships) has the shorter 54-calibre Mod 2: same rate of fire, lower muzzle velocity and about 13 nmi (24 km) range per Wikipedia. Hypervelocity Projectile: USS Dewey fired 20 HVP rounds from a standard Mk 45 in 2018 (quoted at about Mach 3, 18 kg launch package); the Navy programme was reported cancelled in June 2021, but the Army awarded BAE a production and integration contract in December 2024 that includes Navy systems, and Wikipedia says developmental testing resumed in 2024 - treat HVP as not fielded in 2026.",
+   "notes": "The standard US medium-calibre gun on Arleigh Burke destroyers and Ticonderoga cruisers (mount counts are in the platform entries). Primary roles are surface action and naval gunfire support; it is also a legitimate anti-air weapon with proximity-fuzed ammunition, and Wikipedia records US destroyers using their Mk 45s against one-way attack drones in the Red Sea in 2024-2025 - a cheap alternative to missiles against slow targets. At 16-20 rounds a minute and with a 20-round ready drum it is not a credible defence against fast anti-ship missiles. US_DDG_BURKE_I (DDG-51 to 78) and the first two Flight IIA ships (DDG-79, 80) have the shorter 54-calibre Mod 2 (Wikipedia: 'DDG 81-112: Mod 4'): same rate of fire, lower muzzle velocity and about 13 nmi (24 km) range per Wikipedia. US_DDG_BURKE_I is therefore not in carried_by for this Mod 4 entry; no separate Mod 2 entry exists in this file, so treat Flight I/II ships as carrying a 5-inch/54 with the Mod 2 figures given here. US_CG_TICONDEROGA stays in carried_by only for modernised CG-52-73 ships; of the five cruisers Wikipedia lists as active in September 2026 (CG-59, 62, 64, 65, 71) only Gettysburg is confirmed by NavWeaps as a Mod 4 ship. Hypervelocity Projectile: USS Dewey fired 20 HVP rounds from a standard Mk 45 in 2018 (quoted at about Mach 3, 18 kg launch package); the Navy programme was reported cancelled in June 2021, but the Army awarded BAE a production and integration contract in December 2024 that includes Navy systems, and Wikipedia says developmental testing resumed in 2024 - treat HVP as not fielded in 2026.",
    "sources": [
     "navweaps-mk45-mod4",
-    "wiki-mk45"
+    "wiki-mk45",
+    "wiki-ticonderoga-class"
    ]
   },
   {
@@ -1604,11 +1615,12 @@
     "US_LCS_INDEPENDENCE",
     "US_FFG_CONSTELLATION"
    ],
-   "notes": "Main gun of both littoral combat ship variants (one each), the Coast Guard's Legend- and Heritage-class cutters, and the planned gun of the Constellation-class frigate (NavWeaps lists the class; it is building, not in service). Its value is rate of fire and the 3P round: each shell carries thousands of tungsten pellets and can be set for proximity or air-burst against missiles, aircraft, UAVs and boat swarms, with two ammunition types selectable instantly from the dual feed. It is the LCS's only gun defence beyond 30 mm range and a useful counter to small craft and drones, but a light shell (2.4 kg) with little effect on larger warships or shore targets. The Navy originally chose it as the close-in gun for DDG-1000 and then replaced it there with 30 mm Mk 46 mounts in 2014. Wikipedia notes six Freedom-class and two Independence-class ships carrying it have already been retired.",
+   "notes": "Main gun of both littoral combat ship variants (one each), the Coast Guard's Legend- and Heritage-class cutters, and the planned gun of the Constellation-class frigate (NavWeaps lists the class; the programme was cut on 25 November 2025 to the first two ships, FFG-62 under construction with commissioning planned for 2029 and FFG-63 awarded, so none is in service in 2026 - Wikipedia). Its value is rate of fire and the 3P round: each shell carries thousands of tungsten pellets and can be set for proximity or air-burst against missiles, aircraft, UAVs and boat swarms, with two ammunition types selectable instantly from the dual feed. It is the LCS's only gun defence beyond 30 mm range and a useful counter to small craft and drones, but a light shell (2.4 kg) with little effect on larger warships or shore targets. The Navy originally chose it as the close-in gun for DDG-1000 and then replaced it there with 30 mm Mk 46 mounts in 2014. Wikipedia notes six Freedom-class and two Independence-class ships carrying it have already been retired.",
    "sources": [
     "bae-57mm-mk110",
     "navweaps-57mm-mk110",
-    "wiki-bofors57"
+    "wiki-bofors57",
+    "wiki-constellation-class"
    ]
   },
   {
@@ -1705,7 +1717,7 @@
     ],
     "note": "Mk 38 Mod 3 on-mount. Mod 1 carried 150 linked rounds."
    },
-   "elevation_deg": "-15 / +55 (Mk 38)",
+   "elevation_deg": "-20 / +55 (Mk 88 mounting, Mod 1); not published for Mod 2/3 (NavWeaps lists N/A)",
    "mk46_30mm": {
     "calibre_mm": {
      "value": 30,
@@ -1811,7 +1823,7 @@
     "US_LCS_FREEDOM",
     "US_LCS_INDEPENDENCE"
    ],
-   "notes": "The roster groups two different small-calibre systems under one id; both exist and both are in service. They are force-protection weapons against small boats, unmanned surface vessels and, at short range, helicopters and drones - not anti-missile guns. The Mk 38's 55-degree maximum elevation limits its use against air targets (Wikipedia); Mod 4's move to 30 mm was explicitly driven by the UAS and fast-USV threat. Mount counts are in the platform entries. Mk 38 is on carriers, big-deck amphibious ships, LSDs, cruisers and destroyers; the Mk 46 30 mm turret is the fitted gun of the San Antonio class, is carried by both LCS variants only when the surface-warfare mission package is embarked, and is the only gun armament left on the Zumwalt class (two Mk 46 Mod 2, which replaced the planned 57 mm Mk 110 in 2014). Effective reach is about 2-2.5 km. A laser-equipped Mk 38 Mod 2 'Tactical Laser System' variant was trialled against surface and air targets including UAVs.",
+   "notes": "The roster groups two different small-calibre systems under one id; both exist and both are in service. They are force-protection weapons against small boats, unmanned surface vessels and, at short range, helicopters and drones - not anti-missile guns. The Mk 38's 55-degree maximum elevation limits its use against air targets (Wikipedia); Mod 4's move to 30 mm was explicitly driven by the UAS and fast-USV threat. Mount counts are in the platform entries. Mk 38 is on carriers, big-deck amphibious ships, LSDs, cruisers and destroyers; the Mk 46 30 mm turret is the fitted gun of the San Antonio class, is carried by both LCS variants only when the surface-warfare mission package is embarked, and is the only gun armament left on the Zumwalt class (two Mk 46 Mod 2, which replaced the planned 57 mm Mk 110 in 2014). Effective reach is about 2-2.5 km. A laser-equipped Mk 38 Mod 2 'Tactical Laser System' variant was trialled against surface and air targets including UAVs. Elevation: NavWeaps gives -20/+55 degrees for the Mk 88 mounting only and 'N/A' for the stabilised mounts; the earlier '-15 / +55' had no source and has been removed. The 55-degree maximum (Wikipedia) is used here for Mod 2/3 as an unverified assumption.",
    "sources": [
     "navweaps-mk38",
     "navweaps-mk46-30mm",
@@ -2629,6 +2641,51 @@
    "publisher": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/AIM-120_AMRAAM",
    "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-constellation-class",
+   "title": "Constellation-class frigate",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Constellation-class_frigate",
+   "accessed": "2026-12-08",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ddg80",
+   "title": "USS Roosevelt (DDG-80)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Roosevelt_(DDG-80)",
+   "accessed": "2026-12-08",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ddg84",
+   "title": "USS Bulkeley",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Bulkeley",
+   "accessed": "2026-12-08",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ddg117",
+   "title": "USS Paul Ignatius",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Paul_Ignatius",
+   "accessed": "2026-12-08",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ticonderoga-class",
+   "title": "Ticonderoga-class cruiser",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser",
+   "accessed": "2026-12-08",
    "type": "encyclopedia",
    "reliability": "C"
   }

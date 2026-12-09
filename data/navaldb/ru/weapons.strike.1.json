@@ -171,14 +171,15 @@
         "RU_CV_KUZNETSOV"
       ],
       "launcher_counts_note": "Project 949A Oscar II: 24 missiles in inclined tubes outside the pressure hull. Project 1144 Kirov: 20 in below-deck SM-233 silos. Admiral Kuznetsov: 12 SM-233A silos under the flight deck (Wikipedia notes unconfirmed reports they were removed around 2000). No reloads at sea on any platform.",
-      "notes": "The Soviet carrier-killer: a 7-tonne supersonic missile designed to be fired in large coordinated salvos (24 from an Oscar II, 20 from a Kirov) at a carrier group, with a warhead big enough that a single conventional hit is likely a mission kill on anything short of a carrier. Limitations a simulation should model: (1) it is entirely dependent on external over-the-horizon targeting at anything like maximum range, and the satellite system it was designed around is reported defunct; (2) the high-altitude cruise leg makes it visible to airborne early warning at long range; (3) production ended in 1992, so every round is more than thirty years old; (4) the launch platforms are disappearing. As of late 2026 the Oscar II boats are the only realistic carriers: Wikipedia lists four boats as active; the Kirov-class Pyotr Velikiy is listed as laid up with her modernisation reported cancelled (Naval News, 1 November 2026, as cited by Wikipedia), Admiral Nakhimov has been rebuilt with 3S14 cells in place of Granit, and Admiral Kuznetsov has not been operational for years (see the platform entry; Wikipedia also notes unconfirmed reports that her Granit battery was removed around 2000). The planned 949AM conversion of Oscar IIs to Kalibr/Oniks (up to 72 missiles) has not delivered a boat: Wikipedia lists Irkutsk as reported decommissioned in December 2025 and Chelyabinsk as in modernisation since 2016. No combat use. The submarine Kursk was carrying 24 Granit when lost in August 2000; they were recovered intact. Wikipedia states Tsirkon was planned to replace Granit from 2018.",
+      "notes": "The Soviet carrier-killer: a 7-tonne supersonic missile designed to be fired in large coordinated salvos (24 from an Oscar II, 20 from a Kirov) at a carrier group, with a warhead big enough that a single conventional hit is likely a mission kill on anything short of a carrier. Limitations a simulation should model: (1) it is entirely dependent on external over-the-horizon targeting at anything like maximum range, and the satellite system it was designed around is reported defunct; (2) the high-altitude cruise leg makes it visible to airborne early warning at long range; (3) production ended in 1992, so every round is more than thirty years old; (4) the launch platforms are disappearing. As of late 2026 the Oscar II boats are the only realistic carriers: Wikipedia lists four boats as active; the Kirov-class Pyotr Velikiy is listed as laid up with her modernisation reported cancelled (Naval News, 1 November 2026, as cited by Wikipedia; Army Recognition describes this as a preliminary government-commission rejection on 30 October 2026 with a final decommissioning order still pending, so it may not be final), Admiral Nakhimov has been rebuilt with 3S14 cells in place of Granit, and Admiral Kuznetsov has not been operational for years (see the platform entry; Wikipedia also notes unconfirmed reports that her Granit battery was removed around 2000). The planned 949AM conversion of Oscar IIs to Kalibr/Oniks (up to 72 missiles) has not delivered a boat: Wikipedia lists Irkutsk as reported decommissioned in December 2025 and Chelyabinsk as in modernisation since 2016. No combat use. The submarine Kursk was carrying 24 Granit when lost in August 2000; they were recovered intact. Wikipedia states Tsirkon was planned to replace Granit from 2018.",
       "sources": [
         "apa-kopp-rus-cruise-missiles",
         "fas-ss-n-19",
         "missilery-granit",
         "wiki-p700-granit",
         "wiki-oscar-class",
-        "wiki-kirov-class"
+        "wiki-kirov-class",
+        "armyrecognition-pyotr-velikiy-rejected-2026"
       ]
     },
     {
@@ -503,14 +504,16 @@
       "ioc_year": {
         "value": 1975,
         "unit": "year",
-        "confidence": "high",
+        "min": 1973,
+        "max": 1977,
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-bazalt",
           "wiki-p500-bazalt",
           "fas-ss-n-12"
         ],
-        "note": "Entered service 1975 on Project 675 submarines; at sea on the carrier Kiev from 1975 and formally adopted for the Kiev class in 1977."
+        "note": "Missilery.info and Wikipedia: entered service 1975 on Project 675 submarines; at sea on the carrier Kiev from 1975 and formally adopted for the Kiev class in 1977. FAS gives 'Entered Service 1973', recorded as min."
       },
       "status": "retired",
       "carried_by": [],
@@ -554,7 +557,19 @@
           "apa-kopp-rus-cruise-missiles",
           "wiki-p800-oniks"
         ],
-        "note": "CSIS: 300 km on the default (hi-lo) trajectory; Kopp (manufacturer table): 300 km combined profile. This is the export Yakhont figure and the only one with strong sourcing. Wikipedia gives 600 km for the domestic Oniks (citing a 2013 Russia Beyond article), used here as max. Treat 300 km as the conservative value and 600 km as a plausible but unverified domestic figure."
+        "note": "Documented figure: CSIS 300 km on the default (hi-lo) trajectory; Kopp (manufacturer table) 300 km combined profile. This is the export Yakhont figure. The domestic Oniks is widely credited with 600 km (Wikipedia, citing Russian press), recorded here as max and as the separate datum range_domestic_claimed_km. The 2026-12-08 judge argued for 600 km as the headline value; it is kept at 300 km because only the 300 km figure is stated by a reliability A/B source that was checked. A simulation of the Russian-service missile should treat 300 km as a floor and may use 600 km."
+      },
+      "range_domestic_claimed_km": {
+        "value": 600,
+        "unit": "km",
+        "min": 300,
+        "max": 600,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-p800-oniks"
+        ],
+        "note": "Wikipedia gives 600 km for the Russian-service (non-export) Oniks, citing Russian press. Deagel and Army Recognition are reported by the 2026-12-08 judge to give the same figure, but the Deagel page did not render when checked and no Army Recognition page was opened, so only Wikipedia is cited. CSIS mentions only an 800 km claim for the planned Oniks-M (see range_oniks_m_claimed_km). Use this datum for the domestic missile if the 600 km claim is accepted; min 300 is the documented export figure."
       },
       "range_lo_lo_km": {
         "value": 120,
@@ -973,7 +988,19 @@
           "missilery-3m54e1",
           "wiki-3m54-kalibr"
         ],
-        "note": "Export 3M-54E / 3M-54TE: 220 km (CSIS, Missilery.info, Wikipedia specification box). Wikipedia gives an unsourced estimate of 550-660 km for the domestic 3M54K/3M54T (flagged citation-needed), used here as max; CSIS quotes 300 km for the heavier-warhead subsonic version. Use 220 km as the documented figure and treat anything beyond as an unverified estimate."
+        "note": "Export 3M-54E / 3M-54TE: 220 km (CSIS, Missilery.info, Wikipedia specification box). Wikipedia gives an unsourced estimate of 550-660 km for the domestic 3M54K/3M54T (flagged citation-needed), used here as max; CSIS quotes 300 km for the heavier-warhead subsonic version. Use 220 km as the documented figure and treat anything beyond as an unverified estimate. See range_domestic_estimate_km for the unverified domestic figure as a separate datum."
+      },
+      "range_domestic_estimate_km": {
+        "value": 660,
+        "unit": "km",
+        "min": 550,
+        "max": 660,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-3m54-kalibr"
+        ],
+        "note": "Domestic 3M54T/K anti-ship round. Wikipedia gives 660 km in the infobox ('domestic anti-ship version, estimate') and 550-660 km in its variants table, flagged citation-needed. No official or top-tier figure. Offered as a separate datum so a simulation can choose between the documented 220 km export limit (range_km) and this unverified domestic estimate."
       },
       "range_subsonic_variant_km": {
         "value": 300,
@@ -1145,11 +1172,10 @@
         "RU_FSG_KARAKURT",
         "RU_SSGN_YASEN",
         "RU_SSGN_YASENM",
-        "RU_SSN_AKULA",
         "RU_SSK_KILO636",
-        "RU_SSK_KILO",
         "RU_SSK_LADA"
       ],
+      "carried_by_note": "Project 877 Kilo (RU_SSK_KILO) is not listed: Wikipedia credits Kalibr to the Project 636/636.3 boats, and among Project 877-family hulls only to B-871 Alrosa, which 'has been retrofitted for the Kalibr missile' (plus two Algerian 877EKM export boats). Treat Alrosa as a single-boat exception. Project 971 Akula (RU_SSN_AKULA) is also not listed: Wikipedia's Kalibr article names the Akula class among submarine operators, but the Akula article ties Kalibr only to modernised boats (Russian source titles on Vepr in 2020 and Leopard/Volk) and lists Leopard (971M) as on sea trials as of 2026 after a 15-year refit, with Volk not due back until 2028. An unmodernised Akula should not be given Kalibr; a modernised Leopard can be treated as Kalibr-capable once accepted.",
       "launcher_counts_note": "Surface ships: 3S14 UKSK vertical launcher in eight-cell modules (16 cells on Project 22350 hulls 1-4 and on the modernised Marshal Shaposhnikov; see the platform entries for the smaller ships), shared with the 3M14, Oniks, Tsirkon and the 91R anti-submarine missile. Submarines: 533 mm torpedo tubes (Kilo, Lada, Akula) or the vertical silos of Project 885/885M. The anti-ship / land-attack split of any load-out is not public.",
       "notes": "The anti-ship member of the Kalibr family, far less used and less documented than the land-attack 3M14. Its distinguishing feature is the terminal sprint: the missile approaches as a subsonic sea-skimmer, then sheds its cruise stage about 20 km out and covers the remainder at roughly Mach 3 at 5-10 m, compressing the defender's engagement window to a few tens of seconds while keeping the size and range of a subsonic missile. Against that, the 200 kg warhead is small for a ship-killer, the subsonic cruise leg is as vulnerable as any other sea-skimmer if detected, and beyond the radar horizon it needs external targeting. No combat use of the anti-ship version is recorded in the sources consulted. Domestic range is the major open question for a simulation: the documented figure is the 220 km export limit, while unofficial estimates for the Russian-service missile run to 550-660 km. Wikipedia lists the Oscar II as an intended carrier (949AM conversion), which has not entered service.",
       "sources": [
@@ -1160,7 +1186,9 @@
         "wiki-gorshkov-class",
         "wiki-yasen-class",
         "wiki-kirov-class",
-        "twz-kalibr-shaposhnikov-failure-2021"
+        "twz-kalibr-shaposhnikov-failure-2021",
+        "wiki-kilo-class",
+        "wiki-akula-class"
       ]
     },
     {
@@ -1343,11 +1371,10 @@
         "RU_FSG_KARAKURT",
         "RU_SSGN_YASEN",
         "RU_SSGN_YASENM",
-        "RU_SSN_AKULA",
         "RU_SSK_KILO636",
-        "RU_SSK_KILO",
         "RU_SSK_LADA"
       ],
+      "carried_by_note": "Project 877 Kilo (RU_SSK_KILO) is not listed: Wikipedia credits Kalibr to the Project 636/636.3 boats, and among Project 877-family hulls only to B-871 Alrosa, which 'has been retrofitted for the Kalibr missile' (plus two Algerian 877EKM export boats). Treat Alrosa as a single-boat exception. Project 971 Akula (RU_SSN_AKULA) is also not listed: Wikipedia's Kalibr article names the Akula class among submarine operators, but the Akula article ties Kalibr only to modernised boats (Russian source titles on Vepr in 2020 and Leopard/Volk) and lists Leopard (971M) as on sea trials as of 2026 after a 15-year refit, with Volk not due back until 2028. An unmodernised Akula should not be given Kalibr; a modernised Leopard can be treated as Kalibr-capable once accepted.",
       "launcher_counts_note": "Same launchers as the 3M54: 3S14 UKSK eight-cell modules on surface ships, 533 mm torpedo tubes on Kilo/Lada/Akula submarines, vertical silos on Project 885/885M (Wikipedia gives both 32 and 40 Kalibr per boat). Load-out mixes are not public; small missile ships (Buyan-M, Karakurt, 8 cells) have in practice been used as land-attack launch platforms.",
       "notes": "Russia's Tomahawk equivalent and the weapon that gives even 900-tonne corvettes and diesel submarines a strategic land-attack reach. Combat record: first used on 7 October 2015, when Caspian Flotilla ships fired 26 missiles at 11 targets in Syria (US officials alleged four crashed in Iran, which Russia and Iran denied); 18 more on 20 November 2015; a first submarine launch reported on 9 December 2015; repeated strikes by frigates and submarines 2016-2018 (at least 86 missiles across the dated events listed by Wikipedia). In Ukraine it has been one of the main sea-launched strike weapons since February 2022, used against cities and energy infrastructure (for example three missiles on Vinnytsia on 14 July 2022). As a subsonic low flier it is interceptable by modern air defence when detected; Ukraine has claimed shoot-downs in individual raids, but no consolidated intercept statistic was found in the sources consulted. Reliability: video that emerged in April 2021 showed a 3M14T tumbling out of control and crashing into the sea beside the modernised destroyer Marshal Shaposhnikov shortly after launch. Production: documents cited by Wikipedia (via Militarnyi) indicate contracts for 240 missiles in 2022-2024 and 450 in 2025-2026, plus 56 nuclear-armed 3M-14S. For a simulation: range is the key uncertainty (1,400-2,500 km); targets must be fixed and pre-planned; the nuclear option makes every Kalibr shooter a dual-capable platform.",
       "sources": [
@@ -1358,7 +1385,9 @@
         "twz-kalibr-shaposhnikov-failure-2021",
         "wiki-gorshkov-class",
         "wiki-yasen-class",
-        "wiki-kirov-class"
+        "wiki-kirov-class",
+        "wiki-kilo-class",
+        "wiki-akula-class"
       ]
     },
     {
@@ -1369,7 +1398,7 @@
       "nato_name": "SS-N-33",
       "display_name": "3M22 Tsirkon (Zircon)",
       "export_name": null,
-      "variants_note": "Ship- and submarine-launched from the 3S14 UKSK cell / Project 885M silos; a ground-launched application using modified Bastion coastal launchers has been used against Ukraine since 2024. Officially a scramjet-powered hypersonic cruise missile; a Ukrainian military-intelligence (GUR) technical report publicised in August 2026 found only solid-rocket propulsion in recovered wreckage, which would make it a manoeuvring quasi-ballistic missile rather than an air-breathing cruise missile. The category is kept as ASCM for cross-reference; the flight profile below reflects the high-altitude trajectory either way. NATO designation SS-N-33 is as given in the roster and common usage; it does not appear in the sources consulted.",
+      "variants_note": "Ship- and submarine-launched from the 3S14 UKSK cell / Project 885M silos; a ground-launched application using modified Bastion coastal launchers has been used against Ukraine since 2024. Officially a scramjet-powered hypersonic cruise missile; a Ukrainian military-intelligence (GUR) technical report publicised in August 2026 found only solid-rocket propulsion in recovered wreckage, which would make it a manoeuvring quasi-ballistic missile rather than an air-breathing cruise missile. The category is kept as ASCM for cross-reference; the flight profile below reflects the high-altitude trajectory either way. NATO reporting name SS-N-33 (Wikipedia lead; its navigation template also gives SS-NX-33).",
       "launch_platforms": [
         "surface",
         "submarine",
@@ -1399,7 +1428,7 @@
         "note": "No reliable public figure."
       },
       "speed_cruise_mach": {
-        "value": 6.8,
+        "value": 6,
         "unit": "mach",
         "min": 5.5,
         "max": 9,
@@ -1407,10 +1436,11 @@
         "estimate": true,
         "sources": [
           "twz-zircon-wreckage-2026",
+          "euromaidan-zircon-mach68-2026",
           "crs-r45811",
           "wiki-3m22-zircon"
         ],
-        "note": "Russia claims Mach 8-9 (more than Mach 8 in the 2020 test; Putin: about Mach 9). CRS: Mach 6 to Mach 8. The Ukrainian GUR report gives a maximum of Mach 8-9 but a \"maximum fixed\" speed of Mach 6.8; Ukrainian tracking described about Mach 5.5 in mid-flight rising to about Mach 7.5 near the target. Value is the GUR sustained figure; none of this is independently verified."
+        "note": "No reliable sustained-speed figure. Ukrainian tracking (TWZ) put the missile at about Mach 5.5 in mid-flight, accelerating to about Mach 7.5 near the target. Ukrainian military intelligence (HUR/GUR) says the highest speed recorded to date does not exceed Mach 6.8 and that the missile does not hold that speed for the whole flight (Euromaidan Press); TWZ had read 6.8 as a sustained cruise speed, which the HUR wording does not support. CRS: Mach 6-8. Russia claims about Mach 9 (Putin), which is the max. Value 6 sits between the observed mid-flight Mach 5.5 and the recorded peak of 6.8. None of this is independently verified."
       },
       "speed_terminal_mach": {
         "value": 5,
@@ -1472,9 +1502,10 @@
         "confidence": "low",
         "estimate": true,
         "sources": [
-          "twz-zircon-wreckage-2026"
+          "twz-zircon-wreckage-2026",
+          "euromaidan-zircon-mach68-2026"
         ],
-        "note": "The GUR report as relayed by The War Zone gives the 3G22 warhead as about 265 lb (about 120 kg). Single source, unverified; much of the lethality against a ship would come from kinetic energy."
+        "note": "The GUR/HUR report as relayed by The War Zone gives the 3G22 warhead as about 265 lb (about 120 kg); Euromaidan Press relays the same report: 'roughly 120-kilogram warhead'. Both trace to one Ukrainian intelligence assessment, so it is unverified. A higher earlier Ukrainian estimate (about 220 kg total) was reported by the judge from a search-result summary, but the page (Ukrainska Pravda) returned 403 and could not be checked, so it is not recorded. Much of the lethality against a ship would come from kinetic energy."
       },
       "warhead_type": "HE (3G22 warhead)",
       "launch_weight_kg": {
@@ -1528,12 +1559,9 @@
         "RU_FFG_GORSHKOV",
         "RU_SSGN_YASENM",
         "RU_SSGN_YASEN",
-        "RU_CGN_KIROV_MOD",
-        "RU_DDG_UDALOY_MOD",
-        "RU_FSG_GREMYASHCHIY",
         "RU_CDS_BASTION"
       ],
-      "carried_by_note": "Confirmed operational carrier: Project 22350 frigates (Admiral Gorshkov from January 2023; Admiral Kasatonov reported upgraded December 2023; Gorshkov and Golovko fired Tsirkon in a December 2024 Mediterranean exercise). Demonstrated but less certain: Project 885 Severodvinsk (two test launches, surfaced and submerged, 4 October 2021; later modified to carry it) and Project 885M (Perm reported as the first boat with Tsirkon as standard armament). Ground launch from modified Bastion launchers in Crimea: assessed by UK Defence Intelligence in February 2024 and stated by the Ukrainian Navy in 2026. Planned or launcher-compatible only: Admiral Nakhimov (reported up to 60 Tsirkon among 80 strike cells), the modernised Udaloy Marshal Shaposhnikov, Project 20385. CRS additionally lists Pyotr Velikiy and Project 20380 corvettes on the basis of older Russian press reports; Pyotr Velikiy's refit is reported cancelled and baseline Project 20380 has no 3S14 launcher.",
+      "carried_by_note": "Confirmed operational carrier: Project 22350 frigates (Admiral Gorshkov from January 2023; Admiral Kasatonov reported upgraded December 2023; Gorshkov and Golovko fired Tsirkon in a December 2024 Mediterranean exercise). Demonstrated but less certain: Project 885 Severodvinsk (two test launches, surfaced and submerged, 4 October 2021; later modified to carry it) and Project 885M (Perm reported as the first boat with Tsirkon as standard armament). Ground launch from modified Bastion launchers in Crimea: assessed by UK Defence Intelligence in February 2024 and stated by the Ukrainian Navy in 2026. Planned or launcher-compatible only, and therefore not in carried_by: Admiral Nakhimov (reported up to 60 Tsirkon among 80 strike cells), the modernised Udaloy Marshal Shaposhnikov, Project 20385. Admiral Nakhimov began factory sea trials in August 2025 (TWZ) with no formal acceptance reported in the sources consulted; TWZ notes it is unclear how much of the planned weaponry has been installed. CRS additionally lists Pyotr Velikiy and Project 20380 corvettes on the basis of older Russian press reports; Pyotr Velikiy's refit is reported cancelled (a preliminary commission rejection on 30 October 2026, with no final order per Army Recognition) and baseline Project 20380 has no 3S14 launcher.",
       "launcher_counts_note": "One missile per 3S14 UKSK cell: 16 cells on Project 22350 hulls 1-4 (32 planned on later hulls), 16 on Marshal Shaposhnikov, 80 strike cells reported for Admiral Nakhimov. Project 885/885M: Wikipedia lists four per silo (32 per boat) as the notional maximum. Actual embarked numbers are unknown and likely small; documents cited by Wikipedia indicate orders of about 80 missiles per year for 2024-2026.",
       "notes": "Russia's flagship naval strike weapon and the most uncertain entry in this file. What is reasonably established: it exists, it fits the standard 3S14 cell, it has flown 450 km in four and a half minutes peaking at 28 km altitude, it was declared operational on Admiral Gorshkov in January 2023, and it has been fired at Ukraine from the ground since February 2024 (first claimed use 7 February 2024 against Kyiv, identified from wreckage marked 3M22; two fired at Kyiv on 25 March 2024, which Ukraine says were intercepted and Russia says hit their targets; further launches from Crimea reported in January 2026). What is contested: the propulsion (official scramjet story versus the August 2026 GUR finding of a two-stage solid-rocket design with no air intake identified), the true maximum range (official 1,000 km versus analyst estimates of 400-750 km), sustained speed (Mach 5.5-9), and the warhead (about 120 kg per the GUR, small for the missile's size). Simulation guidance: model it as a high-altitude hypersonic weapon that is very hard for conventional naval SAMs to engage in mid-course but that decelerates to roughly Mach 4.5-6 in its terminal dive, where capable terminal ballistic-missile defences (Ukraine credits Patriot PAC-3 and SAMP/T) have a chance. It has no demonstrated performance against a manoeuvring, defended warship; over-the-horizon targeting quality is as limiting as for any other Russian anti-ship missile, and time of flight is short enough (about 4.5 minutes for 450 km) that target motion matters less than for subsonic weapons. Development history: Navy commander Yevmenov admitted \"childhood diseases\" in January 2020. Ukrainian strikes in March and August 2026 hit Bastion launch complexes in Crimea, reportedly destroying two Tsirkon missiles and a launcher in the first. Unit cost has been unofficially put at up to US$10 million (Wikipedia citing Newsweek). The GUR report lists 70 enterprises in the production chain, with NPO Mashinostroyeniya as prime, and identifies some US-origin electronic components.",
       "sources": [
@@ -1548,7 +1576,10 @@
         "wiki-gorshkov-class",
         "wiki-yasen-class",
         "wiki-kirov-class",
-        "wiki-bastion-p"
+        "wiki-bastion-p",
+        "euromaidan-zircon-mach68-2026",
+        "twz-kirov-nakhimov-sea-trials-2025",
+        "armyrecognition-pyotr-velikiy-rejected-2026"
       ]
     },
     {
@@ -2529,6 +2560,53 @@
       "accessed": "2026-12-04",
       "type": "encyclopedia",
       "reliability": "C"
+    },
+    {
+      "id": "wiki-kilo-class",
+      "title": "Kilo-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kilo-class_submarine",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-akula-class",
+      "title": "Akula-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Akula-class_submarine",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "euromaidan-zircon-mach68-2026",
+      "title": "Russia's Zircon missile: solid fuel, Mach 6.8",
+      "publisher": "Euromaidan Press",
+      "url": "https://euromaidanpress.com/2026/09/01/russia-zircon-missile-solid-fuel-mach-6-8/",
+      "published": "2026-09-01",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "C"
+    },
+    {
+      "id": "armyrecognition-pyotr-velikiy-rejected-2026",
+      "title": "Russian Navy rejects modernization of nuclear cruiser Pyotr Velikiy due to poor condition",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/navy-news/2026/russian-navy-rejects-modernization-of-nuclear-cruiser-pyotr-velikiy-due-to-poor-condition",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-kirov-nakhimov-sea-trials-2025",
+      "title": "Russia's upgraded nuclear battlecruiser back at sea after nearly three decades",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/sea/russias-upgraded-nuclear-battlecruiser-back-at-sea-after-nearly-three-decades",
+      "published": "2025-08-19",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
     }
   ]
 }

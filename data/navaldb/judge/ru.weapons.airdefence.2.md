@@ -96,3 +96,13 @@ All passed. Every page I opened contains the figure the file attributes to it: n
 3. **Minor**, RU_AAM_R33.warhead_kg and length_m. The headline values, 47 kg and 4.15 m, are the export R-33E figures. Russian MiG-31s carry the domestic R-33/R-33S, which Missilery lists at 55 kg and 4.25 m. Both are already in min/max, so this is only about which value is the headline. Source: https://en.missilery.info/missile/r33
 
 No critical or major issues were found. Nothing is fabricated or misidentified, and no system in the file is wrongly described.
+
+## Resolution
+
+Applied 2026-12-08. I re-opened en.wikipedia.org/wiki/9K38_Igla and en.missilery.info/missile/gibka and /missile/r33 with WebFetch.
+
+1. **RU_SAM_IGLA_GIBKA.speed_mach: accepted.** Wikipedia's infobox gives 570 m/s next to "about Mach 1.9", but 570 m/s is about Mach 1.7. Its comparison table gives the Igla 600 m/s average and 800 m/s peak. The value is now 1.7, min 1.5 (Verba 500 m/s), max 2.3 (800 m/s). Confidence stays low and estimate is true. The note explains the inconsistency in the source.
+2. **RU_SAM_IGLA_GIBKA.max_target_speed_ms: accepted.** Missilery's 400 m/s figure is stated for the 9M120-1 configurations. The Wikipedia table gives Igla 360 m/s receding and 320 m/s approaching, and Igla-S 400 m/s receding. The value is now 360, min 320, max 400. Wikipedia is now the primary source, and the note says which variant each figure applies to.
+3. **RU_AAM_R33.warhead_kg / length_m: accepted.** The Missilery variant table lists R-33 55 kg / 4250 mm and R-33E 47 kg / 4150 mm. The headline values are now 55 kg and 4.25 m. The export figures, plus Wikipedia's 4.14 m, are kept as the minimums.
+
+The validator reports 0 errors and 0 warnings (12 entries, 166 datums).

@@ -144,3 +144,23 @@ I audited 33 citations. 3 failed outright (asf-wpn-jsow for the C-1 IOC, kongsbe
 - The PrSM Increment 1/2 distinction is handled carefully, including that a 2026 scenario has no anti-ship PrSM.
 - The Maverick physical data matches designation-systems exactly.
 - The JDAM and Paveway reference figures match ASF and Wikipedia.
+
+## Resolution
+
+Resolved 2026-12-08. I re-checked every finding against the pages themselves. WebFetch worked throughout. WebSearch was already at the session's shared budget, so I did no new searches; all evidence comes from pages I fetched directly. The validator reports 0 errors and 0 warnings.
+
+1. **US_HGV_CPS production_rate_per_year: accepted.** I extracted the text of GAO-26-107974, which says: "capable of producing a maximum of six to seven rounds a year out of the 12 rounds per year necessary to stabilize production". The datum is now 6.5 (min 6, max 7), confidence high, estimate false. The note keeps the 12/yr goal.
+2. **US_CDS_NMESIS range_km: accepted, recorded as a range.** The Kongsberg page states ">300 km (162 nm)" and does not support 185 km. None of the US sources state a range for the Marine Corps rounds: TWZ 2021, Marine Corps Times 2025 and DVIDS 2024 all give no figure. I kept 185 km as a conservative floor, resting on Wikipedia's text only. Changes:
+   - Confidence is now low and estimate=true.
+   - kongsberg-nsm is now cited only for the max of 300. The note says so explicitly.
+3. **US_ASM_MAVERICK ioc_year: accepted, using the judge's second option.** I kept 1985 with confidence low and estimate=true, and added an explicit caveat that the year belongs to the AGM-65E. Designation-systems confirms that the AGM-65E entered USMC service in 1985 and gives no AGM-65F date.
+4. **US_ASM_QUICKSINK warhead_kg: accepted, recorded as a range.**
+   - What the sources say: AFRL says only "2,000-pound class". Air & Space Forces gives 2,000-lb Mk 84/BLU-109 for the GBU-31 and 500-lb Mk 82/BLU-111 for the GBU-38.
+   - Changes: the value stays 907 with min 227. Confidence is now medium and estimate=true. The note says this is the nominal bomb-body class mass, not the explosive fill.
+   - wiki-paveway is no longer cited.
+5. **US_CDS_NMESIS Typhon batteries_fielded.note: accepted.** CRS IF12135 identifies D Battery, 5-3 FA (1st MDTF, JBLM, January 2024) as the first battery. The second battery was activated at JBLM (reported March 2025), CRS gives no unit designation for it, and it was to go to 3rd MDTF in 2025. I corrected the note. The count of 2 is unchanged.
+6. **US_ASM_JSOW ioc_year: accepted.** The ASF page says the AGM-154C (not the C-1) reached IOC in 2016 and gives no C-1 date. I removed asf-wpn-jsow, leaving Wikipedia (22 June 2016) as the only source, so confidence is now low. The note records the ASF conflict.
+7. **US_ASM_JSOW diameter, range note and variants_note: accepted, with the diameter recorded as a range.**
+   - Diameter: the value stays 0.33, from ASF's "13 in" and Wikipedia's 330 mm. The dsys "width 33.8 cm" figure now sets the max of 0.338.
+   - Range note: now includes the dsys 74 km (40 nm) AGM-154A high-altitude figure, labelled as an A-model value.
+   - variants_note: now records the JSOW-ER spread. Wikipedia says "from 130 to 560 km". TWZ says the powered version "reportedly had a maximum range nearly 265 miles" (about 426 km). Dsys reports a powered test version of about 220 km in 1995.

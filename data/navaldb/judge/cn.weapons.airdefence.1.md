@@ -110,3 +110,17 @@ That makes 21 sources audited with 3 failing datum-level checks.
 - HQ-19 is correctly recorded with 3,000 km as a TARGET range class, not interceptor range. This is a common error the file avoids.
 - Platform fits after the PLAN refits are right: Sovremenny 32/48 cells, AK-630 kept on the 956E, Type 1130 on the 956EM, HQ-10 on the 053H3, and 054B cells 32 then 48. Harbin's decommissioning on 28 Aug 2026 is current.
 - HQ-10's 6/9 km subsonic/supersonic inversion between sources is disclosed instead of hidden.
+
+## Resolution
+
+Resolved 2026-12-08. WebSearch budget was used up partway through, so the remaining checks used WebFetch on chosen pages.
+
+1. **CN_SAM_HHQ9B range_km: accepted.** The CMPR 2024 text (p. 88, extracted from the PDF) reads "HHQ-9 (100 km) VLS SAM, the latest version of which has an extended range of up to 150 km". Value is now 150 (min 150, max 260), with DoD listed first and the USNI 200 km and land HQ-9B 260 km figures kept in the note. This matches the HHQ-9 entry's use of the DoD figure.
+2. **CN_SAM_HHQ16 warhead_kg: accepted.** Missilery's HQ-16 page lists a 65 kg warhead. Value is now 65 (min 65, max 70), citing missilery-hq16 and zhwiki-hq16. Confidence is raised from low to medium and the note is corrected.
+3. **CN_SAM_HHQ9 notes: accepted.** Naval Technology says the PLAN "operates two Type 052C", so the six-ship count is now attributed to Wikipedia only. Naval Technology is still cited for the 48-missile load, which it does state.
+4. **CN_CIWS_730 barrels: accepted.** The Naval Technology Type 052C page gives no barrel count, so navaltech-type052c is removed. Wikipedia's Type 730 article ("seven-barrelled") still supports 7.
+5. **CN_SAM_SHTIL launch_interval_s: recorded as range (partly rejected).** The 3-12 s figure was cited to missilery-uragan, not missilery-shtil1. The Uragan page does say "intervals of 3 to 12 seconds", and Naval Technology (Sovremenny) says "1 missile per 3 to 12 seconds", so the original citation was valid. Army Recognition 2026 gives 10-15 s for the arm launchers, so it is now the first source. Value stays 12, now with min 3 and max 15, and all sources are kept. missilery-shtil1 was added because it explicitly contrasts 1-2 s from the VLS with 12 s for the inclined single-arm launcher, which supports the 12 s value.
+6. **CN_SAM_HHQ16 cells_per_round: accepted (downgraded).** No second source stating one HQ-16 per cell could be found: the Wikipedia Type 054A and 054B articles, Missilery and Army Recognition 2026 give only H/AKJ-16 cell counts. The Naval News page returned 403. Confidence is lowered from high to medium.
+7. **CN_CIWS_730 rate_of_fire_rpm: accepted.** Wikipedia's Type 730 article describes 4,200 rpm as a one-minute sustained-fire limit set by barrel wear. min is now 4,600 (Naval Technology), and 4,200 is explained in the note as the sustained-fire limit.
+
+The validator reports 0 errors and 0 warnings.

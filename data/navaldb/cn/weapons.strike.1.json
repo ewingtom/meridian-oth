@@ -400,7 +400,7 @@
    "range_km": {
     "value": 180,
     "unit": "km",
-    "min": 180,
+    "min": 120,
     "max": 250,
     "confidence": "medium",
     "estimate": false,
@@ -409,9 +409,11 @@
      "wiki-yj83",
      "dod-cmpr-2023-via-erickson",
      "uscc-yj18-2015",
-     "twz-j15t-yj83k-2026"
+     "twz-j15t-yj83k-2026",
+     "dod-cmpr-2020-via-erickson",
+     "dod-cmpr-2016-via-erickson"
     ],
-    "note": "Brochure figure for the ship-launched YJ-83 / C-802A is 180 km (Carlson, from CPMIEC material; Wikipedia; USCC \"100+ nm\"). The US DoD 2023 report credits \"YJ-83/YJ-83J\" with 135 nm (250 km), which matches the brochure range of the air-launched YJ-83K (230-250 km per Carlson) and may reflect the improved YJ-83J. The War Zone (2026) gives about 180 km (112 miles) for the YJ-83K; Wikipedia gives 230 km for the YJ-83KH. Use 180 km for a conservative ship-launched figure and up to 250 km for late-model or air-launched rounds."
+    "note": "Brochure figure for the ship-launched YJ-83 / C-802A is 180 km (Carlson, from CPMIEC material; Wikipedia; USCC \"100+ nm\"), corroborated by the DoD 2020 report (\"YJ-83/YJ83J ASCM (97 nm, 180 km)\"). DoD figures vary by edition: 2016 gave older combatants' YJ-83 variants 65 nm (120 km); 2023 credits \"YJ-83/YJ-83J\" with 135 nm (250 km), which matches the brochure range of the air-launched YJ-83K (230-250 km per Carlson) and may reflect the improved YJ-83J. The War Zone (2026) gives about 180 km for the YJ-83K; Wikipedia 230 km for the YJ-83KH. Use 180 km for a ship-launched figure; 120 km reflects early variants and up to 250 km late-model or air-launched rounds."
    },
    "min_range_km": {
     "value": null,
@@ -426,14 +428,14 @@
     "unit": "mach",
     "min": 0.8,
     "max": 0.9,
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "dmn-carlson-yj83-2013",
      "wiki-yj83",
      "dod-cmpr-2023-via-erickson"
     ],
-    "note": "Brochure maximum speed Mach 0.8-0.9 (Carlson); Wikipedia Mach 0.9 cruise. The DoD report lists it among the subsonic ASCMs, in contrast to the \"supersonic\" YJ-12A."
+    "note": "Mach 0.8-0.9 maximum speed from CPMIEC brochure data for the export C-802A, relayed by analyst Carlson; Wikipedia gives Mach 0.9 cruise. The DoD report says only that it is subsonic, in contrast to the \"supersonic\" YJ-12A. Medium rather than high because the brochure is for the export variant and is seen only through a secondary relay."
    },
    "speed_terminal_mach": {
     "value": 0.9,
@@ -585,7 +587,9 @@
     "twz-j15t-yj83k-2026",
     "wiki-type-054a",
     "wiki-j15",
-    "tkww-yj-parade-2025"
+    "tkww-yj-parade-2025",
+    "dod-cmpr-2020-via-erickson",
+    "dod-cmpr-2016-via-erickson"
    ]
   },
   {
@@ -605,7 +609,7 @@
    "range_km": {
     "value": 400,
     "unit": "km",
-    "min": 280,
+    "min": 222,
     "max": 500,
     "confidence": "medium",
     "estimate": true,
@@ -614,19 +618,21 @@
      "missilery-c602",
      "dod-cmpr-2023-via-erickson",
      "uscc-yj18-2015",
-     "apa-pla-cruise-missiles"
+     "apa-pla-cruise-missiles",
+     "dod-cmpr-2020-via-erickson",
+     "dod-cmpr-2016-via-erickson"
     ],
-    "note": "Sources disagree. Export C-602: 280 km / 150 nm (brochure; Air Power Australia; Missilery.info) - the USCC 2015 table lists the YJ-62 at 150 nm on that basis. Domestic YJ-62 / YJ-62A: 400 km (Wikipedia; Missilery.info). The US DoD 2023 report credits the LUYANG II's YJ-62 with 270 nm (500 km). Value is the commonly cited domestic figure, bracketed by the export declaration and the DoD figure."
+    "note": "Sources disagree, and DoD itself has changed its figure across editions: 2016 CMPR 120 nm (222 km); 2020 CMPR 215 nm (400 km); 2023 CMPR 270 nm (500 km). Export C-602: 280 km / 150 nm (brochure; Air Power Australia; Missilery.info) - the USCC 2015 table lists the YJ-62 at 150 nm on that basis. Domestic YJ-62 / YJ-62A: 400 km (Wikipedia; Missilery.info; DoD 2020). Value is the commonly cited domestic figure, bracketed by the earliest DoD figure and the 2023 DoD figure."
    },
    "min_range_km": {
     "value": 40,
     "unit": "km",
     "confidence": "low",
-    "estimate": false,
+    "estimate": true,
     "sources": [
      "missilery-c602"
     ],
-    "note": "Missilery.info gives a 40-400 km firing-range band. Single secondary source."
+    "note": "Missilery.info gives a 40-400 km firing-range band. Single secondary (C-grade) source; treat as an estimate."
    },
    "speed_cruise_mach": {
     "value": 0.8,
@@ -706,18 +712,18 @@
     "note": "No datalink is described in the sources opened; treat as fire-and-forget after launch on a pre-set search basket. Over a 400 km subsonic flight (about 25 minutes at Mach 0.8) a 30-knot target moves 20-25 km, close to the edge of a 40 km seeker - accurate, recent targeting matters."
    },
    "warhead_kg": {
-    "value": 300,
+    "value": 210,
     "unit": "kg",
     "min": 210,
     "max": 300,
-    "confidence": "medium",
+    "confidence": "low",
     "estimate": false,
     "sources": [
+     "wiki-yj62",
      "missilery-c602",
-     "apa-pla-cruise-missiles",
-     "wiki-yj62"
+     "apa-pla-cruise-missiles"
     ],
-    "note": "Export C-602: 300 kg (Air Power Australia; Missilery.info). Wikipedia lists 210 kg for the domestic YJ-62 (weight traded for fuel) and 300 kg for the C-602."
+    "note": "Domestic YJ-62 (the modelled variant): 210 kg per Wikipedia (weight traded for fuel), the only source giving a domestic figure. 300 kg applies to the export C-602 (Air Power Australia; Missilery.info; Wikipedia)."
    },
    "warhead_type": "HE semi-armour-piercing, delayed-action contact fuze",
    "launch_weight_kg": {
@@ -732,7 +738,7 @@
      "missilery-c602",
      "apa-pla-cruise-missiles"
     ],
-    "note": "1,350 kg with booster; 1,140 kg missile alone (brochure figures repeated by all three sources)."
+    "note": "1,350 kg with booster (Wikipedia; Missilery.info, which gives a 210 kg booster); 1,140 kg missile alone per Wikipedia only - Missilery.info does not state 1,140 kg."
    },
    "length_m": {
     "value": 7,
@@ -779,7 +785,9 @@
     "apa-pla-cruise-missiles",
     "janes-yj62-ntc-2024",
     "dod-cmpr-2023-via-erickson",
-    "uscc-yj18-2015"
+    "uscc-yj18-2015",
+    "dod-cmpr-2020-via-erickson",
+    "dod-cmpr-2016-via-erickson"
    ]
   },
   {
@@ -1004,7 +1012,7 @@
     "note": "Wikipedia YJ-91 envelope starts at 15 km; Kh-31A minimum 7.5 km."
    },
    "speed_cruise_mach": {
-    "value": 3.5,
+    "value": 3,
     "unit": "mach",
     "min": 2,
     "max": 3.5,
@@ -1014,7 +1022,7 @@
      "wiki-yj91",
      "wiki-kh31"
     ],
-    "note": "Wikipedia's YJ-91 article gives a maximum of Mach 3.5; its Kh-31 article gives 2,160-2,520 km/h (about Mach 2.0-2.4). The higher figure applies to a high-altitude trajectory, the lower to a low-level one."
+    "note": "Mid value of a 2-3.5 band. Wikipedia's YJ-91 article gives a maximum of Mach 3.5; its Kh-31 article gives 2,160-2,520 km/h (about Mach 2.0-2.4) for the Kh-31A/P parent while its lead says \"capable of Mach 3.5\". The higher figure applies to a high-altitude trajectory, the lower to a low-level one; Mach 3 is a neutral planning value."
    },
    "speed_terminal_mach": {
     "value": null,
@@ -1285,18 +1293,17 @@
     "air"
    ],
    "range_km": {
-    "value": 1500,
+    "value": null,
     "unit": "km",
     "min": 500,
-    "max": 2000,
+    "max": 1500,
     "confidence": "low",
     "estimate": true,
     "sources": [
-     "crs-rl33153",
-     "wiki-yj21",
-     "ie-parade-2025"
+     "tkww-yj-parade-2025",
+     "dod-cmpr-2025"
     ],
-    "note": "Claimed, not measured: CRS quotes an August 2024 press report of \"an operational range of approximately 1,500 kilometers\"; Wikipedia and Interesting Engineering repeat about 1,500 km without a primary source. The DoD 2025 report gives only a combined reach for \"H-6 with YJ-21, CJ-20\" of 4,000-5,500 km including a roughly 3,500 km bomber radius, which implies 500-2,000 km for the two missiles together and cannot be split. The CM-401 it appears to derive from is a 290 km weapon (up to about 1,000 km claimed on a skip-glide trajectory), so a figure well below 1,500 km is plausible."
+    "note": "No reliable figure for the air-launched missile. The often-quoted ~1,500 km (CRS RL33153 quoting an August 2024 press report; repeated by Wikipedia and Interesting Engineering) describes test launches \"from a Type 055 destroyer\", i.e. the ship-launched weapon now designated YJ-20; Ta Kung Pao likewise gives the YJ-20 a maximum of about 1,500 km, and says only that the air-launched YJ-21's own range was reduced relative to the DF-21D because it is smaller. The DoD 2025 report gives only a combined reach for \"H-6 with YJ-21, CJ-20\" of 4,000-5,500 km including a roughly 3,500 km bomber radius, implying roughly 500-2,000 km for the two missiles together. The parent CM-401 is a 290 km weapon. Bracket 500-1,500 km is a low-confidence planning band; the 1,500 km upper bound belongs to the ship-launched YJ-20."
    },
    "min_range_km": {
     "value": null,
@@ -1312,11 +1319,10 @@
     "confidence": "low",
     "estimate": true,
     "sources": [
-     "crs-rl33153",
      "tkww-yj-parade-2025",
      "militarnyi-parade-2025"
     ],
-    "note": "Claimed \"cruising speeds of Mach 6\" (press report quoted by CRS; Ta Kung Pao; Militarnyi). Chinese-origin claim."
+    "note": "Ta Kung Pao (PRC state-affiliated, C-grade) attributes a Mach 6 cruise to the air-launched YJ-21; Militarnyi repeats it. The Mach 6 / Mach 10 figures quoted by CRS RL33153 refer to the ship-launched Type 055 missile (now YJ-20) and are not used here. Chinese-origin claim."
    },
    "speed_terminal_mach": {
     "value": 10,
@@ -1324,11 +1330,10 @@
     "confidence": "low",
     "estimate": true,
     "sources": [
-     "crs-rl33153",
      "tkww-yj-parade-2025",
      "militarnyi-parade-2025"
     ],
-    "note": "Claimed \"terminal speeds of Mach 10\" (2023 and 2024 press reports quoted by CRS; Ta Kung Pao; Militarnyi). Chinese-origin claim, not a measured figure. For comparison the CM-401, from which the missile is thought to derive, is credited with only Mach 4-6 in the terminal phase (The War Zone)."
+    "note": "Ta Kung Pao (PRC state-affiliated, C-grade): terminal speed rises to Mach 10; Militarnyi repeats it. The CRS-quoted Mach 10 press reports concern the ship-launched missile (now YJ-20) and are not used. Not a measured figure; the parent CM-401 is credited with only Mach 4-6 terminal (The War Zone)."
    },
    "flight_profile": {
     "type": "ballistic",
@@ -1418,7 +1423,7 @@
    "carried_by": [
     "CN_BMR_H6K"
    ],
-   "notes": "An H-6K-carried air-launched ballistic missile that gives the bomber force a hypersonic anti-ship (and land-attack) weapon. Load: two seen on centre-wing pylons in operational imagery (The War Zone, 2025), four per H-6K reported as the maximum (Wikipedia). Ta Kung Pao claims the H-6J and H-6N can also carry it and calls the naval H-6J the preferred platform; open imagery so far shows only PLAAF H-6Ks, so carried_by lists the H-6K alone. Breaking Defense lists it as one of two air-launched ballistic missiles in Chinese service, with the nuclear JL-1 of the H-6N. Why it matters: a bomber can launch from well outside a carrier group's fighter and SM-6 envelope, and the steep Mach 4-10 terminal dive stresses ship defences in a different way from sea-skimming YJ-18 or YJ-12 - a salvo that mixes all three forces the defender to split radar resources and interceptor types (ballistic-missile-defence interceptors against the diving threat, shorter-range weapons against the sea-skimmers). What is not known: range (the 1,500 km figure is a media claim), seeker type, and whether it has ever been tested against a moving ship at sea; the kill chain still requires continuous third-party tracking (satellite, OTH radar, aircraft) of the target during the bomber's transit and the missile's flight. Cross-reference warning: the sibling Type 055 platform entry lists CN_ASBM_YJ21 among its VLS weapons, following the 2022-2025 naming; per The War Zone (December 2026) that ship-launched missile is the YJ-20 and should be mapped to CN_ASM_YJ20. The fighter-sized YJ-21E/S seen on the J-10C in late 2026 is \"shorter-ranged and otherwise less capable\" and no figures have emerged.",
+   "notes": "An H-6K-carried air-launched ballistic missile that gives the bomber force a hypersonic anti-ship (and land-attack) weapon. Load: two seen on centre-wing pylons in operational imagery (The War Zone, 2025), four per H-6K reported as the maximum (Wikipedia). Ta Kung Pao claims the H-6J and H-6N can also carry it and calls the naval H-6J the preferred platform; open imagery so far shows only PLAAF H-6Ks, so carried_by lists the H-6K alone. Breaking Defense lists it as one of two air-launched ballistic missiles in Chinese service, with the nuclear JL-1 of the H-6N. Why it matters: a bomber can launch from well outside a carrier group's fighter and SM-6 envelope, and the steep Mach 4-10 terminal dive stresses ship defences in a different way from sea-skimming YJ-18 or YJ-12 - a salvo that mixes all three forces the defender to split radar resources and interceptor types (ballistic-missile-defence interceptors against the diving threat, shorter-range weapons against the sea-skimmers). What is not known: range (the widely quoted 1,500 km belongs to the ship-launched YJ-20; no figure is published for the air-launched missile), seeker type, and whether it has ever been tested against a moving ship at sea; the kill chain still requires continuous third-party tracking (satellite, OTH radar, aircraft) of the target during the bomber's transit and the missile's flight. Cross-reference warning: the sibling Type 055 platform entry lists CN_ASBM_YJ21 among its VLS weapons, following the 2022-2025 naming; per The War Zone (December 2026) that ship-launched missile is the YJ-20 and should be mapped to CN_ASM_YJ20. The fighter-sized YJ-21E/S seen on the J-10C in late 2026 is \"shorter-ranged and otherwise less capable\" and no figures have emerged.",
    "sources": [
     "twz-yj21es-2026",
     "twz-kd21-operational-2025",
@@ -1458,7 +1463,7 @@
     "confidence": "low",
     "estimate": true,
     "sources": [],
-    "note": "No reliable figure. Claims diverge by a factor of three: Ta Kung Pao (PRC state-affiliated, September 2025) gives about 600 km; Wikipedia gives 1,200-1,800 km. Neither is an official or measured figure. For a missile visibly smaller than the 400-500 km YJ-12, the lower claim is the more plausible planning figure for a high-altitude profile."
+    "note": "No reliable figure. Claims diverge by a factor of three: Ta Kung Pao (PRC state-affiliated, September 2025) gives about 600 km; Wikipedia gives 1,200-1,800 km; Janes (quoted by The Aviationist, February 2026) judges that the body size suggests fuel for about 1,800 km. None is an official or measured figure. For a missile visibly smaller than the 400-500 km YJ-12, the lower claim is the more plausible planning figure for a high-altitude profile."
    },
    "min_range_km": {
     "value": null,
@@ -1568,15 +1573,18 @@
     "estimate": true,
     "sources": [
      "wiki-yj15",
-     "twz-j15t-yj83k-2026"
+     "aviationist-j15t-yj15-2026",
+     "aviationist-h6-exercise-2026"
     ],
-    "note": "Wikipedia lists service from about 2025; a J-15T was photographed carrying a pair by mid-2026. No official declaration of operational capability found."
+    "note": "Wikipedia lists service from about 2025; an image of a J-15T carrying a pair circulated on Chinese social media on 5 February 2026 (The Aviationist), and H-6Ks were shown with four in a 1 August 2026 exercise. No official declaration of operational capability found."
    },
    "status": "limited service",
    "carried_by": [
-    "CN_FTR_J15T"
+    "CN_FTR_J15T",
+    "CN_FTR_J16",
+    "CN_BMR_H6K"
    ],
-   "notes": "The first supersonic anti-ship missile sized for China's carrier fighters. Until it appeared, the J-15 family's anti-ship weapon was the subsonic YJ-83K (about 180 km), which - as Ta Kung Pao put it - leaves the launch aircraft inside the range of the target's area-defence missiles. A J-15T has been photographed with a pair of YJ-15 (The War Zone, July 2026, noting the image was poor quality); CNAS analyst Tom Shugart told Newsweek China may be developing the new missiles \"to project power further afield with its growing fleet of aircraft carriers\". The sibling aircraft file also assigns it to the J-35; no image of that was found. Wikipedia additionally lists the Type 055 as a launch platform and PLAAF use, both unverified. Status is given as \"limited service\" because the missile has been paraded and seen on an operational aircraft type but no unit-level fielding is documented. Performance is essentially unknown in the open: treat it as a smaller YJ-12 - Mach 3-class, active-radar homing (assumed), two per fighter - with a range of some hundreds of kilometres on a high-altitude profile (600 km is the only specific claim from a PRC-affiliated outlet); the 1,200-1,800 km figure in Wikipedia should not be used for a fighter-carried ramjet missile without stronger sourcing. Targeting for a carrier strike would have to come from carrier AEW aircraft or other off-board sensors (analyst assumption).",
+   "notes": "The first supersonic anti-ship missile sized for China's carrier fighters. Until it appeared, the J-15 family's anti-ship weapon was the subsonic YJ-83K (about 180 km), which - as Ta Kung Pao put it - leaves the launch aircraft inside the range of the target's area-defence missiles. A J-15T has been photographed with a pair of YJ-15 (image on Chinese social media 5 February 2026, per The Aviationist; The War Zone re-reported it in July 2026, noting the image was poor quality). Other carriers, low confidence: The Aviationist (February 2026) relays a 2022 image of a PLAAF J-16 with a YJ-15 (unverified) and states the missile also arms the H-6K; it then reported (August 2026) H-6Ks armed with four YJ-15 in a 1 August 2026 Southern Theater Command exercise near Scarborough Shoal, with a 4 August promotional video captioned as an H-6K firing one. The judge reports that Global Times named the YJ-12 for the same drill; that conflict could not be re-checked, so the H-6K identification is contested. CNAS analyst Tom Shugart told Newsweek China may be developing the new missiles \"to project power further afield with its growing fleet of aircraft carriers\". The sibling aircraft file also assigns it to the J-35; no image of that was found. Wikipedia additionally lists the Type 055 as a launch platform and PLAAF use, both unverified. Status is given as \"limited service\" because the missile has been paraded and seen on an operational aircraft type but no unit-level fielding is documented. Performance is essentially unknown in the open: treat it as a smaller YJ-12 - Mach 3-class, active-radar homing (assumed), two per fighter - with a range of some hundreds of kilometres on a high-altitude profile (600 km is the only specific claim from a PRC-affiliated outlet); the 1,200-1,800 km figure in Wikipedia should not be used for a fighter-carried ramjet missile without stronger sourcing. Targeting for a carrier strike would have to come from carrier AEW aircraft or other off-board sensors (analyst assumption).",
    "sources": [
     "twz-parade-rehearsal-2025",
     "twz-j15t-yj83k-2026",
@@ -1586,7 +1594,9 @@
     "newsweek-parade-2025",
     "militarnyi-parade-2025",
     "ie-parade-2025",
-    "afp-france24-parade-2025"
+    "afp-france24-parade-2025",
+    "aviationist-j15t-yj15-2026",
+    "aviationist-h6-exercise-2026"
    ]
   },
   {
@@ -1850,21 +1860,24 @@
     "note": "No measured figure. The reported ability to launch from 533 mm torpedo tubes (Ta Kung Pao; Wikipedia) sets an upper bound of 0.533 m for the missile in its capsule."
    },
    "ioc_year": {
-    "value": null,
+    "value": 2026,
     "unit": "year",
     "confidence": "low",
     "estimate": true,
-    "sources": [],
-    "note": "Unknown. First shown August-September 2025; no launch footage or submarine fit publicly documented."
+    "sources": [
+     "chip-yj19-yuan-2026",
+     "dsa-yj19-yuan-2026"
+    ],
+    "note": "PRC claim, not independently confirmed. In February 2026 PRC state media (reported by Naval News, relayed by CHIP.pl) said the YJ-19 had been accepted into service on Yuan-class AIP submarines (named as Type 039B); a CCTV interview with a Type 039C captain (relayed via a 15 February 2026 social-media post) described completed firing tests and final certification on his boat. No launch footage or Western official confirmation found."
    },
-   "status": "in development",
+   "status": "limited service",
    "carried_by": [
-    "CN_SSN_093A",
-    "CN_SSGN_093B",
     "CN_SSP_039A",
-    "CN_SSP_039C"
+    "CN_SSP_039C",
+    "CN_SSN_093A",
+    "CN_SSGN_093B"
    ],
-   "notes": "Potentially the most consequential of the 2025 debutants for a naval simulation: a hypersonic missile that any Chinese submarine with 533 mm tubes could fire. If the torpedo-tube claim is accurate, a quiet Yuan-class AIP boat or a Shang-class SSN could launch from a few hundred kilometres with flight times of minutes, with no bomber raid or surface group to give strategic warning; the Commander of ONI told the USCC in March 2026 that \"broader deployment of long-range, potentially hypersonic anti-ship and land-attack missiles from undersea platforms is anticipated\". Caveats are heavy. (1) No source opened names a specific submarine class, shows a launch, or confirms service entry - the carried_by list is an inference from tube compatibility, matching the sibling submarine files, not an observed fit. (2) Range, warhead and seeker are unpublished; the speed figures (Mach 6-8 cruise per Ta Kung Pao; \"Mach 10 or higher\" elsewhere) are unsourced claims. (3) Status is \"in development\" for lack of evidence, although Chinese commentary presents it as mature (\"fully mastered\"). (4) A submarine still needs an over-the-horizon targeting solution, normally passed by satellite or VLF/HF broadcast, and each YJ-19 displaces a torpedo or YJ-18 in a limited stowage. For defence modelling, treat it as a Tsirkon-class threat: high-altitude hypersonic cruise detectable by radar at long range but leaving very little engagement time, followed by a steep dive.",
+   "notes": "Potentially the most consequential of the 2025 debutants for a naval simulation: a hypersonic missile that any Chinese submarine with 533 mm tubes could fire. If the torpedo-tube claim is accurate, a quiet Yuan-class AIP boat or a Shang-class SSN could launch from a few hundred kilometres with flight times of minutes, with no bomber raid or surface group to give strategic warning; the Commander of ONI told the USCC in March 2026 that \"broader deployment of long-range, potentially hypersonic anti-ship and land-attack missiles from undersea platforms is anticipated\". Caveats are heavy. (1) In February 2026 PRC state media (via Naval News and CHIP.pl) reported the YJ-19 accepted for service on Yuan-class AIP submarines (Type 039B), and a CCTV interview with a Type 039C captain described completed firing tests and final certification; this is a PRC claim with no launch footage, so the Yuan entries (CN_SSP_039A covering 039A/B, CN_SSP_039C) lead carried_by at low confidence. The Type 093A/093B links remain an inference from 533 mm tube compatibility, not a reported fit. (2) Range, warhead and seeker are unpublished; the speed figures (Mach 6-8 cruise per Ta Kung Pao; \"Mach 10 or higher\" elsewhere) are unsourced claims. (3) Status is \"limited service\" on the strength of the 2026 PRC service-acceptance claim; Chinese commentary had already presented it as mature (\"fully mastered\"). (4) A submarine still needs an over-the-horizon targeting solution, normally passed by satellite or VLF/HF broadcast, and each YJ-19 displaces a torpedo or YJ-18 in a limited stowage. For defence modelling, treat it as a Tsirkon-class threat: high-altitude hypersonic cruise detectable by radar at long range but leaving very little engagement time, followed by a steep dive.",
    "sources": [
     "twz-parade-rehearsal-2025",
     "avweek-parade-2025",
@@ -1875,7 +1888,9 @@
     "newsweek-parade-2025",
     "militarnyi-parade-2025",
     "ie-parade-2025",
-    "afp-france24-parade-2025"
+    "afp-france24-parade-2025",
+    "chip-yj19-yuan-2026",
+    "dsa-yj19-yuan-2026"
    ]
   }
  ],
@@ -2339,6 +2354,66 @@
    "url": "https://en.wikipedia.org/wiki/Type_054A_frigate",
    "accessed": "2026-12-04",
    "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "dod-cmpr-2020-via-erickson",
+   "title": "Military and Security Developments Involving the People's Republic of China 2020 (DoD annual report to Congress) - excerpts quoted in Andrew S. Erickson's compilation",
+   "publisher": "US Department of Defense, quoted and hosted by Andrew S. Erickson",
+   "url": "https://www.andrewerickson.com/?p=30145",
+   "published": "2020-09-01",
+   "accessed": "2026-12-08",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "dod-cmpr-2016-via-erickson",
+   "title": "Military and Security Developments Involving the People's Republic of China 2016 (DoD annual report to Congress) - excerpts quoted in Andrew S. Erickson's compilation",
+   "publisher": "US Department of Defense, quoted and hosted by Andrew S. Erickson",
+   "url": "https://www.andrewerickson.com/?p=30145",
+   "published": "2016-05-13",
+   "accessed": "2026-12-08",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "aviationist-j15t-yj15-2026",
+   "title": "PLA Navy's J-15T spotted with YJ-15 supersonic anti-ship missiles",
+   "publisher": "The Aviationist",
+   "url": "https://theaviationist.com/2026/02/09/pla-navys-j-15t-yj-15-anti-ship-missile/",
+   "published": "2026-02-09",
+   "accessed": "2026-12-08",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "aviationist-h6-exercise-2026",
+   "title": "China's H-6 bombers: nuclear JL-1 ALBM and H-6K with YJ-15 in Southern Theater Command exercise",
+   "publisher": "The Aviationist",
+   "url": "https://theaviationist.com/2026/08/06/china-h-6-bomber-nuclear-jl-1-albm/",
+   "published": "2026-08-06",
+   "accessed": "2026-12-08",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "chip-yj19-yuan-2026",
+   "title": "Chinese Type 039 submarines receive hypersonic weapon (relaying Naval News, February 2026, and a CCTV interview with a Type 039C captain; in Polish)",
+   "publisher": "CHIP.pl",
+   "url": "https://www.chip.pl/2026/02/chiny-okrety-podwodne-039-bron-hipersoniczna-yj-18",
+   "published": "2026-02-17",
+   "accessed": "2026-12-08",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "dsa-yj19-yuan-2026",
+   "title": "China's YJ-19 hypersonic missile on Yuan-class submarines",
+   "publisher": "Defence Security Asia",
+   "url": "https://defencesecurityasia.com/en/china-yj19-hypersonic-missile-yuan-class-submarine-carrier-killer-indo-pacific/",
+   "published": "2026-02-16",
+   "accessed": "2026-12-08",
+   "type": "other",
    "reliability": "C"
   }
  ]

@@ -117,3 +117,17 @@ There are no critical errors. Score: 8/10.
 - Every legacy-suite row (956, 1155, 1164, 11442, 11435, 1135, 11711).
 - Forecast International's Krab-13 / Krab-14 split.
 - Naval Technology's Talwar and Steregushchy statements.
+
+## Resolution
+
+Applied 2026-12-08. The validator reports 0 errors and 0 warnings. The WebSearch budget ran out during this task, so all checks used WebFetch on the evidence pages.
+
+1. **carried_by / per_platform_fit[RU_FSG_BUYANM] (major): accepted.** Checked both sources. The only mention of TK-25-2 on Russian Wikipedia is in the infobox ("РЭБ ТК-25-2"), with no citation, and the article text never mentions it. RussianShips.info lists only PK-10 Smely for Project 21631. RU_FSG_BUYANM is removed from carried_by. Its per_platform_fit entry is kept with jammer=null, confidence low and an explanatory note.
+2. **ioc_year (minor): accepted.** The value is now 2007, based on English Wikipedia: its text says Steregushchiy was commissioned 14 Nov 2007, while its ships table says 28 Feb 2008, and the note records both dates. 2003 stays as the min and is described as the export TK-25E-5 date (Talwar). 2016 stays as the max for TK-28. Added the wiki-en-steregushchiy citation.
+3. **per_platform_fit[RU_FSG_KARAKURT].jammer (minor): accepted.** RussianShips.info confirms "MP-405-1 ESM radar system". Added confidence low and a note on the source conflict.
+4. **per_platform_fit[RU_FFG_NEUSTRASHIMY] (minor): accepted.** Russian Wikipedia confirms the dock repair from early 2014 and that repair and modernisation finished on 18 Apr 2023. Added confidence low and a note that the post-refit fit is unverified. The "keeps MP-405" wording in the entry notes is softened to match.
+5. **carried_by[RU_CGN_KIROV_MOD] (minor): accepted.** English Wikipedia says final sea trials began 1 Jun 2026 and gives no confirmed delivery date. Added a note that the fit is installed but the ship is not yet in service, and added a wiki-en-nakhimov source record. The ship stays in carried_by because the fit is installed.
+6. **sources / export_name (navaltech-gepard) (minor): accepted.** Naval Technology's Gepard page names "ASOR-11661 ECM" and never mentions TK-25. RussianShips 11661 lists "TK-25E ESM radar system" for 11661E. export_name now credits TK-25E to RussianShips.info and records ASOR-11661 as Naval Technology's designation. navaltech-gepard stays in the entry sources only for that designation.
+7. **quoted_band_mhz (minor): accepted.** value is set to null. min/max stay at 64/2000 and the caveat note is extended.
+8. **associated_systems (Prosvet-M on 20385) (minor): accepted.** Both sources confirm the conflict: RussianShips lists Prosvet-M (KT-308) for 20385, while English Wikipedia lists 4 x PK-10 for Gremyashchiy. Both the associated_systems note and the Gremyashchiy fit note now record the disagreement.
+9. **ioc_year.note (2016 trials date) (minor): accepted, partly reworded.** Russian Wikipedia's own text says 3 August, while its TASS reference is dated 7 August 2016. I could not open the TASS article itself because the search budget was used up. The note now says "early August 2016" and gives both dates.

@@ -1,7 +1,7 @@
 {
   "country": "US",
   "category": "weapons.strike",
-  "generated": "2026-12-04",
+  "generated": "2026-12-08",
   "entries": [
     {
       "id": "US_ASM_LRASM",
@@ -11,7 +11,7 @@
       "nato_name": null,
       "display_name": "AGM-158C LRASM",
       "export_name": null,
-      "variants_note": "Derived from the AGM-158B JASSM-ER airframe (DARPA/ONR 'LRASM-A', from 2009; the supersonic LRASM-B was cancelled in 2012; designated AGM-158C in 2015). The roster names C-1, C-2 and C-3: the sources opened for this file describe the baseline fielded missile simply as AGM-158C (early operational capability on B-1B 2018, F/A-18E/F 2019) and name the AGM-158C-3 as 'the latest configuration', four of which were launched together in the 12th Integrated Test Event (announced 3 April 2024), with C-3 production cutting in from FY2026. No public description of a distinct C-2 was found, and no public range figure specific to C-3 was found - treat any C-3 range uplift as unverified. Surface launch from the Mk 41 VLS has been demonstrated but is not fielded.",
+      "variants_note": "Derived from the AGM-158B JASSM-ER airframe (DARPA/ONR 'LRASM-A', from 2009; the supersonic LRASM-B was cancelled in 2012; designated AGM-158C in 2015). The roster names C-1, C-2 and C-3: the sources opened for this file describe the baseline fielded missile simply as AGM-158C (early operational capability on B-1B 2018, F/A-18E/F 2019) and name the AGM-158C-3 as 'the latest configuration', four of which were launched together in the 12th Integrated Test Event (announced 3 April 2024), with C-3 production cutting in from FY2026. No public description of a distinct C-2 was found. The C-3 range increase itself is confirmed: NAVAIR's potential $288M order to Lockheed Martin (announced May 2024, work to finish by August 2026) is explicitly for an extended-range AGM-158C-3 with range 'beyond the existing AGM-158C-1 variant'. Its size is unpublished; the same report says only that experts think it 'could' reach 500 nmi or more (see variant_agm158c3). Reported plans to field C-3 in autumn 2026 (Aviation Week, cited by the judge) could not be opened for this revision. Surface launch from the Mk 41 VLS has been demonstrated but is not fielded.",
       "launch_platforms": [
         "air"
       ],
@@ -27,9 +27,10 @@
           "asf-b2-lrasm-2026",
           "csis-mt-jassm",
           "wiki-lrasm",
-          "asf-b52-lrasm-2026"
+          "asf-b52-lrasm-2026",
+          "milaero-lrasm-c3-er-2024"
         ],
-        "note": "Manufacturer's public figure is 'greater than 200 nautical miles' (370 km) - a floor, not the real figure, which is classified. CSIS quotes 'more than 320 km'; Air & Space Forces (Oct 2026) says 'just beyond 200 miles'. Wikipedia carries an estimate of 500 nmi (926 km) but itself notes LRASM should fall short of JASSM-ER because of the added sensor fit. For simulation, 370 km is the defensible declared minimum; analysts commonly assume substantially more."
+        "note": "Manufacturer's public figure is 'greater than 200 nautical miles' (370 km) - a floor, not the real figure, which is classified. CSIS quotes 'more than 320 km'; Air & Space Forces (Oct 2026) says 'just beyond 200 miles'. Wikipedia carries an estimate of 500 nmi (926 km) but itself notes LRASM should fall short of JASSM-ER because of the added sensor fit. For simulation, 370 km is the defensible declared minimum; analysts commonly assume substantially more. This 370 km floor is for the AGM-158C/C-1; the C-3 extended-range variant (in production from FY2026) is confirmed to go further - see variant_agm158c3."
       },
       "min_range_km": {
         "value": null,
@@ -45,10 +46,9 @@
         "confidence": "low",
         "estimate": true,
         "sources": [
-          "wiki-lrasm",
-          "desig-m158"
+          "wiki-lrasm"
         ],
-        "note": "Wikipedia infobox gives Mach 0.9; Designation-Systems says only 'subsonic' for the AGM-158 family. No official speed is published."
+        "note": "Wikipedia infobox gives Mach 0.9. Designation-Systems says only 'subsonic' for the AGM-158A/B and gives no AGM-158C figure, so it is not cited for the value. No official speed is published."
       },
       "speed_terminal_mach": {
         "value": null,
@@ -120,15 +120,12 @@
       "length_m": {
         "value": 4.26,
         "unit": "m",
-        "min": 4.26,
-        "max": 4.29,
-        "confidence": "medium",
+        "confidence": "low",
         "estimate": true,
         "sources": [
-          "wiki-lrasm",
-          "desig-m158"
+          "wiki-lrasm"
         ],
-        "note": "Wikipedia estimate 4.26 m; the JASSM/JASSM-ER airframe is given as 4.29 m by Designation-Systems."
+        "note": "Wikipedia estimate (14 ft). Designation-Systems gives 4.29 m for the AGM-158A/B JASSM airframe from which LRASM is derived, but publishes no AGM-158C-specific length, so it is not cited for this datum."
       },
       "diameter_m": {
         "value": 0.635,
@@ -138,7 +135,7 @@
         "sources": [
           "wiki-lrasm"
         ],
-        "note": "Body is not circular: width 0.635 m, height 0.45 m (Wikipedia estimates); wingspan 2.7 m."
+        "note": "Not a true diameter: the body is not circular. 0.635 m is Wikipedia's estimated WIDTH (height 0.45 m, also estimated); wingspan 2.7 m."
       },
       "ioc_year": {
         "value": 2018,
@@ -190,8 +187,25 @@
         "bd-p8-lrasm-2024",
         "bd-sinkex-2026",
         "bd-jassm-lrasm-2025",
-        "bd-mac-2026"
-      ]
+        "bd-mac-2026",
+        "milaero-lrasm-c3-er-2024"
+      ],
+      "variant_agm158c3": {
+        "designation": "AGM-158C-3 LRASM (extended range)",
+        "status": "in production from FY2026; fielding date not confirmed in sources opened",
+        "range_km": {
+          "value": 926,
+          "unit": "km",
+          "min": 370,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "milaero-lrasm-c3-er-2024"
+          ],
+          "note": "Range is officially stated only as 'beyond' the AGM-158C-1 (which has a published floor of 'greater than 200 nmi'). 926 km (500 nmi) is the experts' suggestion reported by Military & Aerospace Electronics ('500 nautical miles or farther') - an estimate, not a specification."
+        },
+        "note": "NAVAIR potential $288M order, May 2024, for extended-range C-3 development work finishing by August 2026."
+      }
     },
     {
       "id": "US_ASM_HARPOON",
@@ -359,7 +373,7 @@
         "US_MPA_P8A"
       ],
       "platform_notes": {
-        "US_DDG_BURKE_I": "Flight I / II only: 2 x Mk 141 launchers, 4 or 8 missiles. Flight IIA and III were built without Harpoon. USS Fitzgerald (DDG-62) has had Harpoon replaced by NSM.",
+        "US_DDG_BURKE_I": "Flight I / II only: 2 x Mk 141 four-round launchers, 8 missiles as the standard fit (TWZ: Fitzgerald's Harpoon installation was 'two four-round launchers'). Flight IIA and III were built without Harpoon. USS Fitzgerald (DDG-62) has had Harpoon replaced by NSM.",
         "US_CG_TICONDEROGA": "8 x RGM-84 (Wikipedia armament list); five ships left in commission as of September 2026.",
         "US_SSN_LA": "Encapsulated UGM-84 from torpedo tubes; test-fired from USS Olympia at RIMPAC 2018 (first US submarine Harpoon shot since 1997); $10M Boeing contract January 2021 to re-arm Los Angeles-class boats. Quantity not public.",
         "US_MPA_P8A": "AGM-84D is the P-8A's standing anti-ship weapon; Block II+ fielded 2019.",
@@ -525,9 +539,7 @@
       "status": "operational",
       "carried_by": [
         "US_LCS_INDEPENDENCE",
-        "US_LCS_FREEDOM",
-        "US_DDG_BURKE_I",
-        "US_FFG_CONSTELLATION"
+        "US_DDG_BURKE_I"
       ],
       "platform_notes": {
         "US_LCS_INDEPENDENCE": "8 x RGM-184A listed (two quad canister launchers). First US ship fit (LCS-10, 2019).",
@@ -548,6 +560,10 @@
         "wiki-constellation",
         "wiki-burke",
         "bd-sinkex-2026"
+      ],
+      "integrating_on": [
+        "US_LCS_FREEDOM",
+        "US_FFG_CONSTELLATION"
       ]
     },
     {
@@ -660,7 +676,7 @@
         ]
       },
       "length_m": {
-        "value": 4.0,
+        "value": 4,
         "unit": "m",
         "confidence": "high",
         "estimate": false,
@@ -686,19 +702,19 @@
         "note": "No US IOC had been publicly declared in the sources opened. JSM entered Royal Norwegian Air Force service in April 2025 (Wikipedia); USAF fielding depends on F-35A integration, which Air & Space Forces described as still under way in mid-2024. Japan's first delivery (March 2026) was reported still awaiting F-35A software."
       },
       "status": "in development",
-      "carried_by": [
-        "US_FTR_F35A"
-      ],
+      "carried_by": [],
       "integrating_on": [
+        "US_FTR_F35A",
         "US_FTR_F35C"
       ],
-      "notes": "ROSTER NOTE: JSM is not a US Navy weapon. It is being bought by the US Air Force for the F-35A as a stealth-preserving (internally carried) anti-ship and land-attack missile for the Pacific: 268 planned FY2024-28 for about $848M (48/50/54/57/58 per year); first lot of 48 ordered 31 May 2024 ($141M, work complete by August 2026); FY2025 lot of 50 ($165.9M); a further order of about NOK 2.7 billion in June 2026 with delivery by end-2029. INDOPACOM asked Congress to triple the FY2025 buy. 'Status: in development' here means missile development is complete but US operational fielding had not been publicly confirmed; a designer wanting a 2026-27 scenario can reasonably allow small numbers on USAF F-35As. US_FTR_F35A is not in the roster (coined id). The F-35C can carry JSM internally but the US Navy has not bought it (Kongsberg/Raytheon offered it for OASuW in 2014). Employment: two internal rounds let an F-35 keep its low signature to the launch point, with the aircraft's own sensors providing targeting; passive IIR + passive RF seeker gives no warning emission. Other users: Norway, Japan, Australia, Germany.",
+      "notes": "ROSTER NOTE: JSM is not a US Navy weapon. It is being bought by the US Air Force for the F-35A as a stealth-preserving (internally carried) anti-ship and land-attack missile for the Pacific: 268 planned FY2024-28 for about $848M (48/50/54/57/58 per year); first lot of 48 ordered 31 May 2024 ($141M, work complete by August 2026); FY2025 lot of 50 ($165.9M); a further order of about NOK 2.7 billion in June 2026 with delivery by end-2029. INDOPACOM asked Congress to triple the FY2025 buy. 'Status: in development' here means missile development is complete but US operational fielding had not been publicly confirmed; Army Recognition (July 2026) reports Norwegian-funded F-35A developmental testing due to finish December 2026 and US operational test and evaluation scheduled to begin October 2027, so F-35A is listed under integrating_on, not carried_by; a 2026-27 scenario should treat any USAF JSM capability as provisional. US_FTR_F35A is not in the roster (coined id). The F-35C can carry JSM internally but the US Navy has not bought it (Kongsberg/Raytheon offered it for OASuW in 2014). Employment: two internal rounds let an F-35 keep its low signature to the launch point, with the aircraft's own sensors providing targeting; passive IIR + passive RF seeker gives no warning emission. Other users: Norway, Japan, Australia, Germany.",
       "sources": [
         "kongsberg-jsm",
         "kongsberg-jsm-usaf-2026",
         "asf-jsm-first-lot-2024",
         "wiki-jsm",
-        "twz-nsm-selected-2018"
+        "twz-nsm-selected-2018",
+        "armyrec-jsm-usaf-2026"
       ]
     },
     {
@@ -847,18 +863,20 @@
           "csis-mt-tomahawk",
           "wiki-tomahawk",
           "desig-m109"
-        ]
+        ],
+        "max": 0.531,
+        "note": "0.52 m per CSIS (and Wikipedia's 0.518 m). Designation-Systems lists 53.1 cm (20.9 in) for the RGM/UGM-109 series, given as max; it also lists 51.8 cm for the ground-launched BGM-109G."
       },
       "ioc_year": {
         "value": 2025,
         "unit": "year",
-        "confidence": "low",
-        "estimate": true,
+        "confidence": "medium",
+        "estimate": false,
         "sources": [
-          "newsweek-mst-2025",
-          "wiki-tomahawk"
+          "armyrec-mst-spruance-2026",
+          "newsweek-mst-2025"
         ],
-        "note": "Planned, not confirmed: the Tomahawk deputy programme manager said MST 'early operational capability is planned for the end of FY25' on destroyers, with attack submarines in the third quarter of FY26 subject to ship availability. No public declaration that EOC/IOC was actually achieved was found."
+        "note": "This is EARLY operational capability, not IOC. Army Recognition (March 2026) reports that MST early operational capability with the surface fleet 'was achieved in the fourth quarter of Fiscal Year 2025' (July-September 2025), with initial operational capability planned for FY2027. This matches the programme office's earlier plan for EOC at the end of FY25 on destroyers, with attack submarines in Q3 FY26 subject to ship availability (Newsweek). For IOC use 2027 (planned)."
       },
       "status": "limited service",
       "carried_by": [
@@ -871,7 +889,7 @@
         "US_SSN_VIRGINIA_V",
         "US_SSN_LA"
       ],
-      "notes": "Restores a 1,000-mile-class anti-ship weapon to every Tomahawk-capable VLS cell and submarine tube - by far the longest-ranged anti-ship missile in the US surface and submarine fleet. Programme history: 2016 plan to spend $434M modifying 245 missiles (CSIS); FY2021 conversion kit cost about $0.89M per round on top of the missile (The War Zone); the Navy reportedly plans up to 1,302 anti-ship rounds (Bloomberg via Newsweek); MST is on the Pentagon's 2026 list of 14 critical munitions. For a wargame: treat as a slow (roughly Mach 0.7), low-flying, networked weapon whose effectiveness is governed by the kill chain - at 500+ nm the missile flies for 45-90 minutes, so it needs mid-course updates from P-8A / MQ-4C / E-2D / space sensors, and its ability to search for and re-acquire a ship that has moved is the unknown. Subsonic and not truly stealthy, so vulnerable to modern area and point defences unless salvoed with other weapons. Fielding status on 2026-12-04 is uncertain: destroyer early capability was planned for end-FY2025 and submarines for FY2026. VLS load-outs are not public; any MST share of a ship's cells is an analyst assumption.",
+      "notes": "Restores a 1,000-mile-class anti-ship weapon to every Tomahawk-capable VLS cell and submarine tube - by far the longest-ranged anti-ship missile in the US surface and submarine fleet. Programme history: 2016 plan to spend $434M modifying 245 missiles (CSIS); FY2021 conversion kit cost about $0.89M per round on top of the missile (The War Zone); the Navy reportedly plans up to 1,302 anti-ship rounds (Bloomberg via Newsweek); MST is on the Pentagon's 2026 list of 14 critical munitions. For a wargame: treat as a slow (roughly Mach 0.7), low-flying, networked weapon whose effectiveness is governed by the kill chain - at 500+ nm the missile flies for 45-90 minutes, so it needs mid-course updates from P-8A / MQ-4C / E-2D / space sensors, and its ability to search for and re-acquire a ship that has moved is the unknown. Subsonic and not truly stealthy, so vulnerable to modern area and point defences unless salvoed with other weapons. Fielding status: surface-fleet early operational capability reported achieved Q4 FY2025, with IOC planned for FY2027 (Army Recognition, March 2026). The same report reads imagery of USS Spruance's Tomahawk launches on 28 February 2026 (Operation Epic Fury) as indicating Block Va MST, but this is an inference from the missiles' black coating - the article also calls them TLAMs - so first combat use of MST is unconfirmed. VLS load-outs are not public; any MST share of a ship's cells is an analyst assumption.",
       "sources": [
         "newsweek-mst-2025",
         "csis-mt-tomahawk",
@@ -881,7 +899,8 @@
         "twz-black-tomahawk-2026",
         "twz-ship-missile-costs-2020",
         "bd-mac-2026",
-        "wiki-burke"
+        "wiki-burke",
+        "armyrec-mst-spruance-2026"
       ]
     },
     {
@@ -1031,7 +1050,9 @@
           "csis-mt-tomahawk",
           "wiki-tomahawk",
           "desig-m109"
-        ]
+        ],
+        "max": 0.531,
+        "note": "0.52 m per CSIS (and Wikipedia's 0.518 m). Designation-Systems lists 53.1 cm (20.9 in) for the RGM/UGM-109 series, given as max; it also lists 51.8 cm for the ground-launched BGM-109G."
       },
       "ioc_year": {
         "value": 1983,
@@ -1079,7 +1100,7 @@
       "nato_name": null,
       "display_name": "SM-6 (anti-surface mode)",
       "export_name": null,
-      "variants_note": "Same round as the air-defence SM-6 (see US_SAM_SM6 in weapons.airdefence) used against surface targets. Block I (IOC 2013) demonstrated the anti-ship mode in January 2016; Block IA (IOC October 2019 per Wikipedia) added GPS for surface/land targets. Block IB, with a 21-inch second-stage motor for much higher (hypersonic) speed and range and intended for both air and surface targets, is still in development. The Army Typhon launcher fires SM-6 ashore in the strike role and the air-launched AIM-174B is the same missile without booster. Categorised ASBM here because the surface-attack trajectory is a high, quasi-ballistic supersonic one; it is not a sea-skimmer.",
+      "variants_note": "Same round as the air-defence SM-6 (see US_SAM_SM6 in weapons.airdefence) used against surface targets. Block I (first deployed November 2013 aboard USS Kidd, operational December 2014 per CSIS) demonstrated the anti-ship mode in January 2016; Block IA (IOC October 2019 per Wikipedia) added GPS for surface/land targets. Block IB, with a 21-inch second-stage motor for much higher (hypersonic) speed and range and intended for both air and surface targets, is still in development. The Army Typhon launcher fires SM-6 ashore in the strike role and the air-launched AIM-174B is the same missile without booster. Categorised ASBM here only because the schema has no dual-role SAM/anti-surface tag; it is a surface-to-air missile with a secondary anti-surface mode, not a dedicated ballistic anti-ship missile. The label reflects that the surface-attack trajectory is a high, quasi-ballistic supersonic one; it is not a sea-skimmer.",
       "launch_platforms": [
         "surface",
         "coastal"
@@ -1110,7 +1131,7 @@
       "speed_cruise_mach": {
         "value": 3.5,
         "unit": "mach",
-        "min": 3.0,
+        "min": 3,
         "max": 3.5,
         "confidence": "medium",
         "estimate": false,
@@ -1216,7 +1237,7 @@
           "wiki-sm6",
           "bd-sm6-sinks-ship-2016"
         ],
-        "note": "Anti-ship mode demonstrated in January 2016 (sinking ex-USS Reuben James off Hawaii) and announced by Secretary Carter in February 2016. Block IA with GPS: IOC October 2019 per Wikipedia. The basic missile has been in service since 2013."
+        "note": "Anti-ship mode demonstrated in January 2016 (sinking ex-USS Reuben James off Hawaii) and announced by Secretary Carter in February 2016. Block IA with GPS: IOC October 2019 per Wikipedia. The basic missile first deployed in November 2013 and became operational in December 2014 (CSIS)."
       },
       "status": "operational",
       "carried_by": [
@@ -1378,13 +1399,15 @@
       "ioc_year": {
         "value": 2000,
         "unit": "year",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "wiki-slamer",
-          "desig-m84"
+          "desig-m84",
+          "csis-mt-harpoon"
         ],
-        "note": "AGM-84H: March-June 2000; AGM-84K: 2002."
+        "note": "AGM-84H: March-June 2000 (Wikipedia, Designation-Systems); CSIS says SLAM-ER 'first entered service in 1999' (first flight 1997), recorded as min. The difference is probably first deliveries versus declared IOC. AGM-84K: 2002.",
+        "min": 1999
       },
       "status": "operational",
       "carried_by": [
@@ -1613,9 +1636,9 @@
         "note": "No public figure."
       },
       "speed_cruise_mach": {
-        "value": 2.0,
+        "value": 2,
         "unit": "mach",
-        "min": 2.0,
+        "min": 2,
         "max": 2.9,
         "confidence": "medium",
         "estimate": false,
@@ -1720,14 +1743,16 @@
         "confidence": "low",
         "estimate": false,
         "sources": [
-          "wiki-harm"
+          "wiki-harm",
+          "desig-m88"
         ],
-        "note": "AGM-88E: full-rate production authorised August 2012, full operational capability planned for 2014."
+        "note": "AGM-88E. 2012 is the year of the successful Initial Operational Test and Evaluation (spring 2012) and full-rate production authorisation (August 2012) per Wikipedia; NAVAIR's AARGM product page reportedly gives IOC 2012 but returned HTTP 403 and could not be checked. Designation-Systems instead says 'IOC was declared in 2009' (after LRIP began in 2008), recorded as min. Confidence stays low because the primary NAVAIR page could not be opened.",
+        "min": 2009
       },
       "status": "operational",
       "variant_agm88g": {
         "designation": "AGM-88G AARGM-ER",
-        "status": "low-rate production; IOC originally 2023, slipped to 2026 - not publicly confirmed as achieved at 2026-12-04",
+        "status": "low-rate production; IOC originally 2023, then 2026. In April 2026 the Navy said IOC was still targeted for September 2026, but DOT&E's March 2026 report warned it could slip into the first quarter of FY2027 (Oct-Dec 2026) if testing problems persist. No US AGM-88G procurement is funded in FY2027 (output goes to foreign customers; US buys resume FY2028). Achievement of IOC not publicly confirmed in sources opened at 2026-12-08.",
         "range_km": {
           "value": 300,
           "unit": "km",
@@ -1793,9 +1818,11 @@
           "estimate": true,
           "sources": [
             "aviationist-aargm-er-2026",
-            "wiki-harm"
+            "wiki-harm",
+            "thedefensenews-aargm-er-ioc-2026"
           ],
-          "note": "Planned: NAVAIR in January 2026 called its GPS-denied live-fire test a step toward operational capability 'later this year'. Earlier targets of 2023 and 2024 were missed."
+          "note": "Planned: NAVAIR in January 2026 called its GPS-denied live-fire test a step toward operational capability 'later this year'. Earlier targets of 2023 and 2024 were missed. April 2026: Navy kept a September 2026 IOC target; DOT&E warned of a possible slip into Q1 FY2027 (calendar late 2026), hence max 2027 in fiscal-year terms.",
+          "max": 2027
         },
         "note": "Five developmental live firings July 2021 - May 2023; a further live fire on 12 January 2026 at Point Mugu from an F/A-18F demonstrated navigation in a GPS-denied environment. Lockheed Martin was contracted in January 2024 to integrate it on all three F-35 variants (internal carriage on F-35A/C only). A P-8A integration study and a ground-launched demonstration were started in 2023."
       },
@@ -1814,7 +1841,8 @@
         "wiki-harm",
         "twz-aargm-er-first-flight-2020",
         "twz-aargm-er-ground-2023",
-        "aviationist-aargm-er-2026"
+        "aviationist-aargm-er-2026",
+        "thedefensenews-aargm-er-ioc-2026"
       ]
     },
     {
@@ -2589,6 +2617,46 @@
       "accessed": "2026-12-04",
       "type": "encyclopedia",
       "reliability": "C"
+    },
+    {
+      "id": "milaero-lrasm-c3-er-2024",
+      "title": "Lockheed Martin to extend range of LRASM anti-ship missile (AGM-158C-3)",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://militaryaerospace.com/sensors/article/55039388/lockheed-martin-missiles-and-fire-control-extended-range-anti-ship-missile-sensor-fusion",
+      "published": "2024-05-14",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-mst-spruance-2026",
+      "title": "US Navy's USS Spruance destroyer fires new Maritime Strike Tomahawk missile in Epic Fury operation",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/news/navy-news/2026/us-navys-uss-spruance-destroyer-fires-new-maritime-strike-tomahawk-missile-in-epic-fury-operation",
+      "published": "2026-03-02",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "thedefensenews-aargm-er-ioc-2026",
+      "title": "US Navy Maintains September 2026 IOC Target for AARGM-ER Despite FY2027 Procurement Pause",
+      "publisher": "The Defense News (thedefensenews.com)",
+      "url": "https://www.thedefensenews.com/US-Navy-Maintains-September-2026-IOC-Target-for-AARGM-ER-Despite-FY2027-Procurement-Pause/",
+      "published": "2026-04-28",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "C"
+    },
+    {
+      "id": "armyrec-jsm-usaf-2026",
+      "title": "U.S. Air Force orders more Kongsberg JSM missiles to expand F-35A long-range anti-ship strike capability",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/aerospace-news/2026/u-s-air-force-orders-more-kongsberg-jsm-missiles-to-expand-f-35a-long-range-anti-ship-strike-capability",
+      "published": "2026-07-20",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
     }
   ]
 }

@@ -65,30 +65,30 @@
         "note": "Missilery.info: firing height from 0.01 km."
       },
       "speed_mach": {
-        "value": 1.9,
+        "value": 1.7,
         "unit": "mach",
         "min": 1.5,
-        "max": 1.9,
+        "max": 2.3,
         "confidence": "low",
         "estimate": true,
         "sources": [
           "wiki-9k38-igla",
           "wiki-9k333-verba"
         ],
-        "note": "Wikipedia Igla infobox: 570 m/s peak, about Mach 1.9 (its comparison chart gives 600 m/s average / 800 m/s peak). Verba: up to 500 m/s (Mach 1.5). Wikipedia-only, hence low confidence."
+        "note": "Wikipedia Igla infobox gives 570 m/s peak but labels it 'about Mach 1.9'; 570 m/s is about Mach 1.7 at sea level, so the m/s figure is used. The same page's comparison table gives the 9M39 Igla 600 m/s average / 800 m/s peak (about Mach 2.3, the max) and the Igla-1 570 m/s sustained. Verba: up to 500 m/s (about Mach 1.5, the min). Wikipedia-only and internally inconsistent, hence low confidence."
       },
       "max_target_speed_ms": {
-        "value": 400,
+        "value": 360,
         "unit": "m/s",
         "min": 320,
         "max": 400,
         "confidence": "medium",
         "estimate": false,
         "sources": [
-          "missilery-gibka",
-          "wiki-9k38-igla"
+          "wiki-9k38-igla",
+          "missilery-gibka"
         ],
-        "note": "Missilery.info / ru.wikipedia: low-flying targets up to 400 m/s. Wikipedia Igla chart: 320 m/s approaching, 360 m/s (Igla) to 400 m/s (Igla-S) receding."
+        "note": "Wikipedia Igla comparison table: 9M39 Igla 360 m/s receding, 320 m/s approaching (the min, also the Igla-S head-on figure); Igla-S 400 m/s receding (the max). Missilery.info's Gibka page also gives 'low-flying targets up to 400 m/s', but ties it to the configurations with the 9M120-1 (Ataka) missile, not to Igla rounds."
       },
       "guidance": {
         "midcourse": "none (lock-on before launch, fire-and-forget)",
@@ -2153,7 +2153,7 @@
       "fire_control_radar": "RU_RADAR_ZASLON_M",
       "fire_control_note": "Zaslon (N007 / RP-31): tracks ten, engages four simultaneously (Airforce Technology, Missilery.info); Zaslon-AM on the MiG-31BM: 24 tracks, six engagements (Missilery.info).",
       "warhead_kg": {
-        "value": 47,
+        "value": 55,
         "unit": "kg",
         "min": 47,
         "max": 55,
@@ -2163,7 +2163,7 @@
           "missilery-r33",
           "wiki-r33"
         ],
-        "note": "R-33E 47 kg (Wikipedia infobox 47.5 kg); R-33 55 kg in the variant tables of both sources."
+        "note": "Domestic R-33 (carried by Russian MiG-31s) 55 kg per the Missilery.info variant table; export R-33E 47 kg (Missilery.info; Wikipedia infobox 47.5 kg) is the min. Missilery gives no figure for the R-33S."
       },
       "warhead_type": "HE fragmentation; a nuclear option is reported (Missilery.info notes its use is limited by the need to keep illuminating the target)",
       "launch_weight_kg": {
@@ -2180,7 +2180,7 @@
         "note": "490-491 kg."
       },
       "length_m": {
-        "value": 4.15,
+        "value": 4.25,
         "unit": "m",
         "min": 4.14,
         "max": 4.25,
@@ -2190,7 +2190,7 @@
           "missilery-r33",
           "wiki-r33"
         ],
-        "note": "R-33E 4.15 m (Wikipedia infobox 4.14 m); R-33 4.25 m in the variant tables."
+        "note": "Domestic R-33 4.25 m per the Missilery.info variant table; export R-33E 4.15 m (Missilery.info; Wikipedia infobox 4.14 m) is the min."
       },
       "diameter_m": {
         "value": 0.38,
@@ -2655,7 +2655,7 @@
       "title": "9K38 Igla",
       "publisher": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/9K38_Igla",
-      "accessed": "2026-12-04",
+      "accessed": "2026-12-08",
       "type": "encyclopedia",
       "reliability": "C"
     },
@@ -2763,7 +2763,7 @@
       "title": "R-33 (K-33) long-range air-to-air missile",
       "publisher": "Missilery.info (Rocket Technology information system)",
       "url": "https://en.missilery.info/missile/r33",
-      "accessed": "2026-12-04",
+      "accessed": "2026-12-08",
       "type": "reference",
       "reliability": "B"
     },
@@ -2772,7 +2772,7 @@
       "title": "3M-47 Gibka turret launcher",
       "publisher": "Missilery.info (Rocket Technology information system)",
       "url": "https://en.missilery.info/missile/gibka",
-      "accessed": "2026-12-04",
+      "accessed": "2026-12-08",
       "type": "reference",
       "reliability": "B"
     },

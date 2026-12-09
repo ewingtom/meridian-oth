@@ -1,7 +1,7 @@
 {
  "name": "RU_SSGN_OSCAR",
  "class": "Project 949A Antey (Oscar II class)",
- "basis": "Dimensions from the database entry (154.8 m x 18.2 m, draught 9.3 m). Layout from general knowledge of the class as seen in published side drawings and photographs: an enormously broad double hull (much wider than deep) with a wide, flat-topped casing running almost the whole length; a blunt rounded bow; a long, low sail with a rounded sloping leading edge standing roughly amidships; the 24 P-700 Granit tubes in two rows of twelve on the outboard shoulders of the flat deck, either side of the sail and running well forward of it, each under a large rectangular hatch (modelled as flat VLS_Hatch panels canted slightly outboard); retractable bow planes low on the hull forward; long tapered stern cone with cruciform tail and a small towed-array tube on the upper rudder. Approximation: the real boat has twin seven-bladed propellers on two shafts; the generator draws one centreline propeller.",
+ "basis": "Dimensions from the database entry (154.8 m x 18.2 m, draught 9.3 m). Layout from general knowledge of the class as seen in published side drawings and photographs: an enormously broad double hull (much wider than deep) with a wide, flat-topped casing running almost the whole length; a blunt rounded bow; a long, low sail with a rounded sloping leading edge standing roughly amidships; the 24 P-700 Granit tubes in two rows of twelve on the outboard shoulders of the flat deck, either side of the sail and running well forward of it, each under a large rectangular hatch (modelled as flat VLS_Hatch panels canted slightly outboard); retractable bow planes low on the hull forward; long tapered stern cone with cruciform tail and a small towed-array tube on the upper rudder. Casing faired from t 0.19 to 0.965 so the deck line runs smoothly into the tail cone and the bow. Approximations: the generator rounds the sail's leading edge only in plan, so the profile front is a near-vertical straight edge rather than the real bulbous curve; hull rings are fixed at 20 segments; the real boat has twin seven-bladed propellers on two shafts; the generator draws one centreline propeller.",
  "kind": "submarine",
  "sub": {
   "L": 154.8,
@@ -71,9 +71,9 @@
    ]
   ],
   "casing": [
-   0.13,
-   0.93,
-   7.0,
+   0.19,
+   0.965,
+   6.2,
    0.8
   ],
   "sail": {
@@ -83,11 +83,11 @@
    ],
    "h": 6.4,
    "w": 4.8,
-   "rake_f": 3.0,
-   "rake_a": 6.0,
-   "nose": 0.5,
-   "tail": 0.45,
-   "taper": 0.72,
+   "rake_f": 1.5,
+   "rake_a": 9.5,
+   "nose": 0.85,
+   "tail": 0.6,
+   "taper": 0.6,
    "masts": [
     [
      0.55,
@@ -127,12 +127,13 @@
   "prop": {
    "r": 2.9,
    "blades": 7
-  }
+  },
+  "stations": 60
  },
  "fittings": [
   {
    "type": "box",
-   "t": 0.445,
+   "t": 0.47,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,
@@ -144,7 +145,7 @@
   },
   {
    "type": "box",
-   "t": 0.4768,
+   "t": 0.5018,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,
@@ -156,7 +157,7 @@
   },
   {
    "type": "box",
-   "t": 0.5086,
+   "t": 0.5336,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,
@@ -168,7 +169,7 @@
   },
   {
    "type": "box",
-   "t": 0.5405,
+   "t": 0.5655,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,
@@ -180,7 +181,7 @@
   },
   {
    "type": "box",
-   "t": 0.5723,
+   "t": 0.5973,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,
@@ -192,7 +193,7 @@
   },
   {
    "type": "box",
-   "t": 0.6041,
+   "t": 0.6291,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,
@@ -204,7 +205,7 @@
   },
   {
    "type": "box",
-   "t": 0.6359,
+   "t": 0.6609,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,
@@ -216,7 +217,7 @@
   },
   {
    "type": "box",
-   "t": 0.6677,
+   "t": 0.6927,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,
@@ -228,7 +229,7 @@
   },
   {
    "type": "box",
-   "t": 0.6995,
+   "t": 0.7245,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,
@@ -240,7 +241,7 @@
   },
   {
    "type": "box",
-   "t": 0.7314,
+   "t": 0.7564,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,
@@ -252,7 +253,7 @@
   },
   {
    "type": "box",
-   "t": 0.7632,
+   "t": 0.7882,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,
@@ -264,7 +265,7 @@
   },
   {
    "type": "box",
-   "t": 0.795,
+   "t": 0.82,
    "y": 4.5,
    "mirror": true,
    "lift": 0.82,

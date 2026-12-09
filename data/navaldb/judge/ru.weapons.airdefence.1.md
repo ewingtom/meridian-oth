@@ -120,3 +120,18 @@ This is a careful, well-sourced file. Almost every figure I checked is on the pa
 8. **MINOR - RU_SAM_URAGAN status.** "Retired" could not be independently confirmed because the search budget was exhausted. The cited Naval Technology page, which is stale, still says five Russian Sovremenny ships remain in service. The file's caveat is appropriate, but the status should stay low-confidence and be checked against a current source. https://www.naval-technology.com/projects/sovremenny/
 
 Confirmed and worth keeping: all S-300F/FM figures (ONI and CSIS agree), the Redut figures, the Kinzhal channel counts, Kortik and Palash, the AK-630 figures, and the Pantsir-M figures.
+
+## Resolution
+
+Resolved 2026-12-08. The validator reports 0 errors and 0 warnings. WebSearch's budget ran out during this pass, so the last checks were done with WebFetch on chosen pages: the ONI PDF (text extracted), Missilery.info, and the Wikipedia pages for Buk, Steregushchiy-class, Kirov-class and Sovremenny-class.
+
+1. **RU_SAM_SHTIL1 range_km — accepted.** ONI (2015) p.37 says "out to a maximum range of 45 km". Missilery.info calls 50 km the 9M317ME "maximum flight range", and its 32 km kill zone is not tied to a launcher type. The value is now 45, with min 32 and max 50 and ONI cited first. The note now separates flight range from engagement range. Wikipedia does give 32 km for the rail launcher and 50 km for the vertical launcher, so the note keeps that attribution, credited to Wikipedia rather than Missilery.
+2. **RU_SAM_SHTIL1 nato_name — accepted.** The name is now "SA-N-12 Grizzly (also reported as SA-N-7C Gollum)". Wikipedia's naval design tree gives SA-N-12 for Shtil-1, while its lead links 3S90M to SA-N-7C.
+3. **RU_SAM_SHTIL1 min_range_km — accepted.** The value is 3 (Missilery.info: the 9M317E application area starts at 3 km), with a range of 2.5-3.5. The 2.5 km is from the Wikipedia text for Shtil-1 and the 3.5 km from Naval Technology. The attribution is fixed.
+4. **RU_SAM_SHTIL1 reaction_time_s — recorded as range.** The max is now 19 and missilery-shtil1 is cited. The value stays at 5 s for the vertical launcher. Wikipedia credits 10-19 s to the single-rail launcher, and Missilery gives 10-19 s without naming a launcher. Confidence stays low.
+5. **Kinzhal / Uragan "high" labels — accepted.** The following move from high to medium, each with a note:
+   - Kinzhal: range, min range, both altitudes, targets and missiles per director, warhead and IOC. The same reasoning also covered three more Kinzhal fields that rest on the same brochure-derived pair: target speed, launch interval and cells per round.
+   - Uragan: range, target speed, warhead and IOC.
+6. **RU_SAM_REDUT_9M96 launcher — accepted.** The launcher now reads "12 cells on Project 20381 ships from Boykiy onward; none on the lead ship Steregushchiy (Kashtan)". It cites Wikipedia and an ONI quote. wiki-steregushchiy-class and oni-russian-navy-2015 are added to the entry's sources.
+7. **RU_CIWS_AK630 carried_by — rejected.** RU_CGN_KIROV is Pyotr Velikiy as built. Wikipedia's Kirov-class page lists 8 AK-630 only on Admiral Ushakov and Admiral Lazarev, both decommissioned, and Kortik on Nakhimov and Pyotr Velikiy. The Naval Technology page says only "the ship" without naming a hull. A clarifying sentence and wiki-kirov-class are added to the entry.
+8. **RU_SAM_URAGAN status — rejected in part.** "Retired" stays because a source now supports it. Wikipedia's Sovremenny-class page says all Russian ships have been retired, listing Bystry decommissioned in 2022 and Admiral Ushakov in 2025, so the Naval Technology page is stale. The status_note now cites this new source (wiki-sovremenny-class, reliability C) and warns that it rests on a single encyclopedia source.

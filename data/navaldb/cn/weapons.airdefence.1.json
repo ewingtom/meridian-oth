@@ -163,7 +163,7 @@
     "CN_DDG_052C"
    ],
    "launcher": "Eight six-round cold-launch revolver (rotary) vertical launchers per Type 052C - 48 missiles, all HHQ-9; the launcher is specific to this class and fires nothing else.",
-   "notes": "ROLE: the PLAN's first indigenous area-defence missile; with the Type 346 'Dragon Eye' phased array it made the Type 052C the first Chinese surface combatant with real fleet air defence (Wertheim). Six ships, 48 rounds each (Naval Technology; Wikipedia). EMPLOYMENT: long-range layer for carrier and amphibious groups alongside newer Type 052D/055; the Type 052C has no medium-range SAM and no HHQ-10, so anything that leaks inside the HHQ-9 minimum range meets only two Type 730 guns. LAUNCHER LIMITS: the revolver modules are cold-launch and HHQ-9-only; the design was abandoned for the canister-based universal VLS on the Type 052D, which Wikipedia (citing CMSI) describes as the first Chinese combatant with a universal VLS. The per-module firing interval is not published. RANGE CAUTION: US official figures (100 km) are well below some reference-book figures (200 km); use 100 km for the Type 052C unless modelling a retrofit with HHQ-9B, for which no evidence was found in the sources opened. GUIDANCE CAUTION: whether the round has an active seeker is genuinely disputed - see guidance.note. BALLISTIC MISSILE DEFENCE: DoD (CMPR 2024, p. 87) judges the HQ-9 family to have 'a limited capability for point defense against tactical ballistic missiles'. COMBAT RECORD: none at sea. Land-based export HQ-9s are in Pakistani service, and Wikipedia flags reports of HQ-9 use in Iran in 2026 as possibly disinformation; none of that is used here.",
+   "notes": "ROLE: the PLAN's first indigenous area-defence missile; with the Type 346 'Dragon Eye' phased array it made the Type 052C the first Chinese surface combatant with real fleet air defence (Wertheim). Six ships (Wikipedia; Naval Technology's older page still says two), 48 rounds each (Naval Technology; Wikipedia). EMPLOYMENT: long-range layer for carrier and amphibious groups alongside newer Type 052D/055; the Type 052C has no medium-range SAM and no HHQ-10, so anything that leaks inside the HHQ-9 minimum range meets only two Type 730 guns. LAUNCHER LIMITS: the revolver modules are cold-launch and HHQ-9-only; the design was abandoned for the canister-based universal VLS on the Type 052D, which Wikipedia (citing CMSI) describes as the first Chinese combatant with a universal VLS. The per-module firing interval is not published. RANGE CAUTION: US official figures (100 km) are well below some reference-book figures (200 km); use 100 km for the Type 052C unless modelling a retrofit with HHQ-9B, for which no evidence was found in the sources opened. GUIDANCE CAUTION: whether the round has an active seeker is genuinely disputed - see guidance.note. BALLISTIC MISSILE DEFENCE: DoD (CMPR 2024, p. 87) judges the HQ-9 family to have 'a limited capability for point defense against tactical ballistic missiles'. COMBAT RECORD: none at sea. Land-based export HQ-9s are in Pakistani service, and Wikipedia flags reports of HQ-9 use in Iran in 2026 as possibly disinformation; none of that is used here.",
    "sources": [
     "dod-cmpr-2024",
     "afcea-bussert-2007",
@@ -191,20 +191,20 @@
     "surface"
    ],
    "range_km": {
-    "value": 200,
+    "value": 150,
     "unit": "km",
     "min": 150,
     "max": 260,
     "confidence": "medium",
     "estimate": true,
     "sources": [
+     "dod-cmpr-2024",
      "usni-proceedings-052d-2020",
      "usni-proceedings-055-2023",
-     "dod-cmpr-2024",
      "wiki-hq9",
      "globalsecurity-hq-9"
     ],
-    "note": "Wertheim (USNI Proceedings) gives 108 nm (200 km) for the HHQ-9B on the Type 052D (2020) and 'in excess of 100 nm' on the Type 055 (2023). DoD CMPR 2024 (p. 88) is lower: the latest HHQ-9 version 'has an extended range of up to 150 km'. The land-based HQ-9B is credited with 260 km (Dahm 2021 via Wikipedia) and the export FD-2000B with 250 km; GlobalSecurity says variants reach 'potentially up to 230 kilometers'. Chinese Wikipedia's infobox figure of 400 km is unsupported and ignored. Value is the mid-supported estimate; all are maximum ranges against high-altitude aircraft."
+    "note": "Value follows the US official figure: DoD CMPR 2024 (p. 88) says PLAN ships carry the HHQ-9 (100 km) VLS SAM, 'the latest version of which has an extended range of up to 150 km'. This matches the HHQ-9 entry, where the DoD figure was also chosen. Wertheim (USNI Proceedings) is higher: 108 nm (200 km) for the HHQ-9B on the Type 052D (2020) and 'in excess of 100 nm' on the Type 055 (2023). The land-based HQ-9B is credited with 260 km (Dahm 2021 via Wikipedia) and the export FD-2000B with 250 km; GlobalSecurity says variants reach 'potentially up to 230 kilometers'. The span 150-260 km covers the official and trade-press figures; 200 km is a reasonable alternative if following Wertheim. Chinese Wikipedia's infobox figure of 400 km is unsupported and ignored. All are maximum ranges against high-altitude aircraft."
    },
    "min_range_km": {
     "value": null,
@@ -499,22 +499,25 @@
    "cells_per_round": {
     "value": 1,
     "unit": "count",
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "navalnews-parade-2025"
     ],
-    "note": "Naval News: unlike ESSM, the HQ-16 cannot be quad-packed and needs one cell per missile."
+    "note": "Naval News: unlike ESSM, the HQ-16 cannot be quad-packed and needs one cell per missile. Single source; Wikipedia (Type 054A, Type 054B), Missilery.info and Army Recognition (2026) give cell counts for the H/AKJ-16 launcher but do not state how many HQ-16 rounds a cell holds, so confidence is medium."
    },
    "warhead_kg": {
-    "value": 70,
+    "value": 65,
     "unit": "kg",
-    "confidence": "low",
+    "confidence": "medium",
     "estimate": true,
     "sources": [
+     "missilery-hq16",
      "zhwiki-hq16"
     ],
-    "note": "Chinese Wikipedia's infobox lists both 70 kg and '170 KG'; 70 kg matches the Buk-family 9M317 warhead (Missilery.info gives 62-70 kg for the Russian rounds) and is taken as the intended figure. Fragmentation warhead with contact and radio proximity fuzes (Missilery.info)."
+    "note": "Missilery.info's HQ-16 page gives a 65 kg warhead for the HQ-16 itself. Chinese Wikipedia's infobox lists both 70 kg and '170 KG'; 70 kg matches the Buk-family 9M317 warhead and is taken as the intended zh-wiki figure. Value follows the HQ-16-specific Missilery figure; range spans both. Fragmentation warhead with contact and radio proximity fuzes (Missilery.info).",
+    "min": 65,
+    "max": 70
    },
    "warhead_type": "high-explosive fragmentation, contact and radio proximity fuzes",
    "launch_weight_kg": {
@@ -721,7 +724,7 @@
     "note": "Wikipedia's infobox gives 20 kg, uncited, which is implausibly light for a 2 m x 0.12 m missile; no reliable figure found."
    },
    "length_m": {
-    "value": 2.0,
+    "value": 2,
     "unit": "m",
     "confidence": "medium",
     "estimate": false,
@@ -947,10 +950,10 @@
     "note": "84.5 kg (Missilery.info; Wikipedia infobox); 84 kg (Air Power Australia)."
    },
    "length_m": {
-    "value": 3.0,
+    "value": 3,
     "unit": "m",
     "min": 2.89,
-    "max": 3.0,
+    "max": 3,
     "confidence": "medium",
     "estimate": false,
     "sources": [
@@ -1300,16 +1303,17 @@
     "value": 12,
     "unit": "s",
     "min": 3,
-    "max": 12,
+    "max": 15,
     "confidence": "medium",
-    "estimate": false,
+    "estimate": true,
     "sources": [
+     "armyrec-taizhou-2026",
      "navtech-sovremenny",
      "missilery-uragan",
-     "wiki-buk",
-     "armyrec-taizhou-2026"
+     "missilery-shtil1",
+     "wiki-buk"
     ],
-    "note": "One missile every 3-12 s per Naval Technology and Missilery.info; about 12 s loading cycle per Wikipedia; Army Recognition puts the arm launchers at roughly 4-6 missiles per minute. Value is the per-launcher reload cycle."
+    "note": "Per single-arm launcher. Army Recognition (2026, on the PLAN Sovremennys) says the arm launchers needed 10-15 s between launches, about 4-6 missiles per minute. Naval Technology (Sovremenny) and Missilery.info's Uragan page give one missile every 3-12 s depending on mission and system modification; Missilery's Shtil-1 page contrasts 1-2 s from the vertical launcher with 12 s for the inclined single-arm launcher; Wikipedia gives about a 12 s loading cycle. Value 12 s is the figure common to all; range spans the faster quoted rate and the slower Army Recognition figure."
    },
    "warhead_kg": {
     "value": 70,
@@ -1589,14 +1593,13 @@
     "sources": [
      "wiki-type730",
      "navtech-type-051c",
-     "navaltech-type052c",
      "armyrec-052d-hpj11-2016"
     ]
    },
    "rate_of_fire_rpm": {
     "value": 5800,
     "unit": "rpm",
-    "min": 4200,
+    "min": 4600,
     "max": 5800,
     "confidence": "high",
     "estimate": false,
@@ -1608,7 +1611,7 @@
      "wiki-type052c",
      "zhwiki-hpj11"
     ],
-    "note": "4,600-5,800 rounds per minute (Naval Technology on both the Type 051C and Type 052C; Bussert, AFCEA; Chinese Wikipedia); Wikipedia's CIWS article gives 5,800 maximum. Jane's Fighting Ships, relayed by Wikipedia's Type 052C article, quotes 4,200 rpm, and Wikipedia notes that firing beyond one minute at 4,200 rpm risks barrel wear. Reference-work figures; no official PRC data sheet was found. Naval Technology's Type 052D page attributes 10,000 rpm to the H/PJ-12, which is the Type 1130 figure."
+    "note": "4,600-5,800 rounds per minute (Naval Technology on both the Type 051C and Type 052C; Bussert, AFCEA; Chinese Wikipedia); Wikipedia's CIWS article gives 5,800 maximum. The 4,200 rpm figure (Jane's Fighting Ships via Wikipedia's Type 052C article; Wikipedia's CIWS article) is a sustained-fire limit, not a lower cyclic rate: Wikipedia says firing longer than one minute at 4,200 rpm is not recommended because of barrel wear. Reference-work figures; no official PRC data sheet was found. Naval Technology's Type 052D page attributes 10,000 rpm to the H/PJ-12, which is the Type 1130 figure."
    },
    "range_km": {
     "value": 3,

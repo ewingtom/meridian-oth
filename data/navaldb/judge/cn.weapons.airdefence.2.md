@@ -107,3 +107,13 @@ Of the 16 citations audited, 15 fully support their figures and 1 only partly su
 - The PL-17 range and IOC rest on DoD CMPR 2024, labelled medium / estimate.
 - The disputed 18- versus 24-tube decoy count on the 054A is recorded openly rather than resolved silently.
 - The LY-1 power and range are correctly nulled.
+
+## Resolution
+
+Checked on 2026-12-08 by opening the judge's evidence pages with WebFetch. The validator reports 0 errors and 0 warnings.
+
+1. **CN_LASER_LY1 notes (TWZ / LWSD 150 kW): accepted.** The TWZ article says only that another laser was tested on USS Portland. It does not name the LWSD or give a 150 kW figure, and it says the LY-1's power rating is unknown. The note now refers to "another laser tested on the amphibious ship USS Portland" and points out that the article gives no name or power for it.
+2. **CN_AAM_PL15 range_km min: accepted.** The PL-15 Wikipedia page gives 150-300 km (infobox) and 200-300 km (variants section) for the domestic missile. The 145 km figure belongs to the export PL-15E. Min changed from 145 to 150, with value 200 and max 300 unchanged, and the note updated. The 145 km figure stays only in export_range_km.
+3. **CN_AAM_PL10 nato_name: accepted.** The PL-10 Wikipedia page gives "CH-AA-9", so nato_name is now "CH-AA-9". The entry already cites wiki-pl-10.
+4. **CN_AAM_PL12 nato_name: accepted.** The PL-12 Wikipedia page gives "CH-AA-7 Adze" for the PL-12 and "CH-AA-7A" for the PL-12A. Set to "CH-AA-7 Adze (PL-12A: CH-AA-7A)".
+5. **CN_AAM_PL15 nato_name: accepted.** The PL-15 Wikipedia page gives "CH-AA-10 Abaddon". Set to that.

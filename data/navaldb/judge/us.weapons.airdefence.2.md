@@ -103,3 +103,18 @@ Score: 8.5/10.
 10. **minor - US_AAM_AIM260 notes.** "about $687 million combined RDT&E" comes from Wikipedia, while the cited TWZ budget article gives $222.782M (Navy) + $425.029M (USAF) = about $648M. Fix: cite the correct source or record both figures. https://www.twz.com/air/aim-260-air-to-air-missile-funding-to-start-production-sought-in-new-budget
 
 No critical findings. No non-existent or misidentified systems. All carried_by ids exist in roster.json.
+
+## Resolution
+
+Resolved 2026-12-08. Validator: 0 errors, 0 warnings. WebSearch's budget ran out partway through, so the remaining checks used WebFetch on pages chosen directly (Wikipedia class pages for the SLQ-32 fits).
+
+1. **US_AAM_AIM174 warhead_kg.sources: accepted.** The Defense Post page labels 140 lb (54 kg) as the missile weight and gives no warhead weight. Removed it from sources and kept wiki-aim174b (64 kg). Confidence stays low.
+2. **US_AAM_AIM174 ioc_year: accepted.** The Aviationist says the missile is operationally deployed and "likely" at IOC, but no IOC has been declared. Kept 2024, labelled it as the first operational deployment, and set confidence to low and estimate to true.
+3. **US_AAM_AIM9X min_range_km: accepted.** 1.0 km is the lower bound of the Sidewinder-family infobox range. Set the value to null and explained this in the note.
+4. **US_LASER_HELIOS power_kw: accepted.** CRS says "60 kW-class ... with growth potential to 150 kW". Removed min/max, kept 60 kW at high confidence, and put the 120 and 150 kW growth figures in the note.
+5. **US_ECM_SLQ32 ioc_year: accepted.** The note now says the 2023 datum applies to (V)7 / SEWIP Block 3 only. It also records that most jammer-equipped ships carry (V)6 / Block 2 (first installed in 2014) with the legacy transmitters.
+6. **US_ECM_SLQ32 carried_by: accepted.** Removed US_LHA_AMERICA, US_CVN_FORD and US_FFG_CONSTELLATION. Wikipedia lists LHA-6 with AN/SLQ-32B(V)2, which is receive-only. It lists Ford and Constellation only with (V)6 and no confirmed jammer, and TWZ (2022) named the frigate only as a possible Block 3 Lite host. The notes now say to treat these classes as ESM-only. Platform files and the sensor entry are outside this task's scope and may need a matching review.
+7. **US_DECOY_SRBOC ready_rounds_per_launcher_locker: accepted.** FAS gives 20 rounds per Mk 5 locker and 35 per Mk 6 locker. The Wikipedia Mod table gives 140 rounds in 4 lockers for Mod 11 and 210 in 6 lockers for Mod 12, both 35 per locker. Set the value to 35 and kept min 20 / max 35. Neither source maps Mods to ship classes, so confidence stays medium.
+8. **US_DECOY_SRBOC notes ("over 1,000 systems in use as of 2010"): rejected.** The Wikipedia Mark 36 SRBOC page (wiki-mk36-srboc, already cited) says: "As of 2010, over 1,000 Mark 36 SRBOC systems are in use by the fleets of at least 19 countries." FAS gives the "at least 19 navies" part. No change.
+9. **US_DECOY_NULKA rounds_produced.note: accepted.** Wikipedia cites the 1,400 figure to a BAE release of 20 October 2014. The note now dates it to 2014.
+10. **US_AAM_AIM260 notes: recorded as a disagreement within one source (partly rejected).** The TWZ article itself says "almost $687 million" for development, so the figure is not only from Wikipedia. However, TWZ's own line items ($222.782M Navy + $425.029M USAF) add up to about $648M. The note now gives both figures, attributes them to their sources, and cites both twz-aim260-budget-2025 and wiki-aim260.

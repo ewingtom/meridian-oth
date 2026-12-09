@@ -357,10 +357,10 @@
         "confidence": "low",
         "estimate": true,
         "sources": [
-          "wiki-kh32",
-          "wiki-kh22"
+          "wiki-kh22",
+          "wiki-kh32"
         ],
-        "note": "Not separately published. Wikipedia states the Kh-32 uses the Kh-22 body with externally identical dimensions; the figure given is the Kh-22 length."
+        "note": "Not separately published. The figure is the Kh-22 length (Wikipedia, Kh-22 article: 11.65 m). It is applied because the Wikipedia Kh-32 article states the Kh-32 'uses the same body as the Kh-22 with externally identical dimensions' (a statement tagged there as needing a citation); that article gives no dimensions of its own."
       },
       "diameter_m": {
         "value": 0.92,
@@ -368,10 +368,10 @@
         "confidence": "low",
         "estimate": true,
         "sources": [
-          "wiki-kh32",
-          "wiki-kh22"
+          "wiki-kh22",
+          "wiki-kh32"
         ],
-        "note": "Not separately published; Kh-22 body diameter."
+        "note": "Not separately published. Kh-22 body diameter (Wikipedia, Kh-22 article: 92 cm), applied on the strength of the Wikipedia Kh-32 article's uncited statement that the two missiles share an externally identical body."
       },
       "ioc_year": {
         "value": 2016,
@@ -434,10 +434,9 @@
         "confidence": "medium",
         "estimate": false,
         "sources": [
-          "missilery-x31a",
-          "wiki-kh31"
+          "missilery-x31a"
         ],
-        "note": "Kh-31AD: 120-160 km (manufacturer figure as relayed by Missilery.info; the spread reflects launch altitude and speed). The older Kh-31A reaches 70 km against a destroyer-size target from a 15 km launch altitude, 50 km from 10 km, and only 25 km against a missile boat (Missilery.info; Wikipedia 70 km)."
+        "note": "Kh-31AD: 120-160 km (manufacturer figure as relayed by Missilery.info; the spread reflects launch altitude and speed). Wikipedia gives no Kh-31AD range (its 120-160 km figure is for the Kh-31PK) and is not cited for this datum. The older Kh-31A reaches 70 km against a destroyer-size target from a 15 km launch altitude, 50 km from 10 km, and only 25 km against a missile boat (Missilery.info)."
       },
       "min_range_km": {
         "value": 7.5,
@@ -457,28 +456,28 @@
         "unit": "mach",
         "min": 1.8,
         "max": 3.5,
-        "confidence": "medium",
+        "confidence": "low",
         "estimate": true,
         "sources": [
           "missilery-x31a",
           "wiki-kh31",
           "apa-regional-pgm"
         ],
-        "note": "Average flight speed 600-700 m/s (Missilery.info; Wikipedia 2,160-2,520 km/h), i.e. roughly Mach 1.8-2.1 at low altitude; the Mach value is a conversion. Maximum 1,000 m/s. The US Navy MA-31 target derived from the Kh-31 flew Mach 2.7 at low level and Mach 3.5 at 15,000 m (Wikipedia); Kopp gives Mach 2.7 at sea level and Mach 4.5 at altitude."
+        "note": "No Kh-31AD speed is published; all figures are Kh-31A or MA-31 derived. Average flight speed 600-700 m/s and maximum 1,000 m/s (Missilery.info, unassigned to variant; Wikipedia gives 2,160-2,520 km/h for the Kh-31A/P), i.e. roughly Mach 1.8-2.1 at low altitude; the Mach value is a conversion. The max of 3.5 is the US Navy MA-31 target drone at 15,000 m (Wikipedia), Mach 2.7 at low level; Kopp gives Mach 2.7 at sea level and Mach 4.5 at altitude. Confidence lowered to low 2026-12-08 after judge audit."
       },
       "speed_terminal_mach": {
         "value": 2.7,
         "unit": "mach",
         "min": 2,
         "max": 2.9,
-        "confidence": "medium",
+        "confidence": "low",
         "estimate": true,
         "sources": [
           "wiki-kh31",
           "apa-regional-pgm",
           "missilery-x31a"
         ],
-        "note": "Low-level speed: Mach 2.7 for the MA-31 (Wikipedia) and at sea level per Kopp. Missilery.info maximum of 1,000 m/s is about Mach 2.9 at sea level."
+        "note": "No Kh-31AD terminal speed is published; derived from the Kh-31A/MA-31. Low-level speed: Mach 2.7 for the MA-31 target drone (Wikipedia) and at sea level per Kopp. Missilery.info maximum of 1,000 m/s (unassigned to variant) is about Mach 2.9 at sea level. Confidence lowered to low 2026-12-08 after judge audit."
       },
       "flight_profile": {
         "type": "hi_lo",
@@ -977,20 +976,20 @@
         "value": 2008,
         "unit": "year",
         "confidence": "low",
-        "estimate": false,
+        "estimate": true,
         "sources": [
           "armyrec-kh59mk-china-2016",
           "missilery-x59mk"
         ],
-        "note": "First shown at MAKS-2001 (Missilery.info). The date given is the start of export deliveries to China (SIPRI data relayed by Navy Recognition); no Russian service-entry date was found."
+        "note": "Not a Russian service-entry date. 2008 is the start of export deliveries to China for the PLAN Su-30MK2 (SIPRI data relayed by Navy Recognition; about 200 Kh-59MK/MK2 by end-2015). First shown at MAKS-2001 (Missilery.info). No Russian service-entry date was found, and no source opened documents Russian service. Revised 2026-12-08 after judge audit (estimate flag set; previously estimate=false)."
       },
-      "status": "limited service",
+      "status": "export only (China, Su-30MK2, from 2008); Russian service unconfirmed",
       "carried_by": [
         "RU_FTR_SU30SM",
         "RU_STK_SU34",
         "RU_STK_SU24M"
       ],
-      "notes": "A heavyweight subsonic anti-ship missile for the Su-30 family: a 320 kg penetrating warhead, twice that of the Kh-35 and three times the Kh-31, on a 285 km sea-skimming profile. It was developed to arm Chinese naval Su-30MK2s, and China received about 200 Kh-59MK/MK2 between 2008 and 2015. No source opened for this task documents the anti-ship Kh-59MK in Russian operational service; Russian units use the land-attack members of the family instead (RUSI records the Su-34 fleet regularly firing Kh-59 at fixed targets in Ukraine; Kh-59M strikes are documented from April 2022), and the status here is therefore \"limited service\" with the carrier list reflecting aircraft documented as Kh-59-family shooters or as integrated with the missile (Su-30 family per Missilery.info; Su-34 per RUSI; Su-24M per Wikipedia for the Kh-59/59M). A scenario designer should treat Russian Naval Aviation use of the Kh-59MK as a plausible option, not an established fit; the Kh-35U and Kh-31A/AD are the documented Russian air-launched anti-ship weapons. Limitations: subsonic with no terminal manoeuvre claims, a short-ranged seeker, and at 930 kg only two can sensibly be carried by a fighter (Kopp gives two on wing stations for the Kh-59M on the Su-30MK).",
+      "notes": "A heavyweight subsonic anti-ship missile for the Su-30 family: a 320 kg penetrating warhead, twice that of the Kh-35 and three times the Kh-31, on a 285 km sea-skimming profile. It was developed to arm Chinese naval Su-30MK2s, and China received about 200 Kh-59MK/MK2 between 2008 and 2015. No source opened for this task documents the anti-ship Kh-59MK in Russian operational service; Russian units use the land-attack members of the family instead (RUSI records the Su-34 fleet regularly firing Kh-59 at fixed targets in Ukraine; Kh-59M strikes are documented from April 2022), so the status records export service only. CARRIED_BY CAVEAT: the carrier list is not a documented Russian fit; it lists Russian aircraft that are Kh-59-family shooters or that the manufacturer associates with the missile (\"part of the armament of Su-30 type aircraft systems\" per Missilery.info; Su-34 per RUSI for land-attack Kh-59s; Su-24M per Wikipedia for the Kh-59/59M). It is kept so that scenarios can model a hypothetical Russian Kh-59MK fit, not as evidence that one exists. A scenario designer should treat Russian Naval Aviation use of the Kh-59MK as a plausible option, not an established fit; the Kh-35U and Kh-31A/AD are the documented Russian air-launched anti-ship weapons. Limitations: subsonic with no terminal manoeuvre claims, a short-ranged seeker, and at 930 kg only two can sensibly be carried by a fighter (Kopp gives two on wing stations for the Kh-59M on the Su-30MK).",
       "sources": [
         "missilery-x59mk",
         "armyrec-kh59mk-china-2016",
@@ -1029,17 +1028,17 @@
         "note": "Russian-declared reach of the MiG-31K plus missile. CSIS: 1,500-2,000 km; CRS: up to 1,200 miles (about 1,930 km) when launched from the MiG-31, noting the claims are not publicly verified by US intelligence; Nuclear Notebook: up to 2,000 km from the MiG-31K and up to 3,000 km from the Tu-22M3. Wikipedia states that the 2,000 km figure includes the range of the launch aircraft and estimates the missile itself at 460-480 km after release, similar to Iskander. Do not add the full 2,000 km to the aircraft radius; see range_after_release_km."
       },
       "range_after_release_km": {
-        "value": 1000,
+        "value": 480,
         "unit": "km",
-        "min": 460,
+        "min": 300,
         "max": 1000,
         "confidence": "low",
         "estimate": true,
         "sources": [
-          "twz-bomber-ops-2022",
-          "wiki-kinzhal"
+          "wiki-kinzhal",
+          "twz-bomber-ops-2022"
         ],
-        "note": "Missile fly-out distance after release, the figure a simulation should apply from the launch point. Russia claimed a combat launch from more than 1,000 km (Butowski, TWZ); Wikipedia relays an estimate of 460-480 km. A launch from a Crimea-area orbit against western Ukraine was estimated by Butowski at 300-400 km. No authoritative figure exists."
+        "note": "Missile fly-out distance after release, the figure a simulation should apply from the launch point. Value: the independent estimate of 460-480 km relayed by Wikipedia (similar to Iskander), taken at its upper end. Min: launches from the airspace over Crimea at 186-249 miles (about 300-400 km) from the target (Butowski, TWZ). Max: the Russian MoD claim of a strike on Delatyn in March 2022 from 'more than 1,000 km' (TWZ); this is a launch-distance claim, unverified, and should not be used as the planning value. No authoritative figure exists. Revised 2026-12-08 after judge audit (previously 1,000 km)."
       },
       "min_range_km": {
         "value": null,
@@ -1050,19 +1049,19 @@
         "note": "No minimum range published."
       },
       "speed_cruise_mach": {
-        "value": 10,
+        "value": 5.5,
         "unit": "mach",
         "min": 4,
         "max": 10,
         "confidence": "low",
         "estimate": true,
         "sources": [
+          "militarnyi-missile-costs-2025",
           "csis-mt-kinzhal",
-          "crs-r45811",
           "wiki-kinzhal",
-          "militarnyi-missile-costs-2025"
+          "crs-r45811"
         ],
-        "note": "Claimed peak speed. CSIS: about Mach 4 after launch, with reported peaks of up to Mach 10. CRS: Russian media report a top speed of Mach 10; unverified and met with scepticism by analysts. Militarnyi: about Mach 5.5 in the manoeuvring phase."
+        "note": "Mid-course (manoeuvring-phase) speed. Militarnyi: about Mach 5.5 in the manoeuvring part of the path, roughly halving on approach to the target. CSIS: rapidly accelerates to Mach 4 after launch and 'may reach' up to Mach 10. Mach 10 (CSIS, Wikipedia, CRS relaying Russian media) is a claimed peak, not a sustained cruise speed, and is kept only as the max. Revised 2026-12-08 after judge audit (previously 10)."
       },
       "speed_terminal_mach": {
         "value": 3.6,
@@ -1894,19 +1893,21 @@
       },
       "fire_control_radar": "RU_RADAR_MONOLIT",
       "range_km": {
-        "value": 300,
+        "value": 350,
         "unit": "km",
         "min": 300,
         "max": 600,
         "confidence": "medium",
         "estimate": true,
         "sources": [
+          "armyrec-bastion-syria-2016",
+          "tass-bastion-500km-2023",
           "csis-mt-ss-n-26",
           "wiki-bastion",
           "weaponsystems-bastion",
           "wiki-p800"
         ],
-        "note": "Declared/export figure on the combined high-low trajectory: 300 km (CSIS, Wikipedia, Weaponsystems.net). Wikipedia (P-800 article) credits the domestic Oniks with 600 km and the Oniks-M with 800 km; those higher figures are Russian-press claims on a reliability-C source and are reflected only in the max. In practice range against ships is limited by targeting, not by the missile."
+        "note": "Anti-ship range of the domestic 3M55 Oniks round: 350 km, as officially stated by Defence Minister Shoigu at a meeting chaired by President Putin after the 15 November 2016 Syria strikes, with almost 450 km against land targets (Army Recognition, Dec 2016). TASS (June 2023, open-source data) gives about 500 km for the system. The 300 km figure (CSIS, Wikipedia, Weaponsystems.net) is the export Yakhont / declared combined high-low trajectory value and is the min. Wikipedia (P-800 article) credits the domestic Oniks with 600 km and Oniks-M with 800 km; the 600 km is kept as the max. In practice range against ships is limited by targeting, not by the missile. Revised 2026-12-08 after judge audit (previously 300 km)."
       },
       "range_lo_lo_km": {
         "value": 120,
@@ -2637,10 +2638,9 @@
         "estimate": true,
         "sources": [
           "wiki-poseidon",
-          "armyrecognition-khabarovsk-trials-2026",
-          "hisutton-poseidon"
+          "armyrecognition-khabarovsk-trials-2026"
         ],
-        "note": "Up to about 100 t; estimates range from about 55 t to 110 t."
+        "note": "Up to about 100 t; estimates range from about 55 t to 110 t (Wikipedia; Army Recognition). H I Sutton's 'possibly 100 tons' applies to the Skif seabed-launch system, not the submarine-launched torpedo, and is not cited for this datum."
       },
       "propulsion": "compact nuclear reactor driving a pump-jet; reactor type is classified (liquid-metal-cooled and gas-cooled designs are both speculated)",
       "ioc_year": {
@@ -3169,6 +3169,26 @@
       "accessed": "2026-12-04",
       "type": "encyclopedia",
       "reliability": "C"
+    },
+    {
+      "id": "armyrec-bastion-syria-2016",
+      "title": "Bastion coastal defense missile system proves land attack capability in Syria",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/focus-analysis-conflicts/army/conflicts-in-the-world/syria-conflict-news/bastion-coastal-defense-missile-system-proves-land-attack-capability-in-syria-52511161",
+      "published": "2016-12-06",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-bastion-500km-2023",
+      "title": "Bastion coastal defense system (IMDS-2023 report)",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1637051",
+      "published": "2023-06-23",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "B"
     }
   ]
 }

@@ -23,7 +23,7 @@
             "navtech-oni-guide-2024",
             "wiki-plan-active-ships"
           ],
-          "note": "ONI 2024 recognition guide (via Naval Technology) lists 2 Luzhou-class DDGs. Shenyang was reported on post-refit sea trials in October 2026, so only Shijiazhuang may have been fully operational at the reference date; the refit status of Shijiazhuang is not confirmed."
+          "note": "ONI 2024 recognition guide (via Naval Technology) lists 2 Luzhou-class DDGs. Shenyang was reported on post-refit sea trials in October 2026, so only Shijiazhuang may have been fully operational at the reference date; Indomiliter (January 2026) reports Shijiazhuang (116) under the same upgrade as Shenyang, so both may have been in refit during 2026; not confirmed by other sources."
         },
         "building_or_planned": {
           "value": 0,
@@ -38,7 +38,7 @@
         },
         "first_commissioned": 2006,
         "fleets": "Northern Theater Navy (1st Destroyer Flotilla, Qingdao)",
-        "note": "Commissioning dates differ by source: Shenyang 1 January 2006 (Wikipedia) / October-November 2006 (Naval Technology, Seaforces, Chinese Wikipedia); Shijiazhuang January-March 2007. REFIT: SCMP (October 2026, from social-media photographs, explicitly unconfirmed) reports Shenyang on sea trials with the 30N6E1 Tomb Stone radar and all six 8-round S-300FM launchers removed in favour of four HQ-10 short-range launchers, i.e. the ship would lose its area-air-defence role. Asia Times (October 2026) describes the same refit as replacing the Russian systems with indigenous vertical launch cells, Chinese phased-array radars and new EW; an Indonesian outlet (January 2026) claimed HHQ-9B would be fitted. These accounts conflict and none is official. Chinese Wikipedia expects retirement around 2031-2032; SCMP cites roughly ten years of remaining life."
+        "note": "Commissioning dates differ by source: Shenyang 1 January 2006 (Wikipedia) / October-November 2006 (Naval Technology, Seaforces, Chinese Wikipedia); Shijiazhuang January-March 2007. REFIT: SCMP (October 2026, from social-media photographs, explicitly unconfirmed) reports Shenyang on sea trials with the 30N6E1 Tomb Stone radar and all six 8-round S-300FM launchers removed in favour of four HQ-10 short-range launchers, i.e. the ship would lose its area-air-defence role. Asia Times (October 2026) describes the same refit as replacing the Russian systems with indigenous vertical launch cells, Chinese phased-array radars and new EW; an Indonesian outlet (January 2026) claimed HHQ-9B would be fitted. These accounts conflict and none is official. Chinese Wikipedia expects retirement around 2031-2032; SCMP cites roughly ten years of remaining life. Under the Asia Times / Indomiliter account the post-refit fit is universal VLS with HHQ-9B-class missiles and an AESA radar (modelled as a separate low-confidence armament line); under SCMP it is four HQ-10 launchers. Both are kept as unconfirmed alternatives."
       },
       "hull_names": [
         {
@@ -54,13 +54,14 @@
         "length_m": {
           "value": 155,
           "unit": "m",
-          "confidence": "high",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
             "navtech-type-051c",
             "seaforces-type-051c",
             "wiki-type-051c"
-          ]
+          ],
+          "note": "Confidence medium: one B source (Naval Technology) plus C aggregators."
         },
         "beam_m": {
           "value": 17.1,
@@ -206,13 +207,14 @@
           "rounds": {
             "value": 48,
             "unit": "count",
-            "confidence": "high",
+            "confidence": "medium",
             "estimate": false,
             "sources": [
               "navtech-type-051c",
               "wiki-type-051c",
               "seaforces-type-051c"
-            ]
+            ],
+            "note": "Confidence medium: one B source (Naval Technology) plus C aggregators."
           },
           "note": "48N6-series missiles; Naval Technology gives an engagement envelope of 5-150 km. Reported removed from Shenyang in 2026 (SCMP, unconfirmed)."
         },
@@ -223,13 +225,14 @@
           "rounds": {
             "value": 8,
             "unit": "count",
-            "confidence": "high",
+            "confidence": "medium",
             "estimate": false,
             "sources": [
               "navtech-type-051c",
               "wiki-type-051c",
               "seaforces-type-051c"
-            ]
+            ],
+            "note": "Confidence medium: one B source (Naval Technology) plus C aggregators."
           }
         },
         {
@@ -280,27 +283,43 @@
             "sources": [],
             "note": "SCMP reports four HQ-10 short-range launchers replacing the S-300FM on Shenyang; launcher cell counts and total rounds are not stated and the report is unconfirmed."
           }
+        },
+        {
+          "weapon_id": "CN_SAM_HHQ9B",
+          "fit": "reported_refit_unconfirmed",
+          "launcher": "Indigenous universal VLS cells (count not reported) reported in place of the S-300FM drums",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "indomiliter-051c-2026",
+              "asiatimes-051c-refit-2026"
+            ],
+            "note": "Alternative post-refit fit, conflicting with SCMP's HQ-10-only account. Asia Times (October 2026) says the refit replaced the S-300FM with \"indigenous universal vertical launch cells\" and Chinese phased-array radars but gives no cell count or missile name; Indomiliter (January 2026, C source) says both Shenyang (115) and Shijiazhuang (116) are being upgraded, with HHQ-9B replacing the S-300FM and a domestic AESA radar replacing the Russian set. No cell count is public, so rounds are null."
+          }
         }
       ],
       "vls": {
         "cells": {
           "value": 48,
           "unit": "count",
-          "confidence": "high",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
             "navtech-type-051c",
             "wiki-type-051c",
             "seaforces-type-051c"
           ],
-          "note": "As built. These are 8-round revolver drums for the S-300FM only, not universal cells. SCMP (October 2026) reports all six removed from Shenyang."
+          "note": "As built. These are 8-round revolver drums for the S-300FM only, not universal cells. SCMP (October 2026) reports all six removed from Shenyang. Confidence medium: one B source (Naval Technology) plus C aggregators."
         },
         "type": "S-300FM Rif-M revolver-type vertical launchers (6 drums x 8 rounds); dedicated to the 48N6-series missile",
         "split": "2 drums (16 rounds) below the bow deck, 4 drums (32 rounds) in the aft deckhouse",
         "compatible": [
           "CN_SAM_RIF"
         ],
-        "typical_loadout_note": "Single-purpose launcher: 48 x S-300FM missiles when fully loaded. Post-refit launcher fit (if any) is not confirmed."
+        "typical_loadout_note": "Single-purpose launcher: 48 x S-300FM missiles when fully loaded. Post-refit launcher fit is not confirmed: SCMP reports four HQ-10 launchers only; Asia Times reports indigenous universal VLS cells and Indomiliter HHQ-9B (cell count not reported)."
       },
       "aviation": {
         "hangar": 0,
@@ -560,10 +579,9 @@
             "estimate": true,
             "sources": [
               "zhwiki-052b",
-              "vpk-nvo-052b-2023",
               "wiki-type-052b"
             ],
-            "note": "Maximum if every cell holds a SAM. Chinese Wikipedia lists 4 x 8-cell AKJ-16; NVO/VPK gives 32 cells for the upgraded 051B, 956E/EM and 052B ships as a group; English Wikipedia confirms H/AKJ-16 with HQ-16 was installed during modernisation without a cell count. No primary confirmation."
+            "note": "Maximum if every cell holds a SAM. Chinese Wikipedia lists 4 x 8-cell AKJ-16; English Wikipedia confirms H/AKJ-16 with HQ-16 was installed during modernisation without a cell count. NVO/VPK (2023) says 32 cells were installed \"in total\" across the modernised 051B, 956E/EM and 052B destroyers, a group figure that does not support a per-ship count (and conflicts with it), so it is not cited for this value. No primary confirmation."
           }
         },
         {
@@ -682,10 +700,9 @@
           "estimate": true,
           "sources": [
             "zhwiki-052b",
-            "vpk-nvo-052b-2023",
             "wiki-type-052b"
           ],
-          "note": "Post-refit. Reported 4 x 8-cell H/AKJ-16 modules; rests on secondary aggregations and a Russian press survey. As built the class had no VLS (two arm launchers, 48 Shtil-1)."
+          "note": "Post-refit. Reported 4 x 8-cell H/AKJ-16 modules per Chinese Wikipedia; English Wikipedia confirms the VLS without a count. NVO/VPK's \"32 cells in total\" refers to all modernised 051B/956/052B ships together and is not a per-ship source. As built the class had no VLS (two arm launchers, 48 Shtil-1)."
         },
         "type": "H/AKJ-16 hot-launch VLS (same family as Type 054A)",
         "split": "Not confirmed in sources opened",
@@ -1050,13 +1067,13 @@
           "rounds": {
             "value": 6,
             "unit": "count",
-            "confidence": "medium",
+            "confidence": "low",
             "estimate": false,
             "sources": [
               "armyrec-taizhou-2026",
               "wiki-hangzhou-136"
             ],
-            "note": "Replaced the two twin 533 mm tubes. Torpedo type is not named in the sources (assumed Yu-7 family). Reloads not public."
+            "note": "Six tubes (2 x 3): the count comes from the Hangzhou (136) Wikipedia page (\"6 (2 x 3) 324 mm\" after modernisation); Army Recognition (Taizhou, 2026) confirms only that 324 mm triple launchers replaced the 533 mm tubes, without a count. Torpedo type is not named in the sources (assumed Yu-7 family). Reloads not public."
           }
         },
         {
@@ -1125,14 +1142,14 @@
         "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption."
       },
       "aviation": {
-        "hangar": 0,
+        "hangar": 1,
         "aircraft": [
           {
             "platform_id": "CN_HELO_KA28",
             "count": 1
           }
         ],
-        "note": "Helipad for one Ka-27/Ka-28-series helicopter with about 5 t of aviation fuel (Naval Technology). The sources opened mention only a helipad; any shelter is minimal and there is no full maintenance hangar."
+        "note": "Helipad plus a telescopic (sliding) hangar for one Ka-27/Ka-28-series helicopter: English Wikipedia (class page) describes a \"helicopter pad and telescopic hangar\" for one Ka-27; Russian Wikipedia describes a sliding hangar (\"сдвижной ангар\") in the aft superstructure block. Naval Technology mentions only the helipad and 5 t of aviation fuel. No source opened says the hangar was removed in the Chinese refit; Army Recognition (2026) refers to an embarked Ka-28 on Taizhou."
       },
       "fire_control": {
         "area_sam_channels": {
@@ -1145,7 +1162,7 @@
         },
         "note": "Army Recognition contrasts the old arm launchers (10-15 s between launches, roughly 4-6 missiles a minute) with the VLS (about one second between cells), so the modernised ships can ripple-fire far faster than before, but simultaneous engagements remain limited by terminal illumination."
       },
-      "notes": "DESIGN LOGIC: bought as carrier-killers. As built the main battery was eight Moskit sea-skimming Mach 2+ missiles (Naval Technology: 10-120 km; the 3M80MBE on the 956EM pair is credited by Wikipedia with about 200 km), backed by two arm launchers with 48 Shtil and four 130 mm guns. MODERNISATION: Chinese yards removed the Moskit, Shtil, Kashtan (956EM), 533 mm tubes, RBU-1000 and most Russian sensors, fitting eight YJ-12 (Army Recognition quotes 400-500 km and Mach 3-4, press estimates), an H/AKJ-16 VLS for HHQ-16 and Yu-8 (32 cells on 956E, 48 on 956EM), a 24-round HHQ-10, 324 mm torpedo tubes, Type 726-4 decoys, a Type 382-class 3D radar, a Type 366-class targeting radar, Chinese fire-control radars, datalinks and EW. VARIANT DIFFERENCES: 956E keeps two twin AK-130 and four AK-630; 956EM has one twin AK-130 forward, two Type 1130 CIWS, and the larger 48-cell VLS; some sources say the 956EM pair carry YJ-15 rather than YJ-12. LIMITATIONS: the pressure-fired steam plant is maintenance-heavy and slow to raise power (Army Recognition notes Russia retired its own ships by the mid-2020s over propulsion reliability); no hangar; weak organic ASW; the ship cannot target its own YJ-12 beyond the radar horizon and depends on aircraft, satellites or datalinked ships. EMPLOYMENT: all four serve together in the Eastern Theater Navy and exercise with its surface groups (Global Times); best modelled as a heavy anti-ship shooter with 130 mm fire support and a Type 054A-class self/local air-defence fit.",
+      "notes": "DESIGN LOGIC: bought as carrier-killers. As built the main battery was eight Moskit sea-skimming Mach 2+ missiles (Naval Technology: 10-120 km; the 3M80MBE on the 956EM pair is credited by Wikipedia with about 200 km), backed by two arm launchers with 48 Shtil and four 130 mm guns. MODERNISATION: Chinese yards removed the Moskit, Shtil, Kashtan (956EM), 533 mm tubes, RBU-1000 and most Russian sensors, fitting eight YJ-12 (Army Recognition quotes 400-500 km and Mach 3-4, press estimates), an H/AKJ-16 VLS for HHQ-16 and Yu-8 (32 cells on 956E, 48 on 956EM), a 24-round HHQ-10, 324 mm torpedo tubes, Type 726-4 decoys, a Type 382-class 3D radar, a Type 366-class targeting radar, Chinese fire-control radars, datalinks and EW. VARIANT DIFFERENCES: 956E keeps two twin AK-130 and four AK-630; 956EM has one twin AK-130 forward, two Type 1130 CIWS, and the larger 48-cell VLS; some sources say the 956EM pair carry YJ-15 rather than YJ-12. LIMITATIONS: the pressure-fired steam plant is maintenance-heavy and slow to raise power (Army Recognition notes Russia retired its own ships by the mid-2020s over propulsion reliability); only a light telescopic hangar for one helicopter; weak organic ASW; the ship cannot target its own YJ-12 beyond the radar horizon and depends on aircraft, satellites or datalinked ships. EMPLOYMENT: all four serve together in the Eastern Theater Navy and exercise with its surface groups (Global Times); best modelled as a heavy anti-ship shooter with 130 mm fire support and a Type 054A-class self/local air-defence fit.",
       "sources": [
         "navtech-sovremenny",
         "navtech-oni-guide-2024",
@@ -1155,7 +1172,8 @@
         "defensemirror-fuzhou-2022",
         "wiki-sovremenny",
         "wiki-hangzhou-136",
-        "zhwiki-sovremenny"
+        "zhwiki-sovremenny",
+        "ruwiki-project-956"
       ]
     },
     {
@@ -1191,7 +1209,9 @@
           "sources": [
             "wiki-type-054a"
           ],
-          "note": "Derived, not a declared figure: Wikipedia describes a final batch of ten Type 054AG from 2024 on top of 40 Type 054A/A+ (total 50, flagged \"citation needed\"), against 46 in service by August 2026. Global Times says production and upgrades continue."
+          "note": "Derived, not a declared figure: Wikipedia lists 50 planned (flagged \"citation needed\") and describes a final batch of ten Type 054AG from 2024, but the same page says that batch was interrupted by two units built to the Type 054B design instead. If those two came out of the ten, the 054A total is about 48 and only about 2 remain against 46 in service by August 2026 (Global Times); if not, about 4. Range 2-4; Global Times says production and upgrades continue.",
+          "min": 2,
+          "max": 4
         },
         "first_commissioned": 2008,
         "fleets": "Northern, Eastern and Southern Theater Navies",
@@ -1859,7 +1879,7 @@
               "armyrec-054b-luohe-2025",
               "ie-054b-48vls-2026"
             ],
-            "note": "Eight anti-ship missiles; identified as YJ-83 by analyst Alex Luck (The War Zone) and Army Recognition. The missile type inside the canisters is not officially stated."
+            "note": "Eight anti-ship missiles. Only Interesting Engineering states \"eight anti-ship missiles\" in words; The War Zone (\"dual quad\" launchers) and Army Recognition (\"two four-cell launchers\") give the 2 x 4 arrangement from which eight follows. Missile identified as YJ-83 by analyst Alex Luck (The War Zone) and Army Recognition; the type inside the canisters is not officially stated."
           }
         },
         {
@@ -2902,6 +2922,15 @@
       "publisher": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/List_of_active_People%27s_Liberation_Army_Navy_ships",
       "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "ruwiki-project-956",
+      "title": "Эскадренные миноносцы проекта 956",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Эскадренные_миноносцы_проекта_956",
+      "accessed": "2026-12-08",
       "type": "encyclopedia",
       "reliability": "C"
     }

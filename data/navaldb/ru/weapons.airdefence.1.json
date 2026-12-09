@@ -589,7 +589,7 @@
         ],
         "note": "One 9M96-series missile per Redut cell (RussianShips.info: 4 x 8 cells, 32 9M96 missiles); only the 9M100 is quad-packed."
       },
-      "launcher": "3S97 Redut vertical launcher: 32 cells (4 x 8) on Project 22350 (RussianShips.info), 12 on Project 20380 series ships (Wikipedia); the platform entry records 16 on Project 20385.",
+      "launcher": "3S97 Redut vertical launcher: 32 cells (4 x 8) on Project 22350 (RussianShips.info), 12 cells on Project 20381 ships from Boykiy onward (Wikipedia; ONI 2015: \"Beginning with Boykiy, the design included a VLS cell for the REDUT/POLIMENT\"), none on the lead ship Steregushchiy, which has Kashtan instead; the platform entry records 16 on Project 20385.",
       "warhead_kg": {
         "value": 24,
         "unit": "kg",
@@ -845,41 +845,42 @@
       "country": "RU",
       "category": "SAM_MEDIUM",
       "designation": "3S90M Shtil-1 (9M317M missile; export 3S90E.1 / 9M317ME)",
-      "nato_name": "SA-N-7C Gollum",
+      "nato_name": "SA-N-12 Grizzly (also reported as SA-N-7C Gollum)",
       "display_name": "Shtil-1 (9M317M)",
       "export_name": "Shtil-1 (9M317ME)",
       "variant_modelled": "Vertical-launch Shtil-1 with the 9M317M missile in two 12-cell modules, as on the Project 11356R Admiral Grigorovich-class frigates.",
-      "variants_note": "Lineage: M-22 Uragan (9M38, single-arm launcher) -> Yozh / export Shtil (9M317 / 9M317E, single-arm launcher, variously reported as SA-N-7B or SA-N-12 Grizzly) -> Shtil-1 with the folding-fin 9M317M / 9M317ME in a vertical launcher. NATO naming in public sources is inconsistent. Older figures of 32 km belong to the single-arm launcher versions.",
+      "variants_note": "Lineage: M-22 Uragan (9M38, single-arm launcher) -> Yozh / export Shtil (9M317 / 9M317E, single-arm launcher, variously reported as SA-N-7B or SA-N-12 Grizzly) -> Shtil-1 with the folding-fin 9M317M / 9M317ME in a vertical launcher. NATO naming in public sources is inconsistent. Wikipedia gives 32 km for the rail launcher and 50 km for the vertical launcher, but Missilery.info's 32 km kill-zone figure is not tied to a launcher type. Wikipedia's naval design tree gives SA-N-12 Grizzly for Shtil-1 while its lead links 3S90M to SA-N-7C Gollum.",
       "launch_platforms": [
         "surface"
       ],
       "range_km": {
-        "value": 50,
+        "value": 45,
         "unit": "km",
         "min": 32,
         "max": 50,
         "confidence": "medium",
         "estimate": false,
         "sources": [
+          "oni-russian-navy-2015",
           "missilery-shtil1",
           "wiki-buk",
-          "oni-russian-navy-2015",
           "navaltech-grigorovich"
         ],
-        "note": "Brochure-derived. 9M317ME from the vertical launcher: 50 km (Missilery.info, Wikipedia). ONI (2015) gives Shtil-1 \"a maximum range of 45 km\". Naval Technology quotes 3.5-32 km, the single-arm-launcher figure. The Missilery.info table gives 32 km against aircraft above 1,000 m, 15-18 km below 1,000 m and 8-12 km against anti-ship missiles for the earlier missile. ONI notes engagement is possible out to the radar horizon provided enough illuminator energy is reflected into the seeker."
+        "note": "ONI (2015, reliability A): Shtil-1 engages manoeuvring aircraft, helicopters and anti-ship missiles \"out to a maximum range of 45 km\" (recorded value). The 50 km for the 9M317ME is Missilery.info's \"maximum flight range\" of the missile, not an engagement range (Wikipedia also quotes 50 km for the vertical launcher). Missilery.info's complex table gives a kill zone of 32 km against aircraft above 1,000 m, 15-18 km below 1,000 m and 8-12 km against anti-ship missiles, without tying it to a launcher type; Wikipedia gives 2.5-32 km for 3S90M Shtil-1 and attributes 32 km to the rail launcher. Naval Technology quotes 3.5-32 km. ONI notes engagement is possible out to the radar horizon provided enough illuminator energy is reflected into the seeker."
       },
       "min_range_km": {
-        "value": 3.5,
+        "value": 3,
         "unit": "km",
         "min": 2.5,
         "max": 3.5,
         "confidence": "medium",
         "estimate": false,
         "sources": [
-          "navaltech-grigorovich",
-          "wiki-buk"
+          "missilery-shtil1",
+          "wiki-buk",
+          "navaltech-grigorovich"
         ],
-        "note": "Naval Technology and Wikipedia table: 3.5 km; Wikipedia also quotes 2.5 km for one launcher version."
+        "note": "Missilery.info: the 9M317E application area begins at 3 km (recorded value). Wikipedia text: 2.5-32 km for Shtil-1 (its comparison-table 3.5 km is not clearly the Shtil-1 figure). Naval Technology: 3.5 km."
       },
       "max_altitude_m": {
         "value": 15000,
@@ -978,13 +979,14 @@
         "value": 5,
         "unit": "s",
         "min": 5,
-        "max": 10,
+        "max": 19,
         "confidence": "low",
         "estimate": false,
         "sources": [
-          "wiki-buk"
+          "wiki-buk",
+          "missilery-shtil1"
         ],
-        "note": "Wikipedia: 5-10 s for the vertical launcher (10-19 s for the single-arm launcher)."
+        "note": "Wikipedia: 5-10 s for the vertical launcher, 10-19 s for the single-rail launcher. Missilery.info gives an on-duty response time of 10-19 s for the complex without naming a launcher. The 5 s value assumes the vertical launcher modelled here; the range spans both sources."
       },
       "quad_packed": false,
       "cells_per_round": {
@@ -1091,14 +1093,14 @@
         "unit": "km",
         "min": 25,
         "max": 35,
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-uragan",
           "navtech-sovremenny",
           "wiki-buk"
         ],
-        "note": "Russian-published figures. 25 km against aircraft above 1,000 m (Missilery.info, Naval Technology); 18 km below 1,000 m (Naval Technology); 12 km against a target at 25 m (Missilery.info); 3.5-12 km against anti-ship missiles (Naval Technology). Wikipedia gives 3.5-25 (30) km for the 9M38 and 3.3-35 km for the land 9M38M1."
+        "note": "Russian-published figures. 25 km against aircraft above 1,000 m (Missilery.info, Naval Technology); 18 km below 1,000 m (Naval Technology); 12 km against a target at 25 m (Missilery.info); 3.5-12 km against anti-ship missiles (Naval Technology). Wikipedia gives 3.5-25 (30) km for the 9M38 and 3.3-35 km for the land 9M38M1. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "min_range_km": {
         "value": 3.5,
@@ -1155,13 +1157,13 @@
       "max_target_speed_ms": {
         "value": 830,
         "unit": "m/s",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-uragan",
           "navtech-sovremenny"
         ],
-        "note": "Both give 830 m/s."
+        "note": "Both give 830 m/s. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "guidance": {
         "midcourse": "autopilot with radio-correction line",
@@ -1234,13 +1236,13 @@
       "warhead_kg": {
         "value": 70,
         "unit": "kg",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-uragan",
           "wiki-buk"
         ],
-        "note": "Both give 70 kg."
+        "note": "Both give 70 kg. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "warhead_type": "HE fragmentation, radar proximity fuze (contact fuze for surface targets)",
       "launch_weight_kg": {
@@ -1282,16 +1284,16 @@
       "ioc_year": {
         "value": 1983,
         "unit": "year",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-uragan",
           "wiki-buk"
         ],
-        "note": "Officially adopted in 1983; trials began in 1974 aboard the destroyer Provorny and the first Project 956 ship commissioned in 1980."
+        "note": "Officially adopted in 1983; trials began in 1974 aboard the destroyer Provorny and the first Project 956 ship commissioned in 1980. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "status": "retired",
-      "status_note": "In Russian service the system lived and died with the Project 956 Sovremenny class, which this database treats as retired for a 2026 order of battle (see RU_DDG_SOVREMENNY; the formal status of the last hulls is unclear). Keep it for scenarios up to about 2022. Export Shtil versions remain on Chinese and Indian ships.",
+      "status_note": "Wikipedia's Sovremenny-class page states that all Russian ships of the class have been retired from active service; its table lists Bystry decommissioned in 2022 and Admiral Ushakov in 2025 (Burny out of service since 2005). The older Naval Technology page claiming five ships in service is stale. Status rests on a single encyclopedia source, so treat it with caution. Keep the system for scenarios up to about 2022. Export Shtil versions remain on Chinese and Indian ships.",
       "carried_by": [
         "RU_DDG_SOVREMENNY"
       ],
@@ -1300,7 +1302,8 @@
       "sources": [
         "missilery-uragan",
         "wiki-buk",
-        "navtech-sovremenny"
+        "navtech-sovremenny",
+        "wiki-sovremenny-class"
       ]
     },
     {
@@ -1321,48 +1324,48 @@
         "unit": "km",
         "min": 12,
         "max": 15,
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-kinzhal",
           "wiki-tor",
           "navtech-udaloy"
         ],
-        "note": "Missilery.info 1.5-12 km; Wikipedia 12 km; Naval Technology (Udaloy) 12 km. Naval Technology Kuznetsov and Neustrashimy pages say \"12 km to 15 km\"."
+        "note": "Missilery.info 1.5-12 km; Wikipedia 12 km; Naval Technology (Udaloy) 12 km. Naval Technology Kuznetsov and Neustrashimy pages say \"12 km to 15 km\". Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "min_range_km": {
         "value": 1.5,
         "unit": "km",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-kinzhal",
           "wiki-tor"
         ],
-        "note": "Both give 1.5 km."
+        "note": "Both give 1.5 km. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "max_altitude_m": {
         "value": 6000,
         "unit": "m",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-kinzhal",
           "wiki-tor",
           "navaltech-neustrashimy"
         ],
-        "note": "All give 6,000 m."
+        "note": "All give 6,000 m. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "min_altitude_m": {
         "value": 10,
         "unit": "m",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-kinzhal",
           "wiki-tor"
         ],
-        "note": "Both give 10 m."
+        "note": "Both give 10 m. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "speed_mach": {
         "value": 2.5,
@@ -1379,13 +1382,13 @@
       "max_target_speed_ms": {
         "value": 700,
         "unit": "m/s",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-kinzhal",
           "navaltech-neustrashimy"
         ],
-        "note": "Both give 700 m/s."
+        "note": "Both give 700 m/s. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "guidance": {
         "midcourse": "radio command",
@@ -1407,25 +1410,25 @@
         "targets_per_director": {
           "value": 4,
           "unit": "count",
-          "confidence": "high",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
             "missilery-kinzhal",
             "wiki-tor",
             "navtech-kuznetsov"
           ],
-          "note": "Four targets simultaneously per director, within a 60 x 60 degree sector (Naval Technology; Wikipedia gives a 60-degree field of view for the engagement array)."
+          "note": "Four targets simultaneously per director, within a 60 x 60 degree sector (Naval Technology; Wikipedia gives a 60-degree field of view for the engagement array). Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
         },
         "missiles_per_director": {
           "value": 8,
           "unit": "count",
-          "confidence": "high",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
             "missilery-kinzhal",
             "wiki-tor"
           ],
-          "note": "Eight missiles guided simultaneously."
+          "note": "Eight missiles guided simultaneously. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
         },
         "own_search_range_km": {
           "value": 45,
@@ -1443,13 +1446,13 @@
       "launch_interval_s": {
         "value": 3,
         "unit": "s",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-kinzhal",
           "navtech-kuznetsov"
         ],
-        "note": "One missile every 3 s."
+        "note": "One missile every 3 s. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "reaction_time_s": {
         "value": 8,
@@ -1467,25 +1470,25 @@
       "cells_per_round": {
         "value": 1,
         "unit": "count",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-kinzhal",
           "wiki-tor"
         ],
-        "note": "One missile per launch tube, eight tubes per rotary module; one round is indexed under the single hatch at a time."
+        "note": "One missile per launch tube, eight tubes per rotary module; one round is indexed under the single hatch at a time. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "launcher": "Below-deck rotary (revolver) launch modules of eight containerised missiles each, cold vertical launch through one hatch per module; grouped three to six modules per launcher. Totals: 32 missiles on Project 11540, 64 on Project 1155, 192 on Admiral Kuznetsov (Wikipedia; Naval Technology).",
       "warhead_kg": {
         "value": 15,
         "unit": "kg",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "wiki-tor",
           "navaltech-neustrashimy"
         ],
-        "note": "Both give 15 kg fragmentation."
+        "note": "Both give 15 kg fragmentation. Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "warhead_type": "HE fragmentation with radio proximity fuze",
       "launch_weight_kg": {
@@ -1526,13 +1529,13 @@
       "ioc_year": {
         "value": 1989,
         "unit": "year",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "missilery-kinzhal",
           "wiki-tor"
         ],
-        "note": "Officially accepted in 1989 after trials from 1982 on a Project 1124 corvette. Early Project 1155 ships received only part of the fit (one complex instead of two)."
+        "note": "Officially accepted in 1989 after trials from 1982 on a Project 1124 corvette. Early Project 1155 ships received only part of the fit (one complex instead of two). Confidence lowered to medium: these sources repeat the same Russian brochure data and are not independent (judge review 2026-12)."
       },
       "status": "operational",
       "status_note": "Active on the Project 1155 / 1155M destroyers and the two Project 11540 frigates. Also fitted to Admiral Kuznetsov and Pyotr Velikiy, neither of which is operational.",
@@ -2730,7 +2733,7 @@
         "note": "AK-630 accepted 1976 (design from 1963); AK-630M 1979; AK-630M-2 Duet shown July 2007."
       },
       "status": "operational",
-      "status_note": "The standard Russian gun CIWS, fitted to almost every surface combatant and many auxiliaries from missile boats to cruisers.",
+      "status_note": "The standard Russian gun CIWS, fitted to almost every surface combatant and many auxiliaries from missile boats to cruisers. Not carried by RU_CGN_KIROV (Pyotr Velikiy): Wikipedia's Kirov-class page lists 8 AK-630 only on Admiral Ushakov and Admiral Lazarev, both decommissioned, and Kortik/Kashtan on Nakhimov and Pyotr Velikiy.",
       "carried_by": [
         "RU_CV_KUZNETSOV",
         "RU_CG_SLAVA",
@@ -2758,7 +2761,8 @@
         "navaltech-steregushchy",
         "wiki-tor",
         "wiki-ivanovets",
-        "wiki-moskva"
+        "wiki-moskva",
+        "wiki-kirov-class"
       ]
     }
   ],
@@ -3206,6 +3210,15 @@
       "publisher": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Russian_corvette_Ivanovets",
       "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sovremenny-class",
+      "title": "Sovremenny-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sovremenny-class_destroyer",
+      "accessed": "2026-12-08",
       "type": "encyclopedia",
       "reliability": "C"
     }

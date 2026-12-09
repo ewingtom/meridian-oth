@@ -30,14 +30,12 @@
         "note": "No official range is published. Airforce Technology says only that it exceeds ten miles (16 km); the Wikipedia infobox gives 1.0-35.4 km (flagged unverified); Parsch gives 40+ km (22+ nm) with a question mark. Treat as maximum aerodynamic range against a co-altitude, closing target from a fast, high launch; practical within-visual-range shots are far shorter, and the rear-hemisphere or low-altitude envelope is a fraction of this."
       },
       "min_range_km": {
-        "value": 1,
+        "value": null,
         "unit": "km",
         "confidence": "low",
         "estimate": true,
-        "sources": [
-          "wiki-aim9"
-        ],
-        "note": "Wikipedia infobox figure (0.6 mi), flagged there as unverified. In the June 2017 Su-22 engagement the follow-up AMRAAM was fired from about half a mile, and the pilot thought his Sidewinder had not fuzed in time at close range."
+        "sources": [],
+        "note": "No public AIM-9X figure. The Wikipedia AIM-9 Sidewinder infobox gives 1.0 km (0.6 mi) as the lower bound of the Sidewinder-family operational range, flagged there as unverified; it is not an AIM-9X minimum range and is not used. In the June 2017 Su-22 engagement the follow-up AMRAAM was fired from about half a mile, and the pilot thought his Sidewinder had not fuzed in time at close range."
       },
       "max_altitude_m": {
         "value": null,
@@ -243,10 +241,9 @@
         "confidence": "low",
         "estimate": true,
         "sources": [
-          "wiki-aim174b",
-          "defensepost-gunslinger-2025"
+          "wiki-aim174b"
         ],
-        "note": "140 lb blast-fragmentation warhead, the SM-6 warhead as quoted by Wikipedia; The Defense Post prints the same 140 lb figure but mislabels it as the missile weight. Not officially confirmed for the AIM-174B."
+        "note": "140 lb blast-fragmentation warhead, the SM-6 warhead as quoted by Wikipedia. Not officially confirmed for the AIM-174B. (The Defense Post's 140 lb / 54 kg figure is labelled there as the missile weight, so it is not cited for the warhead.)"
       },
       "warhead_type": "blast-fragmentation with radar proximity and contact fuze (SM-6 warhead)",
       "launch_weight_kg": {
@@ -287,14 +284,14 @@
       "ioc_year": {
         "value": 2024,
         "unit": "year",
-        "confidence": "medium",
-        "estimate": false,
+        "confidence": "low",
+        "estimate": true,
         "sources": [
           "aviationist-aim174-size-2024",
           "twz-aim174-strategy-2024",
           "breakingdefense-aim174-2024"
         ],
-        "note": "In July 2024 the Navy stated that the SM-6 Air Launched Configuration was operationally deployed; first seen on fleet aircraft of CVW-2 (USS Carl Vinson) at RIMPAC 2024. Test carriage dates back to at least 2018 (VX-31) and April 2021 (Aviation Week photo). No formal IOC declaration has been published; per The Aviationist (May 2025) DOT&E reported developmental test complete and operational test and live-fire still in progress."
+        "note": "This is the year of first operational deployment, not a declared IOC. In early July 2024 the Navy acknowledged the missile as operationally deployed with CVW-2 (USS Carl Vinson) at RIMPAC 2024; The Aviationist (8 July 2024) called it only 'likely' at IOC, and Wikipedia gives in-service as '2021 (?)'. Test carriage dates back to at least 2018 (VX-31) and April 2021 (Aviation Week photo). No formal IOC declaration has been published; per The Aviationist (May 2025) DOT&E reported developmental test complete and operational test and live-fire still in progress."
       },
       "status": "limited service",
       "carried_by": [
@@ -432,7 +429,7 @@
       "carried_by": [
         "US_FTR_FA18E"
       ],
-      "notes": "Roster name is correct. Status as of late 2026: in flight test since about 2020 with multiple live firings; first procurement money requested for FY2026 (Navy $301.9 million and USAF $368.6 million procurement, plus about $687 million combined RDT&E), and The Aviationist reports requests rising from $894 million for 2026 to $2.9 billion for 2027 within a roughly $15.6 billion development-and-production plan. First public photograph of the missile was taken on 13 May 2026 at Eglin AFB on a VX-31 F/A-18F (fuselage station outboard of the right intake, live round); a RAAF F/A-18F carried an inert round at Gray Flag 2026 in September 2026. carried_by lists the F/A-18E/F because that is the Navy threshold platform and the only naval aircraft seen flying it, but fleet squadrons are not confirmed to hold the weapon: treat it as not available in a present-day (2026) scenario unless the scenario designer deliberately assumes early fielding, and as the standard long-range AAM in near-future scenarios. Planned carriers: F-22 and F/A-18E/F first, then F-35 variants, EA-18G (new in 2026 reporting), F-47, F/A-XX and Collaborative Combat Aircraft. Intended to succeed the AIM-120 and to sit below the much larger AIM-174B in the Navy's air-to-air inventory; because it fits AMRAAM stations, load-outs can be assumed one-for-one with AIM-120. Every performance figure is unofficial; the honest modelling position is: AMRAAM size, substantially more range than AIM-120D, active radar terminal homing, datalinked.",
+      "notes": "Roster name is correct. Status as of late 2026: in flight test since about 2020 with multiple live firings; first procurement money requested for FY2026 (Navy $301.9 million and USAF $368.6 million procurement per TWZ, about $670.5 million in total; for development TWZ's text says 'almost $687 million', the figure Wikipedia repeats, but TWZ's own line items, Navy RDT&E $222.8 million and USAF $425.0 million, sum to about $648 million), and The Aviationist reports requests rising from $894 million for 2026 to $2.9 billion for 2027 within a roughly $15.6 billion development-and-production plan. First public photograph of the missile was taken on 13 May 2026 at Eglin AFB on a VX-31 F/A-18F (fuselage station outboard of the right intake, live round); a RAAF F/A-18F carried an inert round at Gray Flag 2026 in September 2026. carried_by lists the F/A-18E/F because that is the Navy threshold platform and the only naval aircraft seen flying it, but fleet squadrons are not confirmed to hold the weapon: treat it as not available in a present-day (2026) scenario unless the scenario designer deliberately assumes early fielding, and as the standard long-range AAM in near-future scenarios. Planned carriers: F-22 and F/A-18E/F first, then F-35 variants, EA-18G (new in 2026 reporting), F-47, F/A-XX and Collaborative Combat Aircraft. Intended to succeed the AIM-120 and to sit below the much larger AIM-174B in the Navy's air-to-air inventory; because it fits AMRAAM stations, load-outs can be assumed one-for-one with AIM-120. Every performance figure is unofficial; the honest modelling position is: AMRAAM size, substantially more range than AIM-120D, active radar terminal homing, datalinked.",
       "sources": [
         "twz-aim260-meet-2019",
         "twz-aim260-budget-2025",
@@ -535,7 +532,7 @@
           "wiki-nulka",
           "baes-nulka-1000"
         ],
-        "note": "Wikipedia: over 1,400 decoys produced (as of about 2017). BAE marked the 1,000th production round in October 2010."
+        "note": "Wikipedia: over 1,400 decoys produced, cited to a BAE Systems release of 20 October 2014, so the figure dates to 2014. BAE marked the 1,000th production round in October 2010."
       },
       "ioc_year": {
         "value": null,
@@ -617,7 +614,7 @@
         "note": "Two on a small combatant up to eight on an aircraft carrier. Cruiser/destroyer fits with the Mk 36 Mod 12 / Mk 53 Mod 4 are described by FAS with four Mk 137 Mod 2 launchers, while Wikipedia's variant table credits Mod 12 with six; check the platform entry."
       },
       "ready_rounds_per_launcher_locker": {
-        "value": 20,
+        "value": 35,
         "unit": "count",
         "min": 20,
         "max": 35,
@@ -627,7 +624,7 @@
           "fas-mk36",
           "wiki-mk36-srboc"
         ],
-        "note": "Each launcher has a deck ready-service locker holding 20 rounds (Mk 5) or 35 rounds (Mk 6) for manual reload, in addition to the six loaded tubes."
+        "note": "FAS: each launcher has a deck locker with up to 20 Mk 5 or 35 Mk 6 rounds for quick reload, in addition to the six loaded tubes. The Wikipedia (United Defense) Mod table gives 140 ready rounds in 4 lockers for Mod 11 and 210 in 6 lockers for Mod 12, i.e. 35 per locker, so 35 is used for the surface combatants that dominate carried_by; 20 (Mk 5 locker) is kept as min. Neither source maps Mods to ship classes."
       },
       "muzzle_velocity_ms": {
         "value": 75,
@@ -747,21 +744,18 @@
           "wiki-slq32",
           "twz-pinckney-2023"
         ],
-        "note": "Year of first shipboard fielding of the (V)7 / SEWIP Block 3: USS Pinckney (DDG-91) left dry dock with it in August 2023 (Wikipedia: first fielded September 2023). A formal IOC date was not found. For reference, the original AN/SLQ-32 reached IOC in FY1979 and SEWIP Block 2 was first installed on Arleigh Burke destroyers in 2014."
+        "note": "Applies to the (V)7 / SEWIP Block 3 jammer only: year of first shipboard fielding, USS Pinckney (DDG-91) left dry dock with it in August 2023 (Wikipedia: first fielded September 2023). A formal IOC date was not found. Most jammer-equipped ships still carry the older (V)3/(V)4 transmitters under a (V)6 / SEWIP Block 2 upgrade, first installed on Arleigh Burke destroyers in 2014; the original AN/SLQ-32 reached IOC in FY1979."
       },
       "status": "operational",
       "carried_by": [
-        "US_CVN_FORD",
         "US_CVN_NIMITZ",
-        "US_LHA_AMERICA",
         "US_LHD_WASP",
         "US_CG_TICONDEROGA",
         "US_DDG_BURKE_I",
         "US_DDG_BURKE_IIA",
-        "US_DDG_BURKE_III",
-        "US_FFG_CONSTELLATION"
+        "US_DDG_BURKE_III"
       ],
-      "notes": "This entry is the jamming (electronic attack) side of the \"Slick-32\"; the receive side is the sensor entry US_ESM_SLQ32. The key modelling point is which ships can actually jam. (1) Ships with (V)2, or a (V)6 built on a (V)2 fit, are receive-only: they detect, identify and get a bearing on emitters and can trigger decoys, but have no onboard jammer; the platform files of this database treat the LPD-17 and LSD classes this way. (2) Ships with (V)3 / (V)4 heritage (cruisers, most destroyers, carriers, big-deck amphibious ships) have the 1970s-80s-technology jammer; SEWIP Block 2 replaced the receivers and antennas and greatly improved detection and emitter identification but, on the evidence of the sources opened, did not replace those transmitters. (3) Only (V)7 ships have the new Block 3 AESA jammer: USS Pinckney was first (2023) and the Navy planned as of early 2023 to fit about 20 Flight IIA destroyers during mid-life modernisation; Northrop Grumman expected nine full-size systems under contract by 2022; the first Flight III ship (Jack H. Lucas) was delivered with Block 2, not Block 3. The (V)7 is physically very large (developmental enclosure elements about 22 ft tall; the installation widens the forward superstructure), which is why smaller ships are not getting the full system. Block 3 is described by its maker as a soft-kill option with an effectively unlimited magazine, with wideband multi-function arrays also capable of communications and simple radar functions, an open architecture, and machine-learning waveform generation still in development as of 2021. Interim measure: from about 2013 Pacific Command urgently requested 24 AN/SLQ-59 TEWM terminal-defence jammer modules (SEWIP Block 3T), seen on 7th Fleet destroyers, cruisers and USS Ronald Reagan; a similar AN/SLQ-62 was reported for 6th Fleet. Legacy-system weaknesses recorded by FAS: noise from the jammer's travelling-wave tubes coupling back into the receivers, false emitters from superstructure reflections of own jamming, and receiver blanking by own-ship radars. 450 legacy systems were produced. Combat record: the suite is not known to have been publicly credited with a soft kill; the Stark incident (1987, a receive-only (V)2 ship hit by two Exocets) is the origin of the lesson that every escort needs a jammer. Jamming power, frequency coverage and effectiveness are classified; nothing quantitative about them is recorded here. Schema note: the weapon category list has no ECM value, so this soft-kill system is filed under DECOY with the type field stating that it is an onboard jammer.",
+      "notes": "This entry is the jamming (electronic attack) side of the \"Slick-32\"; the receive side is the sensor entry US_ESM_SLQ32. The key modelling point is which ships can actually jam. (1) Ships with (V)2, or a (V)6 built on a (V)2 fit, are receive-only: they detect, identify and get a bearing on emitters and can trigger decoys, but have no onboard jammer; the platform files of this database treat the LPD-17 and LSD classes this way. (2) Ships with (V)3 / (V)4 heritage (cruisers, most destroyers, carriers, big-deck amphibious ships) have the 1970s-80s-technology jammer; SEWIP Block 2 replaced the receivers and antennas and greatly improved detection and emitter identification but, on the evidence of the sources opened, did not replace those transmitters. (3) Only (V)7 ships have the new Block 3 AESA jammer: USS Pinckney was first (2023) and the Navy planned as of early 2023 to fit about 20 Flight IIA destroyers during mid-life modernisation; Northrop Grumman expected nine full-size systems under contract by 2022; the first Flight III ship (Jack H. Lucas) was delivered with Block 2, not Block 3. The (V)7 is physically very large (developmental enclosure elements about 22 ft tall; the installation widens the forward superstructure), which is why smaller ships are not getting the full system. Block 3 is described by its maker as a soft-kill option with an effectively unlimited magazine, with wideband multi-function arrays also capable of communications and simple radar functions, an open architecture, and machine-learning waveform generation still in development as of 2021. Interim measure: from about 2013 Pacific Command urgently requested 24 AN/SLQ-59 TEWM terminal-defence jammer modules (SEWIP Block 3T), seen on 7th Fleet destroyers, cruisers and USS Ronald Reagan; a similar AN/SLQ-62 was reported for 6th Fleet. Legacy-system weaknesses recorded by FAS: noise from the jammer's travelling-wave tubes coupling back into the receivers, false emitters from superstructure reflections of own jamming, and receiver blanking by own-ship radars. 450 legacy systems were produced. Combat record: the suite is not known to have been publicly credited with a soft kill; the Stark incident (1987, a receive-only (V)2 ship hit by two Exocets) is the origin of the lesson that every escort needs a jammer. Jamming power, frequency coverage and effectiveness are classified; nothing quantitative about them is recorded here. Schema note: the weapon category list has no ECM value, so this soft-kill system is filed under DECOY with the type field stating that it is an onboard jammer. carried_by (revised December 2026) lists only classes whose jammer fit is reasonably supported: (V)4 carriers (Nimitz), (V)3 big-deck amphibious ships, cruisers and destroyers. Removed: USS America (LHA-6), which Wikipedia lists with AN/SLQ-32B(V)2, a receive-only fit; the Ford class and the Constellation-class frigate, which Wikipedia lists only as AN/SLQ-32(V)6 with no jammer confirmed, while TWZ (2022) named the frigate only as a possible SEWIP Block 3 Lite host. Treat these three classes as ESM-only (sensor entry US_ESM_SLQ32) unless a jammer fit is confirmed. Only two Constellation-class ships are now to be completed (programme cut back in November 2025, per Wikipedia).",
       "sources": [
         "fas-slq32",
         "wiki-slq32",
@@ -787,8 +781,6 @@
       "power_kw": {
         "value": 60,
         "unit": "kW",
-        "min": 60,
-        "max": 150,
         "confidence": "high",
         "estimate": false,
         "sources": [
@@ -796,7 +788,7 @@
           "seapower-helios-2022",
           "twz-lasers-seven-ships-2020"
         ],
-        "note": "HELIOS as installed is a 60 kW-class laser. Growth: Lockheed says scalable to 120 kW by adding fibre laser modules; CRS records growth potential to 150 kW. ODIN power is undisclosed and described only as low."
+        "note": "HELIOS as installed is a 60 kW-class laser (CRS: '60 kW-class ... with growth potential to 150 kW'). Growth, not a source disagreement: Lockheed says scalable to 120 kW by adding fibre laser modules; CRS records growth potential to 150 kW. Model the installed system at 60 kW. ODIN power is undisclosed and described only as low."
       },
       "range_km": {
         "value": 1.6,

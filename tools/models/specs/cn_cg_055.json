@@ -8,7 +8,7 @@
     "beam": { "transom": 0.82, "max_from": 0.3, "max_to": 0.6, "stern_pow": 2.0, "bow_pow": 2.0 },
     "flare": 0.34, "rake_bow": 11.0, "rake_stern": 0.8, "boot": 0.8,
     "knuckle": [4.8, 0.6],
-    "sonar_dome": { "t": 0.93, "r": 2.8, "len": 12.0, "proud": 0.8 }
+    "sonar_dome": { "t": 0.93, "r": 2.8, "len": 14.0, "proud": 0.55 }
   },
   "blocks": [
     { "id": "hangar", "t": [0.225, 0.335], "w": 19.0, "w_top": 17.6, "h": 6.8, "rake_a": 0.4,
@@ -31,7 +31,7 @@
     { "type": "box", "t": 0.6366, "on": "main_fwd", "lift": 8.7, "l": 0.14, "w": 6.0, "h": 1.2, "pitch": 9.3, "mat": "Glass" },
 
     { "type": "tower", "t": 0.588, "on": "bridge", "h": 15.0, "w": 9.0, "l": 10.0, "taper": 0.5, "faces": { "at": 0.55, "w": 3.0, "h": 3.0 }, "platforms": [[0.82, 0.4]] },
-    { "type": "dome", "t": 0.588, "on": "bridge", "lift": 15.0, "r": 1.5, "ped": 2.0, "drum": 1.0 },
+    { "type": "dome", "t": 0.588, "on": "bridge", "lift": 15.0, "r": 1.5, "ped": 2.0, "drum": 1.3 },
     { "type": "pole", "t": 0.588, "on": "bridge", "lift": 18.4, "h": 2.5, "r": 0.15 },
     { "type": "radar_bar", "t": 0.6, "on": "bridge", "lift": 12.55, "w": 2.4, "ped": 0.6 },
     { "type": "ball", "t": 0.552, "on": "bridge", "y": 4.2, "mirror": true, "r": 0.7, "ped": 0.8 },
@@ -48,8 +48,8 @@
 
     { "type": "pole", "t": 0.322, "on": "hangar", "h": 4.0, "r": 0.2 },
     { "type": "ball", "t": 0.318, "on": "hangar", "y": 5.6, "mirror": true, "r": 0.9, "ped": 1.0 },
-    { "type": "box", "t": 0.285, "on": "hangar", "l": 3.6, "w": 3.4, "h": 1.0 },
-    { "type": "ciws", "style": "ram", "cells": 24, "t": 0.285, "on": "hangar", "lift": 1.0, "yaw": 180 },
+    { "type": "box", "t": 0.285, "on": "hangar", "l": 3.6, "w": 3.4, "h": 1.4 },
+    { "type": "ciws", "style": "ram", "cells": 24, "t": 0.285, "on": "hangar", "lift": 1.4, "yaw": 180 },
 
     { "type": "helipad", "t": 0.11, "r": 6.0 },
     { "type": "box", "t": 0.003, "z": 2.0, "l": 0.2, "w": 5.0, "h": 3.5, "mat": "DarkMetal" },

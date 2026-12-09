@@ -141,7 +141,7 @@
             "zhwiki-liaoning",
             "wiki-liaoning"
           ],
-          "note": "Soviet design figures only: 8,000 nm at 18 kn (Chinese Wikipedia) / 3,850 nm at 32 kn (English Wikipedia). CSIS states an endurance of about six days at sea before refuelling. No measured PLAN figure is public."
+          "note": "Soviet design figures only: 8,000 nm at 18 kn (Chinese Wikipedia) / 3,850 nm at 32 kn (English Wikipedia). No measured PLAN figure is public. (CSIS's Shandong page says Shandong is 'limited to six days at sea before refueling, which is similar to the Liaoning', unsourced; CSIS's Liaoning page gives no such figure.)"
         },
         "propulsion": "Conventional steam: 8 x KVG-4 oil-fired boilers, 4 x TV-12 geared steam turbines, 4 shafts, about 200,000 shp (150 MW); turbo- and diesel generators (design data for the Kuznetsov class as carried by Wikipedia; CSIS confirms conventional steam turbines with diesel generators)."
       },
@@ -306,7 +306,7 @@
           {
             "platform_id": "CN_HELO_Z18F",
             "count": 10,
-            "note": "6 Z-18F ASW plus 4 Z-18J AEW (2014 listing carried by Wikipedia). The Z-18J is the ship's only organic airborne early warning."
+            "note": "6 Z-18F ASW plus 4 Z-18J AEW (2014 listing carried by Wikipedia). The Z-18J is the ship's only organic airborne early warning. CSIS (IISS) gives up to 17 helicopters in total; see helicopters_total."
           },
           {
             "platform_id": "CN_HELO_Z9C",
@@ -314,7 +314,20 @@
             "note": "Plane-guard / SAR."
           }
         ],
-        "note": "Air-wing figures are capacity statements, not observed deck loads. The ski-jump limits J-15 launch weight: CSIS estimates a maximum take-off weight of about 62,000 lb from Liaoning against 100,000 lb for aircraft catapulted from a Nimitz-class ship, and DoD has assessed that the ski-jump restricts J-15 range and armament. No fixed-wing AEW, tanker (other than J-15 buddy refuelling) or COD aircraft can operate from the ship."
+        "note": "Air-wing figures are capacity statements, not observed deck loads. The ski-jump limits J-15 launch weight: CSIS estimates a maximum take-off weight of about 62,000 lb from Liaoning against 100,000 lb for aircraft catapulted from a Nimitz-class ship, and DoD has assessed that the ski-jump restricts J-15 range and armament. No fixed-wing AEW, tanker (other than J-15 buddy refuelling) or COD aircraft can operate from the ship.",
+        "helicopters_total": {
+          "value": 12,
+          "unit": "count",
+          "min": 12,
+          "max": 17,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-liaoning",
+            "csis-chinapower-shandong"
+          ],
+          "note": "12 = 2014 Shanghai Morning Post listing carried by English Wikipedia (6 Z-18F, 4 Z-18J, 2 Z-9C), modelled below. 17 = CSIS ChinaPower's carrier-comparison table citing IISS Military Balance ('17 Ka-28/Ka-31/Z-8S/Z-8JH/Z-8AEW helicopters'); the table layout leaves some doubt whether this line refers to Liaoning or Shandong. English Wikipedia's infobox now gives '40+' aircraft including 36 J-15, 4 Z-18 and 2 Z-9 (6 helicopters)."
+        }
       },
       "fire_control": {
         "area_sam_channels": {
@@ -464,8 +477,10 @@
           "unit": "nm",
           "confidence": "low",
           "estimate": true,
-          "sources": [],
-          "note": "No public figure. CSIS expects endurance similar to Liaoning's (about six days before refuelling)."
+          "sources": [
+            "csis-chinapower-shandong"
+          ],
+          "note": "No public range figure. CSIS's Shandong page states the ship is 'limited to six days at sea before refueling, which is similar to the Liaoning' (no source given by CSIS)."
         },
         "propulsion": "Conventional steam turbines with oil-fired boilers, 4 shafts, derived from Liaoning's plant; diesel generators (CSIS; Wikipedia)."
       },
@@ -790,7 +805,7 @@
         "rcs_class": "very_large",
         "rcs_basis": "316 m flat-deck carrier. The island is compact with an integrated mast and flush fixed arrays (MP-IDSA), but the ship is not a reduced-signature design.",
         "acoustic_class": "noisy",
-        "acoustic_basis": "No public acoustic data. Judged noisy by this database on general grounds only (large four-shaft steam-turbine ship built to 1980s Soviet-derived standards, no reported quieting measures); treat as an analyst judgement, not a sourced fact."
+        "acoustic_basis": "No public acoustic data. Judged noisy by this database on general grounds only (very large conventionally powered steam-turbine carrier with no reported quieting measures); treat as an analyst judgement, not a sourced fact."
       },
       "sensors": [
         {
@@ -998,35 +1013,34 @@
       "role": "The PLAN's largest surface combatant: a 12,000-13,000 t multi-mission ship that China calls a destroyer and the US DoD classes as a cruiser. With 112 universal VLS cells, a dual-band (S-band Type 346B plus X-band) fixed-array radar suite, flag facilities and two helicopters it is the principal air-defence escort and anti-air warfare commander for carrier groups, and the flagship of independent surface action groups, carrying long-range SAMs, anti-ship and land-attack cruise missiles, the YJ-21 anti-ship ballistic missile and ASW weapons.",
       "status": {
         "in_service": {
-          "value": 10,
+          "value": 11,
           "unit": "count",
           "min": 10,
           "max": 12,
-          "confidence": "medium",
+          "confidence": "low",
           "estimate": false,
           "sources": [
-            "wiki-type055",
             "zhwiki-type055",
+            "wiki-type055",
             "seaforces-type055",
             "armyrec-type055-tenth-2025"
           ],
-          "note": "Eight Batch I ships commissioned January 2020 - early 2023 (Army Recognition: all eight in service by late 2022; Chinese Wikipedia and Seaforces date the last two to April 2023). Batch II hulls 109 Dongguan and 110 Anqing commissioned 8 March 2026 per both Wikipedias and Seaforces (citing USNI News). The next two hulls were listed as on sea trials with commissioning expected in early 2027, so 10 is the best figure for December 2026; 12 is the upper bound if either commissioned early."
+          "note": "Eight Batch I ships commissioned January 2020 - April 2023 and Batch II hulls 109 Dongguan and 110 Anqing commissioned 8 March 2026 (both Wikipedias, Seaforces). As checked 2026-12-08: Chinese Wikipedia lists 183 Zhuhai commissioned 6 December 2026 (citing a Ministry of National Defense item) and 181 Harbin as in service with commissioning given only as 'December 2026'; English Wikipedia's infobox gives 11 active and lists 183 Zhuhai but not Harbin. Best value 11 (Zhuhai), upper bound 12 if Harbin's commissioning is confirmed. Chinese Wikipedia's hull table is tagged as under-sourced, so confidence is low."
         },
         "building_or_planned": {
-          "value": 4,
+          "value": 2,
           "unit": "count",
-          "confidence": "medium",
+          "confidence": "low",
           "estimate": false,
           "sources": [
-            "seaforces-type055",
             "zhwiki-type055",
             "navalnews-plan-review-2025-surface"
           ],
-          "note": "Four further Batch II hulls launched April 2024 - October 2025 and fitting out or on trials (two each from Jiangnan and Dalian). Naval News' review of 2025 says the second batch totals six hulls (three per builder) and that production 'appears to have concluded until further notice', i.e. a class of 14, not the 16 (two batches of eight) widely reported earlier."
+          "note": "Chinese Wikipedia (checked 2026-12-08): 182 Qingdao (Jiangnan, launched September 2025) on sea trials and 184 (unnamed, Dalian, launched October 2025) fitting out, both expected to commission at the end of 2027. If 181 Harbin is not yet commissioned the figure is 3. English Wikipedia's infobox still shows 4 building and 16 planned. Naval News' review of 2025 says the second batch totals six hulls (three per builder) and that production 'appears to have concluded until further notice', i.e. a class of 14."
         },
         "first_commissioned": 2020,
-        "fleets": "Northern Theater Navy (101-104), Southern Theater Navy (105-108), Eastern Theater Navy (109-110)",
-        "note": "Built by Jiangnan (Shanghai) and Dalian. CRS records the first ship commissioned January 2020 and the tenth launched May 2024. Names and pennants of the four hulls still fitting out are disputed: Seaforces lists 111 Baoding, 112 Harbin, 113 Qingdao, 114 Fushun; Chinese Wikipedia lists them as unnamed hulls 180-183 bound for the Eastern and Southern Theaters. Fleet allocation per Chinese Wikipedia."
+        "fleets": "Northern Theater Navy (101-104), Southern Theater Navy (105-108, 183), Eastern Theater Navy (109-110, 181)",
+        "note": "Built by Jiangnan (Shanghai) and Dalian. CRS records the first ship commissioned January 2020 and the tenth launched May 2024. Pennants and names of the Batch II follow-on hulls are disputed: Seaforces lists 111 Baoding, 112 Harbin, 113 Qingdao, 114 Fushun; Chinese Wikipedia lists 181 Harbin (Jiangnan, Eastern Theater), 183 Zhuhai (Dalian, Southern Theater), 182 Qingdao (Jiangnan, Eastern Theater) and 184 (unnamed, Dalian, Southern Theater), with no hull 180; English Wikipedia lists 183 Zhuhai. This database follows Chinese Wikipedia's pennants. Fleet allocation per Chinese Wikipedia."
       },
       "hull_names": [
         {
@@ -1068,6 +1082,14 @@
         {
           "name": "Anqing",
           "pennant": "110"
+        },
+        {
+          "name": "Harbin",
+          "pennant": "181"
+        },
+        {
+          "name": "Zhuhai",
+          "pennant": "183"
         }
       ],
       "dimensions": {
@@ -1953,7 +1975,7 @@
       "role": "The current-production PLAN destroyer: a Type 052D with the hangar and flight deck lengthened by about 4 m to operate the Z-20F ASW helicopter, a new anti-stealth (metre-wave) air-search radar aft and, in the latest batch, a dual-face rotating X-band AESA on the foremast. Same 64-cell universal VLS and Type 346A radar as the base ship. Area air defence, anti-surface strike and improved ASW for carrier, amphibious and independent task groups.",
       "status": {
         "in_service": {
-          "value": 22,
+          "value": 23,
           "unit": "count",
           "min": 22,
           "max": 23,
@@ -1965,10 +1987,10 @@
             "navalnews-plan-review-2025-surface",
             "crs-rl33153"
           ],
-          "note": "12 Batch 3 ships (CRS, quoting Naval News: 12 Type 052DL in service by August 2022) plus 10 Batch 4 ships commissioned February 2025 - May 2026 (Chinese Wikipedia hull list; English Wikipedia: class total 35 as of March 2026, i.e. 13 + 22). Naval News' review counted seven or eight Batch 4 units in service by the end of 2025. Chinese Wikipedia expected one more (Xinyang, 111) by the end of 2026, giving the upper bound."
+          "note": "12 Batch 3 ships (CRS, quoting Naval News: 12 Type 052DL in service by August 2022) plus 11 Batch 4 ships commissioned February 2025 - 2026. Chinese Wikipedia (checked 2026-12-08) lists 36 of the 38-hull family (13 Type 052D + 23 lengthened) in service, the latest being 111 Xinyang (Jiangnan, launched March 2025, commissioned 2026, no day given). English Wikipedia gave a class total of 35 as of March 2026. Lower bound 22 if Xinyang's commissioning is not confirmed."
         },
         "building_or_planned": {
-          "value": 3,
+          "value": 2,
           "unit": "count",
           "confidence": "low",
           "estimate": false,
@@ -1976,7 +1998,7 @@
             "zhwiki-type052d",
             "navalnews-plan-review-2025-surface"
           ],
-          "note": "Chinese Wikipedia lists three further hulls launched in 2025 (one pending commissioning, two on trials with service entry expected mid-2027). Naval News: Dalian built six Batch 4 ships and Jiangnan six or seven, 'up to 13 in total', consistent with 10 commissioned plus 3."
+          "note": "Chinese Wikipedia (checked 2026-12-08): 130 Shantou (Dajiang, launched June 2025) and 178 (unnamed, Jiangnan, launched August 2025), both on sea trials with service entry expected mid-2027. Naval News: Dalian built six Batch 4 ships and Jiangnan six or seven, 'up to 13 in total', consistent with 11 commissioned plus 2."
         },
         "first_commissioned": 2020,
         "fleets": "Northern, Eastern and Southern Theater Navies",
@@ -2070,6 +2092,10 @@
         {
           "name": "Tongchuan",
           "pennant": "177"
+        },
+        {
+          "name": "Xinyang",
+          "pennant": "111"
         }
       ],
       "dimensions": {
