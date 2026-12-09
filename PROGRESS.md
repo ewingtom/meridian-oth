@@ -204,10 +204,28 @@ Findings that recur across lenses:
 
 ### 2026-12-08, late — database fixes applied; game data rebuilt; action plan
 
-**Database.** Every file has now been judged by an independent agent, and the judge's findings have been applied to 65 of 67 files (each judge report ends with a "Resolution" section saying what was accepted, recorded as a range, or rejected). Two are outstanding. `ru/platforms.aircraft.3.json`: its fix pass was stopped by the model safety filter, so its findings are in `data/navaldb/judge/ru.platforms.aircraft.3.md` and have **not** been applied. `ru/visual.3.json` (paint and appearance notes, not used by the simulation): its fix pass was still running when this was written. Totals after fixes: 583 entries, 6,371 figures (908 high confidence, 2,038 medium, 3,425 low), validator 0 errors.
+**Database.** Every file has now been judged by an independent agent, and the judge's findings have been applied to 65 of 67 files (each judge report ends with a "Resolution" section saying what was accepted, recorded as a range, or rejected). Two are outstanding. `ru/platforms.aircraft.3.json`: its fix pass was stopped by the model safety filter, so its findings are in `data/navaldb/judge/ru.platforms.aircraft.3.md` and have **not** been applied. `ru/visual.3.json` (paint and appearance notes, not used by the simulation): its fix pass finished afterwards and is committed, so 66 of 67 are now applied. Totals after fixes: 583 entries, 6,371 figures (908 high confidence, 2,038 medium, 3,425 low), validator 0 errors.
 
 **Game data rebuilt from the corrected database.** 0 errors in `game-data-check`; every scenario plays headless against both navies; the game builds. One correction reached the game directly: the judge found that the range entered for the Chinese YJ-21 belonged to the ship-launched YJ-20 (the YJ-21 is the air-launched weapon and has no published range). The Type 055 now carries the YJ-20, and the YJ-21 is out of play.
 
 **Not done on the database:** the country-level consistency check, the integration judge (game values against the database), research for systems that ships reference but no file defines (207 cross-reference warnings), and merging the chunk files into one file per category.
 
 **Action plan** (`docs/ACTION-PLAN.md`): 32 suggested changes drawn from the review against comparable games, ordered from most to least rework (3 large, 9 medium, 20 small), with a separate suggested build order and four decisions for the owner.
+
+### 2026-12-08, night — build plan; phase 1 started
+
+**Build plan** (`docs/BUILD-PLAN.md`). The action plan's 32 changes arranged in build order as six phases, each item with a status mark, where it attaches and what "done" means. Two items are expanded at the owner's request: the opponent becomes a doctrine-driven planning opponent with a five-level difficulty dial (6.1), and shared information over links now includes jamming of communications and data links by either side (6.2). This is the file to return to; update its status marks as items land.
+
+**Phase 1, the first ten minutes: five of eight items done.**
+
+- Missions are listed shortest and simplest first (IRON RAIN, HAMMERFALL, COLD IRON, NORTH ANCHOR, CLEAN HANDS). Each card shows its place in the list, its length and its difficulty line. A new player starts on the first; the last mission chosen is remembered.
+- The clock stops while the manual, the firing panel, the flight deck or the saved watches are open, and the earlier speed comes back on close. Missions start at 1x, not 4x. The speed taken by a raid alert is given back when the raid is over.
+- Clicking the objective in the top bar (or pressing O) lists every objective with its explanation, whether it is met or still holding, and the time remaining. The same list is in the briefing. The top bar shows the time left.
+- The help text no longer says number keys set the time. Changing a ship's emission state is announced on screen.
+- The setup screen names the mission and its key objectives, and draws that mission's own objective point (it drew POINT OSCAR for all five).
+
+Three faults found while checking these in the running game, also fixed: the top bar named every mission NORTH ANCHOR; a survival mission read "Mission objectives complete" from the first minute; the inset camera threw an error on every frame while it followed a weapon, which stopped the instruments updating.
+
+**Blocked: items 1.6 to 1.8** (the contact-symbol fault, listing bearing-only contacts, the caution when firing on a poor contact). The reply that began them was stopped by the model safety filter and they were not retried. They are marked `[!]` in the build plan.
+
+Checked: `game-data-check` 0 errors; all 20 headless runs ok; the game builds; each change exercised in the browser with no frame errors.

@@ -26,10 +26,19 @@
       <div class="seg"><button id="btn-saves" class="tc-btn" title="Save or load this watch">SAVES</button></div>
       <div class="seg"><button id="btn-manual" class="tc-btn" title="Recognition manual (F1)">MANUAL</button></div>
       <div class="seg"><span class="k">Graphics</span><div class="tc-btns" id="gfx"></div></div>
-      <div class="seg grow" style="justify-content:flex-end">
+      <div class="seg grow" id="obj-seg" style="justify-content:flex-end" role="button" tabindex="0"
+           title="Show every objective and the time remaining (O)">
         <span class="k" id="obj-hint">Objective</span>
         <span class="v" id="obj-text">Locate the hostile surface action group</span>
+        <span class="k" id="obj-left"></span>
+        <span class="k" id="obj-caret">▾</span>
       </div>
+    </div>
+
+    <!-- Every objective, what it means, whether it is met, and the time left. -->
+    <div id="obj-panel" class="panel">
+      <div class="panel-h"><span>Objectives</span><span class="n" id="obj-count"></span></div>
+      <div id="obj-body"></div>
     </div>
 
     <!-- ── left column ─────────────────────────────────────────────────── -->
@@ -190,6 +199,7 @@
         <div>
           <h2>SET UP ENGAGEMENT</h2>
           <div class="sub">Compose both sides, place them, and choose how hot it starts.</div>
+          <div class="sub" id="setup-mission"></div>
         </div>
         <div class="setup-hd-r">
           <button class="ghost" id="btn-setup-fit">Fit</button>

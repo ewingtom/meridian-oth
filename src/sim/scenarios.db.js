@@ -84,6 +84,208 @@ function redSag(x, z, courseDeg, ships) {
 export const SCENARIOS = [
   // ══════════════════════════════════════════════════════════════════════════
   {
+    id: 'VAMPIRE',
+    name: 'OPERATION IRON RAIN',
+    tag: 'Air defence · survival',
+    blurb: 'You are the target. The salvo is already in the air and more is coming. Fight the raid, keep the high value units afloat, and last the hour.',
+    subtitle: '{SEA} · under attack',
+    startTime: 17 * H + 5 * MIN,
+    timeLimit: 1.5 * H,
+    difficulty: 'No search, no choices, just the next four minutes',
+    briefing: [
+      'It has already started. A {ADJ} surface action group inside two hundred miles emptied half its launchers at us four minutes ago, and a {BOMBER} regiment is staging out of {AIRBASE} behind them.',
+      'There is no search phase and no clever answer. Everything is radiating, everyone knows where everyone is, and the only question is whether the screen holds.',
+      'Layer the defence. SM-2 reaches furthest and needs a channel; ESSM is quad-packed and quick; RAM and the Phalanx are what is left when the rest has failed. Soft kill costs nothing and works more often than anybody admits.',
+      'Keep GRANITE BAY and CAPE HATTERAS afloat for ninety minutes. That is the whole mission.',
+    ],
+    objectivePoint: { x: -20000, z: -140000, name: 'STATION KILO', radius: 50000 },
+    intent: [
+      'The salvo is already in the air. Layer the defence: SM-2 reaches furthest and needs a fire-control channel, ESSM is quad-packed and quick, RAM and the Phalanx are what is left when everything upstream has failed.',
+      'Soft kill costs nothing and works more often than anyone admits. Spend decoys early — a seeker that takes the Nulka is a round you never had to shoot at.',
+    ],
+    caution: 'Keep GRANITE BAY and CAPE HATTERAS afloat. Nothing else on this sheet matters if they are not.',
+    objectives: [
+      { id: 'SURVIVE', text: 'Both high value units survive the raid', key: true, negative: true,
+        check: (w, m, c) => c.hvus.length > 0 && c.hvus.every(u => u.alive) },
+      { id: 'LEAKERS', text: 'Stop the first salvo — no leakers reach the HVUs', negative: true,
+        check: (w, m, c) => c.hvus.every(u => u.hp >= u.maxHp * 0.999) },
+      { id: 'COUNTER', text: 'Hit back — destroy two hostile combatants',
+        check: (w, m, c) => c.redSurface.filter(u => !u.alive).length >= 2 },
+      { id: 'SCREEN', text: 'Lose no more than one escort', negative: true,
+        check: (w, m, c) => c.blueShips.filter(u => !u.alive && !u.hvu).length <= 1 },
+    ],
+    phase: (w, m, c) => {
+      if (c.inbound > 0) return 'DEFEND';
+      if (c.elapsed > w.scenario.timeLimit) return 'COMPLETE';
+      return 'REARM';
+    },
+    outcome: (w, m, c) => {
+      if (c.hvus.length && c.hvus.some(u => !u.alive)) {
+        return { status: 'FAILURE', reason: 'A high value unit is gone. The screen did not hold.' };
+      }
+      if (c.elapsed > w.scenario.timeLimit) {
+        return { status: 'SUCCESS', reason: 'Ninety minutes, and both of them are still afloat. The screen held.' };
+      }
+      return null;
+    },
+    spec: (seed, rng, R) => {
+      const brg = rng.range(-1.1, 1.1), rge = rng.range(150000, 220000);
+      const bx = -20000, bz = -140000;
+      const rx = bx + Math.sin(brg) * rge, rz = bz + Math.cos(brg) * rge;
+      return {
+        posture: 'HOT',
+        blue: blue(bx, bz, 8, [
+          { cls: 'DDG_FLIGHT_IIA', n: 2 }, { cls: 'FFG_CONSTELLATION', n: 2 },
+          { cls: 'LPD', n: 1 }, { cls: 'AOE', n: 1 },
+        ]),
+        red: {
+          sag: redSag(rx, rz, (Math.atan2(bx - rx, bz - rz)) / D2R, [
+            { cls: R.LEAD, n: 1 }, { cls: R.DDG, n: 2 }, { cls: R.FFG, n: 1 },
+          ]),
+          subs: 0, mpa: 1, bombers: 6,
+        },
+        neutral: { merchants: 5, trawlers: 2 },
+      };
+    },
+  },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  {
+    id: 'ALPHA',
+    name: 'OPERATION HAMMERFALL',
+    tag: 'Carrier strike · deck management',
+    blurb: 'The SAG is located and you have a carrier. Build the strike, launch it, and put the flagship on the bottom before the window closes.',
+    subtitle: '{SEA} · Carrier Strike Group',
+    startTime: 6 * H + 30 * MIN,
+    timeLimit: 3.5 * H,
+    difficulty: 'A clock, not a search',
+    briefing: [
+      'Intelligence has them. A {ADJ} surface action group, two hundred and sixty miles north-east, holding a barrier across the approaches. The track is fresh and somebody is keeping it that way.',
+      'This is not a search problem. You know where he is. What you do not have is time: the window closes in three and a half hours, and an anti-ship fit is thirty minutes of ordnance work per aircraft before anything leaves the deck.',
+      'Twelve spots. Nothing catapults while an aircraft is landing. Decide what you are building before you know you need it, because you will not get to change your mind quickly.',
+      'And keep custody. The missiles fly at the track, not at the ship — if the fix goes stale while they are in the air, they will search the water where he used to be.',
+    ],
+    objectivePoint: { x: 30000, z: 20000, name: 'POINT OSCAR', radius: 30000 },
+    intent: [
+      'This is a deck problem wearing a strike problem\'s clothes. The air wing can reach further than anything else in the force, but an anti-ship fit is thirty minutes of ordnance work per aircraft, nothing launches while somebody is recovering, and the window does not wait for you.',
+      'Decide the package before you have the track. If you start building the strike when the solution firms up, the solution will be stale by the time the aircraft are ready.',
+    ],
+    caution: 'A strike launched at a track you have stopped watching is a strike at where he used to be.',
+    objectives: [
+      { id: 'ARMED', text: 'Build a strike package', detail: 'Four or more aircraft armed with an anti-ship fit', key: true,
+        check: (w) => w.units.some(u => u.alive && u.deck
+          && (u.deck.count('READY', 'FA18E', 'STRIKE') + u.deck.count('AIRBORNE', 'FA18E', 'STRIKE')) >= 4) },
+      { id: 'AIRBORNE', text: 'Get the package airborne', key: true,
+        check: (w) => w.units.filter(u => u.alive && u.airRole === 'STRIKE').length >= 2 },
+      { id: 'CG', text: 'Sink the {LEAD}', key: true,
+        check: (w) => flagshipSunk(w) },
+      { id: 'ESCORTS', text: 'Break the escort — three or more hostile hulls',
+        check: (w, m, c) => c.redSurface.filter(u => !u.alive).length >= 3 },
+      { id: 'CVN', text: 'The carrier survives', negative: true,
+        check: (w) => { const cv = w.units.find(u => u.className === 'CVN_FORD'); return !cv || cv.alive; } },
+    ],
+    phase: (w, m, c) => {
+      if (c.inbound > 0) return 'DEFEND';
+      if (m.done('CG')) return 'COMPLETE';
+      if (!m.done('ARMED')) return 'ARMING';
+      if (!m.done('AIRBORNE')) return 'LAUNCH';
+      return 'STRIKE';
+    },
+    outcome: (w, m, c) => {
+      const cv = w.units.find(u => u.className === 'CVN_FORD');
+      if (cv && !cv.alive) return { status: 'FAILURE', reason: 'The carrier is lost. Without her there is no strike and no air cover.' };
+      if (m.done('CG')) return { status: 'SUCCESS', reason: 'The flagship is gone and the wing came home. That is what a carrier is for.' };
+      if (c.elapsed > w.scenario.timeLimit) return { status: 'FAILURE', reason: 'The window has closed with the flagship still afloat.' };
+      return null;
+    },
+    spec: (seed, rng, R) => {
+      const brg = rng.range(-0.9, 0.9) + 0.6, rge = rng.range(230000, 300000);
+      const rx = 30000 + Math.sin(brg) * rge, rz = 20000 + Math.cos(brg) * rge;
+      return {
+        posture: 'WARM',
+        blue: blue(-10000, -150000, 20, [
+          { cls: 'DDG_FLIGHT_IIA', n: 2 }, { cls: 'FFG_CONSTELLATION', n: 1 },
+          { cls: 'CVN_FORD', n: 1 }, { cls: 'AOE', n: 1 },
+        ]),
+        red: {
+          sag: redSag(rx, rz, (Math.atan2(-rx, -rz) + rng.range(-0.3, 0.3)) / D2R, [
+            { cls: R.LEAD, n: 1 }, { cls: R.DDG, n: 2 }, { cls: R.FFG, n: 2 },
+          ]),
+          subs: 0, mpa: 1, bombers: 4,
+        },
+        neutral: { merchants: 7, trawlers: 2 },
+      };
+    },
+  },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  {
+    id: 'BARRIER',
+    name: 'OPERATION COLD IRON',
+    tag: 'Anti-submarine · search',
+    blurb: 'A hostile nuclear submarine is somewhere ahead of the convoy lane. Find it with sonobuoys, dipping sonar and a towed array before it finds the ships behind you.',
+    subtitle: '{SEA} · barrier patrol',
+    startTime: 4 * H + 40 * MIN,
+    timeLimit: 5 * H,
+    difficulty: 'One problem, done properly',
+    briefing: [
+      'A {ADJ} {SUB} came out through {GATE} nine hours ago and has not been seen since. Sound surveillance holds a probable transit into the {SEA}, and the convoy lane runs straight through it.',
+      'You are the barrier. Four hulls, two Poseidons and whatever you can put in the water. He is quiet, he is deep, and he is between you and the ships you are covering.',
+      'A towed array only hears at slow speed. A sonobuoy hears for an hour after you have gone home. A dipping sonar hears exactly where you put it and nowhere else. Use all three, and remember that going active tells him precisely where you are.',
+      'Kill him before he reaches the lane. If you cannot kill him, at least hold contact — a submarine being tracked is a submarine that cannot set up.',
+    ],
+    objectivePoint: { x: -20000, z: -30000, name: 'BARRIER CENTRE', radius: 40000 },
+    intent: [
+      'Hold the barrier. Something is trying to get through it submerged, and the only thing that finds a quiet boat is patience and a sensor in the right water — a towed array below the layer, or buoys laid where he has to cross.',
+      'Your helicopters are the reach here, not your missiles. A dipping sonar puts an ear anywhere you like for twenty minutes at a time, and a barrier laid an hour ago has run out of battery. Relay them so the line never has a hole in it.',
+    ],
+    caution: 'Active sonar finds him faster and tells him exactly where you are. Choose deliberately which of those two you would rather have.',
+    objectives: [
+      { id: 'DETECT', text: 'Gain contact on the submarine', detail: 'Any track, any quality, on the subsurface contact', key: true,
+        check: (w, m, c) => c.subTracks.length > 0 },
+      { id: 'HOLD', text: 'Develop the contact to TQ3 or better', detail: 'A torpedo needs somewhere to be dropped', key: true,
+        check: (w, m, c) => c.subTq >= 3 },
+      { id: 'KILL', text: 'Sink the submarine', key: true,
+        check: (w, m, c) => c.redSubs.length > 0 && c.redSubs.every(u => !u.alive) },
+      { id: 'INTACT', text: 'No friendly losses', negative: true,
+        check: (w, m, c) => c.blueShips.every(u => u.alive) },
+    ],
+    phase: (w, m, c) => {
+      if (c.inbound > 0 || w.weapons.some(o => o.alive && o.category === 'TORPEDO' && o.side === SIDE.RED)) return 'DEFEND';
+      if (m.done('KILL')) return 'COMPLETE';
+      if (!m.done('DETECT')) return 'SEARCH';
+      if (!m.done('HOLD')) return 'DEVELOP';
+      return 'PROSECUTE';
+    },
+    outcome: (w, m, c) => {
+      if (m.done('KILL')) return { status: 'SUCCESS', reason: 'The submarine is on the bottom. The lane is open.' };
+      const lost = c.blueShips.filter(u => !u.alive).length;
+      if (lost >= 2) return { status: 'FAILURE', reason: 'Two hulls lost to a submarine you never held. The barrier has failed.' };
+      if (c.elapsed > w.scenario.timeLimit) {
+        return { status: 'FAILURE', reason: 'The convoy is entering the lane and the submarine is still out there somewhere.' };
+      }
+      return null;
+    },
+    spec: (seed, rng, R) => {
+      const brg = rng.range(-2.2, 2.2), rge = rng.range(55000, 130000);
+      return {
+        posture: 'COLD',
+        blue: blue(-20000, -120000, 12, [
+          { cls: 'DDG_FLIGHT_IIA', n: 1 }, { cls: 'FFG_CONSTELLATION', n: 3 },
+          { cls: 'SSN_VIRGINIA', n: 1 },
+        ]),
+        red: {
+          sag: redSag(240000, 250000, 200, []),
+          subs: 1, mpa: 0, bombers: 0,
+          subAnchor: { x: -20000 + Math.sin(brg) * rge, z: -30000 + Math.cos(brg) * rge },
+        },
+        neutral: { merchants: 6, trawlers: 4 },
+      };
+    },
+  },
+
+  // ══════════════════════════════════════════════════════════════════════════
+  {
     id: 'NORTH_ANCHOR',
     name: 'OPERATION NORTH ANCHOR',
     tag: 'Escort · search · strike',
@@ -162,141 +364,6 @@ export const SCENARIOS = [
 
   // ══════════════════════════════════════════════════════════════════════════
   {
-    id: 'BARRIER',
-    name: 'OPERATION COLD IRON',
-    tag: 'Anti-submarine · search',
-    blurb: 'A hostile nuclear submarine is somewhere ahead of the convoy lane. Find it with sonobuoys, dipping sonar and a towed array before it finds the ships behind you.',
-    subtitle: '{SEA} · barrier patrol',
-    startTime: 4 * H + 40 * MIN,
-    timeLimit: 5 * H,
-    difficulty: 'One problem, done properly',
-    briefing: [
-      'A {ADJ} {SUB} came out through {GATE} nine hours ago and has not been seen since. Sound surveillance holds a probable transit into the {SEA}, and the convoy lane runs straight through it.',
-      'You are the barrier. Four hulls, two Poseidons and whatever you can put in the water. He is quiet, he is deep, and he is between you and the ships you are covering.',
-      'A towed array only hears at slow speed. A sonobuoy hears for an hour after you have gone home. A dipping sonar hears exactly where you put it and nowhere else. Use all three, and remember that going active tells him precisely where you are.',
-      'Kill him before he reaches the lane. If you cannot kill him, at least hold contact — a submarine being tracked is a submarine that cannot set up.',
-    ],
-    objectivePoint: { x: -20000, z: -30000, name: 'BARRIER CENTRE', radius: 40000 },
-    intent: [
-      'Hold the barrier. Something is trying to get through it submerged, and the only thing that finds a quiet boat is patience and a sensor in the right water — a towed array below the layer, or buoys laid where he has to cross.',
-      'Your helicopters are the reach here, not your missiles. A dipping sonar puts an ear anywhere you like for twenty minutes at a time, and a barrier laid an hour ago has run out of battery. Relay them so the line never has a hole in it.',
-    ],
-    caution: 'Active sonar finds him faster and tells him exactly where you are. Choose deliberately which of those two you would rather have.',
-    objectives: [
-      { id: 'DETECT', text: 'Gain contact on the submarine', detail: 'Any track, any quality, on the subsurface contact', key: true,
-        check: (w, m, c) => c.subTracks.length > 0 },
-      { id: 'HOLD', text: 'Develop the contact to TQ3 or better', detail: 'A torpedo needs somewhere to be dropped', key: true,
-        check: (w, m, c) => c.subTq >= 3 },
-      { id: 'KILL', text: 'Sink the submarine', key: true,
-        check: (w, m, c) => c.redSubs.length > 0 && c.redSubs.every(u => !u.alive) },
-      { id: 'INTACT', text: 'No friendly losses', negative: true,
-        check: (w, m, c) => c.blueShips.every(u => u.alive) },
-    ],
-    phase: (w, m, c) => {
-      if (c.inbound > 0 || w.weapons.some(o => o.alive && o.category === 'TORPEDO' && o.side === SIDE.RED)) return 'DEFEND';
-      if (m.done('KILL')) return 'COMPLETE';
-      if (!m.done('DETECT')) return 'SEARCH';
-      if (!m.done('HOLD')) return 'DEVELOP';
-      return 'PROSECUTE';
-    },
-    outcome: (w, m, c) => {
-      if (m.done('KILL')) return { status: 'SUCCESS', reason: 'The submarine is on the bottom. The lane is open.' };
-      const lost = c.blueShips.filter(u => !u.alive).length;
-      if (lost >= 2) return { status: 'FAILURE', reason: 'Two hulls lost to a submarine you never held. The barrier has failed.' };
-      if (c.elapsed > w.scenario.timeLimit) {
-        return { status: 'FAILURE', reason: 'The convoy is entering the lane and the submarine is still out there somewhere.' };
-      }
-      return null;
-    },
-    spec: (seed, rng, R) => {
-      const brg = rng.range(-2.2, 2.2), rge = rng.range(55000, 130000);
-      return {
-        posture: 'COLD',
-        blue: blue(-20000, -120000, 12, [
-          { cls: 'DDG_FLIGHT_IIA', n: 1 }, { cls: 'FFG_CONSTELLATION', n: 3 },
-          { cls: 'SSN_VIRGINIA', n: 1 },
-        ]),
-        red: {
-          sag: redSag(240000, 250000, 200, []),
-          subs: 1, mpa: 0, bombers: 0,
-          subAnchor: { x: -20000 + Math.sin(brg) * rge, z: -30000 + Math.cos(brg) * rge },
-        },
-        neutral: { merchants: 6, trawlers: 4 },
-      };
-    },
-  },
-
-  // ══════════════════════════════════════════════════════════════════════════
-  {
-    id: 'ALPHA',
-    name: 'OPERATION HAMMERFALL',
-    tag: 'Carrier strike · deck management',
-    blurb: 'The SAG is located and you have a carrier. Build the strike, launch it, and put the flagship on the bottom before the window closes.',
-    subtitle: '{SEA} · Carrier Strike Group',
-    startTime: 6 * H + 30 * MIN,
-    timeLimit: 3.5 * H,
-    difficulty: 'A clock, not a search',
-    briefing: [
-      'Intelligence has them. A {ADJ} surface action group, two hundred and sixty miles north-east, holding a barrier across the approaches. The track is fresh and somebody is keeping it that way.',
-      'This is not a search problem. You know where he is. What you do not have is time: the window closes in three and a half hours, and an anti-ship fit is thirty minutes of ordnance work per aircraft before anything leaves the deck.',
-      'Twelve spots. Nothing catapults while an aircraft is landing. Decide what you are building before you know you need it, because you will not get to change your mind quickly.',
-      'And keep custody. The missiles fly at the track, not at the ship — if the fix goes stale while they are in the air, they will search the water where he used to be.',
-    ],
-    objectivePoint: { x: 30000, z: 20000, name: 'POINT OSCAR', radius: 30000 },
-    intent: [
-      'This is a deck problem wearing a strike problem\'s clothes. The air wing can reach further than anything else in the force, but an anti-ship fit is thirty minutes of ordnance work per aircraft, nothing launches while somebody is recovering, and the window does not wait for you.',
-      'Decide the package before you have the track. If you start building the strike when the solution firms up, the solution will be stale by the time the aircraft are ready.',
-    ],
-    caution: 'A strike launched at a track you have stopped watching is a strike at where he used to be.',
-    objectives: [
-      { id: 'ARMED', text: 'Build a strike package', detail: 'Four or more aircraft armed with an anti-ship fit', key: true,
-        check: (w) => w.units.some(u => u.alive && u.deck
-          && (u.deck.count('READY', 'FA18E', 'STRIKE') + u.deck.count('AIRBORNE', 'FA18E', 'STRIKE')) >= 4) },
-      { id: 'AIRBORNE', text: 'Get the package airborne', key: true,
-        check: (w) => w.units.filter(u => u.alive && u.airRole === 'STRIKE').length >= 2 },
-      { id: 'CG', text: 'Sink the {LEAD}', key: true,
-        check: (w) => flagshipSunk(w) },
-      { id: 'ESCORTS', text: 'Break the escort — three or more hostile hulls',
-        check: (w, m, c) => c.redSurface.filter(u => !u.alive).length >= 3 },
-      { id: 'CVN', text: 'The carrier survives', negative: true,
-        check: (w) => { const cv = w.units.find(u => u.className === 'CVN_FORD'); return !cv || cv.alive; } },
-    ],
-    phase: (w, m, c) => {
-      if (c.inbound > 0) return 'DEFEND';
-      if (m.done('CG')) return 'COMPLETE';
-      if (!m.done('ARMED')) return 'ARMING';
-      if (!m.done('AIRBORNE')) return 'LAUNCH';
-      return 'STRIKE';
-    },
-    outcome: (w, m, c) => {
-      const cv = w.units.find(u => u.className === 'CVN_FORD');
-      if (cv && !cv.alive) return { status: 'FAILURE', reason: 'The carrier is lost. Without her there is no strike and no air cover.' };
-      if (m.done('CG')) return { status: 'SUCCESS', reason: 'The flagship is gone and the wing came home. That is what a carrier is for.' };
-      if (c.elapsed > w.scenario.timeLimit) return { status: 'FAILURE', reason: 'The window has closed with the flagship still afloat.' };
-      return null;
-    },
-    spec: (seed, rng, R) => {
-      const brg = rng.range(-0.9, 0.9) + 0.6, rge = rng.range(230000, 300000);
-      const rx = 30000 + Math.sin(brg) * rge, rz = 20000 + Math.cos(brg) * rge;
-      return {
-        posture: 'WARM',
-        blue: blue(-10000, -150000, 20, [
-          { cls: 'DDG_FLIGHT_IIA', n: 2 }, { cls: 'FFG_CONSTELLATION', n: 1 },
-          { cls: 'CVN_FORD', n: 1 }, { cls: 'AOE', n: 1 },
-        ]),
-        red: {
-          sag: redSag(rx, rz, (Math.atan2(-rx, -rz) + rng.range(-0.3, 0.3)) / D2R, [
-            { cls: R.LEAD, n: 1 }, { cls: R.DDG, n: 2 }, { cls: R.FFG, n: 2 },
-          ]),
-          subs: 0, mpa: 1, bombers: 4,
-        },
-        neutral: { merchants: 7, trawlers: 2 },
-      };
-    },
-  },
-
-  // ══════════════════════════════════════════════════════════════════════════
-  {
     id: 'GAUNTLET',
     name: 'OPERATION CLEAN HANDS',
     tag: 'Identification · rules of engagement',
@@ -360,73 +427,6 @@ export const SCENARIOS = [
           subs: 0, mpa: 1, bombers: 0,
         },
         neutral: { merchants: 14, trawlers: 7 },
-      };
-    },
-  },
-
-  // ══════════════════════════════════════════════════════════════════════════
-  {
-    id: 'VAMPIRE',
-    name: 'OPERATION IRON RAIN',
-    tag: 'Air defence · survival',
-    blurb: 'You are the target. The salvo is already in the air and more is coming. Fight the raid, keep the high value units afloat, and last the hour.',
-    subtitle: '{SEA} · under attack',
-    startTime: 17 * H + 5 * MIN,
-    timeLimit: 1.5 * H,
-    difficulty: 'No search, no choices, just the next four minutes',
-    briefing: [
-      'It has already started. A {ADJ} surface action group inside two hundred miles emptied half its launchers at us four minutes ago, and a {BOMBER} regiment is staging out of {AIRBASE} behind them.',
-      'There is no search phase and no clever answer. Everything is radiating, everyone knows where everyone is, and the only question is whether the screen holds.',
-      'Layer the defence. SM-2 reaches furthest and needs a channel; ESSM is quad-packed and quick; RAM and the Phalanx are what is left when the rest has failed. Soft kill costs nothing and works more often than anybody admits.',
-      'Keep GRANITE BAY and CAPE HATTERAS afloat for ninety minutes. That is the whole mission.',
-    ],
-    objectivePoint: { x: -20000, z: -140000, name: 'STATION KILO', radius: 50000 },
-    intent: [
-      'The salvo is already in the air. Layer the defence: SM-2 reaches furthest and needs a fire-control channel, ESSM is quad-packed and quick, RAM and the Phalanx are what is left when everything upstream has failed.',
-      'Soft kill costs nothing and works more often than anyone admits. Spend decoys early — a seeker that takes the Nulka is a round you never had to shoot at.',
-    ],
-    caution: 'Keep GRANITE BAY and CAPE HATTERAS afloat. Nothing else on this sheet matters if they are not.',
-    objectives: [
-      { id: 'SURVIVE', text: 'Both high value units survive the raid', key: true, negative: true,
-        check: (w, m, c) => c.hvus.length > 0 && c.hvus.every(u => u.alive) },
-      { id: 'LEAKERS', text: 'Stop the first salvo — no leakers reach the HVUs', negative: true,
-        check: (w, m, c) => c.hvus.every(u => u.hp >= u.maxHp * 0.999) },
-      { id: 'COUNTER', text: 'Hit back — destroy two hostile combatants',
-        check: (w, m, c) => c.redSurface.filter(u => !u.alive).length >= 2 },
-      { id: 'SCREEN', text: 'Lose no more than one escort', negative: true,
-        check: (w, m, c) => c.blueShips.filter(u => !u.alive && !u.hvu).length <= 1 },
-    ],
-    phase: (w, m, c) => {
-      if (c.inbound > 0) return 'DEFEND';
-      if (c.elapsed > w.scenario.timeLimit) return 'COMPLETE';
-      return 'REARM';
-    },
-    outcome: (w, m, c) => {
-      if (c.hvus.length && c.hvus.some(u => !u.alive)) {
-        return { status: 'FAILURE', reason: 'A high value unit is gone. The screen did not hold.' };
-      }
-      if (c.elapsed > w.scenario.timeLimit) {
-        return { status: 'SUCCESS', reason: 'Ninety minutes, and both of them are still afloat. The screen held.' };
-      }
-      return null;
-    },
-    spec: (seed, rng, R) => {
-      const brg = rng.range(-1.1, 1.1), rge = rng.range(150000, 220000);
-      const bx = -20000, bz = -140000;
-      const rx = bx + Math.sin(brg) * rge, rz = bz + Math.cos(brg) * rge;
-      return {
-        posture: 'HOT',
-        blue: blue(bx, bz, 8, [
-          { cls: 'DDG_FLIGHT_IIA', n: 2 }, { cls: 'FFG_CONSTELLATION', n: 2 },
-          { cls: 'LPD', n: 1 }, { cls: 'AOE', n: 1 },
-        ]),
-        red: {
-          sag: redSag(rx, rz, (Math.atan2(bx - rx, bz - rz)) / D2R, [
-            { cls: R.LEAD, n: 1 }, { cls: R.DDG, n: 2 }, { cls: R.FFG, n: 1 },
-          ]),
-          subs: 0, mpa: 1, bombers: 6,
-        },
-        neutral: { merchants: 5, trawlers: 2 },
       };
     },
   },

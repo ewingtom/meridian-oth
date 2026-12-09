@@ -6,7 +6,7 @@ import { PipDirector } from './core/PipDirector.js';
 import { SceneView } from './view/SceneView.js';
 import { preloadModels } from './view/UnitView.js';
 import { TacticalOverlay } from './ui/TacticalOverlay.js';
-import { Hud, fmt } from './ui/Hud.js';
+import { Hud, fmt, objectivesHtml } from './ui/Hud.js';
 import { GameAudio } from './audio/GameAudio.js';
 import { buildScenario, defaultSpec, Mission } from './sim/Scenario.js';
 import { SCENARIOS, scenarioById } from './sim/scenarios.db.js';
@@ -90,9 +90,14 @@ class Game {
     const q = new URLSearchParams(location.search);
     const seedParam = q.get('seed');
     // ?mission=ALPHA picks one directly; otherwise the menu chooses.
-    this.missionId = restore ? restore.scenario
-      : handoff ? (handoff.spec.scenario || 'NORTH_ANCHOR')
-        : (q.get('mission') || 'NORTH_ANCHOR');
+    // With neither, the mission played last; and for someone who has never played, the first in
+    // the list, which is ordered shortest and simplest first. The default used to be the
+    // seven-hour full problem, so a newcomer's first click was the hardest way in.
+    let lastMission = null;
+    try { lastMission = localStorage.getItem('oth.mission'); } catch (e) { /* private mode */ }
+    this.missionId = scenarioById(restore ? restore.scenario
+      : handoff ? (handoff.spec.scenario || lastMission)
+        : (q.get('mission') || lastMission)).id;
     // Which navy is on the other side. A saved watch or an edited engagement
     // carries its own; otherwise ?opfor=CN, then whatever was fought last.
     let lastOpfor = null;
@@ -161,8 +166,10 @@ class Game {
     this.selection = [];
     this.selectedTrack = null;
     this.pendingOrder = null;
-    this.timeScale = 4;
-    this.lastScale = 4;
+    // A mission opens at 1x. It used to open at 4x, so a newcomer met a moving plot before
+    // they had read anything; the time bar is the first thing the hint line points at.
+    this.timeScale = 1;
+    this.lastScale = 1;
     this.running = false;
     this.keys = new Set();
     this.autoMissileCam = true;
@@ -360,7 +367,13 @@ class Game {
         case 'RED_STRIKE': {
           this.hud.pushAlert(`VAMPIRE VAMPIRE VAMPIRE — ${ev.count} INBOUND`, 'danger', 8);
           this.audio.alarm(7, 0.38);
-          if (this.timeScale > 4) this.setTimeScale(2);
+          // Slow down for the raid, and give the speed back when it is over. It used to be
+          // slowed and left there, which the decision cards never did.
+          if (this.timeScale > 4 && !this._raidHold) {
+            this._raidHold = { was: this.timeScale, set: 2 };
+            this.setTimeScale(2);
+            this.hud.pushAlert('TIME 2× — RAID INBOUND', 'info', 3);
+          }
           break;
         }
         case 'CONTACT': {
@@ -654,8 +667,9 @@ class Game {
     const k = e.code;
     if (k === 'Escape') {
       const enc = $('screen-enc');
-      if (enc && !enc.classList.contains('gone')) { this._hideScreen('screen-enc'); return; }
+      if (enc && !enc.classList.contains('gone')) { this.closeEncyclopedia(); return; }
       if (this.hud.engage) { this.hud.closeEngage(); return; }
+      if (this.hud._objOpen) { this.hud.toggleObjectives(false); return; }
       if (this.pendingOrder) { this.pendingOrder = null; return; }
       if (this.cam.mode === CAM.MISSILE) { this.cam.exitMissile(); return; }
       if (this.cam.mode === CAM.BRIDGE) { document.exitPointerLock?.(); this.cam.setTactical(); return; }
@@ -702,6 +716,7 @@ class Game {
     }
     if (k === 'KeyB') { if (this.selection[0]) this.boardUnit(this.selection[0]); return; }
     if (k === 'KeyE') { if (this.selectedTrack) this.hud.openEngage(this.selectedTrack); return; }
+    if (k === 'KeyO') { this.hud.toggleObjectives(); return; }
     if (k === 'KeyV') {
       if (this.cam.mode === CAM.MISSILE) this.cam.exitMissile();
       else {
@@ -754,6 +769,19 @@ class Game {
   beginOrder(kind) { this.pendingOrder = this.pendingOrder === kind ? null : kind; }
 
   orderEmcon(e) {
+    // Say so on screen. Keys 1 to 4 change what a ship is radiating, which is the most
+    // consequential setting in the game, and the only acknowledgement was a line in the
+    // message log. A stray key press silenced or lit up a ship without the player noticing.
+    const NAME = { [EMCON.SILENT]: 'ALPHA — SILENT, NOTHING RADIATING', [EMCON.PASSIVE]: 'BRAVO — LISTENING ONLY',
+      [EMCON.RESTRICTED]: 'CHARLIE — OCCASIONAL SURFACE-SEARCH SWEEPS', [EMCON.FULL]: 'DELTA — EVERYTHING RADIATING' };
+    let changed = 0, last = null;
+    for (const u of this.selection) {
+      if (u.ordered.emcon !== e) { changed++; last = u; }
+    }
+    if (changed) {
+      const who = changed === 1 ? last.name : `${changed} UNITS`;
+      this.hud.pushAlert(`${who}: EMCON ${NAME[e] || e}`, e === EMCON.FULL ? 'warn' : 'info', 4);
+    }
     for (const u of this.selection) {
       if (u.setEmcon(e)) {
         this.world.comms.push({
@@ -1109,6 +1137,62 @@ class Game {
     if (!this.enc) this.enc = new Encyclopedia();
     this.enc.open(entryId);
     this._showScreen('screen-enc');
+    this.holdTimeForPanel('manual');
+  }
+
+  closeEncyclopedia() {
+    this._hideScreen('screen-enc');
+    this.releaseTimeAfterPanel('manual');
+  }
+
+  /**
+   * The clock stops while a panel that has to be READ is open, and comes back when it closes.
+   *
+   * The manual, the firing panel, the flight deck and the saved watches all sat on top of a
+   * running war. A learner who opened the manual at 32x to look up the ship in front of them
+   * came back twenty game minutes later, possibly under attack, so the one thing a learner
+   * should use freely cost them time. A review against other games in the genre listed "no
+   * pause" among the mistakes to avoid; this is the same mistake one screen at a time.
+   *
+   * Several panels can be open at once, so the hold counts them and lets go with the last.
+   * Like the decision hold below, it only gives the speed back if the scale is still where
+   * this put it: a player who changes speed with a panel open has taken the wheel.
+   */
+  holdTimeForPanel(key) {
+    if (!this.running) return;                 // menus: there is no clock yet
+    if (!this._panelHold) {
+      this._panelHold = { was: this.timeScale, keys: new Set() };
+      this.timeScale = 0;                      // not setTimeScale: no click, and lastScale stays the player's
+    }
+    this._panelHold.keys.add(key);
+  }
+
+  releaseTimeAfterPanel(key) {
+    const h = this._panelHold;
+    if (!h) return;
+    h.keys.delete(key);
+    if (h.keys.size) return;
+    this._panelHold = null;
+    if (this.timeScale !== 0 || !h.was) return;   // the player took the wheel, or it was already paused
+    // A decision card that arrived while the panel was open still gets its real seconds.
+    const pending = this.world.signals.active.some(x => !x.resolved && x.choices?.length);
+    if (pending && h.was > 1) {
+      this._decisionHold = this._decisionHold || { was: h.was, set: 1 };
+      this.timeScale = 1;
+      return;
+    }
+    this.timeScale = h.was;
+  }
+
+  /** Give back the speed a raid alert took, once nothing hostile is still inbound. */
+  _releaseTimeAfterRaid() {
+    const h = this._raidHold;
+    if (!h) return;
+    if (this.world.weapons.some(o => o.alive && o.side === SIDE.RED && o.category === 'ASM')) return;
+    this._raidHold = null;
+    if (this.timeScale !== h.set) return;      // the player took the wheel; leave it
+    this.setTimeScale(h.was);
+    this.hud.pushAlert(`TIME ${h.was}× RESUMED`, 'info', 2.5);
   }
 
   _hideScreen(id) {
@@ -1144,8 +1228,15 @@ class Game {
     for (const d of SCENARIOS) {
       const b = document.createElement('button');
       b.className = `mcard${d.id === this.missionId ? ' on' : ''}`;
+      // How long it runs and how hard it is, on the card. Both were written for every mission
+      // and neither was shown, so nothing told a newcomer which one to start with.
+      const hours = d.timeLimit / 3600;
+      const length = hours < 2 ? `${Math.round(hours * 60)} MIN` : `${+hours.toFixed(1)} H`;
       b.innerHTML = `<div class="mt">${d.name.replace(/^OPERATION /, '')}</div>`
-        + `<div class="mg">${d.tag}</div><div class="mb">${d.blurb}</div>`;
+        + `<div class="mg">${d.tag}</div>`
+        + `<div class="ml"><span>${SCENARIOS.indexOf(d) + 1} OF ${SCENARIOS.length}</span><span>UP TO ${length}</span></div>`
+        + `<div class="mb">${d.blurb}</div>`
+        + (d.difficulty ? `<div class="md">${d.difficulty}.</div>` : '');
       b.onclick = () => { this.selectMission(d.id); };
       host.appendChild(b);
     }
@@ -1198,6 +1289,7 @@ class Game {
    */
   selectMission(id) {
     this.missionId = id;
+    try { localStorage.setItem('oth.mission', id); } catch (e) { /* private mode */ }
     this._editSpec = null;
     this.setup = null;
     this._buildMissionPicker();
@@ -1294,7 +1386,7 @@ class Game {
     $('btn-enc').onclick = () => this.openEncyclopedia();
     $('btn-load').onclick = () => { this.audio.unlock(); this.hud.openSaves(true); };
     $('btn-manual').onclick = () => this.openEncyclopedia(this._manualSubject());
-    $('btn-enc-close').onclick = () => this._hideScreen('screen-enc');
+    $('btn-enc-close').onclick = () => this.closeEncyclopedia();
     this._attractShot();
     this._buildMissionPicker();
     $('btn-brief-go').onclick = () => {
@@ -1352,6 +1444,8 @@ class Game {
       <div class="stamp">SECRET // ${s.name} // ${fmt.clock(this.world.time)}Z</div>
       <h3>SITUATION</h3>
       ${s.briefing.map(p => `<p>${p}</p>`).join('')}
+      <h3 style="margin-top:22px">OBJECTIVES</h3>
+      ${objectivesHtml(this.mission.objectives, { timeLimit: s.timeLimit })}
       <h3 style="margin-top:22px">ORDER OF BATTLE</h3>
       <div style="font-size:11px;line-height:1.9;color:var(--txt)">${oob}</div>
       <h3 style="margin-top:22px">COMMANDER'S INTENT</h3>
@@ -1376,8 +1470,9 @@ class Game {
         <div><b>Shift + drag</b> box-select several</div><div><b>Double-click sea</b> zoom in there</div>
         <div><b>Right-click sea</b> steer there (same thing)</div><div><b>Shift + click</b> queue waypoints</div>
         <div><b>1 2 3 4</b> EMCON alpha → delta</div><div><b>E</b> engage designated track</div>
-        <div><b>G</b> set course mode</div><div><b>Space</b> pause · number keys on the bar for time</div>
+        <div><b>G</b> set course mode</div><div><b>Space</b> pause · click the time bar to change speed</div>
         <div><b>T</b> toggle kill web</div><div><b>R</b> toggle sensor rings</div>
+        <div><b>O</b> objectives and time remaining</div><div><b>F1</b> manual — the clock stops while it is open</div>
       </div>
       <h3 style="margin-top:20px">THE FLIGHT DECK</h3>
       <p style="font-size:11.5px">Select the carrier — or any ship with a hangar — and open
@@ -1789,6 +1884,7 @@ class Game {
     if (this.running) {
       this.world.step(dt, this.timeScale);
       this.mission.step();
+      if (this._raidHold) this._releaseTimeAfterRaid();
       this._stepOpening(dt);
       this._bridgeControls(dt);
       this._edgePan(dt);

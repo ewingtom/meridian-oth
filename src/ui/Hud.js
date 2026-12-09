@@ -103,6 +103,38 @@ function unitDomain(u) {
   return DOMAIN.SURFACE;
 }
 
+
+/** A span of game time as "1 H 12 MIN" or "8 MIN". */
+export function fmtSpan(sec) {
+  const m = Math.max(0, Math.round(sec / 60));
+  return m >= 60 ? `${Math.floor(m / 60)} H ${String(m % 60).padStart(2, '0')} MIN` : `${m} MIN`;
+}
+
+/**
+ * Every objective with its explanation, for the panel in play and for the briefing.
+ *
+ * Two kinds read differently and are labelled differently. Most objectives are things to
+ * achieve and stay achieved. A few are conditions that must still hold at the end ("the
+ * carrier survives"): those show HOLDING or LOST, never DONE, because they can still be lost.
+ * In the briefing nothing has happened yet, so the status column is the kind instead.
+ */
+export function objectivesHtml(objectives, { live = false, timeLimit = 0, elapsed = 0 } = {}) {
+  const rows = objectives.map(o => {
+    let st, cls = '';
+    if (!live) st = o.negative ? 'HOLD' : 'ACHIEVE';
+    else if (o.negative) { st = o.done ? '● HOLDING' : '✕ LOST'; cls = o.done ? 'done' : 'lost'; }
+    else { st = o.done ? '✓ DONE' : '○ OPEN'; cls = o.done ? 'done' : ''; }
+    const kind = `${o.key ? 'Key objective' : 'Secondary'}${o.negative ? ' · must still be true at the end' : ''}`;
+    return `<div class="obj-row ${cls}"><span class="st">${st}</span><span class="tx">${o.text}</span>`
+      + (o.detail ? `<span class="dt">${o.detail}</span>` : '')
+      + `<span class="kd">${kind}</span></div>`;
+  }).join('');
+  const clock = live
+    ? `<div class="obj-clock"><span>Time remaining</span><b>${fmtSpan(timeLimit - elapsed)} of ${fmtSpan(timeLimit)}</b></div>`
+    : `<div class="obj-clock"><span>Time allowed</span><b>${fmtSpan(timeLimit)}</b></div>`;
+  return clock + rows;
+}
+
 export class Hud {
   constructor(game) {
     this.game = game;
@@ -116,6 +148,10 @@ export class Hud {
   }
 
   _bind() {
+    // The mission's own name in the top bar. It was static markup, so every mission was
+    // labelled NORTH ANCHOR.
+    const sc = this.game.world?.scenario;
+    if (sc) $('mission-name').textContent = sc.name.replace(/^OPERATION /, '');
     // Time compression
     const tc = $('tc');
     for (const s of [0, 1, 2, 4, 8, 16, 32, 64]) {
@@ -143,6 +179,9 @@ export class Hud {
     $('saves-close').onclick = () => this.closeSaves();
     $('saves-new').onclick = () => { this.game.saveGame(); this._savesBody(); };
     $('btn-saves').onclick = () => this.openSaves();
+    const seg = $('obj-seg');
+    seg.onclick = () => this.toggleObjectives();
+    seg.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.toggleObjectives(); } };
     $('eng-fire').onclick = () => this.confirmEngage();
   }
 
@@ -160,8 +199,22 @@ export class Hud {
     const pill = $('phase-pill');
     pill.textContent = m.phase;
     pill.classList.toggle('defend', m.phase === 'DEFEND');
+    // The next thing to achieve; failing that, the condition that still has to be held to the
+    // end. A mission whose only key objective is "survive" used to read "Mission objectives
+    // complete" from the first minute, which is the opposite of what it was asking.
     const next = m.objectives.find(o => !o.done && o.key);
-    $('obj-text').textContent = next ? next.text : 'Mission objectives complete';
+    const hold = next ? null : m.objectives.find(o => o.key && o.negative);
+    $('obj-hint').textContent = next || !hold ? 'Objective' : 'Hold';
+    $('obj-text').textContent = next ? next.text : hold ? hold.text : 'Mission objectives complete';
+    // Time left, beside it: the limit decided every mission and was shown nowhere.
+    const left = Math.max(0, w.scenario.timeLimit - (w.time - m.startedAt));
+    const ol = $('obj-left');
+    ol.textContent = `· ${fmtSpan(left)} LEFT`;
+    ol.classList.toggle('low', left < 0.15 * w.scenario.timeLimit);
+    if (this._objOpen) {
+      this._objTick = (this._objTick || 0) + dt;
+      if (this._objTick > 0.5) { this._objTick = 0; this._objBody(); }
+    }
     // ONE source of truth for visibility, and one unit. There were three figures
     // on screen at once — the bar derived one from visFactor, METOC quoted
     // another from the weather model, and the model itself held a third — in two
@@ -944,9 +997,10 @@ export class Hud {
     this._loadOnly = loadOnly;
     this._savesBody();
     this.game.audio?.ui('click');
+    this.game.holdTimeForPanel?.('saves');
   }
 
-  closeSaves() { $('saves-modal').classList.remove('on'); }
+  closeSaves() { $('saves-modal').classList.remove('on'); this.game.releaseTimeAfterPanel?.('saves'); }
 
   _savesBody() {
     const body = $('saves-body');
@@ -976,17 +1030,42 @@ export class Hud {
     }
   }
 
+  /**
+   * The objectives list under the top bar.
+   *
+   * It does not stop the clock: it is a glance, like the contact list, and the time remaining
+   * on it is meant to be seen counting down.
+   */
+  toggleObjectives(on = !this._objOpen) {
+    this._objOpen = on;
+    $('obj-panel').classList.toggle('on', on);
+    $('obj-caret').textContent = on ? '▴' : '▾';
+    if (on) this._objBody();
+    this.game.audio?.ui('click');
+  }
+
+  _objBody() {
+    const m = this.game.mission, w = this.game.world;
+    const key = m.objectives.filter(o => o.key);
+    $('obj-count').textContent = `${key.filter(o => o.done).length}/${key.length} KEY`;
+    $('obj-body').innerHTML = objectivesHtml(m.objectives, {
+      live: true, timeLimit: w.scenario.timeLimit, elapsed: w.time - m.startedAt,
+    });
+  }
+
   openDeck(ship) {
     this.deckShip = ship;
     document.getElementById('deck-modal').classList.add('on');
     document.getElementById('deck-ship').textContent = `${ship.name}${ship.hullNo ? ` · ${ship.hullNo}` : ''}`;
     this._deckBody();
     this.game.audio?.ui('confirm');
+    this.game.holdTimeForPanel?.('deck');
   }
 
   closeDeck() {
     this.deckShip = null;
     document.getElementById('deck-modal').classList.remove('on');
+    this.game.releaseTimeAfterPanel?.('deck');
   }
 
   /** Rebuild the dialog. Called on every deck action so timers stay live. */
@@ -1222,12 +1301,14 @@ export class Hud {
     $('eng-track').textContent = `${track.id} · ${track.label || track.classification}`;
     this._engageBody();
     this.game.audio?.ui('confirm');
+    this.game.holdTimeForPanel?.('engage');
   }
 
   closeEngage() {
     this.engage = null;
     this.game.overlay.engagePreview = null;
     $('engage-modal').classList.remove('on');
+    this.game.releaseTimeAfterPanel?.('engage');
   }
 
   _engageBody() {

@@ -154,6 +154,40 @@ html, body {
 #topbar .seg.grow { flex: 1; border-right: none; min-width: 0; overflow: hidden; }
 #topbar .seg.grow .v { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 #topbar .seg { white-space: nowrap; }
+
+/* ── objectives ───────────────────────────────────────────────────────────
+   The top bar names the next objective; clicking it opens all of them. The
+   list used to exist only in the score, so a player learned what the mission
+   wanted from the debrief. */
+#obj-seg { cursor: pointer; }
+#obj-seg:hover .v, #obj-seg:focus-visible .v { color: var(--accent); }
+#obj-seg #obj-text { flex: 0 1 auto; }
+#obj-left { color: var(--txt); font-variant-numeric: tabular-nums; }
+#obj-left.low { color: var(--warn); }
+#obj-panel {
+  position: absolute; top: 50px; right: 6px; width: min(420px, 92vw);
+  max-height: calc(100vh - 170px); overflow-y: auto; display: none; z-index: 4;
+  padding-bottom: 6px;
+}
+#obj-panel.on { display: block; }
+.obj-row {
+  display: grid; grid-template-columns: 74px 1fr; gap: 2px 10px;
+  padding: 8px 12px; border-top: 1px solid var(--line);
+  font-family: var(--mono); font-size: 11px; line-height: 1.5;
+}
+.obj-row .st { font-size: 9px; letter-spacing: .08em; padding-top: 2px; color: var(--dim); }
+.obj-row.done .st { color: var(--good); }
+.obj-row.lost .st { color: var(--danger); }
+.obj-row .tx { color: var(--txt-hi); }
+.obj-row .dt { grid-column: 2; color: var(--dim); font-size: 10px; }
+.obj-row .kd { grid-column: 2; color: var(--dim); font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+.obj-clock {
+  padding: 8px 12px; font-family: var(--mono); font-size: 11px; color: var(--txt);
+  display: flex; justify-content: space-between; gap: 10px;
+}
+.obj-clock b { color: var(--txt-hi); font-weight: 600; font-variant-numeric: tabular-nums; }
+.brief .obj-row { padding-left: 0; padding-right: 0; }
+.brief .obj-clock { padding-left: 0; padding-right: 0; }
 #topbar .brand {
   font-family: var(--sans); font-weight: 700; letter-spacing: 0.22em;
   font-size: 12px; color: var(--txt-hi);
@@ -904,6 +938,8 @@ body.cheap-ui #topbar {
   color: var(--accent); margin: 0 0 3px;
 }
 .setup-hd .sub { font-family: var(--mono); font-size: 10.5px; color: var(--muted); }
+#setup-mission { color: var(--txt); margin-top: 5px; max-width: 78ch; line-height: 1.5; }
+#setup-mission b { color: var(--accent); font-weight: 600; letter-spacing: .08em; }
 .setup-hd-r { display: flex; gap: 8px; }
 .setup-cols {
   /* min-height, not just flex-grow. The footer is fixed-size and the posture
@@ -1032,6 +1068,16 @@ body.cheap-ui #topbar {
 .mcard .mb {
   font-family: var(--mono); font-size: 10px; line-height: 1.55;
   color: var(--dim); margin-top: 7px;
+}
+/* Where the mission sits in the ladder and how long it runs; then, under the blurb, how hard. */
+.mcard .ml {
+  display: flex; justify-content: space-between; gap: 8px;
+  font-family: var(--mono); font-size: 9px; letter-spacing: .1em;
+  color: var(--txt); margin-top: 6px;
+}
+.mcard .md {
+  font-family: var(--mono); font-size: 9.5px; line-height: 1.5; font-style: italic;
+  color: var(--txt); margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--line);
 }
 
 /* ── saved watches ────────────────────────────────────────────────────────

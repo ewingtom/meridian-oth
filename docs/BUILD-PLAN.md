@@ -19,7 +19,7 @@ Status marks: `[ ]` not started, `[~]` in progress, `[x]` done, `[!]` blocked (s
 
 | Phase | What | Items | Size | Status |
 |---|---|---|---|---|
-| 1 | First ten minutes | 8 | about 4 days | in progress |
+| 1 | First ten minutes | 8 | about 4 days | 5 done, 3 blocked |
 | 2 | The debrief explains | 4 | about 5 days | not started |
 | 3 | Repeatable sorties and what they unlock | 5 | about 2 weeks | not started |
 | 4 | Only show what is known | 4 | about 2 weeks | not started |
@@ -32,25 +32,29 @@ Status marks: `[ ]` not started, `[~]` in progress, `[x]` done, `[!]` blocked (s
 
 Cheap fixes to what a newcomer meets first. None depends on anything else.
 
-- [ ] **1.1 Missions in order, with difficulty and length shown** (C4). Order the mission list easiest to hardest. Default to the first. Show each mission's existing difficulty text and its length on the card. Remember the last mission chosen.
+- [x] **1.1 Missions in order, with difficulty and length shown** (C4). Order the mission list easiest to hardest. Default to the first. Show each mission's existing difficulty text and its length on the card. Remember the last mission chosen.
   - Where: `scenarios.db.js` (order), `main.js` (`missionId` default, `_buildMissionPicker`).
   - Done when: a fresh browser opens on the shortest mission; every card shows difficulty and length; reloading keeps the last choice.
-- [ ] **1.2 The clock stops when a panel is open** (C5). Pause while the manual, the firing panel, the flight-deck panel or the save panel is open, and restore the earlier speed on close. Start each mission at 1×. Restore the earlier speed after a raid alert has slowed it.
+- [x] **1.2 The clock stops when a panel is open** (C5). Pause while the manual, the firing panel, the flight-deck panel or the save panel is open, and restore the earlier speed on close. Start each mission at 1×. Restore the earlier speed after a raid alert has slowed it.
   - Where: `main.js` (`openEncyclopedia`, the raid handler, mission start), `Hud.js` (`openEngage`, `openDeck`, `openSaves`).
   - Done when: opening any of the four panels at 32× leaves the game clock unchanged until it is closed.
-- [ ] **1.3 Objectives panel** (C6). Click the objective line to open a list of every goal with its explanation, a done mark and the time remaining. Put the same list in the briefing.
+- [x] **1.3 Objectives panel** (C6). Click the objective line to open a list of every goal with its explanation, a done mark and the time remaining. Put the same list in the briefing.
   - Where: `Hud.js` (`update`), `main.js` (`_fillBrief`), `index.html`.
   - Done when: every scored goal is visible before and during play, and the time limit counts down.
-- [ ] **1.4 Controls taught accurately** (C7). Correct the help line that says number keys set the time. Announce when a key press changes a ship's emission state.
+- [x] **1.4 Controls taught accurately** (C7). Correct the help line that says number keys set the time. Announce when a key press changes a ship's emission state.
   - Where: `main.js` (`_fillHelp`, `_key`).
-- [ ] **1.5 Setup screen shows the selected mission's objective** (C16).
+- [x] **1.5 Setup screen shows the selected mission's objective** (C16).
   - Where: `SetupScreen.js` (`draw`), the spec passed in from `main.js`.
-- [ ] **1.6 No symbol before a sensor has measured a contact** (C8). The reviewer reproduced this as a bug.
+- [!] **1.6 No symbol before a sensor has measured a contact** (C8). The reviewer reproduced this as a bug.
   - Where: `TacticalOverlay.js` (`_drawTracks`).
-- [ ] **1.7 Bearing-only contacts listed and announced like any other** (C10).
+- [!] **1.7 Bearing-only contacts listed and announced like any other** (C10).
   - Where: `Hud.js` (`_contacts`, header count), `Sensors.js` (`_contribute`).
-- [ ] **1.8 A one-line caution when firing on a poor or unidentified contact** (C15).
+- [!] **1.8 A one-line caution when firing on a poor or unidentified contact** (C15).
   - Where: `Hud.js` (`confirmEngage`).
+
+Items 1.6 to 1.8 are blocked, not started: the reply that began them on 2026-12-08 was stopped by the model safety filter, and they were not retried in that session. The reviewer's finding and suggested change for each are in `docs/REVIEW-AGAINST-REFERENCE-GAMES.md` (search for "measured" and "bearing-only").
+
+Also fixed while checking phase 1 in the running game, and not on the original list: the top bar named every mission NORTH ANCHOR; a mission whose only key objective is to survive read "Mission objectives complete" from the first minute; and the inset camera threw an error on every frame while it followed a weapon, which froze the instruments.
 
 ## Phase 2: the debrief explains
 
@@ -197,3 +201,5 @@ Most of the teaching value of a full replay for about a tenth of the work.
 ## Log
 
 Newest at the bottom. One line per item landed: date, item, commit.
+
+- 2026-12-08 · 1.1, 1.2, 1.3, 1.4, 1.5 · see the commit "Phase 1" on `real-fleets-database`

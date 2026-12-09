@@ -4,7 +4,8 @@ import {
   layoutBlue, layoutRed, countsOf,
 } from '../sim/forces.db.js';
 import { PLATFORMS } from '../sim/platforms.db.js';
-import { availableOpfor, opfor } from '../sim/opfor.js';
+import { scenarioById } from '../sim/scenarios.db.js';
+import { availableOpfor, opfor, lexicon, fmt as fill } from '../sim/opfor.js';
 
 /**
  * The pre-mission setup screen.
@@ -70,6 +71,24 @@ export class SetupScreen {
     this._posture();
     this._tally();
     this.resize();
+  }
+
+  /**
+   * Which mission this is and what it asks for, in the header.
+   *
+   * The setup screen said nothing about the mission being set up, so a player rearranged two
+   * fleets without being told what the arrangement was for. The words are filled in for the
+   * navy and the flagship currently chosen, so they change as the opposing force is edited.
+   */
+  _mission() {
+    const host = document.getElementById('setup-mission');
+    if (!host) return;
+    const def = scenarioById(this.spec.scenario);
+    const lex = lexicon(this.spec.red.nation, this.spec.red);
+    const key = def.objectives.filter(o => o.key).map(o => fill(o.text, lex));
+    const h = def.timeLimit / 3600;
+    const span = h < 2 ? `${Math.round(h * 60)} min` : `${+h.toFixed(1)} h`;
+    host.innerHTML = `<b>${def.name}</b> · up to ${span} · to win: ${key.join('; ')}.`;
   }
 
   resize() {
@@ -175,6 +194,7 @@ export class SetupScreen {
   }
 
   _columns() {
+    this._mission();                  // its wording names the classes chosen below
     const blue = document.getElementById('setup-blue');
     const red = document.getElementById('setup-red');
     blue.innerHTML = ''; red.innerHTML = '';
@@ -322,13 +342,16 @@ export class SetupScreen {
       g.fillStyle = 'rgba(150,170,150,0.30)';
       g.beginPath(); g.arc(p.px, p.py, Math.max(2, i.radius * v.ppm), 0, 7); g.fill();
     }
-    const obj = this.toPx(30000, 20000);
+    // The selected mission's own objective point, by its own name. This drew POINT OSCAR at
+    // one fixed place for all five missions, three of which have a different point.
+    const op = scenarioById(this.spec.scenario).objectivePoint || { x: 30000, z: 20000, name: 'OBJECTIVE' };
+    const obj = this.toPx(op.x, op.z);
     g.strokeStyle = 'rgba(120,230,170,0.75)'; g.lineWidth = 1.2;
     g.beginPath(); g.arc(obj.px, obj.py, 7, 0, 7); g.stroke();
     g.beginPath(); g.moveTo(obj.px - 11, obj.py); g.lineTo(obj.px + 11, obj.py);
     g.moveTo(obj.px, obj.py - 11); g.lineTo(obj.px, obj.py + 11); g.stroke();
     g.fillStyle = 'rgba(120,230,170,0.8)';
-    g.fillText('POINT OSCAR', obj.px + 12, obj.py + 3);
+    g.fillText(op.name, obj.px + 12, obj.py + 3);
 
     // Separation between the two group anchors.
     const pb = this.toPx(this.spec.blue.x, this.spec.blue.z);

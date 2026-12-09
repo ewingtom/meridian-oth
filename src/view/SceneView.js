@@ -687,7 +687,10 @@ export class SceneView {
     }
     if (pinned) {
       for (const p of pinned) {
-        if (p && p.cls && (p.alive || (p.sunkAt && world.time - p.sunkAt <= 50))) wanted.add(p);
+        // Units only. The inset can pin a weapon in flight, which has a class too but is drawn
+        // by the ordnance views; given a unit view it threw on every frame it was pinned, and
+        // a thrown frame skips the HUD update.
+        if (p && p.cls && p.ordered && (p.alive || (p.sunkAt && world.time - p.sunkAt <= 50))) wanted.add(p);
       }
     }
     for (const [u, v] of this.views) {
