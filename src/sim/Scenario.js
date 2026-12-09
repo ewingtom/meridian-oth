@@ -119,6 +119,9 @@ export function buildScenario(specOrSeed, scenarioId, nation) {
     weather: spec.weather || null,      // a lever on the setup screen; null is the usual changing weather
     // How much help the player asked for: NEWCOMER, REGULAR or PURIST. See Mission._coach.
     assist: spec.assist || 'REGULAR',
+    // A drill narrows the game to one idea (see drills.db.js). Plain data only: what the world and
+    // the interface need to know. The drill's own advice and debrief line stay on the definition.
+    drill: def.drill ? { ...def.drill } : null,
     windDir: 210 * D2R,
     datum: KESTREL.datum,
     islands: KESTREL.islands,
@@ -161,6 +164,16 @@ export function buildScenario(specOrSeed, scenarioId, nation) {
   spawnRed(world, spec, scenario, rng);
   spawnNeutrals(world, spec, scenario, rng);
   applyPosture(world, spec, scenario);
+  // What a drill fixes, whatever the opening says.
+  if (def.drill) {
+    const dr = def.drill;
+    if (dr.blueEmcon) {
+      for (const u of world.units) if (u.side === SIDE.BLUE && !u.isAir) u.setEmcon(EMCON[dr.blueEmcon]);
+    }
+    if (dr.intelAgeH !== undefined) scenario.intelBox.age = dr.intelAgeH * 3600;
+    // Where the opposing scout searches, when the drill needs him over the player's route.
+    if (spec.red.searchBox) scenario.redSearchBox = { axis: 0, ...spec.red.searchBox };
+  }
 
   return world;
 }
@@ -306,13 +319,16 @@ function spawnBlue(world, spec, scenario) {
   const nMpa = b.mpa ?? 2, nAew = b.aew ?? 1;
   const air = [];
   if (nMpa >= 1) {
+    // A drill may put her somewhere else: over the ship, so that she and the ship hear along the
+    // same line and the player has to move her to make a second one.
+    const at = b.mpaAt || { dx: -25000, dz: 55000, ox: 0, oz: 60000, r: 26000 };
     const mpa = world.spawn({
       className: 'MPA_P8', side: SIDE.BLUE, id: 'VP-71', name: 'POSEIDON 71',
-      x: b.x - 25000, z: b.z + 55000, heading: course, alt: 8000,
+      x: b.x + at.dx, z: b.z + at.dz, heading: course, alt: 8000,
       emcon: EMCON.PASSIVE, roe: ROE.TIGHT,
     });
     mpa.fuel = mpa.maxFuel * 0.86;
-    mpa.setOrbit(b.x, b.z + 60000, 26000);
+    mpa.setOrbit(b.x + at.ox, b.z + at.oz, at.r);
     air.push(mpa);
   }
   if (nMpa >= 2) {
@@ -388,7 +404,9 @@ function spawnRed(world, spec, scenario, rng) {
     world.spawn({
       className: mpaCls, side: SIDE.RED, id: `RED-MPA${i}`,
       name: callsign(mpaCls, i),
-      x: r.sag.x + rng.range(-120000, 120000), z: r.sag.z + rng.range(50000, 130000),
+      // A drill may say where he starts; otherwise somewhere behind his surface group.
+      x: r.mpaAt ? r.mpaAt.x : r.sag.x + rng.range(-120000, 120000),
+      z: r.mpaAt ? r.mpaAt.z : r.sag.z + rng.range(50000, 130000),
       heading: Math.PI, alt: 7000, emcon: EMCON.FULL, roe: ROE.TIGHT,
     });
   }
@@ -513,12 +531,17 @@ function applyPosture(world, spec, scenario) {
      */
     const target = world.blueGuide;
     let fired = 0;
+    // A drill may fix the size of the raid, so its lesson does not depend on which navy is chosen.
+    const cap = scenario.drill?.openingRounds ?? Infinity;
+    const shooters = world.redSag.filter(u => (u.cls.weapons || []).some(w => (u.mags[w.id] || 0) > 0 && weapon(w.id)?.category === 'ASM'));
+    const perShip = Number.isFinite(cap) ? Math.ceil(cap / Math.max(1, shooters.length)) : Infinity;
     for (const u of world.redSag) {
+      if (fired >= cap) break;
       const asm = (u.cls.weapons || [])
         .map(w => w.id)
         .find(id => (u.mags[id] || 0) > 0 && weapon(id)?.category === 'ASM');
       if (!asm) continue;
-      const n = Math.max(1, Math.floor((u.mags[asm] || 0) / 2));
+      const n = Math.min(perShip, cap - fired, Math.max(1, Math.floor((u.mags[asm] || 0) / 2)));
       for (let i = 0; i < n; i++) {
         const o = world.ordnance.fire(u, asm, null, { aim: { x: target.x, z: target.z } });
         if (!o) break;
@@ -602,6 +625,9 @@ export class Mission {
 
   hint(id, text, opts = {}) {
     if (this._hintsShown.has(id)) return;
+    // A drill allows only the general advice it names, and its own.
+    const dr = this.def.drill;
+    if (dr && !opts.drill && !(dr.hints || []).includes(id)) return;
     this._hintsShown.add(id);
     this.hints.push({ id, text, t: this.world.time, ...opts });
     this.world.comms.push({
@@ -633,6 +659,7 @@ export class Mission {
     for (const o of this.objectives) {
       const v = !!o.check(w, this, c);
       o.done = o.negative ? v : (o.done || v);
+      if (o.done && o.doneAt === undefined && !o.negative) o.doneAt = w.time;
     }
 
     this.phase = this.def.phase(w, this, c) || this.phase;
@@ -641,7 +668,8 @@ export class Mission {
     // purist gets none of it.
     if (w.scenario.assist !== 'PURIST') {
       this._hints(now, c.table, c.bestTq, c.sagTracks, c.inbound, c);
-      if (this.def.hints) this._missionHints(now, c);
+      if (this.def.hints === true) this._missionHints(now, c);
+      if (this.def.coach) this.def.coach(this, w, c);
     }
 
     if (this.status !== 'ACTIVE') return;

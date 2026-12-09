@@ -1,5 +1,6 @@
 import { SIDE, DOMAIN, IDENT, D2R, KNOT, WEAPONS_QUALITY_TQ } from './constants.js';
 import { layoutBlue, layoutRed } from './forces.db.js';
+import { DRILLS } from './drills.db.js';
 
 /**
  * The missions.
@@ -84,7 +85,7 @@ function redSag(x, z, courseDeg, ships) {
   return { ...a, units: layoutRed(ships, a) };
 }
 
-export const SCENARIOS = [
+export const MISSIONS = [
   // ══════════════════════════════════════════════════════════════════════════
   {
     id: 'VAMPIRE',
@@ -434,6 +435,13 @@ export const SCENARIOS = [
     },
   },
 ];
+
+/**
+ * Everything that can be played: the drills first, shortest and simplest, then the missions. A
+ * player who has never chosen starts at the top of this list, and "next" walks down it.
+ */
+export const SCENARIOS = [...DRILLS, ...MISSIONS];
+export { DRILLS };
 
 export function scenarioById(id) {
   return SCENARIOS.find(s => s.id === id) || SCENARIOS[0];

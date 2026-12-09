@@ -309,6 +309,10 @@ export class SignalSystem {
   push(o) {
     const w = this.world;
     const s = o instanceof Signal ? o : new Signal({ ...o, opened: w.time });
+    // A drill lets through only the signal kinds it names. The rest are made and dropped unseen,
+    // so whatever asked for one gets an answered signal back and carries on.
+    const allowed = w.scenario.drill?.signals;
+    if (allowed && !allowed.includes(s.kind)) { s.resolved = true; return s; }
     if (s.choices && s.deadline === null) s.deadline = w.time + (o.window || 240);
     // Tell the game a scored decision has opened, so it can give the player real
     // time to answer in — see the SIGNAL_OPENED handler in main.js.

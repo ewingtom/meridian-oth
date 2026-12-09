@@ -18,7 +18,7 @@ const ASSIST = {
 };
 import { GameAudio } from './audio/GameAudio.js';
 import { buildScenario, defaultSpec, Mission } from './sim/Scenario.js';
-import { SCENARIOS, scenarioById } from './sim/scenarios.db.js';
+import { SCENARIOS, MISSIONS, DRILLS, scenarioById, missionContext } from './sim/scenarios.db.js';
 import { availableOpfor, opfor, fmt as fill } from './sim/opfor.js';
 import { serialise, deserialise, listSaves, writeSave, deleteSave } from './sim/Save.js';
 import { SetupScreen } from './ui/SetupScreen.js';
@@ -1317,7 +1317,23 @@ class Game {
     const host = $('mission-pick');
     if (!host) return;
     host.innerHTML = '';
-    for (const d of SCENARIOS) {
+    // The drills: one row of small cards, one idea each, above the missions.
+    const drills = document.createElement('div');
+    drills.className = 'drill-row';
+    drills.innerHTML = '<div class="drill-h">Drills · one idea each, about ten minutes</div>';
+    for (const d of DRILLS) {
+      const b = document.createElement('button');
+      b.className = `mcard drill${d.id === this.missionId ? ' on' : ''}`;
+      b.innerHTML = `<div class="mt">${d.name.replace(/^DRILL \d+ · /, '')}</div>`
+        + `<div class="mg">Drill ${d.drill.order}</div>`
+        + `<div class="mb">${d.drill.idea}</div>`
+        + `<div class="mr">${cardLine(d.id)}</div>`;
+      b.title = d.blurb;
+      b.onclick = () => { this.selectMission(d.id); };
+      drills.appendChild(b);
+    }
+    host.appendChild(drills);
+    for (const d of MISSIONS) {
       const b = document.createElement('button');
       b.className = `mcard${d.id === this.missionId ? ' on' : ''}`;
       // How long it runs and how hard it is, on the card. Both were written for every mission
@@ -1326,7 +1342,7 @@ class Game {
       const length = hours < 2 ? `${Math.round(hours * 60)} MIN` : `${+hours.toFixed(1)} H`;
       b.innerHTML = `<div class="mt">${d.name.replace(/^OPERATION /, '')}</div>`
         + `<div class="mg">${d.tag}</div>`
-        + `<div class="ml"><span>${SCENARIOS.indexOf(d) + 1} OF ${SCENARIOS.length}</span><span>UP TO ${length}</span></div>`
+        + `<div class="ml"><span>${MISSIONS.indexOf(d) + 1} OF ${MISSIONS.length}</span><span>UP TO ${length}</span></div>`
         + `<div class="mb">${d.blurb}</div>`
         + (d.difficulty ? `<div class="md">${d.difficulty}.</div>` : '')
         + `<div class="mr">${cardLine(d.id)}</div>`;
@@ -1352,7 +1368,7 @@ class Game {
     let h = 2166136261;
     for (let i = 0; i < date.length; i++) { h ^= date.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
     const navies = availableOpfor();
-    const mission = SCENARIOS[dayNo % SCENARIOS.length];
+    const mission = MISSIONS[dayNo % MISSIONS.length];
     const navy = navies[dayNo % navies.length];
     const seed = (h & 0x7fffffff) || 1;
     return { date, mission, navy, seed,
@@ -1691,6 +1707,7 @@ class Game {
     const def = scenarioById(s.id);
     $('brief-body').innerHTML = `
       <div class="stamp">SECRET // ${s.name} // ${fmt.clock(this.world.time)}Z</div>
+      ${def.drill ? `<p class="drill-idea">${def.drill.idea}</p>` : ''}
       <h3>SITUATION</h3>
       ${s.briefing.map(p => `<p>${p}</p>`).join('')}
       <h3 style="margin-top:22px">OBJECTIVES</h3>
@@ -1906,7 +1923,13 @@ class Game {
       }
     }
 
+    // One line written for this mission alone, before anything general.
+    const defD = scenarioById(w.scenario.id);
+    let lead = '';
+    try { lead = defD.debriefLine ? defD.debriefLine(w, this.mission, missionContext(w, this.mission)) : ''; } catch (e) { lead = ''; }
     $('db-body').innerHTML = `
+      ${defD.drill ? `<p class="drill-idea">${defD.drill.idea}</p>` : ''}
+      ${lead ? `<p class="db-lead">${lead}</p>` : ''}
       <div class="rank ${ev.status === 'SUCCESS' ? 'good' : 'bad'}">${g.rank}</div>
       <div class="rank-pts">${g.total > 0 ? '+' : ''}${g.total} POINTS</div>
       <p class="led-note" style="text-align:center">SORTIE ${w.scenario.seed} · ${this._restored?._fromDecision ? `replayed from the decision “${this._restored._fromDecision}”` : this._stock ? 'stock setup' : 'setup edited before sailing'} · help: ${(ASSIST[w.scenario.assist] || ASSIST.REGULAR).label.toLowerCase()} · Run It Again fights exactly this sortie from the start</p>

@@ -559,6 +559,11 @@ button.act.danger:hover:not(:disabled) { background: rgba(255,95,86,0.26); color
   transition: opacity .45s ease, transform .55s cubic-bezier(.2,.8,.25,1);
 }
 .screen.hidden .screen-inner { opacity: 0; transform: translateY(-14px) scale(0.985); }
+/* The menu grew taller than most windows (navies, help, drills, missions), and a fixed screen
+   centred on the window cut it off at both ends with no way to reach the rest. It now scrolls;
+   the auto margins keep it centred whenever it does fit. */
+#screen-menu { overflow-y: auto; align-items: flex-start; }
+#screen-menu .screen-inner { max-height: none; margin: auto 0; }
 
 /* The HUD arrives the same way: panels slide in from their own edge, staggered,
    rather than the entire interface snapping into existence in one frame. */
@@ -1131,6 +1136,16 @@ body.cheap-ui #topbar {
   font-family: var(--mono); font-size: 10px; line-height: 1.55;
   color: var(--dim); margin-top: 7px;
 }
+/* The drills: five small cards in one row above the missions. */
+.drill-row { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 4px; }
+.drill-row .drill-h { grid-column: 1 / -1; font-family: var(--mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--good); }
+.mcard.drill { padding: 8px 9px; }
+.mcard.drill .mt { font-size: 10px; }
+.mcard.drill .mg { color: var(--good); }
+.mcard.drill .mb { font-size: 10px; line-height: 1.45; }
+@media (max-width: 900px) { .drill-row { grid-template-columns: repeat(2, 1fr); } }
+.drill-idea { font-family: var(--mono); color: var(--good); border-left: 2px solid var(--good); padding-left: 10px; }
+.db-lead { font-size: 13px; color: var(--txt-hi); text-align: center; }
 /* The help level: three cards in a row under the navies. */
 #assist-pick { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 22px 0 -14px; width: min(1020px, 92vw); flex: 0 0 auto; }
 .mcard.assist .mg { color: var(--good); margin-top: 0; margin-bottom: 3px; }

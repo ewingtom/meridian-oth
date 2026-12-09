@@ -679,12 +679,13 @@ export class Hud {
         sig: q('sig'), wq: q('wq'), web: q('web'), eng: q('eng'), webSig: '', chain: q('chain'), chainSig: '',
       };
 
-      const canEngage = t.identity !== IDENT.FRIEND && !t.own;
+      const noFire = (this.world.scenario.drill?.hide || []).includes('engage');
+      const canEngage = t.identity !== IDENT.FRIEND && !t.own && !noFire;
       const btn = el('button', `act${t.identity === IDENT.NEUTRAL || t.identity === IDENT.PENDING ? '' : ' danger'}`,
         `Engage ${t.id}`);
       btn.disabled = !canEngage;
       btn.onclick = () => this.openEngage(t);
-      body.appendChild(btn);
+      if (!noFire) body.appendChild(btn);
 
       // Air tasking. Only offered when there is actually a package up to task —
       // an inert button is a worse explanation of the mechanic than no button.

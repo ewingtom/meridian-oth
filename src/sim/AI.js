@@ -137,7 +137,8 @@ export class RedCommander {
       if (!u.patrol && !u.waypoints.length) {
         const box = this.world.scenario.redSearchBox;
         u.setSearchPattern(box.x, box.z, box.w, box.h, box.axis ?? 0, 62000);
-        u.setEmcon(EMCON.FULL);          // a scout that will not radiate is a tourist
+        // A scout that will not radiate is a tourist, as a rule. A drill may make him a listener.
+        u.setEmcon(EMCON[this.world.scenario.drill?.redScoutEmcon || 'FULL']);
         this.searchStarted = true;
       }
       // Once the SAG has a good track the scout closes to keep custody.
@@ -161,6 +162,9 @@ export class RedCommander {
     let policy = EMCON.PASSIVE;
     if (best && best.tq >= 2) policy = EMCON.FULL;
     if (this.world.blueStrikeDetected) policy = EMCON.FULL;
+    // A drill may hold his emissions fixed: a radar the player is meant to hear, or none at all.
+    const fixed = this.world.scenario.drill?.redEmcon;
+    if (fixed) policy = EMCON[fixed];
     if (policy !== this.emconPolicy) {
       this.emconPolicy = policy;
       this.say(policy === EMCON.FULL ? 'Hostile SAG has gone active — all radars radiating.' : 'Hostile SAG has gone quiet.', now);
@@ -283,6 +287,7 @@ export class RedCommander {
     for (const u of bombers) {
       if (u._committed) continue;
       if (!best || best.tq < 3) continue;
+      if (this.world.scenario.drill?.redHoldFire) continue;
       u._committed = true;
       u.ordered.roe = ROE.FREE;
       u.setEmcon(EMCON.PASSIVE);
@@ -313,6 +318,7 @@ export class RedCommander {
 
   _runStrike(red, now, best, targets) {
     if (!best || best.tq < WEAPONS_QUALITY_TQ) return;
+    if (this.world.scenario.drill?.redHoldFire) return;      // a drill that is not about his strike
     // Wave interval. A surface action group does not empty every launcher it
     // owns into one salvo and then sit there: it fires a wave, waits for the
     // scout's damage assessment, re-acquires and fires again. Modelling one
