@@ -103,3 +103,16 @@ This is a careful, well-hedged file. Almost every figure I re-derived (IISS Mili
 **F8 (minor, structural) — CN_UAV_BZK005 bundles an unarmed MALE (top-level hardpoints 0, armament []) with the GJ-11/GJ-21 stealth UCAV (two weapon bays, >2 t payload).** The roster defines this bundling, but a simulation that reads only the top-level fields will treat GJ-21 carrier/LHD UCAVs as unarmed. Recommend a separate roster id for GJ-11/GJ-21. Evidence: https://www.twz.com/air/china-lifts-the-veil-on-the-gj-11-mysterious-dragon-stealth-ucav
 
 Confirmed without issue: all IISS-derived inventory counts; Ka-31 radar and performance set; Ka-28 airframe data; Z-18F MTOW, speed, range and sonobuoys; Z-20F KD-10 load and sonobuoy launcher; WZ-7 performance and counts; BZK-005 and TB-001 specifications; GJ-11 bays; WZ-8 speed, ceiling and range spreads, including the reasoned rejection of Wikipedia's 8,000 km.
+
+## Resolution
+
+Fix pass 2026-12-08. Re-opened Huitong Helicopters III and II, Naval Technology's ASW helicopter feature, and English Wikipedia's Harbin Z-20 page with WebFetch. None of the findings had been applied before this pass. Validator after the fix: 0 errors, 0 warnings.
+
+- **F1: recorded as a range.** Huitong says the Z-18F's four fuselage pylons carry "up to two" Yu-7A or Yu-12 torpedoes. Naval Technology says four Yu-7 or YJ-9. The value stays at 4 with min 2 and max 4, confidence drops from medium to low, and the note now cites both sources and names the Yu-12 (it no longer says "possibly Yu-7K").
+- **F2: accepted.** Z-9C range_km (427) and endurance_h (2.27) are now low confidence with estimate=true. The notes say both figures come from the export Z-9EC.
+- **F3: accepted.** The Ka-28 note now cites the 6-8 PLAB-250-120 count to Huitong only and marks it as historical (Huitong says "used to carry"). It also says Naval Technology names PLAB-250-120 and OMAB bombs but gives no count.
+- **F4: accepted.** The Z-20F torpedo count of 2 is now cited to Huitong as stated: up to 2 Yu-12 on the rear pylons. estimate=false, confidence stays low. The weapon is still recorded under CN_TORP_YU7 because the roster has no Yu-12 id, and no source I opened links the Yu-12 to the Yu-11. The armament note now records Huitong's alternative load of up to 8 H-1 depth charges. There is no armament line for them because the roster has no id for a Chinese air-dropped depth charge.
+- **F5: accepted.** Wikipedia's 560 km "combat range" moved from ferry_range_km to range_km (min 460 from Chinese Wikipedia is kept). ferry_range_km is now null.
+- **F6: rejected.** Huitong explicitly states "4 pylons installed on both sides of fuselage", so the four-station count is supported by a cited source. Confidence stays medium. The note now says the station count comes from Huitong and that Naval Technology gives only the load.
+- **F7: rejected (the note is supported).** Huitong lists six Z-18A code numbers (05, 07, 08, 09, 10, 12) and says at least three Z-18J are on Liaoning. The note now gives the code numbers and says Huitong states no total.
+- **F8: rejected for this file.** The MALE / GJ-11 bundling under CN_UAV_BZK005 is set by roster.json, which this pass may not edit. Splitting GJ-11/GJ-21 into its own id is a roster-level change to raise separately.

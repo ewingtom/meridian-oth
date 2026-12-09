@@ -36,13 +36,13 @@
           "range_km": {
             "value": 650,
             "unit": "km",
-            "confidence": "low",
+            "confidence": "medium",
             "estimate": true,
             "sources": [
               "radartutorial-an-apy-9",
               "wiki-an-apy-9"
             ],
-            "note": "Same 350 NM headline figure; no source opened ties it to a target size."
+            "note": "Same 350 NM headline figure as instrumented_range_km (same confidence); no source opened ties it to a target size."
           }
         },
         {
@@ -123,13 +123,14 @@
       "fitted_to": [
         "US_AEW_E2D"
       ],
-      "notes": "What it is: the only UHF-band airborne early warning radar in US service, carried solely by the E-2D. UHF gives long range and (reportedly) better returns from fighter-sized low-observable shapes than higher bands, at the cost of coarse angular resolution; the makers claim STAP and electronic scanning recover enough precision for the track to be passed over CEC as fire-control-quality data. Breaking Defense quotes the E-2D training officer that it detects \"very small contacts, air and surface, over land, over water\" and that the E-2D's place in NIFC-CA rests on that precision. Employment: one E-2D is normally the central node of the carrier strike group air picture; five E-2Ds per carrier replaced four E-2Cs (2014 plan). Breaking Defense (2014) gives about five hours aloft on internal fuel; Wikipedia says aerial refuelling (first delivered 2019, standard from the 46th aircraft, earlier aircraft to be retrofitted) doubles time on station to five hours and stretches total mission time from four to seven hours. Numbers: Navy plan of record was 75 aircraft in 2014; Wikipedia lists 88 E-2Ds built (all customers) and Northrop Grumman says about 70 are supporting operations. Limitations a designer should model: (1) it is a single, non-stealthy, high-value turboprop that must stay well back from the threat and is the obvious first target of a long-range counter-air shot; (2) coverage is horizon-limited against sea-skimmers and depends on the orbit position relative to the threat axis; (3) the 6 rpm rotation gives a 10 s revisit outside the electronically scanned sector; (4) everything it contributes to distant shooters travels over CEC / Link 16 / TTNT, so its value degrades with datalink jamming or emission control; (5) no ECCM detail is public beyond the statement that STAP is used to suppress jamming, clutter and interference. No combat-performance data for the radar is public.",
+      "notes": "What it is: the only UHF-band airborne early warning radar in US service, carried solely by the E-2D. UHF gives long range and (reportedly) better returns from fighter-sized low-observable shapes than higher bands, at the cost of coarse angular resolution; the makers claim STAP and electronic scanning recover enough precision for the track to be passed over CEC as fire-control-quality data. Breaking Defense quotes the E-2D training officer that it detects \"very small contacts, air and surface, over land, over water\" and that the E-2D's place in NIFC-CA rests on that precision. Employment: one E-2D is normally the central node of the carrier strike group air picture; five E-2Ds per carrier replaced four E-2Cs (2014 plan). Breaking Defense (2014) gives about five hours aloft on internal fuel; Wikipedia says aerial refuelling (prototype first flew with the probe December 2016; first refuelling-capable E-2D delivered to VAW-120 on 9 September 2019 per The War Zone; standard from the 46th aircraft, earlier aircraft to be retrofitted) doubles time on station to five hours and stretches total mission time from four to seven hours. Numbers: Navy plan of record was 75 aircraft in 2014; Wikipedia lists 88 E-2Ds built (all customers) and Northrop Grumman says about 70 are supporting operations. Limitations a designer should model: (1) it is a single, non-stealthy, high-value turboprop that must stay well back from the threat and is the obvious first target of a long-range counter-air shot; (2) coverage is horizon-limited against sea-skimmers and depends on the orbit position relative to the threat axis; (3) the 6 rpm rotation gives a 10 s revisit outside the electronically scanned sector; (4) everything it contributes to distant shooters travels over CEC / Link 16 / TTNT, so its value degrades with datalink jamming or emission control; (5) no ECCM detail is public beyond the statement that STAP is used to suppress jamming, clutter and interference. No combat-performance data for the radar is public.",
       "sources": [
         "wiki-an-apy-9",
         "radartutorial-an-apy-9",
         "ng-e2d-advanced-hawkeye",
         "wiki-e2-hawkeye",
-        "breakingdefense-e2d-ioc-2014"
+        "breakingdefense-e2d-ioc-2014",
+        "twz-e2d-ar-delivery-2019"
       ]
     },
     {
@@ -140,7 +141,7 @@
       "nato_name": null,
       "display_name": "AN/APY-10 maritime surveillance radar and AN/APS-154 AAS (P-8A)",
       "manufacturer": "Raytheon (RTX)",
-      "technology": "APY-10: mechanically scanned nose-mounted multi-mode maritime/littoral/overland surveillance radar, a development of the AN/APS-137 family (redesignated from APS-137D(V)5 in June 2006). APS-154 AAS: separate double-sided active electronically scanned array (AESA), externally attached to selected P-8As, successor to the classified AN/APS-149 LSRS carried by a few P-3Cs.",
+      "technology": "APY-10: mechanically scanned nose-mounted multi-mode maritime/littoral/overland surveillance radar, a development of the AN/APS-137 family (the P-8A radar received the new AN/APY-10 nomenclature in June 2006; Raytheon said it had all the APS-137's capabilities but had been extensively modified). APS-154 AAS: separate double-sided active electronically scanned array (AESA), externally attached to selected P-8As, successor to the classified AN/APS-149 LSRS carried by a few P-3Cs.",
       "band": "X (stated by Wikipedia for the APS-137 predecessor; the APY-10's own band is not stated in the sources opened). APS-154 band not public.",
       "role": "Primary surface-search, periscope-detection, imaging and navigation/weather radar of the P-8A. The APS-154 adds wide-area moving-target indication and SAR/ISAR imaging on both sides of the aircraft for littoral surveillance and stand-off weapon targeting.",
       "modes": [
@@ -202,11 +203,11 @@
         "value": 0.9,
         "unit": "m",
         "confidence": "low",
-        "estimate": false,
+        "estimate": true,
         "sources": [
           "wiki-an-apy-10"
         ],
-        "note": "Wikipedia gives 0.9 m (3.0 ft) SAR/ISAR resolution for the predecessor AN/APS-137, not for the APY-10 itself; the APY-10 is described only as offering \"several resolutions\". Treat as an indicative floor for the family, not an APY-10 specification."
+        "note": "Wikipedia gives 0.9 m (3.0 ft) SAR/ISAR resolution for the predecessor AN/APS-137, not for the APY-10 itself; the APY-10 is described only as offering \"several resolutions\". Marked estimate=true because it is carried over from the predecessor: treat as an indicative figure for the family, not an APY-10 specification."
       },
       "associated_systems": [
         {
@@ -258,7 +259,8 @@
         "wiki-an-apy-10",
         "navaltech-p8a-poseidon",
         "wiki-an-aps-154",
-        "wiki-p8-poseidon"
+        "wiki-p8-poseidon",
+        "defencetalk-apy10-nomenclature-2006"
       ]
     },
     {
@@ -380,12 +382,15 @@
       "area_coverage_km2_per_24h": {
         "value": 7000000,
         "unit": "km2",
+        "min": 7000000,
+        "max": 10360000,
         "confidence": "low",
         "estimate": false,
         "sources": [
-          "wiki-mq4c-triton"
+          "wiki-mq4c-triton",
+          "ng-mq4c-triton"
         ],
-        "note": "Wikipedia (citing a 2014 Foxtrot Alpha article): can survey 2,700,000 sq mi (7,000,000 km2) of sea, shoreline or land in a 24-hour period. Single secondary source; not confirmed by the manufacturer page opened."
+        "note": "Wikipedia (citing a 2014 Foxtrot Alpha article): can survey 2,700,000 sq mi (7,000,000 km2) of sea, shoreline or land in a 24-hour period. Northrop Grumman's Triton page headlines \"4M Sq. Miles Monitored\" (about 10,360,000 km2, roughly 48% higher) and says Triton \"sees an area larger than the United States in a single flight\"; the manufacturer does not state the time basis explicitly, but the context is a single 24-plus-hour sortie. Min/max span the two figures; the lower, per-24-hour figure is kept as the value because its time basis is explicit. Both are marketing/secondary figures, so confidence stays low."
       },
       "area_coverage_km2_per_sweep": {
         "value": 5200,
@@ -491,13 +496,16 @@
         "range_nm": {
           "value": 7400,
           "unit": "nm",
+          "min": 7400,
+          "max": 9950,
           "confidence": "high",
           "estimate": false,
           "sources": [
             "ng-mq4c-triton",
-            "navaltech-mq4c-triton"
+            "navaltech-mq4c-triton",
+            "wiki-mq4c-triton"
           ],
-          "note": "Operational range 7,400 nm (manufacturer; Naval Technology, which also lists a 9,950 nm maximum unrefuelled range)."
+          "note": "Operational range 7,400 nm (Northrop Grumman; Naval Technology). Naval Technology also lists a 9,950 nm maximum unrefuelled range and Wikipedia's specifications give 8,200 nmi; min/max span the published figures. The 7,400 nm value is kept because the manufacturer and an independent reference agree on it; the higher figures appear to be different measures (maximum unrefuelled/ferry-type range)."
         },
         "aircraft_per_orbit": {
           "value": 4,
@@ -551,7 +559,7 @@
       "display_name": "EA-18G Growler airborne electronic attack suite (ALQ-218 / ALQ-99 / NGJ)",
       "manufacturer": "Northrop Grumman (ALQ-218); EDO Corporation named by Naval Technology as ALQ-99 supplier; Raytheon/RTX (ALQ-249 NGJ-MB, ALQ-227); L3Harris (NGJ-LB, in development)",
       "technology": "Passive wideband RF receiver (radar warning / ESM / ELINT) with antennas in wingtip pods, on the nose sides, engine bays and aft of the cockpit for 360-degree azimuth cover, processing on a pallet in the former gun bay; cues podded high-power stand-off jammers (legacy ALQ-99 with ram-air turbines; ALQ-249 with multiple AESA arrays).",
-      "band": "ALQ-218 frequency coverage not public. ALQ-99 jams roughly 64 MHz to 20 GHz across ten bands; NGJ-MB reportedly 2-6 GHz; NGJ-LB (in development) expected to cover the low band below about 2 GHz.",
+      "band": "ALQ-218 frequency coverage not public. ALQ-99 jams roughly 64 MHz to 20 GHz across ten bands; NGJ-MB reportedly 2-6 GHz (Wikipedia); NGJ-LB (in development) expected to cover the low band below about 2 GHz.",
       "role": "Detect, identify, precisely locate and target radar and communications emitters, then suppress them by stand-off, escort or modified-escort jamming and by cueing anti-radiation missiles; the US joint force's only dedicated tactical airborne electronic attack capability.",
       "instrumented_range_km": {
         "value": null,
@@ -581,7 +589,7 @@
             "confidence": "low",
             "estimate": true,
             "sources": [],
-            "note": "No public figure. Navy and RTX say only that NGJ-MB works at \"significantly enhanced ranges\" with \"drastic increases in power\" over the ALQ-99. GAO describes the NGJ's primary role as suppressing enemy air defences from outside the range of known surface-to-air missiles."
+            "note": "No public figure. The Aviationist (January 2025) reports RTX describing NGJ-MB as \"operating at significantly enhanced ranges\" and the Navy citing \"drastic increases in power\" over legacy systems; no number is given. GAO describes the NGJ's primary role as suppressing enemy air defences from outside the range of known surface-to-air missiles."
           }
         }
       ],
@@ -683,7 +691,7 @@
               "aviationist-ngj-mb-ioc-2025",
               "wiki-next-generation-jammer"
             ],
-            "note": "Reported, not officially stated: NGJ-MB \"reportedly operates from 2-6 GHz\". RTX says only that the arrays \"radiate in the mid-band frequency range\". A funded engineering change (September 2024) and an NGJ-MB Extended contract are to stretch coverage upward against an emergent higher-frequency threat."
+            "note": "Not officially stated. Wikipedia: NGJ-MB \"reportedly operates from 2-6 GHz\". The Aviationist defines the mid-band section of the threat spectrum the NGJ family is divided into as 2 GHz to 6 GHz (a definition of the band the pod is aimed at, not a measured pod specification). RTX says only that the arrays \"radiate in the mid-band frequency range\". A funded engineering change (September 2024) and an NGJ-MB Extended contract are to stretch coverage upward against an emergent higher-frequency threat."
           },
           "frequency_max_mhz": {
             "value": 6000,
@@ -735,14 +743,13 @@
           "frequency_min_mhz": {
             "value": 100,
             "unit": "MHz",
-            "min": 100,
-            "max": 509,
             "confidence": "low",
             "estimate": true,
             "sources": [
-              "wiki-next-generation-jammer"
+              "wiki-next-generation-jammer",
+              "aviationist-ngj-mb-ioc-2025"
             ],
-            "note": "Wikipedia: \"expected to operate from 0.1-2 GHz\". The Aviationist instead gives 509 MHz to 18 GHz for the NGJ family as a whole. Neither is an official figure."
+            "note": "Wikipedia: \"expected to operate from 0.1-2 GHz\". The Aviationist likewise gives the low-band section as \"100 MHz to 2 GHz\" (its separate 509 MHz to 18 GHz figure describes the whole NGJ family, not the low-band pod). Neither is an official figure."
           },
           "frequency_max_mhz": {
             "value": 2000,
@@ -750,7 +757,8 @@
             "confidence": "low",
             "estimate": true,
             "sources": [
-              "wiki-next-generation-jammer"
+              "wiki-next-generation-jammer",
+              "aviationist-ngj-mb-ioc-2025"
             ],
             "note": "See frequency_min_mhz."
           },
@@ -870,11 +878,12 @@
           "min": 1996,
           "max": 2000,
           "confidence": "low",
-          "estimate": false,
+          "estimate": true,
           "sources": [
-            "jhuapl-cec-1995"
+            "jhuapl-cec-1995",
+            "fas-cec"
           ],
-          "note": "The 1995 APL article gives IOC \"scheduled for 1996\" after a 1994-95 Mediterranean trial deployment; FAS, written later, says production installations began operational tests in early 1998 with operational evaluation expected in 2000. No after-the-fact IOC date was confirmed in the sources opened, so treat real fleet capability as dating from about 2000 rather than 1996."
+          "note": "Planned date, not a confirmed achieved IOC: the 1995 APL article gives IOC \"scheduled for 1996\" after a 1994-95 Mediterranean trial deployment; FAS, written later, says production installations began operational tests in early 1998 with operational evaluation expected in 2000. No after-the-fact IOC date was confirmed in the sources opened, so treat real fleet capability as dating from about 2000 rather than 1996."
         }
       },
       "link16_parameters": {
@@ -968,7 +977,7 @@
         "milestones": [
           "May 2009: an E-2D used CEC to cue an SM-6, fired from another platform, against an overland cruise-missile target",
           "18-20 June 2014: USS John Paul Jones fired four SM-6; event NIFC-CA AS-02A was the then-longest surface-to-air engagement in naval history (range not released)",
-          "October 2014: USS Chancellorsville twice destroyed targets (a GQM-163A and a BQM-74E) with SM-6 using only data from USS Sampson, the first engage-on-remote with a surface-ship spotter; the shooter's own radar saw the target only for a fraction of a second at the end and the missile finished on its active seeker",
+          "October 2014: USS Chancellorsville twice destroyed targets (a GQM-163A supersonic and a BQM-74E subsonic target, per Raytheon) with SM-6 using only data from USS Sampson, the first engage-on-remote with a surface-ship spotter; the shooter's own radar saw the target only for a fraction of a second at the end and the missile finished on its active seeker",
           "January 2016: SM-6 over-the-horizon engage-on-remote shots supported by CEC set new maximum down-range and cross-range intercepts; record broken again in September 2016",
           "September 2016: F-35 targeting data relayed over MADL through a ground station to an Aegis system for an SM-6 launch",
           "November 2022: Japanese destroyers Maya and Haguro, both CEC-fitted, conducted a CEC engage-on-remote during US-Japan tests"
@@ -980,7 +989,8 @@
           "wiki-e2-hawkeye",
           "wiki-madl",
           "defensenews-japan-cec-2022",
-          "breakingdefense-e2d-ioc-2014"
+          "breakingdefense-e2d-ioc-2014",
+          "raytheon-sm6-eor-2014"
         ]
       },
       "fitted_to": [
@@ -1007,7 +1017,8 @@
         "wiki-jtids",
         "wiki-madl",
         "wiki-e2-hawkeye",
-        "defensenews-japan-cec-2022"
+        "defensenews-japan-cec-2022",
+        "raytheon-sm6-eor-2014"
       ]
     },
     {
@@ -1172,7 +1183,7 @@
         {
           "name": "Commercial RF geolocation (HawkEye 360)",
           "type": "Commercial ELINT / RF mapping",
-          "description": "Clusters of three satellites trilaterate RF emitters, including ship navigation radars and radios, and match emissions to vessel identities to expose ships that have switched off AIS. NRO study contract awarded December 2019; a US Foreign Military Sale of HawkEye 360 technology for Indo-Pacific maritime domain awareness was approved in May 2025.",
+          "description": "Clusters of three satellites trilaterate RF emitters, including ship navigation radars and radios, and match emissions to vessel identities to expose ships that have switched off AIS. NRO study contract awarded December 2019; a US Foreign Military Sale of HawkEye 360 technology to India, for Indo-Pacific maritime domain awareness, was approved in May 2025.",
           "satellites_on_orbit": {
             "value": 45,
             "unit": "count",
@@ -1181,7 +1192,7 @@
             "sources": [
               "wiki-hawkeye-360"
             ],
-            "note": "Wikipedia, as of November 2026: 16 clusters launched, 45 satellites in orbit."
+            "note": "Wikipedia, as of November 2026: 16 clusters launched, 45 satellites in orbit. The same page's launch table lists 16 three-satellite clusters, which would imply 48, so the count is soft."
           },
           "orbit_altitude_km": {
             "value": 500,
@@ -1683,6 +1694,35 @@
       "accessed": "2026-12-04",
       "type": "encyclopedia",
       "reliability": "C"
+    },
+    {
+      "id": "twz-e2d-ar-delivery-2019",
+      "title": "Navy Training Squadron Receives First E-2D Hawkeye With New Aerial Refueling Capability",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/29819/navy-training-squadron-receives-first-e-2d-hawkeye-with-new-aerial-refueling-capability",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "defencetalk-apy10-nomenclature-2006",
+      "title": "Raytheon P-8A MMA Radar Receives New AN/APY-10 Nomenclature",
+      "publisher": "Defence Talk",
+      "url": "https://www.defencetalk.com/raytheon-p-8a-mma-radar-receives-new-anapy-10-nomenclature-6384",
+      "published": "2006-06-09",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "raytheon-sm6-eor-2014",
+      "title": "Raytheon SM-6s intercept targets in 'engage on remote' tests",
+      "publisher": "Raytheon (PR Newswire)",
+      "url": "https://prnewswire.com/news-releases/raytheon-sm-6s-intercept-targets-in-engage-on-remote-tests-523540582.html",
+      "published": "2014-10-24",
+      "accessed": "2026-12-08",
+      "type": "manufacturer",
+      "reliability": "A"
     }
   ]
 }

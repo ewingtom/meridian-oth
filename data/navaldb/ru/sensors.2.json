@@ -130,22 +130,16 @@
     "note": "40-960 m depending on range scale; value is the finest."
    },
    "fitted_to": [
-    "RU_FFG_GRIGOROVICH",
-    "RU_PCG_TARANTUL"
+    "RU_FFG_GRIGOROVICH"
    ],
    "fit_notes": [
     {
      "platform_id": "RU_FFG_GRIGOROVICH",
      "count": 1,
      "note": "Listed as 3Ts-25E / 3Ts-25EK (Garpun-B) on Project 11356R (RussianShips.info; Wikipedia ship article). Provides target designation for Kalibr-NK."
-    },
-    {
-     "platform_id": "RU_PCG_TARANTUL",
-     "count": 1,
-     "note": "Russian Wikipedia: only the first Project 1241 boats (lead boat R-5 onward) and all export boats carried Garpun / Garpun-E; later Russian Project 12411 / 12411T boats carry the Monolit complex instead. Treat Garpun on surviving Russian Tarantuls as the exception, not the rule."
     }
    ],
-   "notes": "ROSTER NAME CHECK: 'Garpun-B' (3Ts-25, export 3Ts-25E, by Granit-Electron) and 'Garpun-Bal' are close relatives; Garpun-Bal is the version married to the Kh-35 Uran ship system (e.g. Indian Kora/Khukri classes, Indian Delhi class per secondary sources). The Russian 3K60 Bal COASTAL system does not use Garpun-Bal - it uses its own Monolit-B coastal radar (Army Recognition gives ~100 km active / ~450 km passive for the Bal complex's radar), so do not model Bal batteries with this entry. English Wikipedia's list of NATO names labels Plank Shave a 'long-range air search radar'; this is wrong - the manufacturer describes a surface (and 'partly air') target-designation set, and Military Periscope dates IOC to 1979 on the Tarantul I. Wikipedia also lists Garpun-B for the Steregushchiy class, but RussianShips.info lists Furke-2 + 5P-20K Monument for Project 20380 and no Garpun - that fit is not recorded here. EMPLOYMENT: the key game behaviour is the dual channel. Under normal conditions the active channel sees a large ship only out to ~35-45 km (horizon-limited); the long ranges come from surface ducting (up to 250 km) or from the passive channel, which can detect and bearing an emitting ship far beyond the horizon (50-500 km depending on emitter) and classify it from a 1,000-entry library. A ship that keeps its radars silent denies the passive channel. Passive-only fixes carry 5-20% range error, so a long-range Uran/Kalibr shot cued this way relies on the missile seeker's search pattern. All figures are export-brochure figures (3Ts-25E); domestic Garpun-B performance is not published.",
+   "notes": "ROSTER NAME CHECK: 'Garpun-B' (3Ts-25, export 3Ts-25E, by Granit-Electron) and 'Garpun-Bal' are close relatives; Garpun-Bal is the version married to the Kh-35 Uran ship system (e.g. Indian Kora/Khukri classes, Indian Delhi class per secondary sources). The Russian 3K60 Bal COASTAL system does not use Garpun-Bal - it uses its own Monolit-B coastal radar (Army Recognition gives ~100 km active / ~450 km passive for the Bal complex's radar), so do not model Bal batteries with this entry. English Wikipedia's list of NATO names labels Plank Shave a 'long-range air search radar'; this is wrong - the manufacturer describes a surface (and 'partly air') target-designation set, and Military Periscope dates IOC to 1979 on the Tarantul I. Wikipedia also lists Garpun-B for the Steregushchiy class, but RussianShips.info lists Furke-2 + 5P-20K Monument for Project 20380 and no Garpun - that fit is not recorded here. EMPLOYMENT: the key game behaviour is the dual channel. Under normal conditions the active channel sees a large ship only out to ~35-45 km (horizon-limited); the long ranges come from surface ducting (up to 250 km) or from the passive channel, which can detect and bearing an emitting ship far beyond the horizon (50-500 km depending on emitter) and classify it from a 1,000-entry library. A ship that keeps its radars silent denies the passive channel. Passive-only fixes carry 5-20% range error, so a long-range Uran/Kalibr shot cued this way relies on the missile seeker's search pattern. All figures are export-brochure figures (3Ts-25E); domestic Garpun-B performance is not published. TARANTUL: not linked to RU_PCG_TARANTUL. Russian Wikipedia (Project 1241) says only the first boats (from lead boat R-5) and the export boats carried Garpun / Garpun-E; the Russian 12411-T boats carry the Monolit(-T) complex, which this database models under the Mineral/Band Stand entry in ru/sensors.1.json.",
    "sources": [
     "keyaero-roe-3ts25e",
     "roe-3ts25e",
@@ -176,13 +170,13 @@
    "instrumented_range_km": {
     "value": 60,
     "unit": "km",
-    "confidence": "medium",
+    "confidence": "low",
     "estimate": false,
     "sources": [
      "roe-puma-5p10e",
      "wiki-talwar-class"
     ],
-    "note": "5P-10E 'detects targets at ranges up to 60 km' (Rosoboronexport catalogue text as shown in search results; the page itself could not be opened because of a TLS certificate error) and 'maximum detection range of 60 km' (Wikipedia, Talwar class). Target size not specified."
+    "note": "5P-10E 'detects targets at ranges up to 60 km' (Rosoboronexport catalogue text as shown in search results; the page itself could not be opened because of a TLS certificate error) and 'maximum detection range of 60 km' (Wikipedia, Talwar class). Target size not specified. Confidence lowered to low (2026-12-08): the Rosoboronexport page still cannot be opened, so the only verifiable support is a C-grade encyclopedia."
    },
    "range_vs_targets": [
     {
@@ -190,13 +184,13 @@
      "range_km": {
       "value": 60,
       "unit": "km",
-      "confidence": "medium",
+      "confidence": "low",
       "estimate": false,
       "sources": [
        "roe-puma-5p10e",
        "wiki-talwar-class"
       ],
-      "note": "No target RCS stated."
+      "note": "No target RCS stated. Low: Rosoboronexport page unverifiable (TLS error); Wikipedia (Talwar class) is the only source opened."
      }
     },
     {
@@ -309,7 +303,7 @@
      "note": "LEGACY: MR-145 Lev-218-100 for the AK-100 (RussianShips.info)."
     }
    ],
-   "notes": "ROSTER NAME CHECK: the roster pairs '5P-10 Puma' with 'MR-184 Lev (Kite Screech)'. These are different generations: MR-184 Lev-218 (NATO Kite Screech-B, KB Ametist, c.1980) is the legacy AK-130 director on Sovremenny/Slava/Kirov; 5P-10 Puma (Ratep) is its replacement on post-2000 ships. Wikipedia's NATO-name list ties Kite Screech to MR-184 (it says for the AK-100, while the AK-130 article and NavWeaps tie MR-184 to the AK-130 - the AK-100 used MR-114/MR-145 Lev variants). This entry carries both, with platform-specific fit notes; the sim should treat Puma (phased array, 4 tracks, 60 km) and Lev (2 tracks, 40 km tracking) as different performance sets. EMPLOYMENT: Puma is the gun director for the medium-calibre gun's anti-ASCM role and for surface/shore fire; it works autonomously with laser and TV backups, so it remains usable under heavy radar jamming or EMCON (TV/laser only). It does not cue missiles. On Gremyashchiy (20385) the gun is directed through the Zaslon multifunction radar instead. All Puma figures are export (5P-10E) catalogue figures of medium confidence; MR-184 figures are from secondary references.",
+   "notes": "ROSTER NAME CHECK: the roster pairs '5P-10 Puma' with 'MR-184 Lev (Kite Screech)'. These are different generations: MR-184 Lev-218 (NATO Kite Screech-B, KB Ametist, c.1980) is the legacy AK-130 director on Sovremenny/Slava/Kirov; 5P-10 Puma (Ratep) is its replacement on post-2000 ships. Wikipedia's NATO-name list ties Kite Screech to MR-184 (it says for the AK-100, while the AK-130 article and NavWeaps tie MR-184 to the AK-130 - the AK-100 used MR-114/MR-145 Lev variants). This entry carries both, with platform-specific fit notes; the sim should treat Puma (phased array, 4 tracks, 60 km) and Lev (2 tracks, 40 km tracking) as different performance sets. EMPLOYMENT: Puma is the gun director for the medium-calibre gun's anti-ASCM role and for surface/shore fire; it works autonomously with laser and TV backups, so it remains usable under heavy radar jamming or EMCON (TV/laser only). It does not cue missiles. On Gremyashchiy (20385) the gun is directed through the Zaslon multifunction radar instead. All Puma figures are export (5P-10E) catalogue figures, held at low confidence until the Rosoboronexport page can be opened; MR-184 figures are from secondary references.",
    "sources": [
     "roe-puma-5p10e",
     "wiki-talwar-class",
@@ -425,13 +419,13 @@
    },
    "fitted_to": [
     "RU_CG_SLAVA",
-    "RU_CGN_KIROV",
     "RU_DDG_UDALOY",
     "RU_DDG_UDALOY_MOD",
     "RU_DDG_SOVREMENNY",
     "RU_CV_KUZNETSOV",
     "RU_FFG_GRIGOROVICH",
     "RU_FSG_STEREGUSHCHIY",
+    "RU_FSG_GREMYASHCHIY",
     "RU_FSG_KARAKURT",
     "RU_FSG_NANUCHKA",
     "RU_FF_GRISHA"
@@ -441,11 +435,6 @@
      "platform_id": "RU_CG_SLAVA",
      "count": 2,
      "note": "2 x MR-123 Vympel-A; replaced by MR-123-02/3 Bagira on Varyag (2006-07)."
-    },
-    {
-     "platform_id": "RU_CGN_KIROV",
-     "count": 4,
-     "note": "4 x MR-123 on Project 1144/11442 hulls that retained AK-630 (not on 802/803 per RussianShips.info)."
     },
     {
      "platform_id": "RU_DDG_UDALOY",
@@ -469,13 +458,18 @@
     },
     {
      "platform_id": "RU_FFG_GRIGOROVICH",
-     "count": 2,
-     "note": "MR-123-02 listed for the AK-630M (RussianShips.info); the class's close-in guns are AK-630M-based."
+     "count": 1,
+     "note": "LOW CONFIDENCE. RussianShips.info (Project 11356) reads 'from No.01354 - 2x6 30 mm AK-630M - MR-123-02 Vympel fire control system'; 'from' means yard 01354 onward, which takes in the Russian 11356R hulls (01357 onward) as well as the Indian ones, but the page is a C-grade aggregator with garbled hull columns. English Wikipedia (class article) confirms 2 x AK-630 but lists no MR-123. Count set to 1 (the A-213 Vympel-A standard of one director laying two mounts); the earlier count of 2 had no source."
     },
     {
      "platform_id": "RU_FSG_STEREGUSHCHIY",
      "count": 1,
      "note": "MR-123-02 Sfera for the 2 x AK-630M (RussianShips.info)."
+    },
+    {
+     "platform_id": "RU_FSG_GREMYASHCHIY",
+     "count": 1,
+     "note": "LOW CONFIDENCE. RussianShips.info lists '2x6 30 mm AK-630M-6 - MR-123-02 Sfera fire control system' for Projects 20380/20385 with no 20385 exception (unlike the Puma-02 line, which is marked 'Project 20385 - without fire control system')."
     },
     {
      "platform_id": "RU_FSG_KARAKURT",
@@ -493,7 +487,7 @@
      "note": "MR-123 Vympel-A for the AK-176 and AK-630M on 1124M; MPK-7 received Bagira in 2022."
     }
    ],
-   "notes": "The standard Soviet/Russian gun director for 30 mm and 76 mm guns from the late 1970s; very widely fitted. Military Periscope and Wikipedia confirm Bass Tilt = MR-123. The Bagira (MR-123-02/3) is the modernised version now going onto refitted and new small combatants. EMPLOYMENT: short-range last-ditch defence; envelope ~4 km against air targets. Because a director lays two mounts on the SAME target, a ship's number of simultaneous CIWS engagements equals its number of directors (e.g. Kuznetsov 3, Slava 2), not its number of mounts - this matters for saturation modelling. TV channel gives a passive (EMCON) tracking option at shorter range. Fit not verified for Tarantul, Buyan-M (has AK-630M-2 Duet, director not confirmed), Ropucha or Ivan Gren, so those are not listed. Figures come from secondary sources only (low confidence).",
+   "notes": "The standard Soviet/Russian gun director for 30 mm and 76 mm guns from the late 1970s; very widely fitted. Military Periscope and Wikipedia confirm Bass Tilt = MR-123. The Bagira (MR-123-02/3) is the modernised version now going onto refitted and new small combatants. EMPLOYMENT: short-range last-ditch defence; envelope ~4 km against air targets. Because a director lays two mounts on the SAME target, a ship's number of simultaneous CIWS engagements equals its number of directors (e.g. Kuznetsov 3, Slava 2), not its number of mounts - this matters for saturation modelling. TV channel gives a passive (EMCON) tracking option at shorter range. Not fitted to RU_CGN_KIROV (Pyotr Velikiy, hull 803): RussianShips.info lists 4 x MR-123 for Project 11442 'not on 802, 803', and 803 carries Kortik/Kashtan modules instead of AK-630. Fit not verified for Tarantul, Buyan-M (has AK-630M-2 Duet, director not confirmed), Ropucha or Ivan Gren, so those are not listed. Figures come from secondary sources only (low confidence).",
    "sources": [
     "seaforces-ak630",
     "milper-bass-tilt",
@@ -518,7 +512,7 @@
    "nato_name": "Palm Frond",
    "display_name": "MR-212 Vaygach (Palm Frond) navigation radar",
    "technology": "mechanically rotating truncated elliptical-paraboloid antenna with feed boom; pulsed magnetron transmitter",
-   "band": "Not stated in sources opened (navigation radars of this type are conventionally I/X-band - unsourced inference)",
+   "band": "I (NATO) / X-band: operating frequency 9,400-9,460 MHz (Rosoboronexport catalogue p.88, MR-212/201-1 Vaygach-U-Nayada-M)",
    "role": "Short-range navigation and surface surveillance; part of the Salgir-U navigation complex on Project 1164",
    "instrumented_range_km": {
     "value": null,
@@ -526,7 +520,7 @@
     "confidence": "low",
     "estimate": true,
     "sources": [],
-    "note": "No figure for MR-212 found. Do not reuse the 89 km instrumented range Radartutorial gives for the different MR-231 family (whose -3 variant is confusingly also called 'Vaygach')."
+    "note": "The Rosoboronexport catalogue page for MR-212/201-1 gives resolution, power and frequency but no range. Do not reuse the 89 km instrumented range Radartutorial gives for the different MR-231 family (whose -3 variant is confusingly also called 'Vaygach')."
    },
    "range_vs_targets": [
     {
@@ -558,6 +552,16 @@
      "milper-palm-frond"
     ],
     "note": "Navigation/search radar; no weapon guidance."
+   },
+   "range_resolution_m": {
+    "value": 30,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "keyaero-roe-3ts25e"
+    ],
+    "note": "Rosoboronexport catalogue p.88 (MR-212/201-1 Vaygach-U-Nayada-M, export configuration): range resolution 30 m, bearing resolution 1.3 deg, max bearing error 0.5 deg, max range error 20 m or 0.8% of scale, transmitter peak power 12 or 20 kW, equipment weight max 1,100 kg. No detection range is given."
    },
    "fitted_to": [
     "RU_CGN_KIROV",
@@ -617,8 +621,9 @@
      "note": "Some Project 1135 ships carry MR-212 in place of Volga or Don."
     }
    ],
-   "notes": "Military Periscope: Palm Frond is a short-range search and navigation radar, IOC late 1970s on the Krivak class, also on Indian Talwar frigates (MR-212/201-1 'Nayada' variant per Periscope). Wikipedia's NATO-names list gives Palm Frond = MR-212/201 surface search radar. NAMING TRAP: Radartutorial lists 'MR-231-3 Vajgatch' as a variant of the newer MR-231 family - a different radar. Newer Russian ships (20380, 22350, 22800, 1155M) use MR-231 Pal/Liman sets instead. EMPLOYMENT: treat as a low-value navigation emitter that is nonetheless an ESM signature (it is often the radar left radiating in peacetime/EMCON-relaxed conditions). No performance figures could be sourced; values are null.",
+   "notes": "Military Periscope: Palm Frond is a short-range search and navigation radar, IOC late 1970s on the Krivak class, also on Indian Talwar frigates (MR-212/201-1 'Nayada' variant per Periscope). Wikipedia's NATO-names list gives Palm Frond = MR-212/201 surface search radar. NAMING TRAP: Radartutorial lists 'MR-231-3 Vajgatch' as a variant of the newer MR-231 family - a different radar. Newer Russian ships (20380, 22350, 22800, 1155M) use MR-231 Pal/Liman sets instead. EMPLOYMENT: treat as a low-value navigation emitter that is nonetheless an ESM signature (it is often the radar left radiating in peacetime/EMCON-relaxed conditions). Specifications from the Rosoboronexport 'Shipborne Electronic Systems' catalogue p.88 (export MR-212/201-1 Vaygach-U-Nayada-M): 9,400-9,460 MHz, 12 or 20 kW peak, 30 m / 1.3 deg resolution, antenna beam 1.1 x 20 deg, max 1,100 kg. No range figures are published, so range values stay null.",
    "sources": [
+    "keyaero-roe-3ts25e",
     "milper-palm-frond",
     "wiki-nato-reporting-names",
     "radartutorial-mr231",
@@ -857,20 +862,6 @@
    },
    "range_vs_targets": [
     {
-     "target": "submarine, Zvezda-2, 2nd convergence zone (deep water)",
-     "range_km": {
-      "value": 100,
-      "unit": "km",
-      "confidence": "low",
-      "estimate": true,
-      "sources": [
-       "wiki-udaloy-class",
-       "navaltech-udaloy"
-      ],
-      "note": "'In excess of 100 km' - Wikipedia attributes it to Zvezda-2; Naval Technology's sentence is ambiguous about which system. Applies only to Admiral Chabanenko, which is not a roster platform."
-     }
-    },
-    {
      "target": "submarine, Zvezda-M1",
      "range_km": {
       "value": null,
@@ -914,7 +905,7 @@
      "note": "MGK-365 Zvezda-M1 alongside Polinom-T."
     }
    ],
-   "notes": "ROSTER NAME CHECK: the roster merges two different sets. Zvezda-M1 (MGK-365) is a medium-ship sonar (Neustrashimy, Krivak modernised to 11352, Kuznetsov). Zvezda-2/Zvezda-M2 was fitted only to Project 11551 Admiral Chabanenko, which is not in the roster; English Wikipedia calls the Neustrashimy set 'Zvezda-1 (Ox Tail)' and lists 'Ox Yoke LF bow sonar' + 'Ox Tail VDS'. None of the Krivaks still in Russian service (Ladny, Pytlivy) is listed with Zvezda - they retain older Titan/Vega/Bronza sets - so RU_FFG_KRIVAK is not linked here. EMPLOYMENT: Neustrashimy-class frigates are Baltic ASW escorts; the combination of bow array and VDS lets them search below the layer, important in the Baltic's strong haloclines. No reliable performance figures are public for Zvezda-M1; treat as a 1990s-generation medium-frequency/LF suite between Platina and Polinom.",
+   "notes": "ROSTER NAME CHECK: the roster merges two different sets. Zvezda-M1 (MGK-365) is a medium-ship sonar (Neustrashimy, Krivak modernised to 11352, Kuznetsov). Zvezda-2/Zvezda-M2 was fitted only to Project 11551 Admiral Chabanenko, which is not in the roster; English Wikipedia calls the Neustrashimy set 'Zvezda-1 (Ox Tail)' and lists 'Ox Yoke LF bow sonar' + 'Ox Tail VDS'. None of the Krivaks still in Russian service (Ladny, Pytlivy) is listed with Zvezda - they retain older Titan/Vega/Bronza sets - so RU_FFG_KRIVAK is not linked here. EMPLOYMENT: Neustrashimy-class frigates are Baltic ASW escorts; the combination of bow array and VDS lets them search below the layer, important in the Baltic's strong haloclines. No reliable performance figures are public for Zvezda-M1; treat as a 1990s-generation medium-frequency/LF suite between Platina and Polinom. ZVEZDA-2 FIGURE (not applicable to any fitted platform): English Wikipedia (Udaloy class) credits the Zvezda-2 / 'Zvezda M-2' on Project 11551 Admiral Chabanenko with 'in excess of 100 km in the 2nd convergence zone' (Naval Technology's wording is ambiguous about which system). Admiral Chabanenko is not a roster platform, so the figure is kept here as text only and must not be applied to Zvezda-M1 ships.",
    "sources": [
     "russianships-pr11540",
     "russianships-pr11435",
@@ -1081,7 +1072,7 @@
     {
      "platform_id": "RU_FF_GRISHA",
      "count": 1,
-     "note": "MGK-335 / Platina-MS on some 1124M hulls; others carry MG-339T Shelon dipping sonar and older sets."
+     "note": "MGK-335 Platina is the standard Project 1124M sonar (RussianShips.info lists 'MGK-335 Platina sonar', with MGK-335MS Platina-MS on later hulls), alongside the MG-339T Shelon dipping sonar."
     }
    ],
    "notes": "Adopted 1975 (development from 1967). NATO names Bull Horn / Steer Hide per the roster; not independently confirmed by any source opened. EMPLOYMENT: a 1970s medium-frequency hull sonar - adequate for self-defence and torpedo warning but short-ranged against modern SSKs and SSNs (the realistic active range against a quiet submarine is single-digit km to ~15 km). The 25-30 km echo-ranging figure is an outlier and should be treated as best-case. On Grigorovich the low-frequency Vinyetka-EM towed array is the primary long-range ASW sensor, with Platina cueing close-in. Large 1.5-2 km dead zone means a submarine that closes inside it can be lost.",
@@ -1116,7 +1107,7 @@
     "sources": [
      "vooruzhenie-zarya-me"
     ],
-    "note": "Export Zarya-ME hull (keel) antenna: 'energy range' up to 35 km in directional active mode against a target of equivalent radius 10 m. Energy range is a sonar-equation potential, not an expected tactical range. Same reference: towed array 14-15 km (towing speed up to 18 kn), lowered array 16 km. Search results quoting the manufacturer (Okeanpribor) give 14-45 km energy range across the family's modifications."
+    "note": "Export Zarya-ME hull (keel) antenna: 'energy range' up to 35 km in directional active mode against a target of equivalent radius 10 m. Energy range is a sonar-equation potential, not an expected tactical range. Same reference: towed array 14-15 km (towing speed up to 18 kn), lowered array 16 km. A 14-45 km family span attributed to Okeanpribor in earlier search results could not be confirmed on any page opened (vooruzhenie.rf gives only 35 / 14-15 / 16 km; roe.ru will not open), so it is not stored. These are export Zarya-ME figures used as a proxy for the domestic Zarya-2 / Zarya-3."
    },
    "range_vs_targets": [
     {
@@ -1124,14 +1115,12 @@
      "range_km": {
       "value": 35,
       "unit": "km",
-      "min": 14,
-      "max": 45,
       "confidence": "low",
       "estimate": false,
       "sources": [
        "vooruzhenie-zarya-me"
       ],
-      "note": "Upper bound; family range 14-45 km depending on modification."
+      "note": "Export Zarya-ME hull (keel) array: 'up to 35 km' energy range (Ke = 10 m). The cited page gives no 14-45 km family span (rechecked 2026-12-08), so no min/max is stored. Export figure applied to the domestic Zarya-2 / Zarya-3 sets as a low-confidence proxy."
      }
     },
     {
@@ -1484,7 +1473,7 @@
     "confidence": "low",
     "estimate": true,
     "sources": [],
-    "note": "No reliable public figure. War-Book.ru says detection range tripled versus second-generation sonars. A 2019 Vzglyad opinion article gives 230 km for the predecessor MGK-500 Skat (apparently passive vs surface ships) and says Skat-3 has double the energy potential - this is an unsourced commentator's figure, recorded below as a low-confidence estimate only."
+    "note": "No reliable public figure for submarine targets. War-Book.ru says detection range tripled versus second-generation sonars. A 2019 Vzglyad opinion article gives 230 km for the predecessor MGK-500 Skat (passive vs surface ships) and says Skat-3 has double the energy potential, which implies at least 230 km for Skat-3 vs surface ships - see range_vs_targets. Headline kept null because that is a surface-ship figure from a commentator."
    },
    "range_vs_targets": [
     {
@@ -1497,7 +1486,20 @@
       "sources": [
        "vz-shishkin-2019"
       ],
-      "note": "Opinion-piece figure for MGK-500, likely a best-case convergence-zone/deep-water figure. Not a Skat-3 figure."
+      "note": "Vzglyad (2019 opinion piece) gives 230 km for the MGK-500 Skat in a paragraph on passive (noise direction-finding) detection of surface ships. Best-case deep-water figure from a commentator, not a manufacturer."
+     }
+    },
+    {
+     "target": "surface ship, passive, MGK-540 Skat-3 (inferred floor)",
+     "range_km": {
+      "value": 230,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": true,
+      "sources": [
+       "vz-shishkin-2019"
+      ],
+      "note": "Same article: Skat-3 has about twice the energy potential of the MGK-500 (230 km), and modern sonars are said to be 'no lower' than Skat-3. That makes 230 km a floor for Skat-3 against surface ships in passive mode; the article gives no Skat-3 number. Kept as a low-confidence estimate, not in the headline detection_range_km, because it is a surface-ship (not submarine) figure."
      }
     },
     {
@@ -1556,7 +1558,7 @@
      "note": "PREDECESSOR ONLY: Victor III carries MGK-500 Skat-KS, not Skat-3."
     }
    ],
-   "notes": "ROSTER NAME CHECK: Shark Gill is used by FAS for the bow array of the MGK-500/503 Skat family generally; Pelamida is FAS's name for the Oscar towed array. The roster label is acceptable as a family entry, but note three generations: MGK-500 Skat (Victor III, Sierra I, early Oscar II), MGK-540 Skat-3 (Akula, Sierra II, most Oscar II), MGK-540M Kizhuch (modernised Akula/Sierra/Oscar). Delta IV has the related MGK-520 Skat-BDRM. EMPLOYMENT: Skat-3 is considered broadly comparable to 1980s Western SSN suites; the large bow array, flank arrays and towed array give these boats good passive performance in deep water. In shallow water and against modern quiet SSNs/SSKs, assume much shorter detection. No reliable performance figures exist in open sources; only qualitative claims (3x the range of second-generation sonars) and one opinion-article figure for the predecessor.",
+   "notes": "ROSTER NAME CHECK: Shark Gill is used by FAS for the bow array of the MGK-500/503 Skat family generally; Pelamida is FAS's name for the Oscar towed array. The roster label is acceptable as a family entry, but note three generations: MGK-500 Skat (Victor III, Sierra I, early Oscar II), MGK-540 Skat-3 (Akula, Sierra II, most Oscar II), MGK-540M Kizhuch (modernised Akula/Sierra/Oscar). Delta IV has the related MGK-520 Skat-BDRM. EMPLOYMENT: Skat-3 is considered broadly comparable to 1980s Western SSN suites; the large bow array, flank arrays and towed array give these boats good passive performance in deep water. In shallow water and against modern quiet SSNs/SSKs, assume much shorter detection. No reliable performance figures exist in open sources; only qualitative claims (3x the range of second-generation sonars) and one opinion-article figure (230 km passive vs surface ships for the MGK-500, stated by the article to be a floor for Skat-3).",
    "sources": [
     "russianships-pr971",
     "russianships-pr945",

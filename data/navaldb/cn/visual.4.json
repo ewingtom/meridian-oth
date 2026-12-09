@@ -33,11 +33,11 @@
       "confusable_with": [
         {
           "platform_id": "PK_FTR_J10CE",
-          "tell": "Export J-10CE for Pakistan wears a green-grey/sky-blue maritime camouflage (Huitong/Janes reporting); PLAAF J-10C are overall grey with PLAAF markings."
+          "tell": "Pakistan's J-10CE normally wears a JF-17-style light/medium grey camouflage, so colour alone does not separate it from PLAAF J-10C; Huitong reports only a few J-10CEs (images of August 2022) in a dark green/light blue scheme, probably for maritime attack. Better tells: the J-10CE lacks the dorsal datalink antenna on the spine ahead of the fin that the domestic J-10C carries, and it wears PAF roundels and serials rather than PLAAF insignia (Huitong). (Not in roster.json; id coined per SCHEMA section 7.)"
         },
         {
           "platform_id": "CN_FTR_J10A",
-          "tell": "J-10A has a rectangular intake with a boundary-layer splitter and a rounder nose; J-10C has a DSI bump intake and AESA nose."
+          "tell": "J-10A has a rectangular intake with a boundary-layer splitter and a rounder nose; J-10C has a DSI bump intake and AESA nose. (Not in roster.json; id coined per SCHEMA section 7.)"
         }
       ],
       "reference_dimensions": {
@@ -74,7 +74,7 @@
         "cma-fighters-i",
         "wiki-chengdu-j10"
       ],
-      "sourcing_note": "Visual details rest on Huitong (C) and Wikipedia (C). The Janes article on Pakistan-bound J-10s (describing grey as the J-10 standard scheme) appeared only as a search result and could not be opened. Hardpoint count from Wikipedia.",
+      "sourcing_note": "Visual details rest on Huitong (C) and Wikipedia (C). The Janes article on Pakistan-bound J-10s (describing grey as the J-10 standard scheme) appeared only as a search result and could not be opened. Hardpoint count from Wikipedia. J-10CE paint tell corrected 2026-12-08 per judge: Huitong says the first PAF batch is light/medium grey; green/light-blue applies to only a few aircraft.",
       "sources": [
         "cma-fighters-i",
         "wiki-chengdu-j10",
@@ -88,7 +88,7 @@
       "hull": "n/a (aircraft).",
       "superstructure": "Tandem two-seat cockpit with one-piece windshield (JH-7A); rear seat raised.",
       "masts_and_sensors": "JL-10A multi-mode pulse-Doppler radar in the nose; dorsal UHF/VHF antenna behind the cockpit (since 2009); wing fences of the original JH-7 deleted on the JH-7A (Huitong).",
-      "weapons_layout": "11 hardpoints: 6 under the wings, 2 at the wingtips, 2 under the engine intakes and 1 under the fuselage (Huitong). Typical maritime fit: 2 YJ-83K (YJ-83KB) under the inner wings, wingtip PL-8/PL-5 AAMs, drop tanks, and an ECM pod (KG600 / KZ-900) or two large ECM pods on naval aircraft; KD-88 needs a datalink pod under the intake (Huitong).",
+      "weapons_layout": "11 hardpoints: 6 under the wings, 2 at the wingtips, 2 under the engine intakes and 1 under the fuselage (Huitong). Sources disagree: the Wikipedia specifications give 9 (6 under-wing, 2 wing-tip, 1 under-fuselage) and its body text says 6; Huitong's 11 adds the 2 under-intake stations that Wikipedia's variants section also mentions. Model the 11 Huitong stations but treat the count as disputed. Typical maritime fit: 2 YJ-83K (YJ-83KB) under the inner wings, wingtip PL-8/PL-5 AAMs, drop tanks, and an ECM pod (KG600 / KZ-900) or two large ECM pods on naval aircraft; KD-88 needs a datalink pod under the intake (Huitong).",
       "aviation_facilities": "Land-based only.",
       "paint": {
         "hull": "PLAAF JH-7As wear a medium-blue scheme (Huitong). Ex-naval JH-7As historically wore a grey naval scheme (artist guidance; colour not stated in sources opened).",
@@ -161,7 +161,7 @@
       "hull": "n/a (aircraft).",
       "superstructure": "Flight deck with redesigned glazing; three-person crew in the forward cabin with ejection seats (Huitong).",
       "masts_and_sensors": "Large solid nose radome (ground-mapping radar); chin EO turret (FLIR/TV/laser); nose ECM antennas; MAWS sensors at nose and tail; RWR/ECM antennas on top of the fin; SATCOM antenna on top of the rear fuselage; large ECM antenna under the rear fuselage; solid tail cone housing electronics. Later batches add ESM/ECM antennas outside the intakes and AIFF blade antennas under the nose; some carry H-6J-style ESM pods on additional outer pylons (Huitong). Some late aircraft have a nose refuelling probe (per platforms file note; not seen in sources opened here).",
-      "weapons_layout": "Six underwing pylons (Wikipedia, Huitong). Typical loads: up to 6 KD-20 LACMs, or 4 YJ-12 anti-ship missiles, or KD-21 ALBM (2 under the wings). Internal bomb bay retained. A datalink pod on a small pylon under the rear fuselage when carrying KD-63.",
+      "weapons_layout": "Six underwing pylons (Wikipedia, Huitong). Typical loads: up to 6 KD-20/KD-20A LACMs, or up to 4 KD-63/KD-63B, or 4 YJ-12 anti-ship missiles (seen from April 2020, Huitong); Wikipedia credits up to 6 YJ-12 - model 4 as the observed load, 6 as the claimed maximum. Huitong says the H-6K was first publicly seen carrying a hypersonic ALBM (KD-21) at the 2022 Zhuhai Airshow but gives no number or station; a 2018 rumour of a modified H-6K carrying two small ALBMs under the wings is not tied to KD-21. Internal bomb bay retained. When carrying KD-63 a datalink pod is fitted on a small pylon under the rear fuselage (Huitong).",
       "aviation_facilities": "Land-based only.",
       "paint": {
         "hull": "Overall light grey (artist guidance - typical of photographs; no source opened states the colour).",
@@ -393,8 +393,37 @@
           "tell": "The Z-18J/A AEW helicopter is the other carrier AEW asset; it is a helicopter with a radar lowered from the rear ramp."
         }
       ],
-      "reference_dimensions": {},
-      "key_proportions": "Rotodome diameter roughly 40% of wingspan and centred just aft of the wing trailing edge (E-2-like, estimate). No reliable published length/span opened in this task; see the platforms file.",
+      "reference_dimensions": {
+        "length_m": {
+          "value": 18.14,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kj600"
+          ]
+        },
+        "wingspan_m": {
+          "value": 25,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kj600"
+          ],
+          "note": "Spread span."
+        },
+        "height_m": {
+          "value": 5.72,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kj600"
+          ]
+        }
+      },
+      "key_proportions": "Length 18.14 m, span 25 m, height 5.72 m (Wikipedia, C source; no official figures). Rotodome diameter roughly 40% of wingspan and centred just aft of the wing trailing edge (E-2-like, estimate).",
       "reference_pages": [
         "twz-kj600-nose-2022",
         "twz-aew-fleet-2023",
@@ -442,7 +471,7 @@
         },
         {
           "platform_id": "CN_AEW_KJ2000",
-          "tell": "KJ-2000 is a much larger Il-76 airframe with a similar disc radome."
+          "tell": "KJ-2000 is a much larger Il-76 airframe with a similar disc radome. (Not in roster.json; id coined per SCHEMA section 7.)"
         }
       ],
       "reference_dimensions": {
@@ -641,11 +670,11 @@
       "confusable_with": [
         {
           "platform_id": "CN_EW_Y9Z",
-          "tell": "PLAAF Y-9Z/GX-13 has two large rectangular antennas per side on the rear fuselage only, an oval ESM antenna on the fin and a ventral canoe fairing (TWZ 2024, Huitong)."
+          "tell": "PLAAF Y-9Z/GX-13 has two large conformal rectangular ESM/ELINT antennas on each side of the rear fuselage (Huitong; TWZ says 'along each side of the fuselage'), an oval dish-shaped ESM antenna on top of the fin, and a canoe-shaped fairing under the fuselage whose forward section may house a SAR antenna (Huitong; TWZ 2024 describes an antenna array below the forward fuselage that may provide SAR). (Not in roster.json; id coined per SCHEMA section 7.)"
         },
         {
           "platform_id": "CN_EW_Y9G",
-          "tell": "PLAAF Y-9G jammer has a chin radome and three large oval and rectangular panels along each side, no tailplane finlets (Huitong)."
+          "tell": "PLAAF Y-9G jammer has a chin radome and three large oval and rectangular panels along each side, no tailplane finlets (Huitong). (Not in roster.json; id coined per SCHEMA section 7.)"
         },
         {
           "platform_id": "CN_MPA_KQ200",
@@ -696,7 +725,7 @@
       "hull": "n/a (aircraft).",
       "superstructure": "Two-pilot cockpit, sliding cabin doors; flotation bags (Z-9C).",
       "masts_and_sensors": "Z-9C: KLC-1 surface-search radar in the nose, Type 605 dipping sonar, beacon antenna on the cabin roof. Z-9D: bigger nose cone (KLC-3B radar), RWR on nose sides and tail rotor, some with an EO turret under the fuselage, CPI on the tail boom. Z-9F: CPI on the starboard tail boom, Beidou antenna on the cabin roof, new dipping sonar and radar (Huitong).",
-      "weapons_layout": "Z-9C: up to two Yu-7 light torpedoes on side carriers. Z-9D: foldable stub wings with up to four YJ-9 light anti-ship missiles. Anti-piracy fit: 12.7 mm gun pod starboard, 57 mm rocket pod port (Huitong).",
+      "weapons_layout": "Z-9C: up to two Yu-7 light torpedoes on side carriers. Z-9D: foldable stub wings with up to four light anti-ship missiles, probably YJ-9 (Huitong: 'the missile could be the new YJ-9'; a photo caption shows a Z-9D firing a YJ-9). Anti-piracy fit: 12.7 mm gun pod starboard, 57 mm rocket pod port (Huitong).",
       "aviation_facilities": "Embarked on frigates, corvettes (Type 056/056A) and destroyers; folding blades for hangar stowage.",
       "paint": {
         "hull": "Overall medium/light naval grey (artist guidance; colour not stated in sources opened).",
@@ -733,7 +762,8 @@
           "estimate": false,
           "sources": [
             "wiki-z9"
-          ]
+          ],
+          "note": "Wikipedia figure for the Z-9B (spec section 'Specifications (Z-9B)'); Z-9C/D share the Panther-derived airframe, but nose radomes may change length slightly."
         },
         "rotor_diameter_m": {
           "value": 11.94,
@@ -742,7 +772,8 @@
           "estimate": false,
           "sources": [
             "wiki-z9"
-          ]
+          ],
+          "note": "Wikipedia figure for the Z-9B (spec section 'Specifications (Z-9B)'); Z-9C/D share the Panther-derived airframe, but nose radomes may change length slightly."
         },
         "height_m": {
           "value": 4.01,
@@ -751,7 +782,8 @@
           "estimate": false,
           "sources": [
             "wiki-z9"
-          ]
+          ],
+          "note": "Wikipedia figure for the Z-9B (spec section 'Specifications (Z-9B)'); Z-9C/D share the Panther-derived airframe, but nose radomes may change length slightly."
         }
       },
       "key_proportions": "Rotor diameter roughly equal to fuselage length; fenestron fin about 1.5 m tall (estimate).",
@@ -767,7 +799,7 @@
     {
       "platform_id": "CN_HELO_Z18F",
       "variant_modelled": "Z-18F/Z-18FA ASW; Z-18J/Z-18A AEW described for recognition.",
-      "silhouette": "Large three-engine Super Frelon-derived helicopter: boat-like hull with side sponsons/floats, six-blade main rotor (artist guidance from Super Frelon lineage; not stated in sources opened), tall tail pylon with tail rotor, rear loading ramp; length 23.05 m overall with rotors turning, rotor diameter 19 m, height 7 m (Wikipedia). Tail boom and blades fold for carrier hangar stowage.",
+      "silhouette": "Large three-engine Super Frelon-derived helicopter: boat-like hull with side sponsons/floats, six-blade main rotor (inferred from the Super Frelon parent, which Wikipedia describes with a six-bladed 19 m main rotor, matching the Z-18's 19 m; Z-18 blade count not stated directly), tall tail pylon with tail rotor, rear loading ramp; length 23.05 m overall with rotors turning, rotor diameter 19 m, height 7 m (Wikipedia). Tail boom and blades fold for carrier hangar stowage.",
       "hull": "n/a (aircraft).",
       "superstructure": "Cockpit with nose glazing; Z-18FA/Z-18A have a Z-8C style engine/gearbox compartment housing three WZ-6C engines; Z-18FB(?) has redesigned forward air intakes (Huitong).",
       "masts_and_sensors": "Z-18F: large surface-search radar under the nose with the FLIR/TV turret moved to the starboard side; dipping sonar through a round opening in the fuselage floor; MAWS/RWR on fore and rear fuselage; SATCOM antenna on the boom on some (Huitong; Wikipedia). Z-18J/A: radar antenna lowered vertically from a redesigned rear fuselage in flight, FLIR under the nose, chaff/flare launchers in the floats (Huitong).",
@@ -793,7 +825,7 @@
       "confusable_with": [
         {
           "platform_id": "CN_HELO_Z8",
-          "tell": "Z-8/Z-18 transports lack the chin radome and ASW pylons."
+          "tell": "Z-8/Z-18 transports lack the chin radome and ASW pylons. (Not in roster.json; id coined per SCHEMA section 7.)"
         },
         {
           "platform_id": "CN_HELO_Z20F",
@@ -833,16 +865,18 @@
       "key_proportions": "Fuselage roughly 0.8 x rotor diameter; floats at about mid-fuselage (estimate).",
       "reference_pages": [
         "cma-helicopters-iii",
-        "wiki-z18"
+        "wiki-z18",
+        "wiki-super-frelon"
       ],
       "sources": [
         "cma-helicopters-iii",
-        "wiki-z18"
+        "wiki-z18",
+        "wiki-super-frelon"
       ]
     },
     {
       "platform_id": "CN_HELO_Z20F",
-      "variant_modelled": "Z-20F ASW (in service, aboard Fujian from Nov 2025, Type 075 from 2026); Z-20J assault variant noted.",
+      "variant_modelled": "Z-20F ASW (in service on destroyers and frigates). Huitong reports Z-20F aboard the carrier Fujian from a November 2025 image and deployed for the first time aboard a Type 075 LHD in a March 2026 video; Army Recognition (Nov 2026) still lists Fujian and Type 075 as intended integration, and Fujian's Wikipedia article says only 'Z-20 family' helicopters, so treat carrier/LHD service as reported but not officially confirmed. Z-20J assault variant noted.",
       "silhouette": "Black Hawk/Seahawk-shaped medium helicopter with a five-blade main rotor (Army Recognition), canted tail rotor on a tail pylon, horizontal tailplanes that fold upward, folding blades and tail (Huitong, TWZ). Seahawk-style landing gear with the tailwheel moved forward to the rear fuselage and main wheels set wider. Length 20 m, rotor diameter 16 m, height 5.3 m (Wikipedia, utility Z-20).",
       "hull": "n/a (aircraft).",
       "superstructure": "Redesigned nose; round observation (bubble) window behind the cockpit; flotation bags fore and aft (Huitong, Wikipedia).",
@@ -874,7 +908,7 @@
         },
         {
           "platform_id": "CN_HELO_Z20J",
-          "tell": "Z-20J assault version has stub wings with rockets/gun pods/KD-9 and lacks the ASW sonobuoy box and dipping sonar."
+          "tell": "Z-20J assault version has stub wings with rockets/gun pods/KD-9 and lacks the ASW sonobuoy box and dipping sonar. (Not in roster.json; id coined per SCHEMA section 7.)"
         }
       ],
       "reference_dimensions": {
@@ -919,7 +953,8 @@
         "cma-helicopters-iii",
         "armyrec-z20f-primary-2025",
         "armyrec-z20f-zhuhai-2026",
-        "wiki-z20"
+        "wiki-z20",
+        "wiki-fujian"
       ]
     }
   ],
@@ -1201,6 +1236,24 @@
       "title": "Harbin Z-20",
       "publisher": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Harbin_Z-20",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-super-frelon",
+      "title": "Aérospatiale SA 321 Super Frelon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/A%C3%A9rospatiale_SA_321_Super_Frelon",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-fujian",
+      "title": "Chinese aircraft carrier Fujian",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Fujian",
       "accessed": "2026-12-08",
       "type": "encyclopedia",
       "reliability": "C"

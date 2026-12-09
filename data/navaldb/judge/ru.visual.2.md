@@ -124,3 +124,22 @@ These citations were confirmed:
 8. **Paint note wording (minor).** The www1.ru article mentions "sharovy" only as a possible origin of the name of the matte "spherical" grey. It does not name a shade "sharovaya grey". The substance is fine, but the wording overstates what the source says.
 
 There are no critical or major findings. Weapon fits, cell and tube counts, launcher positions and board numbers all check out.
+
+## Resolution
+
+Fix pass, 2026-12-08. I checked every finding against the pages themselves with WebFetch and one WebSearch. The validator reports 0 errors and 0 warnings after the changes.
+
+1. **RU_AOR_KALININGRADNEFT confusable_with: accepted.** I removed the entry that pointed to itself. Its Boris Chilikin (Project 1559V) comparison text now sits in the sourcing_note. I did not invent a new RU_AOR_BORIS_CHILIKIN id, because the roster has no such id. The roster label should be split at roster level.
+2. **RU_SSN_AKULA beam: accepted.** key_proportions now gives the beam by variant: 15.4 m for Akula I and Improved Akula, 13.6 m for Akula II and III. Both figures are confirmed on Wikipedia.
+3. **RU_FSG_NANUCHKA beam and draft: recorded as a range.**
+   - Beam: Naval Encyclopedia gives 12.6 m for the baseline Project 1234 and says the beam of Nanuchka III (1234.1) "was reduced to 11.8 m". The file's 11.8 m for Nanuchka III therefore stands. The 12.6 m in Wikipedia is the Nanuchka I figure, and the note now says so.
+   - Draft: changed to 2.7-3.08 m. 2.7 m is the baseline figure in Wikipedia and Naval Encyclopedia. 3.08 m is the Nanuchka III average waterline figure in Naval Encyclopedia.
+4. **RU_SSGN_YASENM torpedo tubes and Zircon citation: recorded as a range, citation fixed.**
+   - Tubes: the file now states the disagreement. The Wikipedia infobox gives 8 x 533 mm for Yasen-M against 10 for Yasen. RUSI gives ten 533 mm tubes for both.
+   - Zircon: the figure of 4 Zircon per cell is now credited to Wikipedia. RUSI says only that Zircon will be incorporated. I added the source wiki-yasen-class.
+5. **RU_SSGN_YASENM hull: accepted.** I re-checked Covert Shores: it describes single-hull construction amidships and a double hull aft for Pr.885 only. The Yasen-M hull text is now labelled as inferred from Severodvinsk.
+6. **RU_LST_GREN draft and crane.**
+   - **Draft: recorded as a range.** Naval Technology gives 3.8 m and RussianShips gives 6.1 m; I re-checked both. The silhouette and sourcing_note now carry both figures. The word "beaching" was removed, because no source says that.
+   - **Crane: kept, as a weak single source.** Naval Technology and RussianShips do not mention a crane; I re-checked both. A WebSearch result quotes GlobalSecurity's Project 11711 page saying the auxiliary loading method is "a crane (16 t) through the cargo hatch". Fetching the page itself returned HTTP 403, so I saw the figure only in the search result. I kept the crane, credited it to GlobalSecurity with that caveat, and added the source globalsecurity-11711.
+7. **RU_SSGN_OSCAR Zircon: accepted.** I re-checked Wikipedia: it says up to 72 Kalibr or Oniks and does not mention Zircon. I removed Zircon from the planned 949AM missile load.
+8. **Paint wording: accepted in part.** I re-checked www1.ru. The article does use the name "spherical" (Russian *sharovaya*) for the matte grey, and gives "sharovy" (a grey-smoky shade) as one possible origin of the name. It does not give a shade specification. In all 7 entries that had the old wording, the paint text now reads "the matte 'spherical' grey, Russian 'sharovaya', per www1.ru; the article gives no shade specification" instead of the old phrase "sharovaya grey".

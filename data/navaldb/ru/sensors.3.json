@@ -55,7 +55,7 @@
       "country": "RU",
       "category": "SONAR_HULL",
       "designation": "MGK-400 Rubikon (Project 877); MGK-400E (877EKM export); MGK-400V1 Rubikon / MGK-400EM Rubikon-M (Project 636, 636.3 and modernised export boats); with MG-519 Arfa mine-avoidance sonar",
-      "nato_name": "Shark Gill (MGK-400, per Wikipedia - uncited there); Mouse Roar (MG-519 Arfa)",
+      "nato_name": "Shark Gill (MGK-400; UNVERIFIED - given only by Wikipedia, uncited there, and the same name is applied to MGK-540 Skat-3); Mouse Roar (MG-519 Arfa)",
       "display_name": "MGK-400 Rubikon / MGK-400EM Rubikon-M",
       "technology": "Bow-mounted hull sonar suite (main array in the lower part of the bow); the MGK-400EM is described as a digital sonar",
       "band": null,
@@ -101,24 +101,24 @@
         }
       ],
       "active_sector_deg": {
-        "value": 30,
+        "value": 60,
         "unit": "deg",
         "confidence": "medium",
         "estimate": false,
         "sources": [
           "navaltech-kilo636"
         ],
-        "note": "Echo-ranging (active) covers a +/-30 degree sector about the target relative bearing (MGK-400EM on Type 636)."
+        "note": "Total sector width. Naval Technology: echo-ranging (active) works in a +/-30 degree sector about the target relative bearing (MGK-400EM on Type 636), i.e. 60 degrees in all; stored as the full width so an engine does not halve the coverage."
       },
       "simultaneous_tracks": {
-        "value": 5,
+        "value": null,
         "unit": "count",
-        "confidence": "medium",
-        "estimate": false,
+        "confidence": "low",
+        "estimate": true,
         "sources": [
           "navaltech-kilo877"
         ],
-        "note": "Limit of the MVU-110EM combat information system on the 877EKM, not of the sonar itself: five targets tracked at once, two automatically and three manually."
+        "note": "No sonar track capacity is published. Naval Technology's figure of five targets tracked at once (two automatically, three manually) belongs to the MVU-110EM combat information system on the 877EKM, not to the MGK-400 sonar; it is a platform/combat-system limit and is kept here only as context."
       },
       "fitted_to": [
         "RU_SSK_KILO",
@@ -168,7 +168,7 @@
       "fitted_to": [
         "RU_SSK_LADA"
       ],
-      "notes": "NVO (2004) describes Lira as having a high-sensitivity noise-direction-finding antenna in the bow whose area is several times that of the antennas of previous-generation boats; the forward hydroplanes were moved to the sail to minimise interference with it (Russian Wikipedia). Covert Shores refers to the Lada as having a conformal bow array. Detailed array inventory (flank arrays, towed array, active and mine-avoidance arrays) is widely reported elsewhere but could not be confirmed in the sources opened for this entry, so it is not asserted here. RussianShips.info lists the class electronics as the Lira sonar complex, KRM-66 Kodak radar complex and Litiy combat information system. The suite was one of the two failure points of the lead boat: Russian Wikipedia records that the Navy halted the programme in 2011 over problems with the power plant and the \"acoustic complex\"; Rubin reportedly fixed the sonar while propulsion still fell short. NVO (2021) claims the lead boat significantly outperforms German submarines in sonar characteristics - a builder-side claim. Status: B-585 Sankt-Peterburg (2010) was withdrawn in February 2024 for scrapping; B-586 Kronshtadt commissioned January 2024 (Northern Fleet) and B-587 Velikiye Luki 16 December 2025; Vologda, Yaroslavl and later hulls are building. For game purposes treat Lira as a clear step up in passive search over the Kilo's Rubikon-M, on a quieter hull, but in very few boats. Do not confuse with Project 705 \"Lira\" (Alfa-class SSN), an unrelated use of the name.",
+      "notes": "NVO (2004) describes Lira as having a high-sensitivity noise-direction-finding antenna in the bow whose area is several times that of the antennas of previous-generation boats; the forward hydroplanes were moved to the sail to minimise interference with it (Russian Wikipedia). Covert Shores refers to the Lada as having a conformal bow array. Detailed array inventory (flank arrays, towed array, active and mine-avoidance arrays) is widely reported elsewhere but could not be confirmed in the sources opened for this entry, so it is not asserted here. RussianShips.info lists the class electronics as the Lira sonar complex, KRM-66 Kodak radar complex and Litiy combat information system. The suite was one of the two failure points of the lead boat: Russian Wikipedia records that the Navy halted the programme in 2011 over problems with the power plant and the \"acoustic complex\"; Rubin reportedly fixed the sonar while propulsion still fell short. NVO (2021) claims the lead boat significantly outperforms German submarines in sonar characteristics - a builder-side claim. Status (English Wikipedia, which supports only these status dates and says nothing about the sonar): B-585 Sankt-Peterburg (2010) was decommissioned on 5 February 2024 for scrapping; B-586 Kronshtadt commissioned 31 January 2024 (Northern Fleet) and B-587 Velikiye Luki 16 December 2025; Vologda, Yaroslavl and later hulls are building. For game purposes treat Lira as a clear step up in passive search over the Kilo's Rubikon-M, on a quieter hull, but in very few boats. Do not confuse with Project 705 \"Lira\" (Alfa-class SSN), an unrelated use of the name.",
       "sources": [
         "nvo-2004-sankt-peterburg",
         "nvo-2021-submarines",
@@ -362,7 +362,7 @@
         "sources": [
           "ruwiki-pr20380"
         ],
-        "note": "TK-25: detects/handles up to 256 emitters, against a library of 1,000 radar types (Russian Wikipedia, apparently from export brochure data)."
+        "note": "TK-25: detects/handles up to 256 emitters, against a library of 1,000 radar types (Russian Wikipedia, apparently from export brochure data). Variant caveat: Russian Wikipedia footnotes these figures to KRET's product page for the TK-25E (export) complex, while the ships listed carry the domestic TK-25 / TK-25-2; treat as an export-brochure proxy."
       },
       "simultaneous_engagements": {
         "value": 4,
@@ -372,7 +372,7 @@
         "sources": [
           "ruwiki-pr20380"
         ],
-        "note": "TK-25: can jam up to 4 radars simultaneously (Russian Wikipedia). The same source repeats a claim that the suite cuts the ship's probability of being hit by up to a factor of three - an advertising claim, not a measured result."
+        "note": "TK-25: can jam up to 4 radars simultaneously (Russian Wikipedia). The same source repeats a claim that the suite cuts the ship's probability of being hit by up to a factor of three - an advertising claim, not a measured result. Variant caveat: Russian Wikipedia footnotes these figures to KRET's product page for the TK-25E (export) complex, while the ships listed carry the domestic TK-25 / TK-25-2; treat as an export-brochure proxy."
       },
       "emitter_library": {
         "value": 1000,
@@ -382,7 +382,7 @@
         "sources": [
           "ruwiki-pr20380"
         ],
-        "note": "Radar-type library size quoted for TK-25."
+        "note": "Radar-type library size quoted for TK-25. Russian Wikipedia footnotes this to KRET's TK-25E (export) product page; the domestic TK-25 / TK-25-2 figure is not published."
       },
       "fitted_to": [
         "RU_FSG_STEREGUSHCHIY",
@@ -395,8 +395,8 @@
         "RU_CGN_KIROV",
         "RU_FSG_KARAKURT"
       ],
-      "fitted_to_note": "TK-25-2: Project 20380 / 20385 corvettes and the modernised Project 1155M Marshal Shaposhnikov; TK-25 on the Russian-built Project 11356R frigates (RussianShips.info). MP-401S Start + MP-407 Start-2: Project 956 Sovremenny, Project 1155 Udaloy (2 + 2; Admiral Panteleyev has four MP-401S) and Project 1164 Slava (alongside MP-150/152 Gurzuf jammers, MR-262 Ograda and MRP-52 Koltso). Project 11442 Pyotr Velikiy: MP-407 Start-2 with the MP-503 Kantata-M suite. Project 22800 Karakurt: MP-405-1. NOT this system: Project 22350 Gorshkov uses the newer 5P-28 / TK-28 complex with Prosvet-M decoys and 5P-42 Filin dazzlers; RussianShips.info lists no ESM for Project 21631 Buyan-M.",
-      "notes": "A composite roster entry spanning two generations. (1) Soviet-era \"Start\" family: MP-401S Start and MP-407 Start-2 (both listed as ESM systems by RussianShips.info), which presumably correspond to the equipment NATO catalogued as Bell Shroud (intercept), Bell Squat (jammer) and Bell Crown (intercept) on Udaloy and Sovremenny, with Football B on Sovremenny (Wikipedia; the exact Russian-designation-to-NATO-name mapping is not stated in the sources opened and is inferred from co-listing). Slava adds Side Globe (Gurzuf A/B) and Rum Tub (MR-404). The NATO name \"Wine Glass\" and the export designation TK-25E in the roster title could not be verified against any source opened (the Rosoboronexport catalogue was unreachable). (2) Current TK-25: the standard EW complex of 2000s-2010s construction (corvettes and Grigorovich frigates) and of modernised Udaloys; it combines ESM, an emitter library and active jamming, on ships that also carry PK-10 Smely decoy launchers. No frequency coverage, sensitivity, bearing accuracy or jammer power could be reliably sourced. Combat record relevant to designers: the Slava-class cruiser Moskva, carrying the full Soviet-era suite (Gurzuf, Start, Koltso, PK-2 and PK-10 decoys), was lost in 2022 - RussianShips.info records a fire and ammunition detonation; the widely reported attribution to Ukrainian Neptune anti-ship missile hits was not checked against a source for this entry. Suggested treatment (designer guidance): Soviet-era Start-family ships have dated ESM, TK-25 ships a moderately capable one.",
+      "fitted_to_note": "TK-25-2: Project 20380 / 20385 corvettes and the modernised Project 1155M Marshal Shaposhnikov; TK-25 on the Russian-built Project 11356R frigates (RussianShips.info). MP-401S Start + MP-407 Start-2: Project 956 Sovremenny, Project 1155 Udaloy (2 + 2; Admiral Panteleyev has four MP-401S) and Project 1164 Slava (alongside MP-150/152 Gurzuf jammers, MR-262 Ograda and MRP-52 Koltso). Project 11442 Pyotr Velikiy: MP-407 Start-2 with the MP-503 Kantata-M suite. Project 22800 Karakurt: MP-405-1. NOT this system: Project 22350 Gorshkov uses the newer TK-28 ESM radar system with the Prosvet-M decoy system (KT-308 / KT-216 launchers) and 5P42 Filin optical jammers (RussianShips.info); RussianShips.info lists no ESM for Project 21631 Buyan-M.",
+      "notes": "A composite roster entry spanning two generations. (1) Soviet-era \"Start\" family: MP-401S Start and MP-407 Start-2 (both listed as ESM systems by RussianShips.info), which presumably correspond to the equipment NATO catalogued as Bell Shroud (intercept), Bell Squat (jammer) and Bell Crown (intercept) on Udaloy and Sovremenny, with Football B on Sovremenny (Wikipedia; the exact Russian-designation-to-NATO-name mapping is not stated in the sources opened and is inferred from co-listing). Slava adds Side Globe (Gurzuf A/B) and Rum Tub (MR-404). The NATO name \"Wine Glass\" could not be verified against any source opened. The export designation TK-25E is confirmed by Russian Wikipedia's footnote to KRET's product page \"Корабельный комплекс радиоэлектронного подавления ТК-25Э\" (archived; the archive copy could not be opened for this entry), which is the source of the 256-target / 1,000-radar / 4-jammed / 64-2000 MHz figures, so those are export-variant brochure values. (2) Current TK-25: the standard EW complex of 2000s-2010s construction (corvettes and Grigorovich frigates) and of modernised Udaloys; it combines ESM, an emitter library and active jamming, on ships that also carry PK-10 Smely decoy launchers. No frequency coverage, sensitivity, bearing accuracy or jammer power could be reliably sourced. Combat record relevant to designers: the Slava-class cruiser Moskva, carrying the full Soviet-era suite (Gurzuf, Start, Koltso, PK-2 and PK-10 decoys), was lost in 2022 - RussianShips.info records a fire and ammunition detonation; the widely reported attribution to Ukrainian Neptune anti-ship missile hits was not checked against a source for this entry. Suggested treatment (designer guidance): Soviet-era Start-family ships have dated ESM, TK-25 ships a moderately capable one.",
       "sources": [
         "russianships-pr20380",
         "russianships-pr11356",
@@ -450,7 +450,7 @@
         "RU_CGN_KIROV_MOD",
         "RU_DDG_UDALOY_MOD"
       ],
-      "fitted_to_note": "Project 20380 / 20385: MTK-201M optical television system, two Sandal-V, and the MR-123-02 \"Sfera\" fire-control system for the AK-630M mounts (RussianShips.info). Project 22800 Karakurt: MTK-201M-S1 multifunctional opto-electronic television complex, with MR-123-02/3 Bagira gun fire control. Project 22350 Gorshkov: 2 x MTK-201M and 2 x 5P-520 (Wikipedia infobox). Project 11442M Admiral Nakhimov: MT-201M1.2 optical complex. Project 1155M Marshal Shaposhnikov: MR-123-02/3 Bagira (radar plus electro-optical) replaced the old MR-145 Lev. Project 11356R Grigorovich carries the MR-123-02 Vympel variant; whether it includes the same optical head is not stated in the sources opened, so it is not listed.",
+      "fitted_to_note": "Project 20380 / 20385: MTK-201M optical television system, two Sandal-V, and the MR-123-02 \"Sfera\" fire-control system for the AK-630M mounts (RussianShips.info). Project 22800 Karakurt: MTK-201M-S1 multifunctional opto-electronic television complex, with MR-123-02/3 Bagira gun fire control. Project 22350 Gorshkov: 2 x MTK-201M and 2 x 5P-520 (Wikipedia infobox). Project 11442M Admiral Nakhimov: MT-201M1.2 optical complex. Project 1155 / 1155M Udaloy: MR-123-02/3 Bagira (radar plus electro-optical) gun fire control - on Marshal Shaposhnikov (1155M, 2016-21) it replaced the MR-145 Lev-218-100; on Admiral Tributs (2008-09) and on Admiral Vinogradov and Severomorsk (2013) it replaced one MR-123 Vympel-A (RussianShips.info). Project 11356R Grigorovich carries the MR-123-02 Vympel variant; whether it includes the same optical head is not stated in the sources opened, so it is not listed.",
       "notes": "A composite roster entry for the electro-optical sensors of post-2000 Russian surface combatants. MTK-201M is the general-purpose observation and tracking turret; Sandal-V is listed (as two units, which RussianShips.info labels as radars) on the Steregushchiy family and was not found on Project 22350 in the sources opened, where the equivalent slot is the 5P-520; \"Sfera-02\" is the electro-optical element associated with the MR-123-02 / MR-123-02/3 Bagira radar-optical gun fire-control system rather than an independent director. Older ships have only crude TV sights: Wikipedia lists a single \"Squeeze Box\" TV/laser/IR system on Sovremenny. No detection or tracking ranges, fields of view or slew rates were found in any source that could be opened; do not invent them - derive game values from horizon geometry and weather. Game use: these give a ship a passive (EMCON-silent) means of classifying and tracking contacts inside the visual/IR horizon, and of laying guns (A-190, AK-176MA, AK-630M) when fire-control radars are jammed or shut down; they are of little use in fog, heavy rain or against targets below the horizon; nothing in the sources indicates a SAM-guidance role (designer guidance).",
       "sources": [
         "russianships-pr20380",
@@ -704,8 +704,7 @@
             "estimate": false,
             "sources": [
               "aft-su35",
-              "apa-flanker-radars",
-              "wiki-bars-radar"
+              "apa-flanker-radars"
             ],
             "note": "Manufacturer claim: up to 90 km (APA: about 50 nmi) against a closing 0.01 m2 target."
           }
@@ -1168,17 +1167,19 @@
         "note": "MiG-31BM tracks up to 24 targets (original Zaslon: 10). Airforce Technology words this as the BM being able to \"intercept 24 targets simultaneously\", which is a track count, not an engagement count."
       },
       "simultaneous_engagements": {
-        "value": 8,
+        "value": 6,
         "unit": "count",
         "min": 4,
         "max": 8,
         "confidence": "low",
         "estimate": true,
         "sources": [
+          "wiki-zaslon",
           "wiki-mig31",
-          "ruwiki-mig31"
+          "ruwiki-mig31",
+          "aft-mig31"
         ],
-        "note": "Sources disagree: 8 (English Wikipedia MiG-31BM section, Russian Wikipedia), 6 (English Wikipedia Zaslon-M section), and only 4 long-range R-33S guided at once on targets chosen by the Baget-55-06 computer. The original Zaslon engaged 4 (Airforce Technology). As the aircraft carries four long-range missiles under the fuselage, 4 is the practical long-range salvo."
+        "note": "Sources disagree. 6 is the best-supported figure: the Zaslon article gives 6 for Zaslon-A (\"was originally 4\") and for Zaslon-M, and the MiG-31 article's radar and variant-differences sections give 6 for the BM. 8 appears only in the MiG-31 article's BM variants paragraph (and Russian Wikipedia). The original Zaslon engaged 4 (Airforce Technology, Wikipedia), and the BM's Baget computer selects four highest-priority targets for R-33S guidance; with four long-range missiles under the fuselage, 4 is the practical long-range salvo."
       },
       "automatic_track_range_km": {
         "value": 280,

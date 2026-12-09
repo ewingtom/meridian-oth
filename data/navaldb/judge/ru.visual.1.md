@@ -177,3 +177,20 @@ Confirmed highlights, useful as-is:
 - Neustrashimy: mast and radar placement.
 - Krivak: radar and gun fits.
 - 20380 / 20385: dimensions, VLS fits, Zaslon ships, pennants.
+
+## Resolution
+
+Fix pass 2026-12-08. The file was unchanged from the judged version, so every finding was still open. WebFetch and WebSearch both worked. Validator after the fixes: 13 entries, **0 errors, 0 warnings**.
+
+1. **RU_CGN_KIROV Top Dome (MAJOR): accepted.** The Wikipedia class page says that on Pyotr Velikiy "the forward Top Dome is replaced with Tomb Stone". I rewrote masts_and_sensors: the forward director is now a Tomb Stone flat phased array and the aft director a Top Dome radome. Earlier ships carried two Top Domes, which the entry notes.
+2. **RU_FFG_GORSHKOV UKSK placement: accepted.** I removed the "RussianShips lists forward and aft groups" attribution. The ship page does not give placement either. The hatch arrangement is now marked unverified.
+3. **RU_FFG_GORSHKOV illuminators: accepted.** The Wikipedia ship page says "2 × target illuminators aft superstructure for Palash CIWS". I added the source `wiki-gorshkov-ship` and now describe the illuminators as Palash directors.
+4. **RU_CG_SLAVA 8 deg elevation: recorded as range.** Wikipedia's "List of Russian Navy cruisers" says the launchers "are fixed at an angle of some 15°". A GlobalMilitary.net page appeared in a search snippet giving 8 degrees, but the page returned HTTP 403 and could not be opened. The entry now gives a shallow elevation of roughly 8 to 15 degrees, cites both sources, and says to estimate the angle from photographs. Added sources: `wiki-ru-cruisers-list` and `globalmilitary-slava` (reliability C, marked as snippet only).
+5. **RU_CGN_KIROV Kinzhal count: recorded as range.** The ship page says 16 launchers (128 missiles). The class-page infobox says 8 x 8 installed, with space reserved for 128 missiles. The entry now gives 8 to 16 launchers, states the conflict, and says to count hatches on overhead photographs.
+6. **RU_CGN_KIROV RBU-1000: accepted.** The class infobox gives 2 x 6 RBU-1000; the Pyotr Velikiy page gives 1 x RBU-1000. I added RBU-1000 launchers aft, noted the count discrepancy, and marked their positions as unconfirmed.
+7. **RU_CV_KUZNETSOV Granit caveat: accepted.** I added the class page's "reportedly removed in the late 2000s" caveat, together with its note that removal was never confirmed, to weapons_layout and to the distinguishing feature. The hatch covers remain the visual cue.
+8. **RU_DDG_UDALOY torpedo tubes: accepted.** The entry now gives two quadruple 533 mm mounts (2 x 4), per Wikipedia.
+9. **RU_FFG_GRIGOROVICH pennants: accepted.** I added a note that H I Sutton's 2023 article uses the earlier numbers, 751 (Essen) and 799 (Makarov). The current 490 and 499 come from RussianShips, which dates the change to 10.2017 and 10.2018.
+10. **RU_DDG_SOVREMENNY Nastoychivy: accepted.** The entry now says "listed as decommissioned", matching the Wikipedia class table, which gives no year.
+11. **Krivak pennants 861/868 and Steregushchiy aft mast: accepted.** I could not verify either. The Wikipedia Ladny and Pytlivyy pages and the kchf.ru Ladny and Pitlivy pages give only yard numbers, with no pennant numbers. Both claims are kept but marked unverified, to be checked on photographs. I did not find a source for the aft-mast observation.
+12. **Calibration note: no change needed.**

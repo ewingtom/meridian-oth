@@ -29,14 +29,16 @@
         "building_or_planned": {
           "value": 23,
           "unit": "count",
-          "confidence": "high",
+          "min": 22,
+          "max": 23,
+          "confidence": "medium",
           "estimate": false,
           "sources": [
             "dvids-flight3-2026",
             "wiki-list-arleigh-burke",
             "marinelink-ddg128-delivery"
           ],
-          "note": "The Navy (August 2026) describes 23 further Flight III ships under contract or in construction, matching hulls DDG-126 and DDG-129 to DDG-149. Launched but not commissioned: DDG-126 Louis H. Wilson Jr. (Bath, launched Oct 2025), DDG-129 Jeremiah Denton (Ingalls, launched Mar 2025), DDG-131 George M. Neal (Ingalls, launched Apr 2026). DDG-127 is a Flight IIA and is not counted. GAO (June 2025, quoted by CRS) reported Flight III delivery delays of 8 to 41 months against contract dates."
+          "note": "The Navy (DVIDS, 28 August 2026) says two Flight III ships delivered and another 23 under contract or in construction. Wikipedia's hull list for the Flight III hulls not yet commissioned (DDG-126 and DDG-129 to DDG-149, as of December 2026) gives only 22, so the two counts differ by one ship; the source of the extra Navy hull is not identified (it may be a newer contract hull beyond DDG-149 or a counting convention). Value kept at the Navy figure, range 22-23. Status per Wikipedia: launched DDG-126 Louis H. Wilson Jr. (Bath, Oct 2025), DDG-129 Jeremiah Denton (Ingalls, Mar 2025), DDG-131 George M. Neal (Ingalls, Apr 2026); christened DDG-130 William Charette (Bath); DDG-132 to DDG-136 under construction; DDG-137 to DDG-139 approved for construction; DDG-140 to DDG-149 authorized. DDG-127 is a Flight IIA and is not counted. GAO (June 2025, quoted by CRS) reported Flight III delivery delays of 8 to 41 months against contract dates."
         },
         "first_commissioned": 2023,
         "fleets": "DDG-125 homeported San Diego (Pacific Fleet); DDG-128 homeported Norfolk (Atlantic / Fleet Forces)",
@@ -88,13 +90,15 @@
         "length_m": {
           "value": 155.3,
           "unit": "m",
-          "confidence": "low",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
+            "navy-factfile-ddg51",
+            "hii-burke-flight3",
             "wiki-arleigh-burke-class",
             "seaforces-burke-class"
           ],
-          "note": "509.5 ft overall, the same hull length as Flight IIA. Only encyclopaedic sources could be opened for this figure (the Navy fact file is blocked to the fetch tool), hence the low confidence label; the figure itself is the long-standing published one."
+          "note": "509.5 ft (155.29 m) for Flight IIA and III (DDG-79 onward) per the Navy destroyer fact file (figure seen in a search-result extract; navy.mil returns HTTP 403 to the fetch tool). HII's Flight III page gives a rounded 509 ft (155.1 m); Wikipedia gives 155.3 m. Naval Technology's 505 ft is the Flight I/II length and does not apply."
         },
         "beam_m": {
           "value": 20,
@@ -200,7 +204,7 @@
         {
           "sensor_id": "US_RADAR_SPY6V1",
           "count": 4,
-          "note": "Four fixed S-band AESA faces, 37 radar modular assemblies each (14 ft mid-diameter versus 12 ft for SPY-1D), digital beamforming, GaN. Sensitivity quoted as SPY+16 dB; Raytheon claim of about 30 times the sensitivity of SPY-1D."
+          "note": "Four fixed S-band AESA faces, 37 radar modular assemblies each (14 ft mid-diameter versus 12 ft for SPY-1D), digital beamforming, GaN. Sensitivity: the Navy AMDR fact file gives SPY+16 dB for the four-face, 37-RMA Flight III fit (seen in a search-result extract; the navy.mil page itself returned HTTP 403 to the fetch tool); CSIS Missile Threat gives SPY-1 +15 dB and says the radar will be about 30 times more sensitive than the radars currently fielded on Burke destroyers. Raytheon's own SPY-6 page says only 'significantly enhanced range and sensitivity'. Treat roughly +15 to +16 dB over SPY-1 (about 30x) as the published claim, not a measured figure."
         },
         {
           "sensor_id": "US_RADAR_SPQ9B",
@@ -486,7 +490,7 @@
         },
         "note": "SPY-6(V)1 provides search, track and midcourse uplink; the Navy states a Flight III can run air defence and ballistic missile defence simultaneously without performance loss, \"the work of two Flight IIA ships\". The illuminator-limit statement is an inference from the listed three SPG-62s, not a sourced channel count."
       },
-      "notes": "Employment: the Navy describes DDG-125 as serving as air and missile defence commander (AMDC) for a carrier strike group, the role previously held by Ticonderoga-class cruisers, and it took part in Pacific Dragon 2026 (August 2026). DDG-128 completed full-ship shock trials before commissioning. Test status matters for a simulation: DOT&E (January 2025, quoted by CRS) said no data were yet available to determine Flight III operational effectiveness, suitability or survivability; the March 2024 FTM-32 event had problems with the Aegis combat system and SPY-6 that prevented planned data collection and identified issues that could degrade radar reliability; IOT&E reporting is expected in FY2028. Design margin is exhausted: the Navy's surface-force commander described the ship as \"maxed out\". The 4,160 V plant and extra cooling exist to feed SPY-6, not to provide growth for directed-energy weapons. No Harpoon or NSM canisters are fitted; anti-ship capability rests on SM-6, the 5-inch gun, helicopters and (in future) Maritime Strike Tomahawk. Flight IIA ships receiving DDG Mod 2.0 get the smaller 24-RMA SPY-6(V)4 and are not equivalent. Production is slow: two ships in service three years after the first commissioned, with deliveries 8 to 41 months late.",
+      "notes": "Employment: the Navy describes DDG-125 as serving as air and missile defence commander (AMDC) for a carrier strike group, the role previously held by Ticonderoga-class cruisers, and it took part in Pacific Dragon 2026 (August 2026). DDG-128 completed full-ship shock trials before commissioning. Test status matters for a simulation: DOT&E (January 2025, quoted by CRS) said no data were yet available to determine Flight III operational effectiveness, suitability or survivability; the March 2024 FTM-32 event had problems with the Aegis combat system and SPY-6 that prevented planned data collection and identified issues that could degrade radar reliability; IOT&E reporting is expected in FY2028. Design margin is exhausted: Rear Adm. Paul Schlise, then director for surface warfare on the Navy staff, said at the January 2022 Surface Navy Association symposium that the DDG 51 hull form \"is maxed out in nearly every mission area\" (Maritime Reporter, February 2022), which is the stated reason for the new-hull DDG(X). The 4,160 V plant and extra cooling exist to feed SPY-6, not to provide growth for directed-energy weapons. No Harpoon or NSM canisters are fitted; anti-ship capability rests on SM-6, the 5-inch gun, helicopters and (in future) Maritime Strike Tomahawk. Flight IIA ships receiving DDG Mod 2.0 get the smaller 24-RMA SPY-6(V)4 and are not equivalent. Production is slow: two ships in service three years after the first commissioned, with deliveries 8 to 41 months late.",
       "sources": [
         "dvids-flight3-2026",
         "crs-rl32109-2025",
@@ -644,7 +648,7 @@
       "crew": {
         "value": 175,
         "unit": "count",
-        "min": 147,
+        "min": 175,
         "max": 197,
         "confidence": "high",
         "estimate": false,
@@ -653,7 +657,7 @@
           "wiki-zumwalt-class",
           "navaltech-ddg1000"
         ],
-        "note": "DOT&E (quoted by CRS) gives a crew of 175; Wikipedia gives 147 plus a 28-person air detachment (175 total). Naval Technology prints 197 in its text and 158 in a caption."
+        "note": "DOT&E (quoted by CRS) gives a crew of 175; Wikipedia gives 147 ship's crew plus a 28-person air detachment, the same 175 total, so 147 is not a competing figure and is not used as the minimum. Naval Technology prints 197 in its text and 158 in a caption; 197 is kept as the upper bound."
       },
       "signature": {
         "rcs_class": "very_low",
@@ -825,7 +829,7 @@
             "count": 3
           }
         ],
-        "note": "Published air group is one MH-60R plus three MQ-8 Fire Scout (variant not specified in the source; mapped to the roster's MQ-8C). Two helicopter landing spots. The hangar value is a nominal two helicopter-sized spaces."
+        "note": "Published air group is one MH-60R plus three MQ-8 Fire Scout (variant not specified in the source; mapped to the roster's MQ-8C). Two helicopter landing spots. The hangar value is a nominal two helicopter-sized spaces. The MQ-8 count is nominal: the MQ-8B was retired in October 2022 and Seapower (January 2023) reported only about 10 MQ-8C kept operational, so three embarked Fire Scouts should not be assumed."
       },
       "fire_control": {
         "area_sam_channels": {
@@ -1529,7 +1533,7 @@
             "count": 1
           }
         ],
-        "note": "One MH-60R or MH-60S plus either two MQ-8B or one MQ-8C Fire Scout. Large flight deck with a traversing system."
+        "note": "One MH-60R or MH-60S plus one MQ-8C Fire Scout (nominal). Large flight deck with a traversing system. The older option of two MQ-8B no longer applies: the Navy retired the MQ-8B in October 2022, and Seapower (January 2023) reported only about 10 MQ-8C kept operational with the rest in storage, so an embarked MQ-8C should be treated as an occasional detachment, not a standard fit."
       },
       "fire_control": {
         "area_sam_channels": {
@@ -1827,13 +1831,13 @@
           "rounds": {
             "value": 11,
             "unit": "count",
-            "confidence": "high",
+            "confidence": "medium",
             "estimate": false,
             "sources": [
               "navaltech-lcs",
               "wiki-independence-class"
             ],
-            "note": "Autonomous point-defence mount; the only anti-air missile system."
+            "note": "Autonomous point-defence mount; the only anti-air missile system. Confidence medium: one B source (Naval Technology) plus Wikipedia."
           }
         },
         {
@@ -1937,7 +1941,7 @@
             "count": 1
           }
         ],
-        "note": "One MH-60R or MH-60S plus two MQ-8B or one MQ-8C. Flight deck about 1,030 m2, able to take two H-60s or one CH-53. Mission bay about 1,410 m2 (15,200 sq ft). MH-60S is listed because it carries the airborne mine-countermeasures systems; surface-warfare ships embark MH-60R/S."
+        "note": "One MH-60R or MH-60S plus one MQ-8C Fire Scout (nominal; the MQ-8B was retired in October 2022 and only about 10 MQ-8C were reported kept operational in January 2023, the rest in storage). Flight deck about 1,030 m2, able to take two H-60s or one CH-53. Mission bay about 1,410 m2 (15,200 sq ft). MH-60S is listed because it carries the airborne mine-countermeasures systems; surface-warfare ships embark MH-60R/S."
       },
       "fire_control": {
         "area_sam_channels": {
@@ -3228,6 +3232,62 @@
       "type": "trade_press",
       "reliability": "B",
       "note": "Page returned HTTP 403 to the fetch tool; cited only for the facts shown in the search-result excerpt of this URL during this task."
+    },
+    {
+      "id": "navy-factfile-ddg51",
+      "title": "Destroyers (DDG 51)",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169871/destroyers-ddg/",
+      "accessed": "2026-12-08",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "hii-burke-flight3",
+      "title": "Arleigh Burke Flight III",
+      "publisher": "HII",
+      "url": "https://hii.com/capabilities/arleigh-burke-flight-iii",
+      "accessed": "2026-12-08",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "navy-factfile-amdr",
+      "title": "Air and Missile Defense Radar (AMDR)",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2166758/air-and-missile-defense-radar-amdr/",
+      "accessed": "2026-12-08",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-amdr",
+      "title": "Air and Missile Defense Radar (AMDR) / AN/SPY-6",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/?p=93",
+      "published": "2021-06-23",
+      "accessed": "2026-12-08",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "marinelink-mr-ddgx-2022",
+      "title": "U.S. Navy: DDG(X) is a Large Surface Combatant with Room to Grow",
+      "publisher": "Maritime Reporter (MarineLink)",
+      "url": "https://magazines.marinelink.com/Magazines/MaritimeReporter/202202/content/large-surface-combatant-594188",
+      "published": "2022-02",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-mq8-fire-scout",
+      "title": "Northrop Grumman MQ-8 Fire Scout",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_MQ-8_Fire_Scout",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
     }
   ]
 }

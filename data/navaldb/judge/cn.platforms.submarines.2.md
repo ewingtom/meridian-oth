@@ -118,3 +118,28 @@ Sources I could not open (HTTP 403): navalnews-plan-review-2025-pt2. The researc
 - **F8 (minor, citation provenance).** Four sources were read only through search-result snippets: Naval News, USNI/Carlson, IISS and SCMP. Their single figures are kept at low or medium confidence, which is acceptable. CN_SSK_KILO.status.in_service is medium and leans on Naval News, but CRS independently supports it (12 minus 2 = 10), so medium is earned.
 
 No critical findings. I found no misidentified systems or missing major classes in this file's scope. The Type 041 Zhou and the Jiangnan sail-less boat are mentioned in notes and belong in another file.
+
+## Resolution
+
+Fix pass, 2026-12-08. WebSearch and WebFetch were both available. I re-opened Janes (third Type 095 hull), Defense News (Type 09V), seaforces (Yuan), Wikipedia (Type 039A, Kilo class), and one new source, Militarnyi (Improved Kilo). Nothing in the file had been changed for these findings before this pass. The validator now reports 0 errors and 0 warnings.
+
+- **F1 (CN_SSN_095 length): accepted.** Janes confirms "approximately 107 m" for hull 1 and "approximately 122 m" for hulls 2 and 3, with "between 10,000 tonnes and 11,000 tonnes" for the 122 m boats.
+  - length_m: value changed from 110 to 122. The range stays 105-122. The note now treats 122 m as the production standard and gives 107-110 m for the first hull.
+  - displacement_full_t: value changed from 10,000 to 10,500 and the min from 7,000 to 9,000, giving a range of 9,000-11,000. Defense News (9,000-10,000 t for the 110 m hull) sets the floor. Army Recognition's ">7,000 t" is a lower bound only, so the note keeps it but no longer uses it as the min.
+  - The entry notes now say "107-110 m" for the first hull.
+- **F2 (CN_SSN_095 vls.cells): accepted.** Defense News confirms "eight" universal cells with "perhaps three missiles each". The cells datum now counts only single-missile tubes, with min 12 and max 18 (NWC 12-18 tubes, Sutton 12-16). The 8-cell, three-round layout moves to the note, which also gives the overall missile-load spread of about 12-24. The value stays null.
+- **F3 (CN_SSP_039A range_nm): accepted.** Wikipedia gives no 039A/B range; its only range is the S20 export figure of "8000 nautical miles at 16 knots". Seaforces gives 6,500 nmi.
+  - The 8,000 nm max is removed, and the min goes with it as redundant.
+  - wiki-type-039a is removed from this datum's sources.
+  - The S20 figure is kept in the note only, labelled as an export figure that is not used.
+- **F4 (CN_SLBM_JL4 / CN_SLBM_JL3 ids not in the roster): rejected for this pass, out of scope.** This pass may edit only this file and its report, and the fix needs a change to `roster.json` plus a weapons entry.
+  - CN_SLBM_JL3 is the same id that `cn/platforms.submarines.1.json` uses for the Type 094, so both files will resolve once a roster or weapons pass adds canonical SLBM ids.
+  - The JL-4 fit stays as it is, because ONI supports it.
+  - Follow-up: add CN_SLBM_JL3 and CN_SLBM_JL4 to the roster.
+- **F5 (CN_SSP_039A hull_names): accepted.** Seaforces lists SS 347 as a Type 039B commissioned in 2018. Changcheng 347 is added. hull_names entries have no confidence field, so the hull_names_note marks 347 as low confidence, seaforces only.
+- **F6 (Kilo 636M ASCM mapping): accepted, with new evidence.** Militarnyi states that "All submarines of the second Chinese order were initially equipped with the Kalibr missile system (export name Club-S)". That order is the 2002 contract for eight boats delivered 2004-06. This supports the eight-boat mapping.
+  - Militarnyi does not use the label "636M" for the Chinese boats, and no source says the 1997-98 pair (366/367) lack Club-S.
+  - The Club-S note and the entry notes now present the mapping as the file's inference, backed by CRS plus Militarnyi.
+  - militarnyi-improved-kilo is added as a source (trade_press, reliability B).
+- **F7 (Kilo dimensions are 636.3 figures): accepted.** Wikipedia confirms that 73.8 m and 3,950 t are Project 636.3 figures and that it gives no separate Project 636 figure. The values are unchanged. The length_m and displacement_full_t notes now say this, and that the difference does not matter for simulation.
+- **F8 (citations read only through snippets): no change needed.** The judge found the confidence labels acceptable. The Kilo in_service count of 10 can also be derived from CRS (12 minus 2), so medium confidence stands.

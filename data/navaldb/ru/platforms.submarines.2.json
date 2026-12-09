@@ -53,7 +53,8 @@
      "project": "955",
      "commissioned": "2013-01-10",
      "fleet": "Northern",
-     "status": "multi-year overhaul reported 2026"
+     "status": "multi-year overhaul reported 2026",
+     "note": "English Wikipedia's class table gives commissioning as 29 December 2012; the boat formally joined the Navy (flag-raising led by Defence Minister Shoigu) on 10 January 2013, the date used here."
     },
     {
      "name": "Alexander Nevsky",
@@ -348,7 +349,7 @@
       ],
       "note": "16 on both 955 and 955A (early reports of 20 on the 955A proved wrong)."
      },
-     "note": "RSM-56 Bulava (3M30, SS-N-32): three-stage solid-fuel SLBM. Range: CSIS 8,300 km; ONI 2015 'reported range of 8,500 km'; Russian published figure about 9,300 km. Warheads: up to 6 MIRV of about 100 kt as declared under START (CSIS lists up to 10 as the design maximum); the Nuclear Notebook 2026 estimates only 4 per missile are actually loaded. All of these are estimates. Launched submerged; salvo launches of 4 missiles have been demonstrated (2018)."
+     "note": "RSM-56 Bulava (3M30, SS-N-32): three-stage solid-fuel SLBM. Range: CSIS 8,300 km; ONI 2015 'reported range of 8,500 km'; Russian published figure about 9,300 km. Warheads: up to 6 MIRV of about 100 kt as declared under START (CSIS lists up to 10 as the design maximum); the Nuclear Notebook 2026 estimates only 4 per missile are actually loaded. All of these are estimates. Launched submerged; salvo launches of 4 missiles have been demonstrated (2018). Id coined following the roster pattern: roster.json has no SLBM entry and no RU weapons file yet defines this missile, so a roster id and weapon entry still need adding (outside this file)."
     },
     {
      "weapon_id": "RU_TORP_UGST",
@@ -629,14 +630,15 @@
      "value": 400,
      "unit": "m",
      "min": 320,
-     "max": 400,
-     "confidence": "medium",
+     "max": 650,
+     "confidence": "low",
      "estimate": true,
      "sources": [
       "fas-667bdrm",
-      "navalencyclopedia-delta4"
+      "navalencyclopedia-delta4",
+      "wiki-ru-667bdrm"
      ],
-     "note": "FAS: 320 m design operating depth, 400 m maximum. Russian Wikipedia quotes 320-400 m working and 550-650 m limit depth, which is not supported elsewhere."
+     "note": "FAS: 320 m design operating depth, 400 m maximum. Russian Wikipedia gives 320-400 m working depth and 550-650 m limit (maximum) depth; no other source opened supports the deeper figure, so 400 m (FAS) is kept as the value and the range spans both."
     },
     "endurance_days": {
      "value": 80,
@@ -731,7 +733,7 @@
        "russianforces-karelia-2026"
       ]
      },
-     "note": "R-29RM family (RSM-54, SS-N-23 Skiff): three-stage liquid-fuel SLBM, now the R-29RMU2 Sineva and R-29RMU2.1 Layner (Liner) upgrades. Range: CSIS 8,300 km for the R-29RM; Russian-sourced figures for Sineva are 11,000-11,500 km. Warheads: 4 MIRV of about 100 kt (Nuclear Notebook 2026); US intelligence at one time credited up to 10 smaller warheads, and Layner's status and loading are uncertain. All 16 missiles can be fired in one salvo, from about 55 m depth at 6-7 kn, on any heading (FAS)."
+     "note": "R-29RM family (RSM-54, SS-N-23 Skiff): three-stage liquid-fuel SLBM, now the R-29RMU2 Sineva and R-29RMU2.1 Layner (Liner) upgrades. Range: CSIS 8,300 km for the R-29RM; Russian-sourced figures for Sineva are 11,000-11,500 km. Warheads: 4 MIRV of about 100 kt (Nuclear Notebook 2026); US intelligence at one time credited up to 10 smaller warheads, and Layner's status and loading are uncertain. All 16 missiles can be fired in one salvo, from about 55 m depth at 6-7 kn, on any heading (FAS). Id coined following the roster pattern: roster.json has no SLBM entry and no RU weapons file yet defines this missile, so a roster id and weapon entry still need adding (outside this file)."
     },
     {
      "weapon_id": "RU_TORP_5365",
@@ -815,7 +817,7 @@
       "navalreview-ru-subforce-2026",
       "wiki-kilo"
      ],
-     "note": "No authoritative current count. The Naval Review (Aug 2026) lists 7 on the rolls: 4 assessed deployable (Kaluga, Vladikavkaz, Komsomolsk-na-Amure, Dmitrov), 2 limited (Magnitogorsk, Alrosa) and 1 non-operational (Lipetsk, reported withdrawn for disposal in 2024) - hence 6 here. English Wikipedia says 'around 5' believed active with four more of unclear status. 24 were built for the Soviet/Russian Navy from 1980."
+     "note": "No authoritative current count. The Naval Review (Aug 2026) lists 7 on the rolls: 4 assessed deployable (Kaluga, Vladikavkaz, Komsomolsk-na-Amure, Dmitrov), 2 limited (Magnitogorsk, Alrosa) and 1 non-operational (Lipetsk, reported withdrawn for disposal in 2024) - hence 6 here. English Wikipedia says 'around 5' believed active with four more of unclear status. 24 were built for the Soviet/Russian Navy from 1980. English Wikipedia also lists two Pacific Fleet boats of unclear status, Nurlat (B-394) and Ust'-Kamchatsk (B-464), last listed active in 2018 and not reported decommissioned; they are in the hull list but not counted here."
     },
     "building_or_planned": {
      "value": 0,
@@ -887,6 +889,22 @@
      "commissioned": "1991",
      "fleet": "Northern",
      "status": "reported withdrawn for disposal 2024"
+    },
+    {
+     "name": "Nurlat",
+     "pennant": "B-394",
+     "project": "877",
+     "commissioned": null,
+     "fleet": "Pacific",
+     "status": "unclear; last listed active 2018, not reported decommissioned (English Wikipedia)"
+    },
+    {
+     "name": "Ust'-Kamchatsk",
+     "pennant": "B-464",
+     "project": "877",
+     "commissioned": null,
+     "fleet": "Pacific",
+     "status": "unclear; last listed active 2018, not reported decommissioned (English Wikipedia)"
     }
    ],
    "dimensions": {
@@ -933,7 +951,8 @@
      "confidence": "low",
      "estimate": false,
      "sources": [
-      "wiki-kilo"
+      "wiki-kilo",
+      "navaltech-kilo877"
      ],
      "note": "Submerged displacement figures conflict: English Wikipedia 3,075 t, Russian Wikipedia 3,040 t (both for Project 877), Naval Technology 3,950 t for the 877EKM (probably the full/total-volume figure also used by ONI for the 636.3)."
     },
@@ -1248,9 +1267,11 @@
      "sources": [
       "militarnyi-improved-kilo-2026",
       "wiki-ru-636",
-      "tass-6363-series-2023"
+      "tass-6363-series-2023",
+      "wiki-kilo"
      ],
-     "note": "The Navy CinC said in November 2023 that the series would continue for other fleets after the Pacific batch. Four further names are reported - Petrozavodsk (Baltic Fleet) and Mariupol, Kemerovo, Lipetsk (Northern Fleet) - contracted or planned but not confirmed laid down in the sources opened."
+     "note": "The Navy CinC said in November 2023 that the series would continue for other fleets after the Pacific batch. Four further names are reported - Petrozavodsk (Baltic Fleet) and Mariupol, Kemerovo, Lipetsk (Northern Fleet) - contracted or planned but not confirmed laid down in the sources opened. English Wikipedia: 'Up to six additional Project 636.3 intended to replace remaining Project 877 units; first three ordered in 2023' - hence max 6.",
+     "max": 6
     },
     "first_commissioned": 2014,
     "fleets": "Black Sea Fleet, 4th Independent Submarine Brigade (Novorossiysk; Sevastopol abandoned as a submarine base after 2023) - 6 boats, some deployed to the Mediterranean/Baltic; Pacific Fleet, 19th Submarine Brigade (Maly Ulyss Bay, Vladivostok) - 6 boats",
@@ -1442,9 +1463,10 @@
      "confidence": "low",
      "estimate": false,
      "sources": [
-      "militarnyi-improved-kilo-2026"
+      "militarnyi-improved-kilo-2026",
+      "navaltech-kilo636"
      ],
-     "note": "Militarnyi 17 kn; Naval Technology 11 kn; Russian Wikipedia 11-17 kn."
+     "note": "Militarnyi 17 kn; Naval Technology 11 kn ('speed is 11k when surfaced and 20k when submerged'); Russian Wikipedia 11-17 kn."
     },
     "cruise_speed_kn": {
      "value": 7,
@@ -1886,7 +1908,7 @@
       "armyrecognition-lada-677",
       "oni-russian-navy-2015"
      ],
-     "note": "ONI 2015 '~20 knots'; other sources 21 kn."
+     "note": "Naval Technology and Army Recognition give 21 kn; ONI 2015 gives '~20 knots' and is cited only as support for the 20 kn minimum."
     },
     "surfaced_speed_kn": {
      "value": 10,
@@ -2205,9 +2227,12 @@
      "confidence": "low",
      "estimate": true,
      "sources": [
-      "navaltech-belgorod"
+      "navaltech-belgorod",
+      "wiki-belgorod",
+      "armyrecognition-khabarovsk-trials-2026",
+      "wiki-oscar"
      ],
-     "note": "Naval Technology gives 18.2 m; Army Recognition and Wikipedia give 15 m. No official figure."
+     "note": "Disputed. Naval Technology gives 18.2 m; Army Recognition (Aug 2026: 'roughly 184 m long, 15 m in beam') and English Wikipedia give 15 m. 18.2 m is kept because Belgorod was completed from the incomplete Project 949A (Oscar II) hull, whose beam English Wikipedia gives as 18.2 m, and a lengthened hull would not be narrower; the 15 m figure is recorded as the minimum. No official figure."
     },
     "draft_m": {
      "value": null,
@@ -2793,6 +2818,15 @@
    "publisher": "Wikipedia (Russian)",
    "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_877_«Палтус»",
    "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-oscar",
+   "title": "Oscar-class submarine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oscar-class_submarine",
+   "accessed": "2026-12-08",
    "type": "encyclopedia",
    "reliability": "C"
   }

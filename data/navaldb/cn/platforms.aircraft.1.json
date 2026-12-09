@@ -388,10 +388,10 @@
       "role": "The current-production PLAN carrier fighter: a 4.5-generation multirole Flanker derivative that carries the air-defence, anti-ship and strike load of the Fujian air wing alongside the stealthy J-35, and has re-equipped the Liaoning and Shandong wings. Catapult launch from Fujian removes the ski-jump weight ceiling, allowing a heavy anti-ship load (four YJ-83K seen; the supersonic YJ-15 seen from February 2026) with useful fuel. The J-15D series is the carrier wing's stand-off / escort jammer, the PLAN counterpart of the EA-18G.",
       "status": {
         "in_service": {
-          "value": 81,
+          "value": 89,
           "unit": "count",
           "min": 50,
-          "max": 81,
+          "max": 89,
           "confidence": "low",
           "estimate": true,
           "sources": [
@@ -400,7 +400,7 @@
             "twz-j15t-unveiled-2024",
             "twz-j35-set-for-service-2025"
           ],
-          "note": "Rapidly growing and poorly documented. TWZ counted at least 14 operational J-15Ts in November 2024 and \"nearly two dozen\" by July 2025. IISS Military Balance 2026 (as reproduced on Wikipedia) lists 50+ J-15T. The Chinese Military Aviation blog (Dec 2026) reports at least 81 delivered by late 2026 with a fourth batch in build. Value is the most recent figure (C-rated source); 50 is the firm floor. Excludes J-15D-series aircraft."
+          "note": "Rapidly growing and poorly documented. TWZ counted at least 14 operational J-15Ts in November 2024 and \"nearly two dozen\" by July 2025. IISS Military Balance 2026 (as reproduced on Wikipedia) lists 50+ J-15T. The Chinese Military Aviation blog (Dec 2026) reports \"at least 89 J-15Ts have been delivered by late 2026\" (page re-read 2026-12-08; earlier reading was 81) with a fourth batch in build. Value is the most recent figure (C-rated source); 50 is the firm floor. Excludes J-15D-series aircraft."
         },
         "ew_variant_in_service": {
           "value": 6,
@@ -785,17 +785,17 @@
           "note": "Same caveat as length: an FC-31-derived figure. TWZ notes the naval J-35 has a visibly larger wing than the J-35A, so the carrier variant's span may exceed 11.5 m."
         },
         "mtow_kg": {
-          "value": 28000,
+          "value": 30000,
           "unit": "kg",
           "min": 28000,
-          "max": 30000,
+          "max": 32000,
           "confidence": "low",
           "estimate": true,
           "sources": [
             "wiki-shenyang-j35",
             "cma-fighters-stealth"
           ],
-          "note": "Wikipedia about 28,000 kg; the Chinese Military Aviation blog says the carrier J-35's maximum take-off weight is above 30 t. No official figure."
+          "note": "Wikipedia about 28,000 kg (may reflect the FC-31 / land lineage). The Chinese Military Aviation blog says the carrier J-35's MTOW is \">30t\" and that the J-35A is lighter (MTOW <30 t). Value set at 30,000 kg as the blog's floor for the naval version; 32,000 kg upper bound is an estimate, since the blog gives no ceiling. No official figure."
         }
       },
       "performance": {
@@ -1067,10 +1067,9 @@
           "estimate": true,
           "sources": [
             "wiki-chengdu-j20",
-            "cma-fighters-stealth",
             "csis-chinapower-j20"
           ],
-          "note": "Wikipedia and the Chinese Military Aviation blog give 21.2 m. CSIS ChinaPower, measuring from satellite imagery, gives 20.3-20.5 m and notes early reports of about 23 m were overestimates. No official figure."
+          "note": "Wikipedia gives 21.2 m. CSIS ChinaPower, measuring from satellite imagery, gives 20.3-20.5 m and notes early reports of about 23 m were overestimates. No official figure. Value kept at the Wikipedia figure, with the CSIS imagery measurement as the lower bound; for ship-deck or hangar fit purposes treat as 20.3-21.2 m."
         },
         "wingspan_m": {
           "value": 13.01,
@@ -1138,17 +1137,18 @@
           "note": "Wikipedia 20,000 m; Airforce Technology 18,000 m."
         },
         "combat_radius_km": {
-          "value": 2000,
+          "value": 1350,
           "unit": "km",
-          "min": 1200,
+          "min": 600,
           "max": 2000,
           "confidence": "low",
           "estimate": true,
           "sources": [
             "wiki-chengdu-j20",
-            "csis-chinapower-j20"
+            "csis-chinapower-j20",
+            "jamestown-j20-initial-assessment-2011"
           ],
-          "note": "Wikipedia lists a 2,000 km \"combat range\" (profile unstated; best read as an optimistic radius with external tanks). CSIS says reported range figures differ widely (1,200-2,700 km) and only that the combat radius is \"likely well beyond the Chinese mainland\". A stealth-configured radius on internal fuel (12,000 kg per CSIS / Wikipedia) will be less. The type is air-refuellable."
+          "note": "Disputed; no official figure. Wikipedia's infobox gives a 2,000 km \"combat range\" with no profile stated. CSIS ChinaPower gives only a total range band of 1,200-2,700 km (implying a radius of very roughly 600-1,350 km) and says just that the combat radius is \"likely to extend well-beyond the Chinese mainland\". A 2011 Jamestown pre-flight assessment projected a subsonic radius of 1,000-1,500 nmi (about 1,850-2,780 km) from size and fuel fraction, which looks optimistic. Value is the top of the CSIS-implied band, a conservative choice for a stealth configuration on internal fuel (about 12,000 kg); 2,000 km is kept as the upper bound. The type is air-refuellable. Changed from 2,000 after the 2026-12-08 judge pass."
         },
         "ferry_range_km": {
           "value": 5500,
@@ -1176,10 +1176,10 @@
         "confidence": "high",
         "estimate": false,
         "sources": [
-          "csis-chinapower-j20",
+          "wiki-chengdu-j20",
           "aft-chengdu-j20"
         ],
-        "note": "J-20S has two seats."
+        "note": "Wikipedia specifications: \"one (pilot)\". J-20S has two seats."
       },
       "signature": {
         "rcs_class": "low",
@@ -1479,7 +1479,7 @@
           "sources": [],
           "note": "No reliable public figure."
         },
-        "propulsion": "2 x Shenyang WS-10B afterburning turbofans, about 135 kN each (Wikipedia; Rupprecht)."
+        "propulsion": "2 x Shenyang WS-10B afterburning turbofans, about 135-142 kN each: Wikipedia about 135 kN; Rupprecht (RAeS) says the latest WS-10B Series 3 reaches about 32,000 lbf (142 kN)."
       },
       "crew": {
         "value": 2,
@@ -2455,7 +2455,7 @@
       },
       "basing": "land",
       "hardpoints": {
-        "value": 11,
+        "value": 9,
         "unit": "count",
         "min": 9,
         "max": 11,
@@ -2466,7 +2466,7 @@
           "wiki-xian-jh7",
           "militaryfactory-jh7"
         ],
-        "note": "Sources disagree. The Chinese Military Aviation blog lists eleven stations on the JH-7A: six under the wings, two wingtip rails, two under the engine intakes (pods) and one under the fuselage. Wikipedia and MilitaryFactory give nine (six underwing, two wingtip, one fuselage), i.e. without the two intake pod stations."
+        "note": "Wikipedia (\"9 in total (6x under-wing, 2x wing-tip, 1x under-fuselage)\") and MilitaryFactory give nine weapon stations. The Chinese Military Aviation blog lists eleven, adding two stations under the engine intakes that carry pods (targeting / EW), not missiles. Value is the nine weapon stations; max 11 includes the intake pod stations."
       },
       "max_external_load_kg": {
         "value": 9000,
@@ -3080,6 +3080,15 @@
       "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Liaoning",
       "accessed": "2026-12-04",
       "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "jamestown-j20-initial-assessment-2011",
+      "title": "An Initial Assessment of China's J-20 Stealth Fighter",
+      "publisher": "Jamestown Foundation (China Brief)",
+      "url": "https://jamestown.org/program/an-initial-assessment-of-chinas-j-20-stealth-fighter",
+      "accessed": "2026-12-08",
+      "type": "think_tank",
       "reliability": "C"
     }
   ]

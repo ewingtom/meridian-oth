@@ -109,3 +109,15 @@ Failed or partly failed: 2 (navaltech-jiangwei for ioc_year; thepaper for a "cru
 **F6 (minor, completeness). CN_ASW_TYPE87 range_km is null.** The RBU-1200 parent's 1.2 km is in the notes, but no figure is given for the Chinese rocket. I could not find one because the search budget was exhausted, so this stays an open item; null is acceptable.
 
 No critical or major errors found. The overall calibration is sound: no high-confidence labels, medium is used only where two or more independent sources agree, and the estimate flags are correct apart from F2.
+
+## Resolution
+
+Fix pass run on 2026-12-08. No finding had been dealt with before this pass. WebSearch and WebFetch both worked. I re-opened The Paper, the Wikipedia pages for Yu-8 and Yu-3, Naval Technology's Type 054A page and WeaponSystems.net's Type 87 page. After the fixes the validator reports 0 errors and 0 warnings (144 datums: 41 medium / 103 low).
+
+- **F1 (Yu-8 speed_cruise_mach): accepted and recorded as a range.** The Paper says "鱼-8的最大飞行速度在M1.5以上，末端巡航飞行速度为M0.7", which is a maximum above Mach 1.5 and a terminal cruise speed of Mach 0.7. The value is now 0.7, the figure the source itself calls a cruise speed. Mach 1.5 is kept only as the max (min 0.7). wiki-yu8 is now cited. The note records the disputed attribution: Wikipedia credits Mach 1.5 to CY-1 and gives CY-2 as a Mach 0.9 / 55 km turbojet. Confidence stays low.
+- **F2 (Type 87 rounds_per_ship): accepted.** estimate is now true. I added WeaponSystems.net as a second source; it says "12 rockets ready to fire of 36 carried in total" but only for "most ships", not specifically the 054A.
+- **F3 (Type 87 ioc_year): accepted, with a better source.** navaltech-jiangwei is removed. WeaponSystems.net says "The first of these became operational in 1992", so the value is now 1992 with min 1987 and max 1992. The 1987 lower bound is only an inference from the designation. Confidence is low, from a single C source.
+- **F4 (Yu-3 role): accepted.** The related_systems entry already recorded the conflict. I added the conflict (Wikipedia "against surface targets" vs CMSI CMR 30's ASW framing) to variant_modelled as well.
+- **F5 (Yu-3/Yu-4 on Type 093 / 039A): accepted (kept, re-labelled).** carried_by_note now says these boats are listed for tube compatibility only, not as a normal load.
+- **F6 (Type 87 range_km null): resolved and recorded as a range.** Naval Technology's 054A page says "can strike under-water targets within the range of 1,200m". WeaponSystems.net says the Type 81G rocket used by the Type 87 "can be launched out to 5 km". The value is 1.2 km (the better-rated source, and conservative), with min 1.2 and max 5. Confidence is low and the note explains the disagreement.
+- **Also:** both new pages give a 34 kg warhead, so warhead_kg, previously null, is now 34 kg (medium). New source records added: navaltech-054a (same id and URL as in cn/visual.1.json) and weaponsystems-type87.

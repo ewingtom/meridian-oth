@@ -126,3 +126,40 @@ I audited 24 citations. 1 fails outright (vooruzhenie-zarya-me for the 45 km max
 10. **MINOR: the Puma and Vinyetka lower bounds rest on sources I could not open.** The 5P-10E 60 km figure (roe.ru) and the Vinyetka manufacturer lower bounds and passive 15-20 km figure (oceanpribor.ru) come from pages that would not open. Labelling the Puma figure `medium` with Wikipedia as the only verifiable support is borderline under SCHEMA.md; `low` would be more defensible until the Rosoboronexport page is confirmed.
 
 Confirmed without change: every 3Ts-25E brochure figure; the Polinom, Platina and Vinyetka-EM Russian Wikipedia figures; the Zarya-ME 35 / 14-15 / 16 km figures; MR-123 at 4 / 5 / 7 km with 2 guns per director; MR-184 at 75 / 40 km; and the Kuznetsov, Udaloy, Sovremenny, Karakurt, Buyan-M, Steregushchiy and Nakhimov fits.
+
+## Resolution
+
+Fix pass on 2026-12-08. No finding had been dealt with before this pass. Web access: WebFetch worked. WebSearch worked for two queries and then failed on the third. roe.ru still returns a self-signed-certificate error.
+
+After the fixes, `node scripts/navaldb-validate.mjs data/navaldb/ru/sensors.2.json` reports 12 entries, 75 datums, **0 errors and 0 warnings**.
+
+1. **MR-123 on RU_CGN_KIROV: accepted.** I re-opened russianships.info project_1144. It says "4 MR-123 Vympel Fire control systems (not on 802, 803)", and lists 6 Kortik modules for 803. I removed RU_CGN_KIROV from `fitted_to` and `fit_notes`, and added the reason to the entry notes.
+
+2. **Garpun on RU_PCG_TARANTUL: accepted.** Russian Wikipedia (Project 1241) confirms that Garpun / Garpun-E was fitted only to the first boats from R-5 and to export boats, and that the 12411-T boats carry Monolit-T. I removed the fit. The Tarantul's Monolit/Band Stand set is already modelled in ru/sensors.1.json (the Mineral entry), and the notes now point there.
+
+3. **Vaygach specifications nulled: accepted.** I extracted the text of the Key.Aero PDF mirror with pdftotext. Page 88, "Vaygach-U-Nayada-M, Navigation Radar in MR-212/201-1 Configuration", gives:
+   - 9,400-9,460 MHz
+   - 12 or 20 kW peak power
+   - 30 m range resolution and 1.3 deg bearing resolution
+   - maximum weight 1,100 kg
+
+   I filled `band` (I/X) and added `range_resolution_m` = 30 at medium confidence, cited to keyaero-roe-3ts25e. The other figures went into the note. The brochure gives no range, so the range fields stay null, and I updated their notes to say so.
+
+4. **MR-123 on RU_FFG_GRIGOROVICH: recorded at low confidence; count changed from 2 to 1.** The judge read the RussianShips.info line as tying MR-123-02 to the Indian hull 01354. The line actually reads "**from** No.01354 - 2x6 30 mm AK-630M - MR-123-02 Vympel", which covers the following hulls too, including the Russian 11356R hulls from 01357. English Wikipedia confirms 2 x AK-630 but names no director. I kept the fit and labelled it low confidence. No source supported a count of 2, so I set it to 1, which matches the A-213 Vympel-A standard of one director laying two mounts. The note explains this.
+
+5. **Zarya 45 km maximum: accepted.** I re-opened vooruzhenie.rf. It gives only "up to 35" (hull array), 14-15 (towed) and 16 km (lowered). A WebSearch did not confirm 45 km either, and roe.ru is unreachable. I removed min/max (14/45) from the hull-array datum and rewrote the headline note to say that the 14-45 km span is unconfirmed. Both notes now state that these are export Zarya-ME figures used as a proxy for the domestic sets.
+
+6. **Skat-3 note misreads its source: accepted in part.** I re-read vz.ru. The 230 km figure is given in parentheses for the MGK-500 in a paragraph about passive detection of surface ships. The article says Skat-3 has about twice the MGK-500's energy potential. The "no lower than" wording actually refers to modern sonars being no lower than Skat-3, not to Skat-3 itself. Even so, together these imply that 230 km is a floor for Skat-3.
+   - I corrected the MGK-500 datum's note.
+   - I added a Skat-3 datum: "surface ship, passive (inferred floor)" = 230 km, low confidence, marked as an estimate.
+   - I kept headline `detection_range_km` null, because 230 km is a surface-ship figure from a commentator and should not stand as the general detection range.
+
+7. **Missing RU_FSG_GREMYASHCHIY fit: accepted.** RussianShips.info project_20380 lists "2x6 30 mm AK-630M-6 - MR-123-02 Sfera" with no exception for 20385, while it does mark the Puma-02 line "Project 20385 - without fire control system". I added the fit with count 1 and labelled it low confidence.
+
+8. **Zvezda-2 100 km figure in `range_vs_targets`: accepted.** I removed the Zvezda-2 datum from `range_vs_targets` and moved the figure and its attribution (wiki-udaloy-class, navaltech-udaloy) into the entry `notes`. The notes say explicitly that it does not apply to Zvezda-M1 platforms. Headline `detection_range_km` stays null.
+
+9. **Platina wording on Grisha: accepted.** RussianShips.info project_1124 lists "MGK-335 Platina sonar" for 1124M, with Platina-MS on later hulls. I rewrote the fit note to call Platina the standard 1124M sonar, fitted alongside MG-339T Shelon.
+
+10. **Puma / Vinyetka figures rest on pages that cannot be opened: accepted for Puma; Vinyetka needed no change.**
+    - Puma: roe.ru still fails with a certificate error, so the Puma 60 km figure rests on Wikipedia (C grade) alone. I lowered `instrumented_range_km` and the 60 km `range_vs_targets` datum from medium to low, and updated the notes.
+    - Vinyetka: the data are already low confidence, and the headline values (50 / 17.5 / 45 / 30 / 100 km) all fall inside the verified Russian Wikipedia spreads. Only some lower bounds of the min/max ranges, which come from Okeanpribor via search results, remain unverified; the notes already say this.

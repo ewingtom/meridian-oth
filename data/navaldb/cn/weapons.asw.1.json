@@ -272,7 +272,7 @@
       "nato_name": null,
       "display_name": "Yu-3 / Yu-4 legacy heavyweight torpedoes",
       "export_name": "ET31 (export Yu-4B)",
-      "variant_modelled": "Top-level figures are the Yu-4B (active/passive anti-ship electric torpedo, 1987) because it is the only one of the pair with published numbers. The Yu-3 (deep-water acoustic homing torpedo for the Type 091 SSN; upgraded Yu-3BG) is described in notes and under related_systems.",
+      "variant_modelled": "Top-level figures are the Yu-4B (active/passive anti-ship electric torpedo, 1987) because it is the only one of the pair with published numbers. The Yu-3 (deep-water acoustic homing torpedo for the Type 091 SSN; upgraded Yu-3BG) is described in notes and under related_systems. Its role is disputed: English Wikipedia says it was \"designed to be fired from submarines against surface targets\", while CMSI CMR 30 frames the Type 091 requirement around deep-depth anti-submarine torpedo firing; treat it as dual-role of modest performance.",
       "variants_note": "Two unrelated legacy weapons share this roster id. Yu-3: China's first indigenously developed homing torpedo, started in 1965 for the Type 091 nuclear submarine and shorter than the Yu-1/Yu-4 so as to fit that class's shorter tubes; final design approved 1984, deep-water test firings from May 1988, warshots reaching the SSN force by 1989; later Yu-3BG upgrade. Yu-4: electric (silver-zinc battery) anti-surface homing torpedo developed from the Soviet SAET-50; Yu-4A passive homing (series production December 1982), Yu-4B active/passive (accepted March 1987). A third legacy weapon, the Yu-5 (wire-guided, Otto fuel, anti-submarine, in service 1989), is not in the roster and is summarised under related_systems.",
       "launch_platforms": [
         "submarine"
@@ -399,7 +399,7 @@
         "CN_SSN_093",
         "CN_SSP_039A"
       ],
-      "carried_by_note": "Yu-3 / Yu-3BG: Type 091 Han (CMSI CMR 30). Yu-4: described by Wikipedia as the primary weapon of the Type 039 Song. Wikipedia (citing Jane's Fighting Ships) also lists Yu-3 and Yu-4 for the Type 093 and says the Type 039A tubes can launch \"the Yu-3, Yu-4 and the Yu-6\". In practice modern boats would load the Yu-6 first.",
+      "carried_by_note": "Yu-3 / Yu-3BG: Type 091 Han (CMSI CMR 30). Yu-4: described by Wikipedia as the primary weapon of the Type 039 Song. Wikipedia (citing Jane's Fighting Ships) also lists Yu-3 and Yu-4 for the Type 093 and says the Type 039A tubes can launch \"the Yu-3, Yu-4 and the Yu-6\". CN_SSN_093 and CN_SSP_039A are listed only for that tube compatibility (single Jane's-derived Wikipedia statement): they are tube-compatible, not a normal load. Modern boats load the Yu-6 (or newer) and should not be given Yu-3/Yu-4 by default.",
       "related_systems": [
         {
           "name": "Yu-3 / Yu-3BG",
@@ -1110,16 +1110,17 @@
         "note": "Not published. Western ASROC-type weapons have minimum ranges of a few kilometres because of the boost and parachute-descent phases; no Chinese figure is public."
       },
       "speed_cruise_mach": {
-        "value": 1.5,
+        "value": 0.7,
         "unit": "mach",
         "min": 0.7,
         "max": 1.5,
         "confidence": "low",
         "estimate": true,
         "sources": [
-          "thepaper-yu7-2015"
+          "thepaper-yu7-2015",
+          "wiki-yu8"
         ],
-        "note": "The Paper: maximum speed above Mach 1.5, with a terminal speed of about Mach 0.7 before torpedo release. Chinese-media figure, single source."
+        "note": "The Paper (2015): \"鱼-8的最大飞行速度在M1.5以上，末端巡航飞行速度为M0.7\" - maximum flight speed above Mach 1.5, terminal cruise speed Mach 0.7. Mach 1.5 is therefore a peak (boost) speed, not a cruise speed, and is kept only as max; the value is the Mach 0.7 that the source itself calls the cruise speed. Disputed attribution: English Wikipedia's Yu-8 page assigns Mach 1.5 to the CY-1 and describes the CY-2 (which The Paper equates with the Yu-8) as a subsonic turbojet weapon with published figures of Mach 0.9 and 55 km. That turbojet description conflicts with the Yu-8 being a solid-rocket VLS round, so which generation each Mach figure belongs to is uncertain. For simulation: about Mach 0.7-0.9 average with a supersonic boost peak. Chinese-media and encyclopedia figures only."
       },
       "flight_profile": {
         "type": "ballistic",
@@ -1378,12 +1379,17 @@
         "surface"
       ],
       "range_km": {
-        "value": null,
+        "value": 1.2,
         "unit": "km",
+        "min": 1.2,
+        "max": 5,
         "confidence": "low",
-        "estimate": true,
-        "sources": [],
-        "note": "No source opened in this session states the range of the Type 87 / 3200 rocket. The \"3200\" designation is commonly read as a 3,200 m nominal range, but that reading is unverified here. For scale, the parent RBU-1200's RGB-12 rocket has a range of 400-1,200 m (Wikipedia)."
+        "estimate": false,
+        "sources": [
+          "navaltech-054a",
+          "weaponsystems-type87"
+        ],
+        "note": "Disputed. Naval Technology's Type 054A page: \"Each rocket has a 34kg warhead and can strike under-water targets within the range of 1,200m.\" WeaponSystems.net's Type 87 page names the Type 81G as \"the main, and possibly only, projectile used in the Type 87 system\" and says \"The Type 81G can be launched out to 5 km, whereas the earlier Type 81 system had a maximum range of 3.4 km.\" The 1,200 m figure matches the parent RBU-1200 (400-1,200 m, Wikipedia) and may be carried over from it; the 5 km figure comes from a lower-reliability site. Value kept at the more conservative and better-rated 1.2 km, with 5 km as max. The \"3200\" designation is sometimes read as a 3,200 m nominal range, which would fall inside this span, but that reading is unverified."
       },
       "min_range_km": {
         "value": null,
@@ -1424,20 +1430,24 @@
         "value": 36,
         "unit": "count",
         "confidence": "low",
-        "estimate": false,
+        "estimate": true,
         "sources": [
-          "wiki-type053h3"
+          "wiki-type053h3",
+          "weaponsystems-type87"
         ],
-        "note": "Wikipedia gives 36 rockets for the two six-tube launchers of the Type 053H3 (12 ready plus reloads); assumed similar on the Type 054A. Unsourced on the page."
+        "note": "Wikipedia gives 36 rockets for the two six-tube launchers of the Type 053H3 (12 ready plus reloads). WeaponSystems.net's Type 87 page says generically: \"On most ships two launchers are fitted, with 12 rockets ready to fire of 36 carried in total.\" Neither states the Type 054A figure specifically, so applying 36 to the 054A is an estimate."
       },
       "payload": "Unguided rocket-propelled depth charge (contact / depth fuzed); also usable as a last-ditch anti-torpedo and anti-diver barrage.",
       "warhead_kg": {
-        "value": null,
+        "value": 34,
         "unit": "kg",
-        "confidence": "low",
-        "estimate": true,
-        "sources": [],
-        "note": "Not published for the Chinese rocket. The parent RBU-1200 RGB-12 round weighs 73 kg with a 30 kg warhead and sinks at 6.25 m/s to a maximum of about 350 m (Wikipedia)."
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-054a",
+          "weaponsystems-type87"
+        ],
+        "note": "Naval Technology (Type 054A page): \"Each rocket has a 34kg warhead\"; WeaponSystems.net (Type 87 page): \"This depth charge has a 34 kg high explosive warhead.\" For comparison the parent RBU-1200 RGB-12 round weighs 73 kg with a 30 kg warhead and sinks at 6.25 m/s to a maximum of about 350 m (Wikipedia)."
       },
       "max_depth_m": {
         "value": null,
@@ -1448,14 +1458,16 @@
         "note": "Not published for the Chinese rocket; RBU-1200 parent: up to about 350 m (Wikipedia)."
       },
       "ioc_year": {
-        "value": 1987,
+        "value": 1992,
         "unit": "year",
+        "min": 1987,
+        "max": 1992,
         "confidence": "low",
-        "estimate": true,
+        "estimate": false,
         "sources": [
-          "navaltech-jiangwei"
+          "weaponsystems-type87"
         ],
-        "note": "Inferred from the \"Type 87\" designation (Chinese type numbers normally give the year of design certification); no source opened states a service date."
+        "note": "WeaponSystems.net: developed in the mid-1980s; \"The first of these became operational in 1992.\" Single reliability-C source. The lower bound 1987 is only an inference from the \"Type 87\" designation (Chinese type numbers normally give the year of design certification) and is not stated by any source; Naval Technology's Jiangwei page, previously cited here, gives no date."
       },
       "status": "operational",
       "carried_by": [
@@ -1472,7 +1484,9 @@
         "wiki-tughril",
         "wiki-rbu1200",
         "twz-type055-detailed-look",
-        "dod-cmpr-2024"
+        "dod-cmpr-2024",
+        "navaltech-054a",
+        "weaponsystems-type87"
       ]
     },
     {
@@ -2365,6 +2379,24 @@
       "accessed": "2026-12-04",
       "type": "reference",
       "reliability": "B"
+    },
+    {
+      "id": "navaltech-054a",
+      "title": "Type 054A Jiangkai II Class Frigate",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/type-054a-jiangkai-ii-class-frigate/",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "weaponsystems-type87",
+      "title": "Type 87",
+      "publisher": "WeaponSystems.net",
+      "url": "https://weaponsystems.net/system/552-Type%2087",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "C"
     },
     {
       "id": "navaltech-asw-helos-2019",

@@ -94,3 +94,19 @@ This is a careful, well-hedged visual file. Every dimension I checked matches th
 9. **minor** CN_SSBN_096.reference_dimensions note. "Wikipedia estimate, unsourced in detail" is wrong: Wikipedia attributes the ~20,000 t figure to a citation. The status, no hull identified as of the September 2026 TWZ article, is consistent with what I could check. With no search budget, I could not rule out later 2026 reports. Evidence: https://en.wikipedia.org/wiki/Type_096_submarine
 
 Not verified (no search budget): PLAN 636M Club-S (3M-54E) fit, the J-15 low-visibility code change in September 2022, and the J-15T EL strips and SATCOM antenna (CMA blog not opened). Nothing I saw contradicts any of them.
+
+## Resolution
+
+Fix pass 2026-12-08. No finding had been dealt with before this pass. WebFetch and WebSearch both worked. I re-opened FAS 2007, Wikipedia (Type 039A, J-15, J-11, J-35, Type 096), TWZ (J-15DT, next-gen subs 2026), and searched for J-15D codes and 2026 Type 096 news. A new Janes source (17 Nov 2026) was found and added.
+
+1. **Accepted.** CN_SSBN_094.weapons_layout. FAS 2007 confirmed: an anonymous photo from Chinese websites, "wide-open hatches of 12 launch tubes", and no arrangement stated. The 12-hatch count is now credited to the FAS 2007 photo. The CRS RL33153 Fig. 1 (US Navy, Dec 2010) photo is described separately, as the colour-sample image. "Two rows of six" is now marked as the researcher's own reading, both in the text and in distinguishing_features.
+2. **Accepted.** CN_SSP_039C.paint.pennant_style. Wikipedia says "three units commissioned to date, with another five under development". The text now gives 2-3 boats, says the sources differ, and cites both Seaforces and Wikipedia (wiki-type-039a added to the entry's sources).
+3. **Accepted.** CN_FTR_J15T.variants_visual. TWZ shows only '23' on a J-15DT. A search found no reliable source for the 93-94 / 22-24 ranges, only forum speculation. The text now says "e.g. '23' on a J-15DT", with no J-15DH codes confirmed.
+4. **Accepted.** CN_FTR_J15 reference_dimensions. Wikipedia's section is headed "Specifications (estimated)". All three datums are now estimate=true, with a note added.
+5. **Accepted.** CN_FTR_J11BH length_m. Wikipedia's specs are headed "Specifications (J-11A/J-11)" and give no length for the B or BH. Set estimate=true and reworded the note.
+6. **Accepted.** CN_SSBN_094 missile_hatches. Confidence raised to high. FAS, Wikipedia and Seaforces agree, and imagery confirms it. Seaforces added as a source, plus a note.
+7. **Accepted.** CN_FTR_J35 length and wingspan. Wikipedia's specs are headed "Specifications (J-35)" (naval variant), with data attributed to AVIC. The notes now say so, and confidence is raised to medium. estimate=true is kept, because it is a manufacturer figure that has not been measured independently.
+8. **Accepted, and extended.** CN_SSN_095. The hull and variant text now say that TWZ leaves open whether the ~120 m boat is the February hull or a newer one. They also mention the two "095A" hulls launched in late May/early June 2026 at Bohai and Jiangnan. A new Janes source (17 Nov 2026) gives about 107 m for the first hull and about 122 m for the likely second and third hulls. That supports the existing range of 105-122 m. Value (110), min and max are unchanged. janes-095-third was added as a source.
+9. **Accepted.** CN_SSBN_096 note. Wikipedia attributes ~20,000 t to Interesting Engineering (B. Tamim), and the note now says so. A web search found no 2026 Type 096 launch report. Janes (Nov 2026) and TWZ (Sept 2026) cover only Type 095 hulls at Huludao. The placeholder status is kept.
+
+Validator after the fixes: 0 errors, 0 warnings (high 1 / medium 7 / low 15; 12 estimates; 0 null).

@@ -135,3 +135,16 @@ Sources audited: 26. Clear citation failures: 3 (twz-b52-new-radar on test statu
 8. **minor (observation): MQ-8C `rotor_diameter_m` 11.2 m (Wikipedia) is larger than the 35 ft (10.67 m) rotor of the Bell 407** on which the file says it is built. This is not necessarily wrong, but the gap should be noted and the figure kept `low` until it is checked against the Northrop Grumman data sheet. https://en.wikipedia.org/wiki/Bell_407
 
 No critical findings. No misidentified systems or nonexistent platforms. The confusable-with pairings are sensible and all ids resolve.
+
+## Resolution
+
+Fix pass 2026-12-08. No earlier fix had been applied to the file. All checks below used WebFetch and WebSearch on the pages named. After the changes, the validator reports 0 errors and 0 warnings.
+
+1. **F-35C/F-35B `height_m` null: accepted.** The Wikipedia "Differences among variants" table gives F-35C 14.7 ft (4.48 m) and F-35B 14.3 ft (4.36 m). Both are now filled in at `low` and cite `wiki-f35` only, because the LM cards still return 403. The `key_proportions` text was updated to match.
+2. **B-52H "flight test since December 2025": accepted.** TWZ, dated 11 Dec 2025, only says tests are planned "in the next year". The claim was removed. The note now gives Wikipedia's account: the first APQ-188 B-52H arrived at San Antonio on 30 Nov 2026, with radar IOC planned for 2027. The radar is treated as not yet fielded.
+3. **B-52H length max 49.05 m unsourced: recorded as range.** The judge was right that the max had no cited source. However, MILAVIA's B-52 specs page (https://milavia.net/aircraft/b-52/b-52_specs.htm) states "length 49.05m (160 ft 11 in)", and aerospaceweb and Britannica search extracts give about 160.9 ft. The range 48.5-49.05 is kept with value 48.5 (Wikipedia, AFA) at `medium`. MILAVIA was added as source `milavia-b52-specs`, and the note explains the disagreement.
+4. **MQ-8C APKWS wording: accepted.** `weapons_layout` now says the aircraft was unarmed in service. APKWS was planned for after 2016, but was put on hold over ship-integration and magazine-space problems and later discarded (Wikipedia).
+5. **B-1B hardpoints 6 vs 8: recorded as range.** The value stays 6 (usable stations, per TWZ and the Wikipedia spec table), now with min 6 and max 8. The note quotes Wikipedia: the 2019 modification used "six of the eight external hardpoints".
+6. **B-1B fleet size: accepted.** The notes now give 45 B-1Bs in service as of July 2024, and 45 as of 2025 (Wikipedia).
+7. **F-35B `length_m` calibration: accepted.** The datum now cites `wiki-f35` (51.2 ft) alongside the LM card and is raised to `high`.
+8. **MQ-8C rotor diameter vs Bell 407: recorded as range.** Naval Technology's MQ-8C page (https://www.naval-technology.com/?p=6949) gives a 10.7 m rotor, which matches the Bell 407's 35 ft 0 in (10.67 m) per Wikipedia's Bell 407 page. Wikipedia's MQ-8C page, citing NG, gives 36 ft 7 in (11.2 m). The value stays 11.2 at `low`, now with min 10.7 and max 11.2, and both are cited (new source `navaltech-mq8c`). The NG data sheet was not found. Naval Technology's 12.6 m length is noted on `length_m` as probably measured with rotors turning; it was not adopted.

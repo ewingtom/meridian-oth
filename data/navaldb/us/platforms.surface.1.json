@@ -1,7 +1,7 @@
 {
  "country": "US",
  "category": "platforms.surface",
- "generated": "2026-12-04",
+ "generated": "2026-12-08",
  "entries": [
   {
    "id": "US_CVN_FORD",
@@ -33,9 +33,10 @@
      "sources": [
       "crs-rs20643",
       "navaltech-ford-class",
-      "wiki-cvn79"
+      "wiki-cvn79",
+      "wiki-ford-class"
      ],
-     "note": "CVN-79 John F. Kennedy (builder's trials Jan-Feb 2026, acceptance trials later in 2026, delivery scheduled March 2027); CVN-80 Enterprise (delivery July 2030 per FY2026 budget; GAO cites May 2030); CVN-81 Doris Miller (delivery February 2032). CVN-82 William J. Clinton and CVN-83 George W. Bush are named/planned beyond these three (Naval Technology gives 2040 and 2043)."
+     "note": "CVN-79 John F. Kennedy (builder's trials Jan-Feb 2026, acceptance trials later in 2026, delivery scheduled March 2027; Wikipedia also gives 2027). CVN-80 Enterprise: delivery July 2030 per the FY2026 budget (CRS RS20643, Dec 2025; GAO cites May 2030), but Wikipedia, citing USNI News of 8 May 2026, now estimates 2031. CVN-81 Doris Miller: February 2032 per CRS, but Wikipedia now estimates 2034 after a USNI-reported two-year delay (8 May 2026); laid down 5 Dec 2026 per Wikipedia. Treat CVN-80 delivery as 2030-2031 and CVN-81 as 2032-2034, with the later dates the more recent. CVN-82 William J. Clinton and CVN-83 George W. Bush are named/planned beyond these three (Naval Technology gives 2040 and 2043)."
     },
     "first_commissioned": 2017,
     "fleets": "Atlantic Fleet; CVN-78 homeported at Naval Station Norfolk, flagship of Carrier Strike Group 12",
@@ -115,7 +116,7 @@
      "note": "39 ft; only secondary aggregators state it."
     },
     "displacement_full_t": {
-     "value": 100000,
+     "value": 101600,
      "unit": "t",
      "confidence": "medium",
      "estimate": false,
@@ -124,7 +125,9 @@
       "wiki-ford-class",
       "seaforces-ford"
      ],
-     "note": "All sources say 'about 100,000 tons' full load; Wikipedia specifies long tons (about 101,600 metric tons). No more precise official figure was found."
+     "note": "All sources say 'about 100,000 tons' full load; Wikipedia specifies long tons. 100,000 LT = about 101,600 metric tonnes, used as the value; min 100,000 kept in case a source means metric tonnes. No more precise official figure was found.",
+     "min": 100000,
+     "max": 101600
     },
     "mast_height_m": {
      "value": 64,
@@ -315,14 +318,16 @@
     "sorties_per_day_sustained": {
      "value": 160,
      "unit": "count",
-     "confidence": "medium",
+     "confidence": "low",
      "estimate": true,
      "sources": [
       "navaltech-ford-class",
       "wiki-ford-class",
       "seaforces-ford"
      ],
-     "note": "Design goal, 30+ days. DOT&E has called the assumptions unrealistic and said Nimitz-like 120/day would be acceptable; throughput of the weapons elevators has not reached design-reference-mission rates (CRS quoting DOT&E)."
+     "note": "160/day for 30+ days is the design goal (Naval Technology, Wikipedia, Seaforces), not a demonstrated rate. DOT&E's director called the forecast assumptions unrealistic and said Nimitz-like rates of 120/day would be acceptable (Wikipedia, citing the FY2013 DOT&E report); weapons-elevator throughput has not reached design-reference-mission rates (CRS quoting DOT&E). Range 120-160; use the low end for a realistic scenario.",
+     "min": 120,
+     "max": 160
     },
     "sorties_per_day_surge": {
      "value": 270,
@@ -545,10 +550,10 @@
      "note": "37 ft maximum navigational draft; 41 ft (12.5 m) draft limit."
     },
     "displacement_full_t": {
-     "value": 100000,
+     "value": 101600,
      "unit": "t",
-     "min": 97000,
-     "max": 104600,
+     "min": 98550,
+     "max": 106280,
      "confidence": "medium",
      "estimate": false,
      "sources": [
@@ -557,7 +562,7 @@
       "navaltech-nimitz",
       "seaforces-nimitz"
      ],
-     "note": "Varies by ship and source: about 97,000 long tons (FAS, early ships), 102,000 t for CVN-72 to 76 (Naval Technology), 100,000-104,600 long tons (Wikipedia). Units are long tons in the US sources (1 long ton = 1.016 t)."
+     "note": "Converted to metric tonnes (1 long ton = 1.016 t). Varies by ship and source: about 97,000 long tons = 98,550 t (FAS, early ships); 100,000-104,600 long tons = 101,600-106,280 t (Wikipedia); 102,000 t for CVN-72 to 76 (Naval Technology). Value is the common 'about 100,000 tons' figure in long tons, converted."
     },
     "mast_height_m": {
      "value": null,
@@ -1502,12 +1507,13 @@
       "confidence": "medium",
       "estimate": false,
       "sources": [
+       "dvids-essex-essm-2022",
        "fas-lhd1",
        "navaltech-wasp",
        "wiki-wasp-class",
        "seaforces-wasp"
       ],
-      "note": "2 x 8 ready rounds. All four sources describe the missile as RIM-7 Sea Sparrow; ESSM carriage on this class is not confirmed in the sources opened. The roster has no separate RIM-7 id, so US_SAM_ESSM is used for the Mk 29 system - model with RIM-7P performance (shorter range, SARH) if strict."
+      "note": "2 x 8 ready rounds in the two Mk 29 launchers (count supported by all sources). Missile type is mixed: FAS, Naval Technology, Wikipedia and Seaforces describe RIM-7 Sea Sparrow, and Kearsarge fired a RIM-7P in a 2018 exercise (per Navy news as excerpted in search results), but a Navy/DVIDS photo of 22 Feb 2022 shows a RIM-162D (ESSM Block 1) being unloaded from the NATO Sea Sparrow launcher on USS Essex (LHD 2). ESSM Block 1 is therefore carried on at least some LHDs; the hull-by-hull mix is not public. Model ESSM Block 1 (semi-active, Mk 91 illumination) or RIM-7P if strict."
      }
     },
     {
@@ -1528,9 +1534,9 @@
     },
     {
      "weapon_id": "US_CIWS_PHALANX",
-     "launcher": "Mk 15 Phalanx mounts",
+     "launcher": "Mk 15 Phalanx mounts (3 on LHD-1 to 4, 2 on LHD-5 to 8)",
      "mounts": {
-      "value": 2,
+      "value": 3,
       "unit": "count",
       "min": 2,
       "max": 3,
@@ -1542,14 +1548,14 @@
        "navaltech-wasp",
        "fas-lhd1"
       ],
-      "note": "Three on LHD-1 to 4 (FAS, Wikipedia), two on LHD-5 to 8; Naval Technology gives two."
+      "note": "3 on LHD-1 to 4 (Wasp, Essex, Kearsarge, Boxer: FAS, Wikipedia), which are four of the six ships in the variant modelled (LHD-1 to 7); 2 on LHD-5 to 8 (Bataan, Iwo Jima, Makin Island). Naval Technology gives two. Use 2 for LHD-5 and later."
      }
     },
     {
      "weapon_id": "US_GUN_MK38",
-     "launcher": "Mk 38 25 mm mounts",
+     "launcher": "Mk 38 25 mm mounts (4 on LHD-1 to 4, 3 on LHD-5 to 8)",
      "mounts": {
-      "value": 3,
+      "value": 4,
       "unit": "count",
       "min": 3,
       "max": 4,
@@ -1560,7 +1566,7 @@
        "seaforces-wasp",
        "navaltech-wasp"
       ],
-      "note": "Four on LHD-1 to 4, three on LHD-5 to 8; plus four .50-cal."
+      "note": "4 on LHD-1 to 4, 3 on LHD-5 to 8 (Wikipedia); value is for the LHD-1 to 4 ships, the majority of the variant modelled. Plus four .50-cal."
      }
     },
     {
@@ -1651,10 +1657,10 @@
      "confidence": "low",
      "estimate": true,
      "sources": [],
-     "note": "No area SAM; point defence only (Sea Sparrow via Mk 91 directors, RAM, Phalanx). Director count not stated in the sources opened.",
+     "note": "No area SAM; point defence only (Sea Sparrow / ESSM Block 1 via Mk 91 directors, RAM, Phalanx). Director count not stated in the sources opened.",
      "unit": "count"
     },
-    "note": "Self-defence is weaker than on the America class as described by the available sources (Sea Sparrow rather than confirmed ESSM); relies on escorts for area defence."
+    "note": "Self-defence is weaker than on the America class: two Mk 29 launchers with RIM-7P and/or ESSM Block 1 (ESSM seen on USS Essex in 2022), RAM and Phalanx; relies on escorts for area defence."
    },
    "notes": "DOCTRINE: centrepiece of a three-ship amphibious ready group embarking a MEU (~2,000 Marines); combines vertical assault, surface assault through the well deck, STOVL air support and a 600-bed, six-operating-room hospital. Aviation fuel about 450,000 US gal (FAS). LIMITATIONS: seven steam-plant ships built 1989-2001 with chronic propulsion and maintenance problems - GAO (Dec 2024) found half the amphibious fleet in poor condition, some ships unavailable for years, and service-life extensions costing up to US$1 billion per ship; statutory floor is 31 amphibious ships including at least 10 LHA/LHD, and only 9 big decks existed at the start of FY2026. Expecting one-third or fewer of the class to be deployable at a time is an analyst rule of thumb consistent with the readiness figures above. VULNERABILITY: Bonhomme Richard was lost to a pier-side fire at San Diego in July 2020, a data point for damage-control fragility in maintenance status. Self-defence is short-range only; no sonar, no ASW weapons of its own.",
    "sources": [
@@ -1664,7 +1670,8 @@
     "navaltech-wasp",
     "wiki-wasp-class",
     "seaforces-wasp",
-    "usni-fleet-tracker-2026-11-16"
+    "usni-fleet-tracker-2026-11-16",
+    "dvids-essex-essm-2022"
    ]
   },
   {
@@ -1888,7 +1895,7 @@
     {
      "sensor_id": "US_RADAR_SPS67",
      "count": 1,
-     "note": "AN/SPS-73 surface search / navigation per Wikipedia and Seaforces (AN/SPS-55 in older references such as FAS)"
+     "note": "AN/SPS-73 surface search / navigation per Wikipedia and Seaforces (AN/SPS-55 in older references such as FAS). The roster id US_RADAR_SPS67 is defined as 'AN/SPS-67(V) / AN/SPS-73', so it covers this radar."
     },
     {
      "sensor_id": "US_SONAR_SQS53",
@@ -1957,6 +1964,30 @@
       "estimate": true,
       "sources": [],
       "note": "Shares the 122 cells.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_MST",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 122 cells. Maritime Strike Tomahawk (RGM-109 Block Va). The sources found name only Arleigh Burke destroyers (EOC Q4 FY2025) and submarines (FY2026) as MST platforms; the cruisers fire Tomahawk from the same Mk 41 strike-length cells, but no source confirms MST fielding on the five remaining cruisers. Treat as possible, not confirmed.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_SM6",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 122 cells. SM-6 in its anti-surface mode: same round as the US_SAM_SM6 entry, counted from the same cells. CSIS Missile Threat: the anti-ship mode was announced in Feb 2016 after DDG-53 sank a target ship with SM-6 in Jan 2016; its 64 kg warhead (vs more than 200 kg for Harpoon) may not sink larger warships. Needs an Aegis ship that can already fire SM-6.",
       "unit": "count"
      }
     },
@@ -2090,9 +2121,11 @@
      "US_SAM_SM3",
      "US_SAM_ESSM",
      "US_LACM_TLAM",
-     "US_ASW_VLA"
+     "US_ASW_VLA",
+     "US_ASM_MST",
+     "US_ASM_SM6"
     ],
-    "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption. Seaforces quotes an older 'standard' load of 80 SM-2, 16 VL-ASROC and 26 Tomahawk (unsourced, low confidence). SM-3 is listed in Wikipedia's weapon mix, but the cruisers known for the BMD role (Lake Erie, Shiloh, Port Royal) have all retired and CRS does not identify any remaining cruiser as BMD-capable - do not assume SM-3 on the five survivors. The strikedown cranes cannot handle Tomahawk-size canisters and at-sea VLS reload is not routine; USS Chosin trialled the TRAM at-sea reloading rig in October 2024."
+    "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption. Seaforces quotes an older 'standard' load of 80 SM-2, 16 VL-ASROC and 26 Tomahawk (unsourced, low confidence). SM-3 is listed in Wikipedia's weapon mix, but the cruisers known for the BMD role (Lake Erie, Shiloh, Port Royal) have all retired and CRS does not identify any remaining cruiser as BMD-capable - do not assume SM-3 on the five survivors. The strikedown cranes cannot handle Tomahawk-size canisters and at-sea VLS reload is not routine; USS Chosin trialled the TRAM at-sea reloading rig in October 2024. Anti-ship options from the cells: SM-6 in anti-surface mode (CSIS); Maritime Strike Tomahawk is confirmed for destroyers but not for cruisers in the sources found. The Harpoon canisters remain the cruisers' dedicated anti-ship weapon."
    },
    "aviation": {
     "hangar": 2,
@@ -2130,7 +2163,11 @@
     "seaforces-ticonderoga",
     "wiki-mk41",
     "crs-rl33745",
-    "defensenews-inactivation-2026"
+    "defensenews-inactivation-2026",
+    "wiki-tomahawk-missile",
+    "armyrec-mst-spruance-2026",
+    "defenceindustryeu-mst-2025",
+    "csis-mt-sm6"
    ]
   },
   {
@@ -2590,6 +2627,30 @@
      }
     },
     {
+     "weapon_id": "US_ASM_MST",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 90 cells. Maritime Strike Tomahawk (RGM-109 Block Va, anti-ship). Defence Industry Europe (Jun 2025) and Wikipedia report the Navy planned MST on Arleigh Burke destroyers by the end of September 2025; Army Recognition (Mar 2026, unattributed) says Early Operational Capability with the surface fleet came in Q4 FY2025 with IOC planned for FY2027, and Janes/Army Recognition assess that USS Spruance fired MST on 28 Feb 2026 (assessed from imagery, not officially confirmed). Shares the Mk 41 cells with TLAM; how many MST any ship carries is not public.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_SM6",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 90 cells. SM-6 in its anti-surface mode: same round as the US_SAM_SM6 entry, counted from the same cells. CSIS Missile Threat: the anti-ship mode was announced in Feb 2016 after DDG-53 sank a target ship with SM-6 in Jan 2016; its 64 kg warhead (vs more than 200 kg for Harpoon) may not sink larger warships. Needs an Aegis ship that can already fire SM-6.",
+      "unit": "count"
+     }
+    },
+    {
      "weapon_id": "US_ASW_VLA",
      "launcher": "Mk 41 VLS",
      "rounds": {
@@ -2752,9 +2813,11 @@
      "US_SAM_SM6",
      "US_SAM_ESSM",
      "US_LACM_TLAM",
-     "US_ASW_VLA"
+     "US_ASW_VLA",
+     "US_ASM_MST",
+     "US_ASM_SM6"
     ],
-    "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption. Naval Technology's '56 Tomahawk' is a maximum-strike illustration, not a normal load. BMD-tasked ships must give up strike or air-defence cells for SM-3 (analyst observation). The strikedown cranes could not handle Tomahawk-weight canisters (Wikipedia, Mk 41); reloading is done in port."
+    "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption. Naval Technology's '56 Tomahawk' is a maximum-strike illustration, not a normal load. BMD-tasked ships must give up strike or air-defence cells for SM-3 (analyst observation). The strikedown cranes could not handle Tomahawk-weight canisters (Wikipedia, Mk 41); reloading is done in port. Anti-ship rounds from the cells: Maritime Strike Tomahawk (EOC on Burke destroyers in Q4 FY2025, IOC planned FY2027) and SM-6 in anti-surface mode (Baseline 9 ships only, as for SM-6 generally)."
    },
    "aviation": {
     "hangar": 0,
@@ -2773,7 +2836,7 @@
      ],
      "note": "Three SPG-62 illuminators = three simultaneous terminal illuminations for semi-active SM-2 / ESSM Block 1. Illuminators are time-shared with SPY-1D mid-course command guidance, so more missiles can be in flight; SM-6 and ESSM Block 2 active seekers need no illuminator."
     },
-    "note": "Aegis Weapon System. Seven Flight I ships (DDG-51, 52, 53, 57, 61, 65, 69) received the full Baseline 9 upgrade allowing simultaneous air defence and BMD and SM-6; the other Flight I/II ships got a cheaper hull/mechanical-focused modernisation and retain older BMD 3.6.1-family software (Wikipedia). CRS notes Baseline 9 is what allows simultaneous BMD and air-defence operations, implying the older baselines are limited in doing both at once."
+    "note": "Aegis Weapon System. Seven Flight I ships (DDG-51, 52, 53, 57, 61, 65, 69) received the full Baseline 9 upgrade allowing simultaneous air defence and BMD and SM-6; the other Flight I/II ships got a cheaper hull/mechanical-focused modernisation and retain older BMD 3.6.1-family software (Wikipedia). CRS RL33745 (Jan 2026) notes Baseline 9 is what allows simultaneous BMD and air-defence operations, implying the older baselines are limited in doing both at once."
    },
    "notes": "DOCTRINE: escorts for carrier and amphibious groups and independent BMD pickets (Rota and Yokosuka squadrons). CRS: MDA expects 63 BMD-capable Aegis ships by end FY2026 against a 54-ship requirement; Wikipedia: 51 BMD-capable destroyers by Jan 2023. COMBAT RECORD: first combat SM-3 use on 13-14 April 2024, when Arleigh Burke and Carney fired four to seven SM-3 at Iranian ballistic missiles; on 1 Oct 2024 Bulkeley (IIA) and Cole fired about 12 SM-3/SM-6. Carney in the Red Sea from Oct 2023 shot down cruise missiles and drones (at least 3 cruise missiles and 8 drones on 19 Oct 2023) and anti-ship ballistic missiles. CRS records the Navy expending 'scores' of interceptors against the Houthis in 2023-25 and SM-3 use 'at an alarming rate' (Adm. Kilby, June 2025) - magazine depth and no at-sea reload are the binding constraints. DAMAGE HISTORY: Cole survived a 200-300 kg shaped-charge boat bomb at Aden on 12 Oct 2000 (17 killed, returned to service 2001); Fitzgerald (7 killed) and John S. McCain (10 killed) survived merchant-ship collisions in 2017 with long repairs. SURVIVABILITY FEATURES: all-steel superstructure, double-spaced plating and about 130 t of Kevlar over vital spaces, collective NBC protection, EMP hardening. LIMITATIONS vs Flight IIA: no hangar, 90 not 96 cells, 5-inch/54 gun, older SPY-1D and mostly older Aegis baselines; but retains a towed array and canister anti-ship missiles.",
    "sources": [
@@ -2788,7 +2851,11 @@
     "seaforces-burke",
     "destroyerhistory-burke-flighti",
     "twz-tico-extension-2024",
-    "wiki-mk41"
+    "wiki-mk41",
+    "wiki-tomahawk-missile",
+    "armyrec-mst-spruance-2026",
+    "defenceindustryeu-mst-2025",
+    "csis-mt-sm6"
    ]
   },
   {
@@ -3386,6 +3453,30 @@
      }
     },
     {
+     "weapon_id": "US_ASM_MST",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 96 cells. Maritime Strike Tomahawk (RGM-109 Block Va, anti-ship). Defence Industry Europe (Jun 2025) and Wikipedia report the Navy planned MST on Arleigh Burke destroyers by the end of September 2025; Army Recognition (Mar 2026, unattributed) says Early Operational Capability with the surface fleet came in Q4 FY2025 with IOC planned for FY2027, and Janes/Army Recognition assess that USS Spruance fired MST on 28 Feb 2026 (assessed from imagery, not officially confirmed). Shares the Mk 41 cells with TLAM; how many MST any ship carries is not public.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_SM6",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 96 cells. SM-6 in its anti-surface mode: same round as the US_SAM_SM6 entry, counted from the same cells. CSIS Missile Threat: the anti-ship mode was announced in Feb 2016 after DDG-53 sank a target ship with SM-6 in Jan 2016; its 64 kg warhead (vs more than 200 kg for Harpoon) may not sink larger warships. Needs an Aegis ship that can already fire SM-6.",
+      "unit": "count"
+     }
+    },
+    {
      "weapon_id": "US_ASW_VLA",
      "launcher": "Mk 41 VLS",
      "rounds": {
@@ -3518,9 +3609,11 @@
      "US_SAM_SM3",
      "US_SAM_ESSM",
      "US_LACM_TLAM",
-     "US_ASW_VLA"
+     "US_ASW_VLA",
+     "US_ASM_MST",
+     "US_ASM_SM6"
     ],
-    "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption. No Harpoon canisters: Harpoon launchers and TACTAS were deleted as a cost/weight measure. The Mk 41 is listed by Wikipedia as compatible with LRASM and PAC-3 MSE, but neither is confirmed as a fleet load on this class in the sources opened. No at-sea VLS reload capability in routine service."
+    "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption. No Harpoon canisters: Harpoon launchers and TACTAS were deleted as a cost/weight measure. Anti-ship rounds therefore come from the cells: Maritime Strike Tomahawk (EOC on Burke destroyers in Q4 FY2025, IOC planned FY2027; Army Recognition, Defence Industry Europe, Wikipedia) and SM-6 in anti-surface mode (CSIS Missile Threat). The Mk 41 is listed by Wikipedia as compatible with LRASM and PAC-3 MSE, but neither is confirmed as a fleet load on this class in the sources opened. No at-sea VLS reload capability in routine service."
    },
    "aviation": {
     "hangar": 2,
@@ -3544,9 +3637,9 @@
      ],
      "note": "Three SPG-62 illuminators = three simultaneous terminal illuminations for semi-active SM-2 / ESSM Block 1; time-shared under Aegis so more missiles can be in flight. SM-6 and ESSM Block 2 (active seekers) are not illuminator-limited."
     },
-    "note": "Aegis Baseline 6.1 (early ships, FAS) / 7.1 with SPY-1D(V) (Naval Technology) as built, later modernised; Baseline 9 is the standard that allows simultaneous air defence and BMD (CRS). CEC supports cooperative / engage-on-remote engagements (see US_DATALINK_CEC). DDG MOD 2.0 ships will get SPY-6(V)4 (24 radar module assemblies per face vs 37 on Flight III's SPY-6(V)1) and Baseline 10."
+    "note": "Aegis Baseline 6.1 (early ships, FAS) / 7.1 with SPY-1D(V) (Naval Technology) as built, later modernised; Baseline 9 is the standard that 'allows a ship to do both air defense and BMD simultaneously' (CRS RL33745, Jan 2026). CEC supports cooperative / engage-on-remote engagements (see US_DATALINK_CEC). DDG MOD 2.0 ships will get SPY-6(V)4 (24 radar module assemblies per face vs 37 on Flight III's SPY-6(V)1) and Baseline 10."
    },
-   "notes": "DOCTRINE: general-purpose escort and independent operator; with CEC, SM-6 and two MH-60R it is the baseline unit for carrier-group air defence and ASW screening. COMBAT RECORD: USS Mason fired ESSM against Houthi anti-ship missiles in Oct 2016; in the Red Sea Thomas Hudner shot down drones (Nov 2023) and Gravely destroyed two anti-ship ballistic missiles (30 Dec 2023) and, on 30 Jan 2024, a cruise missile with Phalanx inside one mile - evidence that leakers reach the inner layer. Bulkeley fired SM-3/SM-6 against Iranian ballistic missiles on 1 Oct 2024. In the 2026 Iran war (per Wikipedia) Frank E. Petersen Jr. and Michael Murphy conducted mine-clearance operations in the Strait of Hormuz on 11 April and Spruance disabled and seized MV Touska on 19 April; no US destroyer damage is reported. COUNTER-UAS: Coyote interceptor launchers (two 4-cell) have been fitted to a few ships since Aug 2025 (Wikipedia passages name DDG-81 and DDG-96, or DDG-96 and DDG-103; DDG-120 has an 8-cell launcher). LIMITATIONS: three illuminators; 31-ft sonar-dome draft; most hulls before DDG-113 have no towed array (hull sonar plus helicopters only); no dedicated anti-ship missile canisters; magazine cannot be reloaded at sea. DDGs 91-96 were built with a remote-minehunting bay (AN/WLD-1), a programme cancelled in 2016. SURVIVABILITY: as Flight I plus five blast-resistant bulkheads.",
+   "notes": "DOCTRINE: general-purpose escort and independent operator; with CEC, SM-6 and two MH-60R it is the baseline unit for carrier-group air defence and ASW screening. COMBAT RECORD: USS Mason fired ESSM against Houthi anti-ship missiles in Oct 2016; in the Red Sea Thomas Hudner shot down drones (Nov 2023) and Gravely destroyed two anti-ship ballistic missiles (30 Dec 2023) and, on 30 Jan 2024, a cruise missile with Phalanx inside one mile - evidence that leakers reach the inner layer. Bulkeley fired SM-3/SM-6 against Iranian ballistic missiles on 1 Oct 2024. In the 2026 Iran war (per Wikipedia) Frank E. Petersen Jr. and Michael Murphy conducted mine-clearance operations in the Strait of Hormuz on 11 April and Spruance disabled and seized MV Touska on 19 April; no US destroyer damage is reported. COUNTER-UAS: Coyote interceptor launchers (two 4-cell) have been fitted to a few ships since Aug 2025 (Wikipedia passages name DDG-81 and DDG-96, or DDG-96 and DDG-103; DDG-120 has an 8-cell launcher). LIMITATIONS: three illuminators; 31-ft sonar-dome draft; most hulls before DDG-113 have no towed array (hull sonar plus helicopters only); no dedicated anti-ship missile canisters (anti-ship fire comes from Mk 41 cells: Maritime Strike Tomahawk and SM-6 in anti-surface mode); magazine cannot be reloaded at sea. DDGs 91-96 were built with a remote-minehunting bay (AN/WLD-1), a programme cancelled in 2016. SURVIVABILITY: as Flight I plus five blast-resistant bulkheads.",
    "sources": [
     "crs-rl32109",
     "crs-rl33745",
@@ -3560,7 +3653,11 @@
     "seaforces-burke",
     "twz-tico-extension-2024",
     "wiki-mk41",
-    "wiki-lha7"
+    "wiki-lha7",
+    "wiki-tomahawk-missile",
+    "armyrec-mst-spruance-2026",
+    "defenceindustryeu-mst-2025",
+    "csis-mt-sm6"
    ]
   }
  ],
@@ -4047,6 +4144,56 @@
    "type": "trade_press",
    "reliability": "B",
    "note": "navy.mil / usni.org returned HTTP 403 to the fetch tool during this task; only the search-result excerpt of this page was read, and only the facts quoted in that excerpt are attributed to it."
+  },
+  {
+   "id": "wiki-tomahawk-missile",
+   "title": "Tomahawk (missile)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tomahawk_(missile)",
+   "accessed": "2026-12-08",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "armyrec-mst-spruance-2026",
+   "title": "US Navy's USS Spruance destroyer fires new Maritime Strike Tomahawk missile in Epic Fury operation",
+   "publisher": "Army Recognition",
+   "url": "https://armyrecognition.com/news/navy-news/2026/us-navys-uss-spruance-destroyer-fires-new-maritime-strike-tomahawk-missile-in-epic-fury-operation",
+   "published": "2026-03-02",
+   "accessed": "2026-12-08",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "defenceindustryeu-mst-2025",
+   "title": "U.S. Navy deploys advanced Maritime Strike Tomahawk to boost anti-ship capabilities",
+   "publisher": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-navy-deploys-advanced-maritime-strike-tomahawk-to-boost-anti-ship-capabilities/",
+   "published": "2025-06-13",
+   "accessed": "2026-12-08",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "csis-mt-sm6",
+   "title": "Standard Missile-6 (SM-6)",
+   "publisher": "CSIS Missile Threat",
+   "url": "https://missilethreat.csis.org/defsys/sm-6/",
+   "published": "2026-01-28",
+   "accessed": "2026-12-08",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "dvids-essex-essm-2022",
+   "title": "USS Essex Underway Operations (photo 7063413)",
+   "publisher": "DVIDS / US Navy",
+   "url": "https://www.dvidshub.net/image/7063413/uss-essex-underway-operations",
+   "published": "2022-02-23",
+   "accessed": "2026-12-08",
+   "type": "government",
+   "reliability": "A",
+   "note": "Photo caption: a Fire Controlman on USS Essex (LHD 2) prepares to unload a RIM-162D-class missile from a NATO Sea Sparrow Surface Missile System launcher, 22 Feb 2022."
   }
  ]
 }

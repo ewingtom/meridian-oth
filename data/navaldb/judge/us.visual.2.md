@@ -134,3 +134,26 @@ No citation failed: none of the pages I opened contradicted the figure attribute
 - **F4 (minor): the US_SSBN_COLUMBIA displacement datum has min 21,130.** No source states that figure; it is the researcher's own conversion of the fact file's 20,800 long tons. Also, the hull text attributes "20,810 long tons" to the fact file, but the datum note says the fact file gives 20,800 and Wikipedia gives 20,810 (https://en.wikipedia.org/wiki/Columbia-class_submarine). Make the attribution consistent and note that min is a conversion.
 - **F5 (minor): US_FTR_FA18E folded_width_m is labelled "medium".** Two independent sources (FAS 9.32 m; Airforce Technology 30 ft 7 in = 9.32 m) agree, so under SCHEMA rules it qualifies for "high". The label is conservative, not wrong.
 - **F6 (minor, wording): US_SSN_VIRGINIA notes say "eight Block III and Block IV boats up to Idaho".** This reads as if Block III and Block IV together number eight. The arithmetic for 26 boats is 4 (Block I) + 6 (Block II) + 8 (Block III, SSN-784 to 791) + 8 (Block IV, SSN-792 to 799) (https://en.wikipedia.org/wiki/Virginia-class_submarine). Reword.
+
+## Resolution
+
+Fix pass, 2026-12-08. None of the findings had been dealt with when this pass began. Research used WebSearch and WebFetch. The navy.mil pages still return HTTP 403.
+
+- **F1: accepted.** Opened Wikipedia Modex. It says 1xx/2xx go to Super Hornet squadrons and 3xx/4xx to the "remaining two VFA squadrons" flying the F/A-18C. Opened Wikipedia Carrier Air Wing Five. It lists VFA-27, VFA-102 and VFA-195 on the Super Hornet and VFA-147 on the F-35C, with no F/A-18C. Rewrote `paint.pennant_style`:
+  - 1xx-4xx are the wing's four VFA squadrons, which fly the Super Hornet or the F-35C depending on the wing;
+  - 5xx is the VAQ squadron; 6xx is the VAW squadron and the helicopters; x00 is the air wing commander's aircraft;
+  - the Wikipedia F/A-18C wording is flagged as legacy, and the photograph of Super Hornet 402 is cited.
+  Added source `wiki-cvw5`.
+- **F2: accepted.**
+  - US_TAOE_SUPPLY `displacement_full_t`: Wikipedia's infobox confirms "48,800 long tons (49,600 t)". Recorded as a range: value 48,800, min 48,800, max 49,600. Confidence lowered from high to medium. The note explains the long-ton versus metric ambiguity.
+  - US_SSN_LA `displacement_submerged_t`: FAS confirms "6,927 tons (6210 metric tons)". Value kept. Added a note that the unit is ambiguous by about 1.5% and that FAS's own conversion is inconsistent.
+- **F3: accepted.** The Wikipedia Kaiser page's infobox is still dated "as of 1 March 2011", and its table still shows John Lenthall as "proposed decommission 2023". Military Times (29 Apr 2026) and Marine Insight both list three Kaiser-class oilers leaving service in FY2026: Big Horn inactive 31 Mar 2026, and Pecos and John Ericsson on 31 Jul 2026. Rewrote the US_TAO_LEWIS notes to say:
+  - the count of 11 is stale;
+  - the three 2026 departures are listed;
+  - the current count is unverified, probably about 10 or fewer.
+  One search snippet claimed "ten" remain, but no page I opened stated a count, so no number is recorded. Added sources `militarytimes-fy26-inactivations` and `marineinsight-fy26-inactivations`.
+- **F4: accepted.** Wikipedia gives "20,810 long tons (21,140 t)" and cites USNI 2012. Removed min 21,130 (and the matching max), because 21,130 was the researcher's own conversion and no source states it. The datum note now gives the 20,800 LT fact-file figure and its roughly 21,130 t conversion, labelled as a conversion. The hull text now attributes 20,810 LT to Wikipedia and 20,800 LT to the fact file. Confidence stays at medium, because the fact file could not be re-opened.
+- **F5: accepted.** Two independent sources agree on `folded_width_m` (FAS 9.32 m; Airforce Technology 30 ft 7 in), so confidence is raised from medium to high.
+- **F6: accepted.** Opened Wikipedia Virginia class. It gives Block III as SSN-784 to 791 (8 boats) and Block IV commissioned as SSN-792 to 799 (8 boats, Idaho on 25 Apr 2026). The US_SSN_VIRGINIA notes now read "eight Block III (SSN-784 to 791) and eight Block IV (SSN-792 to 799, up to Idaho)".
+
+Validator after the fixes: 0 errors, 0 warnings.

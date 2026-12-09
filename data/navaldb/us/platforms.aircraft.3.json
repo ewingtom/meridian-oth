@@ -192,7 +192,7 @@
           "unit": "h",
           "min": 8,
           "max": 11,
-          "confidence": "high",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
             "fas-e3",
@@ -200,7 +200,7 @@
             "nato-awacs-topic",
             "aftech-e3awacs"
           ],
-          "note": "USAF fact sheet: more than 8 hours unrefuelled. NATO says more than 10 hours; Airforce Technology more than 11 hours (the higher figures fit CFM56-engined export aircraft per Wikipedia). Extendable by air refuelling."
+          "note": "USAF fact sheet: more than 8 hours unrefuelled. NATO says more than 10 hours; Airforce Technology more than 11 hours (the higher figures fit CFM56-engined export aircraft per Wikipedia). Extendable by air refuelling. Value is the USAF lower bound for TF33-engined E-3G; confidence medium because reliable sources differ (8 vs 10+ h)."
         },
         "propulsion": "4 x Pratt & Whitney TF33-PW-100A turbofans, 21,000-21,500 lbf each (sources differ on the rating)"
       },
@@ -327,9 +327,11 @@
             "estimate": false,
             "sources": [
               "afm-e7-155b-2026",
-              "afm-e3-options-2026"
+              "afm-e3-options-2026",
+              "a2z-e7-uk-conversion-2026",
+              "usaf-e7-price-agreement"
             ],
-            "note": "No E-7 has been delivered to the USAF. In April 2026 Boeing was still modifying the first US prototype; the two prototype 737 airframes are being converted in the United Kingdom."
+            "note": "No E-7 has been delivered to the USAF. In April 2026 Boeing was still modifying the first US prototype; the two prototype 737 airframes are being converted in the United Kingdom (first airframe, N471DS, arrived at Birmingham in March 2026 for conversion by STS Aviation Services). A USAF release on the definitised prototype contract plans delivery of the two operationally representative prototypes in FY2028 (seen in search-result text; the af.mil page returned 403 to direct fetch); a December 2026 search found no report of a US E-7A first flight or delivery."
           },
           "building_or_planned": {
             "value": 7,
@@ -453,7 +455,7 @@
               "boeing-e7-aewc",
               "aftech-737aewc"
             ],
-            "note": "Boeing: \"over 10-hour mission duration, longer with aerial refueling\". Airforce Technology: more than 9 hours on station."
+            "note": "Boeing: \"over 10-hour mission duration, longer with aerial refueling\". Airforce Technology: more than 9 hours on station. Both are 'more than' figures, so 10 h is a lower bound on unrefuelled mission length (the 9 h figure is time on station, a different measure)."
           },
           "propulsion": "2 x CFM International CFM56-7B turbofans (about 118-121 kN / 27,300 lbf each)"
         },
@@ -477,7 +479,7 @@
               {
                 "target": "aircraft, look-up / maximum instrumented",
                 "range_km": {
-                  "value": 600,
+                  "value": 400,
                   "unit": "km",
                   "min": 370,
                   "max": 600,
@@ -489,7 +491,7 @@
                     "aftech-737aewc",
                     "afm-e7-155b-2026"
                   ],
-                  "note": "Wikipedia (citing Jane's and the Australian DMO): over 600 km in look-up mode. Airforce Technology: \"more than 200 nm\" (370 km). Air & Space Forces Magazine, citing Boeing: \"a range over 400 kilometers\". Neither Boeing's nor Northrop Grumman's own page gives a radar range."
+                  "note": "Wikipedia (citing Jane's and the Australian DMO): over 600 km in look-up mode. Airforce Technology: \"more than 200 nm\" (370 km). Air & Space Forces Magazine, citing Boeing: \"a range over 400 kilometers\". Neither Boeing's nor Northrop Grumman's own page gives a radar range. Value set to the Boeing-attributed 400 km (central of the three figures); 600 km, which only Wikipedia gives, is kept as the max and probably reflects a sector-focused look-up mode."
                 }
               },
               {
@@ -1062,10 +1064,9 @@
             "confidence": "medium",
             "estimate": false,
             "sources": [
-              "afm-wpn-kc135",
-              "wiki-kc135"
+              "afm-wpn-kc135"
             ],
-            "note": "200,000 lb maximum transfer load / total fuel capacity."
+            "note": "AFM (USAF fact sheet): \"Max transfer load 200,000 lb\". 200,000 lb is effectively the aircraft's total fuel load (Wikipedia lists it as fuel capacity and says nearly all internal fuel can be pumped through the boom), so in practice the tanker cannot offload all of it and still fly; the planning figure is 150,000 lb at 1,500 mi."
           },
           "boom_offload_rate": {
             "value": 1100,
@@ -1237,6 +1238,25 @@
       "accessed": "2026-12-04",
       "type": "trade_press",
       "reliability": "B"
+    },
+    {
+      "id": "a2z-e7-uk-conversion-2026",
+      "title": "USAF E-7 prototype reaches UK for conversion work",
+      "publisher": "AviationA2Z",
+      "url": "https://aviationa2z.com/index.php/2026/03/25/usaf-e-7-prototype-reaches-uk-for-conversion-work/",
+      "published": "2026-03-25",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "C"
+    },
+    {
+      "id": "usaf-e7-price-agreement",
+      "title": "US Air Force reaches price agreement for E-7A rapid prototype program with Boeing",
+      "publisher": "U.S. Air Force (af.mil)",
+      "url": "https://www.af.mil/News/Article-Display/Article/3867583/us-air-force-reaches-price-agreement-for-e-7a-rapid-prototype-program-with-boei/",
+      "accessed": "2026-12-08",
+      "type": "government",
+      "reliability": "A"
     },
     {
       "id": "afm-e7-155b-2026",

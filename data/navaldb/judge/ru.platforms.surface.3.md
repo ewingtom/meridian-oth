@@ -105,3 +105,14 @@ Observations that are not findings:
 - The roster id RU_AOR_KALININGRADNEFT conflates three classes, and the file flags and handles this correctly.
 - RussianShips.info lists a "Liven (1005)" as still in Pacific service and a different Liven (83) as struck in 2025. The file's "Iney (ex-Liven)" with status unclear is consistent with the ambiguity.
 - Wikipedia now says the first two Karakurts were upgraded with Tor-M2KM. The file mentions this but treats it as uncorroborated, which is an appropriate level of caution.
+
+## Resolution
+
+Fix pass on 2026-12-08. WebSearch was not needed: each finding was checked with WebFetch against the judge's evidence pages and the file's own citations. The validator reports 0 errors and 0 warnings (7 entries, 166 datums).
+
+1. **Accepted (corrected).** Tarantul / Shuya Pantsir-M rounds. RussianShips.info project_12411 says: "On R-71 in 2020 added - 1 module 3M87-1F Pancyr-M (8 SAM, 2x6 30 mm)", removed February 2022. The value is changed from 32 to 8, and russianships-12411 is added as a source next to kchf-r71, which supports only the dates. Confidence stays low because there is a single source. The note now explains that 32 was the Karakurt magazine figure.
+2. **Accepted (corrected).** Ivan Gren building_or_planned max. The current Wikipedia class page infobox gives Planned 6, Completed 2 and Building 3. The max is changed from 9 to 4; the value stays 3 and the min stays 3. The note records that the same article reports Putin's announcement of "seven more vessels by 2035". That is an aspiration, not counted in the class total, and is not included here. The stale "11 planned" text is removed.
+3. **Accepted (corrected).** Tsezar Kunikov commissioning. RussianShips.info project_775 gives "30.09.1986" (laid down 4.09.1985, launched 12.03.1986) and lists the ship under Project 775/II. The commissioned date is set to 1986-09-30, and the hull status string now records the 775/II subtype and those dates.
+4. **Accepted (corrected).** Ivan Gren minor weapons. RussianShips.info project_11711 lists "2x1 14,5 mm MTPU Zhalo" in the base fit, plus 2x2 25 mm 2M-3M and 2x1 7.62 mm PKT added on Ivan Gren only. Wikipedia gives 2 x 14.5 mm KPV-type guns. All of these are now recorded in the AK-630 armament note. This follows the existing database convention in ru/platforms.surface.2.json, where MTPU mounts appear in notes, not as separate weapon entries, because roster.json has no id for them.
+
+The accessed dates of the re-opened sources (russianships-12411, russianships-775, russianships-11711, wiki-ivan-gren-class) are updated to 2026-12-08.

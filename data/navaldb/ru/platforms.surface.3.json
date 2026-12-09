@@ -1242,14 +1242,15 @@
           "weapon_id": "RU_SAM_PANTSIRM",
           "launcher": "Prototype Pantsir-M module",
           "rounds": {
-            "value": 32,
+            "value": 8,
             "unit": "count",
             "confidence": "low",
             "estimate": false,
             "sources": [
+              "russianships-12411",
               "kchf-r71"
             ],
-            "note": "R-71 Shuya only: prototype Pantsir-M installed for trials (KCHF.ru: from January 2021; RussianShips.info: added 2020, removed February 2022). The boat earlier trialled the Kortik module (removed 2005). Do not model as a standing fit."
+            "note": "R-71 Shuya only: prototype Pantsir-M installed for trials (KCHF.ru: from January 2021; RussianShips.info: \"1 module 3M87-1F Pancyr-M (8 SAM, 2x6 30 mm)\" added 2020, removed February 2022). The 8-missile figure is from RussianShips.info alone; KCHF.ru gives no missile count. The earlier value of 32 was the Karakurt Pantsir-M magazine, not stated for Shuya by any source opened. The boat earlier trialled the Kortik module (removed 2005). Do not model as a standing fit."
           },
           "note": "Trials installation on Shuya only."
         }
@@ -1872,9 +1873,9 @@
         {
           "name": "Tsezar Kunikov (ex BDK-64)",
           "pennant": "158",
-          "commissioned": null,
+          "commissioned": "1986-09-30",
           "fleet": "Black Sea",
-          "status": "sunk by naval drones 14 February 2024"
+          "status": "Project 775/II per RussianShips.info (laid down 4 September 1985, launched 12 March 1986, commissioned 30 September 1986); sunk by naval drones 14 February 2024"
         },
         {
           "name": "Novocherkassk (ex BDK-46)",
@@ -2263,14 +2264,14 @@
           "value": 3,
           "unit": "count",
           "min": 3,
-          "max": 9,
+          "max": 4,
           "confidence": "medium",
           "estimate": false,
           "sources": [
             "russianships-11711m",
             "wiki-ivan-gren-class"
           ],
-          "note": "Three enlarged ships building at Yantar: Vladimir Andreyev (laid down 23 April 2019, launched 30 May 2025, planned delivery 2026 - not confirmed), Vasily Trushin (laid down 2019) and Sergei Kabanov (laid down 8 July 2025). Wikipedia lists 11 planned in total including announced, unnamed units."
+          "note": "Three enlarged ships building at Yantar: Vladimir Andreyev (laid down 23 April 2019, launched 30 May 2025, planned delivery 2026 - not confirmed), Vasily Trushin (laid down 2019) and Sergei Kabanov (laid down 8 July 2025). The Wikipedia class infobox (checked December 2026) gives 6 planned in total (2 completed, 3 building) and its ship table adds one further ship planned for the Black Sea Fleet, hence max 4. The same article also reports a Putin announcement of seven more vessels by 2035; that is an aspiration not reflected in the class total and is not counted here. An earlier figure of 11 planned is no longer supported by the page."
         },
         "first_commissioned": 2018,
         "fleets": "Northern Fleet, 121st Landing Ship Brigade, Severomorsk (both ships); enlarged follow-on ships are earmarked for the Pacific Fleet.",
@@ -2473,7 +2474,7 @@
             "sources": [],
             "note": "Ammunition stowage not stated."
           },
-          "note": "The only gun armament; there is no medium-calibre gun."
+          "note": "No medium-calibre gun. Also 2 x 14.5 mm MTPU Zhalo machine guns (RussianShips.info; Wikipedia: 2 x 14.5 mm KPV-type), and on Ivan Gren only, added later, 2 x twin 25 mm 2M-3M and 2 x 7.62 mm PKT (RussianShips.info). Not modelled as separate weapon entries, following the file convention for MTPU mounts."
         },
         {
           "weapon_id": "RU_SAM_IGLA_GIBKA",
@@ -3138,7 +3139,7 @@
       "title": "Missile boats - Project 12411 / 12411T / 12417 (Tarantul class)",
       "publisher": "RussianShips.info",
       "url": "https://russianships.info/eng/warfareboats/project_12411.htm",
-      "accessed": "2026-12-04",
+      "accessed": "2026-12-08",
       "type": "reference",
       "reliability": "B"
     },
@@ -3238,7 +3239,7 @@
       "title": "Large landing ships - Project 775 (Ropucha class)",
       "publisher": "RussianShips.info",
       "url": "https://russianships.info/eng/warships/project_775.htm",
-      "accessed": "2026-12-04",
+      "accessed": "2026-12-08",
       "type": "reference",
       "reliability": "B"
     },
@@ -3265,7 +3266,7 @@
       "title": "Large landing ships - Project 11711 (Ivan Gren class)",
       "publisher": "RussianShips.info",
       "url": "https://russianships.info/eng/warships/project_11711.htm",
-      "accessed": "2026-12-04",
+      "accessed": "2026-12-08",
       "type": "reference",
       "reliability": "B"
     },
@@ -3283,7 +3284,7 @@
       "title": "Ivan Gren-class landing ship",
       "publisher": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Ivan_Gren-class_landing_ship",
-      "accessed": "2026-12-04",
+      "accessed": "2026-12-08",
       "type": "encyclopedia",
       "reliability": "C"
     },

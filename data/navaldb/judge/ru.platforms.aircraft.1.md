@@ -163,3 +163,23 @@ Result: 19 citation groups audited. 1 is unverifiable (roe/fsvts) and 1 is misat
 11. **MINOR (completeness): Su-30SM.** Airforce Technology lists Oniks (Yakhont) among Su-30SM weapons. The file omits it, while it includes the equivalent brochure P-800 on the Su-35S and Su-34. Either add it as unfielded for consistency or leave it out everywhere. Source: https://www.airforce-technology.com/projects/su-30sm-multirole-fighter-aircraft/
 
 No entry describes a non-existent or misidentified aircraft. Kh-41 is mapped to `RU_ASM_P270` (Moskit), which is reasonable since no Kh-41 id exists, and it is flagged as a design option.
+
+## Resolution
+
+Fix pass, 2026-12-08. Web access worked: WebFetch on Wikipedia (Su-24, Su-34, Su-35, MiG-31, Su-33, MiG-29K, list of active Russian military aircraft), Airforce Technology (Su-35, Su-30SM) and The Aviationist, plus two WebSearch queries. The FSVTS catalogue page timed out again. The file had not been partly fixed before this pass. The validator reports 0 errors and 0 warnings.
+
+1. **Dangling ids: not fixed in this file (out of scope).** The twelve ids (GSh guns, FAB/KAB-500/UMPK bombs, Kh-29, OEPS-27, OLS-35, Khibiny, V004, Orion-A) have no equivalents in `roster.json`. This pass may only touch this file, so it cannot add roster or weapon/sensor entries. Dropping the bombs would empty five loadouts. The references stay, and the gap remains open: it needs a roster and weapons/sensors pass.
+2. **Su-24M count: accepted.** in_service changed from 40 to 25 (min 20, max 30), low confidence, estimate. The 10 Su-24MR are excluded. The ceiling of 30 is the IISS 2024 figure, which I confirmed on Wikipedia's Su-24 page ("Up to 30 Su-24M and 10 Su-24MR as of 2024"). The floor reflects the 10-20 combined VKS and Navy losses by end-2024 given on the list page. Added wiki-ru-active-aircraft as a source.
+3. **Su-34 Kinzhal: accepted in part.** The judge is wrong that no Su-34 use has been reported. TASS claimed one on 4 Sep 2023, but Russian sources disputed it and it is unconfirmed (The Aviationist, new source `aviationist-su34-kinzhal-2023`). The weapon stays in the list with a weapon-level "NOT FIELDED / UNCONFIRMED, do not offer in loadouts" note and a null count. No Su-34 loadout uses it.
+4. **Su-35S citations to roe-su35 / fsvts-su35: accepted.** Both unread sources were removed from every datum, from the entry and from the file's source list. The stale "Rosoboronexport / FSVTS" attribution in the ferry-range note was fixed, and so was the "up to 14 AAMs" clause in the hardpoints note. MTOW 34,500, payload 8,000, 12 hardpoints and the 3,600 km range are re-cited to Airforce Technology and Wikipedia, which I re-checked. I lowered confidence from high to medium: one B source plus Wikipedia (C) does not meet the schema's "2+ reliable sources", and Airforce Technology contradicts itself on internal range (3,600 km in its table, 1,580 km in its body text).
+5. **Su-34 sea-level speed: accepted (recorded as range).** Range 1,300-1,435. Wikipedia gives 1,435 km/h; Airforce Technology gives 1,300. Value kept at 1,300, confidence lowered to low.
+6. **Su-34 cruise speed: accepted.** Set to low, estimate=true, range 900-1,300. The note explains that 900 is Airforce Technology's combat-radius speed and 1,300 is Wikipedia's cruise figure.
+7. **Su-35S combat radius: accepted.** The note now says the Wikipedia "combat range 1,600 km approx" may be a mission range, not a radius. It was already low/estimate.
+8. **MiG-31 Zaslon attribution: accepted.** Rewrote the sensor note and the fire_control note:
+   - 400 km / 24 tracked / 6 engaged is given for Zaslon-M.
+   - 320 km / 8 engaged is given for the BM.
+   - The baseline 10/4 is attributed to Airforce Technology and to Wikipedia's "originally 10 / originally 4".
+   - Wikipedia gives no figures under the Zaslon-AM name.
+9. **Su-33 R-27 count: accepted (recorded as range).** min 6, max 8, value 8. The note cites the spec box (8) against the Design section (six R-27E). The judge located the "six" in the lead; it is in the Design section.
+10. **MiG-29K attribution: rejected in substance.** The list page does attribute "19 MiG-29KR and 3 MiG-29KUBR" to IISS 2022 (ref "IISS22"), so the original attribution was correct. I clarified the note to say the MiG-29K article separately gives 22 citing GlobalMilitary.net. The value is unchanged.
+11. **Su-30SM Oniks: accepted.** Added RU_ASM_P800 to the Su-30SM armament, marked NOT FIELDED with a null count, citing Airforce Technology. This matches the Su-35S and Su-34 entries.

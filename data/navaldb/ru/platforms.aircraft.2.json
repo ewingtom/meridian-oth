@@ -406,8 +406,6 @@
         "wingspan_m": {
           "value": 55.7,
           "unit": "m",
-          "min": 35.6,
-          "max": 55.7,
           "confidence": "high",
           "estimate": false,
           "sources": [
@@ -415,7 +413,7 @@
             "aft-tu160",
             "wiki-tu160"
           ],
-          "note": "Variable geometry: 55.7 m fully spread (20 deg sweep), 35.6 m fully swept (65 deg)."
+          "note": "Variable geometry: 55.7 m fully spread (20 deg sweep), 35.6 m fully swept (65 deg). Value is the spread span; the swept figure is a geometry state, not a source disagreement, so no min/max is given."
         },
         "height_m": {
           "value": 13.1,
@@ -1569,14 +1567,12 @@
           "note": "Service ceiling 10 km, patrol altitude 5,000-10,000 m (Airforce Technology). Wikipedia lists 15,500 m, which is not credible for an Il-76 derivative and is disregarded."
         },
         "combat_radius_km": {
-          "value": 2000,
+          "value": null,
           "unit": "km",
-          "confidence": "medium",
-          "estimate": false,
-          "sources": [
-            "aft-a50"
-          ],
-          "note": "Reference radius only: time on patrol at 2,000 km from base is up to 1 h 25 min (baseline A-50). Closer orbits give proportionally more station time; the A-50U has more fuel and so more time on station, by an unpublished amount."
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published combat radius. Airforce Technology gives a reference orbit, not a radius: up to 1 h 25 min on patrol at 2,000 km from base (baseline A-50); see time_on_station_h. Value nulled after judge audit (2026-12-08) because 2,000 km is a reference orbit distance, not a combat radius."
         },
         "ferry_range_km": {
           "value": 5000,
@@ -1612,7 +1608,7 @@
           "sources": [
             "aft-a50"
           ],
-          "note": "Up to 1 h 25 min on patrol at 2,000 km from base (Airforce Technology, baseline A-50)."
+          "note": "Up to 1 h 25 min on patrol at a reference orbit 2,000 km from base (Airforce Technology, baseline A-50). Closer orbits give proportionally more station time; the A-50U has more fuel and so more time on station, by an unpublished amount."
         },
         "propulsion": "4 x Soloviev D-30KP turbofans, about 117.7 kN each (Wikipedia). Airforce Technology lists PS-90A engines, which does not match the Russian A-50/A-50U as described elsewhere."
       },
@@ -2338,10 +2334,9 @@
           "estimate": false,
           "sources": [
             "aft-ka31",
-            "wiki-ka31",
-            "redsamovar-ka31r-2020"
+            "wiki-ka31"
           ],
-          "note": "Maximum operating / patrol altitude; the radar is usable from 5 m to 3,500 m. A higher absolute ceiling is not stated in the sources consulted."
+          "note": "Maximum operating / patrol altitude of 3,500 m (Airforce Technology: \"operating altitude is up to 3,500m\"). A higher absolute ceiling is not stated in the sources consulted. (Red Samovar's 5 m to 3,500 m band is the altitude of targets the E-801 radar detects, not the helicopter's altitude, so it is not cited here.)"
         },
         "combat_radius_km": {
           "value": null,
@@ -2677,8 +2672,7 @@
             "sources": [
               "wiki-ka52",
               "wiki-ru-ka52",
-              "redsamovar-ka52k-2017",
-              "aft-ka52"
+              "redsamovar-ka52k-2017"
             ],
             "note": "30 mm 2A42 automatic cannon with 460 rounds (base Ka-52 figure). Id coined here (not in roster)."
           }

@@ -149,3 +149,42 @@ Audited: 16. Failed or partly failed: 4.
 - Akula: displacement, length, speed, depth, crew, tube breakdown 28 + 12, up to 12 SS-N-21.
 - Sierra II: all figures apart from the tube maximum.
 - Victor III: every figure, plus Obninsk's decommissioning in June 2026 and Tambov as the last 671RTMK on the list.
+
+## Resolution
+
+Fix pass 2026-12-08. WebSearch and WebFetch were both available. Pages re-opened: Covert Shores 2018, RUSI, Wikipedia (Yasen, Akula, Oscar, and the new Russian_submarine_Pantera page), TWZ, the Army Recognition Yasen-M profile, the Barents Observer Leopard article, FAS 949, and RussianShips.info (pr885, pr945, pr971, today). No earlier partial fix was found in the file. Validator: 0 errors, 0 warnings.
+
+1. **Accepted.** Covert Shores 2018 says the first boat takes "five Kalibr or three Oniks" and later boats take "four of either". TWZ's "up to 40" refers to Severodvinsk.
+   - Yasen-M 3M14 rounds changed to 32 [32-40]. RU_ASM_3M54 rounds changed the same way.
+   - The notes now say that 40 comes from RUSI (five per cell) and from the Wikipedia infobox.
+   - Added Covert Shores 2018 and Army Recognition 2026 ("up to 32") as sources.
+   - The Severodvinsk (RU_SSGN_YASEN) 3M14 figure of 40 is correct for the first boat and was left unchanged.
+2. **Accepted (recorded as range).** Tsirkon rounds changed to 32 [24-32] at low confidence on both Yasen-M and Yasen.
+   - The note says the figure assumes Tsirkon loads like Oniks.
+   - The 24 is taken from the Wikipedia body text and from Covert Shores' three per launcher on Severodvinsk.
+3. **Accepted.** The P-800 minimum of 24 is now attributed to the Wikipedia body text ("32 Kalibr or 24 Oniks"). The note says that three per launcher applies to Severodvinsk only.
+4. **Accepted, partly.**
+   - **Pantera.** The Barents Observer article does not mention Pantera, so that attribution was removed. The new source is Wikipedia's Pantera article ("reported as possibly in reserve" as of 2022), which disagrees with the "Active" status in its own infobox and in the class table.
+   - **in_service.** The range is now 3 [3-6], with the disagreement explained in the note. The Barents Observer article does confirm that only Vepr and Gepard are operational in the Northern Fleet.
+   - **Nerpa.** K-152 Nerpa was added to the hull list but not counted as in service. RussianShips' project page places it in the Pacific Fleet after its return in August 2021. However, it is **absent** from the RussianShips navy list of 1 Oct 2026, and Wikipedia says it was proposed for decommissioning in 2023.
+5. **Accepted.** The Army Recognition profile ties Zircon only to Perm and says earlier boats' configurations are unconfirmed. The "from 2024-2025" clause was removed and the note rewritten.
+6. **Accepted.** Covered by finding 1: the note now attributes TWZ's "up to 40" to Severodvinsk.
+7. **Accepted (note only).** The value stays at 13.6 [13.6-15.4]; the variant breakdown is now in the note.
+   - Wikipedia: 15.4 m for Akula I / Improved Akula, 13.6 m for Akula II/III.
+   - RussianShips: 13.78 m.
+   - The note says that 13.78-15.4 m is likely closer for the Improved Akula boats modelled here.
+8. **Accepted, partly.**
+   - Submerged displacement: minimum changed to 16,400, from FAS's range for 949A.
+   - Surfaced displacement: Wikipedia's 12,500 **rejected**. Its infobox pair "12,500/14,700" is Oscar I / Oscar II, so 12,500 is the Oscar I figure. The note now says so. For the same reason, Wikipedia's 16,500 submerged figure is also Oscar I.
+   - Test depth: minimum changed to 300, from FAS's "300-600 meters by various estimates".
+9. **Accepted.** Oscar torpedo_tubes.count confidence lowered from high to medium.
+10. **Accepted.** Sierra torpedo_tubes min/max removed.
+    - RussianShips says the 650 mm tubes are "not on Project 945A", so 945A has 6 x 533 mm.
+    - No source was found that gives eight tubes to Sierra II.
+11. **Rejected (no change).**
+    - SCHEMA.md section 7 allows ids that follow the naming pattern for items not in roster.json.
+    - Both ids are already marked "coined here - not in roster" in the file.
+    - game/mapping.mjs already refers to RU_SONAR_SKATKS.
+    - The missing weapon and sensor entries are a coverage gap for the weapons and sensors files, not an error in this file.
+12. **Accepted (note).** Leopard's note now says its return to service was expected "later this year" (Barents Observer, June 2026) and was not confirmed as of December 2026.
+13. **Accepted.** Arkhangelsk's note now gives both dates: 27 Dec 2024 (Wikipedia) and 26 Dec 2024 (RussianShips.info).

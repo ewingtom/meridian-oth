@@ -185,7 +185,7 @@
         "value": 900,
         "unit": "count",
         "min": 800,
-        "max": 1200,
+        "max": 1600,
         "confidence": "low",
         "estimate": true,
         "sources": [
@@ -195,7 +195,7 @@
           "wiki-hainan-lhd",
           "seaforces-type075"
         ],
-        "note": "CSIS: reported to carry approximately 900 troops (figure seen in a search-result excerpt of the CSIS page, which could not be opened directly). Others: 800 (Wikipedia), 800-1,200 (Army Recognition), 1,200 (Wikipedia Hainan page), 1,600 (seaforces). Roughly one PLANMC amphibious mechanised battalion."
+        "note": "CSIS: reported to carry approximately 900 troops (figure seen in a search-result excerpt of the CSIS page, which could not be opened directly). Others: 800 (Wikipedia), 800-1,200 (Army Recognition), 1,200 (Wikipedia Hainan page), 1,600 (seaforces, 'up to 1600 embarked soldiers' - a surge figure, included in max). Roughly one PLANMC amphibious mechanised battalion."
       },
       "vehicle_capacity": {
         "value": 60,
@@ -223,7 +223,12 @@
         {
           "sensor_id": "CN_RADAR_364",
           "count": 1,
-          "note": "Low confidence in designation. Army Recognition lists an X-band active phased-array set it calls \"H/LJQ-368\" plus a Type 347G fire-control radar (the CIWS director) and a Type 754 air-traffic-control radar; the short-range air/surface search set is elsewhere usually called Type 364. Model one short-range search radar of this class."
+          "note": "Designation mapping is an editorial assumption (low confidence). Army Recognition names an 'H/LJQ-368 X-band active phased array radar'; no source opened calls it Type 364. CN_RADAR_364 is the closest roster id for a short-range X-band air/surface search set and is used as a stand-in."
+        },
+        {
+          "sensor_id": null,
+          "description": "Type 347G fire-control radar (director for the H/PJ-11 CIWS) and a Type 754 air-traffic-control radar, plus IR/TV cameras and laser rangefinders (Army Recognition). No roster id exists for the Type 347 family, so these are recorded descriptively.",
+          "count": 1
         },
         {
           "sensor_id": "CN_ECM_SHIP",
@@ -396,9 +401,10 @@
           "sources": [
             "nmf-taiwan-contingency-2026",
             "nmf-amphib-fleet-2026",
-            "wiki-type076"
+            "wiki-type076",
+            "peoplesdaily-sichuan-2026"
           ],
-          "note": "Not commissioned as of the latest source opened (NMF, 17 November 2026: \"well into her sea trials\", commissioning expected within three to six months). A commissioning between that date and 2026-12-04 cannot be excluded - web search was unavailable for a final check."
+          "note": "Not commissioned as of the latest source opened. NMF (17 November 2026): 'well into her sea trials', commissioning expected within three to six months. People's Daily / Xinhua (6 December 2026): the PLA announced the ship 'will soon be commissioned ... as planned'. No report of a commissioning ceremony was found as of 2026-12-08; re-check before release."
         },
         "building_or_planned": {
           "value": 1,
@@ -872,13 +878,13 @@
         "cruise_speed_kn": {
           "value": 18,
           "unit": "kn",
-          "confidence": "medium",
+          "confidence": "low",
           "estimate": true,
           "sources": [
             "janes-china-amphib-2025",
             "navtech-type071"
           ],
-          "note": "Speed at which the quoted range applies."
+          "note": "No source calls 18 kn the cruise speed: Janes ('a cruising range of 10,000 n miles at 18 kt'), Naval Technology and Wikipedia give 18 kn only as the speed at which the 10,000 nm range applies. Used as an inferred economical cruise speed."
         },
         "range_nm": {
           "value": 10000,
@@ -926,13 +932,13 @@
       "vehicle_capacity": {
         "value": 60,
         "unit": "count",
-        "confidence": "low",
+        "confidence": "medium",
         "estimate": true,
         "sources": [
           "janes-china-amphib-2025",
           "wiki-type071"
         ],
-        "note": "Janes: without hovercraft embarked the ship can carry about 60 armoured vehicles and about 800 troops. With four LCAC in the well deck the vehicle load is far smaller (Asia Times quotes four LCAC or about 10 vehicles in the dock)."
+        "note": "Janes ('up to about 60 armoured vehicles and about 800 troops' without hovercraft) and Wikipedia ('60 armoured fighting vehicles') agree. Janes: without hovercraft embarked the ship can carry about 60 armoured vehicles and about 800 troops. With four LCAC in the well deck the vehicle load is far smaller (Asia Times quotes four LCAC or about 10 vehicles in the dock)."
       },
       "signature": {
         "rcs_class": "large",
@@ -1242,7 +1248,12 @@
       "sensors": [
         {
           "sensor_id": null,
-          "description": "Navigation radars; Type 347 radar, ZGJ-1B electro-optical director and ZFJ-1A fire-control system associated with the H/PJ-13 CIWS (Naval Technology, Wikipedia). No air-search radar reported."
+          "description": "Upgraded Type 347 fire-control radar, ZGJ-1B electro-optical system and ZFJ-1A fire-control system associated with the H/PJ-13 CIWS (Naval Technology; Wikipedia infobox). Low confidence; no roster id exists for the Type 347 family. Count per ship not stated.",
+          "count": 1
+        },
+        {
+          "sensor_id": null,
+          "description": "Navigation radars. No air-search radar reported."
         }
       ],
       "armament": [
@@ -1315,17 +1326,19 @@
         "in_service": {
           "value": 9,
           "unit": "count",
-          "min": 7,
-          "max": 12,
-          "confidence": "medium",
+          "min": 9,
+          "max": 14,
+          "confidence": "low",
           "estimate": false,
           "sources": [
-            "wiki-plan-active-ships",
             "wiki-type903",
-            "oni-plan-ccg-guide-2024",
-            "nmf-replenishment-2026"
+            "wiki-plan-active-ships",
+            "chinadefenseblog-903a-2026",
+            "navalnews-903-induction-2026",
+            "nmf-replenishment-2026",
+            "oni-plan-ccg-guide-2024"
           ],
-          "note": "Type 903A only. First production run: seven named ships commissioned 2013-2019 (889, 890, 902, 904, 906, 907, 903). ONI's April 2024 guide lists nine FUCHI AOR hulls in total, i.e. these seven plus the two original Type 903 (886, 887). Production resumed in 2021 (NMF: four to six more, mostly at Wuhu Shipyard); Wikipedia lists two of the new ships, pennants 892 and 893, as active, citing a March 2026 Naval News report that more had been inducted. NMF counts the first 903A run as eight. Total Fuchi family in service is therefore about 11 (2 Type 903 + about 9 Type 903A)."
+          "note": "Type 903A only. Sources disagree. Lower reading (value 9): Wikipedia lists nine 903As as active - seven from the first production run (889, 890, 902, 904, 906, 907, 903) plus 892 and 893 from the restarted run; China Defense Blog (20 Feb 2026) reports 892 and 893 commissioned to the South Sea Fleet and 'now 11' Type 903/903A in PLAN service (i.e. 2 Type 903 + 9 Type 903A); ONI's April 2024 guide predates the new ships. Upper reading (max 14): NMF (25 Jul 2026) counts the first run as 'eight of the modified Type 903As' commissioned 2013-2019, then 'between four to six' added since construction recommenced in 2021, implying 12-14 Type 903As. Naval News (March 2026, seen in a search-result excerpt; the page itself returned 403) says that once already-observed vessels all enter service the PLAN will operate at least 14 ships of the Type 903 family. NMF's 4-6 may count launched rather than commissioned hulls; no source opened names a commissioned 903A beyond 893, so 9 is kept as the best value with low confidence."
         },
         "building_or_planned": {
           "value": 3,
@@ -1772,9 +1785,9 @@
       ],
       "vls": null,
       "aviation": {
-        "hangar": 0,
+        "hangar": null,
         "aircraft": [],
-        "note": "Stern helipad for one helicopter, no hangar; a helicopter is not normally embarked."
+        "note": "Helipad aft for one helicopter. Hangar for the 815A unconfirmed: Wikipedia states of the original Type 815 that 'there is a hangar for a helicopter', but says nothing about aviation facilities on the 815G/815A, and no other source opened covers it. A helicopter is not normally reported embarked."
       },
       "fire_control": {
         "area_sam_channels": {
@@ -1982,7 +1995,7 @@
             ],
             "note": "Wikipedia: two 30 mm secondary guns plus two anti-aircraft machine guns. Asian Military Review says only \"close-in auxiliary and anti-aircraft machine guns\"."
           },
-          "note": "Plus two heavy machine guns (14.5 mm class) and high-capacity water cannon."
+          "note": "weapon_id CN_GUN_PJ17 is an editorial assumption: no source opened names the 30 mm mounting (Wikipedia says only 'two 30 mm secondary guns'; Asian Military Review only 'close-in auxiliary and anti-aircraft machine guns'). CN_GUN_PJ17 is used only as the nearest 30 mm gun id in the roster. Plus two heavy machine guns (14.5 mm class) and high-capacity water cannon."
         }
       ],
       "vls": null,
@@ -2449,6 +2462,36 @@
       "accessed": "2026-12-04",
       "type": "encyclopedia",
       "reliability": "C"
+    },
+    {
+      "id": "chinadefenseblog-903a-2026",
+      "title": "Two new Type 903A replenishment ships",
+      "publisher": "China Defense Blog",
+      "url": "https://china-defense.blogspot.com/2026/02/two-new-type-903a-replenishment-ships.html",
+      "published": "2026-02-20",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "navalnews-903-induction-2026",
+      "title": "Chinese Navy Inducts Additional Type 903 Fleet Replenishment Ships",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2026/03/chinese-navy-inducts-more-type-903-fleet-replenishment-ships/",
+      "published": "2026-03",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "peoplesdaily-sichuan-2026",
+      "title": "China's amphibious assault ship \"Sichuan\" to be commissioned into PLA Navy as planned",
+      "publisher": "People's Daily Online (Xinhua)",
+      "url": "https://en.people.cn/n3/2026/1206/c90000-20526438.html",
+      "published": "2026-12-06",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
     }
   ]
 }

@@ -20,10 +20,9 @@
           "confidence": "low",
           "estimate": true,
           "sources": [
-            "wiki-pla-aircraft-list",
-            "wiki-h6"
+            "wiki-pla-aircraft-list"
           ],
-          "note": "IISS Military Balance 2026 (p. 255) as relayed by Wikipedia: 110 H-6K, alongside 40 H-6H/M, 27 H-6G, 18 H-6J, 12+ H-6N, 12 H-6A and 15 H-6U/DU tankers. I could not open the IISS volume itself, hence low confidence. Wikipedia separately quotes about 219 H-6 of all variants in PLAAF service (2025) and 231 (2020). DoD CMPR 2024 gives 500 \"bombers/attack\" aircraft for the whole PLA, a category that also includes JH-7 and Q-5 class types."
+          "note": "IISS Military Balance 2026 (p. 255) as relayed by Wikipedia's list of active PLA aircraft: 110 H-6K, alongside 40 H-6H/M, 27 H-6G, 18 H-6J, 12+ H-6N, 12 H-6A and 15 H-6U/DU tankers. I could not open the IISS volume itself, hence low confidence. The Wikipedia H-6 article gives no current H-6K count (only about 15 H-6K in 2015); for all variants it gives about 219 in active service (April 2025) and 231+ (labelled 2020 in its infobox and body, but footnoted to IISS Military Balance 2010), so the 231 figure is of uncertain date. DoD CMPR 2024 gives 500 \"bombers/attack\" aircraft for the whole PLA, a category that also includes JH-7 and Q-5 class types."
         },
         "building_or_planned": {
           "value": null,
@@ -121,7 +120,7 @@
             "wiki-h6",
             "twz-kd21-operational-2025"
           ],
-          "note": "Wikipedia table gives 6,000 km; TWZ says the H-6 is \"widely credited\" with about 3,700 miles (roughly 5,950 km) and that the turbofan H-6K flies farther by an unstated margin. Treat 6,000 km as a floor."
+          "note": "Wikipedia's specification table gives \"Range 6,000 km\" (not labelled as ferry range) alongside a 3,500 km \"combat range\"; TWZ says the H-6 is \"widely credited\" with about 3,700 miles (roughly 5,950 km) without saying whether that is a combat or ferry figure, and that the turbofan H-6K flies farther by an unstated margin. Treat 6,000 km as a floor. CONSISTENCY WARNING: 6,000 km is less than twice the ~3,500 km combat radius used by DoD, so the two published figures cannot both be literal ferry range and loaded radius; either the radius is generous (light load, high-altitude profile) or the 6,000 km figure is a loaded range rather than a ferry range. No source gives a true H-6K ferry range, so no max is set; a fuel model should derive radius from one figure, not use both."
         },
         "endurance_h": {
           "value": null,
@@ -158,11 +157,12 @@
         "confidence": "high",
         "estimate": false,
         "sources": [
+          "dod-cmpr-2024",
           "dod-cmpr-2023",
           "wiki-h6",
           "apa-badger"
         ],
-        "note": "Six underwing pylons (DoD: H-6K-family aircraft have \"six weapons pylons instead of four\"; DoD: \"The H-6K can carry six LACMs\"). The internal bomb bay is retained and has been used for free-fall bombs. Air Power Australia notes a possible centreline station."
+        "note": "Six underwing pylons. DoD CMPR 2024: \"The H-6K can carry six LACMs\" and \"carries six supersonic long-range YJ-12 ASCMs\". The phrase \"six weapons pylons instead of four\" in DoD CMPR 2023 is written about the H-6J, described there as \"a naval variant of the H-6K\", not about the H-6K itself; Wikipedia and Air Power Australia also give six. The internal bomb bay is retained and has been used for free-fall bombs. Air Power Australia notes a possible centreline station."
       },
       "sensors": [
         {
@@ -204,10 +204,10 @@
               "count": 6
             }
           ],
-          "basis": "US DoD: six pylons / six YJ-12 on the H-6K family; PLAAF H-6Ks photographed with YJ-12 in 2020 and noted training for maritime strike since. Observed loads are often smaller.",
+          "basis": "Stated by US DoD CMPR 2024 in its H-6K paragraph (\"This aircraft carries six supersonic long-range YJ-12 ASCMs\"); Wikipedia: H-6K \"can carry up to six YJ-12\". DoD CMPR 2023 says only that PLAAF H-6Ks were photographed carrying YJ-12s in 2020 (its six-pylon, six-YJ-12 statement there is about the H-6J). Observed loads are often smaller.",
           "sources": [
-            "dod-cmpr-2023",
             "dod-cmpr-2024",
+            "dod-cmpr-2023",
             "wiki-h6"
           ]
         },
@@ -230,7 +230,7 @@
         },
         {
           "id": "ALBM4",
-          "name": "KD-21 air-launched ballistic missile, maximum seen",
+          "name": "KD-21 air-launched ballistic missile, maximum (inferred) load",
           "role": "STRIKE",
           "weapons": [
             {
@@ -238,7 +238,7 @@
               "count": 4
             }
           ],
-          "basis": "Observed in PLA imagery published mid-2024: one H-6K taking off with four KD-21. Whether four is a routine load is unknown; TWZ expects a severe range penalty above two.",
+          "basis": "Partly observed, partly inferred: in PLA imagery published mid-2024 The Aviationist could see three KD-21 on one H-6K (two under the left wing, one under the right) and judged the right wing \"likely\" carried a fourth. Treat four as a maximum, not a confirmed or routine load. TWZ (2022) wrote that carrying more than two \"would likely impose a severe performance penalty\" (nature unspecified).",
           "sources": [
             "aviationist-h6k-four-kd21-2024",
             "wiki-yj21",
@@ -246,7 +246,7 @@
           ]
         }
       ],
-      "notes": "EMPLOYMENT. A stand-off missile carrier. DoD assesses that six-LACM H-6Ks can range Second Island Chain targets (Guam) from mainland airfields, and its 2025 report draws H-6 reach rings of 3,100-4,000 km with YJ-12/YJ-83 (anti-ship) and 4,000-5,500 km with YJ-21/CJ-20 (land attack) - bomber radius of about 3,500 km plus missile range. DoD credits the air-launched YJ-12 with 270 nm (500 km); CSIS and Chinese media say about 400 km. KD-21. The missile stencilled 2PZD-21 appeared on an H-6K at Zhuhai in November 2022, was filmed being released in May 2024, was seen four-up in mid-2024 and was judged operational with the PLAAF in April 2025. Its range is not public; it may derive from the CM-401 (CASIC brochure figure just over 180 miles surface-launched, terminal Mach 4-6). TWZ judges it primarily a land-attack weapon (KD prefix, issued to the air force), whereas DoD calls it a bomber-launched version of the YJ-21 hypersonic anti-ship ballistic missile - model it as dual-role with the anti-ship mode unproven. LIMITATIONS. The H-6K is large, subsonic and non-stealthy; it needs fighter escort (four J-16s accompanied the two H-6s on the December 2025 combined patrol), jamming support and, above all, third-party targeting - satellites, AEW/ELINT aircraft, over-the-horizon radar - to use anti-ship missiles at range. Critics quoted by Asia Times note that to mass a YJ-12 salvo the bombers must close to within roughly 480 km of a carrier group, inside its fighter cover, and that escorting them 2,800 km out is itself a major problem. OPERATIONS. Routine flights through the Miyako Strait and Bashi Channel into the Philippine Sea, circumnavigation and ADIZ flights around Taiwan, deployments to Woody Island, and combined patrols with Russian Tu-95s (DoD counts nine by November 2024; another followed on 9 December 2025). Older H-6G/H/M airframes remain in service alongside; the H-6G with large jamming pods acts as a stand-off escort jammer. Free-fall bombs (the family table quotes 12,000 kg) and KD-63 (YJ-63) missiles are also listed by Wikipedia.",
+      "notes": "EMPLOYMENT. A stand-off missile carrier. DoD assesses that six-LACM H-6Ks can range Second Island Chain targets (Guam) from mainland airfields, and its 2025 report draws H-6 reach rings of 3,100-4,000 km with YJ-12/YJ-83 (anti-ship) and 4,000-5,500 km with YJ-21/CJ-20 (land attack) - bomber radius of about 3,500 km plus missile range. DoD credits the air-launched YJ-12 with 270 nm (500 km); CSIS and Chinese media say about 400 km. KD-21. The missile stencilled 2PZD-21 appeared on an H-6K at Zhuhai in November 2022, was filmed being released in May 2024, was seen apparently four-up (three visible, fourth inferred) in mid-2024 and was judged operational with the PLAAF in April 2025. Its range is not public; it may derive from the CM-401 (CASIC brochure figure just over 180 miles surface-launched, terminal Mach 4-6). TWZ judges it primarily a land-attack weapon (KD prefix, issued to the air force), whereas DoD calls it a bomber-launched version of the YJ-21 hypersonic anti-ship ballistic missile - model it as dual-role with the anti-ship mode unproven. LIMITATIONS. The H-6K is large, subsonic and non-stealthy; it needs fighter escort (four J-16s accompanied the two H-6s on the December 2025 combined patrol), jamming support and, above all, third-party targeting - satellites, AEW/ELINT aircraft, over-the-horizon radar - to use anti-ship missiles at range. Critics quoted by Asia Times note that to mass a YJ-12 salvo the bombers must close to within roughly 480 km of a carrier group, inside its fighter cover, and that escorting them 2,800 km out is itself a major problem. OPERATIONS. Routine flights through the Miyako Strait and Bashi Channel into the Philippine Sea, circumnavigation and ADIZ flights around Taiwan, deployments to Woody Island, and combined patrols with Russian Tu-95s (DoD counts nine by November 2024; another followed on 9 December 2025). Older H-6G/H/M airframes remain in service alongside; the H-6G with large jamming pods acts as a stand-off escort jammer. Free-fall bombs (the family table quotes 12,000 kg) and KD-63 (YJ-63) missiles are also listed by Wikipedia.",
       "sources": [
         "dod-cmpr-2025",
         "dod-cmpr-2024",
@@ -500,13 +500,13 @@
           "unit": "count",
           "min": 12,
           "max": 20,
-          "confidence": "medium",
+          "confidence": "low",
           "estimate": true,
           "sources": [
             "bulletin-nn-china-2025",
             "wiki-pla-aircraft-list"
           ],
-          "note": "FAS Nuclear Notebook 2025 \"cautiously\" estimates 20 aircraft assigned up to 20 missiles in the one known nuclear-tasked unit; IISS Military Balance 2026 (relayed by Wikipedia) lists 12+. TWZ saw at least four in 2019. The true number is not public."
+          "note": "FAS Nuclear Notebook 2025 says the numbers \"are unknown\" and \"cautiously\" estimates 20 aircraft assigned up to 20 missiles in the one known nuclear-tasked unit; IISS Military Balance 2026 (relayed by Wikipedia) lists 12+, which is a floor rather than a contradiction. TWZ saw at least four in 2019. Both figures are estimates differing by up to 40%, so confidence is low; 20 is kept as the only explicit point estimate, with 12 as the minimum. The true number is not public."
         },
         "building_or_planned": {
           "value": null,
@@ -893,7 +893,7 @@
         },
         "first_commissioned": 2015,
         "fleets": "PLAAF (at least three regiments) and PLAN Aviation (one regiment per theater navy). Naval aircraft noted at Lingshui (Hainan) and Yongzhou Lingling, with detachments to Fiery Cross Reef.",
-        "note": "Two prototypes by late 2013; first series aircraft to the PLAAF at the end of 2014 (TWZ) / 2015 (Dahm, citing Janes); PLAN around late 2015. KJ-500A with refuelling probe first seen April 2018, in service about late 2020, shown at Zhuhai 2022."
+        "note": "Two prototypes by late 2013; first series aircraft to the PLAAF at the end of 2014 (TWZ: \"entered service with the PLAAF at the end of 2014\") or 2015 (Dahm, JHU/APL, citing Janes: \"The PLAAF received its first KJ-500 in 2015\"); PLAN around late 2015 (TWZ). The year field keeps 2015, the A-grade source's figure; read it as 2014-2015, the gap being a matter of weeks around the turn of the year. KJ-500A with refuelling probe first seen April 2018, in service about late 2020, shown at Zhuhai 2022."
       },
       "dimensions": {
         "length_m": {
@@ -972,7 +972,7 @@
           "sources": [
             "jhuapl-dahm-sma-2020"
           ],
-          "note": "Dahm's calculation for a Y-9 special mission aircraft: 5-8 hours on station up to 750 km (400 nm) from base, 3-5 hours at greater distances. Not a manufacturer figure. The KJ-500A can extend this by air refuelling."
+          "note": "PATROL RADIUS WITH LONG LOITER, NOT A MAXIMUM RADIUS. Dahm (JHU/APL) calculates that a Y-9 special mission aircraft cruising at 550 km/h \"can operate for 5-8 hours up to 750 kilometers (400 nautical miles) from the PLA SCS outposts\", assuming endurance of 80-100% of advertised maximum, and 3-5 hours at the far reaches of the South China Sea. The figure is measured from the Spratly island-reef airfields, not mainland bases (Dahm notes mainland airfields add about 2,000 km to such flights). With less time on station the radius would be larger; the KJ-500's quoted 12 h endurance and the KJ-500A's refuelling probe extend it further. Not a manufacturer figure."
         },
         "ferry_range_km": {
           "value": 5700,
@@ -1032,7 +1032,7 @@
       ],
       "armament": [],
       "loadouts": [],
-      "notes": "EMPLOYMENT. DoD: KJ-500s \"amplify the PLAAF's ability to detect, track, and target threats in varying conditions, in larger volumes, and at greater distances\" and extend the range of the integrated air defence network \"well past the range of its ground-based radars\"; they were integrated into the JOINT SWORD surge operations around Taiwan. They routinely orbit over the Taiwan Strait and deploy to South China Sea outposts - Dahm plots line-of-sight radar coverage from one KJ-500 at 25,000 ft over the Spratlys and notes its passive ELINT collection range equals its radar horizon. For a naval simulation the KJ-500H is the land-based AEW that covers surface groups and bomber raids inside roughly 750 km of a friendly airfield and supplies over-the-horizon tracks. FLEET LOGIC. TWZ notes China builds many medium turboprop AEW aircraft for regional \"aerial vigilance\" from dispersed bases rather than a few large jets; in 2023 it counted at least 60 fixed-wing AEW&C aircraft of all Chinese types, about twice the US E-3 fleet. Older AEW production reportedly stopped in 2018 once the KJ-500 was fully operational. VARIANTS. KJ-500H (navy; missile-approach warners; low-visibility markings from 2022), KJ-500A (probe; about half the fleet by 2026 per Wikipedia). Export interest from Pakistan and Algeria is reported. VULNERABILITY (analyst judgement). A large, slow, high-value emitter and so a priority target; countermeasure dispensers and warning sensors are fitted but it depends on fighter cover and stand-off distance.",
+      "notes": "EMPLOYMENT. DoD: KJ-500s \"amplify the PLAAF's ability to detect, track, and target threats in varying conditions, in larger volumes, and at greater distances\" and extend the range of the integrated air defence network \"well past the range of its ground-based radars\"; they were integrated into the JOINT SWORD surge operations around Taiwan. They routinely orbit over the Taiwan Strait and deploy to South China Sea outposts - Dahm plots line-of-sight radar coverage from one KJ-500 at 25,000 ft over the Spratlys and notes its passive ELINT collection range equals its radar horizon. For a naval simulation the KJ-500H is the land-based AEW that covers surface groups and bomber raids inside roughly 750 km of a friendly airfield (Dahm's figure for 5-8 h on station; a larger radius is possible with less loiter) and supplies over-the-horizon tracks. FLEET LOGIC. TWZ notes China builds many medium turboprop AEW aircraft for regional \"aerial vigilance\" from dispersed bases rather than a few large jets; in 2023 it counted at least 60 fixed-wing AEW&C aircraft of all Chinese types, about twice the US E-3 fleet. Older AEW production reportedly stopped in 2018 once the KJ-500 was fully operational. VARIANTS. KJ-500H (navy; missile-approach warners; low-visibility markings from 2022), KJ-500A (probe; about half the fleet by 2026 per Wikipedia). Export interest from Pakistan and Algeria is reported. VULNERABILITY (analyst judgement). A large, slow, high-value emitter and so a priority target; countermeasure dispensers and warning sensors are fitted but it depends on fighter cover and stand-off distance.",
       "sources": [
         "dod-cmpr-2025",
         "dod-cmpr-2024",
@@ -1323,7 +1323,7 @@
           "sources": [
             "jhuapl-dahm-sma-2020"
           ],
-          "note": "Dahm's calculation for Y-9 special mission aircraft: 5-8 hours on station up to 750 km (400 nm) from base, 3-5 hours at the far reaches of the South China Sea. Low-level ASW prosecution would shorten this."
+          "note": "PATROL RADIUS WITH LONG LOITER, NOT A MAXIMUM RADIUS. Dahm (JHU/APL) calculates that a Y-9 special mission aircraft cruising at 550 km/h \"can operate for 5-8 hours up to 750 kilometers (400 nautical miles) from the PLA SCS outposts\", assuming endurance of 80-100% of advertised maximum, and 3-5 hours at the far reaches of the South China Sea. Measured from the Spratly island-reef airfields, not mainland bases. Less loiter would allow a larger radius; low-level ASW prosecution would shorten time on station."
         },
         "ferry_range_km": {
           "value": 5000,
@@ -1440,7 +1440,7 @@
           ]
         }
       ],
-      "notes": "DESIGNATION. Chinese system name KQ-200 (kong qian, \"air-submarine\"); project name Gaoxin-6. Sources disagree whether the airframe is a Y-8 (Y-8Q: Defense News, Wikipedia) or a Y-9 (Y-9Q: Dahm; DoD says \"a variant of the Y-9\"); the roster's \"Y-8Q\" is one of two accepted names. CAPABILITY. Radar and EO search for surface contacts and periscopes, sonobuoy fields for localisation, MAD for final confirmation, torpedoes or depth charges for attack; mines are plausible but not confirmed in the sources consulted, and anti-ship missiles are unconfirmed. Dahm plots surface-search coverage for two KQ-200s at 10,000 ft from the Spratly bases. ASSESSMENT. DoD credits surface combatants and special mission aircraft with improving PLAN ASW but states the navy \"continues to lack a robust deep-water ASW capability\". CMSI describes a deliberate build-up of fixed-wing patrol aircraft and close work between PLAN academics and operators on ASW tactics. For a simulation: a competent P-3-class search aircraft with a young crew force, effective inside about 750 km of its bases (Hainan, the mainland coast, the Spratly reefs), with no self-defence beyond escorts and vulnerable outside friendly fighter cover. About 30 airframes spread over three fleets implies only a handful on station at any time (analyst inference).",
+      "notes": "DESIGNATION. Chinese system name KQ-200 (kong qian, \"air-submarine\"); project name Gaoxin-6. Sources disagree whether the airframe is a Y-8 (Y-8Q: Defense News, Wikipedia) or a Y-9 (Y-9Q: Dahm; DoD says \"a variant of the Y-9\"); the roster's \"Y-8Q\" is one of two accepted names. CAPABILITY. Radar and EO search for surface contacts and periscopes, sonobuoy fields for localisation, MAD for final confirmation, torpedoes or depth charges for attack; mines are plausible but not confirmed in the sources consulted, and anti-ship missiles are unconfirmed. Dahm plots surface-search coverage for two KQ-200s at 10,000 ft from the Spratly bases. ASSESSMENT. DoD credits surface combatants and special mission aircraft with improving PLAN ASW but states the navy \"continues to lack a robust deep-water ASW capability\". CMSI describes a deliberate build-up of fixed-wing patrol aircraft and close work between PLAN academics and operators on ASW tactics. For a simulation: a competent P-3-class search aircraft with a young crew force, effective for 5-8 hours on station inside about 750 km of its bases (Dahm's figure, computed from the Spratly reef airfields; the same radius from Hainan or the mainland coast reaches correspondingly less of the southern South China Sea), with no self-defence beyond escorts and vulnerable outside friendly fighter cover. About 30 airframes spread over three fleets implies only a handful on station at any time (analyst inference).",
       "sources": [
         "dod-cmpr-2024",
         "dod-cmpr-2023",
@@ -1476,7 +1476,7 @@
             "wiki-pla-aircraft-list",
             "wiki-y9"
           ],
-          "note": "Naval Y-9 ELINT aircraft only (the modelled variant): IISS Military Balance 2026 via Wikipedia lists 10 \"Y-9JZ\" with PLAN Aviation; Rupprecht (2018, via Wikipedia) gave 8. Other fleets in the same IISS-derived list: PLAN 4 Y-8JB and 3 Y-8X (older ELINT); PLAAF 17 Y-8CB/DZ/G/XZ electronic warfare, 8+ Y-9G/XZ, 17+ Y-9LG/X. DoD CMPR 2024 counts about 250 special mission aircraft of all kinds across the PLAAF and PLAN."
+          "note": "Naval Y-9 ELINT aircraft only (the modelled variant): IISS Military Balance 2026 via Wikipedia's list of active PLA aircraft gives 10 \"Y-9JZ\" with PLAN Aviation; the Wikipedia Shaanxi Y-9 article's operators section gives \"8 unit Y-9JZ (GX-8)\" for the navy, citing Rupprecht (2018). Other fleets in the same IISS-derived list: PLAN 4 Y-8JB and 3 Y-8X (older ELINT); PLAAF 17 Y-8CB/DZ/G/XZ electronic warfare, 8+ Y-9G/XZ, 17+ Y-9LG/X. DoD CMPR 2024 counts about 250 special mission aircraft of all kinds across the PLAAF and PLAN."
         },
         "building_or_planned": {
           "value": null,
@@ -1486,9 +1486,9 @@
           "sources": [],
           "note": "Y-9 special mission aircraft were reported in mass production in 2019; no public totals by variant."
         },
-        "first_commissioned": null,
+        "first_commissioned": 2014,
         "fleets": "Y-9JB: PLAN Aviation and PLAAF. Y-8G / Y-9G / Y-9LG: PLAAF only.",
-        "note": "No service-entry dates are published. The GX-8 was first photographed by Japanese interceptors in October 2014 (Janes headline cited by Wikipedia); the Y-9G made its public debut in 2019 (DoD); the Y-9LG broke cover at the Falcon Strike 2024 exercise in Thailand (Janes). The Y-9JB replaced the Y-8JB (GX-2), and the Y-9G is replacing the Y-8G."
+        "note": "No service-entry dates are published. The year 2014 recorded here is a LOW-CONFIDENCE ESTIMATE for the modelled Y-9JB: it is the year the GX-8 was first intercepted on an operational flight (Janes, \"Japan intercepts new Chinese GX-8 ELINT aircraft\", cited by the Wikipedia Y-9 article), i.e. the earliest year it is documented flying operational missions, not a declared service entry. Dahm (JHU/APL) records that the Y-9JB has replaced the Y-8JB in both PLAAF and PLANAF and was seen in late 2019 in a new paint scheme with \"China Navy\" titles, confirming naval service by then. The Y-9 transport family entered PLAAF service in 2012 (Wikipedia). The Y-9G jammer (GX-11) made its public debut in 2019 (DoD); the Y-9LG broke cover at the Falcon Strike 2024 exercise in Thailand (Janes). The Y-9JB replaced the Y-8JB (GX-2), and the Y-9G is replacing the Y-8G."
       },
       "dimensions": {
         "length_m": {
@@ -1564,7 +1564,7 @@
           "sources": [
             "jhuapl-dahm-sma-2020"
           ],
-          "note": "Dahm's calculation for Y-9 special mission aircraft: 5-8 hours on station up to 750 km (400 nm) from base, 3-5 hours farther out."
+          "note": "PATROL RADIUS WITH LONG LOITER, NOT A MAXIMUM RADIUS. Dahm (JHU/APL) calculates that a Y-9 special mission aircraft cruising at 550 km/h \"can operate for 5-8 hours up to 750 kilometers (400 nautical miles) from the PLA SCS outposts\", assuming endurance of 80-100% of advertised maximum, and 3-5 hours farther out. Measured from the Spratly island-reef airfields, not mainland bases. Less loiter would allow a larger radius."
         },
         "ferry_range_km": {
           "value": 5700,
@@ -1626,7 +1626,7 @@
       ],
       "armament": [],
       "loadouts": [],
-      "notes": "ROSTER NOTE. This id bundles distinct aircraft: (1) Y-9JB (GX-8) passive SIGINT/ELINT, navy and air force - some references, including IISS as relayed by Wikipedia, call it Y-9JZ; Chinese state media call it only a \"technical reconnaissance aircraft\"; (2) Y-8G (GX-3) and Y-9G (GX-11) communications/radar jammers, air force only; (3) the newer Y-9LG stand-off jammer. Model them as two capabilities: a passive collector and a stand-off jammer. ELINT EMPLOYMENT. Y-9JBs have been photographed by Japanese interceptors over the East China Sea and Sea of Japan, and Dahm expects the navy's Southern Theater special mission division to deploy them to the Spratly outposts; he notes line-of-sight collection range equals the radar coverage range for the same altitude, and that the aircraft may cross-check passive hits with its own radar. In a maritime fight its value is geolocating and classifying emitting warships and aircraft for the over-the-horizon targeting network; a force in emission control gives it little. JAMMER EMPLOYMENT. DoD: the Y-9 GX-11 \"can disrupt an adversary's battlespace awareness at long ranges\". Y-8Gs have escorted H-6 bombers on simulated strikes over the East China Sea and Philippine Sea. As of mid-2020 the navy had no purpose-built electronic attack aircraft - only the PLAAF flies them - and relied instead on large jamming pods carried by H-6G bombers and JH-7s (both since transferred to the air force) and now on the carrier-based J-15D. LIMITATIONS. Slow, unarmed, high-value aircraft that must stand off behind fighter cover; from mainland bases they have 5-8 hours on station at 750 km, more from the island-reef airfields. No public data on jammer power, bands or effective range - any figures used in a simulation are assumptions. Sensor ids CN_ESM_Y9JB and CN_ECM_Y9G are newly coined.",
+      "notes": "ROSTER NOTE. This id bundles distinct aircraft: (1) Y-9JB (GX-8) passive SIGINT/ELINT, navy and air force - some references, including IISS as relayed by Wikipedia, call it Y-9JZ; Chinese state media call it only a \"technical reconnaissance aircraft\"; (2) Y-8G (GX-3) and Y-9G (GX-11) communications/radar jammers, air force only; (3) the newer Y-9LG stand-off jammer. Model them as two capabilities: a passive collector and a stand-off jammer. ELINT EMPLOYMENT. Y-9JBs have been photographed by Japanese interceptors over the East China Sea and Sea of Japan, and Dahm expects the navy's Southern Theater special mission division to deploy them to the Spratly outposts; he notes line-of-sight collection range equals the radar coverage range for the same altitude, and that the aircraft may cross-check passive hits with its own radar. In a maritime fight its value is geolocating and classifying emitting warships and aircraft for the over-the-horizon targeting network; a force in emission control gives it little. JAMMER EMPLOYMENT. DoD: the Y-9 GX-11 \"can disrupt an adversary's battlespace awareness at long ranges\". Y-8Gs have escorted H-6 bombers on simulated strikes over the East China Sea and Philippine Sea. As of mid-2020 the navy had no purpose-built electronic attack aircraft - only the PLAAF flies them - and relied instead on large jamming pods carried by H-6G bombers and JH-7s (both since transferred to the air force) and now on the carrier-based J-15D. LIMITATIONS. Slow, unarmed, high-value aircraft that must stand off behind fighter cover; Dahm computes 5-8 hours on station at up to 750 km from the Spratly island-reef airfields; patrols from mainland bases cover correspondingly less of the southern South China Sea. No public data on jammer power, bands or effective range - any figures used in a simulation are assumptions. Sensor ids CN_ESM_Y9JB and CN_ECM_Y9G are newly coined.",
       "sources": [
         "dod-cmpr-2024",
         "dod-cmpr-2025",

@@ -284,7 +284,7 @@
         },
         {
           "platform_id": "RU_DDG_SOVREMENNY",
-          "note": "Early hulls MR-710 Fregat-M / M1 (Top Steer), later hulls Fregat-M2 / MR-750 (Top Plate)."
+          "note": "Early hulls MR-710 Fregat-M / M1 (Top Steer), later hulls Fregat-M2 / MR-750 (Top Plate). Status: no Russian Project 956 destroyer remains in active service - English Wikipedia lists the Russian Navy as \"(retired)\" with Admiral Ushakov decommissioned in 2025; the remaining active units are Chinese (PLAN). The RU_DDG_SOVREMENNY fit is kept for historical/scenario use."
         },
         {
           "platform_id": "RU_DDG_UDALOY",
@@ -731,7 +731,8 @@
         "sources": [
           "radartutorial-furke",
           "wiki-en-furke"
-        ]
+        ],
+        "note": "Radartutorial labels this figure MTBCF (mean time between critical failures), 850 h; English Wikipedia gives it as MTBF. Recorded under mtbf_h but it is the critical-failure interval."
       },
       "fitted_to": [
         "RU_FSG_STEREGUSHCHIY",
@@ -809,10 +810,9 @@
             "confidence": "low",
             "estimate": false,
             "sources": [
-              "wiki-ru-zaslon",
-              "izvestia-zaslon-2020"
+              "wiki-ru-zaslon"
             ],
-            "note": "Passive detection of radiating surface targets \"up to 300 km\" over a 180 degree sector; depends on the target emitting and on ducting. Not an active radar range."
+            "note": "Passive detection of radiating surface targets \"up to 300 km\" over a 180 degree sector; depends on the target emitting and on ducting. Not an active radar range. Source: Russian Wikipedia only. Izvestia (2020) also gives \"not less than 300 km\" for less-stealthy targets but does not mention a passive mode, so it is not cited for this passive datum."
           }
         },
         {
@@ -877,7 +877,7 @@
         {
           "platform_id": "RU_FSG_STEREGUSHCHIY",
           "count": 1,
-          "note": "From the seventh Project 20380 hull, Geroy Rossiyskoy Federatsii Aldar Tsydenzhapov (2020), onward - per Wikipedia also Merkuriy (ex-Retivy, commissioned 2023) and later hulls such as Rezkiy (2023). The first six ships keep Furke-2 + Monument-A; a retrofit programme was announced in October 2021 but no completed retrofit is confirmed in the sources opened."
+          "note": "From the seventh Project 20380 hull, Geroy Rossiyskoy Federatsii Aldar Tsydenzhapov (2020), onward - per Wikipedia also Merkuriy (ex-Retivy, commissioned 2023) and later hulls such as Rezkiy (2023). The first six ships keep Furke-2 + Monument-A; a retrofit programme was announced in October 2021 but no completed retrofit is confirmed in the sources opened. LOSS: English Wikipedia records Merkury as struck by Ukrainian drones in port at Benghazi, Libya on 22 November 2026 and sunk."
         }
       ],
       "notes": "Zaslon replaces three separate fits of the early corvettes (Furke-2 search radar, Monument-A targeting radar and part of the EW suite) with one enclosed mast. Russian reporting gives the reason bluntly: the earlier radars could not provide target data to the Redut SAM for medium- and long-range firing. Modelling points: (1) the fixed X-band panels give continuous, non-rotating coverage for tracking and fire control, while the rotating S-band array does volume search; (2) the manufacturer-derived active detection figure against a 1 m2 air target is only about 75 km - short for a ship carrying 9M96 missiles, so the corvette still benefits from off-board cueing for long shots; (3) the headline 300 km figure is PASSIVE detection of emitting surface targets (and over-the-horizon surface detection in favourable ducting), not active air search - Izvestia's sources and a former Navy chief of staff present it as over-the-horizon surface detection that lets the corvette find and strike surface targets without external targeting; (4) a built-in X/Ku-band jamming mode covers 360 degrees against air targets. Active mode handles up to 200 tracks. No engagement-channel figure is public. It is also listed for Project 20386. The contract for a further batch of about ten Project 20380 corvettes (Army-2020) specified Zaslon for all of them. Manufacturer is JSC Zaslon, St Petersburg (the company's own product page returned no technical content when opened; Rosoboronexport's page could not be opened). There is no public record of performance in trials or combat; treat all figures as vendor claims.",
@@ -897,19 +897,19 @@
       "designation": "MR-352 Pozitiv; 5P-26 Pozitiv-M / Pozitiv-M1.2; export Pozitiv-E (2D), Pozitiv-ME1 and Pozitiv-ME1.2 (3D)",
       "nato_name": "Cross Dome",
       "display_name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
-      "technology": "original MR-352 / Pozitiv-E is a two-coordinate set; the later 5P-26 Pozitiv-M / ME1 / ME1.2 are described as three-coordinate (active) phased-array radars",
+      "technology": "original MR-352 / Pozitiv-E is a two-coordinate set; the later 5P-26 Pozitiv-M / ME1 / ME1.2 are described as three-coordinate (active) phased-array radars. Top-level performance fields describe the 3D Pozitiv-ME1/ME1.2 export analogue of the Pozitiv-M (fitted on Buyan-M and Karakurt); the 2D MR-352 figures are in variant_mr352_2d.",
       "band": "X (stated for the export Pozitiv-E; assumed for the rest of the family)",
       "role": "Air/surface search, threat evaluation and target designation for the missile and gun systems of small combatants (corvettes, small missile ships, landing ships)",
       "instrumented_range_km": {
-        "value": 128,
+        "value": 80,
         "unit": "km",
         "confidence": "low",
-        "estimate": false,
+        "estimate": true,
         "sources": [
-          "rusarmy-mr352",
-          "rusarmy-pozitiv-e"
+          "radartutorial-pozitiv-me1",
+          "roe-pozitiv-me1-2"
         ],
-        "note": "Coverage-zone range given for both MR-352 and export Pozitiv-E in catalogue data reproduced on a secondary site. Figures for the later 3D Pozitiv-ME1 / ME1.2 (5P-26) could not be obtained from any source that would open; do not assume they are the same."
+        "note": "Pozitiv-ME1 (export 3D phased-array derivative): instrumented range 43 nm / 80 km per Radartutorial. A search-engine summary of the Rosoboronexport Pozitiv-ME1.2 page also gave a range zone up to 80 km, altitude up to 20 km and up to 40 tracked targets, but the ROE page itself would not open (TLS error), so it is not independently confirmed. Applied to the domestic 5P-26M Pozitiv-M as an analogue (estimate). The old 2D MR-352 figure was 128 km - see variant_mr352_2d."
       },
       "range_vs_targets": [
         {
@@ -936,14 +936,15 @@
         }
       ],
       "simultaneous_tracks": {
-        "value": 8,
+        "value": 40,
         "unit": "count",
         "confidence": "low",
-        "estimate": false,
+        "estimate": true,
         "sources": [
-          "rusarmy-pozitiv-e"
+          "radartutorial-pozitiv-me1",
+          "roe-pozitiv-me1-2"
         ],
-        "note": "Export Pozitiv-E (2D): up to 8 targets tracked simultaneously. Applies to the old 2D set only; the 3D ME1-series figure was not found."
+        "note": "Pozitiv-ME1: automatically tracks up to 40 targets (Radartutorial); ROE ME1.2 figure of 40 seen only in a search summary. Applied to Pozitiv-M as an analogue. Old 2D Pozitiv-E: 8 (see variant_mr352_2d)."
       },
       "simultaneous_engagements": {
         "value": null,
@@ -954,29 +955,26 @@
         "note": "Search / target-designation radar; no guidance channels."
       },
       "elevation_coverage_deg": {
-        "value": 40,
+        "value": null,
         "unit": "deg",
         "confidence": "low",
-        "estimate": false,
-        "sources": [
-          "rusarmy-mr352",
-          "rusarmy-pozitiv-e"
-        ]
+        "estimate": true,
+        "sources": [],
+        "note": "No figure found for the 3D Pozitiv-M / ME1 series. The 2D MR-352 figure (40 deg) is in variant_mr352_2d."
       },
       "system_mass_t": {
-        "value": 3.5,
+        "value": null,
         "unit": "t",
         "confidence": "low",
-        "estimate": false,
-        "sources": [
-          "rusarmy-mr352",
-          "rusarmy-pozitiv-e"
-        ],
-        "note": "MR-352: 3.5 t. Pozitiv-E: 0.8 t antenna post plus 3.1 t below-deck equipment."
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable figure for the Pozitiv-M / ME1 series. MR-352 2D: 3.5 t (see variant_mr352_2d)."
       },
       "fitted_to": [
         "RU_FSG_BUYANM",
-        "RU_FSG_KARAKURT"
+        "RU_FSG_KARAKURT",
+        "RU_LST_ROPUCHA",
+        "RU_LST_GREN"
       ],
       "fit_notes": [
         {
@@ -988,9 +986,19 @@
           "platform_id": "RU_FSG_KARAKURT",
           "count": 1,
           "note": "RussianShips.info lists Pozitiv-ME1.2 for hulls 251 and 252 only (the first two, which lack Pantsir-M); English Wikipedia lists \"Pozitiv-M 1.2 3D radar\" for the class and also describes an integrated mast with four phased-array panels."
+        },
+        {
+          "platform_id": "RU_LST_ROPUCHA",
+          "count": 1,
+          "note": "Project 775/III only: MR-352 Pozitiv-E per RussianShips.info; Project 775 and 775/II carry MR-302 Rubka instead. Use variant_mr352_2d figures."
+        },
+        {
+          "platform_id": "RU_LST_GREN",
+          "count": 1,
+          "note": "MR-352 Pozitiv air/surface search radar per RussianShips.info (Project 11711). Variant (2D or M-series) not stated; variant_mr352_2d figures assumed."
         }
       ],
-      "notes": "A small-ship search radar family rather than one radar. The Soviet-era MR-352 Pozitiv (NATO Cross Dome) is a 2D X-band set with a 128 km instrumented range and 40 degree elevation coverage, tracking up to 8 targets in its export Pozitiv-E form, intended to feed target designation to point-defence missile and gun systems. The current 5P-26 Pozitiv-M / export Pozitiv-ME1 and ME1.2 are 3D phased-array sets of the same lineage fitted to Buyan-M and early Karakurt ships and exported (Gepard 3.9 frigates carry Pozitiv-ME1 / ME1.2; later Project 11356 hulls carry Pozitiv-M1.2). For the sim: X-band on a low mast means good small-target and sea-skimmer resolution but short horizon and limited high-altitude volume search; on Buyan-M and Karakurt it is the only air-search sensor, so these ships have minimal air-warning time and no area-defence capability. Platform files in this database also attach this id to the Neustrashimy, Ropucha and Ivan Gren classes; none of those fits could be confirmed in the sources opened (the Neustrashimy infobox opened lists Top Plate, Cross Sword, Kite Screech and Palm Frond only), so they are not listed in fitted_to. A Project 11641 Slava-class variant (not completed for Russia) was also to carry Pozitiv. GAP: the manufacturer performance table for Pozitiv-ME1 / ME1.2 (detection ranges, track capacity) could not be retrieved - Rosoboronexport and Typhoon JSC sites would not open - so the entry carries only the old 2D figures and nulls.",
+      "notes": "A small-ship search radar family rather than one radar. The Soviet-era MR-352 Pozitiv (NATO Cross Dome) is a 2D X-band set with a 128 km instrumented range and 40 degree elevation coverage, tracking up to 8 targets in its export Pozitiv-E form, intended to feed target designation to point-defence missile and gun systems. The current 5P-26 Pozitiv-M / export Pozitiv-ME1 and ME1.2 are 3D phased-array sets of the same lineage fitted to Buyan-M and early Karakurt ships and exported (Gepard 3.9 frigates carry Pozitiv-ME1 / ME1.2; later Project 11356 hulls carry Pozitiv-M1.2). For the sim: X-band on a low mast means good small-target and sea-skimmer resolution but short horizon and limited high-altitude volume search; on Buyan-M and Karakurt it is the only air-search sensor, so these ships have minimal air-warning time and no area-defence capability. Platform files in this database also attach this id to the Neustrashimy, Ropucha and Ivan Gren classes. RussianShips.info confirms MR-352 Pozitiv on Ivan Gren and MR-352 Pozitiv-E on Project 775/III Ropucha (earlier Ropuchas carry MR-302 Rubka), so those two are now listed. The Neustrashimy fit could not be confirmed - English Wikipedia lists Top Plate, 2 Palm Frond, Cross Sword and Kite Screech, and RussianShips.info lists Fregat-M2 and Vaygach - so it is not listed. GAP: the manufacturer performance table for Pozitiv-ME1 / ME1.2 (detection ranges, track capacity) could not be retrieved - Rosoboronexport and Typhoon JSC sites would not open - so the top-level fields carry Pozitiv-ME1 export-analogue figures from Radartutorial (80 km, 40 tracks, low confidence, estimate) and the old 2D MR-352 figures are kept separately in variant_mr352_2d. A VPK.name report (2018) says two Karakurts were to receive a further Pozitiv-MK set (300 km, 40 objects); not adopted here pending a better source.",
       "sources": [
         "rusarmy-mr352",
         "rusarmy-pozitiv-e",
@@ -1003,8 +1011,57 @@
         "russianships-11356",
         "russianships-1164",
         "wiki-en-neustrashimy",
-        "wiki-en-steregushchiy"
-      ]
+        "wiki-en-steregushchiy",
+        "radartutorial-pozitiv-me1",
+        "roe-pozitiv-me1-2",
+        "russianships-11711",
+        "russianships-775"
+      ],
+      "variant_mr352_2d": {
+        "note": "Figures for the Soviet-era 2D MR-352 Pozitiv / export Pozitiv-E, moved here from the top-level fields on 2026-12-08 because the Buyan-M and Karakurt fit is the later 3D 5P-26M Pozitiv-M (ME1.2). These apply to the Project 775/III Ropucha and (per RussianShips.info) Ivan Gren fits.",
+        "instrumented_range_km": {
+          "value": 128,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "rusarmy-mr352",
+            "rusarmy-pozitiv-e"
+          ],
+          "note": "Coverage-zone range given for both MR-352 and export Pozitiv-E in catalogue data reproduced on a secondary site. Figures for the later 3D Pozitiv-ME1 / ME1.2 (5P-26) could not be obtained from any source that would open; do not assume they are the same."
+        },
+        "simultaneous_tracks": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "rusarmy-pozitiv-e"
+          ],
+          "note": "Export Pozitiv-E (2D): up to 8 targets tracked simultaneously. Applies to the old 2D set only; the 3D ME1-series figure was not found."
+        },
+        "elevation_coverage_deg": {
+          "value": 40,
+          "unit": "deg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "rusarmy-mr352",
+            "rusarmy-pozitiv-e"
+          ]
+        },
+        "system_mass_t": {
+          "value": 3.5,
+          "unit": "t",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "rusarmy-mr352",
+            "rusarmy-pozitiv-e"
+          ],
+          "note": "MR-352: 3.5 t. Pozitiv-E: 0.8 t antenna post plus 3.1 t below-deck equipment."
+        }
+      }
     },
     {
       "id": "RU_RADAR_3R41",
@@ -1151,8 +1208,8 @@
       "country": "RU",
       "category": "RADAR_FIRE_CONTROL",
       "designation": "S-300FM Fort-M antenna post (navalised 30N6E-series engagement radar; export Rif-M)",
-      "nato_name": "Tomb Stone",
-      "display_name": "30N6E-series (Tomb Stone) S-300FM Fort-M fire-control radar",
+      "nato_name": "Tomb Stone Mod",
+      "display_name": "30N6E-series (Tomb Stone Mod) S-300FM Fort-M fire-control radar",
       "technology": "PESA: space-fed transmissive phased array with phase shifters (similar in concept to the Patriot MPQ-53), narrow pencil beam and very low sidelobes; missile command uplink is sent through the main array",
       "band": "X (NATO I/J; Wikipedia lists H-J for the 30N6E1)",
       "role": "Engagement radar of the S-300FM Fort-M (SA-N-20) system: target tracking and track-via-missile guidance of 48N6E2 missiles, with an autonomous sector-search capability",
@@ -1263,7 +1320,7 @@
       "nato_name": "Front Dome",
       "display_name": "MR-90 Orekh (Front Dome) Uragan / Shtil target illuminator",
       "technology": "mechanically trained radar illuminator (\"radio searchlight\") under a small radome, providing illumination for semi-active radar homing missiles; no search function; TV-optical sights can be fitted as additional jam-resistant channels",
-      "band": "not stated in any source opened",
+      "band": "H/I (per English Wikipedia, Buk article, for the 3R90 Front Dome); low confidence",
       "role": "Target tracking/illumination channel for the M-22 Uragan (SA-N-7), Shtil and Shtil-1 medium-range SAM systems - one illuminator per target being engaged",
       "instrumented_range_km": {
         "value": 30,
@@ -1411,7 +1468,7 @@
           }
         }
       ],
-      "notes": "This is the classic one-illuminator-per-target SARH arrangement, and it is the binding limit on Sovremenny and Grigorovich air defence. Uragan/Shtil has NO radar of its own for search: it takes three-coordinate target data from the ship's Fregat radar, the fire-control computer tracks up to 12 targets, and each engagement then ties up one illuminator until intercept. The 9M38/9M317 missiles home semi-actively with proportional navigation, so the illuminator must stay on the target for the whole flight. Saturation arithmetic for the sim: Sovremenny - 6 channels; the Russian source states the illuminators are sited on the superstructure so that all can be used at once on any bearing; firing rate is limited to one missile per 3-12 s by the two single-arm launchers and reaction time from standby is 16-19 s. Grigorovich (Shtil-1) - four illuminators but a 24-cell VLS with roughly 2 s launch interval, 5-10 s reaction and 50 km reach; the illuminator count, not the launcher, is now the constraint. Published two-missile kill probabilities for Uragan are 0.81-0.96 against aircraft and 0.43-0.86 against anti-ship missiles (manufacturer-era claims). TV-optical sights (number chosen by the customer) give a jam-resistant fair-weather backup channel. Naming: the roster's \"MR-90 Orekh\" is the usual Western label; Russian fit lists give the fire-control system as 3R90 Orekh (3R91 on later Project 956 hulls; 3R91E1 for Shtil-1) and the illuminator post itself as OP-3. Band was not stated in any source opened. Combat note: Grigorovich-class ships Admiral Essen and Admiral Makarov were reported struck in Novorossiysk by Ukrainian attacks during 2026; Admiral Grigorovich remained active. Only a handful of Project 956 destroyers are not yet listed as decommissioned.",
+      "notes": "This is the classic one-illuminator-per-target SARH arrangement, and it is the binding limit on Sovremenny and Grigorovich air defence. Uragan/Shtil has NO radar of its own for search: it takes three-coordinate target data from the ship's Fregat radar, the fire-control computer tracks up to 12 targets, and each engagement then ties up one illuminator until intercept. The 9M38/9M317 missiles home semi-actively with proportional navigation, so the illuminator must stay on the target for the whole flight. Saturation arithmetic for the sim: Sovremenny - 6 channels; the Russian source states the illuminators are sited on the superstructure so that all can be used at once on any bearing; firing rate is limited to one missile per 3-12 s by the two single-arm launchers and reaction time from standby is 16-19 s. Grigorovich (Shtil-1) - four illuminators but a 24-cell VLS with roughly 2 s launch interval, 5-10 s reaction and 50 km reach; the illuminator count, not the launcher, is now the constraint. Published two-missile kill probabilities for Uragan are 0.81-0.96 against aircraft and 0.43-0.86 against anti-ship missiles (manufacturer-era claims). TV-optical sights (number chosen by the customer) give a jam-resistant fair-weather backup channel. Naming: the roster's \"MR-90 Orekh\" is the usual Western label; Russian fit lists give the fire-control system as 3R90 Orekh (3R91 on later Project 956 hulls; 3R91E1 for Shtil-1) and the illuminator post itself as OP-3. English Wikipedia's Buk article describes the 3R90 Front Dome as an H/I-band tracking and engagement radar (single C-grade source). Combat note: Grigorovich-class ships Admiral Essen and Admiral Makarov were reported struck in Novorossiysk by Ukrainian attacks during 2026; Admiral Grigorovich remained active. Only a handful of Project 956 destroyers are not yet listed as decommissioned. Status: no Russian Project 956 destroyer remains in active service - English Wikipedia lists the Russian Navy as \"(retired)\" with Admiral Ushakov decommissioned in 2025; the remaining active units are Chinese (PLAN). The RU_DDG_SOVREMENNY fit is kept for historical/scenario use.",
       "sources": [
         "missilery-uragan",
         "rusarmy-zrk-shtil",
@@ -1630,7 +1687,7 @@
           "wiki-ru-mineral-m",
           "wiki-en-type366"
         ],
-        "note": "Advertised (Rosoboronexport data sheet, as cited by JHU APL) active detection range against a destroyer-class ship. Achievable only when a surface/evaporation duct is present; with standard propagation the active channel is limited to roughly the radar horizon (a few tens of km for a mast-mounted antenna). The figure is a manufacturer claim, reliably reported - not an assured capability."
+        "note": "Mineral-M / Mineral-ME figure: advertised active detection range of 250 km (JHU APL, citing the Rosoboronexport data sheet; Russian Wikipedia specifies the target as a destroyer-class ship - the APL paper names no target class). Achievable only when a surface/evaporation duct is present; with standard propagation the active channel is limited to roughly the radar horizon (a few tens of km for a mast-mounted antenna). APPLIES TO MINERAL-M ONLY: the older Band Stand sets on Tarantul III and Nanuchka (Titanit / early 34K1 Monolit) are credited with about 120 km active - see range_vs_targets and fit_notes; do not apply 250 km to those platforms."
       },
       "range_vs_targets": [
         {
@@ -1645,7 +1702,7 @@
               "wiki-ru-mineral-m",
               "wiki-en-type366"
             ],
-            "note": "Advertised maximum; see instrumented-range note on propagation dependence."
+            "note": "Advertised maximum for Mineral-M/ME. Target class (destroyer) is from Russian Wikipedia; JHU APL gives the 250 km figure without naming a target. See instrumented-range note on propagation dependence."
           }
         },
         {
@@ -1664,6 +1721,32 @@
             ],
             "note": "Advertised passive detection range; the Rosoboronexport-derived table gives 80-450 km depending on the band of the target emitter. Passive detection yields bearing only from one ship; a fix needs two cooperating ships or own-ship manoeuvre."
           }
+        },
+        {
+          "target": "surface ship, active channel - older Band Stand set on Tarantul III (Titanit / 34K1 Monolit), with ducting",
+          "range_km": {
+            "value": 120,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-en-tarantul"
+            ],
+            "note": "English Wikipedia (Tarantul-class): the Tarantul III Band Stand system has \"a 120 km active and 500 km passive range\" and can track 15 targets. Single C-grade source; use for RU_PCG_TARANTUL and, by analogy (estimate), RU_FSG_NANUCHKA instead of the Mineral-M 250 km."
+          }
+        },
+        {
+          "target": "radar-emitting surface target, passive channel - older Band Stand set on Tarantul III",
+          "range_km": {
+            "value": 500,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-en-tarantul"
+            ],
+            "note": "English Wikipedia (Tarantul-class): 500 km passive. Higher than the Mineral-ME 450 km advertised maximum, which suggests a loosely sourced figure; low confidence."
+          }
         }
       ],
       "simultaneous_tracks": {
@@ -1674,7 +1757,9 @@
         "sources": [
           "wiki-ru-mineral-m"
         ],
-        "note": "Active channel: 30 tracks. Passive channel: 50 targets in detection mode, 10 in targeting mode. Data-exchange station: up to 200 targets shared among up to 9 cooperating ships. Rosoboronexport Mineral-ME figures as reproduced by Russian Wikipedia (the Rosoboronexport page itself could not be opened)."
+        "note": "Active channel: 30 tracks. Passive channel: 50 targets in detection mode, 10 in targeting mode. Data-exchange station: up to 200 targets shared among up to 9 cooperating ships. Rosoboronexport Mineral-ME figures as reproduced by Russian Wikipedia (the Rosoboronexport page itself could not be opened). Older Band Stand set on Tarantul III: 15 targets tracked (English Wikipedia, Tarantul-class) - use 15, not 30, for RU_PCG_TARANTUL and RU_FSG_NANUCHKA.",
+        "min": 15,
+        "max": 30
       },
       "simultaneous_engagements": {
         "value": null,
@@ -1717,7 +1802,7 @@
         {
           "platform_id": "RU_DDG_SOVREMENNY",
           "count": 1,
-          "note": "KRS-27 Mineral (Band Stand), for Moskit targeting."
+          "note": "KRS-27 Mineral (Band Stand), for Moskit targeting. Status: no Russian Project 956 destroyer remains in active service - English Wikipedia lists the Russian Navy as \"(retired)\" with Admiral Ushakov decommissioned in 2025; the remaining active units are Chinese (PLAN). The RU_DDG_SOVREMENNY fit is kept for historical/scenario use."
         },
         {
           "platform_id": "RU_FFG_GORSHKOV",
@@ -1732,15 +1817,15 @@
         {
           "platform_id": "RU_FSG_NANUCHKA",
           "count": 1,
-          "note": "Band Stand radome houses the older Titanit complex on Project 1234/12341 as built; 34K1 Monolit on later Project 12341 refits and Project 12347."
+          "note": "Band Stand radome houses the older Titanit complex on Project 1234/12341 as built; 34K1 Monolit on later Project 12341 refits and Project 12347. PERFORMANCE: no figure found for the Nanuchka set; use the Tarantul III Band Stand figures (about 120 km active, 15 tracks) as an estimate, not the Mineral-M 250 km / 30 tracks."
         },
         {
           "platform_id": "RU_PCG_TARANTUL",
           "count": 1,
-          "note": "Band Stand on Tarantul III (Project 12411, Moskit-armed) only; earlier Termit-armed variants use Garpun (Plank Shave)."
+          "note": "Band Stand on Tarantul III (Project 12411, Moskit-armed) only; earlier Termit-armed variants use Garpun (Plank Shave). PERFORMANCE: this older set is credited with about 120 km active / 500 km passive and 15 tracked targets (English Wikipedia), not the Mineral-M 250 km / 30 tracks."
         }
       ],
-      "notes": "ROSTER NAME CHECK: \"Monolit-B\" is, per JHU APL, the COASTAL version (used with shore missile batteries); the shipborne systems are Mineral / Mineral-M (KRS-27, KRS-27M) and the 34K1 Monolit. All share the Band Stand radome and the same active + passive + data-link concept, so one entry is reasonable, but note the pre-Mineral Titanit complex on Nanuchkas also sits under a Band Stand radome and is less capable. The Project 20380/20385 corvettes use a different targeting complex, Monument-A (5P-20K-A), and the modernised Admiral Nakhimov is listed with Monument, not Monolit - the platform file's Monolit fit on the Nakhimov could not be confirmed. HOW TO MODEL: (1) Passive first - the normal doctrine is to stay silent and use the passive channel to detect and classify emitting ships out to 80-450 km depending on emitter band and propagation; this gives bearing lines, and two or more ships sharing data over the Mineral link (up to 9 ships, about 30-35 km apart at most, 200 shared tracks) triangulate a fix good enough for a missile launch. (2) Active channel - advertised 250 km against a destroyer, but ONLY through an evaporation/surface duct; JHU APL explains that the antenna is sited within the duct height and the wave is trapped and bent along the surface. Evaporation ducts are generally stronger and more persistent over warm seas than cold ones (general radio-propagation knowledge, not a figure from the cited sources), so a sim should make active OTH detection a probabilistic, weather-dependent event and default to horizon range otherwise. (3) Active OTH use reveals the ship to ESM at even greater range than it detects. The active channel tracks 30 targets. China bought Mineral-ME with its Sovremenny destroyers and developed it into the Type 366 fitted across the PLAN surface fleet. English Wikipedia's Tarantul article calls Band Stand \"L-band\"; the JHU APL description (lower X-band active, 1-12 GHz passive), based on the Rosoboronexport data sheet, is preferred. Manufacturer: Agat concern, series production at the Typhoon plant, Kaluga.",
+      "notes": "ROSTER NAME CHECK: \"Monolit-B\" is, per JHU APL, the COASTAL version (used with shore missile batteries); the shipborne systems are Mineral / Mineral-M (KRS-27, KRS-27M) and the 34K1 Monolit. All share the Band Stand radome and the same active + passive + data-link concept, so one entry is reasonable, but note the pre-Mineral Titanit complex on Nanuchkas also sits under a Band Stand radome and is less capable. The Project 20380/20385 corvettes use a different targeting complex, Monument-A (5P-20K-A), and the modernised Admiral Nakhimov is listed with Monument, not Monolit - the platform file's Monolit fit on the Nakhimov could not be confirmed. HOW TO MODEL: (1) Passive first - the normal doctrine is to stay silent and use the passive channel to detect and classify emitting ships out to 80-450 km depending on emitter band and propagation; this gives bearing lines, and two or more ships sharing data over the Mineral link (up to 9 ships, about 30-35 km apart at most, 200 shared tracks) triangulate a fix good enough for a missile launch. (2) Active channel - advertised 250 km against a destroyer, but ONLY through an evaporation/surface duct; JHU APL explains that the antenna is sited within the duct height and the wave is trapped and bent along the surface. Evaporation ducts are generally stronger and more persistent over warm seas than cold ones (general radio-propagation knowledge, not a figure from the cited sources), so a sim should make active OTH detection a probabilistic, weather-dependent event and default to horizon range otherwise. (3) Active OTH use reveals the ship to ESM at even greater range than it detects. The active channel tracks 30 targets. China bought Mineral-ME with its Sovremenny destroyers and developed it into the Type 366 fitted across the PLAN surface fleet. English Wikipedia's Tarantul article calls Band Stand \"L-band\"; the JHU APL description (lower X-band active, 1-12 GHz passive), based on the Rosoboronexport data sheet, is preferred. Manufacturer: Agat concern, series production at the Typhoon plant, Kaluga. VARIANT WARNING (judge 2026-12-08): the headline figures (250 km active, 30 tracks) are Mineral-M/ME. Platforms fitted with the older Band Stand (Tarantul III, Nanuchka) must use the separate ~120 km active / 15-track datums in range_vs_targets. Which set Gorshkov's \"34K1 Monolit\" is remains unconfirmed (see fit note). The roster has a single id for the family, so the split is recorded as per-variant datums rather than a separate entry. Status: no Russian Project 956 destroyer remains in active service - English Wikipedia lists the Russian Navy as \"(retired)\" with Admiral Ushakov decommissioned in 2025; the remaining active units are Chinese (PLAN). The RU_DDG_SOVREMENNY fit is kept for historical/scenario use.",
       "sources": [
         "jhuapl-dahm-radar-2020",
         "wiki-ru-mineral-m",
@@ -2476,6 +2561,42 @@
       "accessed": "2026-12-04",
       "type": "reference",
       "reliability": "B"
+    },
+    {
+      "id": "radartutorial-pozitiv-me1",
+      "title": "MR-352-ME1 \"Pozitiv-ME1\"",
+      "publisher": "Radartutorial.eu",
+      "url": "https://www.radartutorial.eu/19.kartei/07.naval2/karte073.en.html",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "roe-pozitiv-me1-2",
+      "title": "Pozitiv-ME1.2",
+      "publisher": "Rosoboronexport",
+      "url": "https://roe.ru/eng/catalog/naval-systems/shipborne-electronic-systems/pozitiv-ME1-2",
+      "accessed": "2026-12-08",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "russianships-11711",
+      "title": "Project 11711 (Ivan Gren)",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_11711.htm",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-775",
+      "title": "Project 775 (Ropucha)",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_775.htm",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "C"
     }
   ]
 }

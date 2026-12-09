@@ -114,3 +114,26 @@ Score: 8.5/10.
 ## Confirmed without issue
 
 All VLS counts and splits; illuminator counts; all seven in-service counts; Ticonderoga decommissionings and survivors; Nimitz extension; Ford deployment and fire narrative; Tripoli deployment; America-class weapons, displacement and crew; Burke SeaRAM hulls; NSM on DDG-62; HELIOS on DDG-88; ODIN hulls; SPY-1D(V), SPQ-9B and MFTA hull break-points; Flight IIA sub-group counts (CRS: 47).
+
+## Resolution
+
+Fix pass on 2026-12-08. Before this pass the file had none of these fixes. WebSearch was available and used. navy.mil, allhands.navy.mil, navalnews.com and globalsecurity.org returned HTTP 403, so evidence from those sites was taken only from search-result excerpts or replaced by other pages. The validator now reports 0 errors and 0 warnings (7 entries, 159 datums).
+
+1. **Anti-ship missiles missing from the VLS lists: accepted (partly, for the cruiser).** US_ASM_MST and US_ASM_SM6 are now in `vls.compatible` and in the armament lists (rounds null, as for every other VLS round) of US_DDG_BURKE_I, US_DDG_BURKE_IIA and US_CG_TICONDEROGA. The loadout notes and the Flight IIA limitations note are updated to match.
+   - MST evidence: Wikipedia, Tomahawk (missile) says MST would be operational on destroyers by the end of September 2025. Defence Industry Europe (13 Jun 2025) says it would be deployed on Arleigh Burke destroyers by the end of September. Army Recognition (2 Mar 2026) says early operational capability with the surface fleet came in Q4 FY2025 and IOC is planned for FY2027, and gives the Spruance launch of 28 Feb 2026 as an imagery-based assessment only.
+   - SM-6 evidence: CSIS Missile Threat covers the 2016 anti-ship mode (DDG-53 sank a target ship) and the small 64 kg warhead.
+   - Cruiser caveat: no source names the cruisers as MST platforms. On US_CG_TICONDEROGA the MST line is therefore marked "possible, not confirmed".
+   - New source records: wiki-tomahawk-missile, defenceindustryeu-mst-2025, armyrec-mst-spruance-2026, csis-mt-sm6.
+2. **Wasp ESSM: rejected the downgrade, fixed the citation.** A US Navy/DVIDS photo caption (22 Feb 2022, new source dvids-essex-essm-2022) shows a RIM-162D (ESSM Block 1) being unloaded from the NATO Sea Sparrow launcher on USS Essex (LHD 2), so ESSM is carried on at least some LHDs. RIM-7P was still being fired in 2018 (Kearsarge, per a Navy news excerpt seen in search results).
+   - Kept US_SAM_ESSM at medium confidence and cited the DVIDS photo first.
+   - The note now records that the missile mix differs by hull and that RIM-7P is the fallback.
+   - The fire_control notes are corrected to match.
+3. **Wasp Phalanx and Mk 38 values: accepted.** Wikipedia gives 3 Phalanx and 4 Mk 38 on LHD-1 to 4 and 2 / 3 on LHD-5 to 8. LHD-1 to 4 are four of the six ships in the variant modelled. Values changed to 3 Phalanx (range 2 to 3) and 4 Mk 38 (range 3 to 4). The launcher strings and notes now state the fit per hull.
+4. **Ford-class delivery dates: recorded as a range.** Wikipedia (citing USNI News of 8 May 2026) now gives about 2031 for CVN-80 and 2034 for CVN-81; CRS (Dec 2025) gives Jul 2030 and Feb 2032. The note now gives 2030 to 2031 and 2032 to 2034 and says the later dates are the more recent. wiki-ford-class is added to the datum's sources. The count (3) is unchanged.
+5. **SPS-67 id on the cruiser: rejected.** The roster defines US_RADAR_SPS67 as "AN/SPS-67(V) / AN/SPS-73", so the id does cover the SPS-73. The note now says so explicitly.
+6. **Ford sustained sorties: accepted.** Confidence lowered to low and a 120 to 160 range added. Wikipedia confirms that 160/day is the design goal, that the DOT&E director called the assumptions unrealistic, and that 120/day (Nimitz-like) would be acceptable.
+7. **Carrier displacement units: accepted.**
+   - Ford: value is now 101,600 t (100,000 long tons converted), range 100,000 to 101,600.
+   - Nimitz: value is now 101,600 t, range 98,550 to 106,280 (97,000 to 104,600 long tons converted).
+8. **Baseline 9 citation: accepted.** CRS RL33745 (20 Jan 2026) says Baseline 9 "allows a ship to do both air defense and BMD simultaneously". Both Burke fire_control notes now attribute the statement to RL33745, and crs-rl33745 is in both entries' sources.
+9. **Uncheckable navy.mil / NAVSEA / USNI citations: no change needed.** As the judge noted, the figures they support agree with FAS and Wikipedia. These sites returned 403 again during this pass.

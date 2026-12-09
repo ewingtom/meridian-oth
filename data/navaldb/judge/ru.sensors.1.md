@@ -129,3 +129,30 @@ I opened 34 cited sources. Rows that hold or fail:
 - Platform fit notes for Slava, Kirov/Nakhimov and Gorshkov.
 
 Confidence labels are generally deserved. The high confidence on the Mineral 250/450 km figures is defensible as a manufacturer data sheet relayed by an A-grade source, but those figures depend on ducting, which the note correctly says.
+
+## Resolution
+
+Fix pass on 2026-12-08. No earlier fix pass had touched these findings; all were open. Web access: WebFetch and WebSearch both worked. The Rosoboronexport pages (TLS error), the Kvant-Radiolokatsiya page (403) and web.archive.org (blocked) would not open. Validator after the fixes: 0 errors, 0 warnings (12 entries, 107 datums).
+
+1. **MONOLIT variant mixing: accepted, recorded as per-variant datums.** I opened the English Wikipedia Tarantul-class article, which confirms 120 km active, 500 km passive and 15 targets for the Tarantul III Band Stand. The roster has only one id, RU_RADAR_MONOLIT, and this pass may not edit it, so I did not create a new entry. Instead:
+   - added Band Stand range_vs_targets datums: 120 km active and 500 km passive, both low confidence, cited to wiki-en-tarantul;
+   - set simultaneous_tracks to min 15 / max 30, with a note;
+   - added explicit warnings to the instrumented-range note and to the Tarantul and Nanuchka fit notes. Nanuchka uses the Tarantul figures as an estimate.
+
+   The Mineral-M 250 km / 30-track figures remain the headline values for Mineral-M. The Gorshkov 34K1 identity is still unconfirmed and is flagged as such.
+2. **POZITIV variant: accepted.** Wikipedia's Buyan-M article confirms the "5P-26M Pozitiv-M ... (Pozitiv-ME1.2 for export)" fit. I moved the MR-352/Pozitiv-E 2D figures (128 km, 8 tracks, 40 deg, 3.5 t) into a new `variant_mr352_2d` block. The top-level datums now describe the 3D Pozitiv-ME1:
+   - 80 km instrumented range and 40 tracks, from Radartutorial karte073 (https://www.radartutorial.eu/19.kartei/07.naval2/karte073.en.html);
+   - both marked low confidence, estimate=true, as an analogue for Pozitiv-M;
+   - a search summary of the ROE ME1.2 page also showed 80 km / 40 targets, but the page itself would not open, and the note says so;
+   - elevation and mass for the M-series set to null.
+3. **POZITIV fitted_to: partly accepted.**
+   - Added RU_LST_GREN: RussianShips.info project_11711 lists MR-352 Pozitiv.
+   - Added RU_LST_ROPUCHA, for 775/III only: RussianShips.info project_775 lists MR-352 Pozitiv-E there and MR-302 Rubka on 775 and 775/II.
+   - Did not add RU_FFG_NEUSTRASHIMY. English Wikipedia lists Top Plate, Palm Frond, Cross Sword and Kite Screech, and RussianShips.info project_11540 lists Fregat-M2. Neither mentions Pozitiv, so that fit is still unconfirmed and the platform file should be rechecked.
+4. **MR90 band: accepted.** The Buk article says the 3R90 Front Dome is an "H/I band" tracking and engagement radar. Band is set to H/I, low confidence, and the note is corrected.
+5. **ZASLON passive 300 km citation: accepted.** I re-read Izvestia: it gives "не менее чем за 300 км" for simpler targets and says nothing about a passive mode. I removed izvestia-zaslon-2020 from the passive datum, which now cites wiki-ru-zaslon only, and explained why in the note.
+6. **MONOLIT "destroyer-class" attribution: accepted.** The notes now attribute the target class to Russian Wikipedia and say that JHU APL gives 250 km without naming a target class.
+7. **Merkury loss: accepted.** English Wikipedia records Merkury as struck by Ukrainian drones in port at Benghazi on 22 Nov 2026 and sunk. I added this to the Zaslon / Steregushchiy fit note.
+8. **Sovremenny status: accepted.** English Wikipedia lists the Russian Navy as "(retired)", with Admiral Ushakov decommissioned in 2025. I added a status note to the MR710 and MONOLIT fit notes and to the MR90 and MONOLIT entry notes. I kept the platform in fitted_to for historical and scenario use.
+9. **FURKE MTBCF wording: accepted.** Radartutorial says "MTBCF: 850 hrs"; I added a note to mtbf_h explaining the label.
+10. **30N6 naming: accepted.** English Wikipedia says the S-300FM uses "TOMB STONE MOD". I changed nato_name and display_name to "Tomb Stone Mod".

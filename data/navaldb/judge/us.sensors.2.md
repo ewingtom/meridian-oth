@@ -128,3 +128,25 @@ Citations audited: 25; failed: 1 (twz-pinckney-sewip-2023 for the DDG-91/93/95/9
 **F10 (note, not an error): US_SONAR_CAPTAS4 designation.** The roster calls the sonar "AN/SQS-62", and the file correctly flags that this designation was not confirmed. I could not confirm it either: it is not on the Wikipedia, CRS R44972 or Constellation pages I opened. Leave the caveat in place.
 
 Confirmed with no change needed: all TB-37, CAPTAS-4, BQQ-5, TB-29/TB-34A/TB-16, SURTASS/LFA, SOSUS, BLQ-10, Mk 20/SPEIR/BVS-1, APG-79 and APG-81/DAS figures listed in the table.
+
+## Resolution
+
+Fix pass 2026-12-08. The file had not been touched since the audit (no earlier partial fix). Web access: WebSearch and WebFetch both worked. DOT&E PDFs, navy.mil and msc.usff.navy.mil returned 403 to WebFetch, so their content was taken from search-result summaries, as noted below. Validator after the fixes: 0 errors, 0 warnings (high 2 / medium 20 / low 49).
+
+- **F1 (BQQ10 flank_array_panels_per_side), accepted.** Confidence lowered from high to medium. The value of 3 is unchanged. The note gives the reason: one B source plus Wikipedia.
+- **F2 (BQQ10 programme_start_year), accepted.** Confidence lowered from high to medium because the two citations are from the same publisher (FAS). The value of 1997 is unchanged.
+- **F3 (SLQ-32 Flight IIA hull list), accepted.** I re-opened twz-soea-2024. It says Block III is "slated to go on four Burkes" but names no hulls, and the Pinckney article names only DDG-91. The DDG-91/93/95/97 list is removed. The note now says four Burkes initially, about 20 Flight IIA planned, hulls unnamed.
+- **F4 (SLQ-32 amphibs and Nimitz), accepted with scoping.** US_LHA_AMERICA, US_LHD_WASP and US_LSD_WHIDBEY are added to `fitted_to`. Each fit note says plainly that the ship carries a legacy SLQ-32-family suite, not (V)6. The evidence for each:
+  - America: the Wikipedia infobox gives SLQ-32B(V)2, and a DOT&E LHA 6 SSD report (search-result text) says it has SEWIP Block 1.
+  - Wasp: Wikipedia lists SLQ-32, and the Wikipedia SLQ-32 article says (V)3 went on large amphibious ships.
+  - LSD: Naval Technology (2000) says "AN/SLQ-32(V)".
+
+  Per TWZ 2024, Block III is slated for Wasp and America. A Nimitz fit note records that Wikipedia says (V)4 "will be replaced with (V)6", so the transition is incomplete. The entry notes are updated to match. Three new sources were added: wiki-america-class-lha, wiki-wasp-class-lhd and navaltech-harpers-ferry-lsd. I also added dote-fy2016-lha6-ssd, but only from its search-result summary, because a direct fetch returned 403.
+- **F5 (APG-81 radars_delivered staleness; TR-3 wording), accepted.** I re-opened the Northrop Grumman page, which in 2026 still gives "As of December 2022, over 1000". A search found no newer official count. The note now calls this a December 2022 floor, with the current total certainly higher. Value, min and confidence are unchanged, since the manufacturer figure is a floor. In the status line, "first TR-3 aircraft accepted July 2024" is replaced with the halt of deliveries from July 2023 to July 2024, as the source states.
+- **F6 (SURTASS ships = 5, stale), accepted (note only).** The note now says the figure is as of 2023 and that the expected 2025 T-AGOS 25 delivery slipped. I added msc-tagos-inventory. Its search-result summary lists the same five ships (four Victorious class plus Impeccable), but the page itself returned 403. The value of 5 and medium confidence are unchanged.
+- **F7 (Seawolf TB-16/TB-29 labels), accepted.** The fit note now flags Naval Technology's "surveillance"/"tactical" labels as reversed: TB-16 is the fat-line tactical array and TB-29 the thin-line long-range search array.
+- **F8 (Mk 20 on LCS; 1993), split decision.**
+  - LCS: rejected. Wikipedia's "installed on the U.S. Navy's littoral combat ships" has no specific citation; its grouped footnotes are TWZ 2019 and Military Aerospace. TWZ 2019, which I re-opened, calls LCS only the "most logical" future platform. No source confirms an installation, so LCS stays out of `fitted_to`, and the notes explain why.
+  - 1993: accepted. The status line now says TWZ's "first to field the EOSS in 1993" refers to the Mk 46 progenitor, which TWZ's own text dates to 1993.
+- **F9 (Mk 20 Mod 1 rests on Wikipedia), accepted.** The status line and the Burke IIA fit note now say the Mod 1-replaces-Mk 46 Mod 1 claim comes from Wikipedia only, and that the trade-press articles cover Mod 0.
+- **F10 (AN/SQS-62 designation caveat), no change needed.** The caveat stays.

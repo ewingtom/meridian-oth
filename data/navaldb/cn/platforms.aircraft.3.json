@@ -158,12 +158,12 @@
         "range_km": {
           "value": 427,
           "unit": "km",
-          "confidence": "medium",
-          "estimate": false,
+          "confidence": "low",
+          "estimate": true,
           "sources": [
             "navaltech-asw-helos-2019"
           ],
-          "note": "Figure published for the export Z-9EC ASW helicopter (same airframe and mission fit, Pakistan Navy)."
+          "note": "Transferred from the export Z-9EC ASW helicopter (Pakistan Navy), for which Naval Technology gives a 427 km maximum range; no published figure for the PLAN Z-9C itself."
         },
         "ferry_range_km": {
           "value": 1000,
@@ -183,13 +183,13 @@
           "unit": "h",
           "min": 2.27,
           "max": 5,
-          "confidence": "medium",
-          "estimate": false,
+          "confidence": "low",
+          "estimate": true,
           "sources": [
             "navaltech-asw-helos-2019",
             "wiki-harbin-z9"
           ],
-          "note": "Z-9EC in ASW configuration: 2.27 h (Naval Technology). Wikipedia quotes about 5 h for a clean Z-9B, which is a ferry-type figure."
+          "note": "Transferred from the export Z-9EC in ASW configuration: 2.27 h (Naval Technology); no published PLAN Z-9C figure. Wikipedia quotes about 5 h for a clean Z-9B, which is a ferry-type figure."
         },
         "propulsion": "2 x WZ-8A turboshaft, about 632 kW each (Z-9B figure; the parent AS565 uses the Turbomeca Arriel 2C)"
       },
@@ -422,7 +422,7 @@
             "wiki-planaf",
             "huitong-helicopters-3"
           ],
-          "note": "Z-18J / Z-18A AEW: IISS (via Wikipedia) 4+. Huitong counts at least three Z-18J on Liaoning and six coded Z-18A, so the real figure is probably nearer nine."
+          "note": "Z-18J / Z-18A AEW: IISS (via Wikipedia) 4+. Huitong says at least three Z-18J are stationed on Liaoning and separately lists six Z-18A code numbers (05, 07, 08, 09, 10, 12) without giving a total, so the real figure may be nearer nine."
         },
         "building_or_planned": {
           "value": null,
@@ -580,7 +580,7 @@
           "huitong-helicopters-3",
           "wiki-zh-z18"
         ],
-        "note": "Four side pylons / external stations."
+        "note": "Four side pylons. Huitong states 4 pylons on both sides of the fuselage; Naval Technology gives a four-torpedo or YJ-9 load rather than a station count."
       },
       "signature": {
         "rcs_class": "large",
@@ -610,14 +610,16 @@
           "rounds": {
             "value": 4,
             "unit": "count",
-            "confidence": "medium",
+            "confidence": "low",
             "estimate": false,
             "sources": [
               "navaltech-asw-helos-2019",
               "wiki-changhe-z18",
               "huitong-helicopters-3"
             ],
-            "note": "Up to four Yu-7 lightweight torpedoes (Naval Technology, Wikipedia); Huitong: possibly Yu-7K."
+            "note": "Disputed. Naval Technology and Wikipedia: up to four Yu-7 lightweight torpedoes (alternative to YJ-9). Huitong: four pylons on the fuselage sides carrying up to two Yu-7A or Yu-12 torpedoes plus anti-ship missiles. Value keeps the four-round figure of two sources; min reflects Huitong.",
+            "min": 2,
+            "max": 4
           },
           "note": "Alternative to anti-ship missiles on the same stations."
         },
@@ -953,17 +955,12 @@
           "note": "ASW radius of about 200 km quoted for the naval version by Chinese Wikipedia; unofficial."
         },
         "ferry_range_km": {
-          "value": 560,
+          "value": null,
           "unit": "km",
-          "min": 460,
-          "max": 560,
           "confidence": "low",
           "estimate": true,
-          "sources": [
-            "wiki-harbin-z20",
-            "wiki-zh-z20"
-          ],
-          "note": "English Wikipedia 560 km, Chinese Wikipedia 460 km (land Z-20, internal fuel). External tanks can be carried on the stub wings."
+          "sources": [],
+          "note": "No published ferry range; external tanks can be carried on the stub wings. See range_km."
         },
         "endurance_h": {
           "value": 5,
@@ -975,7 +972,20 @@
           ],
           "note": "About 5 h quoted for the naval version by Chinese Wikipedia; unofficial."
         },
-        "propulsion": "2 x WZ-10 turboshaft, about 1,600 kW each (Wikipedia gives 1,600-2,000 kW); fly-by-wire controls; electrically folding five-blade main rotor and folding tail"
+        "propulsion": "2 x WZ-10 turboshaft, about 1,600 kW each (Wikipedia gives 1,600-2,000 kW); fly-by-wire controls; electrically folding five-blade main rotor and folding tail",
+        "range_km": {
+          "value": 560,
+          "unit": "km",
+          "min": 460,
+          "max": 560,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-harbin-z20",
+            "wiki-zh-z20"
+          ],
+          "note": "English Wikipedia lists 560 km as \"combat range\" for the land Z-20; Chinese Wikipedia 460 km (internal fuel). Moved here from ferry_range_km, which has no published figure."
+        }
       },
       "crew": {
         "value": 3,
@@ -1066,14 +1076,14 @@
             "value": 2,
             "unit": "count",
             "confidence": "low",
-            "estimate": true,
+            "estimate": false,
             "sources": [
               "huitong-helicopters-3",
               "wiki-zh-z20"
             ],
-            "note": "Sources say only \"light ASW torpedoes\" (Huitong suggests a newer \"Yu-12K\"); the Yu-7 id is used as the stand-in and the count of two is an analyst assumption. A newer lightweight torpedo such as the Yu-11 is equally plausible."
+            "note": "Huitong: up to 2 light ASW torpedoes (Yu-12) under the rear fuselage pylons. The Yu-7 roster id is used as the stand-in because no Yu-12 id exists; single enthusiast source."
           },
-          "note": "Torpedo type unconfirmed."
+          "note": "Torpedo type per Huitong is Yu-12; alternative load per Huitong: up to 8 H-1 \"smart\" depth charges on the forward and rear pylons (no roster id for an air-dropped Chinese depth charge, so not modelled as a separate armament line)."
         },
         {
           "weapon_id": "CN_ASM_YJ9",
@@ -1442,7 +1452,7 @@
               "huitong-helicopters-2",
               "wiki-kamov-ka27"
             ],
-            "note": "One APR-3E air-dropped ASW missile-torpedo in the bay (Huitong); Wikipedia lists one torpedo (AT-1M, VTT-1, UMGT-1 or APR-2) for the Ka-27. Alternative: six to eight PLAB-250-120 depth charges (Huitong, Naval Technology)."
+            "note": "One APR-3E air-dropped ASW missile-torpedo in the bay (Huitong); Wikipedia lists one torpedo (AT-1M, VTT-1, UMGT-1 or APR-2) for the Ka-27. Historical alternative: Huitong says the Ka-28 \"used to\" carry 6-8 PLAB-250-120 depth charges; Naval Technology names PLAB-250-120 anti-submarine bombs and OMAB bombs for the Ka-27/28 without a count."
           },
           "note": "Roster id of the Russian weapon is used. Whether Chinese torpedoes have been integrated is not documented."
         },

@@ -142,3 +142,28 @@ Result: 18 audited source ids (24 URLs opened in total, including independents).
 6. **minor** Source reliability for russianships-1135 and russianships-1124 (B) is inconsistent with the rsi-project-* pages from the same site (C).
    - Fix: Harmonise the ratings, which drops the Krivak and Grisha mine-capacity datums to `low`.
 7. **minor** RU_ASW_RASTRUB `length_m`: wiki-metel gives 7.2 m for the 85R missile, not the 85RU. Missilery supports 7.2 m for the URK-5, so the figure stands, but the wiki citation is for the wrong variant.
+
+## Resolution
+
+Fix pass 2026-12-08. WebFetch and WebSearch both worked. Opened again: ru-wiki MDM (мина), Missilery Rastrub, Naval Technology Sovremenny, RussianShips.info Project 1135, and Military Periscope MDM-1 (new). The Rosoboronexport MDM-1 page could not be fetched because of a certificate error. Validator: 0 errors, 0 warnings.
+
+1. **RU_MINE_NAVAL warhead_kg 1,100 kg: rejected in substance, recorded as a range, notes tightened.**
+   - A second, independent source agrees with ru-wiki: Military Periscope says the charge is "equivalent to 2,470 lb (1,120 kg) of TNT". It is added as `periscope-mdm1` (B).
+   - A TNT equivalent above the 960 kg total mine weight is not physically impossible. With a high-energy aluminised underwater filling, the real charge mass is smaller than its TNT equivalent. So the figure is not nulled.
+   - The headline and the MDM-1 variant values stay at 1,100, now with min/max 1,100-1,120 (headline 80-1,120). Both cite ru-wiki and Military Periscope, and confidence stays low.
+   - Both notes now say plainly that the figure is a TNT equivalent and not a physical charge mass. They warn against comparing it directly with the physical charge weights of the other mines: SMDM 500, MShM 320, RM-2 200, PMR-1 200, PMT-1 80 kg.
+2. **RU_ASW_RASTRUB min_range_km: accepted.**
+   - Confirmed that Missilery says 6-55 km.
+   - The 5 km (submarine) and 10 km (ship) figures are now attributed to ru-wiki and en-wiki. Missilery is cited only for its 6 km. The value stays 5, range 5-10.
+3. **RU_ASW_RBU1000 calibre_mm: accepted.** Naval Technology's Sovremenny page does not state the calibre, so no B source was found. Lowered from high to low.
+4. **RU_SONOBUOY_RGB loads.ka27_count: accepted.** Lowered from medium to low, because all three sources are C.
+5. **High labels resting on one B source plus Wikipedia: accepted.** Lowered to medium:
+   - Rastrub speed_mach and length_m
+   - RBU-6000 range_90r_km, barrels, calibre_mm and rocket_weight_kg
+   - RBU-12000 range_km, max_depth_m, barrels and calibre_mm
+   - RBU-1000 range_km
+   - 91R diameter_m
+6. **RussianShips.info reliability: accepted.**
+   - The Project 1135 page has no author or sources section. `russianships-1135` and `russianships-1124` are now rated C with the same enthusiast-site note as the `rsi-project-*` sources.
+   - As a result, the krivak_frigate and grisha_corvette mine capacities and RU_ASW_RBU6000 magazine_rounds_per_launcher dropped from medium to low.
+7. **RU_ASW_RASTRUB length_m wiki-metel variant mismatch: accepted.** Dropped wiki-metel from the sources, and the note explains why. The figure is now on Missilery alone, at medium.

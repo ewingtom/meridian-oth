@@ -10,7 +10,7 @@
    "hull": "Ex-Soviet Project 1143.6 hull (ex-Varyag) built at Nikolayev and completed in China. Pronounced flare; very full-width flight deck overhanging the hull on both sides; bow carries the 14-degree ski-jump ramp across the full deck width. Waterline length about 270 m vs about 305-306 m overall; waterline beam about 35 m vs about 75 m over the deck - overhangs are enormous and are the key thing to model. Square transom stern under a round-down.",
    "superstructure": "One large island on the starboard side. Rebuilt in 2018-19: the radar above the bridge and the air-traffic-control position at the rear of the island were reported removed (Wikipedia). Bridge and flight-control glazing face forward and to port. The island's exhaust uptakes form the after part of the island.",
    "masts_and_sensors": "Four Type 346 (Dragon Eye) S-band AESA panels on the island at bridge level, one per quarter, giving 360-degree cover (IndraStra/SinoDefence; one analysis describes the early 346 panels as curved and at the cardinal points, unlike the flat 346A panels at the inter-cardinal points on Shandong - treat as low confidence). A Type 382 rotating 3-D air-search radar (double-sided antenna) at the top of the island mast. Also HQ-10 fire-control radar, surface-search and navigation radars, datalink and SATCOM domes on the island (positions not given in text).",
-   "weapons_layout": "Purely defensive fit: three HQ-10 (FL-3000N family) 18-cell missile launchers and three Type 1130 30 mm CIWS according to the CSIS ChinaPower table; an older analysis counts four HQ-10 and two Type 1030 gun mounts - counts differ by source and date, so check photographs. Launchers and guns sit on sponsons at the deck-edge corners (bow and quarter sponsons) - placement is artist guidance, not text-sourced. Two RBU-6000 ASW rocket launchers (CSIS). The Granit anti-ship missile bank under the forward deck was never fitted; its base was removed.",
+   "weapons_layout": "Purely defensive fit: three HQ-10 (FL-3000N family) 18-cell missile launchers and three Type 1130 30 mm CIWS according to the Liaoning column of the CSIS ChinaPower Type 001A comparison table; an older analysis counts four HQ-10 and two Type 1030 gun mounts - counts differ by source and date, so check photographs. Launchers and guns sit on sponsons at the deck-edge corners (bow and quarter sponsons) - placement is artist guidance, not text-sourced. Two RBU-6000 ASW rocket launchers (CSIS). The Granit anti-ship missile bank under the forward deck was never fitted; its base was removed.",
    "aviation_facilities": "Ski-jump at the bow (14 degrees per CSIS and IndraStra); angled landing area with arresting wires; two aircraft elevators on the starboard deck edge, one forward and one aft of the island (IndraStra/MilitaryFactory description); since the 2023-24 refit two ~6 x 2 m weapons elevators between the forward jet-blast deflectors (replacing four smaller ones) and a new ~6 x 2 m weapons elevator near the stern (Janes, satellite imagery). Typical deck park: J-15 fighters, Z-18 and Z-9 helicopters; J-35 mock-ups were seen on deck in March 2024.",
    "paint": {
     "hull": "Overall light grey hull and island (same PLAN light grey as surface combatants per enthusiast guide FS 36495).",
@@ -22,7 +22,7 @@
     "pennant_style": "Hull number 16. Two-digit white numerals with dark shadow on the island/hull and a large white \"16\" on the forward flight deck (style is artist guidance; number sourced).",
     "markings": "PLA Navy ensign; ship badge with Chinese name and motto (Wikipedia describes the badges). Deck landing markings as above.",
     "weathering": "Artist guidance: soot and heat staining on the funnel/island exhaust area, tyre streaks and hook-scrape marks on the landing area, rust streaks from hawse pipes and sponson drains.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "Full-width 14-degree ski-jump (steeper than Shandong's 12 degrees)",
@@ -50,11 +50,11 @@
      "confidence": "medium",
      "estimate": false,
      "sources": [
-      "csis-chinapower-liaoning",
+      "csis-chinapower-type001a",
       "indrastra-liaoning-xia",
       "wiki-cv-liaoning"
      ],
-     "note": "Overall length; Wikipedia gives 306.4 m overall and 270 m waterline."
+     "note": "Overall length; CSIS Type 001A comparison table (Liaoning column) and IndraStra 304.5 m; Wikipedia gives 306.4 m overall and 270 m waterline."
     },
     "beam_m": {
      "value": 75,
@@ -65,10 +65,10 @@
      "estimate": false,
      "sources": [
       "indrastra-liaoning-xia",
-      "csis-chinapower-liaoning",
+      "csis-chinapower-type001a",
       "wiki-cv-liaoning"
      ],
-     "note": "Flight-deck width; Wikipedia gives 74.4 m overall and 35 m at the waterline."
+     "note": "Flight-deck width; CSIS Type 001A comparison table (Liaoning column) and IndraStra 75 m; Wikipedia gives 74.4 m overall and 35 m at the waterline."
     }
    },
    "key_proportions": "Waterline beam is under half the deck width (35 m vs ~75 m) - model the sponsons and overhangs generously. Ski-jump occupies roughly the forward 15-20% of the deck; island sits roughly 55-70% of length from the bow on the starboard edge (estimates).",
@@ -77,10 +77,9 @@
     "indrastra-liaoning-xia",
     "janes-liaoning-refit-2024"
    ],
-   "sourcing_note": "TWZ/Naval News carrier pages were partly inaccessible; island and radar description rests on IndraStra (C), Wikipedia (C) and CSIS ChinaPower (A, but older). Weapon mount positions are not stated in any source opened.",
+   "sourcing_note": "TWZ/Naval News carrier pages were partly inaccessible; island and radar description rests on IndraStra (C), Wikipedia (C) and the CSIS ChinaPower Type 001A comparison table (A, but older; the separate ChinaPower Liaoning page gives no dimensions or weapon counts). Weapon mount positions are not stated in any source opened.",
    "sources": [
     "wiki-cv-liaoning",
-    "csis-chinapower-liaoning",
     "indrastra-liaoning-xia",
     "janes-liaoning-refit-2024",
     "csis-chinapower-type001a",
@@ -106,7 +105,7 @@
     "pennant_style": "Hull number 17; white numerals with dark shadow on hull/island and a large white \"17\" on the forward flight deck (style artist guidance).",
     "markings": "PLA Navy ensign; ship badge with Chinese name and motto (Wikipedia describes the badges). Deck landing markings as above.",
     "weathering": "Artist guidance: soot and heat staining on the funnel/island exhaust area, tyre streaks and hook-scrape marks on the landing area, rust streaks from hawse pipes and sponson drains.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "Smaller island with two glazed bridge levels",
@@ -127,7 +126,7 @@
    ],
    "reference_dimensions": {
     "length_m": {
-     "value": 315,
+     "value": 305,
      "unit": "m",
      "min": 304.5,
      "max": 315,
@@ -138,7 +137,7 @@
       "wiki-cv-shandong",
       "csis-chinapower-type001a"
      ],
-     "note": "UKDJ ~315 m; Wikipedia ~305 m (citation needed); CSIS says same as Liaoning (~304.5 m)."
+     "note": "Best value follows Wikipedia (~305 m, citation needed) and CSIS (\"304.5m\", same as Liaoning); UKDJ ~315 m is an outlier kept as the range maximum."
     },
     "beam_m": {
      "value": 75,
@@ -188,7 +187,7 @@
     "pennant_style": "Hull number 18; white numerals with dark shadow and a large \"18\" on the forward flight deck (style artist guidance). Catapult tracks show as narrow dark slots running forward from the jet-blast deflectors.",
     "markings": "PLA Navy ensign; ship badge with Chinese name and motto (Wikipedia describes the badges). Deck landing markings as above.",
     "weathering": "Artist guidance: soot and heat staining on the funnel/island exhaust area, tyre streaks and hook-scrape marks on the landing area, rust streaks from hawse pipes and sponson drains.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "No ski-jump - flat bow with two catapult tracks plus a third (waist) catapult on the angled deck",
@@ -225,9 +224,10 @@
      "confidence": "low",
      "estimate": true,
      "sources": [
-      "wiki-cv-fujian"
+      "wiki-cv-fujian",
+      "navalnews-type003-vs-ford-2021"
      ],
-     "note": "Wikipedia estimate of overall beam; other sources ~73 m flight-deck width."
+     "note": "Wikipedia estimate of 76 m at flight-deck level; Naval News (H I Sutton, 2021, satellite imagery) gives flight-deck width of about 73 m (240 ft). Both are open-source estimates, not official figures."
     }
    },
    "key_proportions": "Island small relative to deck - roughly 10% of deck length (estimate); bow catapults start roughly at the forward third (estimate).",
@@ -241,7 +241,8 @@
     "twz-fujian-launch",
     "twz-fujian-nearly-complete",
     "wiki-cv-fujian",
-    "finescale-modern-naval-paint"
+    "finescale-modern-naval-paint",
+    "navalnews-type003-vs-ford-2021"
    ]
   },
   {
@@ -251,19 +252,19 @@
    "hull": "Conventional flared hull with an enclosed forecastle that hides anchor chains and mooring points (Wikipedia). Continuous structure amidships reduces RCS. Transom stern with VDS/towed-array openings.",
    "superstructure": "Forward superstructure with bridge; row of boxy antennas along the top edge of the bridge; EO/IR turrets and navigation radar on top; white life-raft canisters on the upper deck behind the bridge (TWZ). Integrated mast rises directly from the superstructure. Flush-mounted exhaust stacks in the centre of the superstructure aft of the mast - no conventional funnel (TWZ). Hangar block aft.",
    "masts_and_sensors": "Four large S-band Type 346B AESA faces on the superstructure (two forward-angled at the front corners, two aft) - about 40% larger than 052D's panels (Wikipedia). Four smaller X-band panels higher on the integrated mast; smaller fixed faces above (possibly EW). EW/ESM fixed faces low on the superstructure sides below the bridge wings. Several small SATCOM domes and one larger one (TWZ).",
-   "weapons_layout": "Fore to aft: H/PJ-38 130 mm gun on the forecastle; forward 64-cell VLS (square hatch field, no visible flame vents); 11-barrel H/PJ-11 (Type 1130) 30 mm CIWS on a raised position forward of the superstructure; after 48-cell VLS amidships aft of the exhaust; 24-cell HHQ-10 launcher on top of the hangar; four 24-cell Type 726 decoy/ASW launchers, two each side of the aft superstructure (TWZ); 324 mm torpedo tubes behind doors.",
+   "weapons_layout": "Fore to aft: 130 mm H/PJ-38 gun (also reported as H/PJ-45) on the forecastle; forward 64-cell VLS (square hatch field, no visible flame vents); 11-barrel H/PJ-11 (Type 1130) 30 mm CIWS on a raised position forward of the superstructure; after 48-cell VLS amidships aft of the exhaust; 24-cell HHQ-10 launcher on top of the hangar; four 24-cell Type 726 decoy/ASW launchers, two each side of the aft superstructure (TWZ); 324 mm torpedo tubes behind doors.",
    "aviation_facilities": "Two hangars at the stern and a large flight deck (TWZ); space for two helicopters (Z-9/Z-18/Z-20).",
    "paint": {
     "hull": "Single overall light, slightly cool grey on hull and superstructure, no camouflage pattern (FineScale enthusiast guide: FS 36495 light gray). Radar faces, radomes and composite panels often read a shade different (lighter or with a faint greenish/blue cast) from the steel around them.",
     "hull_hex_estimate": "#b4b9b9",
-    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (guide gives a darker \"flight deck stain\" for non-carrier helo decks). Deck tone is an estimate.",
+    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (FineScale guide: \"Flight Deck Stain\" FS 35164 for non-carrier helicopter decks; regular decks flat gray). Deck tone is an estimate.",
     "deck_hex_estimate": "#5f6566",
     "boot_topping": "Not described in any text source opened; in photographs the waterline band reads as a thin black/very dark band. Artist guidance, verify.",
     "waterline_and_antifouling": "Hull red below the waterline (enthusiast guide). Estimate #6b2f28.",
     "pennant_style": "Three-digit white numerals (101-110) with dark shadow on both bows; repeated on the flight deck (style artist guidance).",
     "markings": "PLA Navy ensign on the mainmast/stern staff; ship's name in Chinese characters on the hull or superstructure side; ship badge (emblem with name and motto) on the bridge front or hangar. Exact positions not stated in text sources opened.",
     "weathering": "Artist guidance only: rust weeps from hawse pipes, scuppers and the anchor area on older hulls; exhaust soot around funnel tops; salt bleaching and touched-up patches of slightly mismatched grey. Newer hulls (2020+) usually photographed in clean condition.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "Enclosed forecastle and single 130 mm gun",
@@ -323,19 +324,19 @@
    "hull": "Flared stealth hull shared in basic form with the 052C; superstructure sides angled inward more steeply than on the 052C (Naval Technology). Transom with hinged opening through which the VDS is lowered (Wikipedia).",
    "superstructure": "Slightly larger and higher bridge than the 052C, carrying the four Type 346A faces (Army Recognition). Enclosed boat/raft launchers each side of the hangar (Naval Technology). Funnel amidships - position from photographs, not text-sourced.",
    "masts_and_sensors": "Four flat Type 346A AESA panels on the forward superstructure. Forward mast with Type 364 (later hulls: replacement low-altitude radar), Band Stand-type Type 366 OTH targeting radome and Type 344 director on the first hulls. Aft mast with Type 517/518 L-band air-search antenna. Also Type 349A FC, Type 760 navigation, Type 754 helicopter control radars.",
-   "weapons_layout": "Fore to aft: H/PJ-38 130 mm gun; 32-cell VLS directly behind it; superstructure; second 32-cell VLS ahead of the hangar (Army Recognition); gun CIWS (Type 730 early, Type 1130 later) and 24-cell HHQ-10 - the CIWS is usually shown in front of the bridge and the HHQ-10 on the hangar roof (artist guidance, not text-sourced). Two triple 324 mm torpedo sets; four Type 726-4A decoy launchers.",
+   "weapons_layout": "Fore to aft: 130 mm H/PJ-38 gun (also reported as H/PJ-45); 32-cell VLS directly behind it; superstructure; second 32-cell VLS ahead of the hangar (Army Recognition); gun CIWS (Type 730 early, Type 1130 later) and 24-cell HHQ-10 - the CIWS is usually shown in front of the bridge and the HHQ-10 on the hangar roof (artist guidance, not text-sourced). Two triple 324 mm torpedo sets; four Type 726-4A decoy launchers.",
    "aviation_facilities": "Single hangar under/forward of a stern helicopter deck for one Z-9 or Ka-28 (Naval Technology).",
    "paint": {
     "hull": "Single overall light, slightly cool grey on hull and superstructure, no camouflage pattern (FineScale enthusiast guide: FS 36495 light gray). Radar faces, radomes and composite panels often read a shade different (lighter or with a faint greenish/blue cast) from the steel around them.",
     "hull_hex_estimate": "#b4b9b9",
-    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (guide gives a darker \"flight deck stain\" for non-carrier helo decks). Deck tone is an estimate.",
+    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (FineScale guide: \"Flight Deck Stain\" FS 35164 for non-carrier helicopter decks; regular decks flat gray). Deck tone is an estimate.",
     "deck_hex_estimate": "#5f6566",
     "boot_topping": "Not described in any text source opened; in photographs the waterline band reads as a thin black/very dark band. Artist guidance, verify.",
     "waterline_and_antifouling": "Hull red below the waterline (enthusiast guide). Estimate #6b2f28.",
     "pennant_style": "White three-digit hull numbers (e.g. 172-175, 117-119, 154, 131...) with dark shadow on both bows (style artist guidance).",
     "markings": "PLA Navy ensign on the mainmast/stern staff; ship's name in Chinese characters on the hull or superstructure side; ship badge (emblem with name and motto) on the bridge front or hangar. Exact positions not stated in text sources opened.",
     "weathering": "Artist guidance only: rust weeps from hawse pipes, scuppers and the anchor area on older hulls; exhaust soot around funnel tops; salt bleaching and touched-up patches of slightly mismatched grey. Newer hulls (2020+) usually photographed in clean condition.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "Four large flat panels on the bridge block (052C has smaller panels and revolver VLS)",
@@ -413,14 +414,14 @@
    "paint": {
     "hull": "Single overall light, slightly cool grey on hull and superstructure, no camouflage pattern (FineScale enthusiast guide: FS 36495 light gray). Radar faces, radomes and composite panels often read a shade different (lighter or with a faint greenish/blue cast) from the steel around them.",
     "hull_hex_estimate": "#b4b9b9",
-    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (guide gives a darker \"flight deck stain\" for non-carrier helo decks). Deck tone is an estimate.",
+    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (FineScale guide: \"Flight Deck Stain\" FS 35164 for non-carrier helicopter decks; regular decks flat gray). Deck tone is an estimate.",
     "deck_hex_estimate": "#5f6566",
     "boot_topping": "Not described in any text source opened; in photographs the waterline band reads as a thin black/very dark band. Artist guidance, verify.",
     "waterline_and_antifouling": "Hull red below the waterline (enthusiast guide). Estimate #6b2f28.",
     "pennant_style": "White three-digit hull numbers (156, 122, 132, 123, 162, 124, 164, 165, 126, 127 ...) with dark shadow on both bows (style artist guidance).",
     "markings": "PLA Navy ensign on the mainmast/stern staff; ship's name in Chinese characters on the hull or superstructure side; ship badge (emblem with name and motto) on the bridge front or hangar. Exact positions not stated in text sources opened.",
     "weathering": "Artist guidance only: rust weeps from hawse pipes, scuppers and the anchor area on older hulls; exhaust soot around funnel tops; salt bleaching and touched-up patches of slightly mismatched grey. Newer hulls (2020+) usually photographed in clean condition.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "Longer flight deck than 052D",
@@ -474,14 +475,14 @@
    "paint": {
     "hull": "Single overall light, slightly cool grey on hull and superstructure, no camouflage pattern (FineScale enthusiast guide: FS 36495 light gray). Radar faces, radomes and composite panels often read a shade different (lighter or with a faint greenish/blue cast) from the steel around them.",
     "hull_hex_estimate": "#b4b9b9",
-    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (guide gives a darker \"flight deck stain\" for non-carrier helo decks). Deck tone is an estimate.",
+    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (FineScale guide: \"Flight Deck Stain\" FS 35164 for non-carrier helicopter decks; regular decks flat gray). Deck tone is an estimate.",
     "deck_hex_estimate": "#5f6566",
     "boot_topping": "Not described in any text source opened; in photographs the waterline band reads as a thin black/very dark band. Artist guidance, verify.",
     "waterline_and_antifouling": "Hull red below the waterline (enthusiast guide). Estimate #6b2f28.",
     "pennant_style": "Three-digit hull (pennant) number in large white block numerals on both bows, usually with a dark drop shadow/outline; also repeated in white on the helicopter deck or stern in many photographs. Style is artist guidance, not text-sourced.",
     "markings": "PLA Navy ensign on the mainmast/stern staff; ship's name in Chinese characters on the hull or superstructure side; ship badge (emblem with name and motto) on the bridge front or hangar. Exact positions not stated in text sources opened.",
     "weathering": "Artist guidance only: rust weeps from hawse pipes, scuppers and the anchor area on older hulls; exhaust soot around funnel tops; salt bleaching and touched-up patches of slightly mismatched grey. Newer hulls (2020+) usually photographed in clean condition.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "100 mm gun (not 130 mm)",
@@ -496,7 +497,7 @@
     },
     {
      "platform_id": "CN_DDG_052B",
-     "tell": "052B has no flat array faces; it carries a rotating Fregat (Top Plate) radar and single-arm Shtil launchers fore and aft."
+     "tell": "052B has no flat array faces; it carries a rotating Fregat (Top Plate) radar and single-arm Shtil launchers fore and aft as built (VLS hatches after modernisation)."
     }
    ],
    "reference_dimensions": {
@@ -542,14 +543,14 @@
    "paint": {
     "hull": "Single overall light, slightly cool grey on hull and superstructure, no camouflage pattern (FineScale enthusiast guide: FS 36495 light gray). Radar faces, radomes and composite panels often read a shade different (lighter or with a faint greenish/blue cast) from the steel around them.",
     "hull_hex_estimate": "#b4b9b9",
-    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (guide gives a darker \"flight deck stain\" for non-carrier helo decks). Deck tone is an estimate.",
+    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (FineScale guide: \"Flight Deck Stain\" FS 35164 for non-carrier helicopter decks; regular decks flat gray). Deck tone is an estimate.",
     "deck_hex_estimate": "#5f6566",
     "boot_topping": "Not described in any text source opened; in photographs the waterline band reads as a thin black/very dark band. Artist guidance, verify.",
     "waterline_and_antifouling": "Hull red below the waterline (enthusiast guide). Estimate #6b2f28.",
     "pennant_style": "Three-digit hull (pennant) number in large white block numerals on both bows, usually with a dark drop shadow/outline; also repeated in white on the helicopter deck or stern in many photographs. Style is artist guidance, not text-sourced.",
     "markings": "PLA Navy ensign on the mainmast/stern staff; ship's name in Chinese characters on the hull or superstructure side; ship badge (emblem with name and motto) on the bridge front or hangar. Exact positions not stated in text sources opened.",
     "weathering": "Artist guidance only: rust weeps from hawse pipes, scuppers and the anchor area on older hulls; exhaust soot around funnel tops; salt bleaching and touched-up patches of slightly mismatched grey. Newer hulls (2020+) usually photographed in clean condition.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "Tomb Stone phased array on the stern deckhouse",
@@ -560,7 +561,7 @@
    "confusable_with": [
     {
      "platform_id": "CN_DDG_052B",
-     "tell": "052B has a hangar and single-arm Shtil launchers, no Tomb Stone."
+     "tell": "052B has a hangar and single-arm Shtil launchers as built (VLS after modernisation), no Tomb Stone."
     },
     {
      "platform_id": "CN_DDG_052C",
@@ -598,30 +599,29 @@
   },
   {
    "platform_id": "CN_DDG_052B",
-   "variant_modelled": "Type 052B Luyang I (Guangzhou 168, Wuhan 169). A refit of Wuhan has been reported but its details could not be confirmed from sources opened; modelled as built.",
-   "silhouette": "~155 m destroyer, first of the 052 stealth-shaped family: 100 mm gun forward, single-arm Shtil SAM launcher forward, a superstructure with a rotating Top Plate radar, funnel amidships, second Shtil launcher aft, hangar and flight deck at the stern.",
+   "variant_modelled": "Type 052B Luyang I (Guangzhou 168, Wuhan 169), two configurations. As built (both ships; Guangzhou's refit status unconfirmed as of 2026-12): two single-arm Shtil-1 launchers and 16 YJ-83. Modernised (Wikipedia: H/AKJ-16 VLS with HQ-16 \"installed on the ships during modernization\"; Military Watch, April 2026: Wuhan refit complete with a 32-cell HHQ-16 VLS replacing the arm launcher and YJ-12 replacing YJ-83). Per-hull status should be checked against recent photographs; for a late-2026 Wuhan model use the modernised fit.",
+   "silhouette": "~155 m destroyer, first of the 052 stealth-shaped family: 100 mm gun forward, single-arm Shtil SAM launcher forward (as built; replaced by a flush VLS hatch block on the modernised Wuhan), a superstructure with a rotating Top Plate radar, funnel amidships, second Shtil launcher aft (as built), hangar and flight deck at the stern.",
    "hull": "Type 051B-derived hull with added stealth features (Wikipedia).",
    "superstructure": "Forward bridge block, funnel amidships, hangar aft.",
    "masts_and_sensors": "Fregat MAE-3 (Top Plate) 3-D air-search radar, Type 364 search radar, Front Dome SAM fire-control radars, Mineral-ME (Band Stand) radome, Type 344 and 347G fire-control radars (Wikipedia).",
-   "weapons_layout": "100 mm H/PJ-87 gun; two single-arm Shtil-1 launchers (48 missiles total); 16 YJ-83 in four quad box launchers; two Type 730 CIWS; four multiple rocket launchers; two triple torpedo tubes (Wikipedia).",
+   "weapons_layout": "As built (Wikipedia infobox): 100 mm H/PJ-87 gun; two single-arm Shtil-1 launchers (48 missiles total); 16 YJ-83 in four quad box launchers; two Type 730 CIWS; four multiple rocket launchers; two triple torpedo tubes. Modernised: H/AKJ-16 VLS for HHQ-16 in place of the arm launchers (Wikipedia); on Wuhan a 32-cell VLS and YJ-12 in place of YJ-83 (Military Watch 2026, reliability C). VLS position and YJ-12 launcher layout not stated in sources opened - verify from photographs.",
    "aviation_facilities": "Hangar and flight deck for one Z-9 or Ka-28.",
    "paint": {
     "hull": "Single overall light, slightly cool grey on hull and superstructure, no camouflage pattern (FineScale enthusiast guide: FS 36495 light gray). Radar faces, radomes and composite panels often read a shade different (lighter or with a faint greenish/blue cast) from the steel around them.",
     "hull_hex_estimate": "#b4b9b9",
-    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (guide gives a darker \"flight deck stain\" for non-carrier helo decks). Deck tone is an estimate.",
+    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (FineScale guide: \"Flight Deck Stain\" FS 35164 for non-carrier helicopter decks; regular decks flat gray). Deck tone is an estimate.",
     "deck_hex_estimate": "#5f6566",
     "boot_topping": "Not described in any text source opened; in photographs the waterline band reads as a thin black/very dark band. Artist guidance, verify.",
     "waterline_and_antifouling": "Hull red below the waterline (enthusiast guide). Estimate #6b2f28.",
     "pennant_style": "Three-digit hull (pennant) number in large white block numerals on both bows, usually with a dark drop shadow/outline; also repeated in white on the helicopter deck or stern in many photographs. Style is artist guidance, not text-sourced.",
     "markings": "PLA Navy ensign on the mainmast/stern staff; ship's name in Chinese characters on the hull or superstructure side; ship badge (emblem with name and motto) on the bridge front or hangar. Exact positions not stated in text sources opened.",
     "weathering": "Artist guidance only: rust weeps from hawse pipes, scuppers and the anchor area on older hulls; exhaust soot around funnel tops; salt bleaching and touched-up patches of slightly mismatched grey. Newer hulls (2020+) usually photographed in clean condition.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
-    "Single-arm Shtil launchers fore and aft",
     "Top Plate rotating radar",
     "No flat array faces",
-    "16 YJ-83 boxes"
+    "As built: single-arm Shtil launchers fore and aft and 16 YJ-83 boxes (modernised Wuhan: VLS hatches and YJ-12 instead - unconfirmed for Guangzhou)"
    ],
    "confusable_with": [
     {
@@ -659,11 +659,13 @@
    },
    "key_proportions": "Not available from sources opened.",
    "reference_pages": [
-    "wiki-type052b"
+    "wiki-type052b",
+    "militarywatch-052b-wuhan-2026"
    ],
    "sources": [
     "wiki-type052b",
-    "finescale-modern-naval-paint"
+    "finescale-modern-naval-paint",
+    "militarywatch-052b-wuhan-2026"
    ]
   },
   {
@@ -672,20 +674,20 @@
    "silhouette": "A ~156 m Soviet-designed destroyer with high freeboard, a big boxy forward superstructure, a single large funnel and a tall mast amidships, and a telescopic hangar aft. Most recognisable features: twin 130 mm turret(s) and two angled 4-round missile launcher banks either side of the forward superstructure.",
    "hull": "Russian Project 956 hull: long forecastle, flush deck, prominent flare and sheer forward.",
    "superstructure": "Forward superstructure block; raised deck amidships; telescopic hangar aft. Chinese units carry extra white SATCOM/datalink spheres on top of the superstructure (Seaforces).",
-   "masts_and_sensors": "Originally MR-760 Top Plate air-search, Band Stand, Front Dome (six), Bass Tilt and Kite Screech. On Taizhou the MR-750 was replaced by a 3-D radar similar to Type 382 plus a Type 366-like OTH radar, and the MR-90 by phased-array fire-control radars (Army Recognition 2026). Hangzhou/Fuzhou electronics upgraded with domestic systems - specific radars not confirmed.",
+   "masts_and_sensors": "Originally a Fregat-family (Top Plate) 3-D air-search radar - designation reported as MR-750 by Army Recognition for the 956EM Taizhou; the per-batch variant (956E vs 956EM) is not confirmed in sources opened, Band Stand, Front Dome (six), Bass Tilt and Kite Screech. On Taizhou the MR-750 (Army Recognition designation) was replaced by a 3-D radar similar to Type 382 plus a Type 366-like OTH radar, and the MR-90 by phased-array fire-control radars (Army Recognition 2026). Hangzhou/Fuzhou electronics upgraded with domestic systems - specific radars not confirmed.",
    "weapons_layout": "Fore to aft (modernised): twin 130 mm AK-130 forward; 2 x 4 angled YJ-12 launchers in the old Moskit positions beside the forward superstructure; VLS replacing the Shtil launchers - 32 cells on 136/137, 48 cells (32 forward, 16 aft) on 138/139; 24-cell HHQ-10 (aft on Taizhou); 956E units retain the aft 130 mm twin and four AK-630 per Wikipedia infobox, 956EM units have no aft gun and replaced Kashtan with two 11-barrel H/PJ-11; 324 mm triple tubes replace 533 mm tubes.",
    "aviation_facilities": "Helipad and telescopic hangar for one Ka-27/28.",
    "paint": {
     "hull": "Single overall light, slightly cool grey on hull and superstructure, no camouflage pattern (FineScale enthusiast guide: FS 36495 light gray). Radar faces, radomes and composite panels often read a shade different (lighter or with a faint greenish/blue cast) from the steel around them.",
     "hull_hex_estimate": "#b4b9b9",
-    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (guide gives a darker \"flight deck stain\" for non-carrier helo decks). Deck tone is an estimate.",
+    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (FineScale guide: \"Flight Deck Stain\" FS 35164 for non-carrier helicopter decks; regular decks flat gray). Deck tone is an estimate.",
     "deck_hex_estimate": "#5f6566",
     "boot_topping": "Not described in any text source opened; in photographs the waterline band reads as a thin black/very dark band. Artist guidance, verify.",
     "waterline_and_antifouling": "Hull red below the waterline (enthusiast guide). Estimate #6b2f28.",
     "pennant_style": "White three-digit hull numbers 136-139 with dark shadow on the bows (style artist guidance).",
     "markings": "PLA Navy ensign on the mainmast/stern staff; ship's name in Chinese characters on the hull or superstructure side; ship badge (emblem with name and motto) on the bridge front or hangar. Exact positions not stated in text sources opened.",
     "weathering": "Artist guidance only: rust weeps from hawse pipes, scuppers and the anchor area on older hulls; exhaust soot around funnel tops; salt bleaching and touched-up patches of slightly mismatched grey. Newer hulls (2020+) usually photographed in clean condition.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "Twin 130 mm turret(s)",
@@ -748,14 +750,14 @@
    "paint": {
     "hull": "Single overall light, slightly cool grey on hull and superstructure, no camouflage pattern (FineScale enthusiast guide: FS 36495 light gray). Radar faces, radomes and composite panels often read a shade different (lighter or with a faint greenish/blue cast) from the steel around them.",
     "hull_hex_estimate": "#b4b9b9",
-    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (guide gives a darker \"flight deck stain\" for non-carrier helo decks). Deck tone is an estimate.",
+    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (FineScale guide: \"Flight Deck Stain\" FS 35164 for non-carrier helicopter decks; regular decks flat gray). Deck tone is an estimate.",
     "deck_hex_estimate": "#5f6566",
     "boot_topping": "Not described in any text source opened; in photographs the waterline band reads as a thin black/very dark band. Artist guidance, verify.",
     "waterline_and_antifouling": "Hull red below the waterline (enthusiast guide). Estimate #6b2f28.",
     "pennant_style": "Three-digit hull (pennant) number in large white block numerals on both bows, usually with a dark drop shadow/outline; also repeated in white on the helicopter deck or stern in many photographs. Style is artist guidance, not text-sourced.",
     "markings": "PLA Navy ensign on the mainmast/stern staff; ship's name in Chinese characters on the hull or superstructure side; ship badge (emblem with name and motto) on the bridge front or hangar. Exact positions not stated in text sources opened.",
     "weathering": "Artist guidance only: rust weeps from hawse pipes, scuppers and the anchor area on older hulls; exhaust soot around funnel tops; salt bleaching and touched-up patches of slightly mismatched grey. Newer hulls (2020+) usually photographed in clean condition.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "76 mm gun plus 32-cell VLS forward",
@@ -816,19 +818,19 @@
    "hull": "Stealth-shaped hull; about 15 m longer and 1 m wider than the 054A (Wikipedia).",
    "superstructure": "Clean, RCS-shaped superstructure (TWZ); forward integrated mast; secondary mast with EW projections each side (TWZ).",
    "masts_and_sensors": "Dual-face rotating AESA on the main integrated mast; secondary mast probably with a covered X-band radar and EW systems; Type 1130 and 100 mm fire-control radar above the bridge.",
-   "weapons_layout": "100 mm gun (improved H/PJ-87) forward; Type 1130 CIWS behind the gun and forward of the superstructure; 32-cell VLS (48 from the third ship per Wikipedia); dual quad YJ-83 launchers amidships; two 24-cell Type 726 launchers aft of the superstructure; HHQ-10 launcher.",
+   "weapons_layout": "100 mm gun (improved H/PJ-87) forward; Type 1130 CIWS behind the gun and forward of the superstructure; 32-cell VLS (48 from the third ship per Wikipedia); 8 anti-ship missiles reportedly in slanted launchers amidships (type and position unconfirmed - TWZ reports no AShM launchers seen amidships and that the majority view assumes slanted launchers; Wikipedia gives 8 AShM, type unspecified; do not model visible quad box launchers as confirmed); two 24-cell Type 726 launchers aft of the superstructure; HHQ-10 launcher.",
    "aviation_facilities": "Larger hangar and flight deck for one Z-20F.",
    "paint": {
     "hull": "Single overall light, slightly cool grey on hull and superstructure, no camouflage pattern (FineScale enthusiast guide: FS 36495 light gray). Radar faces, radomes and composite panels often read a shade different (lighter or with a faint greenish/blue cast) from the steel around them.",
     "hull_hex_estimate": "#b4b9b9",
-    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (guide gives a darker \"flight deck stain\" for non-carrier helo decks). Deck tone is an estimate.",
+    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (FineScale guide: \"Flight Deck Stain\" FS 35164 for non-carrier helicopter decks; regular decks flat gray). Deck tone is an estimate.",
     "deck_hex_estimate": "#5f6566",
     "boot_topping": "Not described in any text source opened; in photographs the waterline band reads as a thin black/very dark band. Artist guidance, verify.",
     "waterline_and_antifouling": "Hull red below the waterline (enthusiast guide). Estimate #6b2f28.",
     "pennant_style": "Three-digit hull (pennant) number in large white block numerals on both bows, usually with a dark drop shadow/outline; also repeated in white on the helicopter deck or stern in many photographs. Style is artist guidance, not text-sourced.",
     "markings": "PLA Navy ensign on the mainmast/stern staff; ship's name in Chinese characters on the hull or superstructure side; ship badge (emblem with name and motto) on the bridge front or hangar. Exact positions not stated in text sources opened.",
     "weathering": "Artist guidance only: rust weeps from hawse pipes, scuppers and the anchor area on older hulls; exhaust soot around funnel tops; salt bleaching and touched-up patches of slightly mismatched grey. Newer hulls (2020+) usually photographed in clean condition.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "Dual-face rotating AESA on an integrated mast",
@@ -849,9 +851,12 @@
      "confidence": "low",
      "estimate": true,
      "sources": [
-      "wiki-type054b"
+      "wiki-type054b",
+      "twz-054b-backbone"
      ],
-     "note": "Estimated; TWZ estimated ~480 ft."
+     "note": "Estimates only: Wikipedia ~150 m; TWZ \"around 480 feet\" (~146 m). Army Recognition estimates (135-140 m, per judge) were not re-opened in the fix pass.",
+     "min": 146,
+     "max": 150
     }
    },
    "key_proportions": "Not available from sources opened.",
@@ -880,14 +885,14 @@
    "paint": {
     "hull": "Single overall light, slightly cool grey on hull and superstructure, no camouflage pattern (FineScale enthusiast guide: FS 36495 light gray). Radar faces, radomes and composite panels often read a shade different (lighter or with a faint greenish/blue cast) from the steel around them.",
     "hull_hex_estimate": "#b4b9b9",
-    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (guide gives a darker \"flight deck stain\" for non-carrier helo decks). Deck tone is an estimate.",
+    "deck": "Weather decks a darker grey than the hull; the helicopter deck darker still with white/yellow landing markings (FineScale guide: \"Flight Deck Stain\" FS 35164 for non-carrier helicopter decks; regular decks flat gray). Deck tone is an estimate.",
     "deck_hex_estimate": "#5f6566",
     "boot_topping": "Not described in any text source opened; in photographs the waterline band reads as a thin black/very dark band. Artist guidance, verify.",
     "waterline_and_antifouling": "Hull red below the waterline (enthusiast guide). Estimate #6b2f28.",
     "pennant_style": "Three-digit hull (pennant) number in large white block numerals on both bows, usually with a dark drop shadow/outline; also repeated in white on the helicopter deck or stern in many photographs. Style is artist guidance, not text-sourced.",
     "markings": "PLA Navy ensign on the mainmast/stern staff; ship's name in Chinese characters on the hull or superstructure side; ship badge (emblem with name and motto) on the bridge front or hangar. Exact positions not stated in text sources opened.",
     "weathering": "Artist guidance only: rust weeps from hawse pipes, scuppers and the anchor area on older hulls; exhaust soot around funnel tops; salt bleaching and touched-up patches of slightly mismatched grey. Newer hulls (2020+) usually photographed in clean condition.",
-    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks a darker stain, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
+    "note": "Hex values are eyeball estimates of how the ship reads in published photographs, not official paint specifications. The only text source opened for PLAN paint is an enthusiast modelling guide (FineScale forum: hull/superstructure FS 36495 light gray, below-waterline hull red, helicopter decks \"Flight Deck Stain\" FS 35164, carrier flight decks FS 37030-class dark \"engine gray\"), reliability C. Pennant-number style, deck markings and weathering are artist guidance not stated in any source opened - verify against photographs before final texturing."
    },
    "distinguishing_features": [
     "Small size",
@@ -1050,15 +1055,6 @@
    "reliability": "A"
   },
   {
-   "id": "csis-chinapower-liaoning",
-   "title": "How does China's first aircraft carrier stack up?",
-   "publisher": "CSIS ChinaPower",
-   "url": "https://chinapower.csis.org/aircraft-carrier/",
-   "accessed": "2026-12-08",
-   "type": "think_tank",
-   "reliability": "A"
-  },
-  {
    "id": "indrastra-liaoning-xia",
    "title": "Analysis: PLAN's Liaoning Aircraft Carrier (David Xia / SinoDefence)",
    "publisher": "IndraStra Global",
@@ -1210,7 +1206,7 @@
    "id": "weaponsystems-jiangkai2",
    "title": "Jiangkai II class (GG04)",
    "publisher": "weaponsystems.net",
-   "url": "https://old.weaponsystems.net/weaponsystem/GG04 - Jiangkai II class.html",
+   "url": "https://old.weaponsystems.net/weaponsystem/GG04%20-%20Jiangkai%20II%20class.html",
    "accessed": "2026-12-08",
    "type": "other",
    "reliability": "C"
@@ -1247,6 +1243,24 @@
    "title": "Paint guide for modern naval vessel models (forum thread)",
    "publisher": "FineScale Modeler forum",
    "url": "https://forum.finescale.com/t/paint-guide-for-modern-naval-vessel-models/238289",
+   "accessed": "2026-12-08",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "navalnews-type003-vs-ford-2021",
+   "title": "China's New Super Carrier: How It Compares To The US Navy's Ford Class",
+   "publisher": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2021/07/chinas-new-super-carrier-how-it-compares-to-the-us-navys-ford-class/",
+   "accessed": "2026-12-08",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "militarywatch-052b-wuhan-2026",
+   "title": "China modernises Type 052B destroyer firepower",
+   "publisher": "Military Watch Magazine",
+   "url": "https://militarywatchmagazine.com/article/china-modernises-type052b-firepower",
    "accessed": "2026-12-08",
    "type": "other",
    "reliability": "C"

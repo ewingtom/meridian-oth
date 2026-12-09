@@ -152,3 +152,31 @@ Totals: 66 figures or claims checked; 59 confirmed. The other 7 are disagreement
 12. **MINOR: sensors on FA18E / F35B / F35C / MH60R / MH60S use US_DATALINK_CEC.** None of these aircraft carry Cooperative Engagement Capability; only the E-2D does. The roster id bundles CEC with Link 16 and TTNT, and each note says it means Link 16 / MADL. If the sim treats this id as CEC (composite fire-control-quality tracking), fighters and helicopters will gain a capability they lack. Recommend a separate Link 16 id. Evidence: https://www.northropgrumman.com/what-we-do/air/e-2d-advanced-hawkeye (CEC is an E-2D feature).
 
 Confirmed with no issue: all F/A-18E/F, EA-18G, F-35B/C and P-8A dimensions, MTOWs, speeds, ceilings, radii, ranges, crews, hardpoint counts and gun rounds; the AIM-174B load and status; NGJ-MB fielding; P-8A sonobuoy count (129) and LRASM carriage (4); MH-60R performance figures, weapon stations and weapon types; F-35 programme-of-record totals (273 + 140 F-35C, 280 F-35B).
+
+## Resolution
+
+Fix pass 2026-12-08. No earlier partial fix was found in the file; every finding was still open. Web access: WebSearch and WebFetch both worked. navy.mil, navair.navy.mil, globalsecurity.org, esd.whs.mil (SAR PDFs), Naval News and USNI News returned 403 to WebFetch, so some figures rest on search-result excerpts. Each note says where that is the case. Validator: 0 errors, 0 warnings.
+
+1. **E-2D E-2C-derived specs: ACCEPTED.** Every figure is now labelled "E-2C FIGURE USED AS E-2D PROXY". The wrong "for the E-2D" attribution is removed.
+   - MTOW, max speed, cruise speed, ceiling, ferry range and endurance were lowered to low confidence with estimate=true.
+   - Length and wingspan were lowered from high to medium. The E-2D keeps the same airframe planform, so these remain close proxies.
+   - Added `armyrecognition-e2d` (C). It prints the same figures under an E-2D heading, but appears to copy them. Also added `wiki-e2d`, which was opened and confirms the "Specifications (E-2C)" heading.
+   - MTOW note: a navy.mil search snippet shows 53,000 lb. The page could not be opened. No official E-2D spec sheet could be reached.
+2. **F-35C LRASM count: ACCEPTED, with caveat.** The count is set to 4 and cites `navalnews-usmc-avplan-2025`. The re-fetch got a 403, so the "four missiles stored externally" wording rests on the judge's reading. The basis also records that flight tests so far carried only two inert missiles on the inboard stations (new source `armyrecognition-f35c-lrasm-2026`). The loadout stays PROJECTED.
+3. **F-35C in_service: ACCEPTED, refreshed.** The value is now 143, the number of deliveries by 27 Sep 2026. The source is AeroCorner citing Lockheed Martin's Q3 2026 10-Q; the 10-Q itself was not opened. min=111, max=143, low confidence, estimate=true. The note says the figure counts deliveries, with losses and test aircraft not subtracted.
+4. **E-2D building_or_planned: ACCEPTED, recorded as range.** Value 75, min 75, max 86, low confidence. The note says this is a programme total, not aircraft still to build.
+   - 75 comes from Wikipedia's E-2D article ("75 planned"; 2014 Navy plan).
+   - 86 is the 2019 validated requirement. It comes from a search excerpt of the DoD SAR (`dod-sar-e2d-2022`); the PDF returned 403.
+   - The note also mentions USNI's 2026 fleet-expansion report.
+5. **FA18E CAP_STD basis: ACCEPTED.** It is reworded as Wikipedia's listed "5x AIM-120 and 4x AIM-9" fighter-escort option. The NAVPLAN attribution is removed. The basis states that AIM-9X is substituted as the current Sidewinder.
+6. **MH60S in_service: ACCEPTED, recorded as range.** Value 256 (TWZ Apr 2025, citing NAVAIR), min 256, max 275, low confidence, estimate=true.
+   - Wikipedia shows 275 is the planned fleet total, not a count of aircraft in service.
+   - The note mentions the unverified "Inventory: 253" navy.mil snippet.
+7. **MH60R Hellfire count: ACCEPTED.** It now cites `wiki-sh60` ("4 Hellfire missiles for ... MH-60R"). The "analyst assumption" wording is removed.
+8. **F-35B/C km/h attribution: ACCEPTED.** The notes now say 1,960 km/h is a rounded Mach 1.6 conversion and that Wikipedia prints 1,976 km/h. The value is unchanged.
+9. **F-35C CAP_EXT basis: ACCEPTED.** It now quotes TWZ, "loaded on its right wing", and says the station is not stated.
+10. **EA-18G AGM-88 proxy: ACCEPTED as a note only.** The roster id US_ARM_AARGMER itself covers AGM-88E. Both AEA loadouts now say the fielded weapon is AGM-88B/E and that AGM-88G should not be assumed. The roster was not changed (out of scope for this file).
+11. **Maverick as a JDAM proxy: ACCEPTED as a note only.** A SIM CAVEAT was added to every FA18E/F35B/F35C loadout that uses US_ASM_MAVERICK. Recommending a US_BOMB_JDAM roster id is left to a roster change, which is out of scope here.
+12. **CEC datalink on fighters and helicopters: ACCEPTED as a note only.** Each US_DATALINK_CEC sensor entry on FA18E/F35B/F35C/MH60R/MH60S now says "NOT CEC": the entry stands for Link 16 only, and the sim must not give these platforms CEC composite tracking. A separate Link 16 roster id is recommended (roster change out of scope).
+
+Totals: 12 accepted (2 of them recorded as ranges: #4, #6; 3 as notes only because of roster constraints: #10 to #12), 0 rejected.

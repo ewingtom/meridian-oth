@@ -1,7 +1,7 @@
 {
   "country": "US",
   "category": "platforms.aircraft",
-  "generated": "2026-12-04",
+  "generated": "2026-12-08",
   "entries": [
     {
       "id": "US_FTR_FA18E",
@@ -201,7 +201,7 @@
         {
           "sensor_id": "US_DATALINK_CEC",
           "count": 1,
-          "note": "Link 16 (MIDS); Block III adds TTNT and the DTP-N processor for networked targeting. Shooter node in NIFC-CA, launching on E-2D or F-35 tracks."
+          "note": "Link 16 (MIDS); Block III adds TTNT and the DTP-N processor for networked targeting. Shooter node in NIFC-CA, launching on E-2D or F-35 tracks. NOT CEC: this aircraft does not carry Cooperative Engagement Capability (the E-2D does); the roster id bundles CEC with Link 16/TTNT and is used here for Link 16 only. The simulation must not give this platform CEC composite-tracking."
         }
       ],
       "armament": [
@@ -261,7 +261,7 @@
               "count": 4
             }
           ],
-          "basis": "Stated: Wikipedia, citing the Navy's NAVPLAN 2024 material, describes a combat-flown configuration of four AIM-9X and five AIM-120 (used against Houthi drones and missiles); the maximum quoted fighter-escort load is seven AIM-120 plus two AIM-9.",
+          "basis": "Stated: Wikipedia's armament list gives '5x AIM-120 and 4x AIM-9' as a fighter-escort option (maximum escort load seven AIM-120 plus two AIM-9). The Sidewinder variant is not specified there; AIM-9X is used as the current fleet Sidewinder (Wikipedia's operational history records AIM-9X shots by F/A-18Es). An earlier note's attribution of this load to NAVPLAN 2024 was unsupported and has been removed.",
           "sources": [
             "wiki-fa18ef"
           ]
@@ -358,7 +358,7 @@
               "count": 2
             }
           ],
-          "basis": "JSOW, JDAM, Paveway and Maverick are in the Navy fact file weapons list (US_ASM_MAVERICK is the roster's reference id for Maverick / LGB / JDAM-class weapons). Counts are an analyst assumption.",
+          "basis": "JSOW, JDAM, Paveway and Maverick are in the Navy fact file weapons list (US_ASM_MAVERICK is the roster's reference id for Maverick / LGB / JDAM-class weapons). Counts are an analyst assumption. SIM CAVEAT: US_ASM_MAVERICK is a roster proxy for GBU-31 JDAM / GBU-12 LGB; Maverick range/seeker/warhead data should not be applied to this load. A separate JDAM id is recommended.",
           "sources": [
             "usna-fa18-factfile"
           ]
@@ -591,7 +591,7 @@
               "count": 2
             }
           ],
-          "basis": "Airforce Technology gives two AGM-88 and two AIM-120 with ALQ-99 low- and high-band pods under the wings/fuselage. The exact pod count (normally up to three, with two external tanks) is an analyst assumption from standard practice; the AIM-120s ride the fuselage shoulder stations.",
+          "basis": "Airforce Technology gives two AGM-88 and two AIM-120 with ALQ-99 low- and high-band pods under the wings/fuselage. The exact pod count (normally up to three, with two external tanks) is an analyst assumption from standard practice; the AIM-120s ride the fuselage shoulder stations. Weapon id note: the roster id US_ARM_AARGMER covers AGM-88E AARGM and AGM-88G AARGM-ER; the fielded Growler weapon is AGM-88B HARM / AGM-88E AARGM (an AGM-88E downed a Houthi Mi-24 in 2024). AGM-88G is not yet confirmed on the Growler, so model the shorter-range AGM-88B/E unless the AARGM-ER is fielded.",
           "sources": [
             "aft-ea18g",
             "wiki-ea18g"
@@ -611,7 +611,7 @@
               "count": 2
             }
           ],
-          "basis": "Observed: VAQ-133 Growlers flew from USS Abraham Lincoln in 2024 with two NGJ-MB pods (US Navy photo published by The Aviationist). Retention of a legacy low-band ALQ-99 on the centreline is an analyst assumption, because the NGJ Low-Band pod is not yet fielded.",
+          "basis": "Observed: VAQ-133 Growlers flew from USS Abraham Lincoln in 2024 with two NGJ-MB pods (US Navy photo published by The Aviationist). Retention of a legacy low-band ALQ-99 on the centreline is an analyst assumption, because the NGJ Low-Band pod is not yet fielded. Weapon id note: the roster id US_ARM_AARGMER covers AGM-88E AARGM and AGM-88G AARGM-ER; the fielded Growler weapon is AGM-88B HARM / AGM-88E AARGM (an AGM-88E downed a Houthi Mi-24 in 2024). AGM-88G is not yet confirmed on the Growler, so model the shorter-range AGM-88B/E unless the AARGM-ER is fielded.",
           "sources": [
             "aviationist-vaq133-ngj-2024",
             "navalnews-ngjmb-ioc-2025",
@@ -646,16 +646,18 @@
       "role": "Single-seat, single-engine low-observable carrier strike fighter with a larger folding wing, strengthened gear and the largest internal fuel load of the F-35 family. In the air wing it is the penetrating strike aircraft and, above all, the forward passive/active sensor that finds and tracks targets for other shooters.",
       "status": {
         "in_service": {
-          "value": 111,
+          "value": 143,
           "unit": "count",
-          "min": 90,
+          "min": 111,
           "confidence": "low",
           "estimate": true,
           "sources": [
+            "aerocorner-f35-built-2026",
             "aviationist-100th-f35c-2024",
             "crs-r48304"
           ],
-          "note": "Dated figures only. CRS: 90 F-35Cs in US service as of July 2024. Lockheed Martin announced the 100th F-35C delivery in December 2024; the F-16.net database cited by The Aviationist counted 111 delivered by then (Navy and Marine Corps together; the Marines held 52 F-35C in early 2025). Deliveries have continued through 2025-2026, so the December 2026 inventory is higher; no reliable current count was found."
+          "note": "DELIVERIES, not an in-service count. 143 F-35Cs delivered by 27 September 2026 (AeroCorner citing Lockheed Martin's Q3 2026 Form 10-Q; the filing itself was not opened). Earlier dated figures: 90 in US service July 2024 (CRS); about 100-111 delivered by December 2024 (Lockheed Martin / F-16.net via The Aviationist). Navy and Marine Corps together (the Marines held 52 in early 2025). Losses and test aircraft are not subtracted, so the operational inventory in December 2026 is somewhat below 143; min 111 is the last pre-2025 count.",
+          "max": 143
         },
         "building_or_planned": {
           "value": 413,
@@ -717,7 +719,7 @@
             "crs-r48304",
             "wiki-f35"
           ],
-          "note": "Mach 1.6 (Lockheed Martin, CRS); the km/h value is Wikipedia's conversion at altitude. Achievable with a full internal weapon load."
+          "note": "Mach 1.6 (Lockheed Martin, CRS); 1,960 km/h is a rounded Mach 1.6 conversion at altitude. Wikipedia prints 1,976 km/h (Mach 1.6 at high altitude) and 1,296 km/h (Mach 1.06) at sea level. Achievable with a full internal weapon load."
         },
         "cruise_speed_kmh": {
           "value": null,
@@ -813,7 +815,7 @@
         {
           "sensor_id": "US_DATALINK_CEC",
           "count": 1,
-          "note": "MADL low-probability-of-intercept link between F-35s plus Link 16 (AN/ASQ-242 CNI suite); acts as a forward sensor node for NIFC-CA style engagements."
+          "note": "MADL low-probability-of-intercept link between F-35s plus Link 16 (AN/ASQ-242 CNI suite); acts as a forward sensor node for NIFC-CA style engagements. NOT CEC: this aircraft does not carry Cooperative Engagement Capability (the E-2D does); the roster id bundles CEC with Link 16/TTNT and is used here for Link 16 only. The simulation must not give this platform CEC composite-tracking."
         }
       ],
       "armament": [
@@ -848,7 +850,7 @@
               "count": 2
             }
           ],
-          "basis": "Standard internal load of two AIM-120 plus two 2,000-lb class JDAM (GBU-31), the most common F-35 munition as of 2022 (Wikipedia; outboard internal stations rated to 2,500 lb on the F-35A/C). US_ASM_MAVERICK is the roster's reference id for JDAM / laser-guided bombs.",
+          "basis": "Standard internal load of two AIM-120 plus two 2,000-lb class JDAM (GBU-31), the most common F-35 munition as of 2022 (Wikipedia; outboard internal stations rated to 2,500 lb on the F-35A/C). US_ASM_MAVERICK is the roster's reference id for JDAM / laser-guided bombs. SIM CAVEAT: US_ASM_MAVERICK is a roster proxy for GBU-31 JDAM / GBU-12 LGB (the F-35 does not carry Maverick); Maverick range/seeker/warhead data should not be applied to this load. A separate JDAM id is recommended.",
           "sources": [
             "wiki-f35"
           ]
@@ -882,7 +884,7 @@
               "count": 2
             }
           ],
-          "basis": "Observed: an F-35C aboard USS Carl Vinson with a live AIM-9X on an outer wing rail in April 2025, when Navy F-35Cs were shooting down Houthi drones (The War Zone). Count of two AIM-9X is the rail maximum, assumed.",
+          "basis": "Observed: an F-35C aboard USS Carl Vinson 'with a live AIM-9X Sidewinder missile loaded on its right wing' in April 2025, when Navy F-35Cs were shooting down Houthi drones (The War Zone; the station is not stated). Count of two AIM-9X (one per wing) is an analyst assumption.",
           "sources": [
             "twz-f35c-drones-2025",
             "wiki-f35"
@@ -895,15 +897,17 @@
           "weapons": [
             {
               "weapon_id": "US_ASM_LRASM",
-              "count": 2
+              "count": 4
             },
             {
               "weapon_id": "US_AAM_AIM120",
               "count": 2
             }
           ],
-          "basis": "LRASM is too large for the bays and is being certified for external carriage: an F-35C flight test was photographed in September 2025, and Naval News reported in December 2026 that work to equip the F-35 was still ongoing. Count of two (inner wing stations) is an analyst assumption. External carriage gives up low observability.",
+          "basis": "LRASM is too large for the bays and is carried externally. Count of FOUR follows the Marine Corps 2025 Aviation Plan as reported by Naval News ('LRASM C-1 is set to reach EOC in FY2026 with four missiles stored externally'; quoted by the database judge, page returned 403 on re-check). Flight testing so far has carried only two inert missiles on the inboard wing stations (September 2024 captive carry; first flight-science phase completed April 2026, Army Recognition), so two is the demonstrated load and four the planned one. Naval News reported in December 2026 that F-35 integration work was still ongoing: PROJECTED, not confirmed fielded. External carriage gives up low observability.",
           "sources": [
+            "navalnews-usmc-avplan-2025",
+            "armyrecognition-f35c-lrasm-2026",
             "navalnews-p8-lrasm-flight-2025",
             "navalnews-lrasm-500-2026"
           ]
@@ -926,7 +930,9 @@
         "navalnews-cvw2-awotf-2024",
         "gao-25-107632",
         "gao-26-108113",
-        "breakingdefense-f35-block4-2025"
+        "breakingdefense-f35-block4-2025",
+        "aerocorner-f35-built-2026",
+        "armyrecognition-f35c-lrasm-2026"
       ]
     },
     {
@@ -1012,7 +1018,7 @@
             "crs-r48304",
             "wiki-f35"
           ],
-          "note": "Mach 1.6 (Lockheed Martin, CRS); km/h is Wikipedia's conversion at altitude."
+          "note": "Mach 1.6 (Lockheed Martin, CRS); 1,960 km/h is a rounded Mach 1.6 conversion at altitude. Wikipedia prints 1,976 km/h (Mach 1.6 at high altitude) and 1,296 km/h (Mach 1.06) at sea level."
         },
         "cruise_speed_kmh": {
           "value": null,
@@ -1106,7 +1112,7 @@
         {
           "sensor_id": "US_DATALINK_CEC",
           "count": 1,
-          "note": "MADL and Link 16 (AN/ASQ-242 CNI suite)."
+          "note": "MADL and Link 16 (AN/ASQ-242 CNI suite). NOT CEC: this aircraft does not carry Cooperative Engagement Capability (the E-2D does); the roster id bundles CEC with Link 16/TTNT and is used here for Link 16 only. The simulation must not give this platform CEC composite-tracking."
         }
       ],
       "armament": [
@@ -1141,7 +1147,7 @@
               "count": 2
             }
           ],
-          "basis": "Two AIM-120 plus two 1,000-lb class guided bombs; the F-35B's outboard internal stations are limited to 1,500 lb (Wikipedia), so it cannot carry 2,000-lb weapons internally. US_ASM_MAVERICK is the roster's reference id for JDAM / laser-guided bombs.",
+          "basis": "Two AIM-120 plus two 1,000-lb class guided bombs; the F-35B's outboard internal stations are limited to 1,500 lb (Wikipedia), so it cannot carry 2,000-lb weapons internally. US_ASM_MAVERICK is the roster's reference id for JDAM / laser-guided bombs. SIM CAVEAT: US_ASM_MAVERICK is a roster proxy for GBU-31 JDAM / GBU-12 LGB (the F-35 does not carry Maverick); Maverick range/seeker/warhead data should not be applied to this load. A separate JDAM id is recommended.",
           "sources": [
             "wiki-f35"
           ]
@@ -1214,12 +1220,17 @@
           "note": "No reliable current US Navy inventory figure was found. Indicators: Northrop Grumman says 70 E-2Ds are 'supporting global operations' (a figure that appears to include Japan's aircraft) and that the E-2D equips eight of the nine deployable US Navy squadrons (May 2025), with the last E-2C squadron converting in 2027. GlobalSecurity cites 37 delivered at around 2019 against an original programme of record of 75. For force-generation purposes: five aircraft per carrier air wing."
         },
         "building_or_planned": {
-          "value": null,
+          "value": 75,
           "unit": "count",
+          "min": 75,
+          "max": 86,
           "confidence": "low",
-          "estimate": true,
-          "sources": [],
-          "note": "Production line active (US Navy plus Japan and three aircraft for France); the current US programme-of-record total was not found in the sources opened."
+          "estimate": false,
+          "sources": [
+            "wiki-e2d",
+            "dod-sar-e2d-2022"
+          ],
+          "note": "PROGRAMME TOTAL, not aircraft still to build. Wikipedia (E-2D article) cites a 2014 Navy plan 'requiring the acquisition of 75 total E-2Ds' and calls the 46th aircraft one 'out of 75 planned'. A search-result excerpt of the DoD Selected Acquisition Reports (PDF not openable, 403) says a July 2019 requirements review validated a requirement to procure 86 aircraft (US Navy; Japan's nine are separate). USNI News (Aug 2026, headline only seen) reports the Navy 'plans to expand' the fleet after resuming E-2D buys in FY2026, and three Block II aircraft were ordered in July 2026. Current deliveries vs. the total are not established; GlobalSecurity (cited in the file) also gives the original 75 but could not be re-opened (403)."
         },
         "first_commissioned": 2014,
         "fleets": "Airborne Command and Control (VAW) squadrons, one per carrier air wing (five E-2D each), e.g. VAW-113 (CVW-2, USS Carl Vinson), VAW-124 (embarked in USS Gerald R. Ford in 2023), VAW-125.",
@@ -1231,24 +1242,26 @@
           "unit": "m",
           "min": 17.5,
           "max": 17.6,
-          "confidence": "high",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
             "wiki-e2",
-            "usna-e2-factfile"
+            "usna-e2-factfile",
+            "armyrecognition-e2d"
           ],
-          "note": "57 ft 8.75 in (17.60 m) per Wikipedia; the Navy fact file gives 57 ft 6 in (17.5 m)."
+          "note": "E-2C FIGURE USED AS E-2D PROXY. 57 ft 8.75 in (17.60 m) is in Wikipedia's block headed 'Specifications (E-2C)' (both the Grumman E-2 and E-2D articles); the Navy fact-file text (E-2C) gives 57 ft 6 in (17.5 m). Army Recognition attributes 17.53 m to the E-2D. The E-2D keeps the E-2C airframe planform, so the length is a close proxy; the refuelling probe on later E-2Ds is not reflected. No Navy/NAVAIR E-2D spec sheet could be opened (navy.mil and navair.navy.mil returned 403)."
         },
         "wingspan_m": {
           "value": 24.56,
           "unit": "m",
-          "confidence": "high",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
             "wiki-e2",
-            "usna-e2-factfile"
+            "usna-e2-factfile",
+            "armyrecognition-e2d"
           ],
-          "note": "80 ft 7 in in both sources (the fact-file text's metric conversion of '28 meters' is an error). Rotodome diameter 24 ft (7.3 m)."
+          "note": "E-2C FIGURE USED AS E-2D PROXY. 80 ft 7 in in the Wikipedia 'Specifications (E-2C)' block and the Navy E-2C fact-file text (whose '28 meters' conversion is an error); Army Recognition gives 24.56 m for the E-2D. Same wing on both variants. Rotodome diameter 24 ft (7.3 m)."
         },
         "mtow_kg": {
           "value": 26083,
@@ -1256,12 +1269,13 @@
           "min": 23850,
           "max": 26083,
           "confidence": "low",
-          "estimate": false,
+          "estimate": true,
           "sources": [
             "wiki-e2",
-            "usna-e2-factfile"
+            "usna-e2-factfile",
+            "armyrecognition-e2d"
           ],
-          "note": "57,500 lb (Wikipedia, for the E-2D). The Navy fact-file text, written for the E-2C, gives 53,000 lb (printed as 23,850 kg) maximum gross take-off."
+          "note": "E-2C FIGURE USED AS E-2D PROXY. 57,500 lb is in Wikipedia's 'Specifications (E-2C)' block, not an E-2D figure (an earlier version of this note wrongly said 'for the E-2D'). Army Recognition repeats 57,500 lb (26,082 kg) under an E-2D heading, apparently copied. The Navy fact-file text (E-2C) gives 53,000 lb (printed as 23,850 kg); a search snippet of the current navy.mil E-2 fact file also shows 53,000 lb, but that page could not be opened (403). The E-2D, with new engines, avionics, APY-9 and an IFR probe, is likely somewhat heavier than either figure; no official E-2D MTOW was found."
         }
       },
       "performance": {
@@ -1270,36 +1284,38 @@
           "unit": "km/h",
           "min": 552,
           "max": 648,
-          "confidence": "medium",
-          "estimate": false,
+          "confidence": "low",
+          "estimate": true,
           "sources": [
             "wiki-e2",
-            "usna-e2-factfile"
+            "usna-e2-factfile",
+            "armyrecognition-e2d"
           ],
-          "note": "350 kn (Wikipedia). Navy fact file: '300+ knots (552 km/h)'."
+          "note": "E-2C FIGURES USED AS E-2D PROXY. 350 kn from Wikipedia's 'Specifications (E-2C)' block (repeated by Army Recognition as 648 km/h for the E-2D). Navy E-2C fact file: '300+ knots (552 km/h)'. No official E-2D figure found."
         },
         "cruise_speed_kmh": {
           "value": 474,
           "unit": "km/h",
           "confidence": "low",
-          "estimate": false,
+          "estimate": true,
           "sources": [
             "wiki-e2"
           ],
-          "note": "256 kn (Wikipedia)."
+          "note": "E-2C FIGURE USED AS E-2D PROXY: 256 kn from Wikipedia's 'Specifications (E-2C)' block. No E-2D figure found."
         },
         "ceiling_m": {
           "value": 10577,
           "unit": "m",
           "min": 9100,
           "max": 10577,
-          "confidence": "medium",
-          "estimate": false,
+          "confidence": "low",
+          "estimate": true,
           "sources": [
             "wiki-e2",
-            "usna-e2-factfile"
+            "usna-e2-factfile",
+            "armyrecognition-e2d"
           ],
-          "note": "34,700 ft (Wikipedia); the Navy fact file gives 30,000 ft (9,100 m). Normal radar-station altitude is lower (not published)."
+          "note": "E-2C FIGURES USED AS E-2D PROXY. 34,700 ft from Wikipedia's 'Specifications (E-2C)' block; Navy E-2C fact file 30,000 ft (9,100 m). Army Recognition gives 'about 34,000 ft' for the E-2D and an operating band of 25,000-35,000 ft. Normal radar-station altitude is not published."
         },
         "combat_radius_km": {
           "value": null,
@@ -1313,24 +1329,25 @@
           "value": 2708,
           "unit": "km",
           "confidence": "low",
-          "estimate": false,
+          "estimate": true,
           "sources": [
-            "wiki-e2"
+            "wiki-e2",
+            "armyrecognition-e2d"
           ],
-          "note": "1,462 nmi (Wikipedia)."
+          "note": "E-2C FIGURE USED AS E-2D PROXY: 1,462 nmi from Wikipedia's 'Specifications (E-2C)' block (repeated by Army Recognition for the E-2D, 'extended via aerial refueling')."
         },
         "endurance_h": {
           "value": 6,
           "unit": "h",
           "min": 6,
           "max": 8,
-          "confidence": "medium",
-          "estimate": false,
+          "confidence": "low",
+          "estimate": true,
           "sources": [
             "wiki-e2",
             "ng-e2d-elevating"
           ],
-          "note": "6 hours from a carrier, 8 hours land-based (Wikipedia). Northrop Grumman says aerial refuelling extends endurance to 'more than eight hours'; crew fatigue then becomes the limit."
+          "note": "6 h from a carrier / 8 h land-based are E-2C figures (Wikipedia 'Specifications (E-2C)' block) used as an unrefuelled E-2D proxy. Northrop Grumman (E-2D-specific) says aerial refuelling extends endurance to 'more than eight hours'."
         },
         "propulsion": "2 x Rolls-Royce (Allison) T56-A-427A turboprops, 5,100 shp each"
       },
@@ -1386,7 +1403,10 @@
         "gs-e2d",
         "wiki-e2",
         "wiki-apy9",
-        "wiki-cvw"
+        "wiki-cvw",
+        "armyrecognition-e2d",
+        "wiki-e2d",
+        "dod-sar-e2d-2022"
       ]
     },
     {
@@ -1879,7 +1899,7 @@
         {
           "sensor_id": "US_DATALINK_CEC",
           "count": 1,
-          "note": "Link 16 plus the AN/SRQ-4 Hawklink / AN/ARQ-59 common data link, which links the helicopter's sensors to its parent ship."
+          "note": "Link 16 plus the AN/SRQ-4 Hawklink / AN/ARQ-59 common data link, which links the helicopter's sensors to its parent ship. NOT CEC: this aircraft does not carry Cooperative Engagement Capability (the E-2D does); the roster id bundles CEC with Link 16/TTNT and is used here for Link 16 only. The simulation must not give this platform CEC composite-tracking."
         }
       ],
       "armament": [
@@ -1924,10 +1944,11 @@
               "count": 4
             }
           ],
-          "basis": "Hellfire, APKWS guided rockets and crew-served .50-cal / 7.62 mm guns are the listed MH-60R weapons (Lockheed Martin sell sheet). The count of four (one four-rail launcher) is an ANALYST ASSUMPTION; the sources opened do not state the maximum Hellfire load.",
+          "basis": "Hellfire, APKWS guided rockets and crew-served .50-cal / 7.62 mm guns are the listed MH-60R weapons (Lockheed Martin sell sheet). Count of four (one four-rail launcher) is stated by Wikipedia's SH-60 specifications: '4 Hellfire missiles for SH-60B and HH-60H and MH-60R' (8 for MH-60S Block III).",
           "sources": [
             "lm-mh60r-sellsheet-2025",
-            "aft-mh60r"
+            "aft-mh60r",
+            "wiki-sh60"
           ]
         },
         {
@@ -1966,14 +1987,18 @@
       "role": "Multi-mission utility and sea-combat helicopter: vertical replenishment, plane guard and search and rescue, combat search and rescue and special-warfare support, anti-surface warfare against small craft, and limited airborne mine countermeasures. It has no ASW sensors. The schema type HELO_ATTACK is the nearest available code for its armed role; it is not a dedicated attack helicopter.",
       "status": {
         "in_service": {
-          "value": 275,
+          "value": 256,
           "unit": "count",
-          "confidence": "medium",
-          "estimate": false,
+          "min": 256,
+          "max": 275,
+          "confidence": "low",
+          "estimate": true,
           "sources": [
-            "navtech-mh60s"
+            "twz-mh60-replacement-2025",
+            "navtech-mh60s",
+            "wiki-sh60"
           ],
-          "note": "'The US Navy operates 275 MH-60S helicopters' (Naval Technology, undated statement). Carrier HSC squadrons were cut from eight to five aircraft in 2023 (Wikipedia), which may indicate a smaller active fleet today."
+          "note": "The War Zone (8 April 2025): 'The Navy has 270 MH-60Rs and 256 MH-60Ss in inventory, according to NAVAIR's website', adding it is unclear whether those figures are current. 275 is the planned MH-60S fleet total (Wikipedia: 'will total a fleet of 275 aircraft'), which Naval Technology states, undated, as the number operated. A search snippet of a navy.mil fact file shows 'Inventory: 253' (page not openable). Carrier HSC squadrons were cut from eight to five aircraft in 2023, so the active fleet may be smaller."
         },
         "building_or_planned": {
           "value": null,
@@ -2119,7 +2144,7 @@
         {
           "sensor_id": "US_DATALINK_CEC",
           "count": 1,
-          "note": "Link 16 (shares the MH-60R's common cockpit and avionics)."
+          "note": "Link 16 (shares the MH-60R's common cockpit and avionics). NOT CEC: this aircraft does not carry Cooperative Engagement Capability (the E-2D does); the roster id bundles CEC with Link 16/TTNT and is used here for Link 16 only. The simulation must not give this platform CEC composite-tracking."
         }
       ],
       "armament": [],
@@ -2177,7 +2202,8 @@
         "wiki-cvw",
         "gs-ch60s",
         "gs-sh60r",
-        "navalnews-apkws-cuas-2026"
+        "navalnews-apkws-cuas-2026",
+        "twz-mh60-replacement-2025"
       ]
     }
   ],
@@ -2776,6 +2802,64 @@
       "url": "https://www.globalsecurity.org/military/systems/aircraft/ch-60.htm",
       "accessed": "2026-12-04",
       "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrecognition-e2d",
+      "title": "E-2D Advanced Hawkeye (specifications and technical data)",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/military-products/navy/naval-aircraft/e-2d-advanced-hawkeye",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-e2d",
+      "title": "Northrop Grumman E-2D Advanced Hawkeye",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-2D_Advanced_Hawkeye",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "dod-sar-e2d-2022",
+      "title": "E-2D Advanced Hawkeye (E-2D AHE) Selected Acquisition Report, December 2022",
+      "publisher": "Office of the Secretary of Defense (Selected Acquisition Report, FOIA reading room)",
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/Selected_Acquisition_Reports/FY_2022_SARS/E-2D%20AHE_SAR_DEC_2022_final.pdf",
+      "published": "2022-12-31",
+      "accessed": "2026-12-08",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "aerocorner-f35-built-2026",
+      "title": "Lockheed Has Delivered 1,387 F-35s (citing Lockheed Martin Form 10-Q, Q3 2026)",
+      "publisher": "AeroCorner",
+      "url": "https://aerocorner.com/blog/how-many-f-35s-have-been-built/",
+      "published": "2026-10",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "armyrecognition-f35c-lrasm-2026",
+      "title": "U.S. Navy F-35C completes first LRASM flight tests for long-range anti-ship strike",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/news/aerospace-news/2026/u-s-navy-f-35c-completes-first-lrasm-flight-tests-for-long-range-anti-ship-strike",
+      "published": "2026-06",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-mh60-replacement-2025",
+      "title": "Navy MH-60 Seahawk Replacement Will Leverage Army's Future Vertical Lift Tiltrotor Plans",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/navy-mh-60-seahawk-replacement-will-leverage-armys-future-vertical-lift-tiltrotor-plans",
+      "published": "2025-04-08",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
       "reliability": "B"
     }
   ]

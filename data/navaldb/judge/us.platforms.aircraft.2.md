@@ -166,3 +166,32 @@ About 68 figures checked; 65 confirmed, 3 disagree.
 - Inventories: MQ-4C about 19, B-1B 44, B-52H 75, B-2 19, F-15E about 214.
 
 Calibration is generally good. Derived counts are marked estimate, and Wikipedia-only figures are kept at low. B-1B `in_service` at high is acceptable, because two 2026 A&SF articles agree on 44.
+
+## Resolution
+
+Fix pass on 2026-12-08. The file had not been touched by an earlier fix pass, so every finding below was still open. Web research used WebSearch and WebFetch. Some pages returned HTTP 403: USNI, Naval News, EDR, edwards.af.mil and northropgrumman press pages. Where that happened, an accessible page that repeats the same statement was used instead. The validator reports 0 errors and 0 warnings after the fixes.
+
+- **F1 (B-1B combat_radius_km): accepted.** I re-opened the Wikipedia specifications. They give a range of 5,100 nmi / 9,400 km clean and 4,100 nmi / 7,600 km with a 37,000 lb load, and a separate "combat range" of 2,993 nmi / 5,543 km. The value is now 3,800 km, derived as half the loaded range. min is 2,770 km, which assumes the 5,543 km "combat range" is a round trip. max is 4,700 km, half the clean range. The datum is marked low and estimate=true, and the note gives the derivation and says the 5,543 km figure is no longer stored as a radius.
+- **F2 (F-15EX building_or_planned): accepted.** The value is now 267 (min 129, max 268), confidence low. Wikipedia states both figures: "In the proposed budget for FY2026 ... bringing the total to 129" and "As of March 2026 ... 267 total". Its operators list says 268. The note gives the full history: 144 / 80 / 104 / 98 / 129 / 267. The 98 is attributed to A&SF and the 129 to Wikipedia.
+- **F3 (F-15EX in_service): accepted.** min 17 and max 22 added. The note explains that the same Wikipedia page gives two counts and neither is dated.
+- **F4 (B-1B unsupported claims): accepted.** I found real sources for each claim:
+  - A&SF of 24 Apr 2026 (https://www.airandspaceforces.com/air-force-plans-to-fly-b-1s-b-2s-through-2037/) states "through 2037" and "$342 million on B-1 modernization from 2027 to 2031".
+  - CRS IF12945 (31 Jul 2026) says the FY2026 NDAA Section 146 "extends to 2030 a prior prohibition on reductions to the B-1B fleet". The status note now says this instead of the earlier "barred further retirements" wording.
+  - The Venezuela strikes in January 2026 are stated on the Wikipedia B-1 page, which the entry already cites. They are now attributed to it in the note.
+  - The "six of 61 combat-ready in 2019" figure was not on any page. It has been replaced with Wikipedia's actual figures for August 2019: 6 fully mission capable, 15 in depot, 39 under repair.
+
+  Two new source records were added for this finding.
+- **F5 (MQ-4C "weapon-relevant accuracy"): accepted.** The claim is now attributed to Northrop Grumman's September 2024 release, as carried by SatNews (new source). That article contains "with weapon relevant accuracy and at a survivable range over a high-sea state environment". The note now marks it as a manufacturer claim from a flying-test-bed demonstration, with no independent assessment.
+- **F6 (Super Hornet 450 to 700+ nmi): accepted.** Wikipedia's MQ-25 article supports it: Vice Adm. Mike Shoemaker said the MQ-25 could extend the Super Hornet's 450 nmi radius to beyond 700 nmi. The note now attributes the figure to him and to Wikipedia (source `wiki-mq-25-stingray`, already in the entry) and marks it as a projection.
+- **F7 (104 built): accepted.** Now reads "100 B-1B built ... plus four B-1A prototypes", with Wikipedia added to that datum's sources.
+- **F8 (CMV-22B tanker statement): accepted, reworded.** The supporting source is The Aviationist of 2 May 2025 (new source). There NAVAIR says the programme office has "no requirement at this time" for the V-22 aerial-refuelling system, and the article says the MV-22B won't get it. The note now quotes this and says it concerns the MV-22B kit.
+- **F9 (B-52 crash date): accepted.** 15 June 2026 is kept. The Aviationist's same-day report of 15 June 2026 (new source) supports it. The note now records that the A&SF caption says 29 June, and that the 60-0061 tail number was unconfirmed in early reporting.
+- **F10 (hardpoints semantics): partly accepted.**
+  - Every `hardpoints` note in the file now starts with the same field-meaning statement: the value is a count of carriage positions as described in the note, and is not uniform across entries. Each note then says what is counted: B-1B external hardpoints, B-2 bays, B-52H missile positions on pylons plus the rotary launcher.
+  - B-2 confidence has been lowered from high to medium, because the count is of bays, not stations.
+  - F-15E stays null. No single station total was found: the Wikipedia specification lists "4 wing pylons, fuselage pylons, bomb racks on CFTs", and the design section gives six CFT hardpoints. The note records these figures and the F-15EX "up to 25".
+  - Changing values to pylon counts was not done, because the opened sources give no B-52 pylon count.
+- **F11 (CMV-22B type TRANSPORT): rejected for this file, flagged.** No existing type code fits a COD transport, and relabelling it as TANKER or UAV would be wrong. This pass is not allowed to edit SCHEMA.md. Recommendation: add `TRANSPORT` (or `COD`) to the SCHEMA.md type list.
+- **F12 (US_ASM_MAVERICK used for JDAM): rejected for this file, flagged.** roster.json has no JDAM id; the roster defines US_ASM_MAVERICK as "AGM-65F Maverick and laser-guided bombs / JDAM (reference)". The loadout basis already says the B-1B does not carry Maverick. This pass cannot edit roster.json. Recommendation: add a dedicated `US_BOMB_JDAM` id to roster.json and repoint this loadout.
+
+Five new source records were added: asf-b1-b2-through-2037-2026, crs-if12945-2026, satnews-triton-arctic-2024, aviationist-v22-restrictions-2025, aviationist-b52-edwards-crash-2026.

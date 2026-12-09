@@ -63,7 +63,7 @@
     {
      "name": "Arkhangelsk",
      "pennant": "K-564",
-     "note": "Commissioned 27 December 2024; Northern Fleet. RussianShips.info gives the tactical number as K-562."
+     "note": "Commissioned 27 December 2024 per Wikipedia; 26 December 2024 per RussianShips.info; Northern Fleet. RussianShips.info gives the tactical number as K-562."
     },
     {
      "name": "Perm",
@@ -300,18 +300,20 @@
      "weapon_id": "RU_LACM_3M14",
      "launcher": "SM-346 (3R-14V) vertical silos",
      "rounds": {
-      "value": 40,
+      "value": 32,
       "unit": "count",
       "min": 32,
       "max": 40,
       "confidence": "medium",
       "estimate": true,
       "sources": [
-       "rusi-yasen-m-2021",
+       "hisutton-russian-sub-forces-2018",
+       "armyrec-ssn-replacement-2026",
        "oni-russian-navy-2015",
+       "rusi-yasen-m-2021",
        "twz-kazan-commissioned-2021"
       ],
-      "note": "Maximum if all eight silos carry Kalibr at five per silo (RUSI; TWZ 'up to 40'); ONI lists 32."
+      "note": "All-Kalibr load. Covert Shores 2018: the first boat's launcher takes five Kalibr or three Oniks, while later boats get a 'slightly smaller system' taking 'four of either' (8 x 4 = 32); Army Recognition (2026) gives 'up to 32 cruise missiles' from eight modules; ONI lists 32. The maximum of 40 is RUSI's five Kalibr per cell (stated in its article on Kazan) and Wikipedia's infobox; TWZ's 'up to 40' refers to Severodvinsk, not the 885M."
      },
      "note": "Shares the eight silos with Oniks/Tsirkon; also launchable from the torpedo tubes."
     },
@@ -319,17 +321,18 @@
      "weapon_id": "RU_ASM_3M54",
      "launcher": "SM-346 (3R-14V) vertical silos",
      "rounds": {
-      "value": 40,
+      "value": 32,
       "unit": "count",
       "min": 32,
       "max": 40,
       "confidence": "low",
       "estimate": true,
       "sources": [
+       "hisutton-russian-sub-forces-2018",
        "rusi-yasen-m-2021",
        "russianships-pr885"
       ],
-      "note": "Same canister geometry as 3M14; shares the silos. Mix not public."
+      "note": "Same canister geometry as 3M14; shares the silos, mix not public. 32 at four per silo for post-Severodvinsk boats (Covert Shores 2018); 40 at five per cell per RUSI."
      },
      "note": "Anti-ship Kalibr (3M54K); shares the silos."
     },
@@ -348,7 +351,7 @@
        "hisutton-russian-sub-forces-2018",
        "wiki-yasen-class"
       ],
-      "note": "Maximum if all silos carry Oniks: four per silo per RUSI (32); Covert Shores 2018 gives three per silo (24)."
+      "note": "Maximum if all silos carry Oniks: four per silo (RUSI; Covert Shores 2018 for boats after Severodvinsk) = 32. The minimum of 24 is Wikipedia's body text ('32 Kalibr or 24 Oniks'); Covert Shores' three Oniks per launcher applies to the first boat, Severodvinsk, only."
      },
      "note": "Shares the silos. Kazan test-fired Oniks and Kalibr before commissioning."
     },
@@ -361,11 +364,15 @@
       "confidence": "low",
       "estimate": true,
       "sources": [
-       "wiki-yasen-class"
+       "wiki-yasen-class",
+       "rusi-yasen-m-2021",
+       "hisutton-russian-sub-forces-2018"
       ],
-      "note": "Wikipedia: four per silo, 32 total. No better source for the per-silo figure."
+      "note": "Wikipedia infobox: four per silo, 32 total. No primary per-silo figure for Tsirkon; it is assumed to load like Oniks, for which 24-32 per boat is reported (Wikipedia body '24 Oniks'; RUSI four per cell = 32).",
+      "min": 24,
+      "max": 32
      },
-     "note": "Tsirkon. The Kremlin described Perm (commissioned 27 November 2026) as the first submarine with Tsirkon as standard armament; Army Recognition states integration on the class from 2024-2025. Treat earlier boats' Tsirkon capability as probable but less certain."
+     "note": "Tsirkon. The Kremlin described Perm (commissioned 27 November 2026) as the first submarine with Tsirkon as standard armament (Army Recognition, Baird Maritime); Army Recognition says the configurations of earlier boats are unconfirmed. Treat earlier boats' Tsirkon capability as possible but unconfirmed."
     },
     {
      "weapon_id": "RU_TORP_UGST",
@@ -784,9 +791,12 @@
       "confidence": "low",
       "estimate": true,
       "sources": [
-       "wiki-yasen-class"
+       "wiki-yasen-class",
+       "hisutton-russian-sub-forces-2018"
       ],
-      "note": "Four per silo per Wikipedia; no better source."
+      "note": "Wikipedia infobox: four per silo, 32 total. Tsirkon is assumed to load like Oniks; Covert Shores 2018 gives three Oniks per launcher on Severodvinsk (24), so the range spans 24-32.",
+      "min": 24,
+      "max": 32
      },
      "note": "Severodvinsk was the submarine trials platform for Tsirkon: two test launches on 4 October 2021, one surfaced and one submerged, in the White Sea (TASS via Wikipedia). Operational load-out on this hull is unconfirmed."
     },
@@ -1013,7 +1023,7 @@
     "displacement_full_t": {
      "value": 19400,
      "unit": "t",
-     "min": 18300,
+     "min": 16400,
      "max": 25650,
      "confidence": "medium",
      "estimate": true,
@@ -1025,7 +1035,7 @@
       "nti-cns-949a-2011",
       "navaltech-oscar"
      ],
-     "note": "Submerged displacement is badly disputed. About 19,250-19,400 t per RussianShips.info, Wikipedia and Army Recognition; 18,300 t per Jane's (as relayed by CNS/NTI); 24,000 t per Naval Technology and FAS's upper figure; 25,650 t per the Russian reference books used by CNS/NTI. The 24,000 t figure is the most widely repeated in the press."
+     "note": "Submerged displacement is badly disputed. About 19,250-19,400 t per RussianShips.info, Wikipedia and Army Recognition; 18,300 t per Jane's (as relayed by CNS/NTI); 24,000 t per Naval Technology and FAS's upper figure; 25,650 t per the Russian reference books used by CNS/NTI. The 24,000 t figure is the most widely repeated in the press. FAS's range for 949A starts at 16,400 t, recorded as the minimum; Wikipedia's 16,500 t is the Oscar I figure."
     },
     "displacement_surfaced_t": {
      "value": 14700,
@@ -1040,7 +1050,7 @@
       "russianships-pr949",
       "nti-cns-949a-2011"
      ],
-     "note": "14,700 t (FAS upper figure, Wikipedia full load), 14,820 t (RussianShips.info), 15,100 t (CNS/NTI), 13,900 t (Jane's via CNS/NTI)."
+     "note": "14,700 t (FAS upper figure, Wikipedia full load), 14,820 t (RussianShips.info), 15,100 t (CNS/NTI), 13,900 t (Jane's via CNS/NTI). Wikipedia's 12,500 t is the Oscar I (949) figure and is not used for 949A."
     }
    },
    "performance": {
@@ -1108,7 +1118,7 @@
     "test_depth_m": {
      "value": 600,
      "unit": "m",
-     "min": 500,
+     "min": 300,
      "max": 600,
      "confidence": "medium",
      "estimate": true,
@@ -1119,7 +1129,7 @@
       "russianships-pr949",
       "fas-949"
      ],
-     "note": "600 m maximum per Naval Technology, CNS/NTI, Army Recognition and Wikipedia. RussianShips.info gives 420 m operating / 500 m maximum; FAS says '300-600 meters by various estimates'."
+     "note": "600 m maximum per Naval Technology, CNS/NTI, Army Recognition and Wikipedia. RussianShips.info gives 420 m operating / 500 m maximum; FAS says '300-600 meters by various estimates', recorded as the minimum."
     },
     "endurance_days": {
      "value": 120,
@@ -1144,7 +1154,7 @@
       "unit": "count",
       "min": 6,
       "max": 8,
-      "confidence": "high",
+      "confidence": "medium",
       "estimate": false,
       "sources": [
        "russianships-pr949",
@@ -1410,17 +1420,18 @@
      "value": 3,
      "unit": "count",
      "min": 3,
-     "max": 5,
+     "max": 6,
      "confidence": "low",
      "estimate": true,
      "sources": [
       "barentsobserver-leopard-2026",
+      "wiki-pantera-k317",
       "wiki-active-russian-navy-ships",
       "russianships-navy-2026",
       "wiki-akula-class",
       "wiki-magadan-k331"
      ],
-     "note": "Operational boats. Barents Observer (June 2026): only Vepr and Gepard operational in the Northern Fleet, with Leopard starting post-refit sea trials on 8 June 2026 and expected back 'later this year'; Tigr and Volk still in modernisation (target before 2028); Pantera in reserve. Pacific Fleet: Kuzbass active (last confirmed 2022); Magadan variously listed as active or in refit; Samara in refit. Ten hulls remain on the navy list (RussianShips.info, October 2026, which still counts Bratsk). Max assumes Leopard and Magadan are both back."
+     "note": "Operational boats. Barents Observer (June 2026): in the Northern Fleet only Vepr and Gepard are operational, and Leopard started post-refit sea trials on 8 June 2026 with return to service expected 'later this year'. Pantera is disputed: Wikipedia's class table and the boat's infobox list it as active, but the boat article says it was 'reported as possibly in reserve' as of 2022 (citing a Russian ship-list compilation of 1 April 2022); it is counted here as in reserve. Tigr and Volk are in modernisation (Volk target 2028). Pacific Fleet: Kuzbass active (last confirmed 2022); Magadan variously listed as active or in refit; Samara in refit. Ten hulls remain on the navy list (RussianShips.info, 1 October 2026, which still counts Bratsk and does not list Nerpa). Max of 6 assumes Leopard, Magadan and Pantera are all available."
     },
     "building_or_planned": {
      "value": 0,
@@ -1451,7 +1462,7 @@
     {
      "name": "Leopard",
      "pennant": "K-328",
-     "note": "Improved Akula; Northern Fleet; post-modernisation sea trials from 8 June 2026, Kalibr-capable; return expected late 2026"
+     "note": "Improved Akula; Northern Fleet; post-modernisation sea trials from 8 June 2026, Kalibr-capable; return to service expected 'later this year' (Barents Observer, June 2026), not confirmed as of December 2026"
     },
     {
      "name": "Tigr",
@@ -1466,7 +1477,7 @@
     {
      "name": "Pantera",
      "pennant": "K-317",
-     "note": "Northern Fleet; in reserve"
+     "note": "Northern Fleet; status disputed: 'possibly in reserve' as of 2022 (Wikipedia boat article), but listed as active in Wikipedia's tables; still on the RussianShips.info list of 1 October 2026"
     },
     {
      "name": "Kuzbass",
@@ -1487,6 +1498,11 @@
      "name": "Bratsk",
      "pennant": "K-391",
      "note": "Reported decommissioned 2022; still on some lists"
+    },
+    {
+     "name": "Nerpa",
+     "pennant": "K-152",
+     "note": "Project 971I; leased to India as INS Chakra 2012-2021, returned August 2021 (RussianShips.info project page, which places it in the Pacific Fleet). Not on RussianShips.info's navy list of 1 October 2026; Wikipedia says it was proposed for decommissioning in 2023. Status uncertain; not counted in service."
     }
    ],
    "dimensions": {
@@ -1516,7 +1532,7 @@
       "wiki-akula-class",
       "russianships-pr971"
      ],
-     "note": "13.6 m hull beam (Naval Technology); RussianShips.info gives 13.78 m, 15.4 m maximum (probably over the stern planes)."
+     "note": "Varies by variant: Wikipedia gives 15.4 m for Akula I / Improved Akula and 13.6 m for Akula II/III; Naval Technology 13.6 m; RussianShips.info 13.78 m for Project 971 with about 15.4 m maximum. The 13.6 m value is paired here with the 110.3 m Project 971 length although Wikipedia ties 13.6 m to the longer Akula II; for the Improved Akula boats modelled, 13.78-15.4 m is likely closer."
     },
     "draft_m": {
      "value": 9.7,
@@ -1913,7 +1929,8 @@
     "wiki-akula-class",
     "wiki-active-russian-navy-ships",
     "wiki-leopard-k328",
-    "wiki-magadan-k331"
+    "wiki-magadan-k331",
+    "wiki-pantera-k317"
    ]
   },
   {
@@ -2117,15 +2134,13 @@
      "count": {
       "value": 6,
       "unit": "count",
-      "min": 6,
-      "max": 8,
       "confidence": "low",
       "estimate": false,
       "sources": [
        "russianships-pr945",
        "wiki-sierra-class"
       ],
-      "note": "RussianShips.info: six 533 mm bow tubes and no 650 mm tubes on Project 945A (Sierra I had four 650 mm + four 533 mm). Wikipedia's infobox is ambiguous ('4 x 530 mm ... 6 x Sierra II'). Older Western references credit Sierra II with a mixed 650/533 mm battery, so the count is uncertain."
+      "note": "RussianShips.info: six 533 mm bow tubes (36 weapons) on Project 945A, and the 650 mm tubes are 'not on Project 945A' (Sierra I had four 650 mm + four 533 mm, i.e. eight). Wikipedia's infobox is ambiguous ('4 x 530 mm ... 6 x Sierra II'). No source found that gives Sierra II eight tubes, so no range is recorded."
      },
      "calibre_mm": 533,
      "weapons_capacity": {
@@ -3005,6 +3020,15 @@
    "publisher": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Russian_submarine_Tomsk",
    "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-pantera-k317",
+   "title": "Russian submarine Pantera",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Russian_submarine_Pantera",
+   "accessed": "2026-12-08",
    "type": "encyclopedia",
    "reliability": "C"
   }

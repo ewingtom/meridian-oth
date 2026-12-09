@@ -10,10 +10,10 @@
    "designation": "PNA (Planeta-Nositel, izdeliye 030A) navigation/attack radar; PNA-D on the Tu-22M3; NV-45 / NV-45M on upgraded Tu-22M3 and Tu-22M3M",
    "nato_name": "Down Beat",
    "display_name": "PNA \"Down Beat\" navigation/attack radar (Tu-22M3) and NV-45 (Tu-22M3M)",
-   "technology": "PNA: pulse radar with a mechanically steered parabolic antenna in the nose, duplicated transmitter and processing chains. NV-45 / NV-45M: replacement radar, described in secondary sources as a phased array.",
+   "technology": "PNA: pulse radar with a mechanically steered parabolic antenna in the nose, duplicated transmitter and processing chains. NV-45 / NV-45M: replacement radar, described by English Wikipedia as a phased array (not confirmed by a primary source).",
    "band": "Not stated in the sources consulted.",
    "role": "Forward-looking search, navigation-update and missile-targeting radar of the Tu-22M3: finds and designates large radar-contrast targets (ships, coastal and area targets) for the Kh-22 / Kh-32, corrects the NK-45 navigation complex, and supports radar bombing together with the OPB-015T optical/TV bombsight.",
-   "variants_note": "Air Power Australia names the Backfire-B radar PNA-B \"Rubin\" and the Backfire-C (Tu-22M3) radar \"Leninets PNA-D\", the latter adding Doppler beam sharpening and terrain-avoidance modes. Wikipedia calls the Tu-22M3 set \"Almaz PNA (Planeta Nositel, izdeliye 030A)\", NATO \"Down Beat\". The roster spelling \"PN-A / PN-AD\" corresponds to these PNA / PNA-D designations. NV-45: work began 2007, first flown on a Tu-22M in 2008, four overhauled Tu-22M3 refitted with it in 2014-2015; the Tu-22M3M was to receive a further modified NV-45M. The separate, cheaper SVP-24-22 Gefest upgrade is a computing/bombing subsystem with digital radar-signal processing that keeps the original radar.",
+   "variants_note": "Air Power Australia names the Backfire-B radar PNA-B \"Rubin\" and the Backfire-C (Tu-22M3) radar \"Leninets PNA-D\", the latter adding Doppler beam sharpening and terrain-avoidance modes. Wikipedia calls the Tu-22M3 set \"Almaz PNA (Planeta Nositel, izdeliye 030A)\", NATO \"Down Beat\". The roster spelling \"PN-A / PN-AD\" corresponds to these PNA / PNA-D designations. NV-45: work began 2007, first flown on a Tu-22M in 2008, four overhauled Tu-22M3 refitted with it in 2014-2015; the Tu-22M3M was to receive a further modified NV-45M. Russian Wikipedia says that, per Tupolev, the Tu-22M3M received a \"fundamentally new\" radar, and separately reports that Chinese specialist military media identified it as Irbis-E (unconfirmed third-hand report; Irbis-E is the Su-35 fighter radar). The separate, cheaper SVP-24-22 Gefest upgrade is a computing/bombing subsystem with digital radar-signal processing that keeps the original radar.",
    "status": "operational (PNA on surviving Tu-22M3); NV-45 on a handful of aircraft; Tu-22M3M prototypes only confirmed",
    "instrumented_range_km": {
     "value": null,
@@ -83,7 +83,7 @@
    "fitted_to": [
     "RU_BMR_TU22M3"
    ],
-   "notes": "EMPLOYMENT. The Tu-22M3 is a missile carrier whose anti-ship kill chain runs through this radar: the crew must find the target on the PNA, hand it to the missile, and (for the active-radar Kh-22 variants) obtain seeker lock while the missile is still on the pylon before launch. That forces the bomber to climb and radiate inside the launch envelope - roughly 140-300 km from a ship - so a wargame should model the Tu-22M3 as needing either its own radar line of sight to the target at that distance or third-party cueing, and as detectable by ESM whenever it is searching. Air Power Australia describes the Soviet-era off-board cueing as Tu-95RTs Bear-D radar aircraft and a receiver for RORSAT (Legenda) satellite targeting data; Legenda is defunct (see RU_SAT_LIANA). LIMITATIONS. The original Kh-22 seeker worked on fixed frequencies and was vulnerable to jamming, which is why the Kh-32 was developed; the Kh-32 (inertial plus radar seeker, 600-1,000 km quoted range) far out-ranges anything the launching aircraft can see with its own radar, so long-range Kh-32 shots depend on off-board targeting (analyst inference, not a sourced statement). Russian Wikipedia notes that the Kh-22 radar guidance struggles to distinguish targets in urban terrain, which matters for its land-attack use against Ukraine (roughly 300 launched by Tu-22M3s per Wikipedia) but not for open-ocean ship targets. Russian Wikipedia says the Tu-22M3M programme (45.03M) was specifically about improving the range, resolution and jam-resistance of the radar and adding a new weapon-control system for the Kh-32. No terrain-following radar is fitted (APA). ASSOCIATED EQUIPMENT (not separate roster ids): NK-45 navigation complex; OPB-015T optical/TV bombsight; PRS-4KM Krypton (\"Box Tail\") tail gun-laying radar with about 4 km lock range; Ural self-protection suite (Avtomat-3 RWR, SPS-171/172 Sorbtsiya jammers, L-082 MAK-UL IR missile-approach warner, APP-50 dispensers). FLEET STATUS. Tu-22M3M: rolled out 16 Aug 2018, first flight 28 Dec 2018, second aircraft flew 20 Mar 2020; up to 30 conversions were planned but no source opened confirms more than the prototypes. Ukrainian analysis relayed in June 2026 puts the nominal Tu-22M3 inventory at 41 at the start of the war and only about 9-10 operational by mid-2026; satellite imagery confirmed four destroyed at Belaya on 1 June 2025. Treat the anti-ship Backfire force as small and shrinking.",
+   "notes": "EMPLOYMENT. The Tu-22M3 is a missile carrier whose anti-ship kill chain runs through this radar: the crew must find the target on the PNA, hand it to the missile, and (for the active-radar Kh-22 variants) obtain seeker lock while the missile is still on the pylon before launch. That forces the bomber to climb and radiate inside the launch envelope - roughly 140-300 km from a ship - so a wargame should model the Tu-22M3 as needing either its own radar line of sight to the target at that distance or third-party cueing, and as detectable by ESM whenever it is searching. Air Power Australia lists a SMKRITs receiver for RORSAT (Legenda) satellite targeting data, and mentions the Tu-95RTs Bear-D as a Soviet off-board targeting source (in the Kh-15 context, not explicitly as cueing for the Backfire radar); Legenda is defunct (see RU_SAT_LIANA). LIMITATIONS. The original Kh-22 seeker worked on fixed frequencies and was vulnerable to jamming, which is why the Kh-32 was developed; the Kh-32 (inertial plus radar seeker, 600-1,000 km quoted range) far out-ranges anything the launching aircraft can see with its own radar, so long-range Kh-32 shots depend on off-board targeting (analyst inference, not a sourced statement). Russian Wikipedia notes that the Kh-22 radar guidance struggles to distinguish targets in urban terrain, which matters for its land-attack use against Ukraine (English Wikipedia relays an August 2024 report by Ukraine's commander-in-chief implying 362 Kh-22/Kh-32 fired by then; Ukrainian media in January 2026 gave 412 used against Ukraine - Ukrainian figures, not independently verified) but not for open-ocean ship targets. Russian Wikipedia says the Tu-22M3M programme (45.03M) was specifically about improving the range, resolution and jam-resistance of the radar and adding a new weapon-control system for the Kh-32. No terrain-following radar is fitted (APA). ASSOCIATED EQUIPMENT (not separate roster ids): NK-45 navigation complex; OPB-015T optical/TV bombsight; PRS-4KM Krypton (\"Box Tail\") tail gun-laying radar with about 4 km lock range; Ural self-protection suite (Avtomat-3 RWR, SPS-171/172 Sorbtsiya jammers, L-082 MAK-UL IR missile-approach warner, APP-50 dispensers). FLEET STATUS. Tu-22M3M: rolled out 16 Aug 2018, first flight 28 Dec 2018, second aircraft flew 20 Mar 2020; up to 30 conversions were planned but no source opened confirms more than the prototypes. Ukrainian analysis relayed in June 2026 puts the nominal Tu-22M3 inventory at 41 at the start of the war and only about 9-10 operational by mid-2026; satellite imagery confirmed four destroyed at Belaya on 1 June 2025. Treat the anti-ship Backfire force as small and shrinking.",
    "sources": [
     "wiki-tu22m",
     "ruwiki-tu22m",
@@ -92,7 +92,8 @@
     "wiki-kh22",
     "wiki-kh32",
     "euromaidan-tu22m3-2026",
-    "twz-spiderweb-evidence-2025"
+    "twz-spiderweb-evidence-2025",
+    "online-ua-kh22-2026"
    ]
   },
   {
@@ -150,7 +151,7 @@
    "fitted_to": [
     "RU_MPA_TU142"
    ],
-   "notes": "WHAT IT IS. \"Korshun\" names both the radar and the whole search-and-targeting system (STS). Submarine detection is done by the sonobuoy field, not the radar: passive omni and directional buoys, low-frequency (infrasonic) buoys and explosive sound sources for active echo-ranging, processed on board; the radar finds surfaced or snorkelling boats and ships, positions the buoy field and navigates. A pair of Korshun-equipped Tu-142s can exchange tactical data automatically (Russian Wikipedia). RELIABILITY AND OBSOLESCENCE. Stage A trials from November 1975 showed poor performance; Stage B trials (April-October 1978) found the avionics \"extremely unreliable\", yet the Tu-142MK was cleared for service in November 1980. Wikipedia states that the Korshun-K system was already becoming obsolete as it entered service because submarine quieting had overtaken its acoustic-band buoys - hence the Tu-142MZ, whose new buoys and processor are credited with 50 percent greater coverage. Neither variant has had a modern mission-system refit comparable to the Il-38N Novella: 2018 reporting describes Taganrog deliveries as overhauls, plus a planned SVP-24 bombing computer and, for Northern Fleet aircraft, a datalink to receive targeting data from Forpost UAVs. Model it as a 1970s/1980s-generation system: adequate against noisy targets and surface contacts, weak against modern quiet SSNs/SSKs. NUMBERS. 43 Tu-142MK built; Tu-142 production ended in 1994 after about 100 aircraft. Russian Wikipedia (citing The Military Balance 2024) lists 12 Tu-142MK/MZ plus 10 Tu-142MR communications relay aircraft; a 2018 report cited 22 Tu-142M/MR. Bases: Kipelovo/Fedotovo (Northern Fleet) and Kamenny Ruchey (Pacific Fleet). Ukraine claimed two Tu-142 destroyed by drones at Taganrog on 30 May 2026 (Ukrainian claim with video, not independently confirmed). OTHER SENSORS mentioned by APA for the Tu-142M family: Pingvin thermal imager, an infrared tracker, a diesel-exhaust sniffer; the Mod 4 has an improved EW suite.",
+   "notes": "WHAT IT IS. \"Korshun\" names both the radar and the whole search-and-targeting system (STS). Submarine detection is done by the sonobuoy field, not the radar: passive omni and directional buoys, low-frequency (infrasonic) buoys and explosive sound sources for active echo-ranging, processed on board; the radar finds surfaced or snorkelling boats and ships, positions the buoy field and navigates. A pair of Korshun-equipped Tu-142s can exchange tactical data automatically (Russian Wikipedia). RELIABILITY AND OBSOLESCENCE. Stage A trials from November 1975 showed poor performance; Stage B trials (April-October 1978) found the avionics \"extremely unreliable\", yet the Tu-142MK was cleared for service in November 1980. Wikipedia states that the Korshun-K system was already becoming obsolete as it entered service because submarine quieting had overtaken its acoustic-band buoys - hence the Tu-142MZ, whose new buoys and processor are credited with 50 percent greater coverage. Neither variant has had a modern mission-system refit comparable to the Il-38N Novella: 2018 reporting describes Taganrog deliveries as overhauls, plus a planned SVP-24 bombing computer and, for Northern Fleet aircraft, a datalink to receive targeting data from Forpost UAVs. Model it as a 1970s/1980s-generation system: adequate against noisy targets and surface contacts, weak against modern quiet SSNs/SSKs. NUMBERS. 43 Tu-142MK built; Tu-142 production ended in 1994 after about 100 aircraft. Russian Wikipedia (citing The Military Balance 2024) lists 12 Tu-142MK/MZ plus 10 Tu-142MR communications relay aircraft; a 2018 Army Recognition report cited 22 Tu-142M/MR (from The Military Balance). English Wikipedia lists 29 Tu-142M3/MR/MK in service, but its footnote for that figure is the same 2018 Army Recognition page, which says 22, so 29 is weakly supported. Working range: 22-29 airframes in total (including the MR relay aircraft), of which about 12 are ASW-capable MK/MZ; the claimed May 2026 Taganrog strike may have removed two more. Bases: Kipelovo/Fedotovo (Northern Fleet) and Kamenny Ruchey (Pacific Fleet). Ukraine claimed two Tu-142 destroyed by drones at Taganrog on 30 May 2026 (Ukrainian claim with video, not independently confirmed). OTHER SENSORS mentioned by APA for the Tu-142M family: Pingvin thermal imager, an infrared tracker, a diesel-exhaust sniffer; the Mod 4 has an improved EW suite.",
    "sources": [
     "wiki-tu142",
     "ruwiki-tu142",
@@ -184,7 +185,7 @@
      "armyrec-il38n-2017",
      "wiki-il38"
     ],
-    "note": "Russian MoD statement relayed by Lenta.ru (2012): the radar detects underwater, surface and air targets \"at up to 320 km\". Navy Recognition and Wikipedia attach the 320 km figure to surface targets only. Target size and aircraft altitude are not stated; 320 km against a ship requires the aircraft to be at several kilometres altitude for line of sight."
+    "note": "Russian MoD statement relayed by Lenta.ru (2012): the radar detects underwater, surface and air targets \"at up to 320 km\". Army Recognition and Wikipedia attach the 320 km figure to surface targets only. Target size and aircraft altitude are not stated; 320 km against a ship requires the aircraft to be at several kilometres altitude for line of sight."
    },
    "range_vs_targets": [
     {
@@ -213,7 +214,7 @@
        "armyrec-il38n-2017",
        "wiki-il38"
       ],
-      "note": "Navy Recognition commentary and Wikipedia: aerial targets at up to 90 km. This is a self-protection / situational-awareness capability, not an AEW function."
+      "note": "Army Recognition commentary and Wikipedia: aerial targets at up to 90 km. This is a self-protection / situational-awareness capability, not an AEW function."
      }
     }
    ],
@@ -302,11 +303,11 @@
     "value": 10,
     "unit": "count",
     "confidence": "low",
-    "estimate": true,
+    "estimate": false,
     "sources": [
      "redsamovar-ka27m-2017"
     ],
-    "note": "Ka-27M Kopyo-A: tracks up to 10 targets at once according to Red Samovar. No figure found for the Ka-27PL radar."
+    "note": "Ka-27M Kopyo-A: Red Samovar states outright that it tracks 10 targets at once (declared figure, single secondary source, hence low confidence). No figure found for the Ka-27PL radar."
    },
    "simultaneous_engagements": {
     "value": null,
@@ -582,7 +583,7 @@
      "wiki-a50",
      "aft-a50"
     ],
-    "note": "Sources differ widely and probably describe different generations: 50-60 targets (Airforce Technology A-50 page, original system); up to 150 (English Wikipedia; Russian Wikipedia history section); up to 300 (Russian Wikipedia specification list; Airforce Technology A-50U page). 300 is taken for the A-50U."
+    "note": "Sources differ widely and probably describe different generations: 50-60 targets (Airforce Technology A-50 page, original system); up to 150 (English Wikipedia; Russian Wikipedia history section); up to 300 (Russian Wikipedia specification list, for the A-50U). Airforce Technology's A-50U project page also gives 300 tracks, but attributes it to the \"Shmel II\" system (A-50M), not the A-50U Shmel-M. 300 is taken for the A-50U on the Russian Wikipedia figure; the A-50U is unlikely to be worse than the A-50M."
    },
    "simultaneous_engagements": {
     "value": 12,
@@ -596,7 +597,7 @@
      "ruwiki-a50",
      "wiki-a50"
     ],
-    "note": "Number of fighters guided simultaneously: 10-12 (Airforce Technology; Russian Wikipedia history section; English Wikipedia says up to ten). Russian Wikipedia specification list separates 12 under command guidance from 30 under \"on-board\" (own-radar) guidance; the Airforce Technology A-50U page says fighters can be directed against 40 targets."
+    "note": "Number of fighters guided simultaneously: 10-12 (Airforce Technology; Russian Wikipedia history section; English Wikipedia says up to ten). Russian Wikipedia specification list separates 12 under command guidance from 30 under \"on-board\" (own-radar) guidance; the Airforce Technology A-50U project page says interceptors can be directed against 40 targets, but gives that figure for the Shmel II system (A-50M)."
    },
    "on_station_endurance_h": {
     "value": 4,
@@ -964,7 +965,7 @@
     "value": 200,
     "unit": "km",
     "confidence": "low",
-    "estimate": true,
+    "estimate": false,
     "sources": [
      "hisutton-arctic-2016"
     ],
@@ -1026,6 +1027,15 @@
    "url": "https://en.wikipedia.org/wiki/Kh-22",
    "accessed": "2026-12-04",
    "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "online-ua-kh22-2026",
+   "title": "\"This is an unprecedented case.\" Russia strikes Kyiv with Kh-22 missiles",
+   "publisher": "Online.ua",
+   "url": "https://news.online.ua/en/this-is-an-unprecedented-case-russia-strikes-kyiv-with-kh-22-missiles-900870/",
+   "accessed": "2026-12-08",
+   "type": "trade_press",
    "reliability": "C"
   },
   {
@@ -1146,7 +1156,7 @@
   {
    "id": "armyrec-il38n-2017",
    "title": "Russian Navy to receive about 30 upgraded Il-38 maritime patrol aircraft (TASS report)",
-   "publisher": "Army Recognition / Navy Recognition",
+   "publisher": "Army Recognition",
    "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2017/russian-navy-to-receive-about-30-upgraded-il-38-maritime-patrol-aircraft",
    "published": "2017-02-05",
    "accessed": "2026-12-04",

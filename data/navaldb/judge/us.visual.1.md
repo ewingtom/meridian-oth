@@ -147,3 +147,34 @@ Citations audited: 23. Failed: 2 (twz-burke-lasers-2026 and twz-pinckney-sewip-2
 10. **US_DDG_ZUMWALT, weathering / status: missing incident (minor).** On 22 April 2026 a fire injured three sailors while Zumwalt was still in modernisation at Ingalls (https://en.wikipedia.org/wiki/USS_Zumwalt). This does not change the layout, but it adds to the "rough condition" weathering note.
 
 No critical findings. I found no misidentified systems, wrong launcher or VLS counts, or non-existent platforms.
+
+## Resolution
+
+Fix pass on 2026-12-08. The file had no earlier partial fixes; every finding was still open. One WebSearch was used for the Constellation aviation fit and one for the Ticonderoga masts. Everything else was checked with WebFetch on the pages named below. After the edits the validator reports 0 errors and 0 warnings.
+
+1. **Burke IIA DDG MOD 2.0 hull list. Partly accepted, partly rejected.** The judge is right that the TWZ article names only Pinckney. But the Burke-class Wikipedia article does list DDGs 91, 93, 95 and 97, as the four ships of the May 2021 "Smart Start Plan" to move to DDG MOD 2.0. So the 93/95/97 list is supported as a *plan*, not as a record of what has been fitted. The entry now says:
+   - Pinckney is the first SLQ-32(V)7 ship (2023) and the only one confirmed with the sponsons;
+   - 93, 95 and 97 are the other Smart Start ships;
+   - about 20 IIAs are planned;
+   - artists should fit the sponsons to other hulls only from dated photographs.
+
+   The sourcing note credits the hull list to wiki-burke-class.
+2. **Burke IIA sourcing note citation failure. Accepted.**
+   - The sourcing note now credits the ODIN, Coyote and SeaRAM lists and the Phalanx-replacement plan to wiki-burke-class.
+   - It credits only HELIOS-on-Preble and Kidd's ODIN removal to twz-burke-lasers-2026.
+   - The forward-pedestal laser position has moved to "not text-sourced". Neither TWZ nor Wikipedia states it; both were re-checked.
+3. **Stale ODIN list (DDG-100). Accepted.** TWZ (May 2026) confirms that one ODIN unit was moved from Kidd (DDG-100) to NSWC Port Hueneme for training while she was in a two-year availability. The entry keeps the eight-ship Wikipedia fit list, flags DDG-100 as removed, and says to model her without ODIN.
+4. **Coyote on DDG-120. Accepted.** The Wikipedia armament list gives "DDG-120: 1 x 8-cell Block 3/Coyote LE SR". The article also says Bainbridge and Winston S. Churchill had a pair of Block 3/Coyote launchers in 2025, and a photo caption places Bainbridge's "on the aft of the superstructure". I added these, plus the plan, from 2025, to replace Phalanx with Mk 49 RAM or SeaRAM. I did not add the name Carl Levin: the Wikipedia text gives only the hull number.
+5. **Ted Stevens status. Accepted.** USS Ted Stevens' Wikipedia page gives commissioning on 3 October 2026 at Whittier, Alaska, and "In active service". The text is updated and source wiki-uss-ted-stevens is added.
+6. **Constellation MQ-8C. Rejected (wording clarified).** Army Recognition (https://armyrecognition.com/military-products/navy/frigates/constellation-class-frigate-ffgx-ffg-62) states the hangar is "capable of supporting an MH-60R Seahawk helicopter and an MQ-8C Firescout UAV simultaneously", with RAST. Search results also showed Northrop Grumman and Naval News reporting MQ-8C integration for FFG-62. The figure is therefore sourced. It is now marked as a design-era fit, it is noted that Wikipedia names only the MH-60R, and source armyrecognition-ffg62 is added. The navy.mil fact file returned HTTP 403.
+7. **Ticonderoga masts and gun. Accepted.**
+   - **Masts.** Navysite states that CG-49 to 51 have "both masts tripods vice quadripods", with the CG-49 main mast "like CG 52". That implies only CG-47/48 had quadripods. The five survivors (CG-59 and later) are now described as having tripod masts, flagged as an inference to confirm from photographs.
+   - **Gun.** The sources conflict. The Wikipedia infobox gives the 5-in/62 Mk 45 Mod 4 for CG-52 to 73. Navysite lists 5-in/54 mounts, with the /62 as part of the cruiser modernisation. Both are now recorded, with an instruction to check the barrel on each hull from photographs.
+8. **Independence bow thrusters. Accepted.** The class article infobox gives "2 x retractable bow-mounted azimuth thrusters". The hull text is corrected.
+9. **Nimitz status. Accepted.** From the USS Nimitz Wikipedia page:
+   - service extended through March 2027;
+   - arrived at Norfolk on 9 July 2026;
+   - inactivation from 2027.
+
+   This is added to the silhouette, and source wiki-uss-nimitz is added. The Reagan wording now reads "neither Mk 29 nor Phalanx", per the class article, with the Mk 29 part flagged as unconfirmed elsewhere.
+10. **Zumwalt fire. Accepted.** The USS Zumwalt Wikipedia page gives a fire on 22 April 2026 that injured three sailors during modernisation at Ingalls. This is added to the weathering note, which says no external damage is described.

@@ -125,9 +125,14 @@
           "name": "Changcheng 346",
           "pennant": "346",
           "variant": "Type 039B"
+        },
+        {
+          "name": "Changcheng 347",
+          "pennant": "347",
+          "variant": "Type 039B"
         }
       ],
-      "hull_names_note": "Pennant list from Wikipedia (330-346); seaforces.org also lists a 347. PLAN submarines carry \"Changcheng (Great Wall) <number>\" names. Later hulls are not reliably identified in open sources.",
+      "hull_names_note": "Pennants 330-346 from Wikipedia; 347 (Type 039B, commissioned 2018) from seaforces.org only, so low confidence. PLAN submarines carry \"Changcheng (Great Wall) <number>\" names. Later hulls are not reliably identified in open sources.",
       "dimensions": {
         "length_m": {
           "value": 77.6,
@@ -259,15 +264,12 @@
         "range_nm": {
           "value": 6500,
           "unit": "nm",
-          "min": 6500,
-          "max": 8000,
           "confidence": "low",
           "estimate": true,
           "sources": [
-            "seaforces-type039a",
-            "wiki-type-039a"
+            "seaforces-type039a"
           ],
-          "note": "seaforces.org figure with no stated speed. The S20 export derivative brochure (via Wikipedia) claims 8,000 nm at 16 kn."
+          "note": "seaforces.org figure (6,500 nmi) with no stated speed. Wikipedia gives no range for the PLAN 039A/B; the S20 export derivative is brochured at 8,000 nm at 16 kn (per Wikipedia), which is not a PLAN-boat figure and is not used here."
         },
         "test_depth_m": {
           "value": 250,
@@ -926,7 +928,7 @@
             "wiki-kilo-class",
             "navaltech-kilo877"
           ],
-          "note": "Project 636 family per Wikipedia (figure given for 636.3); the shorter Project 877EKM is 72.6 m (Naval Technology, Wikipedia)."
+          "note": "73.8 m is Wikipedia's Project 636.3 (Russian domestic) figure; Wikipedia gives no separate figure for the 636/636M export boats the PLAN operates, which are of essentially the same hull. The shorter Project 877EKM is 72.6 m (Naval Technology, Wikipedia). Difference is negligible for simulation."
         },
         "beam_m": {
           "value": 9.9,
@@ -957,7 +959,7 @@
             "navaltech-kilo877",
             "wiki-kilo-class"
           ],
-          "note": "Submerged. Naval Technology gives 3,950 t submerged for the 877EKM and Wikipedia gives 3,950 t for Project 636.3, but Wikipedia lists 3,075 t submerged for the original Project 877."
+          "note": "Submerged. 3,950 t is Wikipedia's Project 636.3 figure (no separate 636/636M figure given); Naval Technology also gives 3,950 t submerged for the 877EKM, while Wikipedia lists 3,075 t submerged for the original Project 877."
         },
         "displacement_surfaced_t": {
           "value": 2350,
@@ -1136,7 +1138,7 @@
             ],
             "note": "Wikipedia: four Club missiles carried, launched via two tubes (generic Project 636 statement). They take torpedo stows, so more could be carried at the cost of torpedoes."
           },
-          "note": "Club-S 3M-54E: 220 km range, 200 kg warhead, 8.2 m long (CSIS). DoD counts eight of the twelve Chinese Kilos as ASCM-capable - the eight Project 636M boats."
+          "note": "Club-S 3M-54E: 220 km range, 200 kg warhead, 8.2 m long (CSIS). DoD (via CRS) counts eight of the twelve Chinese Kilos as ASCM-capable without naming them. Militarnyi states that all eight boats of the second (2002) order, delivered 2004-2006, were initially equipped with Club-S; equating these with the 'Project 636M' designation and treating the two 1997-98 Project 636 hulls (366/367) as ASCM-incapable is this file's inference."
         },
         {
           "weapon_id": "CN_TORP_5365KE",
@@ -1169,7 +1171,7 @@
         }
       ],
       "air_defence_note": "Russian boats carry a locker of eight Strela-3 or Igla shoulder-launched SAMs for surface use; Wikipedia notes export boats may lack these, and PLAN fit is not confirmed.",
-      "notes": "Three sub-types were delivered: two Project 877EKM (1994-95; never digitised, unable to fire newer weapons; retired 2021), two Project 636 (1997-98) and eight Project 636M (2004-06) with the Club-S system. Only the 636M boats should be given 3M-54E; the earlier pair are treated here as torpedo/mine boats, an inference from DoD's count of eight ASCM-capable hulls. The 3M-54E gives a 220 km stand-off shot with a 200 kg warhead (CSIS); it is the Russian missile whose subsonic-cruise, supersonic-sprint profile the YJ-18 is reported to follow. Salvo size is constrained (four missiles through two tubes is the usual description) and, as a designer's inference, the boat needs external targeting to use the full range. None of the sources consulted reports China's Kilos being rearmed with the indigenous YJ-18 or Chinese torpedoes; DoD simply lists them as able to fire 'advanced ASCMs'. As pure diesel-electric boats they are far more exposed than the AIP Yuans: about 10-12 percent indiscretion rate, roughly three days fully submerged at creep speed, 400 nm on battery at 3 kn, and a twelve-hour full recharge. The hulls are 20-30 years old; ONI expects older Russian-built boats to be retired as the force approaches 2027, so a late-2020s scenario should thin this class first. Historically important as a technology source: Wikipedia notes the Kilo-supplied sonars were expected to be copied for the Yuan class.",
+      "notes": "Three sub-types were delivered: two Project 877EKM (1994-95; never digitised, unable to fire newer weapons; retired 2021), two Project 636 (1997-98) and eight Project 636M (2004-06) with the Club-S system. Only the 636M boats should be given 3M-54E; the earlier pair are treated here as torpedo/mine boats, an inference from DoD's count of eight ASCM-capable hulls and Militarnyi's statement that all eight second-order boats were delivered with Club-S. The 3M-54E gives a 220 km stand-off shot with a 200 kg warhead (CSIS); it is the Russian missile whose subsonic-cruise, supersonic-sprint profile the YJ-18 is reported to follow. Salvo size is constrained (four missiles through two tubes is the usual description) and, as a designer's inference, the boat needs external targeting to use the full range. None of the sources consulted reports China's Kilos being rearmed with the indigenous YJ-18 or Chinese torpedoes; DoD simply lists them as able to fire 'advanced ASCMs'. As pure diesel-electric boats they are far more exposed than the AIP Yuans: about 10-12 percent indiscretion rate, roughly three days fully submerged at creep speed, 400 nm on battery at 3 kn, and a twelve-hour full recharge. The hulls are 20-30 years old; ONI expects older Russian-built boats to be retired as the force approaches 2027, so a late-2020s scenario should thin this class first. Historically important as a technology source: Wikipedia notes the Kilo-supplied sonars were expected to be copied for the Yuan class.",
       "sources": [
         "crs-rl33153",
         "uscc-oni-brookes-2026",
@@ -1179,7 +1181,8 @@
         "navaltech-kilo877",
         "navalnews-plan-review-2025-pt2",
         "wiki-kilo-class",
-        "wiki-3m54-kalibr"
+        "wiki-3m54-kalibr",
+        "militarnyi-improved-kilo"
       ]
     },
     {
@@ -1226,7 +1229,7 @@
       "hull_names": [],
       "dimensions": {
         "length_m": {
-          "value": 110,
+          "value": 122,
           "unit": "m",
           "min": 105,
           "max": 122,
@@ -1240,7 +1243,7 @@
             "janes-type095-third-2026",
             "twz-nextgen-subs-2026"
           ],
-          "note": "Imagery estimates. First hull: Janes 110 m (later restated as about 107 m), Defense News 110 m, Sutton 105-110 m. Follow-on hulls: Janes about 122 m; The War Zone about 120 m for the boat under construction in September 2026. If modelling the production standard rather than the first hull, use about 122 m."
+          "note": "Imagery estimates; value is the production standard (2 of 3 hulls). Follow-on hulls 2 and 3: Janes (17 Nov 2026) about 122 m; The War Zone about 120 m for the boat under construction in September 2026. First hull: Janes about 107 m (earlier reported as 110 m), Defense News 110 m, Sutton 105-110 m. If modelling the first hull alone, use about 107-110 m."
         },
         "beam_m": {
           "value": 12,
@@ -1266,9 +1269,9 @@
           "note": "No reliable public figure."
         },
         "displacement_full_t": {
-          "value": 10000,
+          "value": 10500,
           "unit": "t",
-          "min": 7000,
+          "min": 9000,
           "max": 11000,
           "confidence": "low",
           "estimate": true,
@@ -1278,7 +1281,7 @@
             "armyrecognition-type095-2026",
             "scmp-type095-2026"
           ],
-          "note": "Submerged, estimated from imagery. Defense News: 9,000-10,000 t for the 110 m boat; Janes: 10,000-11,000 t for the 122 m hulls; Army Recognition: \"likely exceeding 7,000 tons\"; SCMP cites over 9,000 t."
+          "note": "Submerged, estimated from imagery. Value is for the 122 m production hulls: Janes 10,000-11,000 t. Defense News gives 9,000-10,000 t for the 110 m first hull; SCMP cites over 9,000 t; Army Recognition's \"likely exceeding 7,000 tons\" is a lower bound only and is consistent with these."
         }
       },
       "performance": {
@@ -1474,7 +1477,7 @@
         "cells": {
           "value": null,
           "unit": "count",
-          "min": 8,
+          "min": 12,
           "max": 18,
           "confidence": "low",
           "estimate": true,
@@ -1484,7 +1487,7 @@
             "defensenews-type09v-2026",
             "twz-nextgen-subs-2026"
           ],
-          "note": "Presence and size of a VLS are not confirmed from imagery (\"too early to be sure\" - Alex Luck, via The War Zone). Estimates: Naval War College 12-18 tubes; H I Sutton 12-16 cells for the 105-110 m first hull; Rick Joe (Defense News) about eight large universal cells, each perhaps holding three missiles (about 24 weapons). The 122 m follow-on hulls may carry more. If a single number is needed, 16 tubes sits inside all the single-tube estimates, but this is an analyst assumption."
+          "note": "Counted here as single-missile launch tubes. Presence and size of a VLS are not confirmed from imagery (\"too early to be sure\" - Alex Luck, via The War Zone). Single-tube estimates: Naval War College 12-18 tubes; H I Sutton perhaps 12-16 missiles for the 105-110 m first hull. Alternative layout: Rick Joe (Defense News) estimates eight large universal cells, each perhaps holding three missiles - about 24 missiles from 8 cells; that option is not expressed in this tube range. Across all estimates the missile load is roughly 12-24. The 122 m follow-on hulls may carry more. If a single number is needed, 16 tubes sits inside all the single-tube estimates, but this is an analyst assumption."
         },
         "type": "Not identified; expected aft of the sail. An open rectangular section aft of the sail seen in September 2026 could be the VLS bay or reactor access.",
         "split": "unknown",
@@ -1497,7 +1500,7 @@
         ],
         "typical_loadout_note": "Nothing about the load-out is public; every weapon assignment here is an analyst expectation."
       },
-      "notes": "Status as of December 2026: building, not operational. A scenario set before about 2029-2030 should not field this class except as a trials boat. What is actually observed: an X-form stern (first on a Chinese nuclear submarine), a shrouded pumpjet, a streamlined sail without fairwater planes (so bow planes are probably hull-mounted and retractable), a beam of about 12 m, and two hull lengths - about 110 m for the boat launched in February 2026 and about 122 m for at least two later hulls. Rick Joe reports rumours of a single or hybrid hull instead of the traditional Chinese double hull. Everything else - reactor, speed, depth, sonar, tube and VLS counts - is inference. The best-founded capability judgement is the Naval War College's: propulsion, quieting, sensors and weapons approaching the Improved Akula I, which the authors say would have profound implications for US undersea security; a carrier-escort role is speculated but unconfirmed. Production capacity is the other story: Bohai's new assembly halls could in theory hold 20 SSN-sized hulls at once, China is launching roughly three nuclear boats a year, and ONI projects around 20-30 new-class SSGNs and SSBNs by the early 2040s. Type code is given as SSGN following ONI's wording, although the roster id says SSN and the VLS is not yet confirmed.",
+      "notes": "Status as of December 2026: building, not operational. A scenario set before about 2029-2030 should not field this class except as a trials boat. What is actually observed: an X-form stern (first on a Chinese nuclear submarine), a shrouded pumpjet, a streamlined sail without fairwater planes (so bow planes are probably hull-mounted and retractable), a beam of about 12 m, and two hull lengths - about 107-110 m for the boat launched in February 2026 and about 122 m for at least two later hulls. Rick Joe reports rumours of a single or hybrid hull instead of the traditional Chinese double hull. Everything else - reactor, speed, depth, sonar, tube and VLS counts - is inference. The best-founded capability judgement is the Naval War College's: propulsion, quieting, sensors and weapons approaching the Improved Akula I, which the authors say would have profound implications for US undersea security; a carrier-escort role is speculated but unconfirmed. Production capacity is the other story: Bohai's new assembly halls could in theory hold 20 SSN-sized hulls at once, China is launching roughly three nuclear boats a year, and ONI projects around 20-30 new-class SSGNs and SSBNs by the early 2040s. Type code is given as SSGN following ONI's wording, although the roster id says SSN and the VLS is not yet confirmed.",
       "sources": [
         "uscc-oni-brookes-2026",
         "uscc-erickson-2026",
@@ -2088,6 +2091,15 @@
       "accessed": "2026-12-04",
       "type": "encyclopedia",
       "reliability": "C"
+    },
+    {
+      "id": "militarnyi-improved-kilo",
+      "title": "Improved Kilo-Class Submarines: an Export Project that Has Become a Mainstay of the Russian Navy",
+      "publisher": "Militarnyi",
+      "url": "https://militarnyi.com/en/articles/improved-kilo-class-submarines-an-export-project-that-has-become-a-mainstay-of-the-russian-navy/",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
     }
   ]
 }

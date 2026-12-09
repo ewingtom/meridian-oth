@@ -54,14 +54,12 @@
    "tr_modules": {
     "value": 1856,
     "unit": "count",
-    "min": 1856,
-    "max": 2200,
     "confidence": "low",
     "estimate": true,
     "sources": [
      "wiki-chengdu-j20"
     ],
-    "note": "Wikipedia, citing Janes, describes the radar as a \"Type 1475 (KLJ-5) 100kW\" AESA with 1,856 transmit/receive modules. The same article reports other analysts arguing from the nose cross-section and a displayed J-16 AESA module that the J-20 could accept an array of 2,000-2,200 modules. None of this is officially confirmed; treat as an analyst estimate. The 100 kW figure is quoted the same way and is equally unconfirmed."
+    "note": "Wikipedia, citing Janes, describes the radar as a \"Type 1475 (KLJ-5) 100kW\" AESA with 1,856 transmit/receive modules. The 2,000-2,200 figure sometimes quoted is not the fitted radar: the same article reports other analysts arguing from the nose cross-section and a displayed J-16 AESA module that the J-20 \"could be upgraded to accept\" an array of 2,000-2,200 modules. Treat that as growth potential only. None of this is officially confirmed; treat 1,856 as an analyst estimate. The 100 kW figure is quoted the same way and is equally unconfirmed."
    },
    "companion_sensors": [
     "Chin-mounted electro-optical targeting system (EOTS; Wikipedia names EOTS-89). Early aircraft had a forward field of view for air-to-air use; J-20A and J-20S have a new 360-degree unit under the nose (Wikipedia; Chinese Military Aviation).",
@@ -351,7 +349,7 @@
     "sources": [
      "wiki-zh-kj500"
     ],
-    "note": "Chinese Wikipedia: radome about 7.8 m in diameter. Single reliability-C source."
+    "note": "Chinese Wikipedia specification list: radar diameter (雷达直径) about 7.8 m, weighing about half the platform's payload capacity. It is given as the radar's diameter, not the radome's, and no separate radome figure is stated. Single reliability-C source."
    },
    "on_station_endurance_h": {
     "value": 10,
@@ -440,9 +438,9 @@
    },
    "range_vs_targets": [
     {
-     "target": "air target - KLC-7 export display-model claim, NOT the service radar",
+     "target": "air target - media and export display-model claims, NOT confirmed for the service radar",
      "range_km": {
-      "value": 600,
+      "value": 500,
       "unit": "km",
       "min": 500,
       "max": 600,
@@ -451,7 +449,7 @@
       "sources": [
        "wiki-zh-kj600"
       ],
-      "note": "Chinese Wikipedia (radar paragraph uncited; specification section references GlobalSecurity): the export display model with two back-to-back arrays was stated to detect air targets at about 600 km; the same article cites a Ming Pao report of 500 km and says the fielded radar is believed to have shorter range and fewer tracks. Target size not stated. Brochure/media claim, reliability C."
+      "note": "Chinese Wikipedia (specification section; radar paragraph uncited) gives about 600 km against air targets, but explicitly for the export display model (根據外銷展模型) with two back-to-back arrays, and says the fielded single-face radar is believed to have shorter detection range and fewer tracks. The headline of a Ming Pao report it cites gives 500 km for the aircraft. The stored value is the lower 500 km because the service radar is believed weaker than the export set; max 600 is the export claim. Target size not stated. Media/brochure claims, reliability C."
      }
     },
     {
@@ -486,7 +484,7 @@
     "value": 6,
     "unit": "count",
     "min": 4,
-    "max": 10,
+    "max": 11,
     "confidence": "low",
     "estimate": true,
     "sources": [
@@ -494,7 +492,7 @@
      "cma-surveillance-aircraft-2",
      "aviationist-fujian-flight-ops-2025"
     ],
-    "note": "Wikipedia (citing FlightGlobal, April 2026): at least six prototypes built and in use on carriers, with serial production likely under way. The Huitong site lists six prototypes (7101-7106) plus PLAN aircraft coded 10, 11, 12 and 82, with 10 and 11 photographed aboard Fujian in November 2025. The Aviationist counted at least three airframes in the September 2025 Fujian footage. Chinese Wikipedia: \"7+\" built. Number embarked per deployment is not public."
+    "note": "Wikipedia (citing FlightGlobal, April 2026): at least six prototypes built and in use on carriers, with serial production likely under way. The Huitong site (Chinese Military Aviation) lists six prototypes (7101-7106) plus PLAN aircraft coded 10, 11, 12, 81 and 82 seen in an August 2025 image, with 10 and 11 photographed aboard Fujian in November 2025. If the five PLAN-coded aircraft are distinct from the prototypes the total is eleven (max); if they are re-coded prototypes it is six. The Aviationist counted at least three airframes in the September 2025 Fujian footage. Chinese Wikipedia: \"7+\" built. Number embarked per deployment is not public."
    },
    "first_flight_year": {
     "value": 2020,
@@ -758,15 +756,17 @@
      "note": "Wikipedia launch table: roughly 590-610 km at 35.0 degrees inclination."
     },
     "noss_type_triplet_satellites": {
-     "value": 15,
+     "value": 24,
      "unit": "count",
      "confidence": "medium",
      "estimate": true,
      "sources": [
-      "uscc-dahm-c4isr-2024",
-      "wiki-yaogan"
+      "wiki-yaogan",
+      "uscc-dahm-c4isr-2024"
      ],
-     "note": "Dahm (March 2024): fifteen Yaogan-31 and Yaogan-40 satellites in five tight-formation triplets, similar to the US Naval Ocean Surveillance System, giving global coverage at a much lower daily revisit rate than Yaogan-30 but reaching high latitudes. Wikipedia: Yaogan-31 at about 1,050-1,140 km / 63.4 degrees (launched 2018-2021); Yaogan-40 at about 800-860 km / 86 degrees, with further triplets listed on 11 May 2025, 6 September 2025 and 24 September 2026, so the 2026 total is higher than fifteen. Predecessor triplets (Yaogan-9, -16, -17, -20, -25; 2010-2014) flew at about 780-1,410 km / 63.4 degrees."
+     "note": "Count as of December 2026: 24, from the Wikipedia launch table - four Yaogan-31 triplets (10 April 2018; 29 January, 24 February and 13 March 2021; about 1,050-1,140 km / 63.4 degrees) and four Yaogan-40 triplets (10 September 2023, 11 May 2025, 6 September 2025, 24 September 2026; about 800-860 km / 86 degrees). min 15 is Dahm's March 2024 count (fifteen Yaogan-31 and Yaogan-40 satellites in five tight-formation triplets, similar to the US Naval Ocean Surveillance System, giving global coverage at a much lower daily revisit rate than Yaogan-30 but reaching high latitudes). The 24 assumes every satellite launched is still operating and that Yaogan-40 serves the same NOSS-type mission, as Dahm treats it; neither is confirmed. Predecessor triplets (Yaogan-9, -16, -17, -20, -25; 2010-2014) flew at about 780-1,410 km / 63.4 degrees and are not counted.",
+     "min": 15,
+     "max": 24
     },
     "multi_int_train_satellites": {
      "value": 45,
@@ -774,9 +774,10 @@
      "confidence": "medium",
      "estimate": true,
      "sources": [
-      "uscc-dahm-c4isr-2024"
+      "uscc-dahm-c4isr-2024",
+      "wiki-yaogan"
      ],
-     "note": "Dahm (March 2024): Yaogan-35, -36 and -39, launched 2021-2023, five triplets per series (45 satellites), flying in line 400-1,000 km apart - probably an ELINT satellite leading EO/IR/SAR satellites that are automatically cued to image the emitter's location (\"tipping and cuing\")."
+     "note": "Count as of March 2024 (Dahm), and a floor rather than a confirmed current total. Dahm: Yaogan-35, -36 and -39, launched 2021-2023, five triplets per series (45 satellites), flying in line 400-1,000 km apart - probably an ELINT satellite leading EO/IR/SAR satellites that are automatically cued to image the emitter's location (\"tipping and cuing\"). The Wikipedia launch table (checked December 2026) lists no further Yaogan-35/-36/-39 launches after 10 December 2023, but newer series launched in groups of three or nine (e.g. Yaogan-43, -51, -53) may serve similar roles and are not counted here."
     },
     "leo_sar_satellites": {
      "value": 8,
@@ -784,9 +785,10 @@
      "confidence": "medium",
      "estimate": true,
      "sources": [
-      "uscc-dahm-c4isr-2024"
+      "uscc-dahm-c4isr-2024",
+      "wiki-yaogan"
      ],
-     "note": "Dahm (March 2024): beyond legacy systems, the PLA operates eight SAR satellites in LEO (four Yaogan-33, four Yaogan-34) and four high-resolution electro-optical satellites; SAR resolution is not public. Later launches not included."
+     "note": "Count as of March 2024 (Dahm), and a floor rather than a confirmed current total. Dahm: beyond legacy systems, the PLA operates eight SAR satellites in LEO (four Yaogan-33, four Yaogan-34) and four high-resolution electro-optical satellites; SAR resolution is not public. The Wikipedia launch table (checked December 2026) still shows four successful Yaogan-33 and four Yaogan-34 launches (one 2019 Yaogan-33 launch failed). SAR satellites in later Yaogan series are not counted."
     },
     "jilin1_satellites": {
      "value": 100,
@@ -893,7 +895,7 @@
     "value": 3000,
     "unit": "km",
     "min": 1000,
-    "max": 3000,
+    "max": 4000,
     "confidence": "medium",
     "estimate": true,
     "sources": [
@@ -901,7 +903,7 @@
      "uscc-dahm-c4isr-2024",
      "dod-cmpr-2025"
     ],
-    "note": "Stokes (Project 2049, 2009): skywave detection ranges for wide-area surveillance \"can extend out to 3,000km\", a generic figure for the technology. Dahm (2024): depending on ionospheric height the radar \"may be able to detect ships and aircraft to ranges up to 3000 kilometers (1600 nautical miles) from the Chinese coast\", while the known transmitter and receiver sites are about 1,000 km inland. The two statements differ by up to 1,000 km depending on whether range is measured from the radar or the coast; the stored value is range from the radar. DoD (CMPR 2025) gives no number but says skywave OTH radars \"can probably detect ships and aircraft between the first and second island chains\". Stokes also records an experimental Chinese skywave radar tracking aircraft at 1,000 km. Performance varies with time of day, season and solar activity."
+    "note": "Stokes (Project 2049, 2009): skywave detection ranges for wide-area surveillance \"can extend out to 3,000km\", a generic figure for the technology, measured from the radar. Dahm (2024): depending on ionospheric height the radar \"may be able to detect ships and aircraft to ranges up to 3000 kilometers (1600 nautical miles) from the Chinese coast\", while the known transmitter and receiver sites are about 1,000 km inland. Read literally, Dahm's figure is up to about 4,000 km from the radar; that is the max, but it is derived by adding the two Dahm figures and may reflect loose wording rather than a deliberate claim. The stored value is Stokes's 3,000 km from the radar. DoD (CMPR 2025) gives no number but says skywave OTH radars \"can probably detect ships and aircraft between the first and second island chains\". Stokes also records an experimental Chinese skywave radar tracking aircraft at 1,000 km (min). Performance varies with time of day, season and solar activity."
    },
    "min_range_km": {
     "value": null,

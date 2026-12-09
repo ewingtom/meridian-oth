@@ -102,3 +102,17 @@ I opened 20 cited sources. 17 fully support what is attributed to them; 3 have p
 ## Confirmed without correction
 
 J-15 and J-15T dimensions and performance; J-15 count 60; J-15D count 6; the 28,100 kg ski-jump limit; the four-YJ-83K Fujian load; J-35 dimensions, radius, six internal missiles and six external stations; J-20 internal load of 4 + 2 (six PL-16 per RUSI); J-20 fleet trajectory and 2030 projection; all J-16 figures and PL-17 carriage; J-11BH count of 50 and its specs; J-10C manufacturer data and fleet count; JH-7A specs, radius, count of about 200 and transfer to the PLAAF; every DoD 2024 statement used in the file.
+
+## Resolution
+
+Fix pass 2026-12-08. No earlier fix pass had touched this file. Web access: WebSearch (one query) and WebFetch. Validator after the fixes: 0 errors, 0 warnings.
+
+1. **J-20 combat_radius_km: recorded as a range.** I re-read the Wikipedia specs: "Combat range: 2,000 km", no profile given. CSIS gives only a total range of 1,200-2,700 km and no radius. A 2011 Jamestown assessment (newly cited) projected 1,000-1,500 nmi, which is even higher. The value is now 1,350 km (the top of the CSIS-implied radius), min 600, max 2,000, low confidence, estimate. The note explains all three sources.
+2. **J-15T in_service: accepted.** The blog now reads "at least 89 J-15Ts have been delivered by late 2026". Value and max are now 89; min stays 50 (IISS); low confidence, estimate.
+3. **J-35 mtow_kg: accepted.** The blog says the naval J-35's MTOW is ">30t" and the J-35A's is "<30t". Value is now 30,000, min 28,000 (Wikipedia), max 32,000 (estimate; no source gives a ceiling). Note updated.
+4. **J-20 crew citation: accepted.** CSIS does not state crew size, so I removed that citation. The datum now cites Wikipedia ("one (pilot)") and Airforce Technology. The value is unchanged.
+5. **J-20 length_m citation: accepted in part.** I removed the blog front page from the length citations, because it gives no J-20 dimensions. I kept 21.2 m (Wikipedia) as the value, with CSIS's imagery-measured 20.3 m as the minimum. The note now names both sources. I did not switch the value to 20.4 m: the existing range already covers the CSIS measurement.
+6. **J-10 CAP loadout claim: rejected.** The cited cma-fighters-ii page does support it. It says the first six J-10CEs (101-106) were delivered to Pakistan on 4 March 2022, "each armed with 2 PL-10E and 4 PL-15E AAMs". The judge's reading missed that passage. No change.
+7. **JH-7A hardpoints: accepted.** Wikipedia specs say "9 in total (6x under-wing, 2x wing-tip, 1x under-fuselage)", and MilitaryFactory agrees. Value is now 9 (min 9, max 11). The note says the blog's two extra intake stations carry pods, not missiles.
+8. **J-16 propulsion text: accepted.** Rupprecht says the WS-10B Series 3 gives "about 32,000lb ... (142kN)". The text now reads 135-142 kN per engine, with each figure attributed to its source.
+9. **J-15 embarked_on: rejected (no change), as the judge allowed.** The blog does state that "since 2026 all J-15s stationed on the two STOBAR carriers have been replaced by the new J-15Ts". The file already says so, and the claim rests on one C-rated source. I kept the carrier list so that scenarios set before 2026 still work. Scenario authors should default the 2026+ STOBAR air wings to CN_FTR_J15T.

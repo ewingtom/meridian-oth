@@ -97,3 +97,20 @@ The main problem is the Type 093B `in_service` value of 6. ONI's March 2026 test
 **F6 (minor) CN_SSN_091.** in_service 0 is an inference from DoD/ONI SSN totals. Wikipedia and Seaforces still list three active. This is handled correctly as min 0 / max 3 with a note. Medium confidence is slightly generous for an inference; low would be more defensible.
 
 No system was misidentified and no weapon class was wrong. The YJ-19, CJ-10 and YJ-21 attributions are properly hedged, and the YJ-21 is correctly excluded from the 093B's compatible list.
+
+## Resolution
+
+Fix pass 2026-12-08. Web access: WebSearch was not needed. I used WebFetch, plus curl and pdftotext on the two USCC PDFs. I re-read the ONI testimony text (lines on SSGNs, AIP and launches), the CRS RL33153 mirror (DoD 2024 quotations on the SHANG III), the Erickson statement (footnote 6, CMPR 2025 p. 86), the FAS article on CMPR 2025, and the RUSI commentary. None of these findings had been applied before this pass. Validator: 0 errors, 0 warnings.
+
+- **F1: accepted.** I confirmed ONI's wording: "at least two nuclear-powered guided missile submarines (SSGN)" operational, and "at least six of eight expected units have launched since 2022". CRS quotes DoD 2024: the PRC "could have three hulls of this class operational by 2025".
+  - `CN_SSGN_093B.status.in_service` is now 3 (min 2, max 6), confidence low. The maximum is ONI's launched floor, and the note explains why the 8 and 9 figures are launch counts.
+  - `building_or_planned` changed from null to 5 (min 2, max 7), confidence low. This is launched-or-building minus operational, using an 8-9 total. I added sources: ONI, CRS, IISS/Breaking Defense and Wikipedia.
+  - Modelled SSGN VLS capacity drops from 144 to about 72 cells (range 48-144).
+- **F2: accepted.** FAS says the 2025 report has "no mention of China's ballistic missile submarines". Erickson cites CMPR 2025 p. 86, where the Fielded Nuclear Ballistic Missiles figure shows the JL-3 at about 10,000 km. I reworded the `CN_SSBN_094` status note to reconcile the two sources and added `erickson-uscc-2026` and `fas-cmpr-2025` to the entry's source list.
+- **F3: accepted.** RUSI mentions 30 kn only as the design speed that constrained hull size. I removed `rusi-sub-warfare-2025` from the sources for `CN_SSN_093A` max_speed_kn and reworded the note. The value of 30 kn stays, supported by Naval Technology, Seaforces and Wikipedia.
+- **F4: accepted (partly; judge's own calibration).**
+  - `torpedo_tubes.count` changed to estimate=false on 093, 093A and 039, since these are directly stated counts.
+  - `CN_SSGN_093B` vls.cells keeps high confidence with estimate=true. The ONI figure is an official assessment, and the judge called this defensible.
+  - The 093/093A/093B test_depth_m figures are unchanged. Their notes already flag that the poster is ambiguous, and the judge accepted them.
+- **F5: accepted as a note.** The ONI sentence was re-read in context: the next sentence credits only the Yuan with AIP. I appended a note to `CN_SSK_039` propulsion explaining the ambiguity and warning against changing it to AIP without an explicit source. The value (no AIP) is unchanged.
+- **F6: accepted.** `CN_SSN_091.status.in_service` confidence changed from medium to low. Value 0 (min 0, max 3) is unchanged.

@@ -134,7 +134,7 @@
      "tell": "Super Hornet has two engines, rectangular intakes and external stores on canted pylons; F-35C normally carries everything internally."
     }
    ],
-   "key_proportions": "Length 15.7 m, span 13.1 m (span:length 0.83, much higher than the F-35B's 0.69), wing area 62.1 m2 (Lockheed). Height not found in a source opened for this entry. From photographs (estimate): wing fold at about 60-65 percent semi-span.",
+   "key_proportions": "Length 15.7 m, span 13.1 m (span:length 0.83, much higher than the F-35B's 0.69), wing area 62.1 m2 (Lockheed). Height 4.48 m (14.7 ft, Wikipedia variant table). From photographs (estimate): wing fold at about 60-65 percent semi-span.",
    "reference_dimensions": {
     "length_m": {
      "value": 15.7,
@@ -169,12 +169,14 @@
      "note": "668 sq ft."
     },
     "height_m": {
-     "value": null,
+     "value": 4.48,
      "unit": "m",
      "confidence": "low",
-     "estimate": true,
-     "sources": [],
-     "note": "No height figure in the sources opened for this entry."
+     "estimate": false,
+     "sources": [
+      "wiki-f35"
+     ],
+     "note": "14.7 ft, from the Wikipedia 'Differences among variants' table (F-35A 14.4 ft / 4.39 m, F-35B 14.3 ft / 4.36 m). Wikipedia only; the LM product card could not be opened (HTTP 403)."
     }
    },
    "notes": "Model the standard grey coating as default; treat mirror/tile coatings as rare test or trial finishes. Model folded and spread wing states. Luneburg reflectors are peacetime-only.",
@@ -228,17 +230,18 @@
      "tell": "J-35 is twin-engined; F-35B has one nozzle and, in STOVL mode, open dorsal doors."
     }
    ],
-   "key_proportions": "Length 15.6 m, span 10.7 m (span:length 0.69), wing area 42.7 m2 (Lockheed). Height not found in a source opened for this entry. Lift-fan door roughly a cockpit-length long, directly behind the canopy (estimate from photographs).",
+   "key_proportions": "Length 15.6 m, span 10.7 m (span:length 0.69), wing area 42.7 m2 (Lockheed). Height 4.36 m (14.3 ft, Wikipedia variant table). Lift-fan door roughly a cockpit-length long, directly behind the canopy (estimate from photographs).",
    "reference_dimensions": {
     "length_m": {
      "value": 15.6,
      "unit": "m",
-     "confidence": "medium",
+     "confidence": "high",
      "estimate": false,
      "sources": [
-      "lm-f35b-product-card"
+      "lm-f35b-product-card",
+      "wiki-f35"
      ],
-     "note": "51.2 ft."
+     "note": "51.2 ft; Wikipedia variant table gives the same 51.2 ft (15.6 m)."
     },
     "wingspan_m": {
      "value": 10.7,
@@ -263,12 +266,14 @@
      "note": "460 sq ft; Wikipedia gives 460 sq ft (F-35A table)."
     },
     "height_m": {
-     "value": null,
+     "value": 4.36,
      "unit": "m",
      "confidence": "low",
-     "estimate": true,
-     "sources": [],
-     "note": "No height figure for the B in sources opened."
+     "estimate": false,
+     "sources": [
+      "wiki-f35"
+     ],
+     "note": "14.3 ft, from the Wikipedia 'Differences among variants' table. Wikipedia only; the LM product card could not be opened (HTTP 403)."
     }
    },
    "notes": "USMC F-35Bs fly from LHA/LHD decks and land bases. Artists should build open and closed states for the lift-fan door, auxiliary inlet doors, roll-post doors and swivel nozzle; the hover configuration is the most recognisable view.",
@@ -809,7 +814,7 @@
    "hull": "Bell 407 fuselage with the cockpit and cabin given over to avionics and fuel; single Rolls-Royce 250-C47 engine behind the rotor mast (Wikipedia).",
    "superstructure": "Engine cowling and exhaust behind the mast.",
    "masts_and_sensors": "EO/IR turret under the nose; Leonardo Osprey 30 AESA radar using fixed panels distributed around the body of the aircraft (Wikipedia), visible as flat panels/fairings on the fuselage sides and nose.",
-   "weapons_layout": "Could carry 7-tube APKWS rocket pods (Wikipedia, FlightGlobal) but was used for ISR/targeting rather than armed.",
+   "weapons_layout": "Unarmed in service; used for ISR and targeting. APKWS II rockets were planned for the C model after 2016, but Wikipedia says ship-integration issues and limited magazine space put the effort on hold and it was eventually discarded.",
    "aviation_facilities": "Operated from LCS flight decks by HSC-21 and HSC-23 (Wikipedia).",
    "paint": {
     "hull": "Overall medium grey, low-visibility markings (observation from photographs).",
@@ -836,7 +841,7 @@
      "tell": "Forpost is a fixed-wing pusher UAV; the MQ-8C is a helicopter."
     }
    ],
-   "key_proportions": "Length 10.6 m, height 3.3 m, rotor diameter 11.2 m (Wikipedia citing Northrop Grumman Fire-X data sheet).",
+   "key_proportions": "Length 10.6 m, height 3.3 m, rotor diameter 11.2 m (Wikipedia citing Northrop Grumman Fire-X data sheet; Naval Technology gives 10.7 m rotor, matching the Bell 407).",
    "reference_dimensions": {
     "length_m": {
      "value": 10.6,
@@ -846,7 +851,7 @@
      "sources": [
       "wiki-mq8c"
      ],
-     "note": "34.7 ft; Wikipedia only."
+     "note": "34.7 ft; Wikipedia. Naval Technology gives 12.6 m (41.3 ft) without saying how it is measured, most likely rotors turning; not used for fuselage length."
     },
     "height_m": {
      "value": 3.3,
@@ -864,9 +869,12 @@
      "confidence": "low",
      "estimate": false,
      "sources": [
-      "wiki-mq8c"
+      "wiki-mq8c",
+      "navaltech-mq8c"
      ],
-     "note": "36.6 ft."
+     "note": "36 ft 7 in (11.2 m) per Wikipedia citing the Northrop Grumman Fire-X data sheet. Naval Technology gives 10.7 m, which matches the 35 ft 0 in (10.67 m) rotor of the baseline Bell 407 (Wikipedia Bell 407). The gap is unexplained; kept low, recorded as a range.",
+     "min": 10.7,
+     "max": 11.2
     }
    },
    "notes": "STATUS: RETIRED. Navy budget documents quoted by FlightGlobal: operational employment ended Q4 FY2024 with sundown completing by Q4 FY2026 (i.e. by 30 September 2026); FY2025 request held no funding. 38 built, 36 remaining in 2024 (17 operational, 17 in storage at Point Mugu). Include only for historical scenarios (2019-2024).",
@@ -875,7 +883,8 @@
    ],
    "sources": [
     "wiki-mq8c",
-    "flightglobal-mq8c-retirement"
+    "flightglobal-mq8c-retirement",
+    "navaltech-mq8c"
    ]
   },
   {
@@ -1043,10 +1052,13 @@
      "sources": [
       "twz-b1b-pylons",
       "wiki-b1"
-     ]
+     ],
+     "min": 6,
+     "max": 8,
+     "note": "Six usable external stations (TWZ; Wikipedia spec table). Wikipedia body text says the 2019 modification used 'six of the eight external hardpoints' that had been out of use, so the airframe has eight physical hardpoints. Six is the simulation value."
     }
    },
-   "notes": "USAF bomber listed in the roster as an LRASM carrier for maritime strike. Fleet size not fixed in sources opened (mid-40s implied).",
+   "notes": "USAF bomber listed in the roster as an LRASM carrier for maritime strike. Fleet: 45 B-1Bs in service as of July 2024, and 45 as of 2025 (Wikipedia).",
    "reference_pages": [
     "wiki-b1",
     "twz-b1b-pylons"
@@ -1106,9 +1118,10 @@
      "estimate": false,
      "sources": [
       "wiki-b52",
-      "afa-b52"
+      "afa-b52",
+      "milavia-b52-specs"
      ],
-     "note": "159 ft 4 in; other references give 160 ft 11 in (49.05 m), so treat as 48.5-49.1 m."
+     "note": "159 ft 4 in (48.5 m) per Wikipedia (also Boeing/USAF per search extracts); Air & Space Forces 159.3 ft. MILAVIA gives 160 ft 11 in (49.05 m); aerospaceweb and Britannica give similar ~160.9 ft figures (search extracts). Range spans both; the cause of the difference is not stated."
     },
     "wingspan_m": {
      "value": 56.4,
@@ -1133,7 +1146,7 @@
      "note": "40 ft 8 in."
     }
    },
-   "notes": "76 B-52s in service as of 2024 (Wikipedia). Re-engining with F130 (B-52J) not yet visible in the 2026 fleet; RMP radar in flight test since December 2025 (TWZ, search extracts). Roster lists maritime strike/mining; model Quickstrike mines in the bay and on pylons as an option.",
+   "notes": "76 B-52s in service as of 2024 (Wikipedia). Re-engining with F130 (B-52J) not yet visible in the 2026 fleet. AN/APQ-188 radar: TWZ (11 Dec 2025) said ground and flight tests were planned 'in the next year'; Wikipedia says the first APQ-188-equipped B-52H arrived at Boeing San Antonio on 30 Nov 2026, with radar IOC planned for 2027. Treat the new radar as not yet fielded in 2026. Roster lists maritime strike/mining; model Quickstrike mines in the bay and on pylons as an option.",
    "reference_pages": [
     "wiki-b52",
     "twz-b52-new-radar"
@@ -1141,7 +1154,8 @@
    "sources": [
     "wiki-b52",
     "twz-b52-new-radar",
-    "afa-b52"
+    "afa-b52",
+    "milavia-b52-specs"
    ]
   }
  ],
@@ -1484,6 +1498,24 @@
    "accessed": "2026-12-08",
    "type": "government",
    "reliability": "B"
+  },
+  {
+   "id": "navaltech-mq8c",
+   "title": "MQ-8C Fire Scout Uncrewed Aerial System, US",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/?p=6949",
+   "accessed": "2026-12-08",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "milavia-b52-specs",
+   "title": "B-52 Stratofortress Specifications",
+   "publisher": "MILAVIA",
+   "url": "https://milavia.net/aircraft/b-52/b-52_specs.htm",
+   "accessed": "2026-12-08",
+   "type": "reference",
+   "reliability": "C"
   }
  ]
 }

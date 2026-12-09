@@ -20,7 +20,7 @@
         "unit": "km",
         "min": 190,
         "max": 370,
-        "note": "True performance is classified; all figures are open-source estimates. Wikipedia specification section gives 175 nmi (324 km) for the SPY-1A/B/D series and its infobox 200 nmi (370 km); CSIS cites an estimate of track-quality data out to about 370 km in support of SM-2; the commonly repeated official-style phrasing is \"more than 100 nautical miles (190 km)\", which is a floor, not a limit.",
+        "note": "True performance is classified; all figures are open-source estimates. Wikipedia specification section gives 175 nmi (324 km) for the SPY-1A/B/D series and its infobox 370 km (200 nmi). CSIS says SPY-1 \"provides interceptors with track quality data to a range of around 370 km\", but its footnote traces this to a Lewis and Postol blog estimate of Aegis range against a ballistic-missile warhead target - a target-specific analyst estimate, not a published instrumented range - so the 324 km specification figure is kept as best value and 370 km as max. The commonly repeated official-style phrasing \"more than 100 nautical miles (190 km)\" is a floor, not a limit.",
         "confidence": "medium",
         "estimate": true,
         "sources": [
@@ -118,7 +118,7 @@
         "peak_power_kw": {
           "value": 6000,
           "unit": "kW",
-          "note": "Wikipedia infobox: 6 MW peak, 58 kW average. Single encyclopedia source.",
+          "note": "Wikipedia: 6 MW in both the infobox and the specification section (\"Peak Power: 6 MW\"). Single encyclopedia source.",
           "confidence": "low",
           "estimate": false,
           "sources": [
@@ -128,7 +128,7 @@
         "average_power_kw": {
           "value": 58,
           "unit": "kW",
-          "note": "Wikipedia infobox.",
+          "note": "Wikipedia specification section (\"Average Power: 58 kW\"); not given in the infobox. Single encyclopedia source.",
           "confidence": "low",
           "estimate": false,
           "sources": [
@@ -187,7 +187,7 @@
         "unit": "km",
         "min": 190,
         "max": 370,
-        "note": "Open-source estimates for the SPY-1A/B/D series as a whole: 175 nmi (324 km) in the Wikipedia specification section, 200 nmi (370 km) in its infobox and in an estimate cited by CSIS, against an official-style floor of \"more than 100 nmi (190 km)\". No variant-specific public figure for SPY-1B.",
+        "note": "Open-source estimates for the SPY-1A/B/D series as a whole: 175 nmi (324 km) in the Wikipedia specification section; 370 km in its infobox and in CSIS, whose figure is footnoted to a Lewis and Postol estimate against a ballistic-missile warhead target (target-specific, so not preferred as the instrumented value); official-style floor \"more than 100 nmi (190 km)\". No variant-specific public figure for SPY-1B.",
         "confidence": "medium",
         "estimate": true,
         "sources": [
@@ -420,13 +420,12 @@
       "units_in_service": {
         "value": 2,
         "unit": "count",
-        "min": 1,
-        "max": 2,
-        "note": "USS Jack H. Lucas (DDG-125) commissioned 7 October 2023. The Wikipedia list (edited 3 December 2026) shows USS Ted Stevens (DDG-128) as active with a commissioning ceremony scheduled for 3 October 2026; CSIS (page updated 17 September 2026) still counted only one SPY-6 destroyer in service. Further Flight III ships (DDG-126, 129, 130, 131 ...) are launched or building with commissioning estimated 2027-2030.",
+        "note": "USS Jack H. Lucas (DDG-125) commissioned 7 October 2023; USS Ted Stevens (DDG-128) \"was commissioned on 3 October 2026\" and is listed \"In active service\" (Wikipedia, ship article and destroyer list). The CSIS Aegis page (updated 17 September 2026) still counts only one SPY-6 destroyer in service, a snapshot that predates the Ted Stevens commissioning. Further Flight III ships (DDG-126, 129, 130, 131 ...) are launched or building with commissioning estimated 2027-2030.",
         "confidence": "medium",
         "estimate": false,
         "sources": [
           "wiki-list-arleigh-burke",
+          "wiki-uss-ted-stevens",
           "csis-mt-aegis"
         ]
       },
@@ -448,7 +447,8 @@
         "breakingdefense-spy6-2022-09",
         "breakingdefense-spy6-backfit-2022",
         "breakingdefense-spy6-backfit-2023",
-        "breakingdefense-spy6v4-test-2025"
+        "breakingdefense-spy6v4-test-2025",
+        "wiki-uss-ted-stevens"
       ]
     },
     {
@@ -461,7 +461,7 @@
       "technology": "GaN AESA built from 9 Radar Modular Assemblies per face. (V)2: one mechanically rotating face. (V)3: three fixed faces.",
       "band": "S",
       "role": "3D volume air search, ship self-defence cueing and air traffic control for carriers and amphibious ships, replacing AN/SPS-48 and AN/SPS-49; in the three-face (V)3 form it is the primary radar of the Constellation-class frigate and the volume-search radar of Ford-class carriers from CVN-79.",
-      "variants_note": "(V)2 rotator: amphibious ships (LPD-29 onward, LHA-8 onward) and Nimitz-class backfit. (V)3 fixed: CVN-79 onward and FFG-62. Both use the same RMAs and software as the destroyer radars; RTX lists air traffic control and ship self-defence as their missions (ATC on CVN only for (V)3) and does not claim ballistic-missile defence for them.",
+      "variants_note": "(V)2 rotator: amphibious ships (LPD-29 onward, LHA-8 onward) and Nimitz-class backfit. (V)3 fixed: CVN-79 onward and FFG-62. Both use the same RMAs and software as the destroyer radars; RTX lists air traffic control and ship self-defence as their missions (ATC on CVN only for (V)3) and does not claim ballistic-missile defence for them. The Ford-class article gives CVN-79 as SPY-6(V)3 plus SPQ-9B; the CVN-79 ship article infobox additionally lists an AN/SPY-3, so the X-band fit of CVN-79 is reported inconsistently.",
       "status": "operational on first ships; most installations still building or in refit",
       "instrumented_range_km": {
         "value": null,
@@ -583,7 +583,8 @@
         "wiki-ford-class",
         "wiki-constellation-class",
         "crs-rs20643",
-        "crs-r44972"
+        "crs-r44972",
+        "wiki-uss-jfk-cvn79"
       ]
     },
     {
@@ -596,7 +597,7 @@
       "technology": "AESA, fixed faces (Raytheon)",
       "band": "X (8-12 GHz)",
       "role": "Horizon search, fire-control-quality tracking of low-observable sea-skimming missiles, and target illumination for ESSM and SM-2; on Zumwalt it also performs volume search by software modification. On CVN-78 it is the X-band half of the Dual Band Radar, paired with the S-band AN/SPY-4 Volume Search Radar.",
-      "variants_note": "Zumwalt class: SPY-3 alone. The S-band SPY-4 Volume Search Radar was deleted from DDG-1000 in June 2010 to cut cost during the Nunn-McCurdy recertification. USS Gerald R. Ford (CVN-78) is the only ship with both SPY-3 and SPY-4 integrated as the Dual Band Radar; CVN-79 onward use SPY-6(V)3 plus SPQ-9B instead.",
+      "variants_note": "Zumwalt class: SPY-3 alone. The S-band SPY-4 Volume Search Radar was deleted from DDG-1000 in June 2010 to cut cost during the Nunn-McCurdy recertification. USS Gerald R. Ford (CVN-78) is the only ship with both SPY-3 and SPY-4 integrated as the Dual Band Radar; per the Ford-class article, CVN-79 onward use SPY-6(V)3 plus SPQ-9B instead (\"DBR is replaced with AN/SPY-6(V)3 S band multifunction radar and an AN/SPQ-9B X band surface search radar\"). Sources are inconsistent: the USS John F. Kennedy (CVN-79) article infobox also lists an \"AN/SPY-3 X Band Air Search Radar\"; CVN-79 is not counted here as a SPY-3 ship.",
       "status": "operational, four ship-sets only",
       "instrumented_range_km": {
         "value": 320,
@@ -638,7 +639,7 @@
       "units_in_service": {
         "value": 4,
         "unit": "count",
-        "note": "Three Zumwalt-class destroyers plus CVN-78.",
+        "note": "Three Zumwalt-class destroyers plus CVN-78. The RTX Zumwalt page supports the three-ship class count only (it does not mention SPY-3); the radar fit rests on Wikipedia and The War Zone.",
         "confidence": "medium",
         "estimate": false,
         "sources": [
@@ -661,7 +662,8 @@
         "wiki-zumwalt-class",
         "wiki-ford-class",
         "wiki-uss-gerald-r-ford",
-        "crs-rs20643"
+        "crs-rs20643",
+        "wiki-uss-jfk-cvn79"
       ]
     },
     {
@@ -679,13 +681,15 @@
       "instrumented_range_km": {
         "value": 37,
         "unit": "km",
-        "note": "FAS: the ASMD air sector extends from radar minimum range to 20 nmi (37 km); surface and beacon modes are timed for 40,000 yd (36.6 km). Wikipedia says the 9B has \"twice the range\" of the 9A (which was 20 nmi), which would imply about 40 nmi; no source opened gives that as a figure, so the 20 nmi instrumented value is retained.",
+        "note": "FAS: the ASMD air sector extends from radar minimum range to 20 nmi (37 km); surface and beacon modes are timed for 40,000 yd (36.6 km). Wikipedia gives the SPQ-9A range as 20 nm (37 km) and says the 9B \"provides twice the range compared to the SPQ-9A\", implying about 40 nmi (74 km); no source opened states 40 nmi as a figure. The FAS 20 nmi instrumented value is kept as best value; min/max span the two readings.",
         "confidence": "medium",
         "estimate": false,
         "sources": [
           "fas-an-spq-9",
           "wiki-an-spq-9"
-        ]
+        ],
+        "min": 37,
+        "max": 74
       },
       "min_range_km": {
         "value": 0.137,
@@ -800,8 +804,8 @@
       "instrumented_range_km": {
         "value": 460,
         "unit": "km",
-        "note": "250 nmi (460 km) per Wikipedia; the FAS page gives no range. Single figure, not independently corroborated in sources opened; target size not stated.",
-        "confidence": "medium",
+        "note": "Wikipedia: \"range exceeding 250 nautical miles (290 mi; 460 km)\"; the FAS page gives no range. Single encyclopedia (C) source, so confidence is low; target size not stated.",
+        "confidence": "low",
         "estimate": false,
         "sources": [
           "wiki-an-sps-48"
@@ -896,7 +900,7 @@
       "technology": "Mechanically rotating stabilised parabolic reflector; klystron transmitter; 2D (range and bearing only)",
       "band": "L (850-942 MHz; NATO C/D)",
       "role": "Very long-range 2D air surveillance; back-up and complement to the 3D radar on carriers and amphibious ships and (formerly) to SPY-1 on cruisers.",
-      "variants_note": "FAS lists nine configurations. (V)1: early 1970s baseline with coherent sidelobe canceller and digital MTI (CV/CVN, CG, LHD-1, LSD-41). (V)5: automatic detection and Doppler processing, New Threat Upgrade ships; Nimitz-class carry (V)5. (V)7/(V)8: Aegis-cruiser versions, (V)8 with the Aegis tracker modification. A(V)1 (mid-1990s): radial-speed measurement on every target every scan and better clutter rejection; default 12 rpm with full-range detection at either rate.",
+      "variants_note": "FAS lists nine configurations. (V)1: early 1970s baseline with coherent sidelobe canceller and digital MTI (FAS lists CV/CVN, CG, LHD-1, LSD-41 under it). (V)5: automatic detection and Doppler processing, New Threat Upgrade ships. The Wikipedia Nimitz-class infobox lists \"AN/SPS-49(V)5\" for the carriers, whereas FAS places CV/CVN under (V)1 - probably reflecting later upgrades, but the two sources differ. (V)7/(V)8: Aegis-cruiser versions, (V)8 with the Aegis tracker modification. A(V)1 (mid-1990s): radial-speed measurement on every target every scan and better clutter rejection; default 12 rpm with full-range detection at either rate.",
       "status": "operational, being withdrawn",
       "instrumented_range_km": {
         "value": 463,
@@ -1073,7 +1077,7 @@
       "peak_power_kw": {
         "value": 280,
         "unit": "kW",
-        "note": "SPS-67, per Wikipedia.",
+        "note": "SPS-67, per Wikipedia, which gives \"280 kW\" without stating peak or average; peak assumed (magnetron surface-search set of this class).",
         "confidence": "low",
         "estimate": false,
         "sources": [
@@ -1416,12 +1420,10 @@
       "detection_range_km": {
         "value": null,
         "unit": "km",
-        "min": 18,
-        "max": 64,
         "confidence": "low",
         "estimate": true,
         "sources": [],
-        "note": "No public detection-range figure exists for SQS-53C. The only open figure is for its direct ancestor, the AN/SQS-26: 18 to 64 km (Wikipedia), spanning direct-path, bottom-bounce and first-convergence-zone operation - shown here as min/max for orientation only. Real performance depends entirely on the sound-speed profile, bottom type, sea state, ship speed and target; a simulation should treat direct-path active detection as the lower end, and the upper end as achievable only where a convergence zone or bottom-bounce path exists."
+        "note": "No reliable public figure: no public detection-range figure exists for SQS-53C. For orientation only, see predecessor_range_km (AN/SQS-26, 18 to 64 km across direct-path, bottom-bounce and first-convergence-zone operation); that is not SQS-53C performance. Real performance depends entirely on the sound-speed profile, bottom type, sea state, ship speed and target."
       },
       "predecessor_range_km": {
         "value": 18,
@@ -2071,6 +2073,24 @@
       "publisher": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Winter_v._Natural_Resources_Defense_Council",
       "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-uss-ted-stevens",
+      "title": "USS Ted Stevens",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_Ted_Stevens",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-uss-jfk-cvn79",
+      "title": "USS John F. Kennedy (CVN-79)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_John_F._Kennedy_(CVN-79)",
+      "accessed": "2026-12-08",
       "type": "encyclopedia",
       "reliability": "C"
     }

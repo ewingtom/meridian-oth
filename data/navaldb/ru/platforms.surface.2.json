@@ -491,7 +491,7 @@
           ],
           "note": "The 16-target figure is the published maximum for the S-350/Redut family as a whole (16 aerodynamic or 12 ballistic targets, 32 missiles in flight), not a figure stated specifically for the four-face shipboard 5P-20K Poliment. Treat as an upper bound; the per-face limit is not confirmed in the sources consulted."
         },
-        "note": "Poliment-Redut uses active-radar-homing 9M96 missiles and IR-homing 9M100, so engagements are not tied to illuminator channels: the limit is radar track/uplink capacity, and all four faces give 360-degree coverage. Wikipedia describes the system as a 150 km-range air-defence system; state testing was only declared complete in February 2019, after years of trouble."
+        "note": "Poliment-Redut uses active-radar-homing 9M96 missiles and IR-homing 9M100, so engagements are not tied to illuminator channels: the limit is radar track/uplink capacity, and all four faces give 360-degree coverage. Range and test dates differ between sources: the Wikipedia Admiral Gorshkov-class page calls Poliment-Redut a 150 km system whose state testing was declared complete in February 2019, while the Wikipedia S-350 page gives 1.5-120 km against aircraft, says the naval 9M96E passed state tests in 2018 and the land S-350 in March 2019. Missile ranges are carried on the weapon records, not here."
       },
       "notes": "The most capable Russian surface combatant per ton and the only modern class able to do area air defence, ASW and long-range strike at once - but there are only three, all in the Northern Fleet, and each carries just 16 strike cells. Zircon: first ship launch from Admiral Gorshkov in early January 2020, further shots through 2020 and May 2022 (Barents to White Sea), operational deployment with Zircon from January 2023 (Atlantic, Indian Ocean, Mediterranean, exercises with China, South Africa and Iran), and a reported exercise firing in the Barents Sea in September 2025. Admiral Gorshkov visited Havana in June 2024. No combat use of this class against Ukraine is recorded in the sources consulted. Design limits for a wargame: small magazine depth (16 UKSK, 32 Redut), one helicopter, a long and troubled Poliment-Redut development (system state trials completed only in 2019), and dependence on Furke-4 for volume search. Targeting for Oniks/Zircon/Kalibr beyond the radar horizon relies on the 34K1 Monolit passive/active channel, the helicopter and off-board sources. Export derivative Project 22356 was offered but not sold; the enlarged Project 22350M remains a paper project.",
       "sources": [
@@ -604,7 +604,7 @@
           "value": 3860,
           "unit": "t",
           "min": 3860,
-          "max": 4035,
+          "max": 4000,
           "confidence": "medium",
           "estimate": false,
           "sources": [
@@ -613,7 +613,7 @@
             "kchf-grigorovich",
             "wiki-grigorovich-class"
           ],
-          "note": "RussianShips.info, Naval Technology and KCHF give 3,350 t standard / 3,860 t full load (figures inherited from the Project 11356 export design). Wikipedia gives 3,620 t standard / 4,000 t full for the Russian 11356R; the Russian ships may therefore be about 150 t heavier than the commonly quoted figure."
+          "note": "RussianShips.info, Naval Technology and KCHF give 3,350 t standard / 3,860 t full load (figures inherited from the Project 11356 export design). Wikipedia gives 3,620 t standard / 4,000 t full for the Russian 11356R; the Russian ships may therefore be about 150 t heavier than the commonly quoted figure. Range max set to Wikipedia's 4,000 t; the previous 4,035 t had no source."
         },
         "mast_height_m": {
           "value": null,
@@ -924,7 +924,8 @@
             "kchf-grigorovich",
             "wiki-grigorovich-class",
             "navaltech-grigorovich"
-          ]
+          ],
+          "note": "RussianShips.info and KCHF ('1x8 VLS Kalibr-NK') and Naval Technology ('eight-cell 3S-14E under-deck launcher') give one 8-cell module; Wikipedia gives '8 (2 x 4)'. The cell count is undisputed; the single-module split follows the three specialist sources."
         },
         "type": "3S14 UKSK universal VLS (one 8-cell module)",
         "split": "single module forward of the bridge",
@@ -1232,7 +1233,7 @@
               "wiki-neustrashimy-class",
               "wiki-yaroslav-mudry"
             ],
-            "note": "Eight Kh-35 on Yaroslav Mudry; zero on Neustrashimy. The design provided for 16 (4 x 4), the figure Naval Technology and Naval Encyclopedia quote."
+            "note": "Eight Kh-35 on Yaroslav Mudry; zero on Neustrashimy. The design figure of 16 is quoted by Naval Technology ('two eight-cell launchers (16 missiles)') and Naval Encyclopedia; Yaroslav Mudry as fitted carries 2 x 4 KT-184."
           },
           "note": "Naval Technology quotes 130 km for the Uran. Neustrashimy has empty launcher positions."
         },
@@ -1469,7 +1470,7 @@
         },
         "first_commissioned": 1970,
         "fleets": "Black Sea Fleet",
-        "note": "Lead ship Bditelny was commissioned on 31 December 1970 (Wikipedia). Survivors: Ladny commissioned 29 December 1980, Pytlivy 30 November 1981 (RussianShips.info). The related Project 11351 (Krivak III) border-guard ships and the Project 11356 family are separate entries/outside this entry."
+        "note": "Lead ship Bditelny was commissioned on 31 December 1970 (Wikipedia). Survivors: Ladny commissioned 29 December 1980 (RussianShips.info; the Wikipedia ship page gives 25 February 1982 in its infobox and 1981 in its text), Pytlivy 30 November 1981 (RussianShips.info). The related Project 11351 (Krivak III) border-guard ships and the Project 11356 family are separate entries/outside this entry."
       },
       "hull_names": [
         {
@@ -1666,7 +1667,7 @@
               "wiki-ladny",
               "wiki-pytlivyy"
             ],
-            "note": "Four 85RU missiles, no reloads. Ladny and Pytlivy are among the hulls RussianShips.info lists as upgraded from URPK-4 Metel to URK-5 Rastrub-B."
+            "note": "Four 85RU missiles, no reloads. RussianShips.info lists Ladny (yard no. 16) and Pytlivy (yard no. 169) among the hulls built with the 1 x 4 KT-M-1135 URK-5 Rastrub-B launcher (yards 14, 16, 17, 168, 169); they were not part of the 1984-on URPK-4 Metel to URK-5 refit programme."
           },
           "note": "Rocket-delivered homing torpedo with a secondary anti-ship mode; command guided from the ship. This is the class's only stand-off weapon."
         },
@@ -2512,7 +2513,7 @@
       "armament": [
         {
           "weapon_id": "RU_LACM_3M14",
-          "launcher": "3S14 UKSK 8-cell VLS amidships, in place of the Kh-35 launchers of Project 20380",
+          "launcher": "3S14 UKSK 8-cell VLS on the forecastle ahead of the superstructure, in place of the Project 20380 bow Redut",
           "rounds": {
             "value": 8,
             "unit": "count",
@@ -2593,7 +2594,7 @@
         },
         {
           "weapon_id": "RU_SAM_REDUT_9M96",
-          "launcher": "16-cell Redut VLS on the forecastle",
+          "launcher": "16-cell Redut VLS aft (two 3S97 modules either side of the helicopter deck)",
           "rounds": {
             "value": 16,
             "unit": "count",
@@ -2700,11 +2701,13 @@
           "sources": [
             "russianships-20380",
             "wiki-gremyashchiy-class",
-            "wiki-gremyashchiy-ship"
-          ]
+            "wiki-gremyashchiy-ship",
+            "navalnews-provorny-2024"
+          ],
+          "note": "Wikipedia (class and ship pages) contrasts the 20380 ships' 12-cell Redut 'on the bow' with the eight UKSK cells of 20385; Naval News (2024, via search summary) says the UKSK replaced the Redut ahead of the superstructure."
         },
         "type": "3S14 UKSK universal VLS (3S14-20385), one 8-cell module",
-        "split": "single module amidships, where Project 20380 carries its Kh-35 launchers",
+        "split": "single module on the forecastle ahead of the superstructure, in the position Project 20380 uses for its 12-cell Redut",
         "compatible": [
           "RU_LACM_3M14",
           "RU_ASM_3M54",
@@ -2724,12 +2727,13 @@
           "sources": [
             "russianships-20380",
             "wiki-gremyashchiy-class",
-            "wiki-gremyashchiy-ship"
+            "wiki-gremyashchiy-ship",
+            "navalnews-provorny-2024"
           ],
-          "note": "RussianShips.info describes 4 x 4; Wikipedia 2 x 8."
+          "note": "RussianShips.info describes 4 x 4; Wikipedia 2 x 8. Position: Wikipedia ship page says the 16-cell Redut 'has been placed on the stern' and its photo captions show two Redut systems aft, one to port by the helicopter control post; Naval News (2024) says the hull was lengthened aft by under 2 m to fit two 3S97 modules either side of the landing pad."
         },
         "type": "3S97 Redut VLS",
-        "split": "on the forecastle aft of the gun",
+        "split": "aft: two Redut modules in the hull either side of the helicopter landing pad",
         "compatible": [
           "RU_SAM_REDUT_9M96",
           "RU_SAM_REDUT_9M100"
@@ -3525,6 +3529,16 @@
       "accessed": "2026-12-04",
       "type": "encyclopedia",
       "reliability": "C"
+    },
+    {
+      "id": "navalnews-provorny-2024",
+      "title": "Russia launches second Gremyashchy-class corvette",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/?p=59322",
+      "published": "2024",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
     }
   ]
 }

@@ -198,13 +198,13 @@
       "flank_array_panels_per_side": {
         "value": 3,
         "unit": "count",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "navaltech-nssn-virginia",
           "wiki-virginia-class-submarine"
         ],
-        "note": "Virginia class LWWAA: three large fibre-optic array panels on each side of the hull (six in all)."
+        "note": "Virginia class LWWAA: three large fibre-optic array panels on each side of the hull (six in all). Confidence set to medium on audit: one B reference source (Naval Technology) plus Wikipedia corroboration; no Navy or Lockheed Martin statement opened."
       },
       "first_lab_hull": {
         "value": 784,
@@ -219,13 +219,13 @@
       "programme_start_year": {
         "value": 1997,
         "unit": "year",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "fas-bqq10",
           "fas-dod101-ssn688"
         ],
-        "note": "A-RCI Phase I (towed-array processing) began November 1997; Phase II (towed and hull arrays) FY1999; Phase III (spherical array, replacing the DIMUS beamformer) FY2000; Phase IV (HF sonar on 688I) FY2000."
+        "note": "A-RCI Phase I (towed-array processing) began November 1997; Phase II (towed and hull arrays) FY1999; Phase III (spherical array, replacing the DIMUS beamformer) FY2000; Phase IV (HF sonar on 688I) FY2000. Confidence set to medium on audit: both citations are FAS DOD 101 pages from the same publisher, so not independent."
       },
       "simultaneous_tracks": {
         "value": null,
@@ -449,7 +449,7 @@
         },
         {
           "platform_id": "US_SSN_SEAWOLF",
-          "note": "TB-16 \"surveillance\" and TB-29 \"tactical\" towed arrays per Naval Technology; TB-34A replaces TB-16."
+          "note": "TB-16 fat-line and TB-29 thin-line towed arrays (Naval Technology). Naval Technology labels the TB-16 \"surveillance\" and the TB-29 \"tactical\"; those labels are reversed relative to the usual usage (and this entry's own technology text and Wikipedia's Virginia-class article): TB-16 is the fat-line tactical array, TB-29 the thin-line long-range search array. TB-34A replaces TB-16."
         },
         {
           "platform_id": "US_SSBN_OHIO",
@@ -620,9 +620,10 @@
         "estimate": false,
         "sources": [
           "navaltech-tagos25",
-          "wiki-surtass"
+          "wiki-surtass",
+          "msc-tagos-inventory"
         ],
-        "note": "Four Victorious-class SWATH ships (T-AGOS 19-22, in service 1991-93) and USNS Impeccable (T-AGOS 23, in service 2000), per Naval Technology (May 2023). Not re-verified against the 2026 MSC inventory (site blocked)."
+        "note": "Four Victorious-class SWATH ships (T-AGOS 19-22, in service 1991-93) and USNS Impeccable (T-AGOS 23, in service 2000). Figure is as of 2023 (Naval Technology, May 2023, which expected the first T-AGOS 25 in 2025 — that slipped). The Military Sealift Command ocean-surveillance inventory page, seen only as a search-result summary on 2026-12-08 (direct fetch blocked), lists the same five ships, so no retirements or T-AGOS 25 deliveries are evident, but a dated 2026 inventory was not opened."
       },
       "tagos25_planned": {
         "value": 7,
@@ -734,7 +735,10 @@
         "US_DDG_BURKE_III",
         "US_LPD_SANANTONIO",
         "US_FFG_CONSTELLATION",
-        "US_LCS_INDEPENDENCE"
+        "US_LCS_INDEPENDENCE",
+        "US_LHA_AMERICA",
+        "US_LHD_WASP",
+        "US_LSD_WHIDBEY"
       ],
       "fit_notes": [
         {
@@ -743,7 +747,7 @@
         },
         {
           "platform_id": "US_DDG_BURKE_IIA",
-          "note": "(V)6 on many hulls (first seen on USS Carney, Flight I, in 2018 reporting; USS Gridley shown with the Block 2 enclosure and no jammers). (V)7 so far on USS Pinckney (DDG-91, fielded September 2023) with DDG-91/93/95/97 as the lead DDG MOD 2.0 ships and about 20 Flight IIA ships planned."
+          "note": "(V)6 on many hulls (first seen on USS Carney, Flight I, in 2018 reporting; USS Gridley shown with the Block 2 enclosure and no jammers). (V)7 so far on USS Pinckney (DDG-91, fielded September 2023); The War Zone (April 2024) says Block III is slated for four Burkes initially, without naming hulls, and the 2023 Pinckney report speaks of about 20 Flight IIA ships planned. Further hull numbers are not given in the sources opened."
         },
         {
           "platform_id": "US_LCS_INDEPENDENCE",
@@ -752,6 +756,22 @@
         {
           "platform_id": "US_FFG_CONSTELLATION",
           "note": "Planned fit; no ship delivered."
+        },
+        {
+          "platform_id": "US_CVN_NIMITZ",
+          "note": "Wikipedia: carrier (V)4 systems \"will be replaced with (V)6\" — the transition is in progress, so some Nimitz-class carriers may still carry legacy (V)4 (two (V)3s) with SEWIP Block 1 rather than Block 2. Per-hull status not public."
+        },
+        {
+          "platform_id": "US_LHA_AMERICA",
+          "note": "Legacy SLQ-32 family, not (V)6: Wikipedia infobox lists AN/SLQ-32B(V)2; DOT&E LHA 6 ship self-defence reports (FY2015-17) describe the AN/SLQ-32 with the SEWIP Block 1 upgrade and flag late detection of some ASCM emitters. Model as legacy ES with Block 1 processing, below Block 2 sensitivity. The War Zone (April 2024): a version of SEWIP Block III is slated for America-class ships."
+        },
+        {
+          "platform_id": "US_LHD_WASP",
+          "note": "Legacy SLQ-32 family, not (V)6: Wikipedia lists an AN/SLQ-32 EW suite; the 1998 FAS table and Wikipedia's SLQ-32 article put the (V)3 (ES plus jammer) on large amphibious ships. Model as legacy (V)3 receive side. The War Zone (April 2024): a version of SEWIP Block III is slated for Wasp-class ships."
+        },
+        {
+          "platform_id": "US_LSD_WHIDBEY",
+          "note": "Legacy SLQ-32 family, not (V)6: Naval Technology (2000) says the class is fitted with the Raytheon AN/SLQ-32(V); exact variant and any SEWIP upgrade state not confirmed in the sources opened. Model as legacy ES only."
         }
       ],
       "associated_systems": [
@@ -768,7 +788,7 @@
           "note": "All SLQ-32 variants except (V)4 work with the Mk 36 decoy launching system."
         }
       ],
-      "notes": "Background: the original AN/SLQ-32 (1970s, Raytheon) came as (V)1 (ES, one band), (V)2 (wider ES — early warning, identification, direction-finding of targeting radars), (V)3 (adds jamming of targeting and missile-seeker radars), (V)4 (two (V)3s for carriers) and (V)5 ((V)2 plus the \"Sidekick\" jammer after the 1987 Stark incident). SEWIP is the incremental replacement: Block 1 (displays, processing, specific emitter ID, HGHS), Block 2 (new receiver/antenna = this entry), Block 3 (new AESA electronic attack; 16 AESAs, four per quadrant, also capable of some ESM, communications and simple radar functions), with a Block 4 electro-optic/infrared element proposed. What Block 2 buys in a simulation: earlier and more reliable detection, identification and geolocation of emitters — \"see the enemy before being seen\" in Lockheed Martin's words — and automatic hand-off to decoys. It is entirely passive and is the main way a ship operating under emission control builds a picture. It cannot detect a missile whose seeker is off, an imaging-infrared or passive anti-radiation missile, or anything below the radar horizon. Jamming caveat: (V)6 does not by itself add a new jammer. By inference from the reporting (USS Gridley is shown with the Block 2 enclosure and no jammers), ships that had (V)2 (ES only) remain ES-only with Block 2; ships with (V)3/(V)4 keep their legacy electronic attack until they receive Block 3 ((V)7) or the planned Scaled Onboard Electronic Attack (new start FY2024, procurement after development completes in FY2026). Fit list is from The War Zone (April 2024): Block 2 on Ford and Nimitz carriers, Ticonderoga cruisers, Zumwalt and Arleigh Burke destroyers and San Antonio LPDs, planned for Constellation, and a version on Coast Guard Legend-class cutters. Wasp/America-class amphibious ships are not in that list and are therefore not in fitted_to (the Wasp class carried (V)3 per the 1998 FAS table); verify against the platform files.",
+      "notes": "Background: the original AN/SLQ-32 (1970s, Raytheon) came as (V)1 (ES, one band), (V)2 (wider ES — early warning, identification, direction-finding of targeting radars), (V)3 (adds jamming of targeting and missile-seeker radars), (V)4 (two (V)3s for carriers) and (V)5 ((V)2 plus the \"Sidekick\" jammer after the 1987 Stark incident). SEWIP is the incremental replacement: Block 1 (displays, processing, specific emitter ID, HGHS), Block 2 (new receiver/antenna = this entry), Block 3 (new AESA electronic attack; 16 AESAs, four per quadrant, also capable of some ESM, communications and simple radar functions), with a Block 4 electro-optic/infrared element proposed. What Block 2 buys in a simulation: earlier and more reliable detection, identification and geolocation of emitters — \"see the enemy before being seen\" in Lockheed Martin's words — and automatic hand-off to decoys. It is entirely passive and is the main way a ship operating under emission control builds a picture. It cannot detect a missile whose seeker is off, an imaging-infrared or passive anti-radiation missile, or anything below the radar horizon. Jamming caveat: (V)6 does not by itself add a new jammer. By inference from the reporting (USS Gridley is shown with the Block 2 enclosure and no jammers), ships that had (V)2 (ES only) remain ES-only with Block 2; ships with (V)3/(V)4 keep their legacy electronic attack until they receive Block 3 ((V)7) or the planned Scaled Onboard Electronic Attack (new start FY2024, procurement after development completes in FY2026). Fit list is from The War Zone (April 2024): Block 2 on Ford and Nimitz carriers, Ticonderoga cruisers, Zumwalt and Arleigh Burke destroyers and San Antonio LPDs, planned for Constellation, and a version on Coast Guard Legend-class cutters. Wasp/America-class amphibious assault ships and Whidbey Island/Harpers Ferry dock landing ships are not in that Block 2 list; they are included in fitted_to (added on audit) because no other entry covers their SLQ-32-family ESM, but their fit notes make clear they carry legacy variants (America: SLQ-32B(V)2 with SEWIP Block 1; Wasp: (V)3; LSD: SLQ-32(V)), not (V)6 — a simulation should give them a degraded version of this sensor. Nimitz carriers are mid-transition from (V)4 to (V)6.",
       "sources": [
         "wiki-slq32",
         "fas-slq32",
@@ -844,7 +864,7 @@
       "technology": "Three different electro-optical systems grouped by the roster. (1) Mk 20 EOSS: stabilised (fibre-optic gyro) above-deck director with daylight/visual imager, thermal imager and a separate eye-safe diode-pumped laser rangefinder, built by L3Harris KEO (Northampton, MA) as the successor to the Kollmorgen Mk 46 optical sight. (2) SPEIR: developmental 360-degree passive infrared search-and-track / situational-awareness system with wide- and narrow-field-of-view sensors (L3Harris prime, with Lockheed Martin and BAE Systems). (3) AN/BVS-1: non-hull-penetrating photonics mast with colour, high-resolution monochrome/low-light and infrared cameras, an infrared laser rangefinder and an integrated ESM array, signals carried by optical fibre to the control room.",
       "band": "visible, infrared (thermal), laser rangefinder",
       "role": "Mk 20: check sight and targeting sensor of the Mk 34 gun weapon system (5-inch gun) for anti-surface, anti-air and naval gunfire support, plus visual identification, kill assessment, navigation and passive night surveillance. SPEIR: passive detection and cueing against anti-ship cruise missiles, fast attack craft, fast inshore attack craft and UAVs. AN/BVS-1: the submarine's \"periscope\" — visual/IR search, identification, ranging and ESM at periscope depth.",
-      "status": "Mk 20 EOSS: in service — L-3 KEO has built EOSS since winning the Ticonderoga cruiser modernisation contract in 2005; Mk 20 Mod 0 on cruisers and destroyers, lighter Mod 1 replacing the Mk 46 Mod 1 on some Arleigh Burke destroyers and listed for Flight III; also on Coast Guard cutters. SPEIR: in development under a 2022 contract worth up to US$593.1 million through March 2031; not yet a fleet standard. AN/BVS-1: in service on every Virginia-class boat (two per boat) since 2004.",
+      "status": "Mk 20 EOSS: in service — L-3 KEO has built EOSS since winning the Ticonderoga cruiser modernisation contract in 2005 (The War Zone's \"first to field the EOSS in 1993\" on the Burke class refers to the Mk 46 optical sight system, the Mk 20's progenitor, which TWZ says entered the fleet in 1993); Mk 20 Mod 0 on cruisers and destroyers, lighter Mod 1 replacing the Mk 46 Mod 1 on some Arleigh Burke destroyers (per Wikipedia only; the trade-press articles opened discuss Mod 0) and listed for Flight III; also on Coast Guard cutters. SPEIR: in development under a 2022 contract worth up to US$593.1 million through March 2031; not yet a fleet standard. AN/BVS-1: in service on every Virginia-class boat (two per boat) since 2004.",
       "instrumented_range_km": {
         "value": null,
         "confidence": "low",
@@ -908,7 +928,7 @@
         },
         {
           "platform_id": "US_DDG_BURKE_IIA",
-          "note": "Earlier Burkes were built with the Kollmorgen Mk 46 Mod 0/1 optical sight; \"some\" are being refitted with Mk 20 Mod 1. Per-hull status is not public, and Flight I/II ships may also be affected."
+          "note": "Earlier Burkes were built with the Kollmorgen Mk 46 Mod 0/1 optical sight; \"some\" are being refitted with Mk 20 Mod 1. Per-hull status is not public, and Flight I/II ships may also be affected. The Mod 1 replacement claim rests on Wikipedia (Mark 34 Gun Weapon System) only; the Military Aerospace contract articles describe Mod 0."
         },
         {
           "platform_id": "US_CG_TICONDEROGA",
@@ -919,7 +939,7 @@
           "note": "AN/BVS-1 photonics masts (Kollmorgen, now L3Harris KEO, on the Universal Modular Mast); to be replaced over time by low-profile photonics masts that look more like a conventional periscope."
         }
       ],
-      "notes": "Mk 20 EOSS in a game: it is not a search sensor. It is slewed onto a contact cued by radar or lookout, confirms identity (visual plus thermal), provides a laser range so the 5-inch gun can achieve first-round accuracy, and then confirms damage. It also lets a ship in emission control watch surface traffic at night with no radar transmitting, and fix its own position by lasing landmarks. Mod 1 has a wider field of view and better resolution, weighs less than half as much as earlier systems, holds boresight after shock, and its sensor modules can be swapped at sea. Stowed, the head faces aft and down. The War Zone (2019) expected the Littoral Combat Ship to be the next platform and Wikipedia lists LCS and Legend-class cutters as users, but no better source was opened, so LCS is not in fitted_to. SPEIR: intended to give surface ships a passive, all-round infrared watch that can detect sea-skimming missiles and small boats without radiating, initially for Arleigh Burke destroyers, Ticonderoga cruisers and Constellation frigates and eventually carriers and amphibious ships. Treat as not operationally fielded in 2026 unless a scenario explicitly adds it; no performance data are public. AN/BVS-1: because the mast does not penetrate the pressure hull, the Virginia control room is not under the sail. The current masts have a distinctive shape, which is why low-profile replacements are planned. The sources opened describe photonics masts only for the Virginia class; older classes were built with optical periscopes and are not covered by this entry. Roster note: this id bundles a surface gun director, a developmental IRST and a submarine mast; a simulation should treat them as three separate sensors.",
+      "notes": "Mk 20 EOSS in a game: it is not a search sensor. It is slewed onto a contact cued by radar or lookout, confirms identity (visual plus thermal), provides a laser range so the 5-inch gun can achieve first-round accuracy, and then confirms damage. It also lets a ship in emission control watch surface traffic at night with no radar transmitting, and fix its own position by lasing landmarks. Mod 1 has a wider field of view and better resolution, weighs less than half as much as earlier systems, holds boresight after shock, and its sensor modules can be swapped at sea. Stowed, the head faces aft and down. The War Zone (2019) expected the Littoral Combat Ship to be the \"most logical\" next platform, and L3Harris said Mod 1 was light enough for LCS; Wikipedia's Mk 34 article says Mk 20 has been \"installed on\" LCS, but that sentence carries no specific citation (its grouped footnotes are the 2019 TWZ and Military Aerospace articles, which do not confirm an LCS fit). Rechecked on audit 2026-12-08: no source confirms an LCS installation, so LCS stays out of fitted_to. SPEIR: intended to give surface ships a passive, all-round infrared watch that can detect sea-skimming missiles and small boats without radiating, initially for Arleigh Burke destroyers, Ticonderoga cruisers and Constellation frigates and eventually carriers and amphibious ships. Treat as not operationally fielded in 2026 unless a scenario explicitly adds it; no performance data are public. AN/BVS-1: because the mast does not penetrate the pressure hull, the Virginia control room is not under the sail. The current masts have a distinctive shape, which is why low-profile replacements are planned. The sources opened describe photonics masts only for the Virginia class; older classes were built with optical periscopes and are not covered by this entry. Roster note: this id bundles a surface gun director, a developmental IRST and a submarine mast; a simulation should treat them as three separate sensors.",
       "sources": [
         "milaero-mk20-2021",
         "milaero-mk20-2022",
@@ -1039,7 +1059,7 @@
       "technology": "AESA (solid-state, no moving parts; array canted for low observability), fused with an internal electro-optical targeting system (FLIR, long-range IRST and laser designation behind a faceted low-observable window under the nose) and a six-sensor distributed-aperture infrared system giving spherical coverage",
       "band": "X (widely reported; the band is not stated on the pages opened this session)",
       "role": "Primary sensor of the F-35B/C: long-range active and passive air-to-air search and track-while-scan, ultra-high-resolution SAR mapping, ground and maritime moving-target modes, and use of the array as an electronic-warfare aperture (electronic support, electronic attack, electronic protection). EOTS provides passive IRST and laser targeting; DAS provides all-round missile warning, IR situational awareness and helmet imagery. All are fused with the ASQ-239 EW suite and shared over MADL.",
-      "status": "In service on all F-35 variants. Northrop Grumman (Linthicum, MD) had delivered more than 1,000 radars by December 2022. To be succeeded by the AN/APG-85 on Block 4 aircraft; DAS production passed from Northrop Grumman to Raytheon from Lot 15 (2023). Block 4 and its TR-3 computing refresh are late: first TR-3 aircraft accepted July 2024 with limited software, and many Block 4 capabilities slip into the 2030s.",
+      "status": "In service on all F-35 variants. Northrop Grumman (Linthicum, MD) had delivered more than 1,000 radars by December 2022 (latest official count; the total is higher by 2026). To be succeeded by the AN/APG-85 on Block 4 aircraft; DAS production passed from Northrop Grumman to Raytheon from Lot 15 (2023). Block 4 and its TR-3 computing refresh are late: deliveries of TR-3 aircraft were halted from July 2023 to July 2024 over TR-3 software (CRS, Wikipedia), and many Block 4 capabilities slip into the 2030s.",
       "instrumented_range_km": {
         "value": 150,
         "unit": "km",
@@ -1126,7 +1146,7 @@
         "sources": [
           "ng-apg81"
         ],
-        "note": "Northrop Grumman: more than 1,000 APG-81 radars produced and delivered as of December 2022; over 3,000 expected over the programme (Wikipedia)."
+        "note": "Northrop Grumman: \"As of December 2022, over 1000 APG-81 radars have been produced and delivered\" (still the figure on the company page in 2026). This is a December 2022 floor, four years old by December 2026; the current total is certainly higher (F-35 deliveries continued through 2023-26) but no newer official count was found. Over 3,000 expected over the programme (Wikipedia)."
       },
       "fitted_to": [
         "US_FTR_F35C",
@@ -1788,6 +1808,52 @@
       "publisher": "Congressional Research Service",
       "url": "https://www.congress.gov/crs_external_products/R/PDF/R48304/R48304.4.pdf",
       "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "wiki-america-class-lha",
+      "title": "America-class amphibious assault ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/America-class_amphibious_assault_ship",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-wasp-class-lhd",
+      "title": "Wasp-class amphibious assault ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wasp-class_amphibious_assault_ship",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-harpers-ferry-lsd",
+      "title": "Harpers Ferry Class Landing Ship Dock (Cargo Variant)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/harpers/",
+      "published": "2000-03-20",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "dote-fy2016-lha6-ssd",
+      "title": "FY2016 Annual Report: Ship Self-Defense for LHA 6",
+      "publisher": "DOT&E",
+      "url": "https://www.dote.osd.mil/Portals/97/pub/reports/FY2016/navy/2016ssdforlha.pdf",
+      "accessed": "2026-12-08",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "msc-tagos-inventory",
+      "title": "Ocean Surveillance Ship (T-AGOS) ship inventory",
+      "publisher": "Military Sealift Command",
+      "url": "https://www.msc.usff.navy.mil/Ships/Ship-Inventory/Ocean-Surveillance-Ship/",
+      "accessed": "2026-12-08",
       "type": "government",
       "reliability": "A"
     }

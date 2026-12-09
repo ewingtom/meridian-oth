@@ -107,3 +107,18 @@ Total figures checked: 52. Confirmed: 48. Partial / calibration issues: 4 (SPS-4
 10. **minor - US_RADAR_SPS67.peak_power_kw**: Wikipedia gives "280 kW" without saying peak; the label "peak" is an inference (reasonable for a magnetron set). Add "(peak assumed)" to the note. https://en.wikipedia.org/wiki/AN/SPS-67
 
 Not findings (checked and confirmed): SPG-62 counts (3 per DDG including Flight III, 4 per CG); SPY-6 family RMA/face counts; SPY-1B five-ship count; LCS radar hull split (TRS-4D LCS-17 to 31 = 8 ships; Sea Giraffe (V)2/(V)4 on 17 active Independence hulls); SPS-49 and SPS-48 core performance; SQS-53 frequency and array; Stennis RCOH not confirmed complete (Wikipedia still "expected to be completed by October 2026").
+
+## Resolution
+
+Fix pass 2026-12-08. No earlier partial fix was found in the file; all ten findings were open. Web check made with WebFetch on the judge's evidence pages. Validator after fixes: 0 errors, 0 warnings.
+
+1. **SPS48.instrumented_range_km** - accepted. Wikipedia re-read: "range exceeding 250 nautical miles (290 mi; 460 km)"; FAS gives no range. Value 460 kept; confidence lowered medium -> low (single C source); note quotes the page.
+2. **SPQ9B.instrumented_range_km** - recorded as range. Wikipedia confirmed: 9A range "20 nm (37 km)" and 9B "provides twice the range compared to the SPQ-9A". Value 37 km (FAS) kept; min 37 / max 74 added; note explains the disagreement. Confidence stays medium (FAS B source states the 37 km figure directly).
+3. **SPY6V1.units_in_service** - accepted. USS Ted Stevens page: "commissioned on 3 October 2026", status "In active service". min/max dropped, value 2; new source wiki-uss-ted-stevens added; CSIS "only one" kept in the note as a pre-commissioning snapshot.
+4. **SQS53.detection_range_km** - accepted. Unsourced min 18 / max 64 removed; datum is now a plain null with a note pointing to the sourced predecessor_range_km (AN/SQS-26).
+5. **SPS49.variants_note** - accepted. Nimitz infobox confirmed "AN/SPS-49(V)5 2-D air search radar"; note now attributes (V)5-on-Nimitz to the Wikipedia Nimitz infobox and states that FAS lists CV/CVN under (V)1.
+6. **SPY1D peak/average power notes** - accepted. Wikipedia re-read: infobox gives only "6 MW"; "Average Power: 58 kW" is in the specification section. Notes corrected; figures unchanged.
+7. **SPY1D / SPY1B.instrumented_range_km** - note accepted, value change rejected. CSIS's "around 370 km" is footnoted to a Lewis and Postol blog estimate of Aegis range against a ballistic-missile warhead target, i.e. a target-specific analyst estimate rather than an instrumented-range figure, so the 324 km specification figure stays as best value with 370 as max (already present). Notes now state this reasoning.
+8. **SPY3.units_in_service sources** - accepted (note only). Note now says the RTX page supports the three-ship class count only and the radar fit rests on Wikipedia and The War Zone.
+9. **CVN-79 X-band fit** - accepted. Ford-class page: "DBR is replaced with AN/SPY-6(V)3 S band multifunction radar and an AN/SPQ-9B X band surface search radar"; CVN-79 article infobox also lists "AN/SPY-3 X Band Air Search Radar". One-line inconsistency note added to SPY3 and SPY6V2 variants_note; new source wiki-uss-jfk-cvn79 added. CVN-79 not counted as a SPY-3 ship (units stays 4).
+10. **SPS67.peak_power_kw** - accepted. Wikipedia gives "280 kW" with no peak/average label; note now says "peak assumed".

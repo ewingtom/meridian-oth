@@ -10,7 +10,7 @@
    "hull": "Cylindrical pressure-hull form with a rounded, whale-type plunging nose (naval-encyclopedia). Overall length 135-137 m and beam about 12.5-13 m by most references (11.8 m in one). The missile casing is a \"shouldered\" hump with long slopes fore and aft of the tube section; rows of free-flooding limber holes run along the base of the hump (the fifth and sixth boats reduced their number to cut flow noise at speed, Wikipedia). Escape hatches at the foot of the sail and aft. Stern: classic cruciform (\"+\") control surfaces, asymmetric - the upper rudder is much taller than the lower one, which reaches only to keel level; stern planes are relatively stubby (naval-encyclopedia). Single shaft, seven-blade propeller (seaforces).",
    "superstructure": "Sail: moderately narrow, tall, flat-sided, positioned roughly a quarter of the way aft from the bow, with a pair of sail-mounted diving planes (span about 11 m per naval-encyclopedia) set roughly mid-height. First two boats: sail with nearly upright leading edge and squared top. From the third boat on (\"094A\"), the sail is streamlined with a small cusp or fillet at the bottom of the leading edge and a slight round-down at the top edge (Wikipedia); H I Sutton describes the 094A sail lines as blended like the Type 093A SSN's and the hump as slightly larger.",
    "masts_and_sensors": "Masts retract into the sail top; in harbour photographs a cluster of periscope/ESM/communications masts and a flagstaff at the sail top. A sensor-like fairing was noted atop the upper rudder of one boat in the 2007-era harbour imagery (FAS, possibly a towed-array dispenser or sensor; unconfirmed). Bow sonar sits in the nose between the torpedo tubes.",
-   "weapons_layout": "Twelve SLBM tubes under the hump (they appear as two rows of six in the harbour photograph), directly aft of the sail; the hatches are large round lids that hinge up. A photograph released through CRS (US Navy-provided, 2010) and analysed by FAS shows twelve open hatches along the hump, settling the 12-tube count. Six 533 mm bow torpedo tubes (four above, two below, with the sonar dome in the centre per naval-encyclopedia) - not visible externally except as shutter outlines at the nose.",
+   "weapons_layout": "Twelve SLBM tubes under the hump, directly aft of the sail; the hatches are large round lids that hinge up (their arrangement as two rows of six is this researcher's reading of harbour photographs, not a sourced statement). An anonymous photograph circulated on Chinese websites and analysed by FAS (Kristensen, October 2007) shows \"the wide-open hatches of 12 launch tubes\", settling the 12-tube count. A separate US-Navy-provided harbour photograph (CRS RL33153 Fig. 1, December 2010) shows the boat with hatches closed and was used for colour sampling. Six 533 mm bow torpedo tubes (four above, two below, with the sonar dome in the centre per naval-encyclopedia) - not visible externally except as shutter outlines at the nose.",
    "aviation_facilities": "None.",
    "paint": {
     "hull": "Near-black anechoic-tiled hull, sail and casing; sunlit upper surfaces read as dark charcoal. Tile seams give a subtle grid texture on close views.",
@@ -26,7 +26,7 @@
    },
    "distinguishing_features": [
     "Long raised missile hump directly behind the sail - the only PLAN boat in service with one",
-    "Twelve large round hatches in two rows of six on the hump",
+    "Twelve large round hatches on the hump (visually read as two rows of six; researcher's estimate)",
     "Sail-mounted diving planes (Type 095 and 096 are expected not to use them)",
     "Tall upper rudder, short lower rudder; cruciform tail, conventional propeller",
     "Later boats: fillet at sail leading-edge root and rounded sail top; fewer limber holes"
@@ -78,12 +78,14 @@
     "missile_hatches": {
      "value": 12,
      "unit": "count",
-     "confidence": "medium",
+     "confidence": "high",
      "estimate": false,
      "sources": [
       "fas-closer-look-jin",
-      "wiki-type-094"
-     ]
+      "wiki-type-094",
+      "seaforces-type-094"
+     ],
+     "note": "12 per FAS (2007 photo of 12 open hatches), Wikipedia and Seaforces; consistent across sources and imagery."
     }
    },
    "reference_pages": [
@@ -268,7 +270,7 @@
     "deck_hex_estimate": "#3c3e42",
     "boot_topping": "None distinct.",
     "waterline_and_antifouling": "Red antifouling below the waterline (by analogy with other PLAN boats; not specifically described for 039C).",
-    "pennant_style": "Hull numbers not publicly confirmed (seaforces lists \"2 unknown units\").",
+    "pennant_style": "Hull numbers not publicly confirmed. Unit count differs by source: Seaforces lists \"2 unknown units\"; Wikipedia (Type 039A article) says three commissioned with five more under development. Treat as 2-3 boats in service.",
     "markings": "PLAN ensign flown from sail in the 2021 harbour photo (TWZ).",
     "weathering": "New boats; little weathering, but the rubberised coating looks uneven in photographs.",
     "note": "Hex values are eyeball/pixel-sample estimates taken from published photographs (lighting, haze and JPEG compression shift them noticeably); they are not official paint specifications. PLAN submarines photographed in service are near-black overall (anechoic-tiled hull and sail), with dull red antifouling showing at the waterline when trimmed high; hull numbers, where visible, are small and low-contrast on the sail. No 039C photograph was colour-sampled for this entry; hexes are carried over from the Yuan sample and are low-confidence."
@@ -390,9 +392,9 @@
   },
   {
    "platform_id": "CN_SSN_095",
-   "variant_modelled": "Type 095 as seen in 2026 satellite imagery at Bohai (Huludao): first hull launched about February 2026 (about 110 m), later hulls about 120 m. Not in service; all shape detail comes from overhead imagery.",
+   "variant_modelled": "Type 095 as seen in 2026 satellite imagery at Bohai (Huludao): first hull seen about February 2026 (about 107-110 m); later hulls about 120-122 m (Janes, November 2026: likely second and third 122 m hulls). Not in service; all shape detail comes from overhead imagery.",
    "silhouette": "A fat, modern nuclear attack submarine about the length of a Type 093 but noticeably larger in diameter, with an X-form tail and a pumpjet, and no visible sail planes. Sail shape is not yet well documented in public imagery.",
-   "hull": "Length about 105-110 m for the first hull (Covert Shores; Army Recognition), about 120 m for later hulls (TWZ). Beam approaching 12 m (Army Recognition), larger hull diameter than Type 093 (Covert Shores). Stern: prominent X-form rudders - four diagonal surfaces - the first on a Chinese nuclear submarine; pumpjet propulsor visible in September 2026 imagery (TWZ). Bow: two large circular openings side by side forward of the sail on one hull (purpose unclear: VLS or sonar related). An open rectangular section aft of the sail seen in September 2026 imagery, later covered (possible VLS; unconfirmed).",
+   "hull": "Length about 105-110 m for the first hull (Covert Shores; Army Recognition), about 120 m for the boat at Bohai in September 2026 imagery (TWZ; TWZ says it is unresolved whether that is the February boat or a newer hull). Janes (November 2026) reports a first hull of about 107 m and a likely second and third hull of about 122 m. TWZ also reports two newer hulls (\"095A\") launched in late May/early June 2026 at Bohai and Jiangnan. Beam approaching 12 m (Army Recognition), larger hull diameter than Type 093 (Covert Shores). Stern: prominent X-form rudders - four diagonal surfaces - the first on a Chinese nuclear submarine; pumpjet propulsor visible in September 2026 imagery (TWZ). Bow: two large circular openings side by side forward of the sail on one hull (purpose unclear: VLS or sonar related). An open rectangular section aft of the sail seen in September 2026 imagery, later covered (possible VLS; unconfirmed).",
    "superstructure": "Sail present, details not published. No fairwater planes visible; retractable bow planes are suspected (Covert Shores; Army Recognition).",
    "masts_and_sensors": "Not resolvable in public imagery. Expect retractable masts in the sail and flank arrays (not visible).",
    "weapons_layout": "Torpedo tubes at the bow; vertical launch capability expected but unconfirmed - H I Sutton estimates 12-16 vertical tubes.",
@@ -432,13 +434,14 @@
      "unit": "m",
      "min": 105,
      "max": 122,
-     "note": "First hull 105-110 m (Covert Shores, Army Recognition); later hulls ~120 m (TWZ). Imagery estimates.",
+     "note": "First hull 105-110 m (Covert Shores, Army Recognition; Janes ~107 m); later hulls ~120 m (TWZ, identity of hull unresolved) to ~122 m (Janes, Nov 2026). Imagery estimates; modelled value is the first hull.",
      "confidence": "low",
      "estimate": true,
      "sources": [
       "hisutton-095",
       "armyrecognition-095",
-      "twz-nextgen-subs-2026"
+      "twz-nextgen-subs-2026",
+      "janes-095-third"
      ]
     },
     "beam_m": {
@@ -460,7 +463,8 @@
    "sources": [
     "hisutton-095",
     "twz-nextgen-subs-2026",
-    "armyrecognition-095"
+    "armyrecognition-095",
+    "janes-095-third"
    ]
   },
   {
@@ -498,7 +502,7 @@
     "displacement_submerged_t": {
      "value": 20000,
      "unit": "t",
-     "note": "Wikipedia estimate, unsourced in detail; projected class.",
+     "note": "Wikipedia gives ~20,000 t submerged, citing Interesting Engineering (B. Tamim); a press estimate for a projected class. No hull identified as of TWZ (Sept 2026) and Janes (Nov 2026) Huludao imagery reports.",
      "confidence": "low",
      "estimate": true,
      "sources": [
@@ -512,7 +516,8 @@
    ],
    "sources": [
     "wiki-type-096",
-    "twz-nextgen-subs-2026"
+    "twz-nextgen-subs-2026",
+    "janes-095-third"
    ]
   },
   {
@@ -561,28 +566,31 @@
      "value": 22.28,
      "unit": "m",
      "confidence": "low",
-     "estimate": false,
+     "estimate": true,
      "sources": [
       "wiki-j15"
-     ]
+     ],
+     "note": "Wikipedia lists the J-15 figures under 'Specifications (estimated)'."
     },
     "wingspan_m": {
      "value": 14.7,
      "unit": "m",
      "confidence": "low",
-     "estimate": false,
+     "estimate": true,
      "sources": [
       "wiki-j15"
-     ]
+     ],
+     "note": "Wikipedia lists the J-15 figures under 'Specifications (estimated)'."
     },
     "wingspan_folded_m": {
      "value": 7.4,
      "unit": "m",
      "confidence": "low",
-     "estimate": false,
+     "estimate": true,
      "sources": [
       "wiki-j15"
-     ]
+     ],
+     "note": "Wikipedia lists the J-15 figures under 'Specifications (estimated)'."
     }
    },
    "reference_pages": [
@@ -609,7 +617,7 @@
    "masts_and_sensors": "Revised radome (J-11D style) in a lighter grey than the J-15's, with a canted join to the nose; no pitot boom (TWZ; Chinese Military Aviation). Electroluminescent formation light strips on the fins and beside the refuelling probe.",
    "weapons_layout": "As J-15; PL-15 and PL-10 now compatible. At Zhuhai 2024 aircraft were shown with inert (light-blue) missile rounds under wings and intakes.",
    "aviation_facilities": "Usable from EMALS carrier Fujian and the ski-jump carriers.",
-   "variants_visual": "J-15DH (STOBAR) and J-15DT (CATOBAR) electronic-attack two-seaters: tandem cockpit with humped forward fuselage, large wingtip ESM/ELINT pods (slightly different on DT), no IRST and no gun, extra blade and conformal antennas, revised radome; up to four ECM pods (two under the intakes typical). Codes 93-94 (J-15DH) and 22-24 (J-15DT). Grey tailfin caps identify CATOBAR aircraft (TWZ).",
+   "variants_visual": "J-15DH (STOBAR) and J-15DT (CATOBAR) electronic-attack two-seaters: tandem cockpit with humped forward fuselage, large wingtip ESM/ELINT pods (slightly different on DT), no IRST and no gun, extra blade and conformal antennas, revised radome; up to four ECM pods (two under the intakes typical). Two-digit side codes, e.g. '23' on a J-15DT photographed by TWZ; no J-15DH codes confirmed by the cited sources. Grey tailfin caps identify CATOBAR aircraft (TWZ).",
    "paint": {
     "hull": "Light blue-grey overall, slightly lighter and cleaner-looking than older J-15s; radome lighter grey still.",
     "hull_hex_estimate": "#9aa3a8",
@@ -695,17 +703,18 @@
     "length_m": {
      "value": 17.3,
      "unit": "m",
-     "confidence": "low",
+     "confidence": "medium",
      "estimate": true,
      "sources": [
       "wiki-j35"
-     ]
+     ],
+     "note": "Wikipedia 'Specifications (J-35)' (naval variant), data attributed to AVIC; manufacturer figure, not independently measured."
     },
     "wingspan_m": {
      "value": 11.5,
      "unit": "m",
-     "note": "Not stated whether naval (larger wing) or J-35A.",
-     "confidence": "low",
+     "note": "Wikipedia 'Specifications (J-35)' (naval variant), data attributed to AVIC; manufacturer figure, not independently measured.",
+     "confidence": "medium",
      "estimate": true,
      "sources": [
       "wiki-j35"
@@ -909,9 +918,9 @@
     "length_m": {
      "value": 21.9,
      "unit": "m",
-     "note": "Figure listed for J-11A; J-11B assumed similar.",
+     "note": "Wikipedia gives 21.9 m under 'Specifications (J-11A/J-11)'; no J-11B/BH dimensions published, assumed to carry over.",
      "confidence": "low",
-     "estimate": false,
+     "estimate": true,
      "sources": [
       "wiki-j11"
      ]
@@ -1141,6 +1150,16 @@
    "published": "2026",
    "accessed": "2026-12-08",
    "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "janes-095-third",
+   "title": "China to launch third 122 m Type 095 nuclear attack submarine",
+   "publisher": "Janes",
+   "url": "https://www.janes.com/defence-intelligence-insights/defence-news/industry/china-to-launch-third-122-m-type-095-nuclear-attack-submarine",
+   "published": "2026-11-17",
+   "accessed": "2026-12-08",
+   "type": "trade_press",
    "reliability": "B"
   },
   {

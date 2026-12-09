@@ -147,3 +147,21 @@ Confirmed with no issue:
 - the Type 093A hump measurements from Carlson;
 - the disputed Type 093B VLS cell count, correctly left null with a 12-24 range;
 - the Type 091 dimensions and status.
+
+## Resolution
+
+Fix pass 2026-12-08. No earlier fix had been applied to this file. Pages re-opened: Asia Times, weaponsystems.net, Army Recognition (Type 22), Defense News 2022, TWZ maiden voyage, Janes (second Type 901), Wikipedia (Type 093, Type 071). One WebSearch was run (third Type 901). The validator reports 0 errors and 0 warnings.
+
+1. **Type 022 in_service: recorded as a range.** Asia Times says "at least 80" built, and a photo caption says about 83 in service (2021). weaponsystems.net says at least 80 delivered and active strength "may have been reduced to about 60". The value stays at 60, because two sources give that figure for active boats, and the judge's 80 is a built count. I set min 60 and max 83, cited all three sources, kept confidence low and estimate true, and explained the built-vs-active split in the note.
+2. **Calibration: accepted.**
+   - Army Recognition (B) gives only displacement (about 220 t) and draught for the Type 022, not length or beam. Type 022 length and beam drop to low. Displacement keeps medium, with armyrec-type22-scs-2025 added.
+   - Dropped to low: Type 071, 815A, Zhaotou and 093A in_service, and Type 091 length.
+   - Type 901 in_service keeps medium: I added the Janes source (B), which confirms the second ship is in service.
+3. **Type 076 displacement citation: accepted.** I replaced peoplesdaily-sichuan-2026 with twz-type076-maiden, which I checked: "more than 40,000 metric tons".
+4. **Type 076 well deck: accepted.** It is now credited to the TWZ maiden-voyage article, which I checked: "a well deck at the stern".
+5. **Type 022 aluminium: accepted.** I checked that weaponsystems.net gives no hull material. The text now credits Wikipedia only.
+6. **Type 091 weapons: accepted.** YJ-82 and mines are now credited to Seaforces only. The text says FAS confirms the tubes and calls the YJ-1 fit erroneously reported.
+7. **Type 093 length: accepted.** Defense News refers to "the Type 093's 110-meter length". I set max to 110, added the source, and updated the note.
+8. **Type 093B in_service: partly accepted (note only).** When I re-read the Wikipedia table, it lists six hulls as active (dated 2022-2024) and two as "possibly active" (2025). It gives one date per hull, not commissioning dates. The judge's reading that only two are "possibly active" is therefore inexact. I kept 6 (6-8). The note now says these are hulls built or launched, not confirmed commissioned.
+9. **Type 901 staleness: accepted.** I re-checked on 2026-12-08 and found no commissioning report for a third ship. A March 2026 Naval News piece, seen in search results (the page itself returned 403), still describes two in service. Wikipedia's "before March 2026" target is unconfirmed. Count stays at 2, with Naval News added as a source and a dated note.
+10. **Type 071 note: accepted.** The note now gives the infobox figures: 8 PLAN hulls active, 4 building, and at least 5 more on order.

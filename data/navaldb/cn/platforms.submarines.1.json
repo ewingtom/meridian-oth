@@ -188,7 +188,7 @@
             "value": 6,
             "unit": "count",
             "confidence": "high",
-            "estimate": true,
+            "estimate": false,
             "sources": [
               "navaltech-shang",
               "seaforces-type093",
@@ -445,10 +445,9 @@
             "navaltech-shang",
             "seaforces-type093",
             "wiki-type093",
-            "rusi-sub-warfare-2025",
             "armyrec-navyday-2025"
           ],
-          "note": "Submerged. 30 kn in Naval Technology, Seaforces, RUSI ('about 30 knots') and Wikipedia, which (citing Carlson & Wang) says the lengthened sail was introduced to reach the 30 kn design speed. The PLAN's 2025 poster says 'up to 28 knots' for 'Type 093'."
+          "note": "Submerged. 30 kn in Naval Technology, Seaforces and Wikipedia, which (citing Carlson & Wang) says the lengthened sail was introduced to reach the 30 kn design speed. RUSI (2025) mentions 30 kn only as the design requirement that constrained hull size, so it is not cited for achieved speed. The PLAN's 2025 poster says 'up to 28 knots' for 'Type 093'."
         },
         "submerged_speed_kn": {
           "value": 30,
@@ -515,7 +514,7 @@
             "value": 6,
             "unit": "count",
             "confidence": "high",
-            "estimate": true,
+            "estimate": false,
             "sources": [
               "navaltech-shang",
               "seaforces-type093",
@@ -676,10 +675,10 @@
       "role": "China's first nuclear-powered guided-missile submarine and, per ONI, the PLAN's most capable operational attack submarine. A Type 093 development with a vertical launch system abaft the sail for anti-ship and land-attack cruise missiles and a ducted propulsor for lower noise. Intended to carry anti-surface warfare far beyond the first island chain and to give the PLAN a covert land-attack option against bases such as Guam.",
       "status": {
         "in_service": {
-          "value": 6,
+          "value": 3,
           "unit": "count",
           "min": 2,
-          "max": 8,
+          "max": 6,
           "confidence": "low",
           "estimate": true,
           "sources": [
@@ -690,15 +689,22 @@
             "wiki-type093",
             "breakingdefense-iiss-2026"
           ],
-          "note": "Sources conflict and use different thresholds. ONI (March 2026 testimony): 'at least two' SSGNs operational, and 'at least six of eight expected units have launched since 2022'. USNI News' report of the same testimony gives 'six to eight' Type 093B. A SUBPAC briefing reported by Naval News counted 8 Shang III 'entering service' in under four years. IISS (February 2026) counts nine launched 2022-early 2026. DoD's 2024 report said four were launched May 2022-January 2023 and up to three could be operational by 2025. Wikipedia (citing IISS) lists six active plus two possibly active. The value 6 is a mid-point judgement for December 2026; ONI's explicit floor is 2."
+          "note": "Counts operational boats, not launches. ONI (March 2026 testimony): 'at least two' SSGNs operational, and 'at least six of eight expected units have launched since 2022'. DoD 2024 (via CRS): four launched May 2022-January 2023 and the PRC 'could have three hulls of this class operational by 2025'. The value 3 follows DoD's projection, just above ONI's explicit floor of 2; the maximum 6 is ONI's launched floor, since a boat cannot be in service before launch. Higher figures are launch counts, not commissionings: IISS (February 2026) counts nine launched 2022-early 2026; USNI News' report of the ONI testimony gives 'six to eight' Type 093B; a SUBPAC briefing (Naval News) counted 8 'entering service'; Wikipedia (citing IISS) lists six active plus two possibly active. No commissioning has been published. Earlier versions of this file used 6, which conflated launches with service entry and tripled the modelled SSGN VLS capacity."
         },
         "building_or_planned": {
-          "value": null,
+          "value": 5,
           "unit": "count",
           "confidence": "low",
           "estimate": true,
-          "sources": [],
-          "note": "Not resolvable from public sources: ONI expects eight units in total (at least six launched by March 2026), IISS counts nine launched by early 2026, and Wikipedia lists five building. A follow-on design (Type 09V / Type 095) appeared at Bohai in February 2026, suggesting 093B production is closing out."
+          "sources": [
+            "oni-brookes-uscc-2026",
+            "crs-rl33153",
+            "breakingdefense-iiss-2026",
+            "wiki-type093"
+          ],
+          "note": "Launched or building but not counted as operational: total expected (ONI 8; IISS counts 9 launched) minus in_service (3; range 2-6). At least six launched by March 2026 (ONI); IISS counts nine launched by early 2026; Wikipedia lists five building. The range 2-7 spans 8 minus 6 to 9 minus 2. A follow-on design (Type 09V / Type 095) appeared at Bohai in February 2026, suggesting 093B production is closing out.",
+          "min": 2,
+          "max": 7
         },
         "total_expected": {
           "value": 8,
@@ -1023,7 +1029,7 @@
           "unit": "count",
           "min": 0,
           "max": 3,
-          "confidence": "medium",
+          "confidence": "low",
           "estimate": true,
           "sources": [
             "oni-brookes-uscc-2026",
@@ -1359,7 +1365,7 @@
         },
         "first_commissioned": 2007,
         "fleets": "Southern Theater Navy; based at the Yalong naval base on Hainan (FAS Nuclear Notebook). IISS imagery in early 2026 also placed Type 094s at Huludao, the 1st Submarine Base at Jianggezhuang and the Xiaopingdao test facility.",
-        "note": "Six in commission by 2020 (CRS). China began near-continuous at-sea deterrent patrols in 2021 according to DoD (via the Nuclear Notebook). The 2025 DoD report omits SSBN discussion altogether (FAS), so the 2024 report remains the latest full official statement."
+        "note": "Six in commission by 2020 (CRS). China began near-continuous at-sea deterrent patrols in 2021 according to DoD (via the Nuclear Notebook). The 2025 DoD report has no narrative discussion of China's SSBNs (FAS: 'no mention of China's ballistic missile submarines'), but its 'Fielded Nuclear Ballistic Missiles' figure (p. 86) still depicts the JL-3 at about 10,000 km (Erickson, quoting CMPR 2025). The 2024 report therefore remains the latest full official statement on the Jin force itself."
       },
       "hull_names": [
         {
@@ -1871,13 +1877,13 @@
           "note": "No reliable public figure found in the sources opened."
         },
         "aip": null,
-        "propulsion": "Diesel-electric, no AIP: three MTU 16V396 SE84 diesels (imported from Germany), four alternators, one electric motor, single shaft with a seven-blade skewed propeller.",
+        "propulsion": "Diesel-electric, no AIP: three MTU 16V396 SE84 diesels (imported from Germany), four alternators, one electric motor, single shaft with a seven-blade skewed propeller. Note: ONI's March 2026 testimony mentions 'modern Yuan- and Song-class vessels with air-independent propulsion (AIP)'; the next sentence credits only the Yuan with AIP, and Naval Technology and Wikipedia describe the Song/039G as diesel-electric only, so the AIP clause is read as referring to the Yuan. Do not change this to AIP without a source that explicitly credits the Song.",
         "torpedo_tubes": {
           "count": {
             "value": 6,
             "unit": "count",
             "confidence": "high",
-            "estimate": true,
+            "estimate": false,
             "sources": [
               "navaltech-song",
               "seaforces-type039",

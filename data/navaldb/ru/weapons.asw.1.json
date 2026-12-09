@@ -299,14 +299,12 @@
         "RU_SSGN_OSCAR",
         "RU_SSN_AKULA",
         "RU_SSN_SIERRA",
-        "RU_SSN_VICTOR3",
         "RU_SSBN_DELTA4",
-        "RU_SSBN_BOREI",
         "RU_SSK_KILO",
         "RU_SSK_KILO636",
         "RU_SSK_LADA"
       ],
-      "notes": "For three decades the default heavyweight ASW torpedo of Russian nuclear and diesel submarines, and still the bulk of the inventory on unmodernised third-generation boats. Russian reporting treats it as obsolescent: TASS (2016) says the UGST Fizik \"was meant to replace the obsolete USET-80\", and a 2017 Russian article says even the new Severodvinsk initially went to sea with USET-80s, whose characteristics it calls unsatisfactory. The limitations that matter in a simulation are (1) no wire guidance, (2) 43-45 kn speed - only a small overtake margin on a fast SSN (TechInsider notes it could not run down a 35 kn Seawolf from astern), (3) a nominal 18 km run, well short of Western wire-guided heavyweights, and (4) a 1980-vintage analogue homing head whose resistance to modern countermeasures is doubtful. Its strengths are a wakeless, relatively quiet electric run and a very deep engagement depth. Serial production depended on the Dastan plant in Kyrgyzstan. Carriage verified on pages opened here: Oscar II, Akula, Sierra, Kilo (877/636) and Delta IV per RussianShips.info. Victor III, Borei, Project 636.3 (USET-80K) and Lada are included to match this database's platform entries; the pages opened here do not list USET-80 for those classes (RussianShips.info lists SAET-60M and UGST for Borei and older types for Lada).",
+      "notes": "For three decades the default heavyweight ASW torpedo of Russian nuclear and diesel submarines, and still the bulk of the inventory on unmodernised third-generation boats. Russian reporting treats it as obsolescent: TASS (2016) says the UGST Fizik \"was meant to replace the obsolete USET-80\", and a 2017 Russian article says even the new Severodvinsk initially went to sea with USET-80s, whose characteristics it calls unsatisfactory. The limitations that matter in a simulation are (1) no wire guidance, (2) 43-45 kn speed - only a small overtake margin on a fast SSN (TechInsider notes it could not run down a 35 kn Seawolf from astern), (3) a nominal 18 km run, well short of Western wire-guided heavyweights, and (4) a 1980-vintage analogue homing head whose resistance to modern countermeasures is doubtful. Its strengths are a wakeless, relatively quiet electric run and a very deep engagement depth. Serial production depended on the Dastan plant in Kyrgyzstan. Carriage verified on pages opened here: Oscar II, Akula, Sierra, Kilo (877/636) and Delta IV per RussianShips.info; Project 636.3 (USET-80K) per Militarnyi (2026: Improved Kilo boats carry \"UGST, 53-65, and USET-80K\"); Lada per the Admiralty Shipyards trials report for Velikiye Luki (2024: UGST, UGST-M and USET-80K torpedoes tested). Borei and Victor III were removed from carried_by after the 2026-12-08 audit: RussianShips.info lists Borei 533 mm weapons as SAET-60M, UGST and Vodopad, and Victor III as 53-65K, SET-65, Shkval and Vodopad, with no USET-80 on either, and no other source opened here places USET-80 on those classes. A scenario may still choose to load USET-80 on Victor III as a designer assumption.",
       "sources": [
         "navweaps-ru-torp-postwwii",
         "wiki-ru-uset80",
@@ -317,7 +315,9 @@
         "russianships-pr971",
         "russianships-pr945",
         "russianships-pr877",
-        "russianships-pr667bdrm"
+        "russianships-pr667bdrm",
+        "www1-velikie-luki-trials-2024",
+        "militarnyi-improved-kilo-2026"
       ]
     },
     {
@@ -506,7 +506,7 @@
         "RU_SSK_KILO636",
         "RU_SSK_LADA"
       ],
-      "notes": "Russia's only modern wire-guided heavyweight and the intended replacement for USET-80 across the fleet. Thermal propulsion with a pump-jet gives it roughly Mk 48-class speed and more than twice the USET-80's reach; wire guidance lets the firing boat use its own sonar picture, re-attack, and steer around countermeasures. Russian commentary compares Fizik-2 with late-model Mk 48s; treat that as a claim. TASS (2016) gave the Futlyar fielding priority as Borei-A, then Yasen, then Yasen-M, with older boats re-armed \"as output grows\" - so in late 2026 assume UGST / Futlyar on the fourth-generation nuclear boats and progressively on new-build 636.3 and Lada, and USET-80 still common on Akula, Sierra, Oscar and Delta IV. Production is at a single plant (Dagdizel, Kaspiysk); no reliable public inventory figure was found, so the number of boats actually loaded with UGST / Futlyar is unknown. The published seeker radii (1.2-2.5 km) are short by Western standards, which makes the wire important: a simulation should penalise UGST shots fired without wire/sonar support. Carriage verified on pages opened here: Yasen (RussianShips.info \"UGST\"; H I Sutton \"UGST-M wire-guided\") and Borei (RussianShips.info). Project 636.3 and Lada are included to match this database's platform entries and were not independently confirmed here. Russian sources describe UGST as also usable from surface-ship tubes; no current Russian surface combatant is confirmed to carry it.",
+      "notes": "Russia's only modern wire-guided heavyweight and the intended replacement for USET-80 across the fleet. Thermal propulsion with a pump-jet gives it roughly Mk 48-class speed and more than twice the USET-80's reach; wire guidance lets the firing boat use its own sonar picture, re-attack, and steer around countermeasures. Russian commentary compares Fizik-2 with late-model Mk 48s; treat that as a claim. TASS (2016) gave the Futlyar fielding priority as Borei-A, then Yasen, then Yasen-M, with older boats re-armed \"as output grows\" - so in late 2026 assume UGST / Futlyar on the fourth-generation nuclear boats and progressively on new-build 636.3 and Lada, and USET-80 still common on Akula, Sierra, Oscar and Delta IV. Production is at a single plant (Dagdizel, Kaspiysk); no reliable public inventory figure was found, so the number of boats actually loaded with UGST / Futlyar is unknown. The published seeker radii (1.2-2.5 km) are short by Western standards, which makes the wire important: a simulation should penalise UGST shots fired without wire/sonar support. Carriage verified on pages opened here: Yasen (RussianShips.info \"UGST\"; H I Sutton \"UGST-M wire-guided\") and Borei (RussianShips.info). Project 636.3: Militarnyi (2026) lists \"heavy torpedoes of the UGST, 53-65, and USET-80K types\" for the Improved Kilo boats built for the Russian Navy; RussianShips.info's older Project 636 list (no separate 06363 torpedo list) does not name UGST, so the 636.3 fit rests on one secondary source and should be treated as a partial load rather than the standard one. Lada: Admiralty Shipyards (via www1.ru, 2024) reported UGST \"Fizik\", UGST-M \"Fizik-2\" and USET-80K among the weapons tested on Velikiye Luki; RussianShips.info's Project 677 page lists only older types (53-56B, SET-53M). Russian sources describe UGST as also usable from surface-ship tubes; no current Russian surface combatant is confirmed to carry it.",
       "sources": [
         "navweaps-ru-torp-postwwii",
         "wiki-ru-ugst",
@@ -519,7 +519,10 @@
         "spsnaval-underwater-strike-2014",
         "hisutton-pr885-severodvinsk",
         "russianships-pr885",
-        "russianships-pr955"
+        "russianships-pr955",
+        "www1-velikie-luki-trials-2024",
+        "militarnyi-improved-kilo-2026",
+        "russianships-pr677"
       ]
     },
     {
@@ -554,7 +557,7 @@
         "unit": "kn",
         "min": 30,
         "max": 50,
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
           "navweaps-ru-torp-postwwii",
@@ -562,7 +565,7 @@
           "ria-kit-2018",
           "wiki-ru-65-76"
         ],
-        "note": "Two settings: 50 kn and about 30-35 kn. Russian Wikipedia mentions unsourced claims of up to 70 kn."
+        "note": "Two settings: 50 kn and about 30-35 kn. Russian Wikipedia mentions unsourced claims of up to 70 kn. Confidence medium (not high): the min/max mix two speed settings and the weapon is retired, so no current figure can be checked."
       },
       "max_depth_m": {
         "value": 20,
@@ -712,7 +715,7 @@
           "navweaps-ru-torp-postwwii",
           "wiki-ru-test71"
         ],
-        "note": "NavWeaps lists two range/speed pairs for the family - 15 km at 40 kn and 25 km at 35 kn - without assigning them to individual variants. Russian Wikipedia gives 15 km for the base TEST-71 (with speeds of 35 and 24 kn). The conservative 15 km is stored; the later M / MK / ME models probably achieve the 20-25 km pair, but no opened source ties a figure to the TEST-71M specifically."
+        "note": "NavWeaps lists two range/speed pairs for the family - 15 km at 40 kn and 25 km at 35 kn - without assigning them to individual variants. Russian Wikipedia ties its 15 km to 24 kn (speeds 35 and 24 kn for the base TEST-71; its 800 m at 35 kn is the homing-head acquisition radius, not a run). So 15 km at 40 kn is a NavWeaps-only pairing; on Russian Wikipedia's figures the 15 km run is at the slow setting. The conservative 15 km is stored; the later M / MK / ME models probably achieve the 20-25 km pair, but no opened source ties a figure to the TEST-71M specifically."
       },
       "speed_kn": {
         "value": 40,
@@ -1216,7 +1219,7 @@
         "RU_FSG_GREMYASHCHIY",
         "RU_CGN_KIROV_MOD"
       ],
-      "notes": "The standard close-in underwater weapon of every new-build Russian frigate and corvette: two fixed quadruple SM-588 launchers (eight tubes) on Projects 20380, 20385 and 22350 (RussianShips.info), also specified for modernised cruisers. It does two jobs: (1) short-range ASW with the MTT, a fast 324 mm thermal torpedo roughly in the class of Western 324 mm lightweights, and (2) hard-kill torpedo defence with the M-15 anti-torpedo, which is the system's distinctive feature - a hard-kill interceptor works against wake-homing torpedoes that acoustic decoys cannot seduce. Army Recognition notes it may in time replace the RBU rocket-launcher family for both ASW and torpedo defence. LOAD-OUT: the mix of MTT and M-15 in the eight tubes is not public (RussianShips.info lists \"8 MTT torpedoes\" for 20380 and names both round types without counts for 22350); any split such as 4 + 4 is an analyst assumption, and no reload arrangement is described in the sources opened. EFFECTIVENESS: no public test data on anti-torpedo kill probability; the 1.4 km / 100-800 m engagement zone leaves time for very few shots per incoming weapon, so a torpedo salvo could plausibly saturate it (designer judgement). The MTT's 10-20 km reach is far inside the stand-off range of a submarine's heavyweight torpedoes, so Paket is a self-defence system, not a prosecution weapon - ships rely on 91R missiles and the helicopter for stand-off ASW. A defence-industry source told TASS in 2019 that Baltic, Pacific and Northern Fleet ships had been supplied with rounds \"in the required quantities\". Submarines are separately reported to be getting anti-torpedoes (Mil.Press 2015; the related \"Lasta\" device appears in RussianShips.info's Borei countermeasure list). RU_CGN_KIROV_MOD is included to match this database's platform entry for Admiral Nakhimov; not independently confirmed in the pages opened here.",
+      "notes": "The standard close-in underwater weapon of every new-build Russian frigate and corvette: two fixed quadruple SM-588 launchers (eight tubes) on Projects 20380, 20385 and 22350 (RussianShips.info), also specified for modernised cruisers. It does two jobs: (1) short-range ASW with the MTT, a fast 324 mm thermal torpedo roughly in the class of Western 324 mm lightweights, and (2) hard-kill torpedo defence with the M-15 anti-torpedo, which is the system's distinctive feature - a hard-kill interceptor works against wake-homing torpedoes that acoustic decoys cannot seduce. Army Recognition notes it may in time replace the RBU rocket-launcher family for both ASW and torpedo defence. LOAD-OUT: the mix of MTT and M-15 in the eight tubes is not public (RussianShips.info lists \"8 MTT torpedoes\" for 20380 and names both round types without counts for 22350); any split such as 4 + 4 is an analyst assumption, and no reload arrangement is described in the sources opened. EFFECTIVENESS: no public test data on anti-torpedo kill probability; the 1.4 km / 100-800 m engagement zone leaves time for very few shots per incoming weapon, so a torpedo salvo could plausibly saturate it (designer judgement). The MTT's 10-20 km reach is far inside the stand-off range of a submarine's heavyweight torpedoes, so Paket is a self-defence system, not a prosecution weapon - ships rely on 91R missiles and the helicopter for stand-off ASW. A defence-industry source told TASS in 2019 that Baltic, Pacific and Northern Fleet ships had been supplied with rounds \"in the required quantities\". Submarines are separately reported to be getting anti-torpedoes (Mil.Press 2015; the related \"Lasta\" device appears in RussianShips.info's Borei countermeasure list). RU_CGN_KIROV_MOD: RussianShips.info lists a \"324 mm Paket-NK torpedo defense system\" for Admiral Nakhimov (Project 11442M).",
       "sources": [
         "wiki-ru-paketnk",
         "wiki-paketnk",
@@ -1227,7 +1230,8 @@
         "spsnaval-underwater-strike-2014",
         "russianships-project-20380",
         "russianships-project-22350",
-        "russianships-pr955"
+        "russianships-pr955",
+        "russianships-project-1144"
       ]
     },
     {
@@ -1587,16 +1591,12 @@
       "range_km": {
         "value": 50,
         "unit": "km",
-        "min": 50,
-        "max": 120,
         "confidence": "low",
         "estimate": true,
         "sources": [
-          "wiki-ru-vodopad",
-          "navaltech-neustrashimy",
-          "wiki-rpk6-rpk7"
+          "wiki-ru-vodopad"
         ],
-        "note": "Russian Wikipedia: \"up to 50 km\". English Wikipedia says the 100 km Veter roughly doubled the reach of the smaller missiles, which is consistent. Naval Technology credits the Neustrashimy's Vodopad-NK with 120 km, which looks like the 650 mm Veter figure misapplied to the 533 mm round. No official or manufacturer figure was found; treat 50 km as the best-supported value."
+        "note": "Russian Wikipedia: \"up to 50 km\". Naval Technology credits the Neustrashimy's Vodopad-NK with 120 km; that is very likely the 650 mm Veter's 100-120 km figure misapplied to the 533 mm round and is not used for the envelope (changed after the 2026-12-08 audit; the earlier max of 120 km is dropped). No official or manufacturer figure was found; 50 km is the best-supported value."
       },
       "min_range_km": {
         "value": null,
@@ -1872,9 +1872,10 @@
       "carried_by": [
         "RU_SSGN_OSCAR",
         "RU_SSN_AKULA",
-        "RU_SSN_VICTOR3"
+        "RU_SSN_VICTOR3",
+        "RU_SSN_SIERRA"
       ],
-      "notes": "The longest-ranged ASW weapon the Soviet Navy fielded: twice the reach of Vodopad, usable only from the 650 mm tubes of third-generation boats - Akula (4 tubes, 12 x 650 mm weapons), Oscar II (2 tubes), Victor III (2 tubes) and Sierra I (RussianShips.info). It was built to let a submarine kill another submarine, or a surface group's ASW pickets, at ranges where only a nuclear charge compensates for stale targeting. With tactical nuclear weapons held ashore since the early 1990s its practical value in a conventional fight is small: a UMGT-1 delivered by an unguided ballistic rocket to a 100 km datum will rarely land within its 1.5 km acquisition radius unless a cooperating aircraft or ship is holding the contact. STATUS: no production since the Soviet era is reported; the 650 mm tube was dropped from all later designs (Sierra II, Yasen, Borei), and its other user, the 65-76 torpedo, was withdrawn after Kursk. \"limited service\" means a legacy weapon that may still be in the magazines of the few active Akulas and Oscar IIs; a simulation should treat a Veter load as a scenario option and, if it is given the nuclear payload, as a tactical-nuclear-release case. Naval Encyclopedia says up to twelve could be carried by an Akula (i.e. the whole 650 mm load).",
+      "notes": "The longest-ranged ASW weapon the Soviet Navy fielded: twice the reach of Vodopad, usable only from the 650 mm tubes of third-generation boats - Akula (4 tubes, 12 x 650 mm weapons), Oscar II (2 tubes), Victor III (2 tubes) and Sierra I (RussianShips.info). It was built to let a submarine kill another submarine, or a surface group's ASW pickets, at ranges where only a nuclear charge compensates for stale targeting. With tactical nuclear weapons held ashore since the early 1990s its practical value in a conventional fight is small: a UMGT-1 delivered by an unguided ballistic rocket to a 100 km datum will rarely land within its 1.5 km acquisition radius unless a cooperating aircraft or ship is holding the contact. STATUS: no production since the Soviet era is reported; the 650 mm tube was dropped from all later designs (Sierra II, Yasen, Borei), and its other user, the 65-76 torpedo, was withdrawn after Kursk. \"limited service\" means a legacy weapon that may still be in the magazines of the few active Akulas and Oscar IIs; a simulation should treat a Veter load as a scenario option and, if it is given the nuclear payload, as a tactical-nuclear-release case. Naval Encyclopedia says up to twelve could be carried by an Akula (i.e. the whole 650 mm load). RU_SSN_SIERRA is included for the Project 945 (Sierra I) hulls only: RussianShips.info lists 4 x 650 mm tubes with \"URPK-7 Veter (86R, 88R)\" for Project 945 and states the 650 mm tubes are not on Project 945A (Sierra II).",
       "sources": [
         "wiki-ru-veter",
         "wiki-rpk6-rpk7",
@@ -2033,9 +2034,10 @@
       "status": "limited service",
       "carried_by": [
         "RU_SSN_VICTOR3",
-        "RU_SSGN_OSCAR"
+        "RU_SSGN_OSCAR",
+        "RU_SSN_AKULA"
       ],
-      "notes": "ROSTER NOTE: this is a nuclear-only weapon of 1969 vintage and should not be available in a conventional scenario. Both Wikipedias still mark it \"in service\" and RussianShips.info lists \"RPK-2 Vyuga (81R)\" in the Victor III weapon list, but its original carriers (Projects 705 Alfa, 671V/RT Victor I/II, 661 Papa) are long gone, Russian naval tactical nuclear weapons have been stored ashore since the early 1990s, and on the surviving third-generation boats the same tubes take the dual-payload RPK-6 Vodopad. \"limited service\" is therefore the most generous reading; \"retired in practice\" is equally defensible, and no source opened here documents a formal withdrawal date. Western references (Naval Technology on Akula, CNS/NTI on Oscar II, English Wikipedia on many classes) habitually label any 533 mm tube-launched Russian ASW missile \"SS-N-15 Starfish\" with a \"200 kt warhead or Type 40 torpedo\" - in most of those cases the weapon actually meant is Vodopad. For simulation: if a scenario authorises tactical nuclear release, model Vyuga as an unguided ballistic rocket delivering a nuclear depth charge to a 10-42 km datum, with lethality set by the burst rather than by delivery accuracy; otherwise give the carrying boats Vodopad (RU_ASW_RPK6) instead. carried_by is limited to the two roster classes that this database's platform entries and the pages opened here associate with it (Victor III per RussianShips.info; Oscar II per CNS/NTI); Russian Wikipedia also names Project 971 Akula as a carrier.",
+      "notes": "ROSTER NOTE: this is a nuclear-only weapon of 1969 vintage and should not be available in a conventional scenario. Both Wikipedias still mark it \"in service\" and RussianShips.info lists \"RPK-2 Vyuga (81R)\" in the Victor III weapon list, but its original carriers (Projects 705 Alfa, 671V/RT Victor I/II, 661 Papa) are long gone, Russian naval tactical nuclear weapons have been stored ashore since the early 1990s, and on the surviving third-generation boats the same tubes take the dual-payload RPK-6 Vodopad. \"limited service\" is therefore the most generous reading; \"retired in practice\" is equally defensible, and no source opened here documents a formal withdrawal date. Western references (Naval Technology on Akula, CNS/NTI on Oscar II, English Wikipedia on many classes) habitually label any 533 mm tube-launched Russian ASW missile \"SS-N-15 Starfish\" with a \"200 kt warhead or Type 40 torpedo\" - in most of those cases the weapon actually meant is Vodopad. For simulation: if a scenario authorises tactical nuclear release, model Vyuga as an unguided ballistic rocket delivering a nuclear depth charge to a 10-42 km datum, with lethality set by the burst rather than by delivery accuracy; otherwise give the carrying boats Vodopad (RU_ASW_RPK6) instead. carried_by: Victor III (RussianShips.info lists \"RPK-2 Vyuga (81R)\"; Russian Wikipedia lists 671RTM(K)), Akula (Russian Wikipedia lists Project 971 \"Shchuka-B\" among the equipped projects; added after the 2026-12-08 audit), and Oscar II (retained at low confidence: supported only by a CNS/NTI sheet using the generic \"SS-N-15\" label, which may mean Vodopad; Russian Wikipedia does not list Project 949 among Vyuga carriers).",
       "sources": [
         "wiki-ru-vyuga",
         "wiki-rpk2-vyuga",
@@ -2629,6 +2631,33 @@
       "publisher": "RussianShips.info",
       "url": "http://russianships.info/eng/warships/project_22350.htm",
       "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "www1-velikie-luki-trials-2024",
+      "title": "Submarine Velikiye Luki with the support of ships and aircraft of the Baltic Fleet continues factory sea trials",
+      "publisher": "www1.ru (citing Admiralty Shipyards press service)",
+      "url": "https://www1.ru/en/news/2024/07/01/podvodnaia-lodka-velikie-luki-pri-podderzke-korablei-i-aviacii-baltiiskogo-flota-prodolzaet-zavodsk.html",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "militarnyi-improved-kilo-2026",
+      "title": "Improved Kilo-Class Submarines: an Export Project that Has Become a Mainstay of the Russian Navy",
+      "publisher": "Militarnyi",
+      "url": "https://militarnyi.com/en/articles/improved-kilo-class-submarines-an-export-project-that-has-become-a-mainstay-of-the-russian-navy/",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-pr677",
+      "title": "Project 677 (Lada) diesel-electric submarines",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_677.htm",
+      "accessed": "2026-12-08",
       "type": "reference",
       "reliability": "C"
     }

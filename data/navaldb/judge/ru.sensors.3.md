@@ -123,3 +123,18 @@ Citations audited: 17 source/datum groups. Failures: 2 (wiki-bars-radar for the 
 - The Zaslon-M vs Zaslon-AM distinction: correctly explained, and the Zaslon-M ranges are correctly marked as possibly not applying to the fielded radar.
 - Nulls for Irtysh-Amfora, Lira, submarine ESM and EO ranges. No public figures exist and none were invented.
 - Lada fleet status and Su-30SM naval numbers (about 17 SM + 8+ SM2 in 2024, 21 SM2 contracted 2020).
+
+## Resolution
+
+Fix pass 2026-12-08. The file was in its original state for every finding, so no earlier partial fix had been applied. Web access: WebFetch only, used to re-open the judge's evidence pages. The web.archive.org copy of the KRET TK-25E page could not be fetched. Validator after the fixes: 12 entries, 72 datums, **0 errors, 0 warnings**.
+
+- **F-1 (accepted).** I re-opened Naval Technology kilo877. It gives "five targets to be tracked simultaneously, two automatically and three manually" for the MVU-110EM combat information system, not for the MGK-400 sonar. `RU_SONAR_RUBIKON.simultaneous_tracks` is now null (low confidence, estimate). The combat-system figure is kept in the note as context.
+- **F-2 (accepted).** Naval Technology kilo says "echo-ranging in a ±30° sector of the target relative bearing". `active_sector_deg` now stores the total width, 60, and the note says +/-30 deg.
+- **F-3 (accepted).** The Zaslon article gives 6 for Zaslon-A and Zaslon-M. The MiG-31 article gives 6 in its radar and variant-differences sections and "up to eight" only in the BM variants paragraph. The value is now 6 with min 4 and max 8. Confidence stays low. aft-mig31 is added as the source for 4, and the note explains the disagreement.
+- **C-1 (accepted).** I dropped wiki-bars-radar from the Irbis 0.01 m2 / 90 km datum. aft-su35 and apa-flanker-radars remain as its sources.
+- **C-2 (accepted, citation kept and narrowed).** The Lada article was re-opened. It has no sonar content, but it does support the status dates (5 Feb 2024, 31 Jan 2024, 16 Dec 2025). wiki-lada-class stays an entry-level source because it backs those statements in the notes. The notes now say it supports only the status dates, and the dates are now exact.
+- **F-4 (accepted).** Russian Wikipedia's footnote [38] on the Project 20380 article is titled "КРЭТ :: Продукты :: Корабельный комплекс радиоэлектронного подавления ТК-25Э". I added a TK-25E export-variant caveat to the notes on simultaneous_tracks, simultaneous_engagements and emitter_library. The entry notes now say that TK-25E is confirmed as the source of these figures. Confidence stays low.
+- **F-5 (accepted).** RussianShips.info 22350 lists "TK-28 ESM radar system", the Prosvet-M decoy system (4 KT-308, 8 KT-216) and the 5P42 Filin. The unsourced "5P-28" is removed from fitted_to_note.
+- **F-6 (no change to the value; label clarified).** I found no better source for "Shark Gill" for MGK-400. nato_name now marks it as UNVERIFIED and notes that the same name is used for MGK-540 Skat-3.
+- **F-7 (accepted).** The RU_EO_SANDAL fitted_to_note now lists Bagira on Admiral Tributs (2008-09) and on Admiral Vinogradov and Severomorsk (2013), where it replaced an MR-123 Vympel-A, as well as on Marshal Shaposhnikov (1155M), where it replaced the MR-145 Lev-218-100. Source: RussianShips.info pr1155.
+- **F-8 (rejected / no change).** The judge rated this acceptable as documented. No source opened names the ESM mast on Borei, Yasen-M, Lada or Belgorod, so adding fitted_to links would be unsourced. The existing note already flags the gap. Platform files should cover ESM for those boats.

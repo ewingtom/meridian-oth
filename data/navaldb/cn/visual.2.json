@@ -7,7 +7,7 @@
    "platform_id": "CN_PCG_022",
    "variant_modelled": "Type 022 (Houbei) wave-piercing catamaran missile boat, standard configuration with two quadruple YJ-83 launchers. Two boats reported in December 2025 with the missile bins replaced by a larger box-like structure are described under variants_visual.",
    "silhouette": "A very low, wide, angular catamaran about 42.6 m long and 12.2 m across - beam is more than a quarter of length, so it reads as stubby and flat from the beam and almost square from ahead. A single continuous faceted deckhouse covers most of the deck, rising in a shallow step from the bow gun to a low pilothouse and mast block, then running aft as the long low launcher housing. Very low freeboard over the twin hulls; draught only about 1.5 m. Seen from the beam the hull side is a near-flat slab with a wave-piercing knife bow on each demi-hull and a centre bow nacelle between them.",
-   "hull": "Aluminium wave-piercing catamaran (Wikipedia, weaponsystems.net; Asia Times calls it based on Australian-designed wave-piercing catamaran hulls). Two slender demi-hulls with sharp wave-piercing bows; the cross-deck structure spans the full beam. Four waterjets at the transom (two per hull) - no propellers or rudders visible. Hull sides are flat and slab-like for radar cross-section reduction (multi-faceted, angular design per Army Recognition and weaponsystems.net). Photo-derived: the transom is square with the four waterjet nozzles visible in a row at the waterline.",
+   "hull": "Aluminium wave-piercing catamaran (aluminium per Wikipedia only; weaponsystems.net gives no hull material; Asia Times calls it based on Australian-designed wave-piercing catamaran hulls). Two slender demi-hulls with sharp wave-piercing bows; the cross-deck structure spans the full beam. Four waterjets at the transom (two per hull) - no propellers or rudders visible. Hull sides are flat and slab-like for radar cross-section reduction (multi-faceted, angular design per Army Recognition and weaponsystems.net). Photo-derived: the transom is square with the four waterjet nozzles visible in a row at the waterline.",
    "superstructure": "One long faceted deckhouse with angled (inward-sloping) sides (text-sourced as multi-faceted, angular superstructure). Fore to aft (photo-derived layout): bow gun on the forecastle; a short sloped forward face rising to the pilothouse with a band of small windows; a low enclosed mast/sensor block on top of the pilothouse; then the aft deckhouse that houses the missile launchers (weaponsystems.net: eight YJ-83 launchers housed in the rear superstructure). Later boats carry an FLS-1 MANPADS launcher on the bridge roof (Wikipedia).",
    "masts_and_sensors": "H/LJQ-362 surface-search radar (Army Recognition, weaponsystems.net; Wikipedia gives Type 348/LR66 surface search plus an I-band navigation radar) on the short mast above the pilothouse; H/ZGJ-1B electro-optical tracker/director for the gun (Army Recognition, weaponsystems.net). Datalink antennas for the H/ZFJ-1A fire-control system. Photo-derived: the mast is short and enclosed/faceted rather than a tall lattice; small radar array on top, optronic ball on a raised pedestal at the forward end of the bridge roof.",
    "weapons_layout": "Fore to aft: (1) one 30 mm H/PJ-13 six-barrel Gatling gun (AK-630 derivative) in a faceted stealth turret on the bow (Wikipedia, Army Recognition, Asia Times); (2) FLS-1 MANPADS launcher on the bridge (later boats; Wikipedia); (3) eight YJ-83 anti-ship missiles in two quadruple launchers inside the aft superstructure (Army Recognition: two quadruple launchers; weaponsystems.net: housed in the rear superstructure). Photo-derived: the launcher tubes are concealed behind the slab sides of the aft deckhouse and fire forward/outboard over the bow quarter; when in launch configuration covers/doors open. Countermeasure/flare launchers are fitted (Army Recognition) - small multi-tube decoy launchers on the deckhouse sides (position photo-derived).",
@@ -52,22 +52,24 @@
     "length_m": {
      "value": 42.6,
      "unit": "m",
-     "confidence": "medium",
+     "confidence": "low",
      "estimate": false,
      "sources": [
       "wiki-type022",
       "weaponsystems-type022"
-     ]
+     ],
+     "note": "Only reliability-C sources (Wikipedia, weaponsystems.net) state this; the two agree."
     },
     "beam_m": {
      "value": 12.2,
      "unit": "m",
-     "confidence": "medium",
+     "confidence": "low",
      "estimate": false,
      "sources": [
       "wiki-type022",
       "weaponsystems-type022"
-     ]
+     ],
+     "note": "Only reliability-C sources (Wikipedia, weaponsystems.net) state this; the two agree."
     },
     "draught_m": {
      "value": 1.5,
@@ -88,19 +90,24 @@
      "estimate": false,
      "sources": [
       "wiki-type022",
-      "weaponsystems-type022"
+      "weaponsystems-type022",
+      "armyrec-type22-scs-2025"
      ],
      "note": "224 t full load (Wikipedia, weaponsystems.net); Army Recognition says about 220 t."
     },
     "in_service": {
      "value": 60,
      "unit": "count",
+     "min": 60,
+     "max": 83,
      "confidence": "low",
      "estimate": true,
      "sources": [
-      "wiki-type022"
+      "wiki-type022",
+      "weaponsystems-type022",
+      "asiatimes-catamarans-2021"
      ],
-     "note": "Wikipedia: 60 completed 2004-2009, about 60 active. No 2026 official count found."
+     "note": "Built vs active disputed. Wikipedia: 60 completed 2004-2009, about 60 active. weaponsystems.net: 'at least 80' delivered, active number 'may have been reduced to about 60'. Asia Times (Apr 2021): at least 80 built; photo caption says about 83 in service. Value 60 follows the two sources on active strength; up to 83 hulls may exist. No 2026 official count found."
     }
    },
    "key_proportions": "Length:beam about 3.5:1 (42.6 / 12.2). Draught 1.5 m is tiny compared with beam. Photo estimates: bow gun at about 15% of length from the bow; pilothouse front at about 30-35%; mast block at about 40%; aft launcher housing occupies roughly 50-90% of length. Deckhouse height above the cross-deck roughly 2.5-3 m, i.e. low.",
@@ -241,7 +248,7 @@
    "platform_id": "CN_LHD_076",
    "variant_modelled": "Type 076 (Yulan) amphibious assault ship / drone carrier, lead ship Sichuan (51). Status at 2026-12-08: completed sea and aviation trials (GJ-21 first take-off and landing October 2026); PLA Navy said on 6 Dec 2026 she will 'soon be commissioned' - modelled as delivered/commissioning-imminent.",
    "silhouette": "Larger and much beamier than the Type 075: a flat full-length deck about 260 m long and over 40 m wide, carrying TWO separate islands on the starboard side. The deck overhangs the hull widely on both sides, so from ahead it looks like a mushroom-top carrier rather than an LHD. One electromagnetic catapult track runs along the bow. No ski-jump.",
-   "hull": "Hull about 252 m long (about 260 m overall) with 45 m hull beam and 52 m across the flight deck (Army Recognition); TWZ measured about 864 ft x 141 ft (263 x 43 m) from imagery. Stern well deck for amphibious operations (TWZ) holding two Type 726 LCACs (Army Recognition). Integrated electric power system (People's Daily). Photo-derived: flared upper hull sides supporting the wide deck; square transom with well-deck gate.",
+   "hull": "Hull about 252 m long (about 260 m overall) with 45 m hull beam and 52 m across the flight deck (Army Recognition); TWZ measured about 864 ft x 141 ft (263 x 43 m) from imagery. Stern well deck for amphibious operations (TWZ maiden-voyage article) holding two Type 726 LCACs (Army Recognition). Integrated electric power system (People's Daily). Photo-derived: flared upper hull sides supporting the wide deck; square transom with well-deck gate.",
    "superstructure": "Twin islands on the starboard side (TWZ, People's Daily, Army Recognition). Forward island: navigation bridge and the primary sensor mast. Aft island: aviation control, communications and mission systems (Army Recognition). Photo-derived: both islands are relatively short, faceted blocks; the forward one is the taller with the main mast; the starboard deck edge between them is used for an elevator.",
    "masts_and_sensors": "Dual-face rotating radar arrays on both islands, with the principal air-search radar on the forward mast (Army Recognition); search reporting compares the radar fit to that of the Type 054B frigate (dual-band rotating AESA on an integrated mast). Automated landing-guidance system (People's Daily). Photo-derived: aft island carries a second smaller mast with ESM/comms and landing aids.",
    "weapons_layout": "Three H/PJ-11 (Type 1130) 11-barrel 30 mm CIWS, three 24-cell HHQ-10 SAM launchers and four decoy launchers around the hull (Army Recognition; search reporting describes the decoys as four 32-tube or 24-barrel launchers - sources differ). Mount positions not given in text; photo-derived: on sponsons at the deck edges and on the islands, arranged so that bow, stern and both beams are covered.",
@@ -311,10 +318,10 @@
      "confidence": "low",
      "estimate": true,
      "sources": [
-      "peoplesdaily-sichuan-2026",
+      "twz-type076-maiden",
       "armyrec-type076"
      ],
-     "note": "Official statements: 'exceeding 40,000 tons'; Army Recognition estimates about 50,000 t full load."
+     "note": "Chinese officials: 'more than 40,000 metric tons' (TWZ maiden-voyage article); Army Recognition estimates about 50,000 t full load."
     },
     "in_service": {
      "value": 0,
@@ -430,13 +437,13 @@
     "in_service": {
      "value": 8,
      "unit": "count",
-     "confidence": "medium",
+     "confidence": "low",
      "estimate": false,
      "sources": [
       "wiki-type071",
       "seaforces-type071"
      ],
-     "note": "Eight PLAN hulls; Wikipedia reports further hulls under construction/on order (counts unclear). One exported to Thailand."
+     "note": "Eight PLAN hulls active (Wikipedia list: 998, 999, 989, 988, 980, 987, 986, 985). Wikipedia infobox also gives 4 building and at least 5 more on order for the PLAN; one exported to Thailand. Only reliability-C sources give the count, hence low confidence."
     }
    },
    "key_proportions": "Length:beam 7.5:1. Photo estimates: superstructure block about 15-62% of length and roughly 3-4 decks above the main deck; mast at about 25-30% of length; flight deck the aft ~35%.",
@@ -551,9 +558,11 @@
      "confidence": "medium",
      "estimate": false,
      "sources": [
-      "wiki-type901"
+      "wiki-type901",
+      "janes-type901-chaganhu",
+      "navalnews-type903-2026"
      ],
-     "note": "Two in service; third under construction at Guangzhou Longxue per Wikipedia."
+     "note": "Two in service (Hulunhu, Chaganhu; Janes confirms the second in service). Wikipedia says a third is building at Guangzhou Longxue with a target of 'before March 2026', but a March 2026 Naval News piece (seen in search results; page returned 403 to the fetch tool) still describes two in service, and no commissioning report for a third ship was found in a 2026-12-08 search. Third hull status unconfirmed."
     }
    },
    "key_proportions": "Length:beam about 7.7:1. Photo estimates: forward superstructure about 10-25% of length; RAS kingposts spaced through about 30-65%; aft superstructure and hangar about 70-85%; flight deck the last ~15%.",
@@ -568,7 +577,8 @@
     "wiki-hulunhu",
     "navaltech-type901",
     "janes-type901-chaganhu",
-    "uscc-peltier-2020"
+    "uscc-peltier-2020",
+    "navalnews-type903-2026"
    ]
   },
   {
@@ -749,7 +759,7 @@
     "in_service": {
      "value": 4,
      "unit": "count",
-     "confidence": "medium",
+     "confidence": "low",
      "estimate": false,
      "sources": [
       "wiki-type815"
@@ -849,7 +859,7 @@
     "in_service": {
      "value": 2,
      "unit": "count",
-     "confidence": "medium",
+     "confidence": "low",
      "estimate": false,
      "sources": [
       "wiki-zhaotou"
@@ -999,14 +1009,15 @@
      "value": 108.5,
      "unit": "m",
      "min": 102.7,
-     "max": 108.5,
+     "max": 110,
      "confidence": "medium",
      "estimate": false,
      "sources": [
       "wiki-type093",
-      "carlson-093b-2018"
+      "carlson-093b-2018",
+      "defensenews-093b-2022"
      ],
-     "note": "108.5 m overall (Wikipedia); 102-103 m waterline length measured from imagery (Carlson) - an artist should use ~108 m overall."
+     "note": "108.5 m overall (Wikipedia); 102-103 m waterline length measured from imagery (Carlson); Defense News (2022) refers to 'the Type 093's 110-meter length'. An artist should use ~108-110 m overall."
     },
     "beam_m": {
      "value": 11,
@@ -1139,7 +1150,7 @@
     "in_service": {
      "value": 4,
      "unit": "count",
-     "confidence": "medium",
+     "confidence": "low",
      "estimate": false,
      "sources": [
       "wiki-type093"
@@ -1258,7 +1269,7 @@
       "wiki-type093",
       "armyrec-093b-2025"
      ],
-     "note": "Wikipedia infobox 6-8 active; Army Recognition 2025 seven to eight built in three years."
+     "note": "Hulls built/launched, not confirmed commissioned. Wikipedia infobox 6-8 active; its ship table gives a single date per hull (2022-2024 for six, 2025 for two marked 'possibly active') rather than commissioning dates. Army Recognition 2025 speaks of seven to eight built in three years. No official commissioning announcements."
     }
    },
    "key_proportions": "Photo estimates: VLS field begins roughly 5-10 m aft of the sail trailing edge and spans ~8-12 m; pump-jet shroud diameter roughly 0.4 x beam.",
@@ -1285,7 +1296,7 @@
    "hull": "Teardrop hull (Wikipedia). Length 98 m (401, 402) or about 106 m (403-405, lengthened ~8 m); beam 10-10.6 m; draught 7.4 m; 5,000-5,600 t submerged (Wikipedia, Changzheng 1 page, Seaforces). Modernised boats received a seven-bladed propeller (Wikipedia). Six 533 mm bow tubes (FAS). Old reports of YJ-8/YJ-1 launchers aft of the sail on the stretched boats are considered erroneous (FAS).",
    "superstructure": "Sail: tall with a rounded leading edge and diving planes (photo-derived from the preserved 401 at Qingdao - verify).",
    "masts_and_sensors": "Not described in text sources opened. Photo-derived: periscopes and masts retract into the sail top.",
-   "weapons_layout": "Six 533 mm bow torpedo tubes; torpedoes, tube-launched YJ-82 anti-ship missiles and mines (Seaforces, FAS). No external launchers.",
+   "weapons_layout": "Six 533 mm bow torpedo tubes; torpedoes, tube-launched YJ-82 anti-ship missiles and mines (Seaforces; FAS confirms the six bow tubes but mentions neither YJ-82 nor mines, and says a YJ-1 fit was erroneously reported). No external launchers.",
    "aviation_facilities": "None.",
    "paint": {
     "hull": "Overall black / very dark grey above and below the waterline when surfaced, matte, often patchy where coatings or tiles have been repaired (photo estimate). Construction imagery has shown green patches on hulls behind the sail (Defense News, 2022, on a new 093-family boat) - primer or coating, not service livery.",
@@ -1321,7 +1332,7 @@
      "unit": "m",
      "min": 98,
      "max": 106,
-     "confidence": "medium",
+     "confidence": "low",
      "estimate": false,
      "sources": [
       "wiki-type091",
@@ -1809,6 +1820,16 @@
    "accessed": "2026-12-08",
    "type": "other",
    "reliability": "C"
+  },
+  {
+   "id": "navalnews-type903-2026",
+   "title": "Chinese Navy Inducts Additional Type 903 Fleet Replenishment Ships",
+   "publisher": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/03/chinese-navy-inducts-more-type-903-fleet-replenishment-ships/",
+   "accessed": "2026-12-08",
+   "type": "trade_press",
+   "reliability": "B",
+   "published": "2026-03"
   }
  ]
 }

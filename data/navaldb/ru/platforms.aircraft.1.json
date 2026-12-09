@@ -277,12 +277,14 @@
           "rounds": {
             "value": 8,
             "unit": "count",
-            "note": "Maximum carriage, R-27R/ER/T/ET mix.",
+            "note": "Maximum carriage, R-27R/ER/T/ET mix. Wikipedia's specification box gives 8 x R-27; the same article's Design section says six R-27E. 8 is kept as the spec-box maximum.",
             "confidence": "low",
             "estimate": false,
             "sources": [
               "wiki-su33"
-            ]
+            ],
+            "min": 6,
+            "max": 8
           }
         },
         {
@@ -437,7 +439,7 @@
           "unit": "count",
           "min": 22,
           "max": 23,
-          "note": "19 MiG-29KR + 3 MiG-29KUBR per IISS Military Balance 2022 as relayed by Wikipedia; 24 were delivered (20 KR + 4 KUBR) and one KUBR was lost off Syria on 13 November 2016. Later attrition, if any, was not found in the sources consulted.",
+          "note": "19 MiG-29KR + 3 MiG-29KUBR per IISS Military Balance 2022, as cited on Wikipedia's list of active Russian military aircraft; the MiG-29K article separately gives 22 in service citing GlobalMilitary.net. 24 were delivered (20 KR + 4 KUBR) and one KUBR was lost off Syria on 13 November 2016. Later attrition, if any, was not found in the sources consulted.",
           "confidence": "low",
           "estimate": true,
           "sources": [
@@ -1169,6 +1171,19 @@
             "sources": [],
             "note": "Guided bombs (KAB family, incl. KAB-250 on SM2) and free-fall bombs/rockets listed; count not found."
           }
+        },
+        {
+          "weapon_id": "RU_ASM_P800",
+          "launcher": "centreline",
+          "note": "NOT FIELDED: brochure option only, listed for consistency with the Su-35S and Su-34 entries. Do not offer in loadouts.",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Airforce Technology lists Oniks (Yakhont) among Su-30SM weapons; no count and no evidence of service use."
+          }
         }
       ],
       "loadouts": [
@@ -1366,12 +1381,10 @@
         "mtow_kg": {
           "value": 34500,
           "unit": "kg",
-          "note": "Normal take-off weight 25,300 kg (two medium- and two short-range AAMs).",
-          "confidence": "high",
+          "note": "Normal take-off weight 25,300 kg (two medium- and two short-range AAMs). Airforce Technology and Wikipedia both give 34,500 kg.",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
-            "roe-su35",
-            "fsvts-su35",
             "aft-su35",
             "wiki-su35"
           ]
@@ -1424,7 +1437,7 @@
         "combat_radius_km": {
           "value": 1600,
           "unit": "km",
-          "note": "Wikipedia \"combat range about 1,600 km\", profile and load unstated; roughly consistent with half of the 3,600 km internal-fuel range less reserves for an air-to-air load.",
+          "note": "Wikipedia spec \"combat range 1,600 km approx\", profile and load unstated. This may be a mission range rather than a true radius; if so, the radius would be roughly half. Kept as an upper-end estimate.",
           "confidence": "low",
           "estimate": true,
           "sources": [
@@ -1436,7 +1449,7 @@
           "unit": "km",
           "min": 4200,
           "max": 4500,
-          "note": "With two external tanks (PTB-2000). Airforce Technology table gives 4,200 km. Internal fuel only: 3,600 km at altitude, 1,580 km at low level (Rosoboronexport / FSVTS catalogue figures).",
+          "note": "With two external tanks (PTB-2000). Airforce Technology table gives 4,200 km. Internal fuel only: 3,600 km at altitude, 1,580 km at sea level (Wikipedia specification).",
           "confidence": "medium",
           "estimate": false,
           "sources": [
@@ -1448,12 +1461,10 @@
         "range_internal_km": {
           "value": 3600,
           "unit": "km",
-          "note": "At cruising altitude on 11,500 kg internal fuel; 1,580 km at low altitude.",
-          "confidence": "high",
+          "note": "3,600 km at altitude on internal fuel, 1,580 km at sea level (Wikipedia spec). Airforce Technology gives 3,600 km in its table but its body text calls 1,580 km the internal-fuel range, so the source is self-contradictory.",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
-            "roe-su35",
-            "fsvts-su35",
             "aft-su35",
             "wiki-su35"
           ]
@@ -1493,11 +1504,10 @@
       "hardpoints": {
         "value": 12,
         "unit": "count",
-        "note": "Four per wing (one wingtip, three underwing), two on the fuselage centreline, one under each engine nacelle. Rosoboronexport quotes up to 14 air-to-air missiles using twin racks.",
-        "confidence": "high",
+        "note": "Four per wing (one wingtip, three underwing), two on the fuselage centreline, one under each engine nacelle (Wikipedia: 2 wingtip rails plus 10 wing and fuselage stations; Airforce Technology: 12 external stations).",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
-          "roe-su35",
           "aft-su35",
           "wiki-su35"
         ]
@@ -1505,11 +1515,9 @@
       "max_payload_kg": {
         "value": 8000,
         "unit": "kg",
-        "confidence": "high",
+        "confidence": "medium",
         "estimate": false,
         "sources": [
-          "roe-su35",
-          "fsvts-su35",
           "aft-su35",
           "wiki-su35"
         ]
@@ -1827,8 +1835,6 @@
       "sources": [
         "wiki-su35",
         "aft-su35",
-        "roe-su35",
-        "fsvts-su35",
         "redstargr-su35s",
         "rusi-air-war-2022",
         "wiki-ru-active-aircraft",
@@ -2068,7 +2074,7 @@
         {
           "sensor_id": "RU_RADAR_ZASLON_M",
           "count": 1,
-          "note": "Zaslon-AM PESA on the BM. Published figures conflict: detection range raised to 320 km with 24 targets tracked and up to 8 engaged, or 400 km against a 19-20 m2 target with 24 tracked and 6 engaged (both Wikipedia); Airforce Technology says the BM can handle 24 targets simultaneously. Baseline Zaslon: 200 km scan range, 10 tracked, 4 engaged."
+          "note": "Zaslon-M family PESA on the BM (Zaslon-AM is the BM designation; Wikipedia gives no figures under that name). Wikipedia gives Zaslon-M a 400 km search range against a 19-20 m2 target (282 km vs 5 m2) with 24 tracked and 6 engaged; its MiG-31BM section says detection was raised to 320 km with up to 8 engaged. Airforce Technology says the BM can handle 24 targets simultaneously. Baseline Zaslon: 200 km against 19 m2; 10 tracked and 4 engaged originally (Airforce Technology; Wikipedia's figures note that 24/6 superseded the original 10/4)."
         }
       ],
       "fire_control": {
@@ -2077,7 +2083,7 @@
           "unit": "count",
           "min": 4,
           "max": 8,
-          "note": "Baseline Zaslon engages 4; BM figures of 6 or 8 are quoted. A group of MiG-31s shares tracks by datalink — Airforce Technology credits the export MiG-31E with scanning a 900-1,000 km wide front without ground control.",
+          "note": "Baseline Zaslon engages 4 (Airforce Technology; Wikipedia 'originally 4'); Zaslon-M 6 and MiG-31BM up to 8 (both Wikipedia, inconsistent). A group of MiG-31s shares tracks by datalink — Airforce Technology credits the export MiG-31E with scanning a 900-1,000 km wide front without ground control.",
           "confidence": "low",
           "estimate": true,
           "sources": [
@@ -2385,22 +2391,28 @@
         "max_speed_sea_level_kmh": {
           "value": 1300,
           "unit": "km/h",
-          "confidence": "medium",
+          "confidence": "low",
           "estimate": false,
           "sources": [
             "aft-su34",
             "wiki-su34"
-          ]
+          ],
+          "min": 1300,
+          "max": 1435,
+          "note": "Airforce Technology 1,300 km/h (Mach 1.2) at low altitude; Wikipedia 1,435 km/h (Mach 1.2) at sea level. The lower figure is kept for a loaded strike aircraft."
         },
         "cruise_speed_kmh": {
           "value": 900,
           "unit": "km/h",
-          "note": "The mission speed at which Airforce Technology quotes combat radius.",
-          "confidence": "medium",
-          "estimate": false,
+          "note": "Not a declared cruise speed: 900 km/h is the speed at which Airforce Technology quotes combat radius, used here as a mission cruise. Wikipedia gives a cruise speed of 1,300 km/h, which appears to be a high-speed figure.",
+          "confidence": "low",
+          "estimate": true,
           "sources": [
-            "aft-su34"
-          ]
+            "aft-su34",
+            "wiki-su34"
+          ],
+          "min": 900,
+          "max": 1300
         },
         "ceiling_m": {
           "value": 14000,
@@ -2614,8 +2626,9 @@
             "confidence": "low",
             "estimate": true,
             "sources": [],
-            "note": "Wikipedia lists Kh-47M2 among Su-34 weapons; no count and no confirmation in better sources."
-          }
+            "note": "No count published; capability unconfirmed. Treat as unfielded, like the P-800 entry."
+          },
+          "note": "NOT FIELDED / UNCONFIRMED: do not offer in loadouts. Wikipedia lists Kh-47M2 among Su-34 weapons; TASS claimed on 4 Sep 2023 (unnamed official) that a Su-34 launched a Kinzhal in Ukraine, but Russian sources disputed that the missile was a Kinzhal and the claim is unconfirmed (The Aviationist). CSIS names only the MiG-31K and Tu-22M3 as carriers."
         },
         {
           "weapon_id": "RU_BOMB_UMPK",
@@ -2786,7 +2799,8 @@
         "aft-su34",
         "pravda-su34-fleet-2026",
         "rusi-air-war-2022",
-        "wiki-ru-active-aircraft"
+        "wiki-ru-active-aircraft",
+        "aviationist-su34-kinzhal-2023"
       ]
     },
     {
@@ -2801,14 +2815,17 @@
       "role": "Two-seat side-by-side, variable-geometry low-level strike aircraft of the 1970s-80s. In Naval Aviation it is the legacy maritime strike and reconnaissance type of the fleet assault regiments, being replaced by the Su-30SM; the Su-24MR is an unarmed tactical reconnaissance version with side-looking radar, IR and camera sensors.",
       "status": {
         "in_service": {
-          "value": 40,
+          "value": 25,
           "unit": "count",
-          "note": "Naval Aviation only, and an upper bound: \"up to 30 Su-24M plus 10 Su-24MR\" in 2024 per Wikipedia. Serviceable numbers are lower; the Black Sea Fleet squadron lost five destroyed and three damaged at Saki on 9 August 2022 (Militarnyi) and the type is being replaced by Su-30SM. The Aerospace Forces separately list about 260 Su-24M/M2 (World Air Forces 2025 via Wikipedia), a figure that includes many aircraft of doubtful serviceability.",
+          "note": "Su-24M strike aircraft of Naval Aviation only; the 10 Su-24MR reconnaissance aircraft are excluded because they carry no strike armament (see RECON_MR loadout). Upper bound: \"up to 30 Su-24M and 10 Su-24MR\" in 2024 (IISS 2024 as relayed by Wikipedia's Su-24 article). Central value 25 and floor 20 are an estimate allowing for later attrition: Wikipedia's active-aircraft list puts combined VKS and Navy Su-24 losses at 10-20 by end-2024, and at least five naval Su-24s were destroyed at Saki on 9 August 2022 (that loss probably predates the IISS 2024 count). Serviceable numbers are lower; the type is being replaced by Su-30SM. The Aerospace Forces separately list about 260 Su-24M/M2 (World Air Forces 2025 via Wikipedia), many of doubtful serviceability.",
           "confidence": "low",
           "estimate": true,
           "sources": [
-            "wiki-su24"
-          ]
+            "wiki-su24",
+            "wiki-ru-active-aircraft"
+          ],
+          "min": 20,
+          "max": 30
         },
         "building_or_planned": {
           "value": 0,
@@ -3735,26 +3752,6 @@
       "reliability": "B"
     },
     {
-      "id": "roe-su35",
-      "title": "Su-35 multipurpose super-manoeuvrable fighter (export catalogue page)",
-      "publisher": "Rosoboronexport",
-      "url": "https://roe.ru/en/production/multipurpose-fighters-and-fighter-bombers/su-35/",
-      "accessed": "2026-12-04",
-      "type": "manufacturer",
-      "reliability": "A",
-      "note": "Direct fetch failed on the site TLS certificate; the figures cited (34,500 kg MTOW, 8,000 kg payload, 12 hardpoints / up to 14 AAMs, 3,600 km range) were read from the web-search result summary of this page, not from the page itself. Export-brochure figures."
-    },
-    {
-      "id": "fsvts-su35",
-      "title": "Su-35 multirole fighter (catalogue entry)",
-      "publisher": "Federal Service for Military-Technical Cooperation of Russia (FSVTS)",
-      "url": "https://esp.fsvts.gov.ru/catalog/680.en.html",
-      "accessed": "2026-12-04",
-      "type": "government",
-      "reliability": "A",
-      "note": "Direct fetch timed out; the figures cited (34,500 kg, 8,000 kg, 3,600 km at altitude, 1,580 km at low altitude) were read from the web-search result summary of this page. Export-catalogue figures."
-    },
-    {
       "id": "redstargr-su35s",
       "title": "Su-35S multipurpose fighter",
       "publisher": "redstar.gr",
@@ -3969,6 +3966,16 @@
       "accessed": "2026-12-04",
       "type": "encyclopedia",
       "reliability": "C"
+    },
+    {
+      "id": "aviationist-su34-kinzhal-2023",
+      "title": "Kinzhal Hypersonic Aero-Ballistic Missile Used By Su-34 In Ukraine For The First Time – Reports",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2023/09/04/su-34-kinzhal/",
+      "published": "2023-09-04",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
     }
   ]
 }

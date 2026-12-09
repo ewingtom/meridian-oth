@@ -186,7 +186,7 @@
    "diameter_m": {
     "value": 0.533,
     "unit": "m",
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "missilery-91re",
@@ -289,12 +289,12 @@
      "wiki-metel",
      "missilery-rastrub"
     ],
-    "note": "5 km against submarines (Russian and English Wikipedia), 6 km per Missilery.info; 10 km against surface ships."
+    "note": "5 km against submarines and 10 km against surface ships per Russian Wikipedia (English Wikipedia also gives 5 km). Missilery.info gives 6 km (6-55 km firing range) and is cited for that 6 km figure only, not for the 5 km value."
    },
    "speed_mach": {
     "value": 0.95,
     "unit": "mach",
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "missilery-rastrub",
@@ -421,12 +421,12 @@
    "length_m": {
     "value": 7.2,
     "unit": "m",
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
-     "missilery-rastrub",
-     "wiki-metel"
-    ]
+     "missilery-rastrub"
+    ],
+    "note": "7.2 m per Missilery.info for the URK-5 missile. English Wikipedia (Metel) gives 7.2 m for the anti-ship 85R, not the 85RU, so it is no longer cited here."
    },
    "diameter_m": {
     "value": 0.574,
@@ -522,7 +522,7 @@
     "unit": "km",
     "min": 0.6,
     "max": 4.3,
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "missilery-rpk8",
@@ -550,7 +550,7 @@
    "barrels": {
     "value": 12,
     "unit": "count",
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "wiki-rbu6000",
@@ -562,7 +562,7 @@
    "calibre_mm": {
     "value": 213,
     "unit": "mm",
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "wiki-rbu6000",
@@ -576,7 +576,7 @@
     "unit": "kg",
     "min": 112.5,
     "max": 113.6,
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "wiki-rbu6000",
@@ -635,7 +635,7 @@
     "unit": "count",
     "min": 48,
     "max": 96,
-    "confidence": "medium",
+    "confidence": "low",
     "estimate": false,
     "sources": [
      "rsi-project-1155",
@@ -742,7 +742,7 @@
     "unit": "km",
     "min": 2,
     "max": 3,
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "missilery-udav-1m",
@@ -764,7 +764,7 @@
    "max_depth_m": {
     "value": 600,
     "unit": "m",
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "missilery-udav-1m",
@@ -777,7 +777,7 @@
    "barrels": {
     "value": 10,
     "unit": "count",
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "missilery-udav-1m",
@@ -789,7 +789,7 @@
    "calibre_mm": {
     "value": 300,
     "unit": "mm",
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "missilery-udav-1m",
@@ -963,7 +963,7 @@
    "range_km": {
     "value": 1,
     "unit": "km",
-    "confidence": "high",
+    "confidence": "medium",
     "estimate": false,
     "sources": [
      "wiki-rbu1000",
@@ -1008,12 +1008,13 @@
    "calibre_mm": {
     "value": 300,
     "unit": "mm",
-    "confidence": "high",
+    "confidence": "low",
     "estimate": false,
     "sources": [
      "wiki-rbu1000",
      "ruwiki-rbu1000"
-    ]
+    ],
+    "note": "300 mm per English and Russian Wikipedia only; Naval Technology (Sovremenny page) does not state the calibre. Both sources are C, so low under SCHEMA.md."
    },
    "rocket_weight_kg": {
     "value": 195,
@@ -1161,13 +1162,14 @@
     "value": 1100,
     "unit": "kg",
     "min": 80,
-    "max": 1100,
+    "max": 1120,
     "confidence": "low",
     "estimate": false,
     "sources": [
-     "ruwiki-mdm"
+     "ruwiki-mdm",
+     "periscope-mdm1"
     ],
-    "note": "MDM-1: charge quoted as 1,100 kg TNT equivalent in a 960 kg mine (i.e. a high-energy filling; the physical charge weight is not given). Other types: SMDM 500 kg, MShM 320 kg, RM-2 200 kg, PMR-1 200 kg, PMT-1 torpedo 80 kg - see variants."
+    "note": "TNT-EQUIVALENT, not physical charge mass. MDM-1: 1,100 kg TNT equivalent (Russian Wikipedia infobox, unfootnoted) / 1,120 kg TNT equivalent (Military Periscope) in a mine of 960 kg total weight. The two independent figures agree, and a TNT equivalent above the physical charge mass is possible with a high-energy (aluminised) underwater filling, so the figure is kept; but the physical charge mass of the MDM-1 is not published. Do not compare directly with the physical charge weights of other types: SMDM 500 kg, MShM 320 kg, RM-2 200 kg, PMR-1 200 kg, PMT-1 torpedo 80 kg (see variants). Range max 1,120 spans both MDM-1 figures."
    },
    "max_depth_m": {
     "value": 120,
@@ -1205,9 +1207,12 @@
       "confidence": "low",
       "estimate": false,
       "sources": [
-       "ruwiki-mdm"
+       "ruwiki-mdm",
+       "periscope-mdm1"
       ],
-      "note": "TNT equivalent."
+      "note": "TNT equivalent, not physical charge mass: 1,100 kg (Russian Wikipedia) / 1,120 kg (Military Periscope, 2,470 lb). Total mine weight is 960 kg, so the physical charge is smaller than this; its mass is not published.",
+      "min": 1100,
+      "max": 1120
      },
      "length_m": {
       "value": 2.86,
@@ -1796,7 +1801,7 @@
      "unit": "count",
      "min": 4,
      "max": 18,
-     "confidence": "medium",
+     "confidence": "low",
      "estimate": false,
      "sources": [
       "russianships-1135"
@@ -1806,7 +1811,7 @@
     "grisha_corvette": {
      "value": 18,
      "unit": "count",
-     "confidence": "medium",
+     "confidence": "low",
      "estimate": false,
      "sources": [
       "russianships-1124"
@@ -2123,14 +2128,14 @@
     "ka27_count": {
      "value": 36,
      "unit": "count",
-     "confidence": "medium",
+     "confidence": "low",
      "estimate": false,
      "sources": [
       "wiki-ka27",
       "ruwiki-ka27",
       "redsamovar-ka27m-2017"
      ],
-     "note": "Up to 36 RGB-NM / RGB-NM-1 in the weapons bay, instead of a torpedo or depth bombs."
+     "note": "Up to 36 RGB-NM / RGB-NM-1 in the weapons bay, instead of a torpedo or depth bombs. All three sources are rated C, so confidence is low under SCHEMA.md."
     }
    },
    "status": "operational",
@@ -2396,7 +2401,8 @@
    "published": "2026",
    "accessed": "2026-12-04",
    "type": "reference",
-   "reliability": "B"
+   "reliability": "C",
+   "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
   },
   {
    "id": "russianships-1124",
@@ -2405,7 +2411,8 @@
    "url": "https://russianships.info/eng/warships/project_1124.htm",
    "accessed": "2026-12-04",
    "type": "reference",
-   "reliability": "B"
+   "reliability": "C",
+   "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
   },
   {
    "id": "navtech-udaloy",
@@ -2461,6 +2468,16 @@
    "type": "encyclopedia",
    "reliability": "C",
    "note": "Article carries a no-sources maintenance banner and, when opened, an obviously wrong developer/country infobox line; used for the MDM-1 data table only, at low confidence."
+  },
+  {
+   "id": "periscope-mdm1",
+   "title": "MDM-1 bottom mine",
+   "publisher": "Military Periscope",
+   "url": "https://www.militaryperiscope.com/weapons/naval-warfare/mines/mdm-1-bottom-mine/overview/",
+   "accessed": "2026-12-08",
+   "type": "reference",
+   "reliability": "B",
+   "note": "Commercial military reference database; overview page states the charge as equivalent to 2,470 lb (1,120 kg) of TNT and a 12-120 m deployment depth."
   },
   {
    "id": "ruwiki-smdm",

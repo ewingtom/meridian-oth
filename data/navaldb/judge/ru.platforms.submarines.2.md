@@ -173,3 +173,19 @@ Add both sources.
 - The Belgorod 4-vs-6 Poseidon disagreement is correctly recorded.
 - Kalibr on the 877 is limited to B-187 and B-871.
 - The Kilo 636.3 Kalibr load of about 4 (max 8) is supported.
+
+## Resolution
+
+Fix pass on 2026-12-08. No earlier partial fix was present in the file. Web research used WebFetch on en-wiki Kilo, Borei, Belgorod and Oscar pages, ru-wiki 667BDRM, Army Recognition (Khabarovsk), Naval Technology (Kilo 636, Kilo 877) and Covert Shores. After the pass, the validator reports 0 errors and 0 warnings.
+
+- **F1: rejected for this file (out of scope).** The fix pass may change only this platform file, so it cannot add roster.json ids or a weapons entry. SCHEMA.md §7 lets a file coin ids for things the roster does not name, as long as they follow the roster pattern. `RU_SLBM_BULAVA` and `RU_SLBM_SINEVA` now say in their armament notes that they are coined and that a roster id and weapon entry still need adding. The `RU_SONAR_SKAT_BDRM` note already said this. **Follow-up needed:** add Bulava and Sineva/Layner to the roster and to an RU weapons file, using the judge's CSIS, ONI and NN figures.
+- **F2: accepted.** Added Nurlat (B-394) and Ust'-Kamchatsk (B-464), Pacific Fleet, to the hull list with status "unclear; last listed active 2018", per en-wiki. Their commissioning dates are left null because no source opened gives them. The in_service note explains why the two boats are not counted, so the value stays 6 (range 4–7).
+- **F3: accepted.** Added a note to the K-535 hull: en-wiki's table gives commissioning as 29 Dec 2012, and the boat joined the Navy (flag-raising) on 10 Jan 2013. The 10 Jan 2013 date is kept.
+- **F4: recorded as range.** I confirmed ru-wiki gives a working depth of 320–400 m and a maximum of 550–650 m. Max raised to 650 and wiki-ru-667bdrm cited. Value stays at 400 m (FAS), and confidence drops to low.
+- **F5: recorded as range; the judge's preferred value is rejected.** AR (Aug 2026) and en-wiki both say 15 m, and both are now cited. The 18.2 m value is kept for two reasons:
+  - en-wiki says Belgorod was completed from the incomplete Project 949A (Oscar II) hull, and gives the Oscar II beam as 18.2 m. A source record (wiki-oscar) was added for this.
+  - A lengthened Oscar II hull would not be narrower.
+  The range is still 15–18.2 m and confidence stays low.
+- **F6: accepted.** The note now says ONI's "~20 knots" supports only the 20 kn minimum. The value stays 21 kn (Naval Technology, AR).
+- **F7: accepted.** I confirmed en-wiki says "Up to six additional Project 636.3 ... first three ordered in 2023". Added max 6, cited wiki-kilo, and extended the note.
+- **F8: accepted.** I confirmed Naval Technology gives 11 kn surfaced for the 636 and 3,950 t submerged for the 877EKM. I added navaltech-kilo636 to the 636.3 surfaced-speed datum and navaltech-kilo877 to the 877 displacement_full datum.

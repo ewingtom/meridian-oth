@@ -80,3 +80,13 @@ Nothing material is missing. The Tu-142 Kh-35 claim (Army Recognition/TASS boile
 3. **F3 (minor), RU_HELO_KA52K armament[0].rounds = 460.** aft-ka52 is cited but gives no ammunition count. Fix: remove aft-ka52 from the sources. Source: https://www.airforce-technology.com/projects/ka52-alligator/
 4. **F4 (minor), RU_BMR_TU160 dimensions.wingspan_m.** The min/max of 35.6-55.7 records the swept and extended wing positions, not a range of uncertainty. Fix: give value 55.7 with no min/max and record the 35.6 m swept span in the note. Source: https://nuke.fas.org/guide/russia/bomber/tu-160.htm
 5. **F5 (minor, roster), seven coined ids not in roster.json** (listed under Completeness). Fix: add them to the roster.
+
+## Resolution
+
+Fix pass 2026-12-08. No earlier fix had been applied to this file. Each finding was re-checked with WebFetch against the cited pages. The validator reports 0 errors and 0 warnings (8 entries, 165 datums).
+
+1. **F1: accepted.** The AFT A-50 page says "At a range of 2,000km, the A-50 can remain on patrol for up to one hour 25 minutes" and does not mention a combat radius. `RU_AEW_A50U performance.combat_radius_km` is now null (confidence low, estimate true, no sources), with a note explaining why. The 2,000 km reference orbit stays in the `time_on_station_h` note.
+2. **F2: accepted.** The Red Samovar page's "d'une altitude de 5 m à 3.500 m" refers to the targets the E-801 radar can detect, and the page gives no ceiling for the helicopter. `redsamovar-ka31r-2020` is removed from `RU_HELO_KA31 performance.ceiling_m`, and the note is corrected. The 3,500 m value is kept, supported by aft-ka31 and wiki-ka31.
+3. **F3: accepted.** The AFT Ka-52 page names the NPPU-80 mount and the 2A42 gun but gives no ammunition count. `aft-ka52` is removed from the sources for `RU_HELO_KA52K armament[0].rounds`. The 460 rounds remain cited to Wikipedia and the other existing sources, and confidence stays medium.
+4. **F4: accepted.** The FAS page gives "35.6m (minimum), 55.7m (maximum)", which are the swept and spread positions of the wing, not a disagreement between sources. min/max are removed from `RU_BMR_TU160 dimensions.wingspan_m`. The value stays 55.7, and the note records the 35.6 m swept span.
+5. **F5: rejected for this pass (out of scope, not disputed).** This pass may only edit this data file and this report, so roster.json was not changed. The seven coined ids (RU_RADAR_OBZOR, RU_MAD_MMS106, RU_MAD_APM73, RU_ASW_PLAB250, RU_GUN_2A42, RU_ASM_VIKHR, RU_RADAR_ARBALET) are still missing from roster.json. They need to be added in a separate roster pass.
