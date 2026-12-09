@@ -1,3 +1,4 @@
+import { chainFor, chainSig, chainHtml } from './ChainStrip.js';
 import {
   EMCON, EMCON_ORDER, EMCON_INFO, ROE, IDENT, DOMAIN, SIDE, NM, KNOT, FT,
   clamp, tqBand, WEAPONS_QUALITY_TQ, radarHorizon,
@@ -665,6 +666,8 @@ export class Hud {
         <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--dim)">
           <span data-f="sig"></span><span data-f="wq"></span>
         </div>
+        <div class="k" style="margin-top:11px">From finding to assessing — who supplies each step</div>
+        <div data-f="chain"></div>
         <div class="k" style="margin-top:11px">Kill web — sensors holding this track</div>
         <div class="web-list" data-f="web"></div>
         <div data-f="eng" style="margin-top:9px;color:var(--warn);font-size:10.5px"></div>
@@ -673,7 +676,7 @@ export class Hud {
       this._detailRefs = {
         ident: q('ident'), cls: q('cls'), emit: q('emit'), basis: q('basis'), brg: q('brg'), crs: q('crs'),
         alt: q('alt'), altRow: q('alt')?.previousElementSibling, age: q('age'), bar: q('bar'),
-        sig: q('sig'), wq: q('wq'), web: q('web'), eng: q('eng'), webSig: '',
+        sig: q('sig'), wq: q('wq'), web: q('web'), eng: q('eng'), webSig: '', chain: q('chain'), chainSig: '',
       };
 
       const canEngage = t.identity !== IDENT.FRIEND && !t.own;
@@ -751,6 +754,13 @@ export class Hud {
     set(r.sig, `±${sigmaNm < 0.6 ? `${Math.round(t.sigma)} m` : `${sigmaNm.toFixed(1)} nm`}`);
     set(r.wq, t.tq >= WEAPONS_QUALITY_TQ ? 'WEAPONS QUALITY' : `NEEDS TQ${WEAPONS_QUALITY_TQ}`,
       t.tq >= WEAPONS_QUALITY_TQ ? 'var(--good)' : 'var(--danger)');
+
+    // The six steps. Rebuilt only when something a cell shows has changed.
+    if (r.chain && !t.own) {
+      const cells = chainFor(this.world, this.game, t);
+      const cs = chainSig(cells);
+      if (cs !== r.chainSig) { r.chainSig = cs; r.chain.innerHTML = chainHtml(cells); }
+    }
 
     // The kill web itself. Rebuilt only when the set of contributors changes.
     const webSig = [...t.contributors.keys()].join(',') + t.contributors.size;
@@ -1448,7 +1458,10 @@ export class Hud {
       opts.appendChild(why);
     }
     host.prepend(card);
+    // Advice piles up in a busy minute. Keep the two newest, and any card the clock is waiting on.
+    [...host.querySelectorAll('.sig.coach:not(.out):not(.holding)')].slice(2).forEach(c => c.querySelector('.sig-opts button')?.click());
     if (first) {
+      card.classList.add('holding');
       this.game.holdTimeForPanel?.(key);
       seen.push(ev.id);
       try { localStorage.setItem('oth.coach.seen', JSON.stringify(seen.slice(-80))); } catch (e) { /* private mode */ }
