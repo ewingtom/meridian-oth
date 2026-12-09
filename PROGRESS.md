@@ -283,3 +283,9 @@ All six items in phase 5 of `docs/BUILD-PLAN.md`, one commit each.
 
 Checked after each item: `game-data-check` 0 errors; all 40 headless runs ok (now including the drills); the repeatability test passes for all 20; the game builds. In the browser: the help picker and the advice card that stops and releases the clock; the six-step strip on a held contact; drills in the menu, their briefing and debrief lines, no Engage button in a drill; every "How it works" page renders, and the Why? button and the debrief link open the right page. Not seen in play: a full drill played by hand at 1× speed, start to finish.
 
+### 2026-12-09 — 6.3, then paused
+
+- **Chart review with a time slider (6.3).** The sortie is recorded every 20 game seconds; the debrief's chart can be wound back or played through, with your picture, the truth and his picture at any moment. Checked in IRON RAIN: 267 frames, slider and Play work, no errors; all checks pass.
+- **Not started:** 6.1a and 6.2a are code-audit items 1 and 6 (stopped by the safety filter); the rest of 6.1 and 6.2 depend on them; 6.1g was left alone for the same reason. 6.4 (campaign) is next.
+- Paused here at the owner's request.
+

@@ -24,7 +24,7 @@ Status marks: `[ ]` not started, `[~]` in progress, `[x]` done, `[!]` blocked (s
 | 3 | Repeatable sorties and what they unlock | 5 | about 2 weeks | 5 done |
 | 4 | Only show what is known | 4 | about 2 weeks | 3 done, 1 blocked |
 | 5 | The course | 6 | about 4 weeks | 6 done |
-| 6 | Depth: opponent, links and jamming, replay, campaign | 5 | 3 months or more | not started |
+| 6 | Depth: opponent, links and jamming, replay, campaign | 5 | 3 months or more | 6.3 done; 6.1a, 6.2a blocked; paused |
 
 ---
 
@@ -214,7 +214,11 @@ Notes on phase 5 as built (2026-12-09):
 
 ### 6.3 Review replay with three layers (A1)
 
-- [ ] Recorder, review screen, time slider, toggle between the player's picture, the opponent's picture and the truth. Built on 2.3. (3 to 4 weeks)
+- [x] Recorder, review screen, time slider, toggle between the player's picture, the opponent's picture and the truth. Built on 2.3. (3 to 4 weeks)
+
+Notes (2026-12-09): a recorder in the interface (`src/ui/Recorder.js`) takes a frame every 20 game seconds (units, weapons, both pictures); the debrief's chart review has a slider, Play/Pause and a clock, draws earlier moments from the recording and the last position from the live end state. About 700 KB for a 90-minute sortie. The recorder is not saved: a restored sortie is recorded from the restore.
+
+Not started, and why: **6.1a** (the opponent reads only his own picture) is the code audit's item 6 and **6.2a** (silent units share nothing until they transmit) is its item 1; both were stopped by the model safety filter and are not attempted. The rest of 6.1 and 6.2 is built on them. **6.1g** (a scripted player for a whole sortie) is close to a piece of work that was stopped twice and was left alone. **6.4** (campaign) is next if work resumes.
 
 ### 6.4 Campaign with carried-over consequences (A2)
 
@@ -241,3 +245,4 @@ Newest at the bottom. One line per item landed: date, item, commit.
 - 2026-12-08 · 3.1, 3.2, 3.3, 3.4, 3.5 · see the commit "Phase 3" on `real-fleets-database`
 - 2026-12-08 · 4.1, 4.2, 4.4 (4.3 blocked) · see the commit "Phase 4" on `real-fleets-database`
 - 2026-12-09 · 5.1 to 5.6 · one commit per item on `real-fleets-database`, each titled with its number
+- 2026-12-09 · 6.3 · commit "6.3 Chart review with a time slider"; paused at the owner's request
