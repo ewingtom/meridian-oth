@@ -22,7 +22,7 @@ Branch: `real-fleets-database` (nothing pushed, no PR). Newest entries at the bo
 | Game integration | done for all three navies: every unit, weapon and sensor in play is generated from the database. `game-data-check` reports 0 errors; every scenario plays against either opposing navy |
 | Integration judge | not started (waits for the data judges) |
 | Aesthetics | **paused at the user's request after round 18** (independent judge: 3/10 overall on a class-recognition rubric; findings and what is left are in the round 18 entry). Per-class hulls: 12 Russian and 11 Chinese classes built, judges still running |
-| Kill-chain teaching research | **partly done, then stopped by a safety filter**: two research notes and one design proposal are in `docs/c5isrt/`; the doctrine, adversary, targeting-mechanics and code-audit research, the second proposal, the combined document and both critiques were not written. See the last entry |
+| Kill-chain teaching research | **five research notes and one design proposal written** (`docs/c5isrt/`). The doctrine note, the second proposal, the combined document and both critiques were stopped by a safety filter twice, the second time after rephrasing and on two models. See the last entry |
 | Simulator research write-up | done: `docs/SIMULATOR-RESEARCH.md` |
 
 ## Log
@@ -157,3 +157,32 @@ Stopped: the researchers on doctrine, on adversary systems and historical cases,
 - First two weeks: the log, the chain ribbon, a course screen, four drills that need no new simulation (CROSS THE BEARINGS, THE BASKET, CUSTODY, TIME ON TOP), a short review, and a test with three people who are not naval officers.
 
 **Balance note from earlier, resolved.** The headless test showed the opposing force losing at most one unit. The test has no player and Blue has no commander of its own, so Blue never attacks. It is not evidence about balance.
+
+### 2026-12-08, night — kill-chain research re-run with rephrased briefs
+
+The user asked for the stopped pieces to be re-run and said rephrasing was fine. I rewrote the briefs to say plainly what the product is (an educational wargame built from published sources) and to keep to textbook, congressional-report and think-tank level. Each agent tried Opus 5.5 first and this session's model (Fable 5.2) second.
+
+**Written this time** (`docs/c5isrt/notes/`):
+
+- `adversary.md` (255 lines, web search worked, about 45 pages read): how open literature describes Chinese and Russian long-range maritime surveillance and targeting, where analysts say it is slow or unreliable, ten historical cases each with its lesson and a scenario idea, and a link-by-link table. Its central point: the missile is the easy part; keeping a fresh, identified position on a moving ship is the hard part.
+- `mechanics.md` (267 lines, web search worked): the working quantities a teaching simulation should show. The area a ship could be in grows as (age of the data + flight time) x ship speed; a seeker takes whatever it finds in its search area; outside sources differ in coverage, error, delay and ability to identify; damage assessment is slow. Ends with a 12-step drill ladder. Seeker search areas and targeting thresholds are not public and it says so.
+- `codeaudit.md` (235 lines): what the game models, link by link, with file and function names. I checked four of its claims against the source and all four hold.
+
+**What the code audit found that matters most.** The find, fix and track links are modelled honestly. But the game currently teaches several false lessons:
+
+1. Sharing is perfect and instant. Each side has one track table that every sensor writes into at once, including ships in full radio silence and submerged submarines. No delay, relay, capacity limit or interference exists.
+2. Identification is too clean. Tracks cannot be merged, split or wrong; a listening receiver always knows a military radar is hostile; hitting your own side is impossible.
+3. The decision link is cosmetic. The player can fire at contacts still marked pending or neutral; the "weapons free" signal changes nothing.
+4. Assessment does not exist. Every enemy loss is announced as a confirmed kill whether or not anyone saw it.
+5. The engagement panel's estimate of how many missiles get through reads the enemy's true ammunition and fire-control state, and uses different numbers from the simulation.
+6. The opposing commander picks its prize from the true high-value unit, and its smarter seekers are told the target's true radar size.
+7. `stats.emconViolations` is never counted, although the curriculum proposal assumes it is.
+
+These are corrections the curriculum proposal needs before anything is built on it.
+
+**Stopped again**, with the same message as before (now from both models: "Opus 5.5's safeguards flagged this message" and "Fable 5.2's safeguards flagged this message", details `[general_harms]`, "Try rephrasing the request in a new session or change your model"):
+
+- `doctrine.md`: the researcher finished reading (about 40 usable pages) but was stopped while writing the notes.
+- The play-first design proposal, the combined design document (`docs/C5ISRT-TEACHING-DESIGN.md`) and both independent critiques: stopped at their first message on both models.
+
+I have not tried a third time. The notice attached to the failures says to pass the message to the user and not to do the stopped work by another route.
