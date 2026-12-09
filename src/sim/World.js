@@ -1,15 +1,15 @@
 import { newLedger, noteLaunch, noteForecast, noteDefenceKill, noteFirstContact, sweep as sweepLedger, salvoResult } from './Ledger.js';
 import { SIDE, EMCON, ROE, DOMAIN, IDENT, clamp, NM, KNOT, Rng, WEAPONS_QUALITY_TQ, tqFromSigma } from './constants.js';
-import { Unit } from './Unit.js';
-import { TrackTable } from './Tracks.js';
+import { Unit, resetUnitIds } from './Unit.js';
+import { TrackTable, resetTrackIds } from './Tracks.js';
 import { SensorSystem } from './Sensors.js';
-import { OrdnanceSystem } from './Ordnance.js';
+import { OrdnanceSystem, resetOrdnanceIds } from './Ordnance.js';
 import { DefenseSystem } from './Defense.js';
 import { RedCommander, BlueAutonomy } from './AI.js';
 import { weapon } from './weapons.db.js';
 import { FlightDeck } from './FlightDeck.js';
 import { Sonobuoy } from './Sonobuoy.js';
-import { SignalSystem, reloadableAtSea, missileFraction } from './Signals.js';
+import { SignalSystem, reloadableAtSea, missileFraction, resetSignalIds } from './Signals.js';
 import { WeatherSystem } from './Weather.js';
 
 /**
@@ -17,9 +17,42 @@ import { WeatherSystem } from './Weather.js';
  * everything that is merely BELIEVED. Keeping those two apart is what makes fog
  * of war a mechanic instead of a UI filter.
  */
+/**
+ * The simulation's one step size, in seconds of game time.
+ *
+ * The world used to be advanced by whatever the last frame took, cut into pieces of at most half
+ * a second, so the same sortie came out differently on a fast machine and a slow one, and at 4x
+ * and at 64x. A review against other games in the genre listed this first among the things that
+ * made "the same fight again" impossible. Every step is now exactly this long, whatever the frame
+ * rate and whatever the time compression; compression only changes how many are run per frame.
+ *
+ * A thirtieth of a second is the largest step that still looks continuous at 1x without the view
+ * having to interpolate, and at 64x costs about five milliseconds a frame (measured).
+ */
+export const SIM_STEP = 1 / 30;
+
+/** Fixed steps between runs of the mission's tests: half a second of game time. */
+const MISSION_EVERY = 15;
+
+const clockMs = () => (typeof performance !== 'undefined' ? performance.now() : Date.now());
+
+/** Mix a stream name into a seed, so each system draws from its own repeatable sequence. */
+function mixSeed(seed, name) {
+  let h = (seed >>> 0) ^ 0x9e3779b9;
+  for (let i = 0; i < name.length; i++) { h ^= name.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
+  h ^= h >>> 15; h = Math.imul(h, 0x2c1b3c6d) >>> 0; h ^= h >>> 12;
+  return (h >>> 0) || 1;
+}
+
 export class World {
   constructor(scenario) {
     this.scenario = scenario;
+    // Numbering starts again with each world, so the same sortie gives the same track, weapon
+    // and signal numbers. The counters were shared by every world built in the page.
+    resetUnitIds(); resetTrackIds(); resetOrdnanceIds(); resetSignalIds();
+    this.seed = (scenario.seed || 20260825) >>> 0;
+    this.tick = 0;            // fixed steps taken
+    this._owed = 0;           // game time asked for and not yet simulated
     this.time = 0;
     this.units = [];
     this.weapons = [];
@@ -100,7 +133,10 @@ export class World {
 
   picture(side) { return this.tables[side]; }
 
-  add(unit) { this.units.push(unit); return unit; }
+  add(unit) { unit.rng = this._damageRng || (this._damageRng = this.stream('damage')); this.units.push(unit); return unit; }
+
+  /** A random stream of its own for one system, derived from the sortie seed. */
+  stream(name) { return new Rng(mixSeed(this.seed, name)); }
 
   spawn(opts) {
     const u = this.add(new Unit(opts));
@@ -143,16 +179,26 @@ export class World {
    * factor. Kinematics are subdivided so a 64x step never lets a Mach 4 missile
    * teleport through a ship.
    */
-  step(dtReal, scale) {
+  step(dtReal, scale, budgetMs = 0) {
     if (this.paused) return;
-    const total = dtReal * scale;
-    const maxStep = 0.5;
-    let remaining = Math.min(total, 8);   // never simulate more than 8 s per frame
-    let guard = 0;
-    while (remaining > 0.0001 && guard++ < 40) {
-      const dt = Math.min(maxStep, remaining);
-      remaining -= dt;
-      this._substep(dt);
+    // Game time is owed, then paid off in whole steps of SIM_STEP. What is left over (less than
+    // one step) carries to the next call, so nothing is lost and nothing is rounded.
+    // Never owe more than 8 s at once: a tab that stalls does not fast-forward when it wakes.
+    // The mission's tests run once before the first step, always, so that whether they have
+    // been run at time zero does not depend on how long the first frame happened to be.
+    if (this.tick === 0 && this.mission) this.mission.step();
+    this._owed = Math.min(this._owed + dtReal * scale, 8 + SIM_STEP);
+    const t0 = budgetMs ? clockMs() : 0;
+    let n = 0;
+    while (this._owed >= SIM_STEP) {
+      this._owed -= SIM_STEP;
+      this._substep(SIM_STEP);
+      this.tick++;
+      // The mission's objective and outcome tests, twice a game second, on the same fixed beat.
+      if (this.mission && this.tick % MISSION_EVERY === 0) this.mission.tick();
+      // A frame that cannot afford every step it owes runs fewer and forgets the rest: the game
+      // slows a little at the highest compression on a slow machine, and the result is the same.
+      if (budgetMs && (++n & 7) === 0 && clockMs() - t0 > budgetMs) { this._owed = Math.min(this._owed, SIM_STEP); break; }
     }
   }
 

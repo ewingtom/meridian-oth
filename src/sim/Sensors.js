@@ -46,7 +46,7 @@ function emitterFingerprint(unit, sensor) {
 export class SensorSystem {
   constructor(world) {
     this.world = world;
-    this.rng = new Rng(90210);
+    this.rng = world.stream('sensors');      // from the sortie seed, so measurement noise differs by sortie
     this.duct = 1.0;          // anomalous propagation multiplier on surface horizons
     this._ductPhase = 0;
     this.events = [];

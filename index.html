@@ -218,6 +218,7 @@
       </div>
       <div class="setup-ft">
         <div id="setup-posture"></div>
+        <div id="setup-levers"></div>
         <div class="setup-ft-r">
           <div class="setup-tally" id="setup-tally"></div>
           <button id="btn-setup-go">Begin Operation</button>
@@ -280,9 +281,13 @@
         <div class="brief" id="db-body"></div>
         <div class="scroll-more">▼  SCROLL FOR MORE  ▼</div>
       </div>
-      <div class="menu-btns">
-        <button id="btn-db-again">Run It Again</button>
+      <div id="db-link" class="db-link" style="display:none"></div>
+      <div class="menu-btns db-btns">
+        <button id="btn-db-again" title="The same sortie: same seed, same forces, same weather">Run It Again</button>
+        <button class="ghost" id="btn-db-change" title="Open the setup screen on this same sea, change one thing, and fight it again">Change One Thing</button>
         <button class="ghost" id="btn-db-chart" title="The final plot with the fog lifted: where everything really was, and what he thought he knew">View Chart</button>
+        <button class="ghost" id="btn-db-link" title="Copy a link that reproduces this sortie: the same mission, navy and seed">Copy Link</button>
+        <button class="ghost" id="btn-db-next" style="display:none">Next Operation</button>
         <button class="ghost" id="btn-db-menu">Main Menu</button>
       </div>
     </div>

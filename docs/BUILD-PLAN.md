@@ -21,7 +21,7 @@ Status marks: `[ ]` not started, `[~]` in progress, `[x]` done, `[!]` blocked (s
 |---|---|---|---|---|
 | 1 | First ten minutes | 8 | about 4 days | 5 done, 3 blocked |
 | 2 | The debrief explains | 4 | about 5 days | 3 done, 1 partly |
-| 3 | Repeatable sorties and what they unlock | 5 | about 2 weeks | not started |
+| 3 | Repeatable sorties and what they unlock | 5 | about 2 weeks | 5 done |
 | 4 | Only show what is known | 4 | about 2 weeks | not started |
 | 5 | The course | 6 | about 4 weeks | not started |
 | 6 | Depth: opponent, links and jamming, replay, campaign | 5 | 3 months or more | not started |
@@ -79,13 +79,21 @@ Phase 2 notes (2026-12-08):
 
 ## Phase 3: repeatable sorties, and what they unlock
 
-- [ ] **3.1 A sortie is exactly repeatable from its seed** (B1). Fixed simulation step independent of frame rate. Every random stream seeded from the sortie seed. No unseeded random calls in `src/sim`. A headless test that runs one seed twice and compares the final state.
+- [x] **3.1 A sortie is exactly repeatable from its seed** (B1). Fixed simulation step independent of frame rate. Every random stream seeded from the sortie seed. No unseeded random calls in `src/sim`. A headless test that runs one seed twice and compares the final state.
   - Where: `main.js` frame loop, `World.step`, random sources in `Ordnance.js`, `Defense.js`, `Sensors.js`, `Unit.js`; new `scripts/sim-determinism.mjs`.
   - Done when: the test passes for every mission against both navies.
-- [ ] **3.2 Run it again, and change one thing** (C2). "Run It Again" keeps seed and setup. Seed printed on the debrief and carried in the address. "Same sea, change one thing" opens setup pre-filled. Setup gains levers for patrol aircraft, early-warning aircraft and weather.
-- [ ] **3.3 Results kept** (C3). Best rank on each mission card, par values per mission, last five runs, a "next operation" button.
-- [ ] **3.4 Replay from a decision** (C19). Save automatically when each staff decision opens; "replay from here" on the debrief.
-- [ ] **3.5 Daily seeded sortie and a link to share** (C20).
+- [x] **3.2 Run it again, and change one thing** (C2). "Run It Again" keeps seed and setup. Seed printed on the debrief and carried in the address. "Same sea, change one thing" opens setup pre-filled. Setup gains levers for patrol aircraft, early-warning aircraft and weather.
+- [x] **3.3 Results kept** (C3). Best rank on each mission card, par values per mission, last five runs, a "next operation" button.
+- [x] **3.4 Replay from a decision** (C19). Save automatically when each staff decision opens; "replay from here" on the debrief.
+- [x] **3.5 Daily seeded sortie and a link to share** (C20).
+
+Notes on phase 3 as built (2026-12-08):
+
+- 3.1: the simulation advances in fixed steps of 1/30 s whatever the frame rate or time compression. Each system (ordnance, defence, sensors, damage, weather and the rest) draws from its own random stream derived from the sortie seed; id counters restart with each world; mission tests run on the fixed step. `node scripts/sim-determinism.mjs [minutes] [NAVY ...]` runs each mission against each navy twice evenly, once with uneven frames and changing compression, and once with another seed, and compares units, weapons, tracks, statistics and messages. The frame loop gives the simulation at most 8 ms a frame and drops the rest, so a slow machine at 64× runs slower and gets the same result. Measured in the browser: 1× runs at 0.99, 64× at 63, 59 frames a second. The world no longer advances behind the menu, so a sortie's start does not depend on time spent there. **Not covered:** a watch restored from a save does not continue on the same random draws as the original, so it is a fair continuation, not an identical one. That needs the stream positions and the step counter saved (small; wanted before 6.1f and 6.3).
+- 3.2: Run It Again relaunches the same force spec, seed included. Change One Thing reopens the setup screen on that same spec. The seed is printed under the rank and written into the address when the operation begins. The setup screen has three levers beside the posture: patrol aircraft (0 to 2), early-warning aircraft (on station or none), weather (changing, or one of five held for the whole sortie). A changed lever is outlined and says what the mission assumes. The plan said "sea state"; the lever sets the weather regime because sea state is driven by the weather and a bare number would have been overwritten in the first second.
+- 3.3: results are kept in the browser only (`src/ui/Results.js`): per mission the last five sorties and the best, shown on the mission card and in a record section at the foot of the debrief. Next Operation appears after a success. **Par is one figure for every mission** (accomplished at EFFECTIVE, more than 850 points, taken from the rank table). A par measured per mission needs the scripted player of 6.1g.
+- 3.4: a snapshot is taken in memory as each staff decision opens (twelve at most), and each decision on the debrief gets a Replay From Here button. A replayed sortie is listed in the record and never counts as a best. The snapshots do not survive closing the page.
+- 3.5: Today's Sortie on the menu picks a mission, a navy and a seed from the UTC date alone, goes straight to the briefing, and keeps the first result of the day. Copy Link on the debrief gives the address that reproduces the sortie. **The link carries mission, navy and seed only**; a setup edited on the setup screen is not in it, and the debrief says so when that applies.
 
 ## Phase 4: only show what is known
 
@@ -211,3 +219,4 @@ Newest at the bottom. One line per item landed: date, item, commit.
 
 - 2026-12-08 · 1.1, 1.2, 1.3, 1.4, 1.5 · see the commit "Phase 1" on `real-fleets-database`
 - 2026-12-08 · 2.1, 2.3, 2.4 and most of 2.2 · see the commit "Phase 2" on `real-fleets-database`
+- 2026-12-08 · 3.1, 3.2, 3.3, 3.4, 3.5 · see the commit "Phase 3" on `real-fleets-database`

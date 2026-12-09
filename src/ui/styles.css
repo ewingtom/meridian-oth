@@ -623,7 +623,7 @@ button.act.danger:hover:not(:disabled) { background: rgba(255,95,86,0.26); color
 .brief p:last-child { margin-bottom: 0; }
 .brief .stamp { color: var(--dimmer); font-size: 10px; letter-spacing: .18em; margin-bottom: 18px; }
 
-.menu-btns { display: flex; gap: 12px; justify-content: center; margin-top: 22px; flex: 0 0 auto; }
+.menu-btns { display: flex; gap: 12px; justify-content: center; margin-top: 22px; flex: 0 0 auto; flex-wrap: wrap; }
 .menu-btns button {
   font-family: var(--mono); font-size: 12px; letter-spacing: .2em; text-transform: uppercase;
   background: rgba(94,200,255,0.08); color: var(--accent);
@@ -665,6 +665,11 @@ button.act.danger:hover:not(:disabled) { background: rgba(255,95,86,0.26); color
 #review-bar .rv-legend { flex-basis: 100%; font-size: 10.5px; color: var(--dim); line-height: 1.6; }
 #review-bar .rv-legend b { font-weight: 600; }
 
+.replay-here {
+  margin-top: 6px; font-family: var(--mono); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase;
+  padding: 5px 9px; cursor: pointer; background: transparent; color: var(--accent); border: 1px solid var(--line-hi);
+}
+.replay-here:hover { background: var(--accent-dim); }
 /* The debrief's ledgers: a sub-heading per side, and small notes under a list. */
 .led-sub {
   font-family: var(--mono); font-size: 9.5px; letter-spacing: .12em; text-transform: uppercase;
@@ -1032,7 +1037,30 @@ body.cheap-ui #topbar {
   flex: 0 0 auto; display: flex; justify-content: space-between; align-items: flex-end;
   gap: 16px; border-top: 1px solid var(--line); padding-top: 12px;
 }
-#setup-posture { display: flex; gap: 8px; max-width: 62%; min-width: 0; }
+#setup-posture { display: flex; gap: 8px; max-width: 46%; min-width: 0; }
+/* The three levers beside the posture: patrol aircraft, early warning, sea state. */
+#setup-levers { display: flex; gap: 8px; min-width: 0; }
+.lever {
+  border: 1px solid var(--line); background: rgba(8, 16, 24, 0.55); padding: 8px 10px;
+  font-family: var(--mono); min-width: 132px;
+}
+.lever.changed { border-color: var(--warn); }
+.lever .ll { font-size: 9px; letter-spacing: .1em; text-transform: uppercase; color: var(--txt-hi); }
+.lever .lc { display: flex; align-items: center; gap: 8px; margin: 6px 0 4px; }
+.lever .lc button {
+  width: 22px; height: 22px; cursor: pointer; background: transparent; color: var(--accent);
+  border: 1px solid var(--line-hi); font-family: var(--mono); font-size: 13px; line-height: 1;
+}
+.lever .lv { font-size: 11px; color: var(--accent); min-width: 74px; text-align: center; }
+.lever .ln { font-size: 9px; color: var(--dim); line-height: 1.4; }
+.lever.changed .ln { color: var(--warn); }
+/* A narrow window cannot hold the posture, the levers and Begin on one line: let them wrap. */
+@media (max-width: 1280px) {
+  .setup-ft { flex-wrap: wrap; }
+  #setup-posture { max-width: 100%; flex: 1 1 100%; }
+  #setup-levers { flex: 1 1 auto; }
+  .lever { min-width: 0; flex: 1 1 0; }
+}
 .posture-opt {
   /* 1 1 0, not 1 1 200px: a 200px basis makes three of these demand 600px and
      wrap into a column three times as tall as the chart they sit under. */
@@ -1098,6 +1126,21 @@ body.cheap-ui #topbar {
 }
 .mcard .mb {
   font-family: var(--mono); font-size: 10px; line-height: 1.55;
+  color: var(--dim); margin-top: 7px;
+}
+/* Today's sortie: a full-width card under the missions. */
+.mcard.daily { grid-column: 1 / -1; border-style: dashed; }
+.mcard.daily .mt span { color: var(--dim); letter-spacing: .04em; text-transform: none; font-size: 10.5px; }
+/* The debrief has six buttons; smaller than the menu's so they fit two rows at most. */
+.menu-btns.db-btns { gap: 8px; margin-top: 14px; }
+.menu-btns.db-btns button { padding: 10px 16px; font-size: 10.5px; letter-spacing: .14em; }
+.db-link {
+  font-family: var(--mono); font-size: 10.5px; color: var(--txt); margin-top: 10px; text-align: center;
+  user-select: all; word-break: break-all;
+}
+/* The player's best on this mission, at the foot of its card. */
+.mcard .mr {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .08em; text-transform: uppercase;
   color: var(--dim); margin-top: 7px;
 }
 /* Where the mission sits in the ladder and how long it runs; then, under the blurb, how hard. */

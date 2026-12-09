@@ -277,6 +277,46 @@ export class SetupScreen {
       b.onclick = () => { this.spec.posture = p.id; this._posture(); };
       box.appendChild(b);
     }
+    this._levers();
+  }
+
+  /**
+   * Three things to take away or change, one at a time.
+   *
+   * "The same sea with one thing changed" is how a single idea is isolated: fight it with the
+   * early-warning aircraft, fight it again without. The force editor could already change the
+   * ships; it could not change the two assets that decide who sees first, or the weather that
+   * decides how far anything sees. Each lever shows the value the mission was written for.
+   */
+  _levers() {
+    const host = document.getElementById('setup-levers');
+    if (!host) return;
+    const s = this.spec, b = s.blue;
+    // Weather: "changing" is the usual sortie (fair to start, fronts come through); any other
+    // choice holds that weather for the whole sortie.
+    const WX = [null, 'CLEAR', 'FAIR', 'BROKEN', 'OVERCAST', 'GALE'];
+    const WX_NAME = { null: 'changing', CLEAR: 'clear', FAIR: 'fair', BROKEN: 'broken cloud', OVERCAST: 'overcast', GALE: 'gale' };
+    const levers = [
+      { label: 'Patrol aircraft', get: () => b.mpa ?? 2, set: (v) => { b.mpa = v; }, min: 0, max: 2, std: 2,
+        show: (v) => `${v}`, note: 'P-8: your long-range eyes and ears' },
+      { label: 'Early-warning aircraft', get: () => b.aew ?? 1, set: (v) => { b.aew = v; }, min: 0, max: 1, std: 1,
+        show: (v) => (v ? 'on station' : 'none'), note: 'E-2D: sees low-flying missiles the ships cannot' },
+      { label: 'Weather', get: () => Math.max(0, WX.indexOf(s.weather || null)), set: (v) => { s.weather = WX[v]; }, min: 0, max: WX.length - 1, std: 0,
+        show: (v) => WX_NAME[WX[v]], note: 'held for the sortie; heavy weather shortens what sensors reach' },
+    ];
+    host.innerHTML = '';
+    for (const l of levers) {
+      const v = l.get();
+      const row = document.createElement('div');
+      row.className = `lever${v !== l.std ? ' changed' : ''}`;
+      row.innerHTML = `<div class="ll">${l.label}</div>`
+        + `<div class="lc"><button class="lm" aria-label="less ${l.label}">−</button><span class="lv">${l.show(v)}</span><button class="lp" aria-label="more ${l.label}">+</button></div>`
+        + `<div class="ln">${v !== l.std ? `changed · the mission assumes ${l.show(l.std)}` : l.note}</div>`;
+      const step = (d) => { const n = Math.max(l.min, Math.min(l.max, l.get() + d)); if (n !== l.get()) { l.set(n); this._levers(); } };
+      row.querySelector('.lm').onclick = () => step(-1);
+      row.querySelector('.lp').onclick = () => step(1);
+      host.appendChild(row);
+    }
   }
 
   _tally() {

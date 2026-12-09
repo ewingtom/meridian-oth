@@ -8,6 +8,7 @@ import { preloadModels } from './view/UnitView.js';
 import { TacticalOverlay } from './ui/TacticalOverlay.js';
 import { Hud, fmt, objectivesHtml } from './ui/Hud.js';
 import { ledgerHtml } from './ui/DebriefLedger.js';
+import { recordResult, recordHtml, cardLine, dailyResult } from './ui/Results.js';
 import { GameAudio } from './audio/GameAudio.js';
 import { buildScenario, defaultSpec, Mission } from './sim/Scenario.js';
 import { SCENARIOS, scenarioById } from './sim/scenarios.db.js';
@@ -123,6 +124,11 @@ class Game {
       this.mission = new Mission(this.world);
     }
     this._handoff = handoff;
+    // Is this the stock sortie for its seed, or one the player edited on the setup screen?
+    // The debrief says which, because only the stock one is reproduced by the address alone.
+    const built = restore ? restore.spec : handoff ? handoff.spec : null;
+    this._stock = !built || JSON.stringify(built)
+      === JSON.stringify(defaultSpec(built.seed, built.scenario, built.red?.nation));
     this.world.mission = this.mission;
     this.nation = this.world.scenario.nation || this.nation;
 
@@ -398,6 +404,9 @@ class Game {
           // ratcheted down to a crawl by its own signal traffic and the player
           // had to keep reaching for the time bar to undo it.
           if (ev.scored) this._holdTimeForDecision();
+          // Snapshot the watch as this decision opens, so the debrief can offer "replay from
+          // here". Taken after the current step finishes (see _frameBody), not in the middle of it.
+          if (ev.scored && ev.sig) this._decisionSavePending = ev.sig;
           break;
         }
         case 'SIGNAL_ANSWERED': {
@@ -1238,11 +1247,47 @@ class Game {
         + `<div class="mg">${d.tag}</div>`
         + `<div class="ml"><span>${SCENARIOS.indexOf(d) + 1} OF ${SCENARIOS.length}</span><span>UP TO ${length}</span></div>`
         + `<div class="mb">${d.blurb}</div>`
-        + (d.difficulty ? `<div class="md">${d.difficulty}.</div>` : '');
+        + (d.difficulty ? `<div class="md">${d.difficulty}.</div>` : '')
+        + `<div class="mr">${cardLine(d.id)}</div>`;
       b.onclick = () => { this.selectMission(d.id); };
       host.appendChild(b);
     }
+    host.appendChild(this._dailyCard());
     this._buildOpforPicker();
+  }
+
+  /**
+   * Today's sortie: one mission, one navy and one seed, the same for everyone on the same day.
+   *
+   * Worked out from the date alone (UTC), so two people who both press it are fighting the same
+   * sea and can compare a debrief. It only became possible when a sortie became repeatable from
+   * its seed. The mission and the navy rotate by day.
+   */
+  _daily() {
+    const now = new Date();
+    const date = `${now.getUTCFullYear()}-${String(now.getUTCMonth() + 1).padStart(2, '0')}-${String(now.getUTCDate()).padStart(2, '0')}`;
+    const dayNo = Math.floor(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()) / 86400000);
+    let h = 2166136261;
+    for (let i = 0; i < date.length; i++) { h ^= date.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
+    const navies = availableOpfor();
+    const mission = SCENARIOS[dayNo % SCENARIOS.length];
+    const navy = navies[dayNo % navies.length];
+    const seed = (h & 0x7fffffff) || 1;
+    return { date, mission, navy, seed,
+      url: `${location.pathname}?mission=${mission.id}&opfor=${navy.id}&seed=${seed}&daily=${date}` };
+  }
+
+  _dailyCard() {
+    const d = this._daily();
+    const b = document.createElement('button');
+    const mine = dailyResult(d.date);
+    b.className = 'mcard daily';
+    b.innerHTML = `<div class="mg">Today's sortie · ${d.date}</div>`
+      + `<div class="mt">${d.mission.name.replace(/^OPERATION /, '')} <span>against the ${d.navy.label}</span></div>`
+      + `<div class="mb">One sea, the same for everyone today. Sortie ${d.seed}.</div>`
+      + `<div class="mr">${mine ? `Your result today: ${mine.rank} · ${mine.total > 0 ? '+' : ''}${mine.total}` : 'Not yet fought today'}</div>`;
+    b.onclick = () => { this.audio.ui('click'); location.href = d.url; };
+    return b;
   }
 
   /**
@@ -1303,6 +1348,56 @@ class Game {
     return this.world.scenario.id !== this.missionId || this.world.scenario.nation !== this.nation;
   }
 
+  /**
+   * Keep a snapshot of the watch at the moment a staff decision opens.
+   *
+   * The most useful question after a sortie is "what if I had answered that one differently",
+   * and the only way to ask it was to play the whole sortie again and hope the same signal came
+   * up. The snapshots are held in memory for this sortie only (at most twelve, newest kept) and
+   * offered on the debrief beside each decision.
+   */
+  _saveAtDecision() {
+    const sig = this._decisionSavePending;
+    this._decisionSavePending = null;
+    if (this.mission.status !== 'ACTIVE') return;
+    try {
+      const data = JSON.parse(JSON.stringify(serialise(this)));
+      // The decision hold has just dropped the clock to 1x; replay at the speed it was.
+      if (this._decisionHold) data.timeScale = this._decisionHold.was;
+      data._fromDecision = sig.subject || sig.kind;
+      (this._decisionSaves || (this._decisionSaves = new Map())).set(sig.id, data);
+      if (this._decisionSaves.size > 12) this._decisionSaves.delete(this._decisionSaves.keys().next().value);
+    } catch (e) { /* a snapshot that fails is a missing button, not a broken sortie */ }
+  }
+
+  /** Go back to the moment a decision opened and fight on from there. */
+  replayFromDecision(sigId) {
+    const data = this._decisionSaves?.get(sigId);
+    if (!data) return;
+    try {
+      sessionStorage.setItem('oth.load', JSON.stringify(data));
+      location.reload();
+    } catch (e) {
+      this.hud.pushAlert('Could not store the snapshot for replay', 'warn', 4);
+    }
+  }
+
+  /** The spec this world was built from, as plain data, for fighting the same sortie again. */
+  _specCopy() { return JSON.parse(JSON.stringify(this.world.spec)); }
+
+  /**
+   * The address that reproduces this sortie: mission, opposing navy and seed.
+   *
+   * Set when the operation begins, not when the page loads, so that reloading the menu still
+   * draws a new sea. It reproduces the stock sortie for that seed; a setup the player edited is
+   * carried between screens, not in the address.
+   */
+  _sortieUrl() {
+    const sc = this.world.scenario;
+    const daily = new URLSearchParams(location.search).get('daily');
+    return `${location.origin}${location.pathname}?mission=${sc.id}&opfor=${sc.nation}&seed=${sc.seed}${daily ? `&daily=${daily}` : ''}`;
+  }
+
   /** Commit to a mission by handing it through a reload, as the editor does. */
   _launchMission(spec) {
     try {
@@ -1337,6 +1432,7 @@ class Game {
             // decides — the enemy's bearing, range and course. Randomise should
             // not take somebody's ships away.
             fresh.blue.units = keep.blue.units;
+            fresh.blue.mpa = keep.blue.mpa; fresh.blue.aew = keep.blue.aew; fresh.weather = keep.weather;
             fresh.blue.x = keep.blue.x; fresh.blue.z = keep.blue.z;
             fresh.blue.course = keep.blue.course;
             fresh.red.subs = keep.red.subs;
@@ -1359,6 +1455,7 @@ class Game {
             fresh.blue = keep.blue;
             fresh.neutral = keep.neutral;
             fresh.posture = keep.posture;
+            fresh.weather = keep.weather;
             this._editSpec = fresh;
             // selectOpfor drops the editor so the menu rebuilds it; this one is live.
             this.setup = setupScreen;
@@ -1401,8 +1498,21 @@ class Game {
       this.running = true;
       this.audio.unlock();
       this._openingShot();
+      try { history.replaceState(null, '', this._sortieUrl()); } catch (e) { /* file: or sandboxed */ }
     };
     $('btn-db-chart').onclick = () => this.openChartReview();
+    // A link that reproduces this sortie, for someone else to fight the same sea.
+    $('btn-db-link').onclick = async () => {
+      const url = this._sortieUrl();
+      const btn = $('btn-db-link');
+      let ok = false;
+      try { await navigator.clipboard.writeText(url); ok = true; } catch (e) { /* no clipboard permission */ }
+      btn.textContent = ok ? 'Link copied' : 'Copy from below';
+      const box = $('db-link');
+      box.style.display = '';
+      box.textContent = `${url}${this._stock ? '' : '   (this link gives the stock sortie for the seed; your setup changes are not in it)'}`;
+      setTimeout(() => { btn.textContent = 'Copy Link'; }, 2500);
+    };
     $('rv-back').onclick = () => this.closeChartReview();
     for (const [id, key] of [['rv-yours', 'yours'], ['rv-truth', 'truth'], ['rv-his', 'his']]) {
       $(id).onclick = () => {
@@ -1413,8 +1523,19 @@ class Game {
         this._reviewLegend();
       };
     }
-    $('btn-db-again').onclick = () => { $('hud').style.opacity = ''; location.reload(); };
-    $('btn-db-menu').onclick = () => location.reload();
+    // RUN IT AGAIN is the same sortie: same seed, same forces, same weather. It used to reload
+    // the page, which drew a new seed, so "again" meant a different sea and nothing learned in
+    // the debrief could be tried against the fight it came from.
+    $('btn-db-again').onclick = () => { $('hud').style.opacity = ''; this._launchMission(this._specCopy()); };
+    // The same sea with the setup screen open on it, to change one thing and fight it again.
+    $('btn-db-change').onclick = () => {
+      try {
+        sessionStorage.setItem('oth.setup', JSON.stringify({ spec: this._specCopy(), openSetup: true }));
+      } catch (e) { /* private mode: the reload below still returns to the menu */ }
+      location.reload();
+    };
+    // A new sortie: leave the seed out of the address so the next one is drawn fresh.
+    $('btn-db-menu').onclick = () => { location.href = location.pathname; };
   }
 
   /**
@@ -1586,6 +1707,7 @@ class Game {
           <div class="det">${d.sig.expired
             ? 'The deadline passed with no order from the flag; the standing orders decided it.'
             : `You ordered: ${d.c ? d.c.label : '—'}`}</div>
+          ${this._decisionSaves?.has(d.sig.id) ? `<button class="replay-here" data-sig="${d.sig.id}" title="Go back to the moment this signal arrived and fight on from there">Replay from here</button>` : ''}
         </div>
         <div class="pt" style="color:${col}">${mark}</div>
       </div>`;
@@ -1642,16 +1764,44 @@ class Game {
       lessons.push(`<b>${expired}</b> signal${expired === 1 ? '' : 's'} ran out of time without an order from you. A deadline that passes is still a decision — it is simply one your standing orders made on your behalf.`);
     }
 
+    // Keep the result, once. A sortie restored from a save and finished counts like any other.
+    const run = {
+      at: Date.now(), seed: w.scenario.seed, nation: w.scenario.nation, stock: !!this._stock,
+      replay: this._restored?._fromDecision || null,
+      daily: (this._stock && !this._restored && new URLSearchParams(location.search).get('daily')) || null,
+      status: ev.status, rank: g.rank, total: g.total,
+      minutes: Math.round((w.time - this.mission.startedAt) / 60),
+    };
+    const outcome = this._recorded || (this._recorded = recordResult(w.scenario.id, run));
+    // The next operation in the list, offered once this one is accomplished.
+    const order = SCENARIOS.map(d => d.id);
+    const nextId = order[order.indexOf(w.scenario.id) + 1];
+    const nextBtn = $('btn-db-next');
+    if (nextBtn) {
+      const offer = ev.status === 'SUCCESS' && nextId;
+      nextBtn.style.display = offer ? '' : 'none';
+      if (offer) {
+        nextBtn.textContent = `Next: ${scenarioById(nextId).name.replace(/^OPERATION /, '')}`;
+        nextBtn.onclick = () => {
+          try { localStorage.setItem('oth.mission', nextId); } catch (e) { /* private mode */ }
+          location.href = `${location.pathname}?mission=${nextId}`;
+        };
+      }
+    }
+
     $('db-body').innerHTML = `
       <div class="rank ${ev.status === 'SUCCESS' ? 'good' : 'bad'}">${g.rank}</div>
       <div class="rank-pts">${g.total > 0 ? '+' : ''}${g.total} POINTS</div>
+      <p class="led-note" style="text-align:center">SORTIE ${w.scenario.seed} · ${this._restored?._fromDecision ? `replayed from the decision “${this._restored._fromDecision}”` : this._stock ? 'stock setup' : 'setup edited before sailing'} · Run It Again fights exactly this sortie from the start</p>
       ${rows}
       ${moments ? `<h3 style="margin-top:22px">THE WATCH</h3>${moments}` : ''}
       ${decisionRows ? `<h3 style="margin-top:22px">DECISIONS THAT MATTERED</h3>${decisionRows}` : ''}
       ${ledgerHtml(w)}
       <h3 style="margin-top:22px">AFTER ACTION</h3>
       ${lessons.map(l => `<p>${l}</p>`).join('')}
+      ${recordHtml(w.scenario.id, run, outcome)}
     `;
+    for (const b of $('db-body').querySelectorAll('.replay-here')) b.onclick = () => this.replayFromDecision(b.dataset.sig);
     // Stop the world FIRST. The debrief used to fade in over a HUD that had
     // already reset itself to 04:10:00 with an empty roster, so two application
     // states were on screen at once for about a second.
@@ -1805,9 +1955,10 @@ class Game {
     cam.focusTarget.set(g.x + ox, g.z + oz);
     cam.distTarget = 300;
     cam.pitchTarget = 0.085;
-    // The world still has to tick or the sea is a photograph. One tenth speed:
-    // the swell breathes, the wake streams, nothing decisive happens.
-    this.world.step(dt * 0.1, 1);
+    // The world does NOT tick behind the menu. It used to, at one tenth speed, to keep the frame
+    // alive, which meant a sortie began in a slightly different state depending on how long the
+    // player had spent reading the menu, and no seed could repeat it. The sea is animated by the
+    // view's own clock, so the frame is still alive.
   }
 
   _openingShot() {
@@ -1896,8 +2047,10 @@ class Game {
     // problems with completely different fixes.
     const _t0 = performance.now();
     if (this.running) {
-      this.world.step(dt, this.timeScale);
+      // At most 8 ms of simulation a frame; see World.step.
+      this.world.step(dt, this.timeScale, 8);
       this.mission.step();
+      if (this._decisionSavePending) this._saveAtDecision();
       if (this._raidHold) this._releaseTimeAfterRaid();
       this._stepOpening(dt);
       this._bridgeControls(dt);
@@ -2323,6 +2476,18 @@ async function boot() {
     game._fillBrief();
     game._wireScroll('brief-body');
     game._showScreen('screen-brief');
+  }
+  // Today's sortie, or a shared link opened with &go: straight to the briefing.
+  if (!game._handoff && !game._restored && /[?&](daily|go)\b/.test(location.search)) {
+    $('screen-menu').classList.add('hidden', 'gone');
+    game._fillBrief();
+    game._wireScroll('brief-body');
+    game._showScreen('screen-brief');
+  }
+  // "Change one thing" from a debrief: the setup screen, open on the same sea.
+  if (game._handoff && game._handoff.openSetup) {
+    game._editSpec = game._specCopy();
+    $('btn-setup').click();
   }
 
   // ?skip jumps straight into the operation. Used by the automated checks, and

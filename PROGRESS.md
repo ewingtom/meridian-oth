@@ -243,3 +243,17 @@ Not done: the change to how a sinking is announced (part of 2.2), left alone bec
 
 Checked: `game-data-check` 0 errors; all 20 headless runs ok; the game builds; a full IRON RAIN sortie run to its end in the browser, the debrief sections read, the chart opened with each layer and closed again, no frame errors.
 
+
+### 2026-12-08, late night — phase 3: repeatable sorties and what they unlock
+
+All five items of phase 3 in `docs/BUILD-PLAN.md`.
+
+- **A sortie is exactly repeatable from its seed.** The simulation advances in fixed steps of 1/30 s whatever the frame rate or time compression, every system draws from its own random stream derived from the sortie seed, and nothing in `src/sim` uses an unseeded random call during play. `node scripts/sim-determinism.mjs 10 RU CN` runs each mission against each navy twice evenly, once with uneven frames and changing compression, and once with a different seed: all ten repeat exactly and differ on the other seed.
+- **Run It Again fights the same sortie.** It used to draw a new sea. Change One Thing reopens the setup screen on the same sea. The setup screen has three new levers: patrol aircraft, early-warning aircraft and weather. The seed is printed under the rank and written into the address.
+- **Results are kept** in the browser: best result on each mission card, a record section on the debrief with the last five sorties, par, and a Next Operation button after a success.
+- **Replay from a decision.** Each staff decision on the debrief has a Replay From Here button that goes back to the moment the signal arrived.
+- **Today's Sortie and Copy Link.** One mission, navy and seed a day, the same for everyone; a link on the debrief reproduces a sortie.
+
+Limits, also written in the plan: a watch restored from a save is not an identical continuation (the random stream positions are not saved); par is one figure for all missions until there is a scripted player to measure each; a shared link does not carry a setup the player edited.
+
+Checked: `game-data-check` 0 errors; the headless runs; the repeatability test; the game builds; in the browser a full IRON RAIN sortie to its debrief, Run It Again (same seed), Replay From Here (clock back at the signal, the signal open again), Change One Thing (setup open on the same seed, early-warning aircraft removed and a gale held, both present in the sortie that followed), Today's Sortie (straight to the briefing), 1× and 64× keeping time at 59 frames a second, no frame errors.

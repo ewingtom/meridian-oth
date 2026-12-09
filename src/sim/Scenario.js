@@ -116,6 +116,7 @@ export function buildScenario(specOrSeed, scenarioId, nation) {
     objectivePoint: def.objectivePoint,
     posture: spec.posture,
     seaState: 3,
+    weather: spec.weather || null,      // a lever on the setup screen; null is the usual changing weather
     windDir: 210 * D2R,
     datum: KESTREL.datum,
     islands: KESTREL.islands,
@@ -297,35 +298,45 @@ function spawnBlue(world, spec, scenario) {
   // of an asset that the answer to "I cannot see" is altitude, and one held back
   // because losing the first to a SAM envelope is a common and instructive
   // mistake, and a scenario where it is unrecoverable teaches only to reload.
+  // How many of each is a lever on the setup screen (spec.blue.mpa 0 to 2, spec.blue.aew 0 or 1),
+  // so the same sea can be fought again with one of them taken away. The defaults are the
+  // numbers every mission was written for.
+  const nMpa = b.mpa ?? 2, nAew = b.aew ?? 1;
   const air = [];
-  const mpa = world.spawn({
-    className: 'MPA_P8', side: SIDE.BLUE, id: 'VP-71', name: 'POSEIDON 71',
-    x: b.x - 25000, z: b.z + 55000, heading: course, alt: 8000,
-    emcon: EMCON.PASSIVE, roe: ROE.TIGHT,
-  });
-  mpa.fuel = mpa.maxFuel * 0.86;
-  mpa.setOrbit(b.x, b.z + 60000, 26000);
-  air.push(mpa);
-  const mpa2 = world.spawn({
-    className: 'MPA_P8', side: SIDE.BLUE, id: 'VP-72', name: 'POSEIDON 72',
-    x: b.x + 40000, z: b.z - 60000, heading: course, alt: 8000,
-    emcon: EMCON.PASSIVE, roe: ROE.TIGHT,
-  });
-  mpa2.setOrbit(b.x + 30000, b.z - 40000, 24000);
-  air.push(mpa2);
+  if (nMpa >= 1) {
+    const mpa = world.spawn({
+      className: 'MPA_P8', side: SIDE.BLUE, id: 'VP-71', name: 'POSEIDON 71',
+      x: b.x - 25000, z: b.z + 55000, heading: course, alt: 8000,
+      emcon: EMCON.PASSIVE, roe: ROE.TIGHT,
+    });
+    mpa.fuel = mpa.maxFuel * 0.86;
+    mpa.setOrbit(b.x, b.z + 60000, 26000);
+    air.push(mpa);
+  }
+  if (nMpa >= 2) {
+    const mpa2 = world.spawn({
+      className: 'MPA_P8', side: SIDE.BLUE, id: 'VP-72', name: 'POSEIDON 72',
+      x: b.x + 40000, z: b.z - 60000, heading: course, alt: 8000,
+      emcon: EMCON.PASSIVE, roe: ROE.TIGHT,
+    });
+    mpa2.setOrbit(b.x + 30000, b.z - 40000, 24000);
+    air.push(mpa2);
+  }
 
   // Airborne early warning: the answer to the central problem of task-force air
   // defence. A ship's radar horizon against a sea-skimmer is about thirty
   // kilometres, which is ninety seconds; the only way to buy more is to lift the
   // radar off the sea. It also lets the force shoot on the Hawkeye's picture
   // while staying silent itself.
-  const aew = world.spawn({
-    className: 'AEW_E2D', side: SIDE.BLUE, id: 'VAW-121', name: 'HAWKEYE 601',
-    x: b.x - 8000, z: b.z + 22000, heading: course, alt: 9000,
-    emcon: EMCON.FULL, roe: ROE.TIGHT,
-  });
-  aew.setOrbit(b.x, b.z + 30000, 22000);
-  air.push(aew);
+  if (nAew >= 1) {
+    const aew = world.spawn({
+      className: 'AEW_E2D', side: SIDE.BLUE, id: 'VAW-121', name: 'HAWKEYE 601',
+      x: b.x - 8000, z: b.z + 22000, heading: course, alt: 9000,
+      emcon: EMCON.FULL, roe: ROE.TIGHT,
+    });
+    aew.setOrbit(b.x, b.z + 30000, 22000);
+    air.push(aew);
+  }
 
   world.blueGuide = guide;
   world.blueHvu = hvus;
@@ -557,6 +568,10 @@ export class Mission {
     this.grade = null;
     this.oscarProgress = 0;
     this._reached = new Set();
+    // The world runs the mission's tests itself, on its own fixed step (see World.step). They
+    // used to run once per rendered frame, so when an objective latched or a hint fired depended
+    // on the frame rate, and with it everything the mission then did to the world.
+    world.mission = this;
   }
 
   /** Has the objective with this id been met? Used by phase and outcome tests. */
@@ -592,7 +607,16 @@ export class Mission {
     });
   }
 
+  /**
+   * Kept for callers that used to drive the mission once a frame. The world now calls tick()
+   * on its own fixed step; this only makes sure the tests have run once before the first step,
+   * so the briefing and the first frame show real objective states.
+   */
   step() {
+    if (this.world.tick === 0 && !this._primed) { this._primed = true; this.tick(); }
+  }
+
+  tick() {
     const w = this.world;
     const now = w.time;
     const c = missionContext(w, this);

@@ -1,7 +1,6 @@
 import { DOMAIN, ROE, IDENT, clamp, Rng, WEAPONS_QUALITY_TQ } from './constants.js';
 import { weapon } from './weapons.db.js';
 
-const rng = new Rng(777);
 
 /*
  * Layered defence.
@@ -25,6 +24,7 @@ const rng = new Rng(777);
 
 export class DefenseSystem {
   constructor(world) {
+    this.rng = world.stream('defence');      // from the sortie seed; see OrdnanceSystem
     this.world = world;
     this.events = [];
     this._t = 0;
@@ -188,7 +188,7 @@ export class DefenseSystem {
       // defeat a supersonic diver with a gun.
       const rate = (mounts.pkSingle || 0.5) * 0.20 * fast * (1 - u.damage.weapons * 0.7);
       const p = 1 - Math.pow(1 - rate, dt);
-      if (rng.next() < p) {
+      if (this.rng.next() < p) {
         const killRange = Math.hypot(o.x - u.x, o.z - u.z);
         o.kill('CIWS');
         /*
@@ -210,7 +210,7 @@ export class DefenseSystem {
           const spd = o.def.terminalSpeed || o.def.speed || 240;
           const w = o.def.warhead || 200;
           const frac = 0.16 * debrisR * debrisR * Math.sqrt(w / 250) * (0.5 + spd / 1200);
-          const dmg = u.maxHp * frac * (0.6 + rng.next() * 0.8);
+          const dmg = u.maxHp * frac * (0.6 + this.rng.next() * 0.8);
           if (dmg > 0.4) {
             const killed = u.applyDamage(dmg, 'FRAGMENT');
             this.events.push({ kind: 'DEBRIS', unit: u, ord: o, t: now, damage: dmg,
@@ -240,11 +240,11 @@ export class DefenseSystem {
       u._lastDecoy = now;
       // Put the false target off the disengaged beam and turn away from it —
       // the decoy only works if the ship gives the seeker a better option.
-      const off = u.heading + Math.PI * 0.5 * (rng.next() < 0.5 ? 1 : -1);
+      const off = u.heading + Math.PI * 0.5 * (this.rng.next() < 0.5 ? 1 : -1);
       const dp = { x: u.x + Math.sin(off) * 1400, z: u.z + Math.cos(off) * 1400 };
       const seduce = (def.seduceChance || 0.4) * (o.passiveSeeker ? 0.45 : 1) * (o.def.stealth > 1 ? 0.7 : 1);
       this.events.push({ kind: 'DECOY', unit: u, ord: o, t: now, x: dp.x, z: dp.z });
-      if (rng.next() < seduce) {
+      if (this.rng.next() < seduce) {
         o.decoyed = dp;
         o.acquired = false; o.truth = null;
       }

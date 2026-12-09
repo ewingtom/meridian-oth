@@ -1,7 +1,6 @@
 import { EMCON, ROE, IDENT, DOMAIN, SIDE, clamp, Rng, WEAPONS_QUALITY_TQ, NM } from './constants.js';
 import { weapon } from './weapons.db.js';
 
-const rng = new Rng(31337);
 
 /*
  * WHAT A HULL SHOOTS IS READ OFF THE HULL.

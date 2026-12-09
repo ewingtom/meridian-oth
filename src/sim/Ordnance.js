@@ -1,8 +1,9 @@
 import { clamp, angDiff, wrapAngle, DOMAIN, SIDE, IDENT, Rng } from './constants.js';
 import { weapon } from './weapons.db.js';
 
-const rng = new Rng(4242);
 let _oid = 1;
+/** Start weapon numbering again. Called when a world is built, so the same sortie numbers alike. */
+export function resetOrdnanceIds() { _oid = 1; }
 
 /*
  * In-flight ordnance.
@@ -88,6 +89,9 @@ export class Ordnance {
 export class OrdnanceSystem {
   constructor(world) {
     this.world = world;
+    // Its own stream, drawn from the sortie seed. This was one generator with a fixed seed
+    // shared by every world in the page, so every sortie rolled the same combat dice.
+    this.rng = world.stream('ordnance');
     this.events = [];
   }
 
@@ -383,7 +387,7 @@ export class OrdnanceSystem {
     const w = def.warhead || 200;
     const disp = Math.max(800, target.cls.displacement || 6000);
     const scale = clamp(Math.sqrt(w / 250) * Math.pow(6000 / disp, 0.35), 0.3, 2.2);
-    const dmg = (target.maxHp * 0.42) * scale * (0.7 + rng.next() * 0.6);
+    const dmg = (target.maxHp * 0.42) * scale * (0.7 + this.rng.next() * 0.6);
     const killed = target.applyDamage(dmg, 'BLAST');
     this.events.push({ kind: 'HIT', ord: o, target, t: now, damage: dmg, killed, x: o.x, z: o.z });
     return true;
@@ -456,11 +460,11 @@ export class OrdnanceSystem {
       if ((t.def?.terminalSpeed || 0) > 700) pk *= 0.80;
       if (t.def?.stealth !== undefined) pk *= clamp(t.def.stealth * 0.8 + 0.34, 0.44, 1.0);
       o.kill('INTERCEPT');
-      if (rng.next() < pk) {
+      if (this.rng.next() < pk) {
         // A SAM's target may be an in-flight round (which is killed outright) or
         // an aircraft (which takes damage and may survive a near miss).
         if (typeof t.kill === 'function') t.kill('SHOT DOWN');
-        else if (typeof t.applyDamage === 'function') t.applyDamage(t.maxHp * (0.6 + rng.next() * 0.7), 'BLAST');
+        else if (typeof t.applyDamage === 'function') t.applyDamage(t.maxHp * (0.6 + this.rng.next() * 0.7), 'BLAST');
         this.events.push({ kind: 'INTERCEPT', ord: o, target: t, t: now, x: t.x, z: t.z, alt: t.alt, success: true });
       } else {
         this.events.push({ kind: 'INTERCEPT', ord: o, target: t, t: now, x: t.x, z: t.z, alt: t.alt, success: false });
@@ -512,7 +516,7 @@ export class OrdnanceSystem {
         // it stays far more lethal than a missile of the same warhead weight.
         const disp = Math.max(800, o.truth.cls.displacement || 6000);
         const tScale = clamp(Math.sqrt((def.warhead || 250) / 200) * Math.pow(9000 / disp, 0.28), 0.5, 2.4);
-        const dmg = (o.truth.maxHp * 0.60) * tScale * (0.8 + rng.next() * 0.5);
+        const dmg = (o.truth.maxHp * 0.60) * tScale * (0.8 + this.rng.next() * 0.5);
         const killed = o.truth.applyDamage(dmg, 'TORPEDO');
         this.events.push({ kind: 'HIT', ord: o, target: o.truth, t: now, damage: dmg, killed, torpedo: true, x: o.x, z: o.z });
         return;

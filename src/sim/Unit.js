@@ -1,10 +1,15 @@
 import {
-  EMCON, EMCON_INFO, ROE, DOMAIN, clamp, angDiff, wrapAngle, KNOT,
+  EMCON, EMCON_INFO, ROE, DOMAIN, clamp, angDiff, wrapAngle, KNOT, Rng,
 } from './constants.js';
 import { platform } from './platforms.db.js';
 import { weapon } from './weapons.db.js';
 
 let _uid = 1;
+/** Start unit numbering again. Called when a world is built. */
+export function resetUnitIds() { _uid = 1; }
+// Damage dice come from the world the unit belongs to (set when it is added). The fallback is a
+// fixed stream, never Math.random, so nothing in the simulation depends on an unseeded source.
+const _looseRng = new Rng(1);
 
 /**
  * A single platform in the simulation: ship, submarine, aircraft.
@@ -266,7 +271,7 @@ export class Unit {
     // Downed sensors can be brought back once the party has the systems in hand.
     if (focus === 'SYSTEMS' && d.sensors < 0.35) {
       for (const sn of this.sensors) {
-        if (!sn.ok && Math.random() < 0.02 * dt * effort) sn.ok = true;
+        if (!sn.ok && (this.rng || _looseRng).next() < 0.02 * dt * effort) sn.ok = true;
       }
     }
     /*
@@ -301,7 +306,7 @@ export class Unit {
 
     // Knock out individual sensors as the damage mounts.
     for (const s of this.sensors) {
-      if (s.ok && Math.random() < frac * 1.2) s.ok = false;
+      if (s.ok && (this.rng || _looseRng).next() < frac * 1.2) s.ok = false;
     }
 
     if (this.hp <= 0) {
