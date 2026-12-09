@@ -2,10 +2,10 @@
   "name": "CN_FFG_054A",
   "class": "Type 054A (Jiangkai II)",
   "basis": "Dimensions (134 x 16 x 5 m), armament and sensors from the database entry CN_FFG_054A (late-production ship with Type 1130 CIWS). Bow-to-stern layout from memory of published photographs and profile drawings of the class; the Wikipedia article was read as text but gives no positions, and a web search (Naval News, forum posts) supported two Front Domes over the bridge, two at the forward corners of the hangar roof, Type 366 dome on the bridge and Type 382 on the foremast. Recognition features: long flush forecastle with sheer and a short bow bulwark; single 76 mm gun forward; flush 32-cell VLS between gun and bridge; two six-tube Type 87 ASW rocket launchers on the 01 step ahead of the bridge; slab-sided full-width superstructure running from the bridge to the hangar; white Type 366 radome and two Front Domes on the bridge roof; enclosed pyramid foremast with the Type 382 'Top Plate'; two crossed quad YJ-83 racks amidships; short after mast with a small radome and the gun director; single large raked funnel; boat recesses abreast the funnel; hangar with two Front Domes at its forward corners and the two 30 mm CIWS at its after corners; long flight deck and a VDS opening in the transom. Stations are estimates.",
-  "hull": {"L": 134, "B": 16, "T": 5, "deck": [[0, 5.6], [0.3, 5.8], [0.6, 6.4], [0.8, 7.4], [1.0, 9.8]], "beam": {"transom": 0.84, "max_from": 0.3, "max_to": 0.58, "stern_pow": 2.0, "bow_pow": 1.9}, "flare": 0.3, "rake_bow": 9.0, "rake_stern": 0.8, "boot": 0.8, "knuckle": [3.4, 0.6], "sonar_dome": {"t": 0.93, "r": 2.2, "len": 7.0, "proud": -0.4}},
+  "hull": {"L": 134, "B": 16, "T": 5, "deck": [[0, 5.6], [0.3, 5.8], [0.6, 6.4], [0.8, 7.2], [0.9, 8.0], [1.0, 9.0]], "beam": {"transom": 0.84, "max_from": 0.3, "max_to": 0.58, "stern_pow": 2.0, "bow_pow": 1.9}, "flare": 0.3, "rake_bow": 9.0, "rake_stern": 0.8, "boot": 0.8, "knuckle": [3.4, 0.6], "sonar_dome": {"t": 0.93, "r": 2.2, "len": 7.0, "proud": -0.4}},
   "blocks": [
     {"id": "main", "t": [0.34, 0.695], "w": 15.6, "w_f": 13.6, "w_top": 14.6, "h": 2.8, "rake_f": 0.6, "walk": true},
-    {"id": "hangar", "t": [0.225, 0.34], "w": 14.8, "w_top": 13.6, "h": 5.9, "rake_a": 0.2, "walk": true, "doors": [{"face": "aft", "w": 6.0, "h": 4.8, "y": 0, "z": 0}]},
+    {"id": "hangar", "t": [0.225, 0.34], "w": 14.8, "w_top": 13.6, "h": 5.9, "rake_a": 0.2, "walk": true, "doors": [{"face": "aft", "w": 7.0, "h": 5.2, "y": 0, "z": 0}]},
     {"id": "bridge1", "t": [0.575, 0.668], "on": "main", "w": 14.2, "w_top": 13.2, "h": 2.7, "rake_f": 0.6},
     {"id": "bridge", "t": [0.58, 0.655], "on": "bridge1", "w": 13.0, "w_top": 11.6, "h": 2.9, "rake_f": 1.1, "walk": true, "windows": {"at": 0.6, "h": 1.0, "len": 6.0}},
     {"id": "mastbase", "t": [0.47, 0.515], "on": "main", "w": 9.0, "w_top": 8.0, "h": 2.6, "rake_f": 0.5},
@@ -23,8 +23,8 @@
     {"type": "radar_bar", "t": 0.62, "on": "bridge", "lift": 5.4, "y": 1.6, "mirror": true, "w": 2.0, "ped": 0.5},
     {"type": "director", "t": 0.507, "on": "mastbase", "r": 0.8, "ped": 1.0},
     {"type": "tower", "t": 0.488, "on": "mastbase", "h": 6.5, "w": 3.0, "l": 3.0, "taper": 0.5, "yards": [[0.7, 4.5]]},
-    {"type": "dome", "t": 0.488, "on": "mastbase", "lift": 6.5, "r": 0.9, "ped": 0.4},
-    {"type": "funnel", "t": 0.41, "on": "funnel_base", "l": 8.5, "w": 6.4, "h": 4.9, "rake": 1.2, "taper": 0.75, "cap": 0.9},
+    {"type": "radar_bar", "t": 0.488, "on": "mastbase", "lift": 6.5, "w": 3.5, "ped": 0.5},
+    {"type": "funnel", "t": 0.41, "on": "funnel_base", "l": 8.5, "w": 6.4, "h": 4.9, "rake": 0.5, "taper": 0.9, "cap": 0.5},
     {"type": "helipad", "t": 0.11, "r": 5.0},
     {"type": "pole", "t": 0.99, "h": 3.0, "r": 0.08},
     {"type": "pole", "t": 0.003, "h": 3.0, "r": 0.08},
@@ -38,7 +38,7 @@
     {"type": "box", "t": 0.36, "y": 7.75, "mirror": true, "lift": -2.4, "l": 4.0, "w": 0.2, "h": 1.6, "mat": "DarkMetal"},
     {"type": "box", "t": 0.66, "on": "bridge1", "y": 5.6, "mirror": true, "l": 1.6, "w": 1.4, "h": 1.0, "mat": "DarkMetal"},
     {"type": "rafts", "t": 0.555, "on": "main", "y": 6.4, "mirror": true, "n": 3},
-    {"type": "whips", "t": 0.45, "on": "funnel_base", "y": 5.2, "mirror": true, "n": 1, "h": 8},
+    {"type": "whips", "t": 0.45, "on": "funnel_base", "y": 5.2, "mirror": true, "n": 1, "h": 5},
     {"type": "pole", "t": 0.596, "on": "bridge", "lift": 12.8, "h": 3.0, "r": 0.12},
     {"type": "ball", "t": 0.355, "on": "hangar", "y": 3.0, "mirror": true, "r": 0.6, "ped": 0.8}
   ]

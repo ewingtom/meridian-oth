@@ -5,7 +5,7 @@
   "basis": "Dimensions and the fit (what is carried and where the launcher text puts it) from the RU_DDG_UDALOY database entry; the bow-to-stern order and proportions from memory of published profile drawings and photographs of Admiral Tributs / Severomorsk, not measured from a drawing (the Wikipedia class article was read to confirm the fit; it gives no positions). Signature features: long forecastle with marked sheer and a raked stem; four Kinzhal drum lids on the forecastle ahead of two single 100 mm AK-100 mounts, the second superfiring; two big quadruple Rastrub (SS-N-14) launchers on deck beneath the bridge wings; a lattice foremast and a taller lattice mainmast carrying Top Plate; four squat gas-turbine funnels in two side-by-side pairs, one pair behind each mast; torpedo tubes in the waist; RBU-6000s and the after Kinzhal lids ahead of twin side-by-side hangars; helicopter deck one deck down at the stern with the variable-depth sonar door in the transom.",
   "hull": {
     "L": 163, "B": 19.3, "T": 7.8,
-    "deck": [[0, 4.8], [0.213, 4.8], [0.215, 7.2], [0.6, 7.2], [0.82, 8.8], [1.0, 12.2]],
+    "deck": [[0, 4.8], [0.213, 4.8], [0.215, 7.2], [0.6, 7.2], [0.82, 8.4], [1.0, 11.0]],
     "beam": { "transom": 0.78, "max_from": 0.3, "max_to": 0.58, "stern_pow": 2.0, "bow_pow": 2.2 },
     "flare": 0.36, "rake_bow": 14.0, "rake_stern": 0.5, "boot": 0.9,
     "knuckle": [4.4, 0.5],
@@ -13,7 +13,6 @@
     "sonar_dome": { "t": 0.93, "r": 2.8, "len": 12.0 }
   },
   "blocks": [
-    { "id": "kinzhal_f", "t": [0.866, 0.906], "w": 6.2, "w_top": 6.0, "h": 0.9, "top_mat": "DeckRed" },
     { "id": "gun2_house", "t": [0.765, 0.806], "w": 7.4, "w_top": 7.0, "h": 2.6, "rake_f": 0.5, "top_mat": "DeckRed" },
 
     { "id": "neck", "t": [0.688, 0.766], "z0": 7.2, "w": 7.6, "w_top": 7.4, "h": 5.6, "rake_f": 0.5, "top_mat": "DeckRed" },
@@ -25,7 +24,7 @@
 
     { "id": "mid_house", "t": [0.335, 0.47], "z0": 7.2, "w": 13.5, "w_top": 13.0, "h": 2.6, "top_mat": "DeckRed" },
     { "id": "mast_base", "t": [0.405, 0.455], "on": "mid_house", "w": 8.0, "w_top": 7.4, "h": 5.0, "rake_f": 0.4, "rake_a": 0.4 },
-    { "id": "aft_funnel_base", "t": [0.335, 0.402], "on": "mid_house", "w": 12.0, "w_top": 11.4, "h": 2.6, "rake_a": 0.4 },
+    { "id": "aft_funnel_base", "t": [0.335, 0.402], "on": "mid_house", "w": 11.2, "w_top": 10.8, "h": 2.6, "rake_a": 0.4 },
 
     { "id": "aft_house", "t": [0.215, 0.31], "z0": 7.2, "w": 15.5, "w_top": 15.0, "h": 2.5, "rake_f": 0.4, "top_mat": "DeckRed" },
     { "id": "hangar_s", "t": [0.188, 0.272], "z0": 4.8, "y": 4.6, "w": 7.0, "w_top": 6.6, "h": 7.2, "rake_a": 2.0 },
@@ -35,7 +34,7 @@
   "fittings": [
     { "type": "pole", "t": 0.994, "h": 3.5, "r": 0.08 },
     { "type": "net", "t": 0.93, "y": 0.05, "mirror": true, "l": 3.6, "h": 0.8, "yaw": 118 },
-    { "type": "vls", "t": 0.886, "on": "kinzhal_f", "rows": 2, "cols": 2, "cell": 2.2, "gap": 0.5, "round": true, "raise": 0.15, "base_mat": "DeckRed" },
+    { "type": "vls", "t": 0.886, "rows": 2, "cols": 2, "cell": 2.2, "gap": 0.5, "round": true, "raise": 0.15, "base_mat": "DeckRed" },
     { "type": "gun", "t": 0.836, "w": 4.0, "l": 5.4, "h": 2.7, "cal": 0.1, "barrel": 5.9, "elev": 6 },
     { "type": "gun", "t": 0.789, "on": "gun2_house", "w": 4.0, "l": 5.4, "h": 2.7, "cal": 0.1, "barrel": 5.9, "elev": 8 },
 
@@ -46,21 +45,22 @@
     { "type": "array_face", "t": 0.7102, "on": "bridge_top", "lift": 0.4, "w": 3.0, "h": 2.0, "tilt": 8 },
     { "type": "radar_bar", "t": 0.700, "on": "bridge_top", "lift": 2.8, "w": 2.8, "ped": 0.7 },
     { "type": "tower", "t": 0.678, "on": "bridge_top", "h": 2.8, "w": 2.6, "l": 2.6, "taper": 0.8 },
-    { "type": "director", "t": 0.678, "on": "bridge_top", "lift": 2.8, "r": 1.1, "ped": 0.5 },
+    { "type": "director", "t": 0.678, "on": "bridge_top", "lift": 2.8, "r": 1.45, "ped": 0.6 },
     { "type": "lattice", "t": 0.65, "on": "bridge_top", "h": 12.0, "w": 5.0, "l": 5.4, "taper": 0.42, "bays": 5, "platforms": [[0.55, 0.7], [1.0, 0.5]], "yards": [[0.7, 9.0]] },
     { "type": "radar_mesh", "t": 0.65, "on": "bridge_top", "lift": 12.2, "w": 4.6, "h": 1.7, "ped": 1.0, "double": true, "curve": 0.6 },
     { "type": "radar_bar", "t": 0.662, "on": "bridge_top", "lift": 6.8, "y": 1.6, "mirror": true, "w": 2.2 },
     { "type": "ball", "t": 0.64, "on": "bridge_top", "y": 2.9, "mirror": true, "r": 0.7, "ped": 1.4 },
 
     { "type": "funnel", "t": 0.594, "on": "fwd_main", "y": 3.3, "mirror": true, "l": 7.6, "w": 4.4, "h": 7.2, "rake": 1.0, "taper": 0.82, "cap": 1.0 },
+    { "type": "gun", "t": 0.625, "on": "fwd_main", "y": 6.3, "mirror": true, "w": 1.2, "l": 1.5, "h": 0.9, "cal": 0.045, "barrel": 2.2, "elev": 10 },
     { "type": "whips", "t": 0.572, "on": "fwd_main", "y": 5.6, "mirror": true, "n": 1, "h": 9 },
 
     { "type": "torpedo_tubes", "t": 0.54, "y": 7.2, "mirror": true, "n": 4, "r": 0.3, "len": 7.5 },
     { "type": "boat", "t": 0.492, "y": 7.3, "mirror": true, "l": 8.0, "w": 2.7, "lift": 1.4 },
     { "type": "rafts", "t": 0.52, "on": "waist", "y": 2.4, "mirror": true, "n": 3 },
 
-    { "type": "ciws", "style": "ak630", "t": 0.462, "on": "mid_house", "y": 5.3, "mirror": true },
-    { "type": "ciws", "style": "ak630", "t": 0.444, "on": "mid_house", "y": 5.3, "mirror": true },
+    { "type": "ciws", "style": "ak630", "t": 0.395, "on": "mid_house", "y": 6.2, "mirror": true },
+    { "type": "ciws", "style": "ak630", "t": 0.37, "on": "mid_house", "y": 6.2, "mirror": true },
     { "type": "director", "t": 0.415, "on": "mast_base", "y": 2.9, "mirror": true, "r": 0.7, "ped": 1.2, "yaw": 90 },
     { "type": "lattice", "t": 0.432, "on": "mast_base", "h": 17.5, "w": 6.6, "l": 7.0, "taper": 0.4, "bays": 6, "leg": 0.2, "platforms": [[0.5, 0.8], [1.0, 0.6]], "yards": [[0.66, 10.0]] },
     { "type": "radar_planar", "t": 0.432, "on": "mast_base", "lift": 17.7, "w": 5.4, "h": 3.2, "ped": 1.5, "tilt": 25 },
