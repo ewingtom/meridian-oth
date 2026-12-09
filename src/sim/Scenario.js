@@ -117,6 +117,8 @@ export function buildScenario(specOrSeed, scenarioId, nation) {
     posture: spec.posture,
     seaState: 3,
     weather: spec.weather || null,      // a lever on the setup screen; null is the usual changing weather
+    // How much help the player asked for: NEWCOMER, REGULAR or PURIST. See Mission._coach.
+    assist: spec.assist || 'REGULAR',
     windDir: 210 * D2R,
     datum: KESTREL.datum,
     islands: KESTREL.islands,
@@ -605,6 +607,11 @@ export class Mission {
     this.world.comms.push({
       t: this.world.time, from: opts.from || 'TF-44 TAO', priority: opts.priority || 'ROUTINE', text, hint: true,
     });
+    // Advice that matters is also offered as a card. Whether the card is shown, and whether the
+    // clock waits for it, is the interface's decision (see the COACH handler in main.js).
+    if (opts.card ?? (opts.priority === 'FLASH')) {
+      this.world.emit?.({ type: 'COACH', id, text, from: opts.from || 'TF-44 TAO', topic: opts.topic || null });
+    }
   }
 
   /**
@@ -630,24 +637,47 @@ export class Mission {
 
     this.phase = this.def.phase(w, this, c) || this.phase;
 
-    if (this.def.hints) this._hints(now, c.table, c.bestTq, c.sagTracks, c.inbound);
+    // Staff coaching. General advice runs in every mission; a mission may add its own. A
+    // purist gets none of it.
+    if (w.scenario.assist !== 'PURIST') {
+      this._hints(now, c.table, c.bestTq, c.sagTracks, c.inbound, c);
+      if (this.def.hints) this._missionHints(now, c);
+    }
 
     if (this.status !== 'ACTIVE') return;
     const out = this.def.outcome(w, this, c);
     if (out) this._end(out.status, out.reason);
   }
 
-  _hints(now, table, bestTq, sagTracks, inbound) {
+  /**
+   * Advice that belongs to one mission: it names that mission's units and its particular
+   * problem. NORTH ANCHOR is the only mission with any so far.
+   */
+  _missionHints(now, c) {
+    const w = this.world;
+    const elapsed = now - this.startedAt;
+    const mpa = w.units.find(u => u.alive && u.type === 'MPA' && u.side === 'BLUE');
+    if (elapsed > 25 && mpa) {
+      this.hint('INTRO',
+        `Sir, our masthead horizon is twenty-one miles. The SAG could be four hundred miles out and we would never know. Recommend we work ${mpa.name} north and put her radar where it can do some good.`,
+        { priority: 'PRIORITY', card: true, topic: 'horizon' });
+    }
+    if (elapsed > 100 && mpa && mpa.emcon === 'PASSIVE' && !this._hintsShown.has('MPA_RADAR')) {
+      this.hint('MPA_RADAR',
+        `${mpa.name} is passive. Her ESM will hear anything that radiates, but the SAG is running quiet — if we want to find them we have to light her radar and accept that they will hear it.`,
+        { priority: 'ROUTINE', topic: 'emcon' });
+    }
+  }
+
+  /**
+   * Advice that holds in any mission. It used to run in one mission only, with that mission's
+   * ship names written into it, so four of the five missions had no staff voice at all.
+   */
+  _hints(now, table, bestTq, sagTracks, inbound, c = {}) {
     const w = this.world;
     const elapsed = now - this.startedAt;
     const guide = w.blueGuide;
-    const mpa = w.units.find(u => u.alive && u.type === 'MPA' && u.side === 'BLUE');
 
-    if (elapsed > 25) {
-      this.hint('INTRO',
-        'Sir, our masthead horizon is twenty-one miles. The SAG could be four hundred miles out and we would never know. Recommend we work POSEIDON 71 north and put her radar where it can do some good.',
-        { priority: 'PRIORITY' });
-    }
     // Formation recognition.
     const pend = table.list.filter(t => !t.own && !t.faded && t.domain === 'SURFACE'
       && (t.identity === 'PENDING' || t.identity === 'UNKNOWN') && t.tq >= 2 && t.speedEst > 6.5);
@@ -656,51 +686,46 @@ export class Mission {
       if (company >= 2) {
         this.hint('FORMATION',
           `${company + 1} large contacts in company, holding station on each other at better than fifteen knots. Merchants do not steam like that. Designate the group hostile and we can start building a firing solution.`,
-          { priority: 'PRIORITY' });
+          { priority: 'PRIORITY', topic: 'identification' });
         break;
       }
     }
 
-    if (elapsed > 100 && mpa && mpa.emcon === 'PASSIVE' && !this._hintsShown.has('MPA_RADAR')) {
-      this.hint('MPA_RADAR',
-        'POSEIDON 71 is passive. Her ESM will hear anything that radiates, but the SAG is running quiet — if we want to find them we have to light her radar and accept that they will hear it.',
-        { priority: 'ROUTINE' });
-    }
     if (sagTracks.some(t => t.tq <= 2 && t.bearingCuts.length) && !this._hintsShown.has('CUT')) {
       this.hint('CUT',
         'That is a bearing, not a position — the ellipse runs three hundred miles down the line of sight. Get a second cut from a unit well off that bearing and we can cross-fix it.',
-        { priority: 'PRIORITY' });
+        { priority: 'PRIORITY', topic: 'bearing' });
     }
-    if (this.objectives[0].done && bestTq < WEAPONS_QUALITY_TQ && elapsed > 400) {
+    if (sagTracks.length && bestTq < WEAPONS_QUALITY_TQ && elapsed > 400) {
       this.hint('NEED_TQ',
         'We hold the SAG, but not well enough to shoot. TQ four is the line — below that the seeker basket lands in empty water and we have thrown away the salvo.',
-        { priority: 'PRIORITY' });
+        { priority: 'PRIORITY', topic: 'track-quality' });
     }
     if (bestTq >= WEAPONS_QUALITY_TQ) {
       this.hint('CAN_SHOOT',
         'Weapons quality on the SAG. Your missiles will take ten minutes or more to get there — whatever is holding that track has to keep holding it the whole way, or the missiles arrive at a memory.',
-        { priority: 'FLASH' });
+        { priority: 'FLASH', topic: 'custody' });
     }
     if (w.stats.asmFired >= 4 && w.stats.asmHit === 0 && now - this._firstStrikeAt > 900 && this._firstStrikeAt) {
       this.hint('SATURATE',
         'That salvo achieved nothing. Their cruiser can service about twenty rounds inside the two minutes we are visible to her — anything smaller she kills one at a time. Close to Naval Strike Missile range and commit EVERYTHING on one time-on-top, or do not shoot at all.',
-        { priority: 'FLASH', from: 'TF-44 CO' });
+        { priority: 'FLASH', topic: 'saturation', from: 'TF-44 CO' });
     }
     if (w.stats.asmFired > 0 && !this._firstStrikeAt) this._firstStrikeAt = now;
     if (w.stats.asmFired > 0 && !this._hintsShown.has('CUSTODY')) {
       this.hint('CUSTODY',
         'Birds are away. Keep custody. If the track goes stale before they get there, they will search the ocean where the SAG used to be.',
-        { priority: 'FLASH' });
+        { priority: 'FLASH', topic: 'custody' });
     }
     if (inbound > 0) {
       this.hint('INBOUND',
         'VAMPIRE. Multiple inbound. Get the HVUs turned away, weapons free on the escorts, and stand by for hard kill at the outer edge.',
-        { priority: 'FLASH', from: 'TF-44 AAW' });
+        { priority: 'FLASH', topic: 'defence', from: 'TF-44 AAW' });
     }
     if (inbound >= 8) {
       this.hint('SATURATION',
-        'This is a saturation raid — they are all arriving together on purpose. We have six fire control channels across the force. Prioritise the leakers on GRANITE BAY.',
-        { priority: 'FLASH', from: 'TF-44 AAW' });
+        'This is a saturation raid — they are all arriving together on purpose. We have six fire control channels across the force. Prioritise the ones heading for the high value units.',
+        { priority: 'FLASH', topic: 'saturation', from: 'TF-44 AAW' });
     }
     // The shadower, and the decision it forces.
     const shadow = table.list.find(t => !t.faded && t.identity === 'HOSTILE' && t.domain === 'AIR'
@@ -708,14 +733,14 @@ export class Mission {
     if (shadow) {
       this.hint('KILL_THE_SCOUT',
         'That patrol aircraft is inside Standard range. He is holding us on radar and every round the SAG fires is aimed by him — kill him and their picture goes with him. But we cannot put a missile on him without a fire-control solution, and that means going active. Radiate, or accept being targeted.',
-        { priority: 'FLASH', from: 'TF-44 TAO' });
+        { priority: 'FLASH', topic: 'scout', from: 'TF-44 TAO' });
     }
 
     const redMpa = table.list.find(t => !t.faded && t.identity === 'HOSTILE' && t.domain === 'AIR');
     if (redMpa) {
       this.hint('RED_MPA',
-        `Airborne emitter to the north — that is a ${w.scenario.lex.ADJ} ${w.scenario.lex.MPA} and he is looking for us. His radar reaches a hundred and fifty miles. We hear him long before he sees us, but we cannot shoot him without going active ourselves.`,
-        { priority: 'PRIORITY' });
+        `Airborne emitter — that is a ${w.scenario.lex.ADJ} ${w.scenario.lex.MPA} and he is looking for us. His radar reaches a hundred and fifty miles. We hear him long before he sees us, but we cannot shoot him without going active ourselves.`,
+        { priority: 'PRIORITY', topic: 'scout' });
     }
 
     // Scouts wandering into the SAM umbrella.
@@ -725,10 +750,13 @@ export class Mission {
         if (t.own || t.faded || t.domain !== 'SURFACE') continue;
         if (t.identity === 'FRIEND' || t.identity === 'NEUTRAL') continue;
         if (t.speedEst < 6) continue;                     // a formation, not a merchant
+        // Only for a contact that is hostile or looks like a warship: this used to warn about
+        // "the SAG's missiles" beside any unidentified ship making way, merchants included.
+        if (t.identity !== 'HOSTILE' && !/WARSHIP/.test(t.classification || '')) continue;
         if (Math.hypot(t.x - a.x, t.z - a.z) > 105000) continue;
         this.hint('SAM_ENVELOPE',
           `${a.name} is inside the SAG's surface-to-air envelope — their long-range battery reaches nearly fifty miles past where she is now. Pull her back and hold custody from outside it, or we lose our eyes.`,
-          { priority: 'FLASH', from: 'TF-44 TAO' });
+          { priority: 'FLASH', topic: 'scout', from: 'TF-44 TAO' });
         break;
       }
     }
@@ -739,24 +767,34 @@ export class Mission {
     if (inbound > 0 && passive.length >= 3) {
       this.hint('GO_ACTIVE',
         'Sir — we are in EMCON BRAVO and we hold missile seekers inbound. All we have is their bearings: we cannot engage what our own radar has not seen. SPY has to come up NOW, weapons free, or this raid arrives unopposed.',
-        { priority: 'FLASH', from: 'TF-44 AAW' });
+        { priority: 'FLASH', topic: 'emcon', from: 'TF-44 AAW' });
     }
     const redFound = table.list.some(t => !t.faded && t.identity === 'HOSTILE'
       && t.domain === 'SURFACE' && t.fingerprint);
     if (redFound) {
       this.hint('THEY_ARE_LOUD',
         'The SAG has gone active — every one of their air-search sets is radiating. They would not do that unless they thought they had us. Assume we are being targeted.',
-        { priority: 'PRIORITY' });
+        { priority: 'PRIORITY', topic: 'emcon' });
     }
     if (guide && guide.emcon === 'FULL' && !this._hintsShown.has('EMCON_WARN')) {
       this.hint('EMCON_WARN',
         'We are radiating. SPY is a hundred-kilowatt beacon — their ESM will hold us at better than twice the range we can see them. Recommend we get the picture we need and go quiet again.',
-        { priority: 'PRIORITY' });
+        { priority: 'PRIORITY', topic: 'emcon' });
+    }
+    if (c.inboundTorpedoes > 0) {
+      this.hint('TORPEDO',
+        'Torpedo in the water. Turn the ships it is running at away from it and put on speed, decoys out. A torpedo has a short reach and a long memory: the ship that keeps opening the range is the one it runs out of fuel behind.',
+        { priority: 'FLASH', from: 'TF-44 ASW', topic: 'defence' });
+    }
+    if ((c.subTracks || []).some(t => t.tq <= 2) && !this._hintsShown.has('DATUM')) {
+      this.hint('DATUM',
+        'That submarine contact is a datum, not a track: it tells us where he was, roughly. Get a helicopter over it with the dipping sonar, or lay buoys across where he is going, before the area he could be in outgrows what we can search.',
+        { priority: 'PRIORITY', card: true, from: 'TF-44 ASW', topic: 'bearing' });
     }
     if (w.stats.neutralLosses.length > 0) {
       this.hint('NEUTRAL',
         'We killed a neutral. The seeker took the biggest return in the basket, and that is exactly what it is designed to do. Positive identification before launch, every time.',
-        { priority: 'FLASH', from: 'TF-44 CO' });
+        { priority: 'FLASH', topic: 'identification', from: 'TF-44 CO' });
     }
   }
 

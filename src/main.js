@@ -9,6 +9,13 @@ import { TacticalOverlay } from './ui/TacticalOverlay.js';
 import { Hud, fmt, objectivesHtml } from './ui/Hud.js';
 import { ledgerHtml } from './ui/DebriefLedger.js';
 import { recordResult, recordHtml, cardLine, dailyResult } from './ui/Results.js';
+
+/** The three levels of help. One choice controls coaching, forecasts and (later) the opponent. */
+const ASSIST = {
+  NEWCOMER: { label: 'Newcomer', blurb: 'The staff advise you with cards, and the clock waits while you read. Forecasts shown.' },
+  REGULAR: { label: 'Regular', blurb: 'Staff advice in the message log; the clock keeps running. Forecasts shown.' },
+  PURIST: { label: 'Purist', blurb: 'No advice and no forecasts: only what your sensors report.' },
+};
 import { GameAudio } from './audio/GameAudio.js';
 import { buildScenario, defaultSpec, Mission } from './sim/Scenario.js';
 import { SCENARIOS, scenarioById } from './sim/scenarios.db.js';
@@ -106,6 +113,17 @@ class Game {
     try { lastOpfor = localStorage.getItem('oth.opfor'); } catch (e) { /* private mode */ }
     this.nation = opfor(handoff ? handoff.spec.red?.nation : (q.get('opfor') || lastOpfor)).id;
 
+    // How much help: NEWCOMER (staff advice as cards that stop the clock, forecasts shown),
+    // REGULAR (advice in the message log, forecasts shown) or PURIST (neither). A sortie that
+    // is handed over or restored carries its own; otherwise the last choice, and for someone
+    // who has never chosen, NEWCOMER.
+    let lastAssist = null;
+    try { lastAssist = localStorage.getItem('oth.assist'); } catch (e) { /* private mode */ }
+    this.assist = ASSIST[restore ? restore.spec?.assist : handoff ? handoff.spec.assist : null]
+      ? (restore ? restore.spec.assist : handoff.spec.assist)
+      : (ASSIST[lastAssist] ? lastAssist : 'NEWCOMER');
+    if (handoff) handoff.spec.assist = this.assist;
+
     if (restore) {
       // A saved watch rebuilds its own world and mission together — the state
       // is written over a world built from the same spec, so everything downstream
@@ -116,19 +134,19 @@ class Game {
       this.mission = r.mission;
       this._restored = restore;
     } else {
-      this.world = buildScenario(
-        handoff ? handoff.spec
-          : (seedParam ? (parseInt(seedParam, 10) | 0) : undefined),
-        this.missionId, this.nation,
-      );
+      const built0 = handoff ? handoff.spec
+        : defaultSpec(seedParam ? (parseInt(seedParam, 10) | 0) : undefined, this.missionId, this.nation);
+      built0.assist = this.assist;
+      this.world = buildScenario(built0, this.missionId, this.nation);
       this.mission = new Mission(this.world);
     }
     this._handoff = handoff;
     // Is this the stock sortie for its seed, or one the player edited on the setup screen?
     // The debrief says which, because only the stock one is reproduced by the address alone.
+    // (The help level is the player's own preference, not part of the sortie, so it is left out.)
     const built = restore ? restore.spec : handoff ? handoff.spec : null;
-    this._stock = !built || JSON.stringify(built)
-      === JSON.stringify(defaultSpec(built.seed, built.scenario, built.red?.nation));
+    const bare = (sp) => { const c = JSON.parse(JSON.stringify(sp)); delete c.assist; return JSON.stringify(c); };
+    this._stock = !built || bare(built) === bare(defaultSpec(built.seed, built.scenario, built.red?.nation));
     this.world.mission = this.mission;
     this.nation = this.world.scenario.nation || this.nation;
 
@@ -397,6 +415,12 @@ class Game {
         }
         // A hostile seeker switching on is not announced from here: the warning is the
         // 'SEEKER' event below, raised when one of the player's own receivers hears it.
+        case 'COACH': {
+          // Important staff advice. A newcomer gets it as a card; everyone else has it in the
+          // message log already.
+          if (this.world.scenario.assist === 'NEWCOMER') this.hud.coach(ev);
+          break;
+        }
         case 'RAID_HELD': {
           // Raised by the world when the player's own picture holds something inbound, with the
           // number it holds. The opposing launch itself is no longer announced.
@@ -1311,6 +1335,7 @@ class Game {
     }
     host.appendChild(this._dailyCard());
     this._buildOpforPicker();
+    this._buildAssistPicker();
   }
 
   /**
@@ -1367,6 +1392,25 @@ class Game {
       b.className = `mcard opfor${o.id === this.nation ? ' on' : ''}`;
       b.innerHTML = `<div class="mg">Opposing force</div><div class="mt">${o.label}</div><div class="mb">${o.blurb}</div>`;
       b.onclick = () => { this.selectOpfor(o.id); };
+      host.appendChild(b);
+    }
+  }
+
+  /** The help level, chosen on the menu beside the navy. */
+  _buildAssistPicker() {
+    const host = $('assist-pick');
+    if (!host) return;
+    host.innerHTML = '';
+    for (const [id, a] of Object.entries(ASSIST)) {
+      const b = document.createElement('button');
+      b.className = `mcard assist${id === this.assist ? ' on' : ''}`;
+      b.innerHTML = `<div class="mg">Help</div><div class="mt">${a.label}</div><div class="mb">${a.blurb}</div>`;
+      b.onclick = () => {
+        this.assist = id;
+        try { localStorage.setItem('oth.assist', id); } catch (e) { /* private mode */ }
+        this._buildAssistPicker();
+        this.audio.ui('click');
+      };
       host.appendChild(b);
     }
   }
@@ -1473,6 +1517,8 @@ class Game {
       if (!this.setup) {
         this.setup = new SetupScreen(this._editSpec || (this._editSpec = defaultSpec(undefined, this.missionId, this.nation)), {
           onBegin: (spec) => {
+            spec.assist = ASSIST[spec.assist] ? spec.assist : this.assist;
+            try { localStorage.setItem('oth.assist', spec.assist); } catch (e) { /* private mode */ }
             try {
               sessionStorage.setItem('oth.setup', JSON.stringify({ spec, autostart: true }));
             } catch (e) { /* private mode: fall through and sail the default */ }
@@ -1531,7 +1577,19 @@ class Game {
 
     $('btn-start').onclick = () => {
       this.audio.unlock();
-      if (this._missionStale) { this._launchMission(defaultSpec(undefined, this.missionId, this.nation)); return; }
+      if (this._missionStale) {
+        const sp = defaultSpec(undefined, this.missionId, this.nation);
+        sp.assist = this.assist;
+        this._launchMission(sp);
+        return;
+      }
+      // Same sortie, different help level: rebuild it with the level the player just chose.
+      if (this.assist !== this.world.scenario.assist) {
+        const sp = this._specCopy();
+        sp.assist = this.assist;
+        this._launchMission(sp);
+        return;
+      }
       this._hideScreen('screen-menu');
       this._fillBrief();
       this._wireScroll('brief-body');
@@ -1826,6 +1884,7 @@ class Game {
     const run = {
       at: Date.now(), seed: w.scenario.seed, nation: w.scenario.nation, stock: !!this._stock,
       replay: this._restored?._fromDecision || null,
+      assist: w.scenario.assist,
       daily: (this._stock && !this._restored && new URLSearchParams(location.search).get('daily')) || null,
       status: ev.status, rank: g.rank, total: g.total,
       minutes: Math.round((w.time - this.mission.startedAt) / 60),
@@ -1850,7 +1909,7 @@ class Game {
     $('db-body').innerHTML = `
       <div class="rank ${ev.status === 'SUCCESS' ? 'good' : 'bad'}">${g.rank}</div>
       <div class="rank-pts">${g.total > 0 ? '+' : ''}${g.total} POINTS</div>
-      <p class="led-note" style="text-align:center">SORTIE ${w.scenario.seed} · ${this._restored?._fromDecision ? `replayed from the decision “${this._restored._fromDecision}”` : this._stock ? 'stock setup' : 'setup edited before sailing'} · Run It Again fights exactly this sortie from the start</p>
+      <p class="led-note" style="text-align:center">SORTIE ${w.scenario.seed} · ${this._restored?._fromDecision ? `replayed from the decision “${this._restored._fromDecision}”` : this._stock ? 'stock setup' : 'setup edited before sailing'} · help: ${(ASSIST[w.scenario.assist] || ASSIST.REGULAR).label.toLowerCase()} · Run It Again fights exactly this sortie from the start</p>
       ${rows}
       ${moments ? `<h3 style="margin-top:22px">THE WATCH</h3>${moments}` : ''}
       ${decisionRows ? `<h3 style="margin-top:22px">DECISIONS THAT MATTERED</h3>${decisionRows}` : ''}

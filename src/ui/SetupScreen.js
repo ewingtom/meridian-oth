@@ -296,7 +296,14 @@ export class SetupScreen {
     // choice holds that weather for the whole sortie.
     const WX = [null, 'CLEAR', 'FAIR', 'BROKEN', 'OVERCAST', 'GALE'];
     const WX_NAME = { null: 'changing', CLEAR: 'clear', FAIR: 'fair', BROKEN: 'broken cloud', OVERCAST: 'overcast', GALE: 'gale' };
+    const HELP = ['NEWCOMER', 'REGULAR', 'PURIST'];
+    const HELP_NOTE = { NEWCOMER: 'advice as cards, forecasts shown', REGULAR: 'advice in the log, forecasts shown', PURIST: 'no advice, no forecasts' };
+    let savedHelp = null;
+    try { savedHelp = localStorage.getItem('oth.assist'); } catch (e) { /* private mode */ }
+    if (!HELP.includes(s.assist)) s.assist = HELP.includes(savedHelp) ? savedHelp : 'NEWCOMER';
     const levers = [
+      { label: 'Help', get: () => HELP.indexOf(s.assist), set: (v) => { s.assist = HELP[v]; }, min: 0, max: 2,
+        show: (v) => HELP[v].toLowerCase(), note: HELP_NOTE[s.assist] },
       { label: 'Patrol aircraft', get: () => b.mpa ?? 2, set: (v) => { b.mpa = v; }, min: 0, max: 2, std: 2,
         show: (v) => `${v}`, note: 'P-8: your long-range eyes and ears' },
       { label: 'Early-warning aircraft', get: () => b.aew ?? 1, set: (v) => { b.aew = v; }, min: 0, max: 1, std: 1,
@@ -308,10 +315,11 @@ export class SetupScreen {
     for (const l of levers) {
       const v = l.get();
       const row = document.createElement('div');
-      row.className = `lever${v !== l.std ? ' changed' : ''}`;
+      const changed = l.std !== undefined && v !== l.std;
+      row.className = `lever${changed ? ' changed' : ''}`;
       row.innerHTML = `<div class="ll">${l.label}</div>`
         + `<div class="lc"><button class="lm" aria-label="less ${l.label}">−</button><span class="lv">${l.show(v)}</span><button class="lp" aria-label="more ${l.label}">+</button></div>`
-        + `<div class="ln">${v !== l.std ? `changed · the mission assumes ${l.show(l.std)}` : l.note}</div>`;
+        + `<div class="ln">${changed ? `changed · the mission assumes ${l.show(l.std)}` : l.note}</div>`;
       const step = (d) => { const n = Math.max(l.min, Math.min(l.max, l.get() + d)); if (n !== l.get()) { l.set(n); this._levers(); } };
       row.querySelector('.lm').onclick = () => step(-1);
       row.querySelector('.lp').onclick = () => step(1);

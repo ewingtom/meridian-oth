@@ -1413,6 +1413,51 @@ export class Hud {
   }
 
   /**
+   * A staff advice card.
+   *
+   * Advice used to arrive as one more line in a scrolling log, in one mission only. A newcomer
+   * now gets the important advice as a card with the words on it and a button. The first time a
+   * given piece of advice is ever shown, the clock stops until it is acknowledged; after that
+   * the same advice appears without stopping anything and clears itself.
+   */
+  coach(ev) {
+    const host = $('signals');
+    if (!host) return;
+    let seen = [];
+    try { seen = JSON.parse(localStorage.getItem('oth.coach.seen') || '[]'); } catch (e) { seen = []; }
+    const first = !seen.includes(ev.id);
+    const card = el('div', 'sig coach');
+    card.innerHTML = `<div class="sig-h"><span class="from">STAFF ADVICE · ${ev.from}</span><span class="pri">${first ? 'CLOCK STOPPED' : ''}</span></div>`
+      + `<div class="sig-b"></div><div class="sig-opts"></div>`;
+    card.querySelector('.sig-b').textContent = ev.text;
+    const opts = card.querySelector('.sig-opts');
+    const key = `coach:${ev.id}`;
+    let timer = 0;
+    const close = () => {
+      clearTimeout(timer);
+      this.game.releaseTimeAfterPanel?.(key);
+      card.classList.add('out');
+      setTimeout(() => card.remove(), 320);
+    };
+    const ok = el('button', '', 'Understood');
+    ok.onclick = close;
+    opts.appendChild(ok);
+    if (ev.topic && this.game.openDoctrine) {
+      const why = el('button', '', 'Why? <span class="oh">Open the manual at this idea. The clock stays stopped while it is open.</span>');
+      why.onclick = () => { this.game.openDoctrine(ev.topic); };
+      opts.appendChild(why);
+    }
+    host.prepend(card);
+    if (first) {
+      this.game.holdTimeForPanel?.(key);
+      seen.push(ev.id);
+      try { localStorage.setItem('oth.coach.seen', JSON.stringify(seen.slice(-80))); } catch (e) { /* private mode */ }
+    } else {
+      timer = setTimeout(close, 25000);
+    }
+  }
+
+  /**
    * What the identity shown for a contact rests on, strongest evidence first, and what would
    * make it firmer. The simulation has always kept these facts; the panel showed only the
    * conclusion, so "HOSTILE · WARSHIP (EMITTER MATCH)" gave no hint that it stood on a single
@@ -1493,10 +1538,10 @@ export class Hud {
       <div class="row"><span class="k">Rounds</span><span class="v">${mix}</span></div>
       <div class="row"><span class="k">All arrive together in</span><span class="v">${fmt.dur(slowest + 45)}</span></div>
       <div class="row"><span class="k">Track quality now</span><span class="v" style="color:${tqBand(track.tq).color}">TQ${track.tq} · ±${(track.sigma / NM).toFixed(1)} nm</span></div>
-      <div class="row"><span class="k">P(acquire) per round</span><span class="v">${Math.round(pAcquire * 100)}%</span></div>
+${this.world.scenario.assist === 'PURIST' ? `<div class="row"><span class="k">Forecast</span><span class="v">off · purist</span></div>` : `<div class="row"><span class="k">P(acquire) per round</span><span class="v">${Math.round(pAcquire * 100)}%</span></div>
       <div class="row"><span class="k">Hostile air defence</span><span class="v">${capacity ? `${label} · ~${Math.round(capacity)} rds capacity` : 'none held'}</span></div>
       <div class="row"><span class="k">Expected leakers</span><span class="v" style="color:${col(leakers, 4, 1.5)}">${leakers.toFixed(1)} of ${total}</span></div>
-      <div class="row"><span class="k">Expected hits</span><span class="v" style="color:${col(hits, 1.5, 0.7)}">${hits.toFixed(1)}</span></div>
+      <div class="row"><span class="k">Expected hits</span><span class="v" style="color:${col(hits, 1.5, 0.7)}">${hits.toFixed(1)}</span></div>`}
       <div class="warnline">⚠ Leaves no anti-ship rounds aboard: ${ships.join(', ')}. There is no reload at sea.</div>
       ${track.tq < WEAPONS_QUALITY_TQ ? `<div class="warnline">⚠ Track quality is below weapons quality. Most of this strike will search empty water.</div>` : ''}
       <div class="okline">Press again within 20 seconds to fire. Close the panel to stand down.</div>`;
@@ -1538,7 +1583,8 @@ export class Hud {
     const expected = pk * leak.leakers;
     e.forecast = { hits: expected, leakers: leak.leakers, pAcquire, salvo: e.salvo };
 
-    const bad = t.tq < WEAPONS_QUALITY_TQ || pAcquire < 0.4;
+    const purist = this.world.scenario.assist === 'PURIST';
+    const bad = t.tq < WEAPONS_QUALITY_TQ || (!purist && pAcquire < 0.4);
     this._solutionBox.className = `solution${bad ? ' bad' : ''}`;
     this._solutionBox.innerHTML = `
       <div class="row"><span class="k">Range to target</span><span class="v">${fmt.nm(rng)}</span></div>
@@ -1547,15 +1593,15 @@ export class Hud {
       <div class="row"><span class="k">Error at intercept</span><span class="v" style="color:${effective > basket ? 'var(--danger)' : 'var(--good)'}">±${(effective / NM).toFixed(1)} nm</span></div>
       <div class="row"><span class="k">Seeker basket</span><span class="v">±${(basket / NM).toFixed(1)} nm</span></div>
       <div class="row"><span class="k">Mid-course guidance</span><span class="v" style="color:${midcourse ? 'var(--good)' : 'var(--warn)'}">${midcourse ? 'AVAILABLE — custody held on link' : d.datalink ? 'UNAVAILABLE — no custody' : 'WEAPON HAS NO DATALINK'}</span></div>
-      <div class="row"><span class="k">P(acquire) per round</span><span class="v">${Math.round(pAcquire * 100)}%</span></div>
+${purist ? `<div class="row"><span class="k">Forecast</span><span class="v">off · purist</span></div>` : `<div class="row"><span class="k">P(acquire) per round</span><span class="v">${Math.round(pAcquire * 100)}%</span></div>
       <div class="row"><span class="k">Hostile air defence</span><span class="v">${leak.label}</span></div>
       <div class="row"><span class="k">Expected leakers</span><span class="v" style="color:${leak.leakers >= 4 ? 'var(--good)' : leak.leakers >= 1.5 ? 'var(--warn)' : 'var(--danger)'}">${leak.leakers.toFixed(1)} of ${e.salvo}</span></div>
-      <div class="row"><span class="k">Expected hits</span><span class="v" style="color:${expected >= 1.5 ? 'var(--good)' : expected >= 0.7 ? 'var(--warn)' : 'var(--danger)'}">${expected.toFixed(1)}</span></div>
-      ${leak.leakers < 1.2 && e.salvo >= 4 ? `<div class="warnline">⚠ This raid is smaller than the target's air-defence capacity. ${leak.detail} A salvo that the defender can service one round at a time is a salvo you have thrown away — send more, arrive together, or kill the escorts first.</div>` : ''}
+      <div class="row"><span class="k">Expected hits</span><span class="v" style="color:${expected >= 1.5 ? 'var(--good)' : expected >= 0.7 ? 'var(--warn)' : 'var(--danger)'}">${expected.toFixed(1)}</span></div>`}
+      ${!purist && leak.leakers < 1.2 && e.salvo >= 4 ? `<div class="warnline">⚠ This raid is smaller than the target's air-defence capacity. ${leak.detail} A salvo that the defender can service one round at a time is a salvo you have thrown away — send more, arrive together, or kill the escorts first.</div>` : ''}
       ${bad ? `<div class="warnline">⚠ ${t.tq < WEAPONS_QUALITY_TQ
         ? `Track quality is below weapons quality. The aim point is a guess with a ${(t.sigma / NM).toFixed(0)} nautical mile error; most of this salvo will search empty water.`
         : 'The target can move outside the seeker basket before the salvo arrives. Get a sensor onto it and hold custody, or close the range.'}</div>`
-        : (leak.leakers >= 1.2
+        : (leak.leakers >= 1.2 && !purist
           ? `<div class="okline">✔ Solution is sound and the raid is large enough to leak. ${midcourse ? 'Keep a sensor on this track for the whole time of flight — mid-course updates are doing most of the work.' : 'No mid-course link: the basket lands where you aimed it, so do not let him turn.'}</div>`
           : '')}
     `;

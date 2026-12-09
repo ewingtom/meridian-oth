@@ -413,6 +413,9 @@ button.act.danger:hover:not(:disabled) { background: rgba(255,95,86,0.26); color
 .sig.out { animation: sigout .3s ease-in forwards; }
 @keyframes sigout { to { opacity: 0; transform: translateX(-22px); max-height: 0; } }
 .sig.flash { border-left-color: #ff5f56; }
+/* Staff advice: same card as a signal, in the staff's own colour, and it asks nothing. */
+.sig.coach { border-left-color: var(--good); }
+.sig.coach .sig-h .pri { color: var(--warn); }
 .sig.priority { border-left-color: var(--warn); }
 .sig-h {
   display: flex; justify-content: space-between; align-items: baseline; gap: 8px;
@@ -1128,6 +1131,11 @@ body.cheap-ui #topbar {
   font-family: var(--mono); font-size: 10px; line-height: 1.55;
   color: var(--dim); margin-top: 7px;
 }
+/* The help level: three cards in a row under the navies. */
+#assist-pick { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 22px 0 -14px; width: min(1020px, 92vw); flex: 0 0 auto; }
+.mcard.assist .mg { color: var(--good); margin-top: 0; margin-bottom: 3px; }
+.mcard.assist { align-self: stretch; display: flex; flex-direction: column; justify-content: flex-start; }
+#assist-pick .mcard .mb { font-size: 10px; }
 /* Today's sortie: a full-width card under the missions. */
 .mcard.daily { grid-column: 1 / -1; border-style: dashed; }
 .mcard.daily .mt span { color: var(--dim); letter-spacing: .04em; text-transform: none; font-size: 10.5px; }

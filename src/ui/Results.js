@@ -94,7 +94,7 @@ export function recordHtml(missionId, thisRun, outcome) {
     + '</p>');
   const rows = r.runs.map((x, i) => `<div class="score-row">
     <div><div class="lbl">${day(x.at)} · sortie ${x.seed} · ${x.nation}${x.replay ? ' · replayed from a decision' : x.stock ? '' : ' · edited setup'}${i === 0 ? ' <span style="color:var(--accent)">· this one</span>' : ''}</div>
-    <div class="det">${x.status === 'SUCCESS' ? 'Accomplished' : 'Failed'} · ${x.rank} · ${x.minutes} min of game time</div></div>
+    <div class="det">${x.status === 'SUCCESS' ? 'Accomplished' : 'Failed'} · ${x.rank} · ${x.minutes} min of game time${x.assist ? ` · ${x.assist.toLowerCase()}` : ''}</div></div>
     <div class="pt${x.total < 0 ? ' neg' : ''}">${pts(x.total)}</div></div>`).join('');
   return `<h3 style="margin-top:22px">YOUR RECORD ON THIS OPERATION</h3>${lines.join('')}${rows}`;
 }
