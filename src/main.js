@@ -1,3 +1,4 @@
+import { Recorder } from './ui/Recorder.js';
 import * as THREE from 'three';
 import './ui/styles.css';
 import { RenderPipeline } from './core/renderer.js';
@@ -286,6 +287,8 @@ class Game {
   }
 
   _wireWorld() {
+    // The record of the sortie for the chart review (6.3). Reads the world, never changes it.
+    this.recorder = new Recorder(this.world);
     const see = (x) => this.shown(x);
     this.view.shown = see;
     this.pipDir.shown = see;
@@ -1776,6 +1779,7 @@ class Game {
 
   showDebrief(ev) {
     this._showAll = true;       // the sortie is over: the scene and the chart may show everything
+    this.recorder?.sample(true);  // the last frame is the moment it ended
     const g = ev.grade;
     const w = this.world;
     const s = w.stats;
@@ -2199,6 +2203,7 @@ class Game {
     if (this.running) {
       // At most 8 ms of simulation a frame; see World.step.
       this.world.step(dt, this.timeScale, 8);
+      this.recorder?.sample();
       this.mission.step();
       if (this._decisionSavePending) this._saveAtDecision();
       if (this._raidHold) this._releaseTimeAfterRaid();
@@ -2341,13 +2346,55 @@ class Game {
     for (const [id, on] of [['rv-yours', true], ['rv-truth', true], ['rv-his', false]]) $(id).classList.toggle('on', on);
     $('review-bar').classList.add('on');
     this._reviewLegend();
+    this._reviewTimeline();
     // Frame everything that was there, both sides, afloat or not.
     const pts = this.world.units.filter(u => !u.despawned && u.side !== SIDE.NEUTRAL).map(u => ({ x: u.x, z: u.z }));
     if (this.cam.mode !== CAM.TACTICAL) this.cam.setTactical();
     this.cam.frameAll(pts);
   }
 
+  /**
+   * The time slider. Its last position is the moment the mission ended, drawn from the live
+   * world with everything the review already shows; every earlier position is a recorded frame.
+   */
+  _reviewTimeline() {
+    const rec = this.recorder;
+    const slider = $('rv-slider'), play = $('rv-play'), clock = $('rv-clock');
+    if (!slider) return;
+    const frames = rec ? rec.frames : [];
+    const start = this.mission.startedAt;
+    const at = (t) => `${fmt.clock(t)}Z · ${Math.floor((t - start) / 3600)}:${String(Math.floor(((t - start) % 3600) / 60)).padStart(2, '0')} in`;
+    slider.min = 0; slider.max = Math.max(0, frames.length - 1); slider.value = slider.max;
+    const show = (i) => {
+      const last = i >= frames.length - 1;
+      this.overlay.review.frame = last ? null : frames[i];
+      this.overlay.review.meta = rec?.meta;
+      clock.textContent = frames.length ? `${at(frames[Math.min(i, frames.length - 1)].t)}${last ? ' · the end' : ''}` : 'the end';
+    };
+    show(+slider.value);
+    slider.oninput = () => { this._stopReviewPlay(); show(+slider.value); };
+    play.textContent = 'Play';
+    play.onclick = () => {
+      if (this._reviewPlay) { this._stopReviewPlay(); return; }
+      if (+slider.value >= +slider.max) slider.value = 0;
+      play.textContent = 'Pause';
+      this._reviewPlay = setInterval(() => {
+        const i = +slider.value + 1;
+        if (i > +slider.max) { this._stopReviewPlay(); return; }
+        slider.value = i; show(i);
+      }, 110);
+    };
+  }
+
+  _stopReviewPlay() {
+    clearInterval(this._reviewPlay);
+    this._reviewPlay = null;
+    const play = $('rv-play');
+    if (play) play.textContent = 'Play';
+  }
+
   closeChartReview() {
+    this._stopReviewPlay();
     this.overlay.review = null;
     this.pipDir.enabled = this._pipWasEnabled !== false;
     $('review-bar').classList.remove('on');

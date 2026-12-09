@@ -234,6 +234,16 @@ export class TacticalOverlay {
     // different job rather than the same screen with a lower camera.
     if (this.cam.mode === 'BRIDGE') { this._drawBridgeMarks(ctx); return; }
 
+    // The chart review, wound back to an earlier moment: everything comes from the recording.
+    if (this.review && this.review.frame) {
+      if (chart > 0.05) this._drawGrid(ctx, chart, mpp);
+      this._drawObjective(ctx);
+      this._drawGeography(ctx, mpp);
+      this._drawFrame(ctx, mpp, this.review.frame, this.review.meta);
+      this._drawScaleBar(ctx, mpp);
+      return;
+    }
+
     // The plot is a PLOT. Once the camera comes down to look at a ship — or
     // rides a missile — the same symbology stops being information and becomes
     // an obstruction: a radar horizon ring belonging to an aircraft at nine
@@ -264,6 +274,115 @@ export class TacticalOverlay {
     if (!cinematic) this._drawEngagePreview(ctx, mpp);
     this._drawDragBox(ctx);
     if (!cinematic) this._drawScaleBar(ctx, mpp);
+  }
+
+  /**
+   * One recorded moment of the sortie, for the chart review's time slider (see Recorder.js).
+   * The same three layers as _drawReview, drawn from the recording instead of the live world.
+   */
+  _drawFrame(ctx, mpp, f, meta) {
+    const r = this.review;
+    const pos = new Map(f.units.map(u => [u[0], u]));
+    const vis = (p) => p && p.x > -40 && p.x < this.w + 40 && p.y > -40 && p.y < this.h + 40;
+    const identCol = (id) => identColor({ identity: id });
+    ctx.save();
+    ctx.font = '9.5px ui-monospace, monospace';
+    ctx.textAlign = 'left';
+    const ellipse = (x, z, maj, min, ang, col) => {
+      if (!maj) return;
+      const px = (maj * 2) / mpp;
+      if (px < 3 || px > 6000) return;
+      ctx.save();
+      this._seaEllipse(ctx, x, z, maj * 2, min * 2, ang);
+      ctx.strokeStyle = this._alpha(col, 0.45); ctx.setLineDash([4, 4]); ctx.lineWidth = 1; ctx.stroke();
+      ctx.restore();
+    };
+
+    if (r.yours) {
+      // Own units, where they were.
+      for (const u of f.units) {
+        const m = meta.get(u[0]);
+        if (!m || m.side !== SIDE.BLUE || !u[3]) continue;
+        const p = this.project(u[1], u[2], 0);
+        if (!vis(p)) continue;
+        ctx.strokeStyle = COLORS.friend; ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.arc(p.x, p.y, m.air ? 4 : 6, 0, Math.PI * 2); ctx.stroke();
+        ctx.fillStyle = COLORS.friendDim; ctx.fillText(m.name, p.x + 9, p.y + 3);
+      }
+      // And what the plot held.
+      for (const t of f.blue) {
+        const [id, x, z, maj, min, ang, tq, ident, , , faded] = t;
+        const col = identCol(ident);
+        ellipse(x, z, maj, min, ang, col);
+        const p = this.project(x, z, 0);
+        if (!vis(p)) continue;
+        ctx.strokeStyle = this._alpha(col, faded ? 0.45 : 1); ctx.lineWidth = 1.5;
+        ctx.strokeRect(p.x - 5, p.y - 5, 10, 10);
+        ctx.fillStyle = this._alpha(col, faded ? 0.5 : 0.95);
+        ctx.fillText(`${id} TQ${tq}`, p.x + 9, p.y + 3);
+      }
+    }
+
+    if (r.truth) {
+      for (const u of f.units) {
+        const m = meta.get(u[0]);
+        if (!m) continue;
+        const p = this.project(u[1], u[2], 0);
+        if (!vis(p)) continue;
+        if (m.side === SIDE.NEUTRAL) {
+          ctx.fillStyle = 'rgba(190,200,210,0.55)'; ctx.fillRect(p.x - 2, p.y - 2, 4, 4);
+          continue;
+        }
+        const red = m.side === SIDE.RED;
+        const col = red ? '#ff8b84' : '#5ec8ff';
+        if (!u[3]) {
+          ctx.strokeStyle = col; ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.moveTo(p.x - 6, p.y - 6); ctx.lineTo(p.x + 6, p.y + 6);
+          ctx.moveTo(p.x + 6, p.y - 6); ctx.lineTo(p.x - 6, p.y + 6);
+          ctx.stroke();
+          ctx.fillStyle = this._alpha(col, 0.9); ctx.fillText(`${m.name} · LOST`, p.x + 10, p.y + 3);
+          continue;
+        }
+        if (!red) continue;
+        ctx.fillStyle = col;
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y - 6); ctx.lineTo(p.x + 6, p.y); ctx.lineTo(p.x, p.y + 6); ctx.lineTo(p.x - 6, p.y);
+        ctx.closePath(); ctx.fill();
+        ctx.fillStyle = 'rgba(255,205,200,0.95)'; ctx.fillText(m.name, p.x + 10, p.y - 1);
+        ctx.fillStyle = 'rgba(255,170,160,0.65)'; ctx.fillText(m.short, p.x + 10, p.y + 10);
+      }
+      for (const [side, x, z, cat] of f.weapons) {
+        const p = this.project(x, z, 0);
+        if (!vis(p)) continue;
+        ctx.fillStyle = cat === 'TORPEDO' ? COLORS.torpedo : side === SIDE.BLUE ? COLORS.friend : COLORS.missile;
+        ctx.beginPath(); ctx.arc(p.x, p.y, cat === 'SAM' ? 1.5 : 2.5, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+
+    if (r.his) {
+      const col = '#ffc046';
+      for (const t of f.red) {
+        const [id, x, z, maj, min, ang, tq, , , truthId, faded] = t;
+        ellipse(x, z, maj, min, ang, col);
+        const p = this.project(x, z, 0);
+        if (!p) continue;
+        const u = truthId != null ? pos.get(truthId) : null;
+        if (u) {
+          const q = this.project(u[1], u[2], 0);
+          if (q && Math.hypot(q.x - p.x, q.y - p.y) > 6) {
+            ctx.strokeStyle = this._alpha(col, 0.6); ctx.setLineDash([2, 4]); ctx.lineWidth = 1;
+            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke();
+            ctx.setLineDash([]);
+          }
+        }
+        if (!vis(p)) continue;
+        ctx.strokeStyle = this._alpha(col, faded ? 0.5 : 1); ctx.lineWidth = 1.5;
+        ctx.strokeRect(p.x - 5, p.y - 5, 10, 10);
+        ctx.fillStyle = this._alpha(col, 0.9); ctx.fillText(`HIS ${id} TQ${tq}`, p.x + 9, p.y + 3);
+      }
+    }
+    ctx.restore();
   }
 
   /**

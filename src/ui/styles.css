@@ -670,6 +670,9 @@ button.act.danger:hover:not(:disabled) { background: rgba(255,95,86,0.26); color
 }
 #review-bar button.on { color: var(--accent); border-color: var(--accent); background: var(--accent-dim); }
 #review-bar button.back { color: var(--txt-hi); border-color: var(--line-hi); }
+#review-bar .rv-time { display: flex; align-items: center; gap: 10px; flex: 1 1 360px; min-width: 260px; }
+#review-bar .rv-time input[type=range] { flex: 1; accent-color: var(--accent); }
+#review-bar .rv-time #rv-clock { font-size: 10.5px; color: var(--txt-hi); white-space: nowrap; min-width: 150px; }
 #review-bar .rv-legend { flex-basis: 100%; font-size: 10.5px; color: var(--dim); line-height: 1.6; }
 #review-bar .rv-legend b { font-weight: 600; }
 
