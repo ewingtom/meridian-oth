@@ -97,7 +97,10 @@ asm(CN, 'CN_ASM_YJ83');
 asm(CN, 'CN_ASM_YJ62');
 asm(CN, 'CN_ASM_YJ82');
 asm(CN, 'CN_ASM_YJ91', { passive: true });
-asm(CN, 'CN_ASBM_YJ21', { vls: true });
+// The ship-launched ballistic anti-ship missile is the YJ-20. The judge found that the range once
+// entered for the YJ-21 belonged to it; the YJ-21 is the air-launched weapon, has no published
+// range, and is not in play.
+asm(CN, 'CN_ASM_YJ20', { vls: true });
 asm(CN, 'CN_ASM_MOSKIT');
 asm(CN, 'CN_ASM_3M54E');
 asm(CN, 'CN_ASM_KD88');
@@ -365,7 +368,7 @@ plat('CN_CV_SHANDONG', 'CV', CVM, { hvu: true, modelAxes: CVAXES });
 plat('CN_CV_FUJIAN', 'CV', CVM, { hvu: true, modelAxes: CVAXES });
 const AESA_FC = (n, set) => ({ fc: n, fcBasis: `the class entry gives no channel count. ${set} is a four-face active array; ${n} simultaneous engagements is the figure the game credits to a ship of this generation, the same footing as an Aegis destroyer` });
 plat('CN_CG_055', 'CG', BIG, {
-  vls: { CN_SAM_HHQ9B: 64, CN_ASM_YJ18: 24, CN_ASBM_YJ21: 8, CN_ASW_YU8: 8, why: 'load-out mix is not public; an analyst-typical fleet-action load using 104 of the 112 cells. The other 8 hold land-attack missiles, which the game does not model' },
+  vls: { CN_SAM_HHQ9B: 64, CN_ASM_YJ18: 24, CN_ASM_YJ20: 8, CN_ASW_YU8: 8, why: 'load-out mix is not public; an analyst-typical fleet-action load using 104 of the 112 cells. The other 8 hold land-attack missiles, which the game does not model' },
   counts: { CN_GUN_PJ38: [1, 'one mount (class entry)'], CN_CIWS_1130: [1, 'one mount (class entry)'] },
   ...AESA_FC(12, 'Type 346B'),
 });

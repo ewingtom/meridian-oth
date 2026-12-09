@@ -143,7 +143,7 @@ export const GEN_WEAPONS = {
     "range": 1000000,
     "cruiseAlt": 28000,
     "terminalAlt": 400,
-    "speed": 2020,
+    "speed": 1782,
     "terminalSpeed": 1700,
     "seekerRange": 60000,
     "seekerWidth": 24000,
@@ -360,7 +360,7 @@ export const GEN_WEAPONS = {
     "range": 2000000,
     "cruiseAlt": 30000,
     "terminalAlt": 400,
-    "speed": 2970,
+    "speed": 1634,
     "terminalSpeed": 1224,
     "seekerRange": 60000,
     "seekerWidth": 24000,
@@ -463,8 +463,8 @@ export const GEN_WEAPONS = {
     "side": "RED",
     "nation": "RU",
     "ref": "RU_SAM_SHTIL1",
-    "nato": "SA-N-7C Gollum",
-    "range": 50000,
+    "nato": "SA-N-12 Grizzly",
+    "range": 45000,
     "speed": 1440,
     "seekerRange": 20000,
     "rcs": 0.05,
@@ -547,7 +547,7 @@ export const GEN_WEAPONS = {
     "ref": "RU_SAM_IGLA_GIBKA",
     "nato": "SA-N-10 Grouse",
     "range": 5200,
-    "speed": 608,
+    "speed": 544,
     "seekerRange": 5200,
     "rcs": 0.05,
     "pkSingle": 0.71,
@@ -1072,7 +1072,7 @@ export const GEN_WEAPONS = {
     "rcs": 0.58,
     "stealth": 1.2,
     "pkTerminal": 0.72,
-    "warhead": 300,
+    "warhead": 210,
     "datalink": false,
     "discriminates": true,
     "cyclesToFire": 3,
@@ -1113,8 +1113,8 @@ export const GEN_WEAPONS = {
     "range": 110000,
     "cruiseAlt": 20000,
     "terminalAlt": 400,
-    "speed": 1040,
-    "terminalSpeed": 1040,
+    "speed": 891,
+    "terminalSpeed": 891,
     "seekerRange": 25000,
     "seekerWidth": 10000,
     "rcs": 0.26,
@@ -1127,29 +1127,29 @@ export const GEN_WEAPONS = {
     "passive": true,
     "blurb": "5 ramjet weapon whose purpose in a naval scenario is to force surface-to-air missile radars - afloat or ashore - to shut down or be hit, opening the way for subsonic YJ-83K and bomber-launched missiles. Confirmed carriers in the sources opened are the Su-30MKK/MK2 (a photographed pair on a PLAAF Su-30MKK; the type is not in the roster, hence the coined id CN_FTR_SU30MKK) and the J-15 (a Janes report of PLANAF J-15s armed with KD-88 and YJ-91, and the Wikipedia J-15 armament list)."
   },
-  "CN_ASBM_YJ21": {
-    "id": "CN_ASBM_YJ21",
-    "name": "YJ-21 air-launched hypersonic anti-ship ballistic missile (KD-21)",
+  "CN_ASM_YJ20": {
+    "id": "CN_ASM_YJ20",
+    "name": "YJ-20 ship-launched hypersonic anti-ship ballistic missile",
     "category": "ASM",
     "side": "RED",
     "nation": "CN",
-    "ref": "CN_ASBM_YJ21",
-    "range": 1500000,
+    "ref": "CN_ASM_YJ20",
+    "range": 1000000,
     "cruiseAlt": 30000,
     "terminalAlt": 400,
     "speed": 1782,
-    "terminalSpeed": 3400,
+    "terminalSpeed": 3060,
     "seekerRange": 40000,
     "seekerWidth": 16000,
     "rcs": 0.5,
     "stealth": 1.12,
     "pkTerminal": 0.8,
     "warhead": 200,
-    "datalink": false,
+    "datalink": true,
     "discriminates": true,
     "cyclesToFire": 3,
     "vls": true,
-    "blurb": "An H-6K-carried air-launched ballistic missile that gives the bomber force a hypersonic anti-ship (and land-attack) weapon. Load: two seen on centre-wing pylons in operational imagery (The War Zone, 2025), four per H-6K reported as the maximum (Wikipedia)."
+    "blurb": "WHAT IT IS: the PLAN's ship-launched \"carrier killer\" - a solid-fuel hypersonic anti-ship missile fired from the same universal VLS cells that hold HHQ-9, YJ-18, CJ-10 and ASW missiles, giving destroyers and cruisers an organic 1,000 km-class anti-ship ballistic shot that does not depend on the Rocket Force. A secondary land-attack role against fixed targets is considered likely."
   },
   "CN_ASM_MOSKIT": {
     "id": "CN_ASM_MOSKIT",
@@ -1173,7 +1173,7 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": true,
     "cyclesToFire": 3,
-    "blurb": "STATUS IN CHINA: withdrawn. The mid-life modernisation of the four Sovremenny-class destroyers removes the Moskit and puts eight Chinese YJ-12 supersonic missiles in the same two quadruple launcher positions: Hangzhou completed in late 2019, Fuzhou was back in service by March 2022 (Global Times: eight YJ-12 replaced the original eight P-270), and the 956EM Taizhou was unveiled after refit on 24 April 2026 with YJ-12 in place of Moskit (Army Recognition)."
+    "blurb": "STATUS IN CHINA: being withdrawn. The mid-life modernisation of the four Sovremenny-class destroyers removes the Moskit and puts eight Chinese YJ-12 supersonic missiles in the same two quadruple launcher positions: Hangzhou completed in late 2019, Fuzhou was back in service by March 2022 (Global Times: eight YJ-12 replaced the original eight P-270), and the 956EM Taizhou was unveiled after refit on 24 April 2026 with YJ-12 in place of Moskit (Army Recognition)."
   },
   "CN_ASM_3M54E": {
     "id": "CN_ASM_3M54E",
@@ -1187,7 +1187,7 @@ export const GEN_WEAPONS = {
     "cruiseAlt": 20,
     "terminalAlt": 5,
     "speed": 272,
-    "terminalSpeed": 850,
+    "terminalSpeed": 986,
     "seekerRange": 40000,
     "seekerWidth": 16000,
     "rcs": 0.57,
@@ -1239,7 +1239,7 @@ export const GEN_WEAPONS = {
     "guidance": "TVM",
     "cyclesToFire": 1,
     "vls": true,
-    "blurb": "ROLE: the PLAN's first indigenous area-defence missile; with the Type 346 'Dragon Eye' phased array it made the Type 052C the first Chinese surface combatant with real fleet air defence (Wertheim). Six ships, 48 rounds each (Naval Technology; Wikipedia)."
+    "blurb": "ROLE: the PLAN's first indigenous area-defence missile; with the Type 346 'Dragon Eye' phased array it made the Type 052C the first Chinese surface combatant with real fleet air defence (Wertheim). Six ships (Wikipedia; Naval Technology's older page still says two), 48 rounds each (Naval Technology; Wikipedia)."
   },
   "CN_SAM_HHQ9B": {
     "id": "CN_SAM_HHQ9B",
@@ -1248,7 +1248,7 @@ export const GEN_WEAPONS = {
     "side": "RED",
     "nation": "CN",
     "ref": "CN_SAM_HHQ9B",
-    "range": 200000,
+    "range": 150000,
     "speed": 1920,
     "seekerRange": 30000,
     "rcs": 0.12,
@@ -1367,7 +1367,7 @@ export const GEN_WEAPONS = {
     "side": "RED",
     "nation": "CN",
     "ref": "CN_AAM_PL15",
-    "nato": "CH-AA-10",
+    "nato": "CH-AA-10 Abaddon",
     "range": 200000,
     "speed": 1600,
     "seekerRange": 30000,
@@ -1386,7 +1386,7 @@ export const GEN_WEAPONS = {
     "side": "RED",
     "nation": "CN",
     "ref": "CN_AAM_PL12",
-    "nato": "CH-AA-7A",
+    "nato": "CH-AA-7 Adze",
     "range": 70000,
     "speed": 1280,
     "seekerRange": 20000,
@@ -1405,6 +1405,7 @@ export const GEN_WEAPONS = {
     "side": "RED",
     "nation": "CN",
     "ref": "CN_AAM_PL10",
+    "nato": "CH-AA-9",
     "range": 20000,
     "speed": 900,
     "seekerRange": 12000,
@@ -1965,7 +1966,7 @@ export const GEN_WEAPONS = {
     "rate": 3.67,
     "shellSpeed": 1035,
     "pkSingle": 0.2,
-    "blurb": "Main gun of both littoral combat ship variants (one each), the Coast Guard's Legend- and Heritage-class cutters, and the planned gun of the Constellation-class frigate (NavWeaps lists the class; it is building, not in service). Its value is rate of fire and the 3P round: each shell carries thousands of tungsten pellets and can be set for proximity or air-burst against missiles, aircraft, UAVs and boat swarms, with two ammunition types selectable instantly from the dual feed."
+    "blurb": "Main gun of both littoral combat ship variants (one each), the Coast Guard's Legend- and Heritage-class cutters, and the planned gun of the Constellation-class frigate (NavWeaps lists the class; the programme was cut on 25 November 2025 to the first two ships, FFG-62 under construction with commissioning planned for 2029 and FFG-63 awarded, so none is in service in 2026 - Wikipedia). Its value is rate of fire and the 3P round: each shell carries thousands of tungsten pellets and can be set for proximity or air-burst against missiles, aircraft, UAVs and boat swarms, with two ammunition types selectable instantly from the dual feed."
   },
   "NULKA": {
     "id": "NULKA",
@@ -2303,7 +2304,7 @@ export const GEN_PLATFORMS = {
         "emits": true,
         "scan": 4,
         "id": "30N6",
-        "name": "30N6E-series (Tomb Stone) S-300FM Fort-M fire-control radar",
+        "name": "30N6E-series (Tomb Stone Mod) S-300FM Fort-M fire-control radar",
         "ref": "RU_RADAR_30N6",
         "height": 42,
         "refRange": 200000,
@@ -2314,7 +2315,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "fireControl": true,
-        "fingerprint": "S-300FM TOMB STONE"
+        "fingerprint": "S-300FM TOMB STONE MOD"
       },
       {
         "mode": "ACTIVE",
@@ -2577,7 +2578,7 @@ export const GEN_PLATFORMS = {
         "emits": true,
         "scan": 4,
         "id": "30N6",
-        "name": "30N6E-series (Tomb Stone) S-300FM Fort-M fire-control radar",
+        "name": "30N6E-series (Tomb Stone Mod) S-300FM Fort-M fire-control radar",
         "ref": "RU_RADAR_30N6",
         "height": 42,
         "refRange": 200000,
@@ -2588,7 +2589,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "fireControl": true,
-        "fingerprint": "S-300FM TOMB STONE"
+        "fingerprint": "S-300FM TOMB STONE MOD"
       },
       {
         "mode": "ACTIVE",
@@ -3899,9 +3900,9 @@ export const GEN_PLATFORMS = {
         "name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
         "ref": "RU_RADAR_POZITIV",
         "height": 28,
-        "refRange": 128000,
-        "refAir": 112640,
-        "emitPower": 0.55,
+        "refRange": 80000,
+        "refAir": 70400,
+        "emitPower": 0.4,
         "domains": [
           "SURFACE",
           "AIR",
@@ -4424,7 +4425,7 @@ export const GEN_PLATFORMS = {
       {
         "id": "RU_SAM_REDUT_9M96",
         "count": 16,
-        "launcher": "16-cell Redut VLS on the forecastle"
+        "launcher": "16-cell Redut VLS aft"
       },
       {
         "id": "RU_TORP_PAKETNK",
@@ -4487,9 +4488,9 @@ export const GEN_PLATFORMS = {
         "name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
         "ref": "RU_RADAR_POZITIV",
         "height": 15,
-        "refRange": 128000,
-        "refAir": 112640,
-        "emitPower": 0.55,
+        "refRange": 80000,
+        "refAir": 70400,
+        "emitPower": 0.4,
         "domains": [
           "SURFACE",
           "AIR",
@@ -4612,9 +4613,9 @@ export const GEN_PLATFORMS = {
         "name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
         "ref": "RU_RADAR_POZITIV",
         "height": 14,
-        "refRange": 128000,
-        "refAir": 112640,
-        "emitPower": 0.55,
+        "refRange": 80000,
+        "refAir": 70400,
+        "emitPower": 0.4,
         "domains": [
           "SURFACE",
           "AIR",
@@ -5082,9 +5083,9 @@ export const GEN_PLATFORMS = {
         "name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
         "ref": "RU_RADAR_POZITIV",
         "height": 24,
-        "refRange": 128000,
-        "refAir": 112640,
-        "emitPower": 0.55,
+        "refRange": 80000,
+        "refAir": 70400,
+        "emitPower": 0.4,
         "domains": [
           "SURFACE",
           "AIR",
@@ -5193,9 +5194,9 @@ export const GEN_PLATFORMS = {
         "name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
         "ref": "RU_RADAR_POZITIV",
         "height": 29,
-        "refRange": 128000,
-        "refAir": 112640,
-        "emitPower": 0.55,
+        "refRange": 80000,
+        "refAir": 70400,
+        "emitPower": 0.4,
         "domains": [
           "SURFACE",
           "AIR",
@@ -7504,7 +7505,7 @@ export const GEN_PLATFORMS = {
         "ref": "CN_RADAR_382",
         "height": 64,
         "refRange": 300000,
-        "refAir": 200000,
+        "refAir": 130000,
         "emitPower": 1,
         "domains": [
           "SURFACE",
@@ -7626,7 +7627,7 @@ export const GEN_PLATFORMS = {
         "ref": "CN_RADAR_382",
         "height": 64,
         "refRange": 300000,
-        "refAir": 200000,
+        "refAir": 130000,
         "emitPower": 1,
         "domains": [
           "SURFACE",
@@ -7935,7 +7936,7 @@ export const GEN_PLATFORMS = {
     ],
     "weapons": [
       {
-        "id": "CN_ASBM_YJ21",
+        "id": "CN_ASM_YJ20",
         "count": 8,
         "launcher": "GJB 5860-2006 universal VLS"
       },
@@ -8284,6 +8285,25 @@ export const GEN_PLATFORMS = {
         "type": "RADAR",
         "emits": true,
         "scan": 4,
+        "id": "368",
+        "name": "H/LJQ-368 X-band AESA (Type 054B)",
+        "ref": "CN_RADAR_368",
+        "height": 29,
+        "refRange": 250000,
+        "refAir": 220000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-368"
+      },
+      {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
         "id": "366",
         "name": "Type 366 over-the-horizon targeting radar (Band Stand)",
         "ref": "CN_RADAR_366",
@@ -8339,7 +8359,7 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM7",
+        "id": "ESM8",
         "name": "ESM intercept",
         "height": 31,
         "sensitivity": 0.9,
@@ -8396,7 +8416,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO8",
+        "id": "EO9",
         "name": "Lookouts / optical directors",
         "height": 25,
         "refRange": 25000,
@@ -9022,7 +9042,7 @@ export const GEN_PLATFORMS = {
         "ref": "CN_RADAR_382",
         "height": 32,
         "refRange": 300000,
-        "refAir": 200000,
+        "refAir": 130000,
         "emitPower": 1,
         "domains": [
           "SURFACE",
@@ -9190,7 +9210,7 @@ export const GEN_PLATFORMS = {
         "ref": "CN_RADAR_382",
         "height": 28,
         "refRange": 300000,
-        "refAir": 200000,
+        "refAir": 130000,
         "emitPower": 1,
         "domains": [
           "SURFACE",
@@ -9420,11 +9440,30 @@ export const GEN_PLATFORMS = {
         "fingerprint": "NOT PUBLISHED (NEW-TYPE S-BAND DUAL-FACE ROTATING ACTIVE PHASED ARRAY ON THE TYPE 054B FORWARD INTEGRATED MAST)"
       },
       {
+        "mode": "ACTIVE",
+        "type": "RADAR",
+        "emits": true,
+        "scan": 4,
+        "id": "368",
+        "name": "H/LJQ-368 X-band AESA (Type 054B)",
+        "ref": "CN_RADAR_368",
+        "height": 26,
+        "refRange": 250000,
+        "refAir": 220000,
+        "emitPower": 0.88,
+        "domains": [
+          "SURFACE",
+          "AIR",
+          "MISSILE"
+        ],
+        "fingerprint": "H/LJQ-368"
+      },
+      {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM1",
+        "id": "ESM2",
         "name": "ESM intercept",
         "height": 28,
         "sensitivity": 0.9,
@@ -9439,7 +9478,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO2",
+        "id": "EO3",
         "name": "Lookouts / optical directors",
         "height": 22,
         "refRange": 24000,
@@ -9729,7 +9768,7 @@ export const GEN_PLATFORMS = {
         "ref": "CN_RADAR_382",
         "height": 48,
         "refRange": 300000,
-        "refAir": 200000,
+        "refAir": 130000,
         "emitPower": 1,
         "domains": [
           "SURFACE",
@@ -11567,7 +11606,7 @@ export const GEN_PLATFORMS = {
     "cruiseSpeed": 355,
     "maxAlt": 20000,
     "cruiseAlt": 14000,
-    "endurance": 14085,
+    "endurance": 9507,
     "rcs": 0.09,
     "acoustic": 0,
     "hp": 10,
@@ -12155,13 +12194,13 @@ export const GEN_PLATFORMS = {
     "length": 337,
     "beam": 40.8,
     "draft": 12,
-    "displacement": 100000,
+    "displacement": 101600,
     "crew": 4540,
     "maxSpeed": 15.4,
     "mastHeight": 64,
     "rcs": 52000,
     "acoustic": 1.9,
-    "hp": 420,
+    "hp": 424,
     "accelTime": 131,
     "turnRate": 0.026,
     "model": "carrier_cvn",
@@ -12276,13 +12315,13 @@ export const GEN_PLATFORMS = {
     "length": 332.8,
     "beam": 40.8,
     "draft": 11.3,
-    "displacement": 100000,
+    "displacement": 101600,
     "crew": 5680,
     "maxSpeed": 15.4,
     "mastHeight": 73,
     "rcs": 52000,
     "acoustic": 1.9,
-    "hp": 420,
+    "hp": 424,
     "accelTime": 131,
     "turnRate": 0.026,
     "model": "carrier_cvn",
@@ -12603,7 +12642,7 @@ export const GEN_PLATFORMS = {
       {
         "id": "US_ASM_MST",
         "count": 16,
-        "launcher": "Mk 41 Vertical Launching System"
+        "launcher": "Mk 41 VLS"
       },
       {
         "id": "HARPOON",
@@ -12809,7 +12848,7 @@ export const GEN_PLATFORMS = {
       {
         "id": "US_ASM_MST",
         "count": 16,
-        "launcher": "Mk 41 Vertical Launching System"
+        "launcher": "Mk 41 VLS"
       },
       {
         "id": "US_SAM_SM6",
@@ -12980,7 +13019,7 @@ export const GEN_PLATFORMS = {
       {
         "id": "US_ASM_MST",
         "count": 12,
-        "launcher": "Mk 41 Vertical Launching System"
+        "launcher": "Mk 41 VLS"
       },
       {
         "id": "HARPOON",
@@ -13996,7 +14035,7 @@ export const GEN_PLATFORMS = {
       },
       {
         "id": "CIWS",
-        "count": 2,
+        "count": 3,
         "launcher": "Mk 15 Phalanx mounts"
       },
       {
@@ -14447,25 +14486,23 @@ export const GEN_PLATFORMS = {
         "type": "RADAR",
         "emits": true,
         "scan": 4,
-        "id": "SPS67",
-        "name": "AN/SPS-67(V) surface search radar / AN/SPS-73(V)",
-        "ref": "US_RADAR_SPS67",
+        "id": "NAV",
+        "name": "Navigation radar",
         "height": 37,
-        "refRange": 104100,
-        "emitPower": 0.48,
+        "refRange": 40000,
+        "emitPower": 0.15,
         "domains": [
-          "SURFACE",
-          "MISSILE"
+          "SURFACE"
         ],
         "navRadar": true,
-        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+        "fingerprint": "COMMERCIAL NAV RADAR"
       },
       {
         "mode": "PASSIVE",
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM1",
+        "id": "ESM0",
         "name": "ESM intercept",
         "height": 45,
         "sensitivity": 0.9,
@@ -14480,7 +14517,7 @@ export const GEN_PLATFORMS = {
         "type": "VISUAL",
         "emits": false,
         "scan": 2,
-        "id": "EO2",
+        "id": "EO1",
         "name": "Lookouts / optical directors",
         "height": 36,
         "refRange": 26000,
@@ -14734,13 +14771,15 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM3",
-        "name": "ESM mast",
+        "id": "BLQ10",
+        "name": "AN/BLQ-10 submarine ESM",
+        "ref": "US_ESM_BLQ10",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
       },
@@ -14848,13 +14887,15 @@ export const GEN_PLATFORMS = {
         "type": "ESM",
         "emits": false,
         "scan": 1,
-        "id": "ESM2",
-        "name": "ESM mast",
+        "id": "BLQ10",
+        "name": "AN/BLQ-10 submarine ESM",
+        "ref": "US_ESM_BLQ10",
         "height": 6,
-        "sensitivity": 0.95,
+        "sensitivity": 1,
         "domains": [
           "SURFACE",
-          "AIR"
+          "AIR",
+          "MISSILE"
         ],
         "needsShallow": true
       },
@@ -16043,6 +16084,14 @@ export const GEN_HULL_NAMES = {
     [
       "ANQING",
       "110"
+    ],
+    [
+      "HARBIN",
+      "181"
+    ],
+    [
+      "ZHUHAI",
+      "183"
     ]
   ],
   "CN_DDG_052D": [
@@ -16187,6 +16236,10 @@ export const GEN_HULL_NAMES = {
     [
       "TONGCHUAN",
       "177"
+    ],
+    [
+      "XINYANG",
+      "111"
     ]
   ],
   "CN_DDG_052C": [
@@ -16529,6 +16582,10 @@ export const GEN_HULL_NAMES = {
     [
       "CHANGCHENG 346",
       "346"
+    ],
+    [
+      "CHANGCHENG 347",
+      "347"
     ]
   ],
   "CN_SSK_KILO": [
@@ -17474,10 +17531,6 @@ export const GEN_HULL_NAMES = {
     ]
   ],
   "US_SSN_VIRGINIA_V": [
-    [
-      "OKLAHOMA",
-      "SSN-802"
-    ],
     [
       "BARB",
       "SSGN-804"

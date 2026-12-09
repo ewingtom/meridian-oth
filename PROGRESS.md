@@ -201,3 +201,13 @@ Findings that recur across lenses:
 - "Run It Again" throws away the seed, and the simulation is not deterministic (wall-clock step, fixed combat dice), so the same fight cannot be replayed or varied by one assumption.
 - The default path puts a newcomer into the full problem at 4x speed; each scenario's `difficulty` text is never shown.
 - Missile cells are refilled at sea in 20 minutes, against the open record.
+
+### 2026-12-08, late — database fixes applied; game data rebuilt; action plan
+
+**Database.** Every file has now been judged by an independent agent, and the judge's findings have been applied to 66 of 67 files (each judge report ends with a "Resolution" section saying what was accepted, recorded as a range, or rejected). The one exception is `ru/platforms.aircraft.3.json`: its fix pass was stopped by the model safety filter, so its findings are in `data/navaldb/judge/ru.platforms.aircraft.3.md` and have **not** been applied. Totals after fixes: 583 entries, 6,371 figures (908 high confidence, 2,038 medium, 3,425 low), validator 0 errors.
+
+**Game data rebuilt from the corrected database.** 0 errors in `game-data-check`; every scenario plays headless against both navies; the game builds. One correction reached the game directly: the judge found that the range entered for the Chinese YJ-21 belonged to the ship-launched YJ-20 (the YJ-21 is the air-launched weapon and has no published range). The Type 055 now carries the YJ-20, and the YJ-21 is out of play.
+
+**Not done on the database:** the country-level consistency check, the integration judge (game values against the database), research for systems that ships reference but no file defines (207 cross-reference warnings), and merging the chunk files into one file per category.
+
+**Action plan** (`docs/ACTION-PLAN.md`): 32 suggested changes drawn from the review against comparable games, ordered from most to least rework (3 large, 9 medium, 20 small), with a separate suggested build order and four decisions for the owner.
