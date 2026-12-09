@@ -8,12 +8,12 @@
     "beam": { "transom": 0.82, "max_from": 0.3, "max_to": 0.6, "stern_pow": 2.0, "bow_pow": 2.0 },
     "flare": 0.34, "rake_bow": 11.0, "rake_stern": 0.8, "boot": 0.8,
     "knuckle": [4.8, 0.6],
-    "sonar_dome": { "t": 0.93, "r": 2.8, "len": 9.0, "proud": -0.3 }
+    "sonar_dome": { "t": 0.93, "r": 2.8, "len": 12.0, "proud": 0.8 }
   },
   "blocks": [
-    { "id": "hangar", "t": [0.225, 0.335], "w": 17.6, "w_top": 16.2, "h": 6.8, "rake_a": 0.4,
+    { "id": "hangar", "t": [0.225, 0.335], "w": 19.0, "w_top": 17.6, "h": 6.8, "rake_a": 0.4,
       "doors": [{ "face": "aft", "w": 6.4, "h": 5.4, "y": 4.1, "z": 0 }, { "face": "aft", "w": 6.4, "h": 5.4, "y": -4.1, "z": 0 }] },
-    { "id": "main_aft", "t": [0.335, 0.44], "w": 17.6, "w_top": 16.8, "h": 3.0, "walk": true },
+    { "id": "main_aft", "t": [0.335, 0.44], "w": 19.0, "w_top": 18.2, "h": 3.0, "walk": true },
     { "id": "core", "t": [0.44, 0.53], "w": 11.0, "w_top": 10.6, "h": 3.0 },
     { "id": "main_fwd", "t": [0.53, 0.67], "w": 17.6, "w_f": 14.6, "w_top": 16.8, "h": 3.0, "rake_f": 1.0, "walk": true },
     { "id": "funnel_base", "t": [0.435, 0.535], "on": "main_aft", "w": 17.2, "w_top": 15.4, "h": 3.2, "walk": true },
@@ -26,18 +26,19 @@
     { "type": "vls", "t": 0.7175, "on": "vls_fwd", "rows": 8, "cols": 8, "cell": 0.85, "gap": 0.15, "group": 4, "group_gap": 0.4, "raise": 0.1 },
     { "type": "ciws", "style": "1130", "t": 0.656, "on": "main_fwd" },
 
-    { "type": "array_face", "t": 0.6284, "on": "main_fwd", "lift": 3.0, "y": 5.68, "mirror": true, "yaw": 45, "w": 5.2, "h": 6.0, "tilt": 12.0, "cut": 0.5 },
-    { "type": "array_face", "t": 0.5491, "on": "main_fwd", "lift": 3.0, "y": 5.68, "mirror": true, "yaw": 135, "w": 5.2, "h": 6.0, "tilt": 9.1, "cut": 0.5 },
+    { "type": "array_face", "t": 0.6284, "on": "main_fwd", "lift": 3.0, "y": 5.68, "mirror": true, "yaw": 45, "w": 6.0, "h": 7.0, "tilt": 12.0, "cut": 0.5 },
+    { "type": "array_face", "t": 0.5491, "on": "main_fwd", "lift": 3.0, "y": 5.68, "mirror": true, "yaw": 135, "w": 6.0, "h": 7.0, "tilt": 9.1, "cut": 0.5 },
     { "type": "box", "t": 0.6366, "on": "main_fwd", "lift": 8.7, "l": 0.14, "w": 6.0, "h": 1.2, "pitch": 9.3, "mat": "Glass" },
 
-    { "type": "tower", "t": 0.588, "on": "bridge", "h": 15.0, "w": 9.0, "l": 10.0, "taper": 0.4, "faces": { "at": 0.55, "w": 3.0, "h": 3.0 }, "platforms": [[0.82, 0.4]], "pole": 4.5 },
-    { "type": "dome", "t": 0.588, "on": "bridge", "lift": 15.0, "r": 1.3, "ped": 1.0, "drum": 0.9 },
+    { "type": "tower", "t": 0.588, "on": "bridge", "h": 15.0, "w": 9.0, "l": 10.0, "taper": 0.5, "faces": { "at": 0.55, "w": 3.0, "h": 3.0 }, "platforms": [[0.82, 0.4]] },
+    { "type": "dome", "t": 0.588, "on": "bridge", "lift": 15.0, "r": 1.5, "ped": 2.0, "drum": 1.0 },
+    { "type": "pole", "t": 0.588, "on": "bridge", "lift": 18.4, "h": 2.5, "r": 0.15 },
     { "type": "radar_bar", "t": 0.6, "on": "bridge", "lift": 12.55, "w": 2.4, "ped": 0.6 },
     { "type": "ball", "t": 0.552, "on": "bridge", "y": 4.2, "mirror": true, "r": 0.7, "ped": 0.8 },
-    { "type": "box", "t": 0.588, "on": "bridge", "lift": 13.1, "y": 1.9, "mirror": true, "l": 1.2, "w": 0.9, "h": 1.4, "mat": "Radome" },
+    { "type": "box", "t": 0.588, "on": "bridge", "lift": 13.1, "y": 2.5, "mirror": true, "l": 1.2, "w": 0.9, "h": 1.4, "mat": "Radome" },
     { "type": "whips", "t": 0.515, "on": "funnel_base", "y": 6.6, "mirror": true, "n": 2, "h": 9, "gap": 2.5 },
 
-    { "type": "funnel", "t": 0.482, "on": "funnel_base", "l": 13.0, "w": 10.0, "h": 9.5, "rake": 1.2, "taper": 0.72, "cap": 1.0, "uptakes": [-2.5, 2.5] },
+    { "type": "funnel", "t": 0.492, "on": "funnel_base", "l": 13.0, "w": 10.0, "h": 9.5, "rake": 1.2, "taper": 0.72, "cap": 1.0, "uptakes": [-2.5, 2.5] },
     { "type": "boat", "t": 0.485, "y": 7.4, "mirror": true, "l": 7.5, "w": 2.6, "lift": 0.3 },
     { "type": "ball", "t": 0.445, "on": "funnel_base", "y": 5.8, "mirror": true, "r": 1.0, "ped": 1.2 },
 
@@ -45,9 +46,10 @@
     { "type": "box", "t": 0.355, "on": "main_aft", "y": 7.2, "mirror": true, "l": 1.4, "w": 1.6, "h": 1.0, "mat": "DarkMetal" },
     { "type": "box", "t": 0.425, "on": "main_aft", "y": 7.2, "mirror": true, "l": 1.4, "w": 1.6, "h": 1.0, "mat": "DarkMetal" },
 
-    { "type": "pole", "t": 0.322, "on": "hangar", "h": 7.0, "r": 0.25, "yards": [[0.7, 4.0]] },
+    { "type": "pole", "t": 0.322, "on": "hangar", "h": 4.0, "r": 0.2 },
     { "type": "ball", "t": 0.318, "on": "hangar", "y": 5.6, "mirror": true, "r": 0.9, "ped": 1.0 },
-    { "type": "ciws", "style": "ram", "cells": 24, "t": 0.285, "on": "hangar", "yaw": 180 },
+    { "type": "box", "t": 0.285, "on": "hangar", "l": 3.6, "w": 3.4, "h": 1.0 },
+    { "type": "ciws", "style": "ram", "cells": 24, "t": 0.285, "on": "hangar", "lift": 1.0, "yaw": 180 },
 
     { "type": "helipad", "t": 0.11, "r": 6.0 },
     { "type": "box", "t": 0.003, "z": 2.0, "l": 0.2, "w": 5.0, "h": 3.5, "mat": "DarkMetal" },

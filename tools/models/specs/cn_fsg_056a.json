@@ -3,7 +3,7 @@
  "also": [
   "CN_FSG_056"
  ],
- "basis": "Dimensions from the database entry (90 m x 11.14 m x 4.0 m). Layout from published photographs and profile drawings of the Type 056/056A, as remembered (Wikipedia only confirms the YJ-83 pairs are amidships and there is no hangar): long forecastle with a bow bulwark and the single 76 mm H/PJ-26 well forward; a slab-sided stealthy superstructure running flush with the hull sides from abaft the gun to the start of the flight deck; a two-level faceted bridge carrying the Type 347G director and a short enclosed pyramidal mast topped by the Type 360 search radar; the two twin YJ-83 canister launchers cross-deck in a well amidships between the mast block and the funnel; a low angular funnel; H/PJ-17 30 mm mounts either side; the 8-cell HHQ-10 box launcher facing aft on the after end of the superstructure over a long open flight deck; the 056A's VDS gantry in the transom.",
+ "basis": "Dimensions from the database entry (90 m x 11.14 m x 4.0 m). Layout from published photographs and profile drawings of the Type 056/056A, as remembered (Wikipedia only confirms the YJ-83 pairs are amidships and there is no hangar): long forecastle with a bow bulwark and the single 76 mm H/PJ-26 well forward; a slab-sided stealthy superstructure running flush with the hull sides from abaft the gun to the start of the flight deck; a two-level faceted bridge carrying the Type 347G director and a short enclosed pyramidal mast topped by the Type 360 search radar; the two twin YJ-83 canister launchers cross-deck in a well amidships between the mast block and the funnel; a low angular funnel; H/PJ-17 30 mm mounts either side of the after deckhouse abaft the funnel; RHIBs in open side bays under the funnel casing; the 8-cell HHQ-10 box launcher facing aft on the after end of the superstructure over a long open flight deck; the 056A's VDS handled through a transom door under the flight deck.",
  "hull": {
   "L": 90.0,
   "B": 11.14,
@@ -57,7 +57,7 @@
   {
    "id": "main",
    "t": [
-    0.3,
+    0.44,
     0.715
    ],
    "w": 10.8,
@@ -67,6 +67,29 @@
    "rake_f": 0.9,
    "walk": true,
    "rake_a": 0.6
+  },
+  {
+   "id": "main_a",
+   "t": [
+    0.3,
+    0.37
+   ],
+   "w": 10.8,
+   "w_top": 10.0,
+   "h": 2.6,
+   "rake_a": 0.6,
+   "walk": true
+  },
+  {
+   "id": "boat_bay",
+   "t": [
+    0.37,
+    0.44
+   ],
+   "w": 6.4,
+   "w_top": 6.2,
+   "h": 2.6,
+   "mat": "Super"
   },
   {
    "id": "bridge1",
@@ -117,10 +140,10 @@
     0.345
    ],
    "on": "main",
-   "w": 3.6,
-   "w_top": 3.2,
-   "h": 1.0,
-   "rake_a": 0.3
+   "w": 3.8,
+   "w_top": 3.4,
+   "h": 1.8,
+   "rake_a": 0.2
   }
  ],
  "fittings": [
@@ -149,9 +172,10 @@
    "type": "dome",
    "t": 0.655,
    "on": "bridge",
-   "r": 0.85,
-   "ped": 1.0,
-   "drum": 0.7
+   "r": 0.62,
+   "ped": 0.9,
+   "drum": 0.8,
+   "mat": "Super"
   },
   {
    "type": "tower",
@@ -196,8 +220,8 @@
   },
   {
    "type": "gun",
-   "t": 0.535,
-   "on": "main",
+   "t": 0.352,
+   "on": "main_a",
    "y": 3.7,
    "mirror": true,
    "w": 1.7,
@@ -243,7 +267,7 @@
    "h": 3.4,
    "rake": 0.9,
    "taper": 0.75,
-   "cap": 0.7
+   "cap": 0.3
   },
   {
    "type": "pole",
@@ -255,13 +279,12 @@
   },
   {
    "type": "boat",
-   "t": 0.385,
-   "on": "main",
-   "y": 3.6,
+   "t": 0.405,
+   "y": 4.35,
    "mirror": true,
    "l": 5.5,
    "w": 2.0,
-   "lift": 0.0
+   "lift": 0.25
   },
   {
    "type": "ciws",
@@ -270,7 +293,7 @@
    "t": 0.322,
    "on": "ram_base",
    "yaw": 180,
-   "elev": 15
+   "elev": 5
   },
   {
    "type": "helipad",
@@ -279,28 +302,18 @@
   },
   {
    "type": "box",
-   "t": 0.015,
-   "l": 1.0,
-   "w": 3.2,
-   "h": 2.2,
-   "mat": "DarkMetal"
+   "t": -0.004,
+   "l": 0.8,
+   "w": 4.0,
+   "h": 2.0,
+   "mat": "DarkMetal",
+   "lift": -2.4
   },
   {
    "type": "pole",
    "t": 0.985,
    "h": 2.5,
    "r": 0.07
-  },
-  {
-   "type": "box",
-   "t": 0.33,
-   "y": 5.42,
-   "mirror": true,
-   "lift": 0.6,
-   "l": 3.0,
-   "w": 0.12,
-   "h": 1.4,
-   "mat": "DarkMetal"
   },
   {
    "type": "whips",

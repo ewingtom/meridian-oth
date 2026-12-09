@@ -1,7 +1,7 @@
 {
   "country": "US",
   "category": "platforms.submarines",
-  "generated": "2026-12-04",
+  "generated": "2026-12-08",
   "entries": [
     {
       "id": "US_SSN_VIRGINIA",
@@ -12,7 +12,7 @@
       "nato_name": null,
       "display_name": "Virginia-class attack submarine (Block I-IV)",
       "variant_modelled": "Block III/IV: Large Aperture Bow array and two 6-round Virginia Payload Tubes. Blocks I/II (SSN-774 to 783) differ only in the bow: spherical sonar array and 12 single-round VLS tubes. Missile count is 12 in every block.",
-      "role": "The US Navy's standard nuclear attack submarine and the numerical core of the SSN force: anti-submarine and anti-surface warfare with Mk 48 heavyweight torpedoes, land attack (and from FY2026 anti-ship strike) with 12 vertically launched Tomahawks, covert ISR, mine warfare and special-operations insertion. Stars and Stripes describes the class as quieter than the Los Angeles class it replaces and able to operate in shallower water.",
+      "role": "The US Navy's standard nuclear attack submarine and the numerical core of the SSN force: anti-submarine and anti-surface warfare with Mk 48 heavyweight torpedoes, land attack with 12 vertically launched Tomahawks (anti-ship Maritime Strike Tomahawk was planned to reach attack submarines in FY2026 per a 2025 Navy statement; fielding is unconfirmed), covert ISR, mine warfare and special-operations insertion. Stars and Stripes describes the class as quieter than the Los Angeles class it replaces and able to operate in shallower water.",
       "status": {
         "in_service": {
           "value": 26,
@@ -239,9 +239,11 @@
           "sources": [
             "fas-dod101-nssn",
             "navaltech-nssn-virginia",
-            "wiki-virginia-class-submarine"
+            "wiki-virginia-class-submarine",
+            "seaforces-virginia-class"
           ],
-          "note": "Submerged. 25 kn is the official declared floor ('25+ knots'), not the true maximum. Wikipedia repeats unofficial reports of up to 35 kn; no reliable public figure for actual top speed exists. A simulation should treat the real value as somewhere above 25 and probably near 30."
+          "note": "Submerged. 25 kn is the official declared floor ('25+ knots submerged', FAS DoD-101; Seaforces also '25+ knots'), NOT the true maximum; value_is_floor=true marks this. Wikipedia repeats unofficial reports of up to 35 kn (the max). No reliable public figure for actual top speed exists, so no point value above 25 is recorded. Note the inconsistency with US_SSN_LA (32 kn) and US_SSN_SEAWOLF (35 kn), which store FAS 'actual' reported figures because FAS publishes one for those classes; it publishes none for Virginia. A simulation should not model Virginia as slower than the Los Angeles class: use a figure between min and max, not the floor.",
+          "value_is_floor": true
         },
         "submerged_speed_kn": {
           "value": 25,
@@ -255,7 +257,8 @@
             "navaltech-nssn-virginia",
             "wiki-virginia-class-submarine"
           ],
-          "note": "Official figure is '25+ kn'; see max_speed_kn."
+          "note": "Official figure is '25+ kn' (a floor; value_is_floor=true); see max_speed_kn.",
+          "value_is_floor": true
         },
         "surfaced_speed_kn": {
           "value": null,
@@ -292,7 +295,8 @@
             "fas-dod101-nssn",
             "wiki-virginia-class-submarine"
           ],
-          "note": "Official figure is only 'greater than 800 ft' (about 240-250 m). Wikipedia repeats an unofficial claim of roughly 490 m. True test depth is classified."
+          "note": "Official figure is only 'greater than 800 ft' (FAS: '800+ ft (250 m)'), a floor marked value_is_floor=true. Wikipedia repeats an unofficial claim of roughly 490 m (max). True test depth is classified. US_SSN_LA stores 290 m from FAS's 950 ft test-depth figure, so this floor should not be read as Virginia being shallower-diving than the Los Angeles class.",
+          "value_is_floor": true
         },
         "endurance_days": {
           "value": null,
@@ -322,13 +326,13 @@
             "unit": "count",
             "min": 25,
             "max": 26,
-            "confidence": "high",
+            "confidence": "medium",
             "estimate": false,
             "sources": [
               "crs-rl32418",
               "wiki-virginia-class-submarine"
             ],
-            "note": "Torpedo-room stowage for tube-launched weapons, in addition to the 12 vertically launched Tomahawks (37 weapons in all per CRS). Naval Technology gives 26, and the FAS design-era page gives 38 total, i.e. 26 + 12."
+            "note": "Torpedo-room stowage for tube-launched weapons, in addition to the 12 vertically launched Tomahawks (37 weapons in all per CRS). Naval Technology gives 26, and the FAS design-era page gives 38 total, i.e. 26 + 12. Confidence aligned with armament[US_TORP_MK48].rounds (medium): CRS says \"about 25\", Naval Technology 26."
           }
         }
       },
@@ -359,13 +363,8 @@
         },
         {
           "sensor_id": "US_SONAR_TB29",
-          "count": 1,
-          "note": "TB-29 series thin-line towed array for long-range passive search (TB-29A per Naval Technology; Wikipedia lists TB-29 or TB-33)."
-        },
-        {
-          "sensor_id": "US_SONAR_TB16",
-          "count": 1,
-          "note": "TB-16 fat-line tactical towed array, being superseded by TB-34 (Wikipedia). Id coined here; roster folds TB-34 into US_SONAR_TB29."
+          "count": 2,
+          "note": "TB-29 series thin-line towed array for long-range passive search (TB-29A per Naval Technology; Wikipedia lists TB-29 or TB-33). Second array: TB-16 fat-line tactical towed array, being superseded by TB-34 (Wikipedia). Both arrays are covered by US_SONAR_TB29, which the roster and us/sensors.2.json define as the TB-29 thin-line and TB-16/TB-34 fat-line family (count 2 = one thin line + one fat line)."
         },
         {
           "sensor_id": "US_ESM_BLQ10",
@@ -376,11 +375,6 @@
           "sensor_id": "US_EO_MK20",
           "count": 2,
           "note": "Two AN/BVS-1 non-hull-penetrating photonics masts (low-light TV, thermal imager, laser rangefinder, integrated ESM array). Roster bundles AN/BVS-1 under this id."
-        },
-        {
-          "sensor_id": "US_RADAR_BPS16",
-          "count": 1,
-          "note": "AN/BPS-16(V)4 I-band navigation/surface-search radar on a mast. Id coined here."
         }
       ],
       "armament": [
@@ -429,7 +423,7 @@
             "sources": [],
             "note": "Share of Maritime Strike Tomahawk within the 12 cells is not public."
           },
-          "note": "A Navy spokesperson said in 2025 that Maritime Strike Tomahawk (Block Va) would reach attack submarines in FY2026 after destroyers (per Wikipedia). Fielding on any specific boat is not confirmed in the sources consulted; treat as available from 2026 with low confidence."
+          "note": "PLANNED, FIELDING UNCONFIRMED. A Navy spokesperson said in 2025 that Maritime Strike Tomahawk (Block Va) would reach attack submarines in FY2026 after destroyers (per Wikipedia). Fielding on any specific boat is not confirmed in the sources consulted; treat as available from 2026 with low confidence. us/weapons.strike.1.json does not yet list any submarine in US_ASM_MST.carried_by; the cell-compatibility entry here reflects the planned capability only."
         }
       ],
       "vls": {
@@ -454,9 +448,9 @@
         "typical_loadout_note": "12 Tomahawks is the capacity; the land-attack / maritime-strike split is not public and any mix is an analyst assumption. Naval Technology says the 12 tubes plus the 4 torpedo tubes allow a 16-missile Tomahawk salvo, which presumes tube-launched Tomahawks that the sources consulted do not confirm remain in the US inventory."
       },
       "fire_control": {
-        "note": "AN/BYG-1 combat control system (Naval Technology). AN/WLY-1 acoustic intercept and countermeasures system; one internal reloadable countermeasure launcher and 14 external launchers per the FAS design-era page; ADC Mk 3/4 acoustic decoys (Wikipedia)."
+        "note": "AN/BYG-1 combat control system (Naval Technology). AN/WLY-1 acoustic intercept and countermeasures system; one internal reloadable countermeasure launcher and 14 external launchers per the FAS design-era page; ADC Mk 3/4 acoustic decoys (Wikipedia). NAVIGATION RADAR: AN/BPS-16(V)4 I-band navigation/surface-search radar on a mast. Not listed under sensors because the roster and the us/sensors files have no id for the AN/BPS-15/16 family; add one there before referencing it."
       },
-      "notes": "EMPLOYMENT: the general-purpose SSN - anti-submarine, anti-surface, strike, ISR, mine warfare and special operations. Special-operations fit: an integral nine-man lock-out chamber (Wikipedia, Naval Technology) and provision for a dry deck shelter or swimmer delivery vehicle (FAS). WEAPONS: 25-26 torpedo-room weapons plus 12 Tomahawks, 37 in total (CRS). The four tubes can also launch UGM-84 Harpoon (Wikipedia), but the Navy's 2021 Harpoon re-introduction was aimed at the Los Angeles class and no source consulted confirms Harpoon is carried by Virginias. Design-era sources list mobile mines and UUVs as tube payloads; current mine stocks are not confirmed. BLOCK DIFFERENCES THAT MATTER IN A SIMULATION: Block III+ has the Large Aperture Bow array rather than the sphere and two 6-round payload tubes rather than 12 single tubes; missile count and torpedo armament are unchanged across Blocks I-IV. LIMITATIONS: only four tubes limits salvo size against a submarine or surface group compared with Seawolf's eight; the vertical cells cannot be reloaded at sea; the fleet's real constraint is availability, with long depot-maintenance delays (GAO: more than 15,000 operational SSN days lost FY2016-2025 across the Los Angeles and Virginia classes) and slow construction. Speed and depth figures in this entry are official floors, not true performance.",
+      "notes": "EMPLOYMENT: the general-purpose SSN - anti-submarine, anti-surface, strike, ISR, mine warfare and special operations. Special-operations fit: an integral nine-man lock-out chamber (Wikipedia, Naval Technology) and provision for a dry deck shelter or swimmer delivery vehicle (FAS). WEAPONS: 25-26 torpedo-room weapons plus 12 Tomahawks, 37 in total (CRS). The four tubes can also launch UGM-84 Harpoon (Wikipedia), but the Navy's 2021 Harpoon re-introduction was aimed at the Los Angeles class and no source consulted confirms Harpoon is carried by Virginias. Design-era sources list mobile mines and UUVs as tube payloads; current mine stocks are not confirmed. BLOCK DIFFERENCES THAT MATTER IN A SIMULATION: Block III+ has the Large Aperture Bow array rather than the sphere and two 6-round payload tubes rather than 12 single tubes; missile count and torpedo armament are unchanged across Blocks I-IV. LIMITATIONS: only four tubes limits salvo size against a submarine or surface group compared with Seawolf's eight; the vertical cells cannot be reloaded at sea; the fleet's real constraint is availability, with long depot-maintenance delays (GAO: more than 15,000 operational SSN days lost FY2016-2025 across the Los Angeles and Virginia classes) and slow construction. Speed and depth figures in this entry are official floors, not true performance (flagged value_is_floor=true); use a figure within min-max rather than the floor when comparing with the Los Angeles and Seawolf entries, which store reported actual figures.",
       "sources": [
         "crs-rl32418",
         "gao-26-109256",
@@ -491,18 +485,19 @@
           "note": "None delivered as of December 2026. The first payload-module boat, SSGN 803 (Arizona), is scheduled for delivery in FY2029 (Army Recognition and Marine Insight, citing the Navy's 3 Aug 2026 release); the hull table on Wikipedia shows no Block V boat commissioned."
         },
         "building_or_planned": {
-          "value": 11,
+          "value": 10,
           "unit": "count",
           "min": 10,
-          "max": 12,
+          "max": 11,
           "confidence": "medium",
           "estimate": false,
           "sources": [
             "twz-vpm-ssgn-reclassification-2026",
             "marineinsight-vpm-ssgn-2026",
+            "seaforces-virginia-class",
             "wiki-virginia-class-submarine"
           ],
-          "note": "Block V. TWZ counts 11 Block V boats (Oklahoma without the module plus 10 with it); the Navy release as reported gives 10 Block V + 9 Block VI = 19 payload-module SSGNs; Wikipedia's hull table lists 12 hulls (802-813) under Block V. TWZ notes the one-boat discrepancy may be a special seabed-warfare subvariant. A further nine Block VI boats are under contract. All 19 SSGNs are not expected in service before FY2038."
+          "note": "Block V boats WITH the payload module (the variant modelled): 10. TWZ: 'the other 10 boats in this batch are expected to have this feature' (Oklahoma, SSN-802, lacks it) and counts 11 Block V hulls in all; the Navy release as reported by Marine Insight gives 10 Block V + 9 Block VI = 19 payload-module SSGNs; Seaforces says 'Block V has 10 boats' but lists hulls 802-813; Wikipedia lists 12 hulls under Block V. Max 11 covers a count in which TWZ's 11 Block V hulls would all be module boats. Oklahoma is listed in hull_names for reference only and is NOT counted here. Nine Block VI payload-module boats are additional (19-20 in all, per TWZ's unresolved one-boat discrepancy); all are not expected in service before FY2038."
         },
         "first_commissioned": null,
         "fleets": "None yet",
@@ -512,7 +507,7 @@
         {
           "name": "Oklahoma",
           "pennant": "SSN-802",
-          "note": "Block V without payload module; remains an SSN"
+          "note": "Block V without payload module; remains an SSN, is not the variant modelled and is excluded from status.building_or_planned"
         },
         {
           "name": "Arizona",
@@ -605,7 +600,7 @@
             "armyrecognition-vpm-ssgn-2026",
             "wiki-virginia-class-submarine"
           ],
-          "note": "Submerged, about 10,200 tons, against about 7,800 for the baseline."
+          "note": "Submerged, about 10,200 tons, against about 7,800 for the baseline. Basis: the figure is US \"tons\" as printed by CRS/FAS, i.e. long tons (1 long ton = 1.016 t); metric equivalent is about 1.6 percent higher (10363 t). Not converted, to keep the sourced figure."
         },
         "mast_height_m": {
           "value": null,
@@ -628,7 +623,8 @@
             "fas-dod101-nssn",
             "navaltech-nssn-virginia"
           ],
-          "note": "No Block V-specific figure has been published. 25 kn is the official floor for the class ('25+ knots'). The same S9G plant drives a hull about 30 percent heavier, so top speed is presumably somewhat lower than a baseline boat, but no source quantifies it."
+          "note": "No Block V-specific figure has been published. 25 kn is the official floor for the class ('25+ knots'). The same S9G plant drives a hull about 30 percent heavier, so top speed is presumably somewhat lower than a baseline boat, but no source quantifies it. value_is_floor=true: 25 is a declared lower bound, not a maximum.",
+          "value_is_floor": true
         },
         "submerged_speed_kn": {
           "value": 25,
@@ -641,7 +637,8 @@
             "fas-dod101-nssn",
             "navaltech-nssn-virginia"
           ],
-          "note": "Class official floor; see max_speed_kn."
+          "note": "Class official floor; see max_speed_kn. value_is_floor=true.",
+          "value_is_floor": true
         },
         "surfaced_speed_kn": {
           "value": null,
@@ -670,7 +667,8 @@
             "fas-dod101-nssn",
             "wiki-virginia-class-submarine"
           ],
-          "note": "Class official figure 'greater than 800 ft'; unofficial claims up to about 490 m. Nothing Block V-specific."
+          "note": "Class official figure 'greater than 800 ft'; unofficial claims up to about 490 m. Nothing Block V-specific. value_is_floor=true: 240 m is the declared lower bound.",
+          "value_is_floor": true
         },
         "endurance_days": {
           "value": null,
@@ -729,13 +727,8 @@
         },
         {
           "sensor_id": "US_SONAR_TB29",
-          "count": 1,
-          "note": "Thin-line towed array, as baseline."
-        },
-        {
-          "sensor_id": "US_SONAR_TB16",
-          "count": 1,
-          "note": "Fat-line towed array (TB-16/TB-34), as baseline. Id coined here."
+          "count": 2,
+          "note": "Thin-line towed array, as baseline. Second array: Fat-line towed array (TB-16/TB-34), as baseline. Both arrays are covered by US_SONAR_TB29, which the roster and us/sensors.2.json define as the TB-29 thin-line and TB-16/TB-34 fat-line family (count 2 = one thin line + one fat line)."
         },
         {
           "sensor_id": "US_ESM_BLQ10",
@@ -745,11 +738,6 @@
           "sensor_id": "US_EO_MK20",
           "count": 2,
           "note": "AN/BVS-1 photonics masts, as baseline."
-        },
-        {
-          "sensor_id": "US_RADAR_BPS16",
-          "count": 1,
-          "note": "Navigation radar, as baseline. Id coined here."
         }
       ],
       "armament": [
@@ -780,7 +768,7 @@
             "sources": [],
             "note": "Mix not public."
           },
-          "note": "Maritime Strike Tomahawk was due to reach submarines from FY2026 (Wikipedia, citing a Navy spokesperson)."
+          "note": "PLANNED, FIELDING UNCONFIRMED. Maritime Strike Tomahawk was due to reach submarines from FY2026 (Wikipedia, citing a Navy spokesperson). us/weapons.strike.1.json does not yet list any submarine in US_ASM_MST.carried_by; the cell-compatibility entry here reflects the planned capability only."
         },
         {
           "weapon_id": "US_HGV_CPS",
@@ -833,7 +821,7 @@
         "typical_loadout_note": "40 Tomahawks is the ceiling; load-outs are not public and the boats are not yet in service. Each module tube can instead take other payloads (hypersonic missiles, unmanned vehicles), at the cost of 7 Tomahawks per tube."
       },
       "fire_control": {
-        "note": "As baseline Virginia (AN/BYG-1)."
+        "note": "As baseline Virginia (AN/BYG-1). NAVIGATION RADAR: Navigation radar, as baseline. Not listed under sensors because the roster and the us/sensors files have no id for the AN/BPS-15/16 family; add one there before referencing it."
       },
       "notes": "NOT IN SERVICE on 2026-12-04; first boat due FY2029 and the whole 19-boat SSGN force not before FY2038 (TWZ, Marine Insight, Army Recognition). RECLASSIFICATION: on 3 August 2026 the Navy announced that Virginia-class boats with the payload module are guided missile submarines (SSGN), not SSNs; it is a change of designation and employment concept, not of design. The roster id keeps its SSN prefix. MODULE: 84 ft section with four large-diameter tubes, seven Tomahawks each (CRS, TWZ, Army Recognition); Marine Insight's '70-foot' figure is an outlier. COMPARISON: an Ohio SSGN carries up to 154 Tomahawks, so roughly four of these boats equal one Ohio; 19 boats give up to 760 Tomahawk positions against 616 on the four Ohios (Army Recognition), but the Ohios leave by FY2029 and the Navy accepts a multi-year dip in undersea strike volume. SIMULATION USE: for scenarios from about 2029 onward. Treat as a baseline Virginia with 28 extra missiles and a longer, heavier hull; assume slightly reduced speed and manoeuvrability, unquantified in public sources. Unlike the Ohio SSGN there is no dedicated large special-forces accommodation described in the sources consulted.",
       "sources": [
@@ -869,7 +857,7 @@
             "stripes-uss-san-juan-decom-2026",
             "crs-rl32418"
           ],
-          "note": "Deployable boats, late 2026. Stars and Stripes (7 Aug 2026), citing the Naval Vessel Register, gives 18 'active, in commission' plus six in the decommissioning process that will not deploy again; Wikipedia's summary table (edited Oct 2026) also says 18, but its hull table names 17 in full commission. CRS counted 20 at the start of FY2026; since then Newport News, Boise, Alexandria and San Juan have left service. Scranton and Annapolis are next (proposed 2026-27)."
+          "note": "Deployable boats, late 2026. Stars and Stripes (7 Aug 2026), citing the Naval Vessel Register, gives 18 'active, in commission' plus six in the decommissioning process that will not deploy again; Wikipedia's summary table (edited Oct 2026) also says 18, but its hull table names 17 in full commission. CRS counted 20 at the start of FY2026; Newport News, Boise and Alexandria have since left service (20 - 3 = 17). San Juan, decommissioned 6 Aug 2026 (Stars and Stripes), had already been in the inactivation process and is taken as not among CRS's 20; that reading is an inference, not stated by CRS. Scranton and Annapolis are next (proposed 2026-27)."
         },
         "building_or_planned": {
           "value": 0,
@@ -1004,7 +992,7 @@
             "crs-rl32418",
             "wiki-los-angeles-class-submarine"
           ],
-          "note": "Submerged. FAS and Wikipedia 6,927; CRS 'about 6,900 tons'. Wikipedia gives 6,082 surfaced."
+          "note": "Submerged. FAS and Wikipedia 6,927; CRS 'about 6,900 tons'. Wikipedia gives 6,082 surfaced. Basis: the figure is US \"tons\" as printed by CRS/FAS, i.e. long tons (1 long ton = 1.016 t); metric equivalent is about 1.6 percent higher (7038 t). Not converted, to keep the sourced figure."
         },
         "mast_height_m": {
           "value": null,
@@ -1152,18 +1140,13 @@
         },
         {
           "sensor_id": "US_SONAR_TB29",
-          "count": 1,
-          "note": "TB-23 thin-line towed array, replaced by TB-29/TB-29A on upgraded boats."
+          "count": 2,
+          "note": "TB-23 thin-line towed array, replaced by TB-29/TB-29A on upgraded boats. Second array: TB-16D fat-line towed array. Both arrays are covered by US_SONAR_TB29, which the roster and us/sensors.2.json define as the TB-29 thin-line and TB-16/TB-34 fat-line family (count 2 = one thin line + one fat line)."
         },
         {
-          "sensor_id": "US_SONAR_TB16",
+          "sensor_id": "US_ESM_BLQ10",
           "count": 1,
-          "note": "TB-16D fat-line towed array. Id coined here."
-        },
-        {
-          "sensor_id": "US_RADAR_BPS16",
-          "count": 1,
-          "note": "AN/BPS-15A/16 navigation and surface-search radar. Id coined here."
+          "note": "AN/BLQ-10 ESM; Military & Aerospace Electronics (Jan 2024) names the Los Angeles class among BLQ-10 platforms, superseding the legacy BRD-7 / WLR-8 / WLR-10 set."
         }
       ],
       "armament": [
@@ -1210,7 +1193,7 @@
             "sources": [],
             "note": "Mix not public."
           },
-          "note": "Maritime Strike Tomahawk was to reach attack submarines from FY2026 (Wikipedia, citing a Navy spokesperson); fit to this class specifically is not confirmed."
+          "note": "PLANNED, FIELDING UNCONFIRMED. Maritime Strike Tomahawk was to reach attack submarines from FY2026 (Wikipedia, citing a Navy spokesperson); fit to this class specifically is not confirmed. us/weapons.strike.1.json does not yet list any submarine in US_ASM_MST.carried_by; the cell-compatibility entry here reflects the planned capability only."
         },
         {
           "weapon_id": "US_ASM_HARPOON",
@@ -1248,7 +1231,7 @@
         "typical_loadout_note": "12 Tomahawks; variant mix is not public. Tubes cannot be reloaded at sea."
       },
       "fire_control": {
-        "note": "AN/BSY-1 on 688I as built; weapons control CCS Mk 2, later AN/BYG-1 (Naval Technology). ESM listed by Naval Technology is the legacy BRD-7 / WLR-1H / WLR-8(V)2 / WLR-10 set, with AN/WLY-1 acoustic intercept replacing WLR-9; a later AN/BLQ-10 backfit is not confirmed in the sources consulted, so US_ESM_BLQ10 is not listed."
+        "note": "AN/BSY-1 on 688I as built; weapons control CCS Mk 2, later AN/BYG-1 (Naval Technology). ESM listed by Naval Technology is the legacy BRD-7 / WLR-1H / WLR-8(V)2 / WLR-10 set, with AN/WLY-1 acoustic intercept replacing WLR-9. That set has since been superseded by AN/BLQ-10, which Military & Aerospace Electronics (10 Jan 2024) says serves Virginia-, Los Angeles- and Seawolf-class submarines; US_ESM_BLQ10 is listed under sensors. NAVIGATION RADAR: AN/BPS-15A/16 navigation and surface-search radar. Not listed under sensors because the roster and the us/sensors files have no id for the AN/BPS-15/16 family; add one there before referencing it."
       },
       "notes": "EMPLOYMENT: same missions as Virginia - ASW, anti-surface, strike, ISR, carrier group support - in an older, noisier hull. 688I boats (SSN-751+) are quieter than earlier flights, have under-ice modifications and can lay mines from the tubes (FAS). WEAPONS: 26 tube weapons + 12 Tomahawks (CRS). Design-era sources list Mk 67 mobile and Mk 60 CAPTOR mines; current mine stocks are not confirmed here. COMBAT RECORD: nine boats deployed for the 1991 Gulf War, two of which fired Tomahawks; twelve deployed for the 2003 invasion of Iraq and all twelve fired Tomahawks (Naval Technology). CONDITION: the last boat of the class commissioned in 1996 and the 688I boats retired in 2026 had served 35-38 years, so the survivors are at or beyond 30 years; availability is the weak point. GAO found 7,296 days of 'active idle time' in this class FY2016-2025 (boats in commission but unable to operate while waiting for a shipyard). A simulation set in late 2026 should field well under the nominal 17-18 hulls at any one time. ROSTER NOTE: the roster label '688 Flight II VLS / 688I' is out of date; no Flight II boat remains operational.",
       "sources": [
@@ -1263,7 +1246,7 @@
         "wiki-los-angeles-class-submarine",
         "wiki-harpoon-missile",
         "wiki-tomahawk-missile",
-        "wiki-an-bqq-10"
+        "mae-blq10-lockheed-2024"
       ]
     },
     {
@@ -1299,7 +1282,7 @@
           "note": "Programme ended at three boats."
         },
         "first_commissioned": 1997,
-        "fleets": "Pacific Fleet (homeports not verified in the sources consulted)",
+        "fleets": "Pacific Fleet; all three boats homeported at Naval Base Kitsap-Bangor, Washington (Wikipedia fleet list for Connecticut and Jimmy Carter; USS Seawolf article for Seawolf, moved there from Groton in 2007).",
         "note": "Connecticut is planned to retire in 2031, the first of the class (TWZ). GAO excludes the class from its SSN maintenance statistics because of its distinct mission set."
       },
       "hull_names": [
@@ -1365,7 +1348,7 @@
             "navaltech-seawolf",
             "fas-dod101-ssn21"
           ],
-          "note": "Submerged, SSN-21/22 (CRS 9,138; FAS and Naval Technology 9,137). Jimmy Carter about 12,158 (CRS) or 12,139 (Naval Technology, Wikipedia)."
+          "note": "Submerged, SSN-21/22 (CRS 9,138; FAS and Naval Technology 9,137). Jimmy Carter about 12,158 (CRS) or 12,139 (Naval Technology, Wikipedia). Basis: the figure is US \"tons\" as printed by CRS/FAS, i.e. long tons (1 long ton = 1.016 t); metric equivalent is about 1.6 percent higher (9284 t). Not converted, to keep the sourced figure."
         },
         "mast_height_m": {
           "value": null,
@@ -1483,7 +1466,7 @@
               "navaltech-seawolf",
               "usn-factfile-attack-submarines-ssn"
             ],
-            "note": "Up to 50 torpedoes or missiles in a double-deck torpedo room, or up to 100 mines (FAS). The tubes are 660 mm (26.5 in) per FAS, Naval Technology and Wikipedia; CRS describes them as 30-inch. They fire standard 533 mm weapons."
+            "note": "Up to 50 torpedoes or missiles in a double-deck torpedo room, or up to 100 mines (FAS). The tubes are 660 mm per FAS and Naval Technology (Seaforces: 26-inch, i.e. 660 mm); Wikipedia gives 26.5 in (673 mm); CRS describes them as 30-inch. 660 mm is recorded. They fire standard 533 mm weapons."
           }
         }
       },
@@ -1515,18 +1498,13 @@
         },
         {
           "sensor_id": "US_SONAR_TB29",
-          "count": 1,
-          "note": "TB-29 thin-line towed array (TB-29A planned replacement)."
+          "count": 2,
+          "note": "TB-29 thin-line towed array (TB-29A planned replacement). Second array: TB-16 fat-line towed array. Both arrays are covered by US_SONAR_TB29, which the roster and us/sensors.2.json define as the TB-29 thin-line and TB-16/TB-34 fat-line family (count 2 = one thin line + one fat line)."
         },
         {
-          "sensor_id": "US_SONAR_TB16",
+          "sensor_id": "US_ESM_BLQ10",
           "count": 1,
-          "note": "TB-16 fat-line towed array. Id coined here."
-        },
-        {
-          "sensor_id": "US_RADAR_BPS16",
-          "count": 1,
-          "note": "BPS-16 I-band navigation radar. Id coined here."
+          "note": "AN/BLQ-10 ESM (Military & Aerospace Electronics, Jan 2024, names the Seawolf class); replaced the as-built WLQ-4(V)1 electronic warfare system."
         }
       ],
       "armament": [
@@ -1577,20 +1555,19 @@
         "cells": {
           "value": 0,
           "unit": "count",
-          "confidence": "high",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
-            "navaltech-seawolf",
-            "crs-rl32418"
+            "navaltech-seawolf"
           ],
-          "note": "No vertical launch system; all weapons are launched from the eight torpedo tubes."
+          "note": "No vertical launch system; all weapons are launched from the eight torpedo tubes. Naval Technology only; CRS does not address VLS on this class."
         },
         "type": "none",
         "compatible": [],
         "typical_loadout_note": "Not applicable."
       },
       "fire_control": {
-        "note": "AN/BSY-2 combat system as built, later replaced by AN/BYG-1; AN/WLY-1 acoustic countermeasures and WLQ-4(V)1 electronic warfare system (Naval Technology). Eight tubes allow a much heavier simultaneous torpedo salvo than any other US submarine."
+        "note": "AN/BSY-2 combat system as built, later replaced by AN/BYG-1; AN/WLY-1 acoustic countermeasures and WLQ-4(V)1 electronic warfare system as built (Naval Technology), now AN/BLQ-10 ESM (Military & Aerospace Electronics, Jan 2024). Eight tubes allow a much heavier simultaneous torpedo salvo than any other US submarine. NAVIGATION RADAR: BPS-16 I-band navigation radar. Not listed under sensors because the roster and the us/sensors files have no id for the AN/BPS-15/16 family; add one there before referencing it."
       },
       "notes": "EMPLOYMENT: the premium ASW platform, used for the most demanding missions - including Arctic and under-ice operations (retractable bow planes per Naval Technology). STRENGTHS: about 35 kn top speed, a quiet tactical speed around 20 kn, eight tubes and 50 weapons (twice a Los Angeles or Virginia torpedo room). WEAKNESSES: only three hulls; no VLS, so land-attack capacity trades directly against torpedoes; bespoke 1980s systems make maintenance slow, as Connecticut's repair shows (out of service from October 2021 to at least summer 2027, with the completion target slipping repeatedly per TWZ). JIMMY CARTER (SSN-23): about 100 ft longer with a Multi-Mission Platform - an ocean interface for launching and recovering remotely operated vehicles and special forces, reportedly usable for tapping seabed cables (Wikipedia, Naval Technology). Treat her as a national intelligence asset rather than a line SSN.",
       "sources": [
@@ -1601,7 +1578,10 @@
         "twz-uss-connecticut-2027",
         "wiki-seawolf-class-submarine",
         "usn-factfile-attack-submarines-ssn",
-        "wiki-harpoon-missile"
+        "wiki-harpoon-missile",
+        "mae-blq10-lockheed-2024",
+        "wiki-list-current-usn-ships",
+        "wiki-uss-seawolf-ssn21"
       ]
     },
     {
@@ -1710,7 +1690,7 @@
             "fas-dod101-ssgn726",
             "wiki-ohio-class-submarine"
           ],
-          "note": "Submerged. 16,764 surfaced (FAS, Wikipedia)."
+          "note": "Submerged. 16,764 surfaced (FAS, Wikipedia). Basis: the figure is US \"tons\" as printed by CRS/FAS, i.e. long tons (1 long ton = 1.016 t); metric equivalent is about 1.6 percent higher (19050 t). Not converted, to keep the sourced figure."
         },
         "mast_height_m": {
           "value": null,
@@ -1851,14 +1831,14 @@
           "note": "Built with AN/BQQ-6 passive search bow array, BQS-13 and BQS-15 high-frequency active sets and BQR-19 navigation sonar; processing upgraded to AN/BQQ-10(V4) under A-RCI (Naval Technology)."
         },
         {
-          "sensor_id": "US_SONAR_TB16",
+          "sensor_id": "US_SONAR_TB29",
           "count": 1,
-          "note": "TB-16 towed array with BQR-15/BQR-23 processing (Naval Technology, Wikipedia). No thin-line TB-29 fit is confirmed for the class in the sources consulted. Id coined here."
+          "note": "TB-16 towed array with BQR-15/BQR-23 processing (Naval Technology, Wikipedia). No thin-line TB-29 fit is confirmed for the class in the sources consulted. Mapped to US_SONAR_TB29, which us/sensors.2.json defines as covering the TB-16/TB-34 fat-line arrays as well as the TB-29 thin lines."
         },
         {
-          "sensor_id": "US_RADAR_BPS16",
+          "sensor_id": "US_ESM_BLQ10",
           "count": 1,
-          "note": "AN/BPS-15A/J I/J-band navigation and surface-search radar (BPS-15 model; mapped to the coined BPS-15/16 id)."
+          "note": "AN/BLQ-10 ESM. Military & Aerospace Electronics (Jan 2024) lists Ohio-class guided-missile submarines as BLQ-10 platforms and says it is not fitted to the existing Ohio SSBNs."
         }
       ],
       "armament": [
@@ -1915,7 +1895,7 @@
         "typical_loadout_note": "Maximum 154 Tomahawks; typical deployed load about 100 (TWZ). Maritime Strike Tomahawk compatibility is physically plausible but fielding on the SSGNs is not confirmed in the sources consulted, so it is not listed. Tubes also carry special-operations equipment and unmanned vehicles."
       },
       "fire_control": {
-        "note": "Tomahawk strike planning and a command centre for a joint special-operations or strike commander are embarked; TWZ describes the boats as an underwater intelligence fusion node and command post. Mk 118 torpedo fire control and eight launchers for torpedo decoys; WLR-8(V)/WLR-10 ESM and AN/WLY-1 acoustic countermeasures (Naval Technology)."
+        "note": "Tomahawk strike planning and a command centre for a joint special-operations or strike commander are embarked; TWZ describes the boats as an underwater intelligence fusion node and command post. Mk 118 torpedo fire control and eight launchers for torpedo decoys; legacy WLR-8(V)/WLR-10 ESM, superseded on the SSGNs by AN/BLQ-10 (Military & Aerospace Electronics, Jan 2024), and AN/WLY-1 acoustic countermeasures (Naval Technology). NAVIGATION RADAR: AN/BPS-15A/J I/J-band navigation and surface-search radar. Not listed under sensors because the roster and the us/sensors files have no id for the AN/BPS-15/16 family; add one there before referencing it."
       },
       "special_operations": {
         "troops": {
@@ -1968,7 +1948,8 @@
         "militarytimes-uss-georgia-farewell-2026",
         "militarytimes-fy2026-inactivation-list",
         "wiki-ohio-class-submarine",
-        "wiki-tomahawk-missile"
+        "wiki-tomahawk-missile",
+        "mae-blq10-lockheed-2024"
       ]
     },
     {
@@ -2124,7 +2105,7 @@
             "fas-dod101-ssgn726",
             "wiki-ohio-class-submarine"
           ],
-          "note": "Submerged. 16,764 surfaced (FAS, Wikipedia)."
+          "note": "Submerged. 16,764 surfaced (FAS, Wikipedia). Basis: the figure is US \"tons\" as printed by CRS/FAS, i.e. long tons (1 long ton = 1.016 t); metric equivalent is about 1.6 percent higher (19050 t). Not converted, to keep the sourced figure."
         },
         "mast_height_m": {
           "value": null,
@@ -2268,14 +2249,9 @@
           "note": "Built with AN/BQQ-6 passive search bow array, BQS-13 and BQS-15 high-frequency active sets and BQR-19 navigation sonar; processing upgraded to AN/BQQ-10(V4) under A-RCI (Naval Technology)."
         },
         {
-          "sensor_id": "US_SONAR_TB16",
+          "sensor_id": "US_SONAR_TB29",
           "count": 1,
-          "note": "TB-16 towed array with BQR-15/BQR-23 processing (Naval Technology, Wikipedia). No thin-line TB-29 fit is confirmed for the class in the sources consulted. Id coined here."
-        },
-        {
-          "sensor_id": "US_RADAR_BPS16",
-          "count": 1,
-          "note": "AN/BPS-15A/J I/J-band navigation and surface-search radar (BPS-15 model; mapped to the coined BPS-15/16 id)."
+          "note": "TB-16 towed array with BQR-15/BQR-23 processing (Naval Technology, Wikipedia). No thin-line TB-29 fit is confirmed for the class in the sources consulted. Mapped to US_SONAR_TB29, which us/sensors.2.json defines as covering the TB-16/TB-34 fat-line arrays as well as the TB-29 thin lines."
         }
       ],
       "armament": [
@@ -2291,7 +2267,7 @@
               "crs-r41129",
               "bulletin-nuclear-notebook-us-2025"
             ],
-            "note": "Up to 20 Trident II D5LE per boat. The 14 boats could carry 280 but the US has said it will deploy no more than 240. Each missile can carry up to 8 warheads but normally carries 4-5 (W76-1 90 kt, W88 455 kt; one or two missiles per boat carry the roughly 8 kt W76-2), for an average of about 90 warheads per submarine. Missile range is more than 12,000 km. Weapon id coined here; the roster has no SLBM entry."
+            "note": "Up to 20 Trident II D5LE per boat. The 14 boats could carry 280 but the US has said it will deploy no more than 240. Each missile can carry up to 8 warheads but normally carries 4-5 (W76-1 90 kt, W88 455 kt; one or two missiles per boat carry the roughly 8 kt W76-2), for an average of about 90 warheads per submarine. Missile range is more than 12,000 km. Weapon id US_SLBM_TRIDENT_D5 is shared with us/platforms.submarines.2.json but is not yet defined in roster.json or any us/weapons file; a weapons entry is needed there (out of scope of this platform file)."
           }
         },
         {
@@ -2317,14 +2293,15 @@
           "estimate": false,
           "sources": [
             "crs-r41129",
-            "bulletin-nuclear-notebook-us-2025"
+            "bulletin-nuclear-notebook-us-2025",
+            "wiki-ohio-class-submarine"
           ],
-          "note": "24 tubes built in two rows of 12; four per boat were deactivated to meet New START limits, completed 2017."
+          "note": "24 tubes built in two rows of 12; four per boat were deactivated to meet New START limits, completed 2017 (year per Wikipedia: \"four tubes on each SSBN were deactivated in 2017\"; CRS and the Bulletin give the 20-tube figure but not the year)."
         },
         "missile": "UGM-133A Trident II D5LE"
       },
       "fire_control": {
-        "note": "Mk 118 torpedo fire control; eight launchers for torpedo decoys; WLR-8(V) and WLR-10 ESM; AN/WLY-1 acoustic intercept and countermeasures (Naval Technology)."
+        "note": "Mk 118 torpedo fire control; eight launchers for torpedo decoys; WLR-8(V) and WLR-10 ESM; AN/WLY-1 acoustic intercept and countermeasures (Naval Technology). NAVIGATION RADAR: AN/BPS-15A/J I/J-band navigation and surface-search radar. Not listed under sensors because the roster and the us/sensors files have no id for the AN/BPS-15/16 family; add one there before referencing it. No AN/BLQ-10: Military & Aerospace Electronics (Jan 2024) says it is not for existing Ohio-class SSBNs."
       },
       "notes": "ROLE IN A NAVAL SIMULATION: a strategic asset, not a combatant. An SSBN on patrol avoids all contact, runs slow and deep, and does not attack shipping; its torpedoes are a last resort. It matters to a conventional scenario as something each side must protect or hunt: locating or sinking one is a strategic escalation far beyond its tactical value. FORCE POSTURE: 14 boats, 8 Pacific and 6 Atlantic, more than 60 percent of patrols now in the Pacific; 30-36 patrols a year, averaging 77 days; 8-10 boats at sea at a time, 4-5 on hard alert (Nuclear Notebook). About 950 warheads are deployed across the force. All reactor refuelling overhauls were completed by February 2023, so all 14 are potentially deployable until retirements begin in FY2027. Since 2014 boats have made a few publicised foreign port visits a year. LIMITATIONS: about 25 kn maximum and official depth only 'greater than 800 ft'; a very large hull; oldest boats are 42 years old and availability will tighten as retirements begin before Columbia arrives. Speed and depth figures are official floors or reference-book estimates.",
       "sources": [
@@ -2597,15 +2574,6 @@
       "reliability": "C"
     },
     {
-      "id": "wiki-an-bqq-10",
-      "title": "AN/BQQ-10",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/AN/BQQ-10",
-      "accessed": "2026-12-04",
-      "type": "encyclopedia",
-      "reliability": "C"
-    },
-    {
       "id": "usn-factfile-attack-submarines-ssn",
       "title": "Attack Submarines - SSN (US Navy Fact File)",
       "publisher": "US Navy",
@@ -2614,6 +2582,43 @@
       "type": "government",
       "reliability": "A",
       "note": "Direct fetch returned HTTP 403 during this task; cited only for the Seawolf 'eight torpedo tubes / up to 50 weapons' statement, which was read in a search-result excerpt of this page."
+    },
+    {
+      "id": "mae-blq10-lockheed-2024",
+      "title": "Navy asks Lockheed Martin for submarine electronic warfare (EW) systems to detect enemy radar emissions",
+      "publisher": "Military & Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/14303475/lockheed-martin-electronic-warfare-ew-submarine-radar",
+      "published": "2024-01-10",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-list-current-usn-ships",
+      "title": "List of current ships of the United States Navy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_current_ships_of_the_United_States_Navy",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-uss-seawolf-ssn21",
+      "title": "USS Seawolf (SSN-21)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_Seawolf_(SSN-21)",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-virginia-class",
+      "title": "SSN-774 Virginia class",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/usnships/ssn/Virginia-class.htm",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
     }
   ]
 }

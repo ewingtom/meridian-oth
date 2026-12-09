@@ -158,3 +158,26 @@ I opened the cited page and checked the cited claim for 38 datum/claim-to-source
 - The SSBN entry correctly has no BLQ-10.
 - Status as of December 2026 holds up: USS Ohio and USS Henry M. Jackson are still shown in active service; Georgia is out; no Virginia after Idaho has commissioned.
 - The Seawolf Tomahawk and Harpoon lines and the Los Angeles Harpoon line are left with null rounds and explicit "unconfirmed" notes. I found nothing to settle them either way.
+
+## Resolution
+
+Resolved 2026-12-08. WebSearch's shared budget was already used up when this pass started, so all checks were done with WebFetch on pages chosen directly: the Military & Aerospace Electronics BLQ-10 article, TWZ's VPM reclassification article, FAS DoD-101 NSSN, Seaforces Virginia class, the Wikipedia articles on Tomahawk, the Ohio class, USS Seawolf (SSN-21) and the list of current USN ships, and Stars and Stripes on San Juan. Validator: 0 errors, 0 warnings after the changes.
+
+1. **LA BLQ-10: accepted.** Military & Aerospace Electronics (10 Jan 2024) says BLQ-10 "helps Virginia-, Los Angeles-, and Seawolf-class fast-attack submarines". Added `US_ESM_BLQ10` to the LA entry, rewrote the fire_control note, and added source `mae-blq10-lockheed-2024`.
+2. **Seawolf BLQ-10: accepted.** Same source. Added the sensor, and the note now says it replaced the WLQ-4(V)1.
+3. **Ohio SSGN BLQ-10: accepted.** Same source covers the SSGNs and says it "is not for existing Ohio-class ballistic-missile submarines". Added the sensor to the SSGN only. The SSBN fire_control note now records why it has none.
+4. **Dangling ids: partly accepted.**
+   - `US_SONAR_TB16` is replaced by `US_SONAR_TB29`, which sensors.2.json defines as the thin-line plus fat-line family. On the SSN entries it is now count 2 (one thin line, one fat line). On the Ohio entries it is count 1, the fat-line TB-16. This matches sensors.2.json `fitted_to`.
+   - `US_RADAR_BPS16` references are removed from all six entries. Each radar description moves into that entry's fire_control note, flagged as needing a sensors-file id.
+   - `US_SLBM_TRIDENT_D5` is **kept**. It is the SSBN's main armament and us/platforms.submarines.2.json shares it. Dropping it would leave the SSBN with no weapon. The fix belongs in a us/weapons file and roster.json, which are out of scope for this file. The datum note now says so.
+5. **Virginia speed/depth floors: accepted (flag), value unchanged.** FAS confirms "25+ knots submerged" and "Greater than 800 feet". Seaforces also gives only "25+ knots". No reported actual figure from a reliable source exists, so no point value above the floor can honestly be recorded. The unsourced "probably near 30" is removed. The six speed/depth datums of both Virginia entries now carry `value_is_floor: true`, a machine-readable flag that SCHEMA.md does not yet define. Their notes and the entry notes tell the sim to pick a value within min-max, not the floor.
+6. **Block V count: accepted.** The value is now 10 [10..11]: the payload-module boats, the variant modelled. TWZ says "the other 10 boats in this batch" carry the module and Oklahoma does not; Marine Insight and Seaforces both say 10. Oklahoma is explicitly excluded from the count in hull_names. Block VI (9) is noted as additional.
+7. **MST: accepted.** Wikipedia only reports the 2025 plan ("deployment to attack submarines to follow in FY26"), with no confirmation of fielding. The Virginia role is reworded as planned and unconfirmed. The MST armament lines in the Virginia, Block V and LA entries are marked "PLANNED, FIELDING UNCONFIRMED", with the weapons-file disagreement noted. `vls.compatible` keeps MST as planned compatibility. Updating `carried_by` in weapons.strike.1.json is out of scope.
+8. **Seawolf vls.cells CRS citation: accepted.** CRS is removed and confidence is now medium (Naval Technology alone).
+9. **Ohio "completed 2017": accepted.** Wikipedia says "four tubes on each SSBN were deactivated in 2017". `wiki-ohio-class-submarine` is added to the datum sources and the note is clarified.
+10. **Displacement unit: accepted (note, not conversion).** Every displacement note now states the long-ton basis and gives the metric equivalent. Values are kept as sourced.
+11. **Virginia weapons_capacity confidence: accepted.** Lowered to medium to match the Mk 48 rounds datum.
+12. **Seawolf tube calibre wording: accepted.** The note now gives 660 mm (FAS, Naval Technology, Seaforces 26-inch), Wikipedia 26.5 in (673 mm) and CRS 30 in.
+13. **LA in_service arithmetic: accepted.** The note now reads 20 - 3 (Newport News, Boise, Alexandria) = 17, with San Juan taken as already in inactivation. That last point is flagged as an inference. Stars and Stripes gives the 6 Aug 2026 decommissioning but not the start of inactivation. The value 17 [17..18] is unchanged.
+14. **`wiki-an-bqq-10`: accepted.** The source record is removed, along with its citation in the LA entry; `wiki-los-angeles-class-submarine` already covers it.
+15. **Seawolf homeports: accepted.** All three boats are at Naval Base Kitsap-Bangor: the Wikipedia fleet list covers Connecticut and Jimmy Carter, and the USS Seawolf article covers Seawolf (moved from Groton in 2007). Both sources are added.

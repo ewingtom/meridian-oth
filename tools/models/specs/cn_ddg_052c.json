@@ -1,7 +1,7 @@
 {
  "name": "CN_DDG_052C",
  "class": "Type 052C (Luyang II class)",
- "basis": "Dimensions (155 x 17 x 6 m) and fit from database entry CN_DDG_052C: H/PJ-87 100 mm forward; 8 six-round cold-launch HHQ-9 revolver VLS (6 forward, 2 aft); 2 quad YJ-62 canister launchers just forward of the hangar; 2 x Type 730 (one forward of the bridge, one atop the hangar); 4 x Type 346 faces on the taller forward superstructure; Type 517 Yagi on the after mast; Type 364 in the foremast radome; Type 366; Type 344 gun director. English Wikipedia read as text for the positions it gives (arrays on the forward superstructure, CIWS forward of the bridge and atop the hangar, YJ-62 forward of the hangar); the rest of the bow-to-stern stations are estimates from memory of published photographs of Lanzhou/Haikou. Recognition features: flush sheered hull with the 100 mm single mount well forward; six round revolver lids two abreast behind it; Type 730 on a raised step ahead of a tall slab-sided forward superstructure whose four cut corners carry the big Type 346 faces; plated foremast with the 364 radome at the top; one broad funnel amidships; two angled quad YJ-62 box launchers in the waist; the after lattice mast carrying the Type 517 Yagi; two more revolver lids ahead of a full-width hangar with the second Type 730 on its roof; flight deck aft.",
+ "basis": "Dimensions (155 x 17 x 6 m) and fit from database entry CN_DDG_052C: H/PJ-87 100 mm forward; 8 six-round cold-launch HHQ-9 revolver VLS (6 forward, 2 aft); 2 quad YJ-62 canister launchers just forward of the hangar; 2 x Type 730 (one forward of the bridge, one atop the hangar); 4 x Type 346 faces on the taller forward superstructure; Type 517 Yagi on the after mast; Type 364 in the foremast radome; Type 366; Type 344 gun director. English Wikipedia read as text for the positions it gives (arrays on the forward superstructure, CIWS forward of the bridge and atop the hangar, YJ-62 forward of the hangar); the rest of the bow-to-stern stations are estimates from memory of published photographs of Lanzhou/Haikou. Recognition features: flush sheered hull with the 100 mm single mount well forward; six round revolver lids two abreast behind it; Type 730 on a raised step ahead of a tall slab-sided forward superstructure whose four cut corners carry the big Type 346 faces; plated foremast with the 364 radome at the top; one broad funnel amidships; two angled quad YJ-62 box launchers in the waist; the after lattice mast carrying the Type 517 Yagi; two more revolver lids ahead of a full-width hangar with the second Type 730 on its roof; flight deck aft. Revision 2026-12-08 after judge review: larger Type 346 faces filling the array-house chamfers; broad enclosed pyramid foremast springing straight from the array house (no roof step); taller and longer 730 step with the forward VLS moved 0.8 m forward to clear it; more rake on the funnel.",
  "hull": {
   "L": 155,
   "B": 17,
@@ -66,11 +66,11 @@
    "id": "ciws_step",
    "t": [
     0.7,
-    0.735
+    0.74
    ],
    "w": 8.0,
    "w_top": 7.2,
-   "h": 2.7,
+   "h": 3.5,
    "rake_f": 0.8,
    "walk": true
   },
@@ -101,20 +101,7 @@
    "w": 12.2,
    "w_top": 12.2,
    "h": 5.2,
-   "chamfer": 3.2
-  },
-  {
-   "id": "array_roof",
-   "t": [
-    0.595,
-    0.665
-   ],
-   "on": "array_house",
-   "w": 8.0,
-   "w_top": 7.0,
-   "h": 1.4,
-   "rake_f": 0.4,
-   "rake_a": 0.4
+   "chamfer": 3.8
   },
   {
    "id": "funnel_base",
@@ -183,7 +170,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": 1.75,
    "p0": [
     0,
@@ -201,7 +188,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": 1.75,
    "p0": [
     0.762,
@@ -219,7 +206,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": 1.75,
    "p0": [
     0.0,
@@ -237,7 +224,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": 1.75,
    "p0": [
     -0.762,
@@ -255,7 +242,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": 1.75,
    "p0": [
     -0.762,
@@ -273,7 +260,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": 1.75,
    "p0": [
     -0.0,
@@ -291,7 +278,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": 1.75,
    "p0": [
     0.762,
@@ -309,7 +296,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": -1.75,
    "p0": [
     0,
@@ -327,7 +314,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": -1.75,
    "p0": [
     0.762,
@@ -345,7 +332,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": -1.75,
    "p0": [
     0.0,
@@ -363,7 +350,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": -1.75,
    "p0": [
     -0.762,
@@ -381,7 +368,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": -1.75,
    "p0": [
     -0.762,
@@ -399,7 +386,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": -1.75,
    "p0": [
     -0.0,
@@ -417,7 +404,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7458,
+   "t": 0.7508,
    "y": -1.75,
    "p0": [
     0.762,
@@ -435,7 +422,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": 1.75,
    "p0": [
     0,
@@ -453,7 +440,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": 1.75,
    "p0": [
     0.762,
@@ -471,7 +458,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": 1.75,
    "p0": [
     0.0,
@@ -489,7 +476,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": 1.75,
    "p0": [
     -0.762,
@@ -507,7 +494,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": 1.75,
    "p0": [
     -0.762,
@@ -525,7 +512,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": 1.75,
    "p0": [
     -0.0,
@@ -543,7 +530,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": 1.75,
    "p0": [
     0.762,
@@ -561,7 +548,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": -1.75,
    "p0": [
     0,
@@ -579,7 +566,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": -1.75,
    "p0": [
     0.762,
@@ -597,7 +584,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": -1.75,
    "p0": [
     0.0,
@@ -615,7 +602,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": -1.75,
    "p0": [
     -0.762,
@@ -633,7 +620,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": -1.75,
    "p0": [
     -0.762,
@@ -651,7 +638,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": -1.75,
    "p0": [
     -0.0,
@@ -669,7 +656,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.7684,
+   "t": 0.7734,
    "y": -1.75,
    "p0": [
     0.762,
@@ -687,7 +674,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": 1.75,
    "p0": [
     0,
@@ -705,7 +692,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": 1.75,
    "p0": [
     0.762,
@@ -723,7 +710,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": 1.75,
    "p0": [
     0.0,
@@ -741,7 +728,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": 1.75,
    "p0": [
     -0.762,
@@ -759,7 +746,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": 1.75,
    "p0": [
     -0.762,
@@ -777,7 +764,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": 1.75,
    "p0": [
     -0.0,
@@ -795,7 +782,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": 1.75,
    "p0": [
     0.762,
@@ -813,7 +800,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": -1.75,
    "p0": [
     0,
@@ -831,7 +818,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": -1.75,
    "p0": [
     0.762,
@@ -849,7 +836,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": -1.75,
    "p0": [
     0.0,
@@ -867,7 +854,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": -1.75,
    "p0": [
     -0.762,
@@ -885,7 +872,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": -1.75,
    "p0": [
     -0.762,
@@ -903,7 +890,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": -1.75,
    "p0": [
     -0.0,
@@ -921,7 +908,7 @@
   },
   {
    "type": "cyl",
-   "t": 0.791,
+   "t": 0.796,
    "y": -1.75,
    "p0": [
     0.762,
@@ -955,54 +942,54 @@
   },
   {
    "type": "array_face",
-   "t": 0.6697,
+   "t": 0.6677,
    "on": "bridge",
-   "lift": 0.4,
-   "y": 4.5,
+   "lift": 0.1,
+   "y": 4.2,
    "mirror": true,
    "yaw": 45,
-   "w": 4.0,
-   "h": 4.4,
+   "w": 4.6,
+   "h": 5.0,
    "tilt": 0,
-   "cut": 0.9
+   "cut": 1.0
   },
   {
    "type": "dome",
-   "t": 0.6697,
+   "t": 0.6677,
    "on": "bridge",
    "lift": 2.6,
-   "y": 4.5,
+   "y": 4.2,
    "mirror": true,
    "yaw": 45,
    "pitch": -90,
-   "r": 1.95,
+   "r": 2.2,
    "ped": 0,
    "squash": 0.22,
    "mat": "ArrayFace"
   },
   {
    "type": "array_face",
-   "t": 0.5903,
+   "t": 0.5923,
    "on": "bridge",
-   "lift": 0.4,
-   "y": 4.5,
+   "lift": 0.1,
+   "y": 4.2,
    "mirror": true,
    "yaw": 135,
-   "w": 4.0,
-   "h": 4.4,
+   "w": 4.6,
+   "h": 5.0,
    "tilt": 0,
-   "cut": 0.9
+   "cut": 1.0
   },
   {
    "type": "dome",
-   "t": 0.5903,
+   "t": 0.5923,
    "on": "bridge",
    "lift": 2.6,
-   "y": 4.5,
+   "y": 4.2,
    "mirror": true,
    "yaw": 135,
    "pitch": -90,
-   "r": 1.95,
+   "r": 2.2,
    "ped": 0,
    "squash": 0.22,
    "mat": "ArrayFace"
@@ -1017,33 +1004,33 @@
   {
    "type": "tower",
    "t": 0.628,
-   "on": "array_roof",
-   "h": 8.5,
-   "w": 3.6,
-   "l": 4.2,
+   "on": "array_house",
+   "h": 9.9,
+   "w": 5.5,
+   "l": 6.0,
    "taper": 0.5,
    "platforms": [
     [
-     0.45,
-     0.8
+     0.5,
+     1.0
     ],
     [
-     0.85,
-     0.5
+     0.8,
+     0.7
     ]
    ],
    "yards": [
     [
-     0.7,
-     7.0
+     0.72,
+     8.0
     ]
    ]
   },
   {
    "type": "dome",
    "t": 0.628,
-   "on": "array_roof",
-   "lift": 8.5,
+   "on": "array_house",
+   "lift": 9.9,
    "r": 1.6,
    "ped": 0.8,
    "drum": 0.7,
@@ -1052,25 +1039,25 @@
   {
    "type": "pole",
    "t": 0.622,
-   "on": "array_roof",
-   "lift": 11.5,
+   "on": "array_house",
+   "lift": 12.9,
    "h": 4.0,
    "r": 0.14
   },
   {
    "type": "dome",
    "t": 0.644,
-   "on": "array_roof",
-   "lift": 3.9,
+   "on": "array_house",
+   "lift": 5.2,
    "r": 0.9,
    "ped": 0.5
   },
   {
    "type": "radar_bar",
    "t": 0.64,
-   "on": "array_roof",
-   "lift": 6.4,
-   "y": 1.6,
+   "on": "array_house",
+   "lift": 8.17,
+   "y": 1.9,
    "mirror": true,
    "w": 2.0,
    "ped": 0.4
@@ -1082,9 +1069,9 @@
    "l": 11.0,
    "w": 6.8,
    "h": 7.6,
-   "rake": 0.8,
+   "rake": 1.5,
    "taper": 0.8,
-   "cap": 1.0,
+   "cap": 0.7,
    "uptakes": [
     -2.0,
     2.0

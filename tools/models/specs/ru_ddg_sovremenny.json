@@ -25,7 +25,7 @@
     { "id": "aft_house", "t": [0.376, 0.43], "on": "main01", "w": 10.0, "w_top": 9.6, "h": 3.4, "rake_f": 0.3 },
     { "id": "helo_deck", "t": [0.255, 0.37], "w": 13.4, "w_top": 13.4, "h": 2.6, "top_mat": "DeckRed" },
     { "id": "hangar_outer", "t": [0.358, 0.377], "on": "helo_deck", "w": 6.6, "h": 5.4 },
-    { "id": "hangar_inner", "t": [0.338, 0.358], "on": "helo_deck", "w": 6.0, "h": 5.0, "mat": "DarkMetal" },
+    { "id": "hangar_inner", "t": [0.338, 0.358], "on": "helo_deck", "w": 6.0, "h": 4.6, "rake_a": 0.2 },
     { "id": "sam_aft", "t": [0.212, 0.248], "w": 8.0, "w_top": 7.6, "h": 1.2, "top_mat": "DeckRed" }
   ],
   "fittings": [
@@ -35,28 +35,29 @@
     { "type": "tubes", "t": 0.715, "y": 5.0, "mirror": true, "n": 2, "rows": 2, "r": 0.7, "len": 10.0, "elev": 15, "yaw": 3 },
 
     { "type": "director", "t": 0.76, "on": "bridge", "y": 4.3, "mirror": true, "r": 0.9, "ped": 1.0 },
-    { "type": "dome", "t": 0.725, "on": "bridge_top", "r": 2.4, "ped": 0.9 },
+    { "type": "dome", "t": 0.725, "on": "bridge_top", "r": 3.0, "ped": 1.8 },
 
     { "type": "tower", "t": 0.648, "on": "mast_base", "h": 8.5, "w": 4.8, "l": 7.0, "taper": 0.6, "platforms": [[0.55, 0.9], [1.0, 0.8]], "yards": [[0.8, 9.0]] },
-    { "type": "lattice", "t": 0.648, "on": "mast_base", "lift": 8.5, "h": 5.5, "w": 3.2, "l": 4.0, "taper": 0.6, "bays": 3, "platforms": [[1.0, 0.4]], "yards": [[0.5, 6.0]] },
-    { "type": "radar_planar", "t": 0.648, "on": "mast_base", "lift": 14.0, "w": 5.4, "h": 3.0, "ped": 1.3, "tilt": 25 },
+    { "type": "lattice", "t": 0.648, "on": "mast_base", "lift": 8.5, "h": 7.5, "w": 3.2, "l": 4.0, "taper": 0.6, "bays": 3, "platforms": [[1.0, 0.4]], "yards": [[0.5, 6.0]] },
+    { "type": "radar_planar", "t": 0.648, "on": "mast_base", "lift": 16.0, "w": 5.4, "h": 3.0, "ped": 1.3, "tilt": 25 },
     { "type": "ball", "t": 0.648, "on": "mast_base", "lift": 4.95, "y": 2.4, "mirror": true, "r": 0.6, "ped": 0.4 },
     { "type": "director", "t": 0.669, "on": "mast_base", "lift": 4.9, "r": 1.0, "ped": 1.2 },
     { "type": "radar_bar", "t": 0.648, "on": "mast_base", "lift": 6.9, "y": 3.7, "mirror": true, "w": 2.2, "ped": 0.6 },
     { "type": "radar_bar", "t": 0.665, "on": "mast_base", "lift": 8.75, "w": 2.0 },
 
     { "type": "director", "t": 0.668, "on": "mid02", "y": 4.3, "mirror": true, "r": 0.9, "ped": 2.6 },
-    { "type": "ciws", "style": "ak630", "t": 0.628, "on": "mid02", "y": 4.6, "mirror": true },
-    { "type": "ciws", "style": "ak630", "t": 0.606, "on": "mid02", "y": 4.6, "mirror": true },
+    { "type": "ciws", "style": "ak630", "t": 0.62, "on": "mid02", "y": 4.6, "mirror": true },
     { "type": "director", "t": 0.592, "on": "mid02", "y": 3.4, "mirror": true, "r": 0.6, "ped": 2.4, "yaw": 90 },
 
-    { "type": "funnel", "t": 0.482, "on": "funnel_base", "l": 11.5, "w": 6.8, "h": 9.0, "rake": 1.6, "taper": 0.8, "cap": 1.2 },
+    { "type": "funnel", "t": 0.482, "on": "funnel_base", "l": 11.5, "w": 8.0, "h": 11.0, "rake": 2.5, "taper": 0.8, "cap": 1.2 },
     { "type": "boat", "t": 0.555, "on": "main01", "y": 5.6, "mirror": true, "l": 9.0, "w": 2.6, "lift": 0.6 },
     { "type": "boat", "t": 0.49, "on": "main01", "y": 5.9, "mirror": true, "l": 8.0, "w": 2.4, "lift": 0.6 },
     { "type": "torpedo_tubes", "t": 0.445, "y": 7.2, "mirror": true, "n": 2, "len": 7.5, "r": 0.3 },
 
-    { "type": "lattice", "t": 0.405, "on": "aft_house", "h": 11.0, "w": 3.6, "l": 3.8, "taper": 0.4, "bays": 5, "platforms": [[0.55, 0.6], [1.0, 0.4]], "yards": [[0.7, 7.0]], "pole": 2.5 },
-    { "type": "ball", "t": 0.405, "on": "aft_house", "lift": 6.27, "y": 1.5, "mirror": true, "r": 0.6, "ped": 0.5 },
+    { "type": "lattice", "t": 0.405, "on": "aft_house", "h": 8.0, "w": 3.6, "l": 3.8, "taper": 0.4, "bays": 4, "platforms": [[0.55, 0.6], [1.0, 0.4]], "yards": [[0.7, 7.0]], "pole": 1.5 },
+    { "type": "ciws", "style": "ak630", "t": 0.414, "on": "aft_house", "y": 4.5, "mirror": true },
+    { "type": "director", "t": 0.393, "on": "aft_house", "lift": 4.4, "r": 0.8, "ped": 0.8, "yaw": 180 },
+    { "type": "ball", "t": 0.405, "on": "aft_house", "lift": 4.62, "y": 1.5, "mirror": true, "r": 0.6, "ped": 0.5 },
     { "type": "director", "t": 0.386, "on": "aft_house", "y": 4.0, "mirror": true, "r": 0.9, "ped": 1.2, "yaw": 180 },
 
     { "type": "helipad", "t": 0.298, "on": "helo_deck", "r": 5.2 },
@@ -68,7 +69,7 @@
 
     { "type": "cyl", "t": 0.07, "y": 5.4, "mirror": true, "p0": [0, 0, 0], "p1": [0, 0, 1.0], "r": 0.45 },
     { "type": "tubes", "t": 0.07, "y": 5.4, "mirror": true, "n": 2, "r": 0.14, "len": 1.6, "elev": 30, "yaw": 150, "lift0": 1.1, "cradle": false, "mat": "DarkMetal" },
-    { "type": "net", "t": 0.9, "y": 3.75, "mirror": true, "yaw": -14, "pitch": 7, "l": 16.0, "h": 0.9, "mat": "Hull" },
+    { "type": "bulwark", "t": [0.88, 1.0], "h": 1.1, "h_aft": 0.4 },
     { "type": "stripe", "t": 0.006, "y": 3.2, "mirror": true, "l": 13.0, "w": 0.25, "mat": "DarkMetal" },
     { "type": "rafts", "t": 0.605, "y": 7.5, "mirror": true, "n": 3 },
     { "type": "whips", "t": 0.44, "on": "funnel_base", "y": 4.0, "mirror": true, "n": 1, "h": 9 },

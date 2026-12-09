@@ -1,7 +1,7 @@
 {
   "country": "US",
   "category": "platforms.surface",
-  "generated": "2026-12-04",
+  "generated": "2026-12-08",
   "entries": [
     {
       "id": "US_TAKE_LEWISCLARK",
@@ -21,9 +21,10 @@
           "estimate": false,
           "sources": [
             "nassco-take-program",
-            "wiki-lewis-clark-class"
+            "wiki-lewis-clark-class",
+            "wiki-msc"
           ],
-          "note": "All 14 ships built (delivered 2006-2012) remain on the MSC register. Usable numbers are lower: the Navy approved a plan in late 2024 to put up to 17 MSC ships into extended maintenance by the end of 2026 because of a civilian-mariner shortage, and T-AKEs were among the ship types named; individual hulls were not identified in the sources reviewed."
+          "note": "All 14 ships built (delivered 2006-2012) remain on the MSC register: 12 in the Combat Logistics Force and two (T-AKE 1 and 2) in the Strategic Sealift / prepositioning programme, which Wikipedia's Military Sealift Command article says are held in a Reduced Operational Status (single encyclopedia source; MSC's own inventory page could not be opened). Usable numbers are lower still: the Navy approved a plan in November 2024 to put up to 17 MSC ships into extended maintenance by the end of 2026 because of a civilian-mariner shortage. Breaking Defense reports that the MSC commander declined to name vessels; the statement that T-AKEs were among the types affected rests only on the USNI News report (seen as a search extract, not re-verified). Which ships were actually laid up by end-2026 was not established in the sources reviewed."
         },
         "building_or_planned": {
           "value": 0,
@@ -36,7 +37,7 @@
           "note": "The programme ended at 14 ships, all delivered."
         },
         "first_commissioned": 2006,
-        "fleets": "Military Sealift Command. T-AKE 3-14 serve the Combat Logistics Force in the Atlantic and Pacific; T-AKE 1 and T-AKE 2 are assigned to Maritime Prepositioning Ship squadrons supporting the Marine Corps.",
+        "fleets": "Military Sealift Command. T-AKE 3-14 serve the Combat Logistics Force in the Atlantic and Pacific; T-AKE 1 and T-AKE 2 are assigned to the Strategic Sealift / Maritime Prepositioning programme supporting the Marine Corps, reportedly in a Reduced Operational Status (Wikipedia, Military Sealift Command article).",
         "note": "USNS (in service, not commissioned); \"first_commissioned\" is the year the lead ship entered service with MSC (20 June 2006)."
       },
       "hull_names": [
@@ -197,7 +198,7 @@
             "navy-factfile-take-2004",
             "navtech-take"
           ],
-          "note": "The published range is quoted at the 20 kn design speed; no separate economical speed is published."
+          "note": "Not a separately published cruising speed: 20 kn is recorded because it is the speed at which the published 14,000 nm range is quoted. (The T-AO entry leaves cruise speed null because its range is published without a speed.)"
         },
         "range_nm": {
           "value": 14000,
@@ -235,23 +236,10 @@
         {
           "sensor_id": "US_RADAR_NAV_COMMERCIAL",
           "count": 2,
-          "note": "Wikipedia lists one I/J-band surface search radar and one I-band navigation radar. No air-search or fire-control radar and no ESM suite is reported."
+          "note": "Wikipedia lists one I/J-band surface search radar and one I-band navigation radar. No air-search or fire-control radar and no ESM suite is reported. Id coined here (generic commercial navigation radar); no sensors.json entry defines it yet."
         }
       ],
       "armament": [
-        {
-          "weapon_id": "US_GUN_M2_50CAL",
-          "launcher": "crew-served pintle mounts",
-          "rounds": {
-            "value": null,
-            "unit": "count",
-            "confidence": "low",
-            "estimate": true,
-            "sources": [],
-            "note": "Number of mounts not published (\"multiple\")."
-          },
-          "note": "Multiple .50-calibre machine guns for close-in force protection only."
-        },
         {
           "weapon_id": "US_DECOY_NIXIE",
           "launcher": "AN/SLQ-25 towed torpedo decoy",
@@ -283,19 +271,22 @@
           ],
           "note": "Unarmed non-combatant: no missile system or fire-control radar."
         },
-        "note": "No organic air or missile defence. Needs an escort in any contested area."
+        "note": "No organic air or missile defence. Armament is limited to several crew-served .50-calibre machine guns (number not published; not listed under armament because no weapon entry exists for them) and Nixie. Needs an escort in any contested area."
       },
       "logistics": {
         "dry_cargo_t": {
           "value": 6675,
           "unit": "t",
-          "confidence": "high",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
+            "navtech-take",
             "navy-factfile-take",
-            "navtech-take"
+            "wiki-usns-washington-chambers"
           ],
-          "note": "Dry cargo including ammunition; Naval Technology also describes \"nearly 7,000 t of dry cargo and ammunition\"."
+          "note": "Sources disagree. Naval Technology (and the Navy fact-file extract) give 6,675 t of dry cargo including ammunition, and describe \"nearly 7,000 t of dry cargo and ammunition\"; the Navy-derived characteristics on the Wikipedia ship pages (e.g. USNS Washington Chambers) give a maximum dry cargo weight of 5,910 long tons (6,005 t). The larger figure is kept as the value because it is the one stated by two non-Wikipedia sources.",
+          "min": 6005,
+          "max": 6675
         },
         "refrigerated_stores_t": {
           "value": 1716,
@@ -310,13 +301,16 @@
         "dry_cargo_volume_m3": {
           "value": 39300,
           "unit": "m3",
-          "confidence": "high",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
             "navy-factfile-take-2004",
-            "wiki-lewis-clark-class"
+            "wiki-lewis-clark-class",
+            "wiki-usns-washington-chambers"
           ],
-          "note": "1,388,000 cubic feet maximum dry cargo volume."
+          "note": "Sources disagree by about 44 percent. The archived 2004 (pre-delivery) Navy fact file and the Wikipedia class page give a maximum dry cargo volume of 1,388,000 cu ft (39,300 m3); the Wikipedia ship pages (e.g. USNS Washington Chambers) give 783,000 cu ft (22,200 m3). The cause of the discrepancy (e.g. gross hold volume vs usable cargo volume) is not explained in any source; treat the lower figure as a plausible practical load.",
+          "min": 22200,
+          "max": 39300
         },
         "cargo_fuel_bbl": {
           "value": 23450,
@@ -331,7 +325,7 @@
             "navy-factfile-take",
             "navy-factfile-take-2004"
           ],
-          "note": "Sources disagree: current Navy fact file load line 18,000 bbl; Wikipedia 23,450 bbl; Naval Technology 23,500 bbl (3,242 t in five cargo fuel tanks); 2004 Navy fact file maximum 26,000 bbl. 18,000 bbl is probably a nominal load and ~23,500-26,000 bbl tank capacity. Roughly one-seventh of a fleet oiler's fuel."
+          "note": "Sources disagree: current Navy fact file load line 18,000 bbl; Wikipedia 23,450 bbl; Naval Technology 23,500 bbl (3,242 t in five cargo fuel tanks); 2004 Navy fact file maximum 26,000 bbl. 18,000 bbl is probably a nominal load and ~23,500-26,000 bbl tank capacity. Roughly one-seventh of a fleet oiler's fuel. The Wikipedia ship pages give 18,000 bbl (2,350 long tons) of cargo fuel, agreeing with the low end."
         },
         "potable_water_t": {
           "value": 200,
@@ -355,7 +349,8 @@
         "nassco-take-program",
         "wiki-usns-washington-chambers",
         "usni-msc-sideline-2024",
-        "breakingdefense-msc-sideline-2024"
+        "breakingdefense-msc-sideline-2024",
+        "wiki-msc"
       ]
     },
     {
@@ -378,10 +373,9 @@
           "sources": [
             "navy-pr-sojourner-truth",
             "dvids-lucy-stone",
-            "crs-r43546",
             "wiki-john-lewis-class"
           ],
-          "note": "John Lewis class delivered to the Navy as of December 2026: T-AO 205 (26 Jul 2022), 206 (11 Jul 2023), 207 (7 May 2024), 208 (10 Dec 2024), 209 (16 Dec 2025), 210 (9 Jun 2026). Delivered does not mean deployable: the class reached initial operational capability only in March 2025 (CRS citing GAO), and a May 2025 Heritage assessment counted only one of the four ships then delivered as fully operational. Kaiser-class numbers are under legacy_class."
+          "note": "John Lewis class delivered to the Navy as of December 2026: T-AO 205 (26 Jul 2022), 206 (11 Jul 2023), 207 (7 May 2024), 208 (10 Dec 2024), 209 (16 Dec 2025), 210 (9 Jun 2026). The CRS report (Jan 2026) counts only the four in service as of December 2024 and is not cited for the count of six. Delivered does not mean deployable: CRS, quoting GAO, says test delays were expected to push planned initial operational capability from February 2024 to March 2025 (whether IOC was then declared is not stated in the sources reviewed), and a May 2025 Heritage assessment counted only one of the four ships then delivered as fully operational. Kaiser-class numbers are under legacy_class."
         },
         "building_or_planned": {
           "value": 14,
@@ -558,9 +552,12 @@
         "confidence": "low",
         "estimate": false,
         "sources": [
-          "wiki-john-lewis-class"
+          "wiki-john-lewis-class",
+          "wiki-usns-john-lewis"
         ],
-        "note": "Wikipedia: complement 125 total (civilian mariners plus a small Navy detachment). No official figure was retrieved."
+        "note": "Wikipedia class page: complement 125 total (civilian mariners plus a small Navy detachment); Wikipedia lead-ship page: 99 civilian mariners (CIVMARS). The difference is probably the embarked Navy detachment and/or accommodation vs manning; no official figure was retrieved.",
+        "min": 99,
+        "max": 125
       },
       "signature": {
         "rcs_class": "very_large",
@@ -572,23 +569,10 @@
         {
           "sensor_id": "US_RADAR_NAV_COMMERCIAL",
           "count": 2,
-          "note": "Navigation / surface-search radars only; no air-search radar, fire control or ESM reported. Count is an assumption (two sets is normal practice; the Kaiser class is listed with two)."
+          "note": "Navigation / surface-search radars only; no air-search radar, fire control or ESM reported. Count is an assumption (two sets is normal practice; the Kaiser class is listed with two). Id coined here (generic commercial navigation radar); no sensors.json entry defines it yet."
         }
       ],
       "armament": [
-        {
-          "weapon_id": "US_GUN_M2_50CAL",
-          "launcher": "crew-served pintle mounts",
-          "rounds": {
-            "value": null,
-            "unit": "count",
-            "confidence": "low",
-            "estimate": true,
-            "sources": [],
-            "note": "Number of mounts not published (\"multiple\")."
-          },
-          "note": "Crew-served weapons, manned by embarked Navy security teams, for limited defence against small boats."
-        },
         {
           "weapon_id": "US_DECOY_NIXIE",
           "launcher": "AN/SLQ-25A towed torpedo decoy",
@@ -607,14 +591,17 @@
       },
       "fire_control": {
         "area_sam_channels": {
-          "value": null,
+          "value": 0,
           "unit": "count",
-          "confidence": "low",
-          "estimate": true,
-          "sources": [],
-          "note": "No missile system fitted; the ship has no fire-control capability."
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "wiki-john-lewis-class",
+            "nassco-tao"
+          ],
+          "note": "Known zero: no missile system or fire-control radar fitted; armament is crew-served machine guns and Nixie only, with CIWS/SeaRAM as a space-and-weight reservation."
         },
-        "note": "No organic air or missile defence; even if the reserved CIWS/SeaRAM were fitted the ships would still need an escort in a higher-threat environment (Wikipedia, summarising Navy statements)."
+        "note": "No organic air or missile defence; even if the reserved CIWS/SeaRAM were fitted the ships would still need an escort in a higher-threat environment (Wikipedia, summarising Navy statements). Crew-served .50-calibre machine guns (number not published), manned by embarked Navy security teams, are the only guns; they are not listed under armament because no weapon entry exists for them."
       },
       "logistics": {
         "cargo_fuel_bbl": {
@@ -736,7 +723,7 @@
         "armament_note": "No weapons fitted beyond machine guns; space and weight allocated for two Phalanx CIWS; AN/SLQ-25 Nixie listed by Wikipedia.",
         "note": "Eighteen were ordered; two were cancelled incomplete, one was sold to Chile, and retirements began in 2022. USNS Big Horn grounded off Oman on 24 September 2024 while she was the only oiler supporting the Abraham Lincoln strike group, and was taken out of service on 31 March 2026."
       },
-      "notes": "Employment: oilers are the pacing item for sustained carrier and surface-group operations. A T-AO normally shuttles between a fuel terminal and the force, or pairs with a T-AKE to stand in for a fast combat support ship; at 20 kn neither oiler class can keep up with a strike group at speed. The John Lewis design deliberately repeats Kaiser-class capability (CRS) in a double hull, so for simulation purposes the two classes are interchangeable in function: about 160,000-180,000 barrels of cargo fuel, five fuelling stations, a flight deck but no hangar. Force size as of late 2026 is roughly six John Lewis (not all fully worked up) plus about eleven Kaisers, against a planned 20 John Lewis and 13 light oilers; the programme ran about 16 months late on its final test events (GAO via CRS) and the ships cost more than $900 million each in the FY2026 request. Vulnerability: no weapons beyond crew-served machine guns, Nixie as the only countermeasure, commercial tanker construction; CIWS/SeaRAM and anti-torpedo systems are space-and-weight reservations only. The loss of availability of a single oiler has operational effect, as the Big Horn grounding in September 2024 showed. Crewing is a real constraint: the Military Sealift Command mariner shortage led to an approved plan to lay up as many as 17 MSC ships, oilers among the types named, by the end of 2026.",
+      "notes": "Employment: oilers are the pacing item for sustained carrier and surface-group operations. A T-AO normally shuttles between a fuel terminal and the force, or pairs with a T-AKE to stand in for a fast combat support ship; at 20 kn neither oiler class can keep up with a strike group at speed. The John Lewis design deliberately repeats Kaiser-class capability (CRS) in a double hull, so for simulation purposes the two classes are interchangeable in function: about 160,000-180,000 barrels of cargo fuel, five fuelling stations, a flight deck but no hangar. Force size as of late 2026 is roughly six John Lewis (not all fully worked up) plus about eleven Kaisers, against a planned 20 John Lewis and 13 light oilers; the programme ran about 16 months late on its final test events (GAO via CRS) and the ships cost more than $900 million each in the FY2026 request. Vulnerability: no weapons beyond crew-served machine guns, Nixie as the only countermeasure, commercial tanker construction; CIWS/SeaRAM and anti-torpedo systems are space-and-weight reservations only. The loss of availability of a single oiler has operational effect, as the Big Horn grounding in September 2024 showed. Crewing is a real constraint: the Military Sealift Command mariner shortage led to an approved plan to lay up as many as 17 MSC ships by the end of 2026 (the MSC commander declined to name vessels; USNI News reported oilers among the types affected, not re-verified here). Which ships were actually laid up was not established in the sources reviewed.",
       "sources": [
         "navy-factfile-tao",
         "crs-r43546",
@@ -752,7 +739,8 @@
         "heritage-tidalwave-unrep",
         "wiki-usns-big-horn",
         "usni-msc-sideline-2024",
-        "breakingdefense-msc-sideline-2024"
+        "breakingdefense-msc-sideline-2024",
+        "wiki-usns-john-lewis"
       ]
     },
     {
@@ -948,30 +936,11 @@
         {
           "sensor_id": "US_RADAR_NAV_COMMERCIAL",
           "count": 1,
-          "note": "Navigation radar. As built the class carried an AN/SPS-64(V)9 navigation radar (FAS)."
-        },
-        {
-          "sensor_id": "US_RADAR_SPS67",
-          "count": 1,
-          "note": "As-built AN/SPS-67 surface search radar (FAS, Naval Technology). The Mk 23 Target Acquisition System, Mk 91 directors and AN/SLQ-32(V)3 went with the weapons on transfer to MSC; whether the SPS-67 itself is retained is not stated in the sources reviewed, so treat this as a surface-search/navigation capability only."
+          "note": "Navigation radar. As built the class carried an AN/SPS-64(V)9 navigation radar (FAS). Id coined here (generic commercial navigation radar); no sensors.json entry defines it yet."
         }
       ],
-      "armament": [
-        {
-          "weapon_id": "US_GUN_M2_50CAL",
-          "launcher": "crew-served pintle mounts",
-          "rounds": {
-            "value": null,
-            "unit": "count",
-            "confidence": "low",
-            "estimate": true,
-            "sources": [],
-            "note": "Number of mounts not published (\"multiple\")."
-          },
-          "note": "Multiple .50-calibre machine guns and small arms are the only armament in MSC service."
-        }
-      ],
-      "as_built_armament_note": "As commissioned Navy ships the class carried one NATO Sea Sparrow (Mk 29 eight-cell launcher with Mk 91 directors and Mk 23 TAS), two Phalanx CIWS, two 25 mm guns, .50-calibre machine guns, AN/SLQ-32(V)3, four Mk 36 SRBOC launchers and an AN/SLQ-25 Nixie (FAS, Naval Technology). These weapon systems were removed on transfer to Military Sealift Command (the Wikipedia ship article for Bridge states she \"no longer carries the weapons systems she had been equipped with\"). Whether Nixie was retained is not stated in the sources reviewed.",
+      "armament": [],
+      "as_built_armament_note": "As commissioned Navy ships the class carried one NATO Sea Sparrow (Mk 29 eight-cell launcher with Mk 91 directors and Mk 23 TAS), two Phalanx CIWS, two 25 mm guns, .50-calibre machine guns, AN/SLQ-32(V)3, four Mk 36 SRBOC launchers and an AN/SLQ-25 Nixie (FAS, Naval Technology). These weapon systems were removed on transfer to Military Sealift Command (the Wikipedia ship article for Bridge states she \"no longer carries the weapons systems she had been equipped with\"). Whether Nixie was retained is not stated in the sources reviewed. As built the ships also carried an AN/SPS-67 surface-search radar (FAS, Naval Technology); whether it was retained after transfer is not stated in the sources reviewed, so it is not listed under sensors.",
       "vls": null,
       "aviation": {
         "hangar": 3,
@@ -985,34 +954,37 @@
       },
       "fire_control": {
         "area_sam_channels": {
-          "value": null,
+          "value": 0,
           "unit": "count",
-          "confidence": "low",
-          "estimate": true,
-          "sources": [],
-          "note": "No missile system in MSC service; the as-built Sea Sparrow point-defence system has been removed."
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "wiki-usns-bridge",
+            "fas-aoe6"
+          ],
+          "note": "Known zero in MSC service: the as-built Sea Sparrow point-defence system and its directors were removed on transfer to Military Sealift Command."
         },
-        "note": "No organic air or missile defence in the current configuration; relies on the strike group it accompanies."
+        "note": "No organic air or missile defence in the current configuration; relies on the strike group it accompanies. Several .50-calibre machine guns and small arms are the only armament in MSC service (number not published; not listed under armament because no weapon entry exists for them)."
       },
       "logistics": {
         "cargo_fuel_bbl": {
-          "value": 177000,
+          "value": 156000,
           "unit": "bbl",
           "min": 156000,
           "max": 177000,
-          "confidence": "high",
+          "confidence": "medium",
           "estimate": false,
           "sources": [
             "fas-aoe6",
             "navtech-supply",
             "wiki-fast-combat-support-ship"
           ],
-          "note": "More than 177,000 barrels (1,965,600 gal diesel fuel marine + 2,620,800 gal JP-5 per FAS, with further convertible tankage). Naval Technology text also gives 156,000 barrels."
+          "note": "The itemised tankage in the FAS specification (1,965,600 gal DFM + 2,620,800 gal JP-5 + 1,965,600 gal DFM/JP-5 convertible = 6,552,000 gal) equals exactly 156,000 bbl, the figure also given in Naval Technology's text; this is taken as the value. The headline \"177,000 barrels\" (FAS introduction, Naval Technology specification list, Wikipedia fast combat support ship article) is not reconciled with the tankage by any source and is kept as the upper bound."
         },
         "ammunition_t": {
-          "value": 2150,
+          "value": 1950,
           "unit": "t",
-          "min": 1800,
+          "min": 1829,
           "max": 2150,
           "confidence": "medium",
           "estimate": false,
@@ -1021,7 +993,7 @@
             "navtech-supply",
             "wiki-supply-class"
           ],
-          "note": "2,150 tons of ammunition in the descriptive text of all three sources; the FAS and Naval Technology specification lists give 1,800 long tons of ordnance stowage."
+          "note": "Unit is metric tonnes. Wikipedia: ordnance stowage 2,150 short tons (1,950 t); FAS specification: 1,800 long tons (1,829 t), also 1,800 t in Naval Technology's text. FAS's introduction and Naval Technology's specification list give \"2,150 tons\"/\"2,150t\" with the ton unspecified; if read as metric that is the upper bound."
         },
         "dry_stores_t": {
           "value": 500,
@@ -1031,7 +1003,10 @@
           "sources": [
             "fas-aoe6",
             "navtech-supply"
-          ]
+          ],
+          "min": 250,
+          "max": 500,
+          "note": "FAS introduction and Naval Technology specification list: 500 t of dry stores; Naval Technology's body text gives 250 t of general cargo."
         },
         "refrigerated_stores_t": {
           "value": 250,
@@ -1050,9 +1025,8 @@
         "replenishment_stations": "Five fuel-at-sea stations and six replenishment-at-sea (cargo) stations, four 10-ton cargo booms, plus VERTREP. FAS states the ship can replenish up to four ships at the same time.",
         "note": "Roughly the fuel of one fleet oiler plus about a third of a T-AKE's dry cargo in a single 25 kn hull."
       },
-      "notes": "Employment: the T-AOE is the station ship of a carrier strike group. It stays with the group at group speed, takes fuel, ammunition and stores from 20 kn shuttle ships (T-AO, T-AKE) and passes them on, which minimises the time escorts and the carrier spend alongside. With only two hulls left (Supply and Arctic) most strike groups now deploy without one and are served by a T-AO/T-AKE pair that cannot keep up at speed; a scenario that gives a US carrier group a T-AOE should treat it as a scarce asset. Both remaining ships are about 30 years old and are worked hard: Supply received a Navy Unit Commendation for supporting the Eisenhower strike group during Operation Prosperity Guardian in the Red Sea, and Arctic completed an eight-month Red Sea deployment with the Truman group in 2025. Hazard: connected replenishment requires ships to steam close alongside for long periods; Supply and the destroyer Truxtun collided during such an evolution in February 2026 (two minor injuries; the destroyer needed a $183 million depot repair). Vulnerability: all organic weapons and electronic warfare were removed when the ships went to civilian crews, leaving machine guns only; the ship is fast for an auxiliary but otherwise defenceless and depends entirely on its escorts.",
+      "notes": "Employment: the T-AOE is the station ship of a carrier strike group. It stays with the group at group speed, takes fuel, ammunition and stores from 20 kn shuttle ships (T-AO, T-AKE) and passes them on, which minimises the time escorts and the carrier spend alongside. With only two hulls left (Supply and Arctic) most strike groups now deploy without one and are served by a T-AO/T-AKE pair that cannot keep up at speed; a scenario that gives a US carrier group a T-AOE should treat it as a scarce asset. Both remaining ships are about 30 years old and are worked hard: Supply received a Navy Unit Commendation for supporting the Eisenhower strike group during Operation Prosperity Guardian in the Red Sea, and Arctic completed an eight-month Red Sea deployment with the Truman group in 2025. Hazard: connected replenishment requires ships to steam close alongside for long periods; Supply and the destroyer Truxtun collided during such an evolution in February 2026 (two minor injuries; in April 2026 the destroyer was put into a $183 million maintenance, modernisation and repair availability whose scope is not limited to collision damage). Vulnerability: all organic weapons and electronic warfare were removed when the ships went to civilian crews, leaving machine guns only; the ship is fast for an auxiliary but otherwise defenceless and depends entirely on its escorts.",
       "sources": [
-        "navy-factfile-taoe",
         "fas-aoe6",
         "navtech-supply",
         "wiki-supply-class",
@@ -1086,10 +1060,9 @@
           "estimate": true,
           "sources": [
             "crs-r45757-2026",
-            "wiki-ghost-fleet-overlord",
-            "curtin-blair-c-specsheet"
+            "wiki-ghost-fleet-overlord"
           ],
-          "note": "Derived count of Overlord large-USV prototypes with the Navy: CRS (Jan 2026) says Overlord produced four vessels that were transferred to the Navy's developmental squadrons; one of them, Nomad, was sold in 2024 and is back in commercial service as the Blair C. That leaves Ranger, Mariner and Vanguard. Vanguard was launched by Austal USA on 15 January 2024 and its delivery is not confirmed in the sources reviewed (hence min 2). All are test assets, not deployable combatants. In addition the Navy operates two medium prototypes, Sea Hunter and Seahawk."
+          "note": "Derived count of Overlord large-USV prototypes with the Navy: CRS (Jan 2026) says Overlord produced four vessels that were transferred to the Navy's developmental squadrons; one of them, Nomad, was sold by the Navy in 2024 for $2.11 million and returned to commercial service (Wikipedia). That leaves Ranger, Mariner and Vanguard. Vanguard was launched by Austal USA on 15 January 2024; the only statement found (Wikipedia, sourced to 2024) says it was not yet delivered, and no later source could be found in this pass (hence min 2). All are test assets, not deployable combatants. In addition the Navy operates two medium prototypes, Sea Hunter and Seahawk."
         },
         "building_or_planned": {
           "value": null,
@@ -1112,7 +1085,7 @@
         {
           "name": "Nomad",
           "pennant": null,
-          "note": "Overlord; ex-Riley Claire (Swiftships, 2014); sold by the Navy in 2024 for $2.11 million, now commercial FSV Blair C"
+          "note": "Overlord; converted commercial fast supply vessel; sold by the Navy in 2024 for $2.11 million and returned to commercial service. Wikipedia identifies the hull as Curtin Maritime's FSV Blair C; the Curtin spec sheet says only that the vessel was previously Navy-owned and outfitted for autonomous operations and does not name Nomad."
         },
         {
           "name": "Mariner",
@@ -1150,9 +1123,10 @@
           "estimate": false,
           "sources": [
             "navtech-leidos-overlord",
-            "curtin-blair-c-specsheet"
+            "curtin-blair-c-specsheet",
+            "wiki-ghost-fleet-overlord"
           ],
-          "note": "Mariner is reported as about 205 ft (62.5 m). The ex-Nomad hull is 175 ft / 52.42 m overall on its present owner's specification sheet. No figure for Ranger or Vanguard was found. The cancelled LUSV programme of record envisaged a much larger ship, 200-300 ft (see programme_reference)."
+          "note": "Mariner is reported as about 205 ft (62.5 m). The ex-Nomad hull is 175 ft / 52.42 m overall on its present owner's specification sheet. No figure for Ranger or Vanguard was found. The cancelled LUSV programme of record envisaged a much larger ship, 200-300 ft (see programme_reference). (The Nomad = Blair C identification rests on Wikipedia; the spec sheet does not name Nomad.)"
         },
         "beam_m": {
           "value": 9.14,
@@ -1160,9 +1134,10 @@
           "confidence": "low",
           "estimate": false,
           "sources": [
-            "curtin-blair-c-specsheet"
+            "curtin-blair-c-specsheet",
+            "wiki-ghost-fleet-overlord"
           ],
-          "note": "Ex-Nomad 175 ft hull (30 ft); the 205 ft hulls are presumably somewhat beamier - no figure found."
+          "note": "Ex-Nomad 175 ft hull (30 ft); the 205 ft hulls are presumably somewhat beamier - no figure found. (The Nomad = Blair C identification rests on Wikipedia; the spec sheet does not name Nomad.)"
         },
         "draft_m": {
           "value": 3.96,
@@ -1170,9 +1145,10 @@
           "confidence": "low",
           "estimate": false,
           "sources": [
-            "curtin-blair-c-specsheet"
+            "curtin-blair-c-specsheet",
+            "wiki-ghost-fleet-overlord"
           ],
-          "note": "Ex-Nomad: 13 ft loaded (6 ft light)."
+          "note": "Ex-Nomad: 13 ft loaded (6 ft light). (The Nomad = Blair C identification rests on Wikipedia; the spec sheet does not name Nomad.)"
         },
         "displacement_full_t": {
           "value": null,
@@ -1218,17 +1194,12 @@
           "note": "Ex-Nomad: cruising 22 kn, economical 18 kn."
         },
         "range_nm": {
-          "value": 3500,
+          "value": null,
           "unit": "nm",
-          "min": 2500,
-          "max": 3500,
           "confidence": "low",
           "estimate": true,
-          "sources": [
-            "wiki-lusv",
-            "crs-r45757-2026"
-          ],
-          "note": "No range is published for the Overlord prototypes. 3,500 nm is the figure Wikipedia gives for the LUSV concept; the MASC baseline requirement was a minimum of 2,500 nm at 25 kn with 25 t on the payload deck. Nomad made a 4,421 nm transit from the Gulf Coast to California (98 percent in autonomous mode) but refuelling stops are not documented."
+          "sources": [],
+          "note": "No range is published for any Overlord prototype. Figures not applicable to these hulls: 3,500 nmi is Wikipedia's figure for the never-built 300 ft / 2,000 t LUSV concept; 2,500 nm at 25 kn with 25 t of payload was the minimum MASC baseline requirement (see programme_reference). Nomad made a 4,421 nm transit from the Gulf Coast to California (98 percent autonomous), but refuelling stops are not documented."
         },
         "propulsion": "Ex-Nomad type: four Cummins QSK50 diesels (1,800 hp each) driving four Marine Jet Power waterjets, aluminium hull and superstructure, DP-2 dynamic positioning. Mariner and Vanguard machinery not published in the sources reviewed."
       },
@@ -1253,7 +1224,7 @@
         {
           "sensor_id": "US_RADAR_NAV_COMMERCIAL",
           "count": 2,
-          "note": "Commercial navigation radars (the ex-Nomad carries two Furuno sets) plus the autonomy system's perception sensors. No air-search or fire-control radar is reported; Mariner carries a virtualised Aegis combat system for experimentation but no SPY array. Weapons would be fired on off-board targeting data."
+          "note": "Commercial navigation radars (the ex-Nomad carries two Furuno sets) plus the autonomy system's perception sensors. No air-search or fire-control radar is reported; Mariner carries a virtualised Aegis combat system for experimentation but no SPY array. Weapons would be fired on off-board targeting data. Id coined here (generic commercial navigation radar); no sensors.json entry defines it yet."
         }
       ],
       "armament": [
@@ -1294,15 +1265,14 @@
           "value": 4,
           "unit": "count",
           "min": 0,
-          "max": 32,
+          "max": 4,
           "confidence": "low",
           "estimate": true,
           "sources": [
             "twz-masc-2025",
-            "wiki-mk41-vls",
-            "crs-r45757-2025-03"
+            "wiki-mk41-vls"
           ],
-          "note": "One Mk 70 container (4 cells) is the only armed configuration actually demonstrated (Ranger, 2021). Min 0 reflects the normal unarmed state. Max 32 is the upper bound of the cancelled LUSV programme-of-record requirement (16-32 VLS cells), which was never built. The cancelled MASC baseline of two 40 ft payloads would equate to 8 cells and the high-capacity variant's four to 16 cells if all were Mk 70s - an inference, not a published loadout."
+          "note": "One Mk 70 container (4 cells) is the only armed configuration actually demonstrated (Ranger, 2021); min 0 reflects the normal unarmed state. The 16-32 tubes of the cancelled LUSV programme of record belong to a ship that was never built and are recorded only under programme_reference.lusv_programme_of_record.vls_cells. Inference, not a published loadout: the cancelled MASC baseline of two 40 ft payloads would equate to 8 cells, and the high-capacity variant's four to 16 cells, if all were Mk 70s."
         },
         "type": "Mk 70 Mod 1 Payload Delivery System: containerised four-cell launcher derived from the Mk 41 VLS, carried on the open payload deck (not a fixed installation)",
         "split": "Deck-mounted containers on the after payload deck",
@@ -1360,13 +1330,13 @@
         "displacement_full_t": {
           "value": 145,
           "unit": "t",
-          "confidence": "medium",
+          "confidence": "low",
           "estimate": false,
           "sources": [
             "twz-usv-355-2020",
             "wiki-sea-hunter"
           ],
-          "note": "135 tons standard, 145 tons full load."
+          "note": "Wikipedia: 135 tons standard, 145 tons full load; The War Zone gives only \"around 145 tons\". The standard/full split is Wikipedia-only."
         },
         "max_speed_kn": {
           "value": 27,
@@ -1487,7 +1457,7 @@
           "note": "A third variant carried one 20 ft container of 24 t. Accommodation for eight people for 14 days was a desired attribute. The weapons payload was expected to be the Mk 70 launcher."
         }
       },
-      "notes": "What exists: a handful of experimental hulls, not a combat class. The Strategic Capabilities Office's Ghost Fleet Overlord effort (about $370 million over three years) converted commercial offshore fast supply vessels into autonomous test ships and handed them to the Navy in 2022. Demonstrated so far: long autonomous ocean transits (Nomad, 4,421 nm Gulf Coast to California, 98 percent autonomous, human control only for the Panama Canal), participation in RIMPAC 2022, and a single SM-6 launch from a containerised Mk 70 launcher on Ranger in 2021. What does not exist: the purpose-built LUSV (200-300 ft, 1,000-2,000 t, 16-32 VLS cells) was never ordered; it was folded with the MUSV into the Modular Attack Surface Craft in 2025, and MASC was itself cancelled in March 2026 when the Navy moved to buying production-ready medium USVs through a \"marketplace\", with a first production vessel targeted for FY2027. A senior Navy requirements officer said in January 2025 he was \"skeptical\" of the LUSV and wanted one affordable, non-exquisite hull able to take either a magazine or an ISR container. How to model it: as an unarmed or lightly loaded missile barge with no sensors of its own beyond navigation radar, entirely dependent on a controlling crewed ship or network for targeting and release authority, with a small caretaker crew, commercial-standard survivability and no self-defence. GAO found that the Navy had not set criteria for evaluating its uncrewed prototypes, was not measuring progress on the software and artificial intelligence needed to replace crews, and had not costed the full enterprise; and the Navy added land-based propulsion testing in response to congressional provisions, a sign that unattended machinery reliability was not considered proven. A scenario set in 2026 should treat armed USVs as a few experimental units at most; anything larger is a projection.",
+      "notes": "What exists: a handful of experimental hulls, not a combat class. The Strategic Capabilities Office's Ghost Fleet Overlord effort converted commercial offshore fast supply vessels into autonomous test ships and handed them to the Navy in 2022 at no cost to the Navy (the funding was SCO's, per The War Zone). Demonstrated so far: long autonomous ocean transits (Nomad, 4,421 nm Gulf Coast to California, 98 percent autonomous, human control only for the Panama Canal), participation in RIMPAC 2022, and a single SM-6 launch from a containerised Mk 70 launcher on Ranger in 2021. What does not exist: the purpose-built LUSV (200-300 ft, 1,000-2,000 t, 16-32 VLS cells) was never ordered; it was folded with the MUSV into the Modular Attack Surface Craft in 2025, and MASC was itself cancelled in March 2026 when the Navy moved to buying production-ready medium USVs through a \"marketplace\", with a first production vessel targeted for FY2027. A senior Navy requirements officer said in January 2025 he was \"skeptical\" of the LUSV and wanted one affordable, non-exquisite hull able to take either a magazine or an ISR container. How to model it: as an unarmed or lightly loaded missile barge with no sensors of its own beyond navigation radar, entirely dependent on a controlling crewed ship or network for targeting and release authority, with a small caretaker crew, commercial-standard survivability and no self-defence. GAO found that the Navy had not set criteria for evaluating its uncrewed prototypes, was not measuring progress on the software and artificial intelligence needed to replace crews, and had not costed the full enterprise; and the Navy added land-based propulsion testing in response to congressional provisions, a sign that unattended machinery reliability was not considered proven. A scenario set in 2026 should treat armed USVs as a few experimental units at most; anything larger is a projection.",
       "sources": [
         "crs-r45757-2026",
         "crs-r45757-2025-03",
@@ -1718,17 +1688,6 @@
       "reliability": "C"
     },
     {
-      "id": "navy-factfile-taoe",
-      "title": "Fast Combat Support Ships T-AOE (Navy Fact File)",
-      "publisher": "US Navy",
-      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2174658/fast-combat-support-ships-t-aoe/",
-      "published": "2021-09-29",
-      "accessed": "2026-12-04",
-      "type": "government",
-      "reliability": "A",
-      "note": "Direct fetch returned HTTP 403; only the role description shown in the search-result extract is used."
-    },
-    {
       "id": "fas-aoe6",
       "title": "AOE-6 Supply class fast combat support ship",
       "publisher": "Federation of American Scientists",
@@ -1893,7 +1852,7 @@
       "accessed": "2026-12-04",
       "type": "other",
       "reliability": "B",
-      "note": "Current commercial owner's specification sheet for the hull; it says the vessel was previously owned by the US Navy and outfitted for autonomous operations. Wikipedia's Ghost Fleet Overlord article cites it as the ex-Nomad."
+      "note": "Current commercial owner's specification sheet; it says the vessel was previously owned by the US Navy and outfitted for autonomous operations but does not name it Nomad. The Nomad identification comes from Wikipedia's Ghost Fleet Overlord article, which cites this sheet."
     },
     {
       "id": "navtech-leidos-overlord",
@@ -1990,6 +1949,24 @@
       "publisher": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Mark_41_vertical_launching_system",
       "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-msc",
+      "title": "Military Sealift Command",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Military_Sealift_Command",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-usns-john-lewis",
+      "title": "USNS John Lewis",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USNS_John_Lewis",
+      "accessed": "2026-12-08",
       "type": "encyclopedia",
       "reliability": "C"
     }

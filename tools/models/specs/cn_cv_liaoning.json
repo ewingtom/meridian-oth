@@ -13,7 +13,7 @@
   "flight_deck": {
     "z": 16.5, "thick": 5.0,
     "outline": [
-      [0.0, 15, 15], [0.03, 17, 17], [0.14, 18, 18], [0.15, 20, 22], [0.19, 23.5, 33], [0.22, 24.8, 34],
+      [0.0, 21, 20], [0.05, 22, 21], [0.14, 24, 23], [0.25, 27.8, 23.5], [0.27, 28.5, 33.5], [0.30, 29.6, 34],
       [0.50, 36.5, 34], [0.655, 38, 34], [0.675, 36, 34], [0.695, 21, 21], [0.785, 20, 20],
       [0.86, 18.5, 18.5], [0.94, 16.5, 16.5], [0.98, 14, 14], [1.0, 9.5, 9.5]
     ],
@@ -59,10 +59,10 @@
     { "type": "ciws", "style": "1130", "t": 0.115, "on": "sp_ap", "y": -25.5, "yaw": -90 },
     { "type": "ciws", "style": "ram", "cells": 24, "t": 0.065, "on": "sp_as", "y": 25.0, "yaw": 110 },
     { "type": "rbu", "t": 0.11, "on": "sp_as", "y": 24.5, "yaw": 150 },
-    { "type": "rbu", "t": 0.04, "on": "sp_ap", "y": -22.0, "yaw": -150 },
+    { "type": "rbu", "t": 0.04, "on": "sp_ap", "y": -25.0, "yaw": -150 },
 
     { "type": "tubes", "t": 0.735, "on": "sp_fs", "y": 21.0, "yaw": 90, "n": 6, "rows": 4, "r": 0.09, "len": 1.2, "elev": 45, "mirror": true },
-    { "type": "tubes", "t": 0.09, "on": "sp_as", "y": 21.0, "yaw": 90, "n": 6, "rows": 4, "r": 0.09, "len": 1.2, "elev": 45, "mirror": true },
+    { "type": "tubes", "t": 0.09, "on": "sp_as", "y": 25.5, "yaw": 90, "n": 6, "rows": 4, "r": 0.09, "len": 1.2, "elev": 45, "mirror": true },
 
     { "type": "array_face", "t": 0.5652, "on": "isl_mid", "lift": 1.0, "y": 31.2, "yaw": 45, "w": 5.2, "h": 5.6, "tilt": 6 },
     { "type": "array_face", "t": 0.5652, "on": "isl_mid", "lift": 1.0, "y": 22.8, "yaw": -45, "w": 5.2, "h": 5.6, "tilt": 6 },
@@ -70,7 +70,7 @@
     { "type": "array_face", "t": 0.4928, "on": "isl_mid", "lift": 1.0, "y": 22.8, "yaw": -135, "w": 5.2, "h": 5.6, "tilt": 6 },
 
     { "type": "tower", "t": 0.53, "on": "sky", "y": 27, "h": 16.0, "w": 6.8, "l": 7.4, "taper": 0.42, "platforms": [[0.55, 1.6], [0.9, 0.6]], "yards": [[0.75, 10.0]] },
-    { "type": "radar_planar", "t": 0.53, "on": "sky", "lift": 16.0, "y": 27, "w": 7.0, "h": 4.0, "ped": 1.4, "tilt": 20, "yaw": 35 },
+    { "type": "radar_planar", "t": 0.53, "on": "sky", "lift": 16.0, "y": 27, "w": 6.5, "h": 3.0, "ped": 1.4, "tilt": 12, "yaw": 0, "double": true },
     { "type": "radar_bar", "t": 0.538, "on": "sky", "lift": 12.8, "y": 27, "w": 3.6 },
     { "type": "dome", "t": 0.555, "on": "sky", "y": 23.6, "r": 1.3, "ped": 0.8 },
     { "type": "dome", "t": 0.555, "on": "sky", "y": 30.4, "r": 1.3, "ped": 0.8 },
@@ -81,15 +81,16 @@
     { "type": "ball", "t": 0.474, "on": "isl_mid", "y": 22.4, "r": 1.2, "ped": 1.6 },
     { "type": "ball", "t": 0.474, "on": "isl_mid", "y": 31.6, "r": 1.2, "ped": 1.6 },
 
-    { "type": "funnel", "t": 0.432, "on": "isl_aft", "y": 28.0, "l": 14.0, "w": 9.0, "h": 10.0, "rake": 2.2, "taper": 0.84, "cap": 1.8, "uptakes": [-2.5, 2.5] },
+    { "type": "funnel", "t": 0.432, "on": "isl_aft", "y": 28.0, "l": 14.0, "w": 9.0, "h": 4.6, "rake": 1.0, "taper": 0.9, "cap": 1.4, "uptakes": [-2.5, 2.5] },
     { "type": "lattice", "t": 0.397, "on": "isl_aft", "y": 27, "h": 9.0, "w": 3.0, "l": 3.0, "taper": 0.45, "bays": 4, "platforms": [[0.6, 0.6]], "yards": [[0.8, 6.0]], "pole": 3.0 },
     { "type": "ball", "t": 0.397, "on": "isl_aft", "lift": 5.6, "y": 27, "r": 0.9, "ped": 0.2 },
 
     { "type": "box", "t": 0.445, "on": "isl_base", "lift": 1.4, "y": 19.6, "l": 9.0, "w": 2.6, "h": 3.0 },
     { "type": "box", "t": 0.445, "on": "isl_base", "lift": 2.6, "y": 19.5, "l": 9.1, "w": 2.6, "h": 1.1, "mat": "Glass" },
 
-    { "type": "crane", "t": 0.355, "on": "flight_deck", "y": 31.5, "h": 5.0, "jib": 11.0, "elev": 15, "yaw": 180 },
+    { "type": "crane", "t": 0.355, "on": "flight_deck", "y": 31.5, "h": 5.0, "jib": 8.0, "elev": 0, "yaw": 180 },
     { "type": "whips", "t": 0.41, "on": "isl_base", "y": 33.6, "n": 3, "h": 9, "gap": 6 },
+    { "type": "box", "t": 0.016, "z": 7.9, "y": 12.5, "mirror": true, "l": 9.8, "w": 5.0, "h": 3.7, "mat": "Hull" },
     { "type": "pole", "t": 0.004, "on": "flight_deck", "y": 0, "h": 4.0, "r": 0.1 }
   ]
 }
