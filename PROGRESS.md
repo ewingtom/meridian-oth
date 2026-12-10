@@ -316,3 +316,34 @@ Checked: the campaign check passes (20 and 45 minutes a mission); `game-data-che
 - **Not built:** 6.1a and 6.2a were stopped by the model safety filter earlier; the rest of 6.1 and 6.2 is built on them. 6.1g was left alone for the same reason. 6.5 (playing the other side) is marked "last, if at all" and needs a computer-played Blue side, which is the same kind of work as 6.1g.
 - **The shadower follow-up was stopped too.** In WARM posture the shadowing aircraft is lost about 70 seconds in, before the staff's question about it is asked (reproduced on three missions, both navies, two seeds). A fix was started, the safety filter stopped it, and the edits were undone. The tree is at the last commit.
 - Nothing left in the plan can be built without touching work the filter has stopped, so the run ends here. Nothing is pushed.
+
+### 2026-12-10 — THE NORTHERN PASSAGE played through, and what it turned up
+
+Played the campaign against Russia in the browser, one mission after another, with the port call taken before NORTH ANCHOR. Result: 4 of 5 missions accomplished, +10,963 points.
+
+| Mission | Result | Lost |
+|---|---|---|
+| CLEAN HANDS | Accomplished, DISTINGUISHED, +2258 | — |
+| COLD IRON | Accomplished, DISTINGUISHED, +1830 (Akula sunk by helicopter torpedoes) | one helicopter (before the bingo fix) |
+| HAMMERFALL | Failed, MARGINAL, +2303 (Udaloy sunk, Slava not; 3 of 40 rounds hit) | — |
+| IRON RAIN | Accomplished, DISTINGUISHED, +1937 (both HVUs afloat) | MERIDIAN, VANGUARD |
+| NORTH ANCHOR | Accomplished, DISTINGUISHED, +2635 (Slava sunk by 16 NSM, 7 hits; GRANITE BAY at POINT OSCAR) | KEARSARGE BAY |
+
+Each code fix reloads the page and restarts the mission in progress, so IRON RAIN was played twice and NORTH ANCHOR four times; only the last run of each is in the record.
+
+**Fixed (one commit each, after 2c2958a):**
+- Aircraft cameras back; emitter names a player can read. The first sonobuoy no longer stops the game. Aircraft weapons go back to the magazine on landing and count in the carry.
+- A convergence-zone contact is plotted in the zone (it was drawn 7 km out instead of 55 km); boats nobody has heard are not drawn.
+- From CLEAN HANDS and COLD IRON: COLD IRON's submarine has its own transit; helicopters ditched at bingo (bingo now allows for the distance home, and returning aircraft steer to the moving deck); signal helicopters came from nowhere (they now launch through a deck and need a ready airframe); launch reports named by weapon; engage panel's range and time of flight from the real shooters; several text fixes.
+- Orbits: the correction had its sign reversed, so a CAP or the rescue helicopter flew away from its station (one ended 317 km out).
+- High divers (Kh-32, YJ-12) hit from 31 km altitude, above every interceptor's ceiling; in IRON RAIN three escorts were sunk with 128 ESSM unfired. They now dive on the target.
+- Strike packages: ten Hornets fired two rounds every half minute. They now hold until their rounds would arrive with the slowest member's, and share one time on top; mixed LRASM and Harpoon waves land within about 160 s.
+- Shouldering a neutral detached the formation guide; her course was overwritten and the whole force drifted south-west, away from POINT OSCAR. Detaching answers no longer take the guide, and the shouldering escort and the convoy picket now rejoin when their time is up (they never did).
+- Smaller: the AIRPLAN signal turned up hours late; two salvos in the same second were reported as one; the SAM-envelope, saturation and go-quiet hints said things the picture did not support; an enemy ship sunk earlier sailed again under the same name (the campaign check now catches this).
+
+**Seen, not changed: questions for the owner.**
+1. **LRASM does not get through a Slava.** Across HAMMERFALL and NORTH ANCHOR about 50 LRASM and 44 Tomahawk were fired at the cruiser; none hit her (Tomahawk seekers found a Udaloy twice). Sixteen sea-skimming NSM killed her with 7 hits. LRASM cruises at 12 km and starts down only about 80 km from its aim point, so the S-300F engages it for most of the run-in. That is a deliberate high-then-low profile inside a calibrated model, so I have left it; as it stands, HAMMERFALL can hardly be won with its loadout.
+2. **NORTH ANCHOR's Backfire raid sinks the carrier every time.** Sixteen Kh-32 at about 69 minutes put five rounds into KEARSARGE BAY with a two-escort screen. Reproduced headless with radars lit: the Kh-32 is tracked from 300 km, but CUTLASS's 12 fire-control channels are taken by SM-6 shots at the P-1000s, each booked for about 160 s (range over interceptor speed, plus assessment). Fire-and-forget rounds also keep their channel, because the recount ignores the flag. I tried booking by closing speed instead: no change here, and against China all four IRON RAIN escorts were sunk instead of one YJ-12 hit, because the defence then spends its magazine faster. Reverted. The channel model is what holds the saturation balance, so changing it is your call.
+3. IRON RAIN still costs two escorts to the Kh-32 even with the dive fix. Letting a second interceptor go when the first cannot be assessed in time made no difference, so it was reverted.
+
+Checked after the last commit: `game-data-check` 0 errors, 0 warnings; 60 headless runs ok; repeatable; campaign check all ok against both navies with and without the port call (it now also sinks an enemy hull and checks the name is not reused); the game builds. The tree is at cfdccc2; the branch is not pushed since.

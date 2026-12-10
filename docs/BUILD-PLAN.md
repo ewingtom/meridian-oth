@@ -233,6 +233,7 @@ Notes (2026-12-09): one campaign, THE NORTHERN PASSAGE (`src/sim/campaign.db.js`
 - **Where it shows.** The briefing opens with the force as it sails (hull, magazines, aircraft, who is lost); the debrief shows what it carries on and offers the next mission as it is or after a port call; the end shows each mission's outcome and the points in all. The state is in `localStorage` (`oth.campaign`); finished campaigns are kept in `oth.campaignResults`.
 - **Checked by** `node scripts/campaign-check.mjs` (new): plays the campaign with nobody at the controls against both navies, with and without the port call, and checks that nothing sails in a better state than it was carried, that a lost hull stays lost, and that the port call's price is paid exactly once.
 - Not done: only one campaign; mission texts still name a ship that was lost earlier (the briefing says to read them without her); points are a plain sum with no campaign rank.
+- Played through by hand on 2026-12-10 (Russia, port call before NORTH ANCHOR): 4 of 5 accomplished. The fixes it led to and two balance questions (LRASM against a Slava; the Kh-32 raid on a thin screen) are in `PROGRESS.md`.
 
 ### 6.5 Playing the other side (A3)
 
@@ -258,3 +259,4 @@ Newest at the bottom. One line per item landed: date, item, commit.
 - 2026-12-09 · 6.3 · commit "6.3 Chart review with a time slider"; paused at the owner's request
 - 2026-12-09 · 6.4 · commit "6.4 Campaign: five missions, one task force, what is lost stays lost"
 - 2026-12-09 · follow-ups: saves keep the random stream positions; a debrief line for each mission · two commits. Work stopped here: see PROGRESS.md.
+- 2026-12-10 · campaign played through; fixes from play · commits c91ecf1 to cfdccc2 on `real-fleets-database`; balance questions in PROGRESS.md
