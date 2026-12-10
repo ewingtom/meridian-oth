@@ -24,7 +24,7 @@ Status marks: `[ ]` not started, `[~]` in progress, `[x]` done, `[!]` blocked (s
 | 3 | Repeatable sorties and what they unlock | 5 | about 2 weeks | 5 done |
 | 4 | Only show what is known | 4 | about 2 weeks | 3 done, 1 blocked |
 | 5 | The course | 6 | about 4 weeks | 6 done |
-| 6 | Depth: opponent, links and jamming, replay, campaign | 5 | 3 months or more | 6.3, 6.4 done; 6.1a, 6.2a blocked |
+| 6 | Depth: opponent, links and jamming, replay, campaign | 5 | 3 months or more | 6.3, 6.4 done; 6.1a, 6.2a blocked; nothing else open that can be built; stopped |
 
 ---
 
@@ -109,7 +109,7 @@ Notes on phase 4 as built (2026-12-08):
 - 4.2: the alpha-strike button takes two presses. The first arms it and shows a forecast for that strike: rounds by type, the common arrival time, expected leakers and hits, and the units it leaves with no anti-ship rounds. The second fires; an armed button left for 20 seconds stands down. The strike and its forecast use one list (`game.alphaPlan`), and the forecast is recorded in the debrief ledger. For a mixed strike the defence's capacity is each round type's figure weighted by its share; this is an estimate added here, not something the simulation computes.
 - 4.3: **blocked, not attempted.** It is the same change as item 5 of the code audit's list in `PROGRESS.md` (the engagement panel's estimate reads the opposing side's true state and uses different arithmetic from the simulation), and the reply that began that list of fixes was stopped by the model safety filter. The new alpha forecast in 4.2 reuses the existing estimate unchanged, so it has the same fault.
 - 4.4: the 3D scene draws a unit that is not the player's own only while the player's picture holds a contact on it, and a weapon only while the plot would draw it. Neutral ships follow the same rule as opposing ones. Launch smoke, gunfire, decoys, explosions and their sounds are shown only if the unit is held or the round was the player's own. The inset camera films only what the scene may show. Everything is shown once the sortie ends (debrief and chart review). A hull already on screen when it is lost stays for its sinking. **Limit:** a held ship is drawn at its true position, so the scene is more exact than the contact on the plot.
-- Seen in passing, not looked into: in a headless WARM-posture run the shadowing aircraft is lost about 70 seconds in, before the staff scheduler asks the shadower question.
+- Seen in passing, not looked into: in a headless WARM-posture run the shadowing aircraft is lost about 70 seconds in, before the staff scheduler asks the shadower question. (2026-12-09: reproduced on three missions, both navies and two seeds. A fix was started and stopped by the model safety filter; the edits were undone and it is not being attempted again.)
 
 ## Phase 5: the course
 
@@ -257,3 +257,4 @@ Newest at the bottom. One line per item landed: date, item, commit.
 - 2026-12-09 · 5.1 to 5.6 · one commit per item on `real-fleets-database`, each titled with its number
 - 2026-12-09 · 6.3 · commit "6.3 Chart review with a time slider"; paused at the owner's request
 - 2026-12-09 · 6.4 · commit "6.4 Campaign: five missions, one task force, what is lost stays lost"
+- 2026-12-09 · follow-ups: saves keep the random stream positions; a debrief line for each mission · two commits. Work stopped here: see PROGRESS.md.

@@ -309,3 +309,10 @@ Checked: the campaign check passes (20 and 45 minutes a mission); `game-data-che
 
 - Each of the five missions now opens its debrief with one sentence of counts and times from that sortie, as the drills do: rounds fired at the force and how many arrived (IRON RAIN); when the first anti-ship round left and on what track quality (HAMMERFALL); who first held the submarine and how far away (COLD IRON); when the first weapons-quality track came, the first shot, and whether GRANITE BAY arrived (NORTH ANCHOR); rounds fired and neutral hulls sunk (CLEAN HANDS).
 - **Seen while testing, not changed:** in NORTH ANCHOR the Hawkeye starts airborne and radiating, and on two of three seeds tried it holds the opposing surface group at weapons quality within seconds of the start, from over 160 nm. On those seeds the mission has no search phase unless the player takes the Hawkeye away on the setup screen. This is a balance question for the owner.
+
+### 2026-12-09 — where the plan stands, and why work stopped
+
+- **Done in phase 6:** 6.3 (chart replay) and 6.4 (campaign).
+- **Not built:** 6.1a and 6.2a were stopped by the model safety filter earlier; the rest of 6.1 and 6.2 is built on them. 6.1g was left alone for the same reason. 6.5 (playing the other side) is marked "last, if at all" and needs a computer-played Blue side, which is the same kind of work as 6.1g.
+- **The shadower follow-up was stopped too.** In WARM posture the shadowing aircraft is lost about 70 seconds in, before the staff's question about it is asked (reproduced on three missions, both navies, two seeds). A fix was started, the safety filter stopped it, and the edits were undone. The tree is at the last commit.
+- Nothing left in the plan can be built without touching work the filter has stopped, so the run ends here. Nothing is pushed.
