@@ -467,9 +467,14 @@ export class Unit {
     if (p.type === 'ORBIT') {
       const dx = this.x - p.x, dz = this.z - p.z;
       const d = Math.hypot(dx, dz) || 1;
+      // Along the circle, turned in toward the centre when outside it and out when inside, all
+      // the way to straight in when far off. The turn used to have the wrong sign, so an aircraft
+      // sent to orbit a point it was not already over flew away from it for ever: a CAP launched
+      // for a station thirty miles north was a hundred and sixty miles out twenty-five minutes
+      // later, and a rescue helicopter ended up three hundred kilometres from its ship.
       const tangential = Math.atan2(dx, dz) + p.dir * Math.PI * 0.5;
       const radialCorr = clamp((d - p.radius) / (p.radius * 0.6), -1, 1);
-      this.ordered.heading = tangential - p.dir * radialCorr * 0.8;
+      this.ordered.heading = tangential + p.dir * radialCorr * Math.PI * 0.5;
       this.ordered.speed = this.cls.cruiseSpeed || this.cls.maxSpeed * 0.6;
     } else if (p.type === 'LADDER') {
       // Classic MPA expanding ladder: run a leg, turn, offset, run back.
