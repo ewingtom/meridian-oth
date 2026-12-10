@@ -185,6 +185,16 @@ export class FlightDeck {
   recover(u) {
     const f = this.frames.find(x => x.unit === u);
     if (!f) return false;
+    // What it did not use goes back below. Weapons left the magazine when the aircraft was armed,
+    // and on landing they used to vanish: an alert helicopter that never dropped its torpedoes
+    // cost the ship two of them every time it flew.
+    const ld = loadout(f.type, f.loadout);
+    if (ld) {
+      for (const w of ld.weapons) {
+        const left = Math.min(w.count, Math.max(0, u.mags?.[w.id] || 0));
+        if (left) this.unit.mags[w.id] = (this.unit.mags[w.id] || 0) + left;
+      }
+    }
     f.state = FRAME.RECOVERING;
     f.timer = this.recoverTime;
     f.unit = null;

@@ -39,7 +39,7 @@ const MIN = 60;
 // the four again. Haze still
 // brightens the last few degrees above the sea; that comes from the aerial
 // perspective in the ocean and sky shaders, not from the dome colours.
-const REGIMES = [
+export const REGIMES = [
   {
     id: 'CLEAR', name: 'CLEAR — EXCELLENT VISIBILITY',
     seaState: 2.2, coverage: 0.16, visNm: 26, rain: 0,
@@ -74,7 +74,11 @@ const FRONT_MAX = 52 * MIN;
 export class WeatherSystem {
   constructor(world) {
     this.world = world;
-    const start = REGIMES[1];
+    // The setup screen can fix the weather for the sortie (scenario.weather names a regime), so
+    // the same sea can be fought again in a gale. Fixed weather holds: no fronts come through.
+    const chosen = REGIMES.find(r => r.id === world.scenario?.weather) || null;
+    this.fixed = !!chosen;
+    const start = chosen || REGIMES[1];
     this.regime = start;
     this.next = start;
     this.blend = 1;
@@ -109,7 +113,7 @@ export class WeatherSystem {
     const now = w.time;
 
     // ── fronts ───────────────────────────────────────────────────────────
-    if (this.blend >= 1 && now >= this._nextFront) {
+    if (!this.fixed && this.blend >= 1 && now >= this._nextFront) {
       const pool = REGIMES.filter(r => r !== this.regime);
       let total = 0;
       for (const r of pool) total += r.weight;

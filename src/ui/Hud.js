@@ -1,3 +1,5 @@
+import { principle } from './principles.js';
+import { chainFor, chainSig, chainHtml } from './ChainStrip.js';
 import {
   EMCON, EMCON_ORDER, EMCON_INFO, ROE, IDENT, DOMAIN, SIDE, NM, KNOT, FT,
   clamp, tqBand, WEAPONS_QUALITY_TQ, radarHorizon,
@@ -103,6 +105,38 @@ function unitDomain(u) {
   return DOMAIN.SURFACE;
 }
 
+
+/** A span of game time as "1 H 12 MIN" or "8 MIN". */
+export function fmtSpan(sec) {
+  const m = Math.max(0, Math.round(sec / 60));
+  return m >= 60 ? `${Math.floor(m / 60)} H ${String(m % 60).padStart(2, '0')} MIN` : `${m} MIN`;
+}
+
+/**
+ * Every objective with its explanation, for the panel in play and for the briefing.
+ *
+ * Two kinds read differently and are labelled differently. Most objectives are things to
+ * achieve and stay achieved. A few are conditions that must still hold at the end ("the
+ * carrier survives"): those show HOLDING or LOST, never DONE, because they can still be lost.
+ * In the briefing nothing has happened yet, so the status column is the kind instead.
+ */
+export function objectivesHtml(objectives, { live = false, timeLimit = 0, elapsed = 0 } = {}) {
+  const rows = objectives.map(o => {
+    let st, cls = '';
+    if (!live) st = o.negative ? 'HOLD' : 'ACHIEVE';
+    else if (o.negative) { st = o.done ? '● HOLDING' : '✕ LOST'; cls = o.done ? 'done' : 'lost'; }
+    else { st = o.done ? '✓ DONE' : '○ OPEN'; cls = o.done ? 'done' : ''; }
+    const kind = `${o.key ? 'Key objective' : 'Secondary'}${o.negative ? ' · must still be true at the end' : ''}`;
+    return `<div class="obj-row ${cls}"><span class="st">${st}</span><span class="tx">${o.text}</span>`
+      + (o.detail ? `<span class="dt">${o.detail}</span>` : '')
+      + `<span class="kd">${kind}</span></div>`;
+  }).join('');
+  const clock = live
+    ? `<div class="obj-clock"><span>Time remaining</span><b>${fmtSpan(timeLimit - elapsed)} of ${fmtSpan(timeLimit)}</b></div>`
+    : `<div class="obj-clock"><span>Time allowed</span><b>${fmtSpan(timeLimit)}</b></div>`;
+  return clock + rows;
+}
+
 export class Hud {
   constructor(game) {
     this.game = game;
@@ -116,6 +150,10 @@ export class Hud {
   }
 
   _bind() {
+    // The mission's own name in the top bar. It was static markup, so every mission was
+    // labelled NORTH ANCHOR.
+    const sc = this.game.world?.scenario;
+    if (sc) $('mission-name').textContent = sc.name.replace(/^OPERATION /, '');
     // Time compression
     const tc = $('tc');
     for (const s of [0, 1, 2, 4, 8, 16, 32, 64]) {
@@ -143,6 +181,9 @@ export class Hud {
     $('saves-close').onclick = () => this.closeSaves();
     $('saves-new').onclick = () => { this.game.saveGame(); this._savesBody(); };
     $('btn-saves').onclick = () => this.openSaves();
+    const seg = $('obj-seg');
+    seg.onclick = () => this.toggleObjectives();
+    seg.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.toggleObjectives(); } };
     $('eng-fire').onclick = () => this.confirmEngage();
   }
 
@@ -160,8 +201,22 @@ export class Hud {
     const pill = $('phase-pill');
     pill.textContent = m.phase;
     pill.classList.toggle('defend', m.phase === 'DEFEND');
+    // The next thing to achieve; failing that, the condition that still has to be held to the
+    // end. A mission whose only key objective is "survive" used to read "Mission objectives
+    // complete" from the first minute, which is the opposite of what it was asking.
     const next = m.objectives.find(o => !o.done && o.key);
-    $('obj-text').textContent = next ? next.text : 'Mission objectives complete';
+    const hold = next ? null : m.objectives.find(o => o.key && o.negative);
+    $('obj-hint').textContent = next || !hold ? 'Objective' : 'Hold';
+    $('obj-text').textContent = next ? next.text : hold ? hold.text : 'Mission objectives complete';
+    // Time left, beside it: the limit decided every mission and was shown nowhere.
+    const left = Math.max(0, w.scenario.timeLimit - (w.time - m.startedAt));
+    const ol = $('obj-left');
+    ol.textContent = `· ${fmtSpan(left)} LEFT`;
+    ol.classList.toggle('low', left < 0.15 * w.scenario.timeLimit);
+    if (this._objOpen) {
+      this._objTick = (this._objTick || 0) + dt;
+      if (this._objTick > 0.5) { this._objTick = 0; this._objBody(); }
+    }
     // ONE source of truth for visibility, and one unit. There were three figures
     // on screen at once — the bar derived one from visFactor, METOC quoted
     // another from the weather model, and the model itself held a third — in two
@@ -518,6 +573,12 @@ export class Hud {
       }
     }
 
+    // When each inbound round will arrive, from its track. The list said how old the contact
+    // was and how good, and never the one thing that matters about a missile: how long.
+    const etas = w.heldInboundEta ? w.heldInboundEta(SIDE.BLUE) : new Map();
+    const mmss = (e) => { const s2 = Math.max(0, Math.round(e.eta)); return `${e.rough ? '~' : ''}${Math.floor(s2 / 60)}:${String(s2 % 60).padStart(2, '0')}`; };
+    let firstIn = null;
+    for (const e of etas.values()) if (!firstIn || e.eta < firstIn.eta) firstIn = e;
     for (const t of tracks) {
       const r = this._contactRows.get(t);
       if (!r) continue;
@@ -525,7 +586,7 @@ export class Hud {
         r.row.style.color = 'var(--hostile)';
         const idTxt = `${app6(IDENT.HOSTILE, t.domain)} + ${t.n} MORE INBOUND`;
         if (r.id._sig !== idTxt) { r.id._sig = idTxt; r.id.innerHTML = idTxt; }
-        const clTxt = `SATURATION RAID · nearest ${fmt.nm(t.nearest)}`;
+        const clTxt = `SATURATION RAID · nearest ${fmt.nm(t.nearest)}${firstIn ? ` · first arrives ${mmss(firstIn)}` : ''}`;
         if (r.cl.textContent !== clTxt) r.cl.textContent = clTxt;
         const tqTxt = `TQ${t.tq}`;
         if (r.tq.textContent !== tqTxt) { r.tq.textContent = tqTxt; r.tq.style.color = tqBand(t.tq).color; }
@@ -545,7 +606,10 @@ export class Hud {
       // conspicuous defect in the whole interface.
       const idTxt = `${app6(t.identity, t.domain)} ${t.id} ${t.label || ''}`;
       if (r.id._sig !== idTxt) { r.id._sig = idTxt; r.id.innerHTML = idTxt; }
-      const clTxt = `${t.classification}${age > 20 ? ` · ${fmt.dur(age)} old` : ''}`;
+      const arr = (t.domain === DOMAIN.MISSILE || t.domain === DOMAIN.TORPEDO) ? etas.get(t.truthId) : null;
+      const clTxt = arr && age <= 25
+        ? `${t.classification} · arrives ${mmss(arr)} · ${arr.target.name.replace(/^US[NS]S? /, '')}`
+        : `${t.classification}${age > 20 ? ` · ${fmt.dur(age)} old` : ''}`;
       if (r.cl.textContent !== clTxt) r.cl.textContent = clTxt;
       const tqTxt = `TQ${t.tq}`;
       if (r.tq.textContent !== tqTxt) { r.tq.textContent = tqTxt; r.tq.style.color = band.color; }
@@ -592,6 +656,7 @@ export class Hud {
           <div class="k">Identity</div><div class="v" data-f="ident"></div>
           <div class="k">Class</div><div class="v" data-f="cls"></div>
           <div class="k">Emitter</div><div class="v" data-f="emit"></div>
+          <div class="k">ID rests on</div><div class="v" data-f="basis"></div>
           <div class="k">Bearing</div><div class="v" data-f="brg"></div>
           <div class="k">Course/Spd</div><div class="v" data-f="crs"></div>
           <div class="k">Altitude</div><div class="v" data-f="alt"></div>
@@ -602,23 +667,26 @@ export class Hud {
         <div style="display:flex;justify-content:space-between;font-size:10px;color:var(--dim)">
           <span data-f="sig"></span><span data-f="wq"></span>
         </div>
+        <div class="k" style="margin-top:11px">From finding to assessing — who supplies each step</div>
+        <div data-f="chain"></div>
         <div class="k" style="margin-top:11px">Kill web — sensors holding this track</div>
         <div class="web-list" data-f="web"></div>
         <div data-f="eng" style="margin-top:9px;color:var(--warn);font-size:10.5px"></div>
       `;
       const q = (n) => body.querySelector(`[data-f="${n}"]`);
       this._detailRefs = {
-        ident: q('ident'), cls: q('cls'), emit: q('emit'), brg: q('brg'), crs: q('crs'),
+        ident: q('ident'), cls: q('cls'), emit: q('emit'), basis: q('basis'), brg: q('brg'), crs: q('crs'),
         alt: q('alt'), altRow: q('alt')?.previousElementSibling, age: q('age'), bar: q('bar'),
-        sig: q('sig'), wq: q('wq'), web: q('web'), eng: q('eng'), webSig: '',
+        sig: q('sig'), wq: q('wq'), web: q('web'), eng: q('eng'), webSig: '', chain: q('chain'), chainSig: '',
       };
 
-      const canEngage = t.identity !== IDENT.FRIEND && !t.own;
+      const noFire = (this.world.scenario.drill?.hide || []).includes('engage');
+      const canEngage = t.identity !== IDENT.FRIEND && !t.own && !noFire;
       const btn = el('button', `act${t.identity === IDENT.NEUTRAL || t.identity === IDENT.PENDING ? '' : ' danger'}`,
         `Engage ${t.id}`);
       btn.disabled = !canEngage;
       btn.onclick = () => this.openEngage(t);
-      body.appendChild(btn);
+      if (!noFire) body.appendChild(btn);
 
       // Air tasking. Only offered when there is actually a package up to task —
       // an inert button is a worse explanation of the mechanic than no button.
@@ -668,7 +736,12 @@ export class Hud {
     };
     set(r.ident, t.identity);
     set(r.cls, t.classification);
-    set(r.emit, t.fingerprint || '—');
+    // The emitter, and when it went quiet: a radar that stops is the most telling thing an
+    // opponent does, and nothing on screen used to mark it.
+    const quiet = t.silentSince ? ` · silent since ${fmt.clock ? fmt.clock(t.silentSince) : `${Math.round((now - t.silentSince) / 60)} min ago`}` : '';
+    set(r.emit, (t.fingerprint || '—') + quiet, t.silentSince ? 'var(--warn)' : '');
+    set(r.basis, this._idBasis(t));
+    if (r.basis && !r.basis.title) r.basis.title = 'What the identity shown rests on. Only a sighting (eye or camera, close in) gives a positive identification.';
     set(r.brg, `${fmt.brg(brg)}° / ${fmt.nm(rng)}`);
     set(r.crs, t.speedEst > 1 ? `${fmt.brg(t.courseEst)}° ${Math.round(t.speedEst / KNOT)} kt` : 'unresolved');
     if (r.alt) {
@@ -683,6 +756,13 @@ export class Hud {
     set(r.sig, `±${sigmaNm < 0.6 ? `${Math.round(t.sigma)} m` : `${sigmaNm.toFixed(1)} nm`}`);
     set(r.wq, t.tq >= WEAPONS_QUALITY_TQ ? 'WEAPONS QUALITY' : `NEEDS TQ${WEAPONS_QUALITY_TQ}`,
       t.tq >= WEAPONS_QUALITY_TQ ? 'var(--good)' : 'var(--danger)');
+
+    // The six steps. Rebuilt only when something a cell shows has changed.
+    if (r.chain && !t.own) {
+      const cells = chainFor(this.world, this.game, t);
+      const cs = chainSig(cells);
+      if (cs !== r.chainSig) { r.chainSig = cs; r.chain.innerHTML = chainHtml(cells); }
+    }
 
     // The kill web itself. Rebuilt only when the set of contributors changes.
     const webSig = [...t.contributors.keys()].join(',') + t.contributors.size;
@@ -944,9 +1024,10 @@ export class Hud {
     this._loadOnly = loadOnly;
     this._savesBody();
     this.game.audio?.ui('click');
+    this.game.holdTimeForPanel?.('saves');
   }
 
-  closeSaves() { $('saves-modal').classList.remove('on'); }
+  closeSaves() { $('saves-modal').classList.remove('on'); this.game.releaseTimeAfterPanel?.('saves'); }
 
   _savesBody() {
     const body = $('saves-body');
@@ -976,17 +1057,42 @@ export class Hud {
     }
   }
 
+  /**
+   * The objectives list under the top bar.
+   *
+   * It does not stop the clock: it is a glance, like the contact list, and the time remaining
+   * on it is meant to be seen counting down.
+   */
+  toggleObjectives(on = !this._objOpen) {
+    this._objOpen = on;
+    $('obj-panel').classList.toggle('on', on);
+    $('obj-caret').textContent = on ? '▴' : '▾';
+    if (on) this._objBody();
+    this.game.audio?.ui('click');
+  }
+
+  _objBody() {
+    const m = this.game.mission, w = this.game.world;
+    const key = m.objectives.filter(o => o.key);
+    $('obj-count').textContent = `${key.filter(o => o.done).length}/${key.length} KEY`;
+    $('obj-body').innerHTML = objectivesHtml(m.objectives, {
+      live: true, timeLimit: w.scenario.timeLimit, elapsed: w.time - m.startedAt,
+    });
+  }
+
   openDeck(ship) {
     this.deckShip = ship;
     document.getElementById('deck-modal').classList.add('on');
     document.getElementById('deck-ship').textContent = `${ship.name}${ship.hullNo ? ` · ${ship.hullNo}` : ''}`;
     this._deckBody();
     this.game.audio?.ui('confirm');
+    this.game.holdTimeForPanel?.('deck');
   }
 
   closeDeck() {
     this.deckShip = null;
     document.getElementById('deck-modal').classList.remove('on');
+    this.game.releaseTimeAfterPanel?.('deck');
   }
 
   /** Rebuild the dialog. Called on every deck action so timers stay live. */
@@ -1222,12 +1328,14 @@ export class Hud {
     $('eng-track').textContent = `${track.id} · ${track.label || track.classification}`;
     this._engageBody();
     this.game.audio?.ui('confirm');
+    this.game.holdTimeForPanel?.('engage');
   }
 
   closeEngage() {
     this.engage = null;
     this.game.overlay.engagePreview = null;
     $('engage-modal').classList.remove('on');
+    this.game.releaseTimeAfterPanel?.('engage');
   }
 
   _engageBody() {
@@ -1273,17 +1381,186 @@ export class Hud {
     // The alpha-strike button. Deliberately sitting next to the per-weapon
     // controls so the comparison is unavoidable: four rounds of one type, or
     // everything you own arriving in the same ten seconds.
-    const alphaCount = this._alphaCount(e.track);
-    const alpha = el('button', 'act danger',
-      `Alpha strike — commit all ${alphaCount} rounds in range`);
+    //
+    // Two presses. The first arms it and shows the forecast for THIS strike: how many rounds,
+    // when they arrive, how many should get through and hit, and which ships it leaves with no
+    // anti-ship rounds. Until now one press emptied every magazine in the force while the only
+    // forecast on screen was for the smaller salvo on the slider above.
+    const alphaCount = this.game.alphaPlan(e.track).total;
+    const idle = `Alpha strike — all ${alphaCount} rounds in range · press to see the forecast`;
+    const alpha = el('button', 'act danger', idle);
     alpha.disabled = alphaCount <= 0;
+    const alphaBox = el('div', 'solution alpha-forecast');
+    alphaBox.style.display = 'none';
+    let armed = null, disarmT = 0;
+    const disarm = () => {
+      armed = null; clearTimeout(disarmT);
+      alpha.textContent = idle; alpha.classList.remove('armed'); alphaBox.style.display = 'none';
+    };
     alpha.onclick = () => {
+      if (!armed) {
+        armed = this._alphaForecast(e.track);
+        if (!armed.total) { disarm(); return; }
+        alphaBox.innerHTML = armed.html;
+        alphaBox.style.display = '';
+        alpha.textContent = `Confirm alpha strike — fire all ${armed.total} rounds`;
+        alpha.classList.add('armed');
+        alphaBox.scrollIntoView?.({ block: 'nearest' });
+        clearTimeout(disarmT);
+        disarmT = setTimeout(disarm, 20000);     // an armed button left alone stands down
+        return;
+      }
+      const forecast = armed;
+      clearTimeout(disarmT);
       const res = this.game.alphaStrike(e.track);
+      if (res.fired && res.salvoId) {
+        this.world.noteForecast?.(res.salvoId, { hits: forecast.hits, leakers: forecast.leakers, pAcquire: forecast.pAcquire, salvo: forecast.total });
+      }
       this.closeEngage();
       this.pushAlert(res.fired ? `ALPHA STRIKE — ${res.fired} ROUNDS COMMITTED` : 'NOTHING IN RANGE', 'warn', 4);
     };
     body.appendChild(alpha);
+    body.appendChild(alphaBox);
     this._engageSolution();
+  }
+
+  /**
+   * A staff advice card.
+   *
+   * Advice used to arrive as one more line in a scrolling log, in one mission only. A newcomer
+   * now gets the important advice as a card with the words on it and a button. The first time a
+   * given piece of advice is ever shown, the clock stops until it is acknowledged; after that
+   * the same advice appears without stopping anything and clears itself.
+   */
+  coach(ev) {
+    const host = $('signals');
+    if (!host) return;
+    let seen = [];
+    try { seen = JSON.parse(localStorage.getItem('oth.coach.seen') || '[]'); } catch (e) { seen = []; }
+    const first = !seen.includes(ev.id);
+    const card = el('div', 'sig coach');
+    card.innerHTML = `<div class="sig-h"><span class="from">STAFF ADVICE · ${ev.from}</span><span class="pri">${first ? 'CLOCK STOPPED' : ''}</span></div>`
+      + `<div class="sig-b"></div><div class="sig-opts"></div>`;
+    card.querySelector('.sig-b').textContent = ev.text;
+    const opts = card.querySelector('.sig-opts');
+    const key = `coach:${ev.id}`;
+    let timer = 0;
+    const close = () => {
+      clearTimeout(timer);
+      this.game.releaseTimeAfterPanel?.(key);
+      card.classList.add('out');
+      setTimeout(() => card.remove(), 320);
+    };
+    const ok = el('button', '', 'Understood');
+    ok.onclick = close;
+    opts.appendChild(ok);
+    if (ev.topic && principle(ev.topic) && this.game.openDoctrine) {
+      const why = el('button', '', 'Why? <span class="oh">Open the manual at this idea. The clock stays stopped while it is open.</span>');
+      why.onclick = () => { this.game.openDoctrine(ev.topic); };
+      opts.appendChild(why);
+    }
+    host.prepend(card);
+    // Advice piles up in a busy minute. Keep the two newest, and any card the clock is waiting on.
+    [...host.querySelectorAll('.sig.coach:not(.out):not(.holding)')].slice(2).forEach(c => c.querySelector('.sig-opts button')?.click());
+    if (first) {
+      card.classList.add('holding');
+      this.game.holdTimeForPanel?.(key);
+      seen.push(ev.id);
+      try { localStorage.setItem('oth.coach.seen', JSON.stringify(seen.slice(-80))); } catch (e) { /* private mode */ }
+    } else {
+      timer = setTimeout(close, 25000);
+    }
+  }
+
+  /**
+   * What the identity shown for a contact rests on, strongest evidence first, and what would
+   * make it firmer. The simulation has always kept these facts; the panel showed only the
+   * conclusion, so "HOSTILE · WARSHIP (EMITTER MATCH)" gave no hint that it stood on a single
+   * radar intercept and that nobody had laid eyes on the ship.
+   */
+  _idBasis(t) {
+    if (t.own) return 'own unit';
+    const by = t.identityLocked ? 'your call · ' : '';
+    if (t.visualId) return `${by}seen: positive`;
+    const has = [];
+    if (t.isarProfile) has.push('radar image');
+    if (t.fingerprint) has.push(t.emitters && t.emitters.size > 1 ? `${t.emitters.size} emitters` : 'one emitter');
+    if (!has.length) {
+      const kinds = new Set([...t.contributors.values()].map(c => c.kind));
+      has.push(kinds.has('RADAR') ? 'radar size only'
+        : (kinds.has('SONAR-P') || kinds.has('SONAR-A') || kinds.has('MAD')) ? 'sound only'
+          : kinds.has('ESM') ? 'bearing only' : 'old report');
+    }
+    return `${by}${has.join(' + ')} · not seen`;
+  }
+
+  /**
+   * The chance one round finds the target when it gets there, from the track's error grown over
+   * the flight against the width the seeker searches. Shared by the single-weapon solution and
+   * the alpha-strike forecast so the two cannot disagree.
+   */
+  _acquire(t, d, tof) {
+    const now = this.world.time;
+    const q = t.domain === DOMAIN.SURFACE ? 0.7 : t.domain === DOMAIN.AIR ? 26 : 0.35;
+    const grown = Math.sqrt(t.P[0] + (q * Math.pow(tof, 3)) / 3);
+    const basket = d.seekerWidth || 12000;
+    const custody = t.linked && (now - t.lastUpdate) < 60;
+    const midcourse = d.datalink && custody;
+    // Effective aim error: mid-course updates keep refreshing it, so the error
+    // that matters is the error at the LAST update, not at launch.
+    const effective = midcourse ? Math.sqrt(t.P[0] + (q * Math.pow(60, 3)) / 3) : grown;
+    const pAcquire = clamp(1 - Math.exp(-Math.pow(basket / Math.max(300, effective * 1.6), 1.6)), 0.02, 0.97);
+    return { pAcquire, effective, basket, midcourse };
+  }
+
+  /**
+   * The forecast for an alpha strike: every anti-ship round in range, arriving together.
+   *
+   * Built from the same list the strike will fire (game.alphaPlan) and the same estimates the
+   * single-weapon solution uses, applied to the whole raid: the defence held in company has one
+   * capacity, and every round of every type counts against it at once.
+   */
+  _alphaForecast(track) {
+    const { plan, slowest, total } = this.game.alphaPlan(track);
+    if (!total) return { total: 0 };
+    const kinds = new Map();
+    for (const p of plan) {
+      const k = kinds.get(p.id) || { d: weapon(p.id), n: 0, tof: 0 };
+      k.n += p.n; k.tof = Math.max(k.tof, p.tof);
+      kinds.set(p.id, k);
+    }
+    // The defence's capacity depends on the round (height and speed set how long it is exposed),
+    // so for a mixed raid take each type's figure in proportion to its share of the raid.
+    let capacity = 0, label = 'none held';
+    for (const k of kinds.values()) {
+      const est = this._estimateLeakers(track, total, k.d);
+      capacity += (est.capacity || 0) * (k.n / total);
+      if (est.capacity) label = est.label.replace(/ · .*/, '');
+    }
+    const leakers = Math.max(0, total - capacity);
+    let hits = 0, pSum = 0;
+    for (const k of kinds.values()) {
+      const a = this._acquire(track, k.d, k.tof);
+      hits += leakers * (k.n / total) * a.pAcquire * (k.d.pkTerminal || 0.7);
+      pSum += a.pAcquire * k.n;
+    }
+    const pAcquire = pSum / total;
+    const ships = [...new Set(plan.map(p => p.u.name))];
+    const mix = [...kinds.values()].map(k => `${k.n} × ${k.d.name}`).join(', ');
+    const col = (v, good, warn) => (v >= good ? 'var(--good)' : v >= warn ? 'var(--warn)' : 'var(--danger)');
+    const html = `
+      <div class="row"><span class="k">This strike</span><span class="v">${total} rounds from ${ships.length} ${ships.length === 1 ? 'unit' : 'units'}</span></div>
+      <div class="row"><span class="k">Rounds</span><span class="v">${mix}</span></div>
+      <div class="row"><span class="k">All arrive together in</span><span class="v">${fmt.dur(slowest + 45)}</span></div>
+      <div class="row"><span class="k">Track quality now</span><span class="v" style="color:${tqBand(track.tq).color}">TQ${track.tq} · ±${(track.sigma / NM).toFixed(1)} nm</span></div>
+${this.world.scenario.assist === 'PURIST' ? `<div class="row"><span class="k">Forecast</span><span class="v">off · purist</span></div>` : `<div class="row"><span class="k">P(acquire) per round</span><span class="v">${Math.round(pAcquire * 100)}%</span></div>
+      <div class="row"><span class="k">Hostile air defence</span><span class="v">${capacity ? `${label} · ~${Math.round(capacity)} rds capacity` : 'none held'}</span></div>
+      <div class="row"><span class="k">Expected leakers</span><span class="v" style="color:${col(leakers, 4, 1.5)}">${leakers.toFixed(1)} of ${total}</span></div>
+      <div class="row"><span class="k">Expected hits</span><span class="v" style="color:${col(hits, 1.5, 0.7)}">${hits.toFixed(1)}</span></div>`}
+      <div class="warnline">⚠ Leaves no anti-ship rounds aboard: ${ships.join(', ')}. There is no reload at sea.</div>
+      ${track.tq < WEAPONS_QUALITY_TQ ? `<div class="warnline">⚠ Track quality is below weapons quality. Most of this strike will search empty water.</div>` : ''}
+      <div class="okline">Press again within 20 seconds to fire. Close the panel to stand down.</div>`;
+    return { total, leakers, hits, pAcquire, html };
   }
 
   /**
@@ -1298,23 +1575,27 @@ export class Hud {
     const d = weapon(e.weaponId);
     const t = e.track;
     const now = this.world.time;
-    const rng = Math.min(...e.shooters.map(s => Math.hypot(t.x - s.x, t.z - s.z)));
+    // From the ships that will actually fire this weapon, shared out as fireSalvo shares it, and
+    // timed by the farthest of them, as the salvo's time on top is. It used to be the nearest unit
+    // holding any anti-ship weapon: a patrol aircraft fifteen miles off, so a Tomahawk launched
+    // from a hundred and fifty miles away showed a flight of under two minutes.
+    const firing = e.shooters.filter(s => s.ammo(e.weaponId) > 0 && Math.hypot(t.x - s.x, t.z - s.z) < d.range * 0.95)
+      .sort((a, b) => b.ammo(e.weaponId) - a.ammo(e.weaponId));
+    const share = firing.map(() => 0);
+    for (let left = e.salvo, i = 0; left > 0 && firing.length && i < 500; i++) {
+      const k = i % firing.length;
+      if (firing[k].ammo(e.weaponId) > share[k]) { share[k]++; left--; }
+      if (firing.every((s, j) => s.ammo(e.weaponId) <= share[j])) break;
+    }
+    const ranges = firing.filter((s, j) => share[j] > 0).map(s => Math.hypot(t.x - s.x, t.z - s.z));
+    const rng = ranges.length ? Math.max(...ranges) : Math.min(...e.shooters.map(s => Math.hypot(t.x - s.x, t.z - s.z)));
     const tof = rng / d.speed;
     const seekerRange = (d.seekerRange || 25000) * e.seekerPct;
     if (this._seekerOut) this._seekerOut.textContent = `${(seekerRange / NM).toFixed(0)} nm`;
 
     // Predicted ellipse at intercept: current covariance plus the process noise
-    // accumulated over the whole flight.
-    const q = t.domain === DOMAIN.SURFACE ? 0.7 : t.domain === DOMAIN.AIR ? 26 : 0.35;
-    const grown = Math.sqrt(t.P[0] + (q * Math.pow(tof, 3)) / 3);
-    const basket = d.seekerWidth || 12000;
-    const custody = t.linked && (now - t.lastUpdate) < 60;
-    const midcourse = d.datalink && custody;
-
-    // Effective aim error: mid-course updates keep refreshing it, so the error
-    // that matters is the error at the LAST update, not at launch.
-    const effective = midcourse ? Math.sqrt(t.P[0] + (q * Math.pow(60, 3)) / 3) : grown;
-    const pAcquire = clamp(1 - Math.exp(-Math.pow(basket / Math.max(300, effective * 1.6), 1.6)), 0.02, 0.97);
+    // accumulated over the whole flight. See _acquire.
+    const { pAcquire, effective, basket, midcourse } = this._acquire(t, d, tof);
 
     // Leakage through the defence.
     //
@@ -1328,8 +1609,10 @@ export class Hud {
     const leak = this._estimateLeakers(t, e.salvo, d);
     const pk = pAcquire * (d.pkTerminal || 0.7);
     const expected = pk * leak.leakers;
+    e.forecast = { hits: expected, leakers: leak.leakers, pAcquire, salvo: e.salvo };
 
-    const bad = t.tq < WEAPONS_QUALITY_TQ || pAcquire < 0.4;
+    const purist = this.world.scenario.assist === 'PURIST';
+    const bad = t.tq < WEAPONS_QUALITY_TQ || (!purist && pAcquire < 0.4);
     this._solutionBox.className = `solution${bad ? ' bad' : ''}`;
     this._solutionBox.innerHTML = `
       <div class="row"><span class="k">Range to target</span><span class="v">${fmt.nm(rng)}</span></div>
@@ -1338,21 +1621,23 @@ export class Hud {
       <div class="row"><span class="k">Error at intercept</span><span class="v" style="color:${effective > basket ? 'var(--danger)' : 'var(--good)'}">±${(effective / NM).toFixed(1)} nm</span></div>
       <div class="row"><span class="k">Seeker basket</span><span class="v">±${(basket / NM).toFixed(1)} nm</span></div>
       <div class="row"><span class="k">Mid-course guidance</span><span class="v" style="color:${midcourse ? 'var(--good)' : 'var(--warn)'}">${midcourse ? 'AVAILABLE — custody held on link' : d.datalink ? 'UNAVAILABLE — no custody' : 'WEAPON HAS NO DATALINK'}</span></div>
-      <div class="row"><span class="k">P(acquire) per round</span><span class="v">${Math.round(pAcquire * 100)}%</span></div>
+${purist ? `<div class="row"><span class="k">Forecast</span><span class="v">off · purist</span></div>` : `<div class="row"><span class="k">P(acquire) per round</span><span class="v">${Math.round(pAcquire * 100)}%</span></div>
       <div class="row"><span class="k">Hostile air defence</span><span class="v">${leak.label}</span></div>
       <div class="row"><span class="k">Expected leakers</span><span class="v" style="color:${leak.leakers >= 4 ? 'var(--good)' : leak.leakers >= 1.5 ? 'var(--warn)' : 'var(--danger)'}">${leak.leakers.toFixed(1)} of ${e.salvo}</span></div>
-      <div class="row"><span class="k">Expected hits</span><span class="v" style="color:${expected >= 1.5 ? 'var(--good)' : expected >= 0.7 ? 'var(--warn)' : 'var(--danger)'}">${expected.toFixed(1)}</span></div>
-      ${leak.leakers < 1.2 && e.salvo >= 4 ? `<div class="warnline">⚠ This raid is smaller than the target's air-defence capacity. ${leak.detail} A salvo that the defender can service one round at a time is a salvo you have thrown away — send more, arrive together, or kill the escorts first.</div>` : ''}
+      <div class="row"><span class="k">Expected hits</span><span class="v" style="color:${expected >= 1.5 ? 'var(--good)' : expected >= 0.7 ? 'var(--warn)' : 'var(--danger)'}">${expected.toFixed(1)}</span></div>`}
+      ${!purist && leak.leakers < 1.2 && e.salvo >= 4 ? `<div class="warnline">⚠ This raid is smaller than the target's air-defence capacity. ${leak.detail} A salvo that the defender can service one round at a time is a salvo you have thrown away — send more, arrive together, or kill the escorts first.</div>` : ''}
       ${bad ? `<div class="warnline">⚠ ${t.tq < WEAPONS_QUALITY_TQ
         ? `Track quality is below weapons quality. The aim point is a guess with a ${(t.sigma / NM).toFixed(0)} nautical mile error; most of this salvo will search empty water.`
         : 'The target can move outside the seeker basket before the salvo arrives. Get a sensor onto it and hold custody, or close the range.'}</div>`
-        : (leak.leakers >= 1.2
+        : (leak.leakers >= 1.2 && !purist
           ? `<div class="okline">✔ Solution is sound and the raid is large enough to leak. ${midcourse ? 'Keep a sensor on this track for the whole time of flight — mid-course updates are doing most of the work.' : 'No mid-course link: the basket lands where you aimed it, so do not let him turn.'}</div>`
           : '')}
     `;
 
     this.game.overlay.engagePreview = { track: t, tof, def: d, shooters: e.shooters };
-    $('eng-fire').textContent = `Batteries release — ${e.salvo} × ${d.name.split(' ').pop()}`;
+    // The weapon's name without the bracketed variant: "Maritime Strike Tomahawk (Block Va)" used
+    // to come out as "Va)".
+    $('eng-fire').textContent = `Batteries release — ${e.salvo} × ${d.name.replace(/\s*\(.*$/, '')}`;
   }
 
   /**
@@ -1387,7 +1672,7 @@ export class Hud {
       best = Math.max(best, Math.max(...sams.map(x => x.range)));
     }
     if (!channels) {
-      return { leakers: salvo, label: 'none held', detail: '' };
+      return { leakers: salvo, capacity: 0, label: 'none held', detail: '' };
     }
     // Terminal window: how long the raid is inside the defender's radar horizon.
     const mast = Math.max(...defenders.map(u => u.cls.mastHeight || 25));
@@ -1403,7 +1688,7 @@ export class Hud {
     const capacity = channels * cycles * pk;
     const leakers = Math.max(0, salvo - capacity);
     return {
-      leakers,
+      leakers, capacity,
       label: `${channels} FC channels held · ~${Math.round(capacity)} rds capacity`,
       detail: `The ${defenders.length} escort(s) you hold can service about ${Math.round(capacity)} rounds in the ${Math.round(horizon / NM)} nm you are visible to them.`,
     };
@@ -1426,27 +1711,13 @@ export class Hud {
     return out;
   }
 
-  /** How many anti-ship rounds the whole force could put on this track now. */
-  _alphaCount(track) {
-    let n = 0;
-    for (const u of this.world.units) {
-      if (!u.alive || u.side !== SIDE.BLUE) continue;
-      for (const w of u.cls.weapons || []) {
-        const d = weapon(w.id);
-        if (d.category !== 'ASM') continue;
-        if (u.ammo(w.id) <= 0) continue;
-        if (Math.hypot(track.x - u.x, track.z - u.z) > d.range * 0.95) continue;
-        n += u.ammo(w.id);
-      }
-    }
-    return n;
-  }
-
   confirmEngage() {
     const e = this.engage;
     if (!e || !e.weaponId) return;
     const d = weapon(e.weaponId);
     const res = this.game.fireSalvo(e.track, e.weaponId, e.salvo, (d.seekerRange || 25000) * e.seekerPct);
+    // Keep what the panel promised, so the debrief can put it beside what happened.
+    if (res.fired && res.salvoId && e.forecast) this.world.noteForecast?.(res.salvoId, e.forecast);
     this.closeEngage();
     if (res.fired) this.pushAlert(`${res.fired} × ${d.name.toUpperCase()} AWAY`, 'warn', 3);
     else this.pushAlert('UNABLE — ' + (res.reason || 'no rounds').toUpperCase(), 'warn', 3);

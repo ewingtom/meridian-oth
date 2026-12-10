@@ -1,0 +1,3158 @@
+{
+  "country": "CN",
+  "category": "platforms.aircraft",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_HELO_Z9C",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "HELO_ASW",
+      "class_name": "Harbin Z-9C / Z-9D (H/JZ9C, H/JZ9D)",
+      "nato_name": null,
+      "display_name": "Z-9C / Z-9D shipborne helicopter",
+      "variant_modelled": "Z-9C anti-submarine helicopter (KLC-1 radar, dipping sonar, up to two lightweight torpedoes); Z-9D anti-ship variant and Z-9F follow-on described in \"variants\"",
+      "role": "Light (4-tonne class) shipborne helicopter, a licence-built derivative of the French AS365/AS565 Dauphin/Panther. It is the standard embarked helicopter of PLAN frigates and corvette flight decks and of older destroyers: the Z-9C does anti-submarine search and attack and extends the ship's surface picture beyond the radar horizon with its nose radar; the Z-9D is the anti-ship version with four light YJ-9 missiles; the Z-9S is the plane-guard / search-and-rescue version.",
+      "status": {
+        "state": "in service; being supplemented by the Z-9F and, on larger ships, replaced by the Z-20F",
+        "in_service": {
+          "value": 25,
+          "unit": "count",
+          "min": 25,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-planaf",
+            "huitong-helicopters-1"
+          ],
+          "note": "IISS Military Balance 2026 as reproduced on Wikipedia: 14 Z-9C (ASW) + 11 Z-9D (multirole) = 25, plus 2 Z-9S (SAR). These counts look low against the number of PLAN frigate, corvette and destroyer flight decks and should be treated as a floor: the Huitong reference lists at least eight Z-9S by serial, says the Z-9C has been in production since late 2003, and records a newer Z-9F ASW model in PLAN service since March 2021 that the IISS table does not break out. No official figure exists."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public production figure. A Z-9F ASW model entered PLAN service in 2021 and a further upgraded export Z-9ME / domestic \"Z-9M\" was announced in 2025 (Huitong; Chinese Wikipedia), so the line is still active."
+        },
+        "first_commissioned": null,
+        "fleets": "PLAN shipborne helicopter units; detachments embark on frigates, corvettes and destroyers (unit-level allocation not established from the sources consulted)",
+        "note": "No sourced service-entry year for the Z-9C. Chinese Wikipedia dates the Z-9C first flight to 2 December 1987 and first shipboard landing to 24 December 1987; English Wikipedia says the naval version was introduced in the 1990s; Huitong says series production with the indigenous KLC-1 radar ran from late 2003. Z-9D: two-digit codes seen from February 2021. Z-9F: in PLAN service from March 2021."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 12.11,
+          "unit": "m",
+          "min": 11.43,
+          "max": 13.68,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-harbin-z9",
+            "fas-dauphin-z9",
+            "wiki-as565-panther"
+          ],
+          "note": "Fuselage length of the Z-9B per Wikipedia (12.11 m). FAS gives 11.43 m for the AS565/Z-9 family; the AS565MB is 13.68 m overall with rotors turning. No Z-9C-specific figure published."
+        },
+        "wingspan_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Rotary-wing: see rotor_diameter_m."
+        },
+        "rotor_diameter_m": {
+          "value": 11.94,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "fas-dauphin-z9",
+            "wiki-harbin-z9",
+            "wiki-as565-panther"
+          ]
+        },
+        "height_m": {
+          "value": 4.01,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-harbin-z9"
+          ],
+          "note": "Z-9B figure; AS565MB is 3.97 m."
+        },
+        "empty_weight_kg": {
+          "value": 2050,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-harbin-z9"
+          ],
+          "note": "Z-9B figure; the radar- and sonar-equipped Z-9C is heavier but no figure is published."
+        },
+        "mtow_kg": {
+          "value": 4100,
+          "unit": "kg",
+          "min": 4100,
+          "max": 4300,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-harbin-z9",
+            "fas-dauphin-z9",
+            "wiki-as565-panther"
+          ],
+          "note": "Wikipedia gives 4,100 kg for the Z-9B; FAS and the AS565 Panther data give 4,300 kg for the parent design. No Z-9C-specific figure."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 305,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-harbin-z9",
+            "wiki-as565-panther"
+          ],
+          "note": "Z-9B clean (Wikipedia); AS565MB 306 km/h. A Z-9C with radar, sonar and torpedoes will be slower; no figure published."
+        },
+        "cruise_speed_kmh": {
+          "value": 260,
+          "unit": "km/h",
+          "min": 260,
+          "max": 275,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-harbin-z9",
+            "fas-dauphin-z9"
+          ],
+          "note": "Z-9B 260 km/h (Wikipedia); FAS lists 275 km/h for the Panther family."
+        },
+        "ceiling_m": {
+          "value": 4500,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-harbin-z9"
+          ],
+          "note": "Z-9B service ceiling. Hover ceiling 2,600 m in ground effect, 1,600 m out of ground effect."
+        },
+        "combat_radius_km": {
+          "value": 100,
+          "unit": "km",
+          "min": 50,
+          "max": 200,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-zh-z9"
+          ],
+          "note": "Chinese Wikipedia (uncited): baseline radius under 200 km; a Z-9C with nose radar and two Yu-7 torpedoes is credited with only about 50 km; the Z-9D is credited with over 100 km carrying two torpedoes. Treat the Z-9C as a short-legged, close-in ASW asset. No official figure."
+        },
+        "range_km": {
+          "value": 427,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "navaltech-asw-helos-2019"
+          ],
+          "note": "Transferred from the export Z-9EC ASW helicopter (Pakistan Navy), for which Naval Technology gives a 427 km maximum range; no published figure for the PLAN Z-9C itself."
+        },
+        "ferry_range_km": {
+          "value": 1000,
+          "unit": "km",
+          "min": 814,
+          "max": 1000,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-harbin-z9",
+            "fas-dauphin-z9"
+          ],
+          "note": "Z-9B with internal auxiliary tank (Wikipedia). Parent AS565 range 814-827 km."
+        },
+        "endurance_h": {
+          "value": 2.27,
+          "unit": "h",
+          "min": 2.27,
+          "max": 5,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "navaltech-asw-helos-2019",
+            "wiki-harbin-z9"
+          ],
+          "note": "Transferred from the export Z-9EC in ASW configuration: 2.27 h (Naval Technology); no published PLAN Z-9C figure. Wikipedia quotes about 5 h for a clean Z-9B, which is a ferry-type figure."
+        },
+        "propulsion": "2 x WZ-8A turboshaft, about 632 kW each (Z-9B figure; the parent AS565 uses the Turbomeca Arriel 2C)"
+      },
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "min": 2,
+        "max": 3,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-harbin-z9",
+          "huitong-helicopters-1"
+        ],
+        "note": "One or two pilots (Wikipedia) plus a mission-system operator in the cabin; Huitong notes a weapon control officer in the rear cabin of the Z-9D."
+      },
+      "basing": "shipboard_helo",
+      "hardpoints": {
+        "value": 2,
+        "unit": "count",
+        "min": 2,
+        "max": 4,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "huitong-helicopters-1",
+          "wiki-zh-z9"
+        ],
+        "note": "Z-9C: two stations for lightweight torpedoes. Z-9D: detachable/foldable stub wings for up to four light anti-ship missiles."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Qualitative assessment only: conventional helicopter with no signature-reduction measures described in any source consulted; rotor and hub returns dominate. No published RCS figure."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_KLC1",
+          "count": 1,
+          "note": "KLC-1 X-band surface-search radar in the nose, used to detect surface targets beyond the range of the parent ship's radar (Wikipedia, citing SinoDefence; Huitong). The Z-9D replaces it with a KLC-3B fire-control radar in a larger nose radome with embedded IFF; the Z-9F has a newer surface-search radar. No range figures published. Id coined here."
+        },
+        {
+          "sensor_id": "CN_SONAR_DIP",
+          "count": 1,
+          "note": "Type 605 dipping sonar on the Z-9C; a new low-frequency dipping sonar resembling the US AN/AQS-22 ALFS was seen on a Z-9C in March 2015, and the Z-9F has a new dipping sonar (Huitong). Chinese Wikipedia says that on the Z-9F the sonar is carried in place of one torpedo."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "Speculated (Huitong): the Z-9D passes target data to the ship for over-the-horizon YJ-83 engagements. Not officially described."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_TORP_YU7",
+          "launcher": "external side stations",
+          "rounds": {
+            "value": 2,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "huitong-helicopters-1",
+              "wiki-zh-z9"
+            ],
+            "note": "Up to two Yu-7(K) lightweight torpedoes on the Z-9C; Wikipedia lists the ET52 (export designation of the same A244S-derived family). Huitong credits the Z-9F with Yu-7K or a newer \"Yu-12K\"."
+          },
+          "note": "Carrying two torpedoes with the radar fitted cuts radius sharply (see combat_radius_km)."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ9",
+          "launcher": "stub-wing pylons (Z-9D only)",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "huitong-helicopters-1",
+              "wiki-zh-z9"
+            ],
+            "note": "Z-9D: up to four light anti-ship missiles, identified as YJ-9 (Chinese Wikipedia) / possibly YJ-9 derived from the Hongdu TL-10B (Huitong, which gives that missile as roughly 15 km range, Mach 0.85, 30 kg warhead, for targets under 1,000 t)."
+          },
+          "note": "For boats and small combatants, not a ship-killer."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASW_ATTACK",
+          "name": "ASW attack (two torpedoes)",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "CN_TORP_YU7",
+              "count": 2
+            }
+          ],
+          "basis": "Maximum torpedo load per Huitong and Chinese Wikipedia. With no sonobuoys or MAD on the Z-9C, target position normally has to come from the ship or a second helicopter.",
+          "sources": [
+            "huitong-helicopters-1",
+            "wiki-zh-z9"
+          ]
+        },
+        {
+          "id": "ASW_SEARCH",
+          "name": "ASW search (dipping sonar plus one torpedo)",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "CN_TORP_YU7",
+              "count": 1
+            }
+          ],
+          "basis": "Chinese Wikipedia describes the dipping sonar displacing one torpedo on the Z-9F; applying the same trade to the Z-9C is an analyst assumption.",
+          "sources": [
+            "wiki-zh-z9",
+            "huitong-helicopters-1"
+          ]
+        },
+        {
+          "id": "ASUW_LIGHT",
+          "name": "Z-9D light anti-ship",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ9",
+              "count": 4
+            }
+          ],
+          "basis": "Z-9D maximum load as described by Huitong and Chinese Wikipedia.",
+          "sources": [
+            "huitong-helicopters-1",
+            "wiki-zh-z9"
+          ]
+        },
+        {
+          "id": "OTH_TARGETING",
+          "name": "Surface search / over-the-horizon targeting",
+          "role": "RECON",
+          "weapons": [],
+          "basis": "Role described by Wikipedia (radar picture beyond ship radar range) and Huitong (speculated datalink relay for YJ-83); unarmed fit is an analyst assumption.",
+          "sources": [
+            "wiki-harbin-z9",
+            "huitong-helicopters-1"
+          ]
+        }
+      ],
+      "operates_from": [
+        "CN_FFG_054A",
+        "CN_FFG_054B",
+        "CN_FSG_056A",
+        "CN_DDG_052D"
+      ],
+      "operates_from_note": "English Wikipedia lists Type 052D destroyers, Type 053/053H3/054/054A frigates and Type 056 corvettes (the Z-9C on the frigates and corvettes); Huitong calls the Z-9C the standard ASW helicopter of the Luhu-class destroyers and Type 054A/B frigates and records the Z-9D aboard Type 056/056A. Z-9D, Z-9F and Z-9S have also been evaluated aboard the Type 075 LHD, and Z-9S rescue helicopters serve on the carriers including Fujian (Huitong). Erickson's notes on the DoD 2023 report list Z-9C ASW helicopters in the air wing of the catapult carrier.",
+      "variants": [
+        {
+          "name": "Z-9D (H/JZ9D)",
+          "role": "Anti-ship / surface surveillance",
+          "differences": "KLC-3B fire-control radar in an enlarged nose, radar warning receivers, weapon control officer in the cabin, up to four YJ-9-class missiles on stub wings; some have an EO turret. IISS (via Wikipedia) lists 11.",
+          "sources": [
+            "huitong-helicopters-1",
+            "wiki-zh-z9",
+            "wiki-planaf"
+          ]
+        },
+        {
+          "name": "Z-9F (H/JZ9F)",
+          "role": "Improved ASW",
+          "differences": "In PLAN service from March 2021 with a new dipping sonar, new surface-search radar and glass cockpit; up to two lightweight torpedoes on stub wings. Not on the roster; modelled here as a Z-9C with a better sonar.",
+          "sources": [
+            "huitong-helicopters-1",
+            "wiki-zh-z9"
+          ]
+        },
+        {
+          "name": "Z-9S (H/JZ9S)",
+          "role": "Search and rescue / plane guard",
+          "differences": "EO turret, searchlight and hoist; at least eight by serial (Huitong) against two in the IISS table; stationed on the carriers.",
+          "sources": [
+            "huitong-helicopters-1",
+            "wiki-planaf"
+          ]
+        }
+      ],
+      "notes": "Employment: the Z-9C is a weapon carrier and radar/sonar extension of its ship rather than an independent ASW system: it has a dipping sonar and radar but, per the Huitong reference, no MAD and no sonobuoys have been seen, so localisation depends on the ship's own sonar or on a second helicopter, and the payload-range trade is severe (Chinese Wikipedia puts the radius with radar and two torpedoes at about 50 km). Huitong gives this as the reason the heavier Ka-28 was chosen for the destroyers, and it is the gap the Z-20F now fills (analyst inference). A second routine task is surface search and over-the-horizon target reporting for the ship's YJ-83 missiles. Anti-piracy deployments have used Z-9Cs modified with a 12.7 mm gun pod and a 57 mm rocket launcher. A simplified trainer without ASW equipment (possibly Z-9CJ) serves the naval aviation school. Export Z-9EC helicopters serve on Pakistan's F-22P frigates. Wargame treatment: short endurance (about 2.3 h in ASW fit), one or two torpedoes, modest dipping sonar, no buoys; useful mainly inside the ship's own sonar contact range. All performance figures are for the Z-9B or the parent AS565 airframe because no Z-9C-specific data has been published.",
+      "sources": [
+        "wiki-harbin-z9",
+        "wiki-zh-z9",
+        "wiki-as565-panther",
+        "fas-dauphin-z9",
+        "navaltech-asw-helos-2019",
+        "huitong-helicopters-1",
+        "wiki-planaf",
+        "dod-cmpr-2023-erickson-aviation-notes"
+      ]
+    },
+    {
+      "id": "CN_HELO_Z18F",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "HELO_ASW",
+      "class_name": "Changhe Z-18F / Z-18FA (ASW) and Z-18J / Z-18A (AEW)",
+      "nato_name": null,
+      "display_name": "Z-18F ASW helicopter / Z-18J AEW helicopter",
+      "variant_modelled": "Z-18F \"Sea Eagle\" carrier-based anti-submarine helicopter; the Z-18J airborne-early-warning version is described in \"variants\" (it would be type HELO_AEW)",
+      "role": "Heavy (13.8-tonne) three-engined carrier helicopter family descended from the Z-8 / Super Frelon via the AC313 and Z-18 transport. The Z-18F is the PLAN's large ASW helicopter, with a chin surface-search radar, dipping sonar, about 30 sonobuoys and four weapon stations, embarked on the aircraft carriers and Type 075 assault ships. The Z-18J (and improved Z-18A) is the carrier AEW helicopter, lowering a rotating radar antenna from the rear ramp; Huitong describes it as a stop-gap until the fixed-wing KJ-600 is available.",
+      "status": {
+        "state": "in service",
+        "in_service": {
+          "value": 10,
+          "unit": "count",
+          "min": 10,
+          "max": 12,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-planaf",
+            "wiki-changhe-z18",
+            "huitong-helicopters-3"
+          ],
+          "note": "Z-18F ASW only: IISS Military Balance 2026 via Wikipedia gives 10 (plus 4 Z-18 transports and 4+ Z-18J AEW). Huitong lists six Z-18F codes and six Z-18FA codes (about 12 airframes seen). No official figure."
+        },
+        "aew_in_service": {
+          "value": 4,
+          "unit": "count",
+          "min": 4,
+          "max": 9,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-planaf",
+            "huitong-helicopters-3"
+          ],
+          "note": "Z-18J / Z-18A AEW: IISS (via Wikipedia) 4+. Huitong says at least three Z-18J are stationed on Liaoning and separately lists six Z-18A code numbers (05, 07, 08, 09, 10, 12) without giving a total, so the real figure may be nearer nine."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public production figure; Huitong reports further variants in test (a re-engined Z-18FB seen May 2025, an improved model evaluated on Liaoning in 2022)."
+        },
+        "first_commissioned": 2018,
+        "fleets": "Carrier air wings (Liaoning, Shandong; evaluated on Fujian) and Type 075 LHD detachments",
+        "note": "Z-18F prototype first seen February 2014 and reported under test in August 2014 (Wikipedia, citing Janes). Chinese Wikipedia says the Z-18 family was announced in service in early 2018; Huitong records Z-18F in service on Liaoning by June 2019, both Z-18F and Z-18FA stationed on the LHD Hainan, and at least one Z-18F and one Z-18A evaluated on Fujian in October 2025."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 23.05,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-changhe-z18"
+          ],
+          "note": "Overall, rotors turning."
+        },
+        "wingspan_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Rotary-wing: see rotor_diameter_m."
+        },
+        "rotor_diameter_m": {
+          "value": 19,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-changhe-z18"
+          ],
+          "note": "Composite main rotor blades."
+        },
+        "height_m": {
+          "value": 7,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-changhe-z18"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 7000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-changhe-z18"
+          ]
+        },
+        "mtow_kg": {
+          "value": 13800,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-asw-helos-2019",
+            "wiki-changhe-z18"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 336,
+          "unit": "km/h",
+          "min": 330,
+          "max": 336,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-changhe-z18",
+            "navaltech-asw-helos-2019"
+          ],
+          "note": "Wikipedia 336 km/h; Naval Technology says top speed above 330 km/h."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published cruise figure for the Z-18F (the older Z-8 cruised at 248 km/h per Huitong)."
+        },
+        "ceiling_m": {
+          "value": 9000,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-changhe-z18",
+            "wiki-changhe-z8",
+            "wiki-zh-z18"
+          ],
+          "note": "Altitude claimed for the land-based Z-18 transport in plateau trials; not a figure for a loaded maritime Z-18F, whose working altitudes are far lower."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published ASW radius or time-on-station."
+        },
+        "ferry_range_km": {
+          "value": 900,
+          "unit": "km",
+          "min": 900,
+          "max": 1000,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-asw-helos-2019",
+            "wiki-changhe-z18"
+          ],
+          "note": "Naval Technology: maximum range 900 km. The transport Z-18 is credited with about 1,000 km."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published endurance figure."
+        },
+        "propulsion": "3 x turboshaft: WZ-6C in the Z-18FA / Z-18A (Wikipedia specification; Huitong), Pratt & Whitney Canada PT6B-67A in the original Z-18Y-derived Z-18F (Huitong); a re-engined variant with three 1,600 kW WZ-7 turboshafts was reported in May 2025 (Huitong)"
+      },
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-changhe-z18"
+        ],
+        "note": "Two flight crew; number of sensor operators in the ASW and AEW cabins is not published."
+      },
+      "basing": "carrier",
+      "hardpoints": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-asw-helos-2019",
+          "huitong-helicopters-3",
+          "wiki-zh-z18"
+        ],
+        "note": "Four side pylons. Huitong states 4 pylons on both sides of the fuselage; Naval Technology gives a four-torpedo or YJ-9 load rather than a station count."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Qualitative assessment only: very large helicopter with flotation sponsons, external stores and no signature reduction. No published RCS figure."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_Z18F",
+          "count": 1,
+          "note": "Large surface-search radar under the nose; designation and performance not published. A newer chin radar was seen on an improved model in January 2022 (Huitong). Id coined here."
+        },
+        {
+          "sensor_id": "CN_SONAR_DIP",
+          "count": 1,
+          "note": "Dipping sonar lowered through a round opening in the hull bottom; believed low-frequency (Huitong). Type not published."
+        },
+        {
+          "sensor_id": "CN_EO_AIRBORNE_TURRET",
+          "count": 1,
+          "note": "FLIR/TV turret, moved to the starboard side on the Z-18F; plus radar-warning and missile-approach-warning sensors (Huitong, Chinese Wikipedia). Id coined here."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_TORP_YU7",
+          "launcher": "four side pylons",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "navaltech-asw-helos-2019",
+              "wiki-changhe-z18",
+              "huitong-helicopters-3"
+            ],
+            "note": "Disputed. Naval Technology and Wikipedia: up to four Yu-7 lightweight torpedoes (alternative to YJ-9). Huitong: four pylons on the fuselage sides carrying up to two Yu-7A or Yu-12 torpedoes plus anti-ship missiles. Value keeps the four-round figure of two sources; min reflects Huitong.",
+            "min": 2,
+            "max": 4
+          },
+          "note": "Alternative to anti-ship missiles on the same stations."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ9",
+          "launcher": "four side pylons",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "navaltech-asw-helos-2019",
+              "wiki-changhe-z18",
+              "huitong-helicopters-3"
+            ],
+            "note": "YJ-9 light anti-ship missiles named as the alternative load by Naval Technology and Wikipedia; Huitong says \"possibly\". A count of four (one per station) is implied, not stated."
+          },
+          "note": ""
+        },
+        {
+          "weapon_id": "CN_SONOBUOY",
+          "launcher": "dispenser in the rear ramp",
+          "rounds": {
+            "value": 32,
+            "unit": "count",
+            "min": 30,
+            "max": 32,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navaltech-asw-helos-2019",
+              "wiki-changhe-z18",
+              "huitong-helicopters-3"
+            ],
+            "note": "Naval Technology and Wikipedia: up to 32 sonobuoys. Huitong counts 30 small openings in the rear ramp."
+          },
+          "note": ""
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASW",
+          "name": "Carrier ASW screen",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "CN_TORP_YU7",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_SONOBUOY",
+              "count": 32
+            }
+          ],
+          "basis": "Weapon types and maxima (4 torpedoes, 32 buoys) are sourced; flying with two torpedoes to preserve endurance is an analyst assumption.",
+          "sources": [
+            "navaltech-asw-helos-2019",
+            "huitong-helicopters-3"
+          ]
+        },
+        {
+          "id": "ASW_MAX",
+          "name": "ASW attack, maximum torpedo load",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "CN_TORP_YU7",
+              "count": 4
+            },
+            {
+              "weapon_id": "CN_SONOBUOY",
+              "count": 32
+            }
+          ],
+          "basis": "Maximum load as stated by Naval Technology / Wikipedia.",
+          "sources": [
+            "navaltech-asw-helos-2019",
+            "wiki-changhe-z18"
+          ]
+        },
+        {
+          "id": "ASUW_LIGHT",
+          "name": "Light anti-ship",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ9",
+              "count": 4
+            }
+          ],
+          "basis": "Missile type named by sources; count is an analyst assumption (one per station).",
+          "sources": [
+            "navaltech-asw-helos-2019",
+            "huitong-helicopters-3"
+          ]
+        },
+        {
+          "id": "AEW",
+          "name": "Z-18J / Z-18A radar picket",
+          "role": "AEW",
+          "weapons": [],
+          "basis": "Unarmed AEW variant; see variants.",
+          "sources": [
+            "huitong-helicopters-3",
+            "wiki-changhe-z18"
+          ]
+        }
+      ],
+      "operates_from": [
+        "CN_CV_LIAONING",
+        "CN_CV_SHANDONG",
+        "CN_CV_FUJIAN",
+        "CN_LHD_075"
+      ],
+      "operates_from_note": "Huitong: Z-18F in service on Liaoning by June 2019; Z-18F/FA stationed on the LHD Hainan; Z-18J on Liaoning, Z-18A on Shandong and the Type 075; Z-18F and Z-18A evaluated on Fujian in October 2025. Too large for frigate and most destroyer hangars (Wikipedia notes that PLAN escorts historically could not hangar the Z-8 family).",
+      "variants": [
+        {
+          "name": "Z-18J \"Bat\" and improved Z-18A",
+          "type": "HELO_AEW",
+          "role": "Carrier airborne early warning",
+          "differences": "Rear fuselage rebuilt so that a rotating radar antenna is lowered vertically through the ramp opening for 360-degree coverage and retracted for landing (the arrangement of the French AS532 Horizon). Nose FLIR, radar- and missile-warning sensors, chaff/flare dispensers in the floats. The Z-18A carries a multi-mode AESA from the 38th Institute (Huitong).",
+          "radar": {
+            "sensor_id": "CN_RADAR_Z18J",
+            "note": "Id coined here."
+          },
+          "radar_detection_range_km": {
+            "value": 200,
+            "unit": "km",
+            "min": 200,
+            "max": 320,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "huitong-helicopters-3",
+              "wiki-changhe-z18"
+            ],
+            "note": "Huitong: detection range over 200 km for the Z-18A AESA. Wikipedia (citing GlobalSecurity, which could not be opened) gives 320 km. Neither states the target size or altitude; treat as a nominal instrumented figure against large aircraft."
+          },
+          "in_service": {
+            "value": 4,
+            "unit": "count",
+            "min": 4,
+            "max": 9,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-planaf",
+              "huitong-helicopters-3"
+            ],
+            "note": "IISS via Wikipedia 4+; Huitong counts at least three Z-18J and six Z-18A codes."
+          },
+          "limitations": "Huitong's assessment: limited payload and cabin space mean it cannot carry the crew and C3I fit of a fixed-wing AEW aircraft, so it works as a radar picket data-linked to the carrier rather than as an airborne control post, and it is a stop-gap until the KJ-600 is available. Station altitude and endurance are not published; a helicopter's low station altitude limits its radar horizon against sea-skimming targets compared with a KJ-600.",
+          "sources": [
+            "huitong-helicopters-3",
+            "wiki-changhe-z18",
+            "wiki-zh-z18",
+            "wiki-planaf"
+          ]
+        },
+        {
+          "name": "Z-18FA",
+          "role": "ASW",
+          "differences": "Localised Z-18F with three WZ-6C engines in a Z-8C-style engine/gearbox bay (Huitong; Chinese Wikipedia).",
+          "sources": [
+            "huitong-helicopters-3",
+            "wiki-zh-z18"
+          ]
+        },
+        {
+          "name": "Z-18Y",
+          "role": "Carrier transport / vertical replenishment",
+          "differences": "Unarmed transport with weather radar and FLIR; stationed on Liaoning and Shandong.",
+          "sources": [
+            "huitong-helicopters-3"
+          ]
+        }
+      ],
+      "notes": "Employment: the Z-18F is the outer ASW layer of a carrier or amphibious group. It is the only PLAN helicopter before the Z-20F to combine a search radar, dipping sonar and a real sonobuoy load (about 30) with up to four torpedoes, so a single aircraft can search, localise and attack. Its size confines it to carriers and LHDs, where it competes for deck and hangar space with fighters and transports; observed numbers are small (roughly a dozen ASW airframes), so (analyst inference) a carrier is unlikely to keep more than a few on station. The Z-18J/Z-18A gives Liaoning, Shandong and the Type 075s an organic air-search picket; the zh-Wikipedia article describes it as the replacement for the Ka-31. Known limitations: the airframe is a much-modified descendant of the SA 321 Super Frelon that China imported in the late 1970s; engines have been a recurring issue (imported PT6B-67A on early aircraft, WZ-6C on the FA/A, a WZ-7 re-engining reported in 2025); no endurance, radius or sonar performance figures are public. Wargame treatment: carrier-only heavy ASW helicopter with good payload, and a separate AEW helicopter with a nominal 200 km-class radar and limited control capacity.",
+      "sources": [
+        "wiki-changhe-z18",
+        "wiki-zh-z18",
+        "wiki-changhe-z8",
+        "navaltech-asw-helos-2019",
+        "huitong-helicopters-3",
+        "huitong-helicopters-1",
+        "wiki-planaf"
+      ]
+    },
+    {
+      "id": "CN_HELO_Z20F",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "HELO_ASW",
+      "class_name": "Harbin Z-20F (ASW) / Z-20J (shipborne utility-assault)",
+      "nato_name": null,
+      "display_name": "Z-20F ASW helicopter / Z-20J naval utility helicopter",
+      "variant_modelled": "Z-20F anti-submarine helicopter; the Z-20J transport/assault version is described in \"variants\"",
+      "role": "Ten-tonne-class shipborne helicopter, the navalised Z-20 and the PLAN's counterpart to the MH-60R Seahawk. The Z-20F carries a chin surface-search radar, dipping sonar, a 25-round sonobuoy launcher, electronic support antennas, datalink and satellite communications, with lightweight torpedoes, light anti-ship missiles or small air-to-surface missiles on stub wings. It is intended for the Type 055 cruiser, the lengthened Type 052D, carriers and Type 075/076 assault ships, replacing the Z-9C and Ka-28. The Z-20J is the utility/assault version for vertical replenishment, boarding and light attack.",
+      "status": {
+        "state": "in service (fielding under way; numbers small but growing)",
+        "in_service": {
+          "value": 6,
+          "unit": "count",
+          "min": 2,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "huitong-helicopters-3",
+            "wiki-harbin-z20",
+            "wiki-planaf"
+          ],
+          "note": "Z-20F only, and a floor rather than a count. IISS Military Balance 2026 (via Wikipedia) lists only \"2+\" Z-20F and \"2+\" Z-20J. Huitong lists six two-digit PLAN codes seen on Z-20F aircraft, in service aboard Fujian by November 2025. The real fleet is certainly larger than either figure and increasing; no official number."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Series production continuing; no public target. The Z-20 family as a whole exceeds 230 airframes built (IISS via Wikipedia), mostly for the Army."
+        },
+        "first_commissioned": 2024,
+        "fleets": "PLAN shipborne helicopter units; first seen operationally with the carrier Fujian and on Type 075 LHDs; China Coast Guard also operates a naval-configured Z-20",
+        "note": "Timeline: development from 2015 and first flight in 2018 (Chinese Wikipedia; Huitong says prototype flew in late 2018); first clear photographs October 2019 (The War Zone); photographed with eight KD-10 missiles in January 2021; a January 2024 image shows operational low-visibility markings with \"China Navy\" titles (Huitong); Z-20J officially shown at the 2024 Zhuhai Airshow and believed in service from mid-2024; Z-20F in service on Fujian by November 2025 and first deployed on a Type 075 in March 2026 (Huitong). Chinese Wikipedia instead dates public deployment to April 2022. The first_commissioned year is therefore approximate (2022-2025). Erickson's notes on the DoD 2023 report still listed the Z-20F as in development for the Renhai, the modified Luyang III and the Type 075. Janes reported in June 2025 that the China Coast Guard had embarked a naval-variant Z-20 on the cutter Haijing 5901."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 20,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-harbin-z20",
+            "wiki-zh-z20"
+          ],
+          "note": "Approximate overall length of the land Z-20 (figures trace to an enthusiast reference); no Z-20F-specific dimension published. The Z-20F folds its main rotor and tail for stowage."
+        },
+        "wingspan_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Rotary-wing: see rotor_diameter_m."
+        },
+        "rotor_diameter_m": {
+          "value": 16,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-zh-z20"
+          ],
+          "note": "Five-blade main rotor; approximate."
+        },
+        "height_m": {
+          "value": 5.3,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-harbin-z20",
+            "wiki-zh-z20"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 5000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-harbin-z20",
+            "wiki-zh-z20"
+          ],
+          "note": "Approximate, land Z-20."
+        },
+        "mtow_kg": {
+          "value": 10000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-harbin-z20",
+            "wiki-zh-z20",
+            "huitong-helicopters-3"
+          ],
+          "note": "Approximate; the Z-20 is consistently described as a 10-tonne-class helicopter. No official figure."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 360,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-harbin-z20",
+            "wiki-zh-z20"
+          ],
+          "note": "Land Z-20 figure; a Z-20F with radome, stores and sonar will be slower."
+        },
+        "cruise_speed_kmh": {
+          "value": 290,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-harbin-z20",
+            "wiki-zh-z20"
+          ],
+          "note": "Land Z-20 figure."
+        },
+        "ceiling_m": {
+          "value": 6000,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-harbin-z20",
+            "wiki-zh-z20"
+          ],
+          "note": "Land Z-20 service ceiling, approximate."
+        },
+        "combat_radius_km": {
+          "value": 200,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-zh-z20"
+          ],
+          "note": "ASW radius of about 200 km quoted for the naval version by Chinese Wikipedia; unofficial."
+        },
+        "ferry_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published ferry range; external tanks can be carried on the stub wings. See range_km."
+        },
+        "endurance_h": {
+          "value": 5,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-zh-z20"
+          ],
+          "note": "About 5 h quoted for the naval version by Chinese Wikipedia; unofficial."
+        },
+        "propulsion": "2 x WZ-10 turboshaft, about 1,600 kW each (Wikipedia gives 1,600-2,000 kW); fly-by-wire controls; electrically folding five-blade main rotor and folding tail",
+        "range_km": {
+          "value": 560,
+          "unit": "km",
+          "min": 460,
+          "max": 560,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-harbin-z20",
+            "wiki-zh-z20"
+          ],
+          "note": "English Wikipedia lists 560 km as \"combat range\" for the land Z-20; Chinese Wikipedia 460 km (internal fuel). Moved here from ferry_range_km, which has no published figure."
+        }
+      },
+      "crew": {
+        "value": 3,
+        "unit": "count",
+        "min": 3,
+        "max": 4,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-harbin-z20",
+          "wiki-zh-z20"
+        ],
+        "note": "Two pilots (Wikipedia) plus at least one sensor operator; Chinese Wikipedia describes a sonar operator station in the cabin. Exact mission crew not published."
+      },
+      "basing": "shipboard_helo",
+      "hardpoints": {
+        "value": 4,
+        "unit": "count",
+        "min": 2,
+        "max": 4,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "huitong-helicopters-3",
+          "twz-z20f-kd10-2021",
+          "wiki-harbin-z20"
+        ],
+        "note": "Two stub wings. Huitong describes forward and rear pylon positions (four stations); The War Zone judged from 2021 photographs that the Z-20F stub wings had room for only one pylon per side, each carrying a four-round missile rack. The land Z-20 has four hardpoints."
+      },
+      "max_external_load_kg": {
+        "value": 4000,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-zh-z20",
+          "wiki-harbin-z20"
+        ],
+        "note": "About 4 tonnes external load."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Qualitative assessment only: conventional helicopter with no signature-reduction measures described in any source consulted; rotor and hub returns dominate. No published RCS figure."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_Z20F",
+          "count": 1,
+          "note": "Surface-search radar in a shallow radome under the nose/forward fuselage; The War Zone noted the radome is smaller than a Seahawk's and speculated that side bulges could hold additional conformal arrays. Designation and performance not published. Id coined here."
+        },
+        {
+          "sensor_id": "CN_SONAR_DIP",
+          "count": 1,
+          "note": "Dipping sonar deployed through an opening in the belly (English and Chinese Wikipedia, Huitong). Type not published."
+        },
+        {
+          "sensor_id": "CN_EO_AIRBORNE_TURRET",
+          "count": 1,
+          "note": "Day/night EO turret under the nose (The War Zone: FLIR; Huitong: EO turret with laser rangefinder). Id coined here."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "Directional datalink antenna under a dome on the tail boom, HF \"towel rack\" antenna and satellite-communications antenna (The War Zone); used to pass sonar/radar data to the ship and for over-the-horizon targeting."
+        }
+      ],
+      "other_sensors_note": "Missile-approach warning apertures and flare dispensers (The War Zone); rectangular ESM/ELINT antennas on the nose sides and rear fuselage (Huitong). Chinese Wikipedia also lists a magnetic anomaly detector; this is not confirmed by the other sources.",
+      "armament": [
+        {
+          "weapon_id": "CN_SONOBUOY",
+          "launcher": "25-round launcher on the port side",
+          "rounds": {
+            "value": 25,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "huitong-helicopters-3"
+            ],
+            "note": "Huitong: 25-round sonobuoy launcher with cover on the port side . The War Zone in 2019 regarded a sonobuoy launcher as possible but unconfirmed."
+          },
+          "note": ""
+        },
+        {
+          "weapon_id": "CN_TORP_YU7",
+          "launcher": "stub-wing pylons",
+          "rounds": {
+            "value": 2,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "huitong-helicopters-3",
+              "wiki-zh-z20"
+            ],
+            "note": "Huitong: up to 2 light ASW torpedoes (Yu-12) under the rear fuselage pylons. The Yu-7 roster id is used as the stand-in because no Yu-12 id exists; single enthusiast source."
+          },
+          "note": "Torpedo type per Huitong is Yu-12; alternative load per Huitong: up to 8 H-1 \"smart\" depth charges on the forward and rear pylons (no roster id for an air-dropped Chinese depth charge, so not modelled as a separate armament line)."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ9",
+          "launcher": "forward stub-wing pylons",
+          "rounds": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "huitong-helicopters-3",
+              "wiki-harbin-z20"
+            ],
+            "note": "Up to four YJ-9 light anti-ship missiles (Huitong); Wikipedia lists the YJ-9 among Z-20 weapons."
+          },
+          "note": ""
+        },
+        {
+          "weapon_id": "CN_ASM_AKD10",
+          "launcher": "two four-round racks",
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "twz-z20f-kd10-2021"
+            ],
+            "note": "Eight KD-10 (AKD-10) laser-guided missiles, four per stub wing, photographed on a Z-20F under test in January 2021; the yellow bands suggested live warheads. Id coined here."
+          },
+          "note": "Hellfire-class missile for small craft and shore targets."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASW",
+          "name": "ASW search and attack",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "CN_TORP_YU7",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_SONOBUOY",
+              "count": 25
+            }
+          ],
+          "basis": "Sonobuoy launcher capacity per Huitong; torpedo type and count are analyst assumptions (sources say only \"light ASW torpedoes\").",
+          "sources": [
+            "huitong-helicopters-3",
+            "wiki-zh-z20"
+          ]
+        },
+        {
+          "id": "ASUW_LIGHT",
+          "name": "Light anti-ship",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ9",
+              "count": 4
+            }
+          ],
+          "basis": "Load described by Huitong; not confirmed by official imagery.",
+          "sources": [
+            "huitong-helicopters-3"
+          ]
+        },
+        {
+          "id": "ARMED_RECCE",
+          "name": "Armed surface reconnaissance (KD-10)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_AKD10",
+              "count": 8
+            }
+          ],
+          "basis": "Observed in PLA test imagery (The War Zone, January 2021).",
+          "sources": [
+            "twz-z20f-kd10-2021"
+          ]
+        },
+        {
+          "id": "SURVEILLANCE",
+          "name": "Surface search / over-the-horizon targeting",
+          "role": "RECON",
+          "weapons": [],
+          "basis": "Radar, EO and datalink fit described by The War Zone; unarmed fit with external fuel is an analyst assumption.",
+          "sources": [
+            "twz-z20f-first-look-2019"
+          ]
+        }
+      ],
+      "operates_from": [
+        "CN_CG_055",
+        "CN_DDG_052DL",
+        "CN_CV_FUJIAN",
+        "CN_LHD_075",
+        "CN_LHD_076",
+        "CN_CCG_ZHAOTOU"
+      ],
+      "operates_from_note": "DoD 2023 report as summarised by Erickson: Z-20F for the Renhai (Type 055), the modified Luyang III (lengthened Type 052D) and the Type 075. The War Zone: well suited to the Type 055, where a mock-up was deck-tested, and possibly Type 052C/D, Type 054 frigates, carriers and assault ships. Huitong: planned for the Type 054AG frigate, Type 052DG destroyer and Type 055; in service on Fujian (November 2025) and on a Type 075 (March 2026); Z-20J expected on Type 075/076 and Type 055. Janes: a naval Z-20 in coast guard markings aboard the Zhaotou-class Haijing 5901 (June 2025). No source consulted confirms it aboard the Type 054B.",
+      "variants": [
+        {
+          "name": "Z-20J",
+          "role": "Shipborne utility / assault / vertical replenishment",
+          "differences": "No ASW suite; larger weather radar, relocated tailwheel, inflatable floats, missile-warning sensors; four stub-wing hardpoints for fuel tanks, up to eight KD-9 or four YJ-9 missiles, 57 mm rocket pods or 23 mm gun pods (Huitong; Chinese Wikipedia). Officially unveiled at the 2024 Zhuhai Airshow; believed in service from mid-2024. IISS (via Wikipedia): 2+.",
+          "sources": [
+            "huitong-helicopters-3",
+            "wiki-zh-z20",
+            "wiki-harbin-z20",
+            "wiki-planaf"
+          ]
+        }
+      ],
+      "notes": "Why it matters: the Z-20F is the first PLAN helicopter that fits an escort's hangar and still combines radar, dipping sonar, sonobuoys, ESM, datalink and a useful weapon load, closing the gap between the short-legged Z-9C and the carrier-only Z-18F. The War Zone's assessment in 2019 was that none of the PLAN's earlier helicopters offered comparable multi-role capability. Navalisation features: folding tail and electrically folding main rotor, tailwheel moved forward and deck-landing undercarriage, an opening for a haul-down (RAST-type) deck recovery system, flotation bags, rescue hoist. Employment: ASW screen and localisation at up to roughly 200 km from the ship (unofficial figure), surface search and over-the-horizon targeting for ship-launched missiles through its directional datalink, and light attack on small craft with KD-10 or YJ-9. Limitations and unknowns: fielding only began in the mid-2020s and embarked numbers are still small, so most PLAN escorts will continue to fly the Z-9 or Ka-28 for some years; torpedo type, sonar type and radar performance are all unpublished; all airframe performance figures are approximate values for the land Z-20. Wargame treatment: model as a slightly less mature MH-60R equivalent, available first on Type 055, lengthened Type 052D, carriers and LHDs.",
+      "sources": [
+        "wiki-harbin-z20",
+        "wiki-zh-z20",
+        "twz-z20f-first-look-2019",
+        "twz-z20f-kd10-2021",
+        "janes-ccg-z20-2025",
+        "huitong-helicopters-3",
+        "wiki-planaf",
+        "dod-cmpr-2023-erickson-aviation-notes"
+      ]
+    },
+    {
+      "id": "CN_HELO_KA28",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "HELO_ASW",
+      "class_name": "Kamov Ka-28 (export Ka-27PL) and Ka-31",
+      "nato_name": "Helix-A (Ka-28); Helix (Ka-31)",
+      "display_name": "Ka-28 Helix ASW helicopter / Ka-31 AEW helicopter (PLAN)",
+      "variant_modelled": "Ka-28 ASW helicopter as delivered to the PLAN (1999-2000 and about 2009-2011), with later Chinese ESM additions; the Ka-31 radar picket is described in \"variants\" (it would be type HELO_AEW)",
+      "role": "Russian-built coaxial-rotor shipborne helicopters bought for the PLAN's destroyers. The 12-tonne Ka-28 is a self-contained ASW system (search radar, dipping sonar, sonobuoys, MAD, and a torpedo or depth charges in an internal bay) and was chosen for destroyers because the Z-9C was too light to both hunt and attack. The Ka-31 lowers a rotating E-801 Oko radar under the fuselage to give a surface group low-level air and surface warning. Both are ageing imported types that the Z-20F, Z-9F and Z-18J are replacing.",
+      "status": {
+        "state": "in service; ageing, replacement by Chinese types under way",
+        "in_service": {
+          "value": 14,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-planaf",
+            "huitong-helicopters-2"
+          ],
+          "note": "Ka-28 only. IISS Military Balance 2026 (via Wikipedia) lists 14 Ka-28, which matches the delivery history given by Huitong (6 delivered 1999-2000 plus 8 ordered October 2009). Both sources are secondary. Also 3 Ka-27PS rescue helicopters and 9 Ka-31."
+        },
+        "aew_in_service": {
+          "value": 9,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-planaf",
+            "huitong-helicopters-2",
+            "wiki-kamov-ka31"
+          ],
+          "note": "Ka-31: nine ordered (Wikipedia: 2008) and delivered 2010-2011; IISS via Wikipedia lists 9."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "huitong-helicopters-2"
+          ],
+          "note": "No further orders reported; Huitong expects the type to be replaced by Chinese helicopters."
+        },
+        "first_commissioned": 2000,
+        "fleets": "Originally an independent Ka-28 regiment with the East Sea Fleet (Eastern Theater Navy); Ka-31s reported at naval bases in eastern China",
+        "note": "First batch (6 Ka-28 + 3 Ka-27PS) acquired 1999-2000; eight more Ka-28 ordered October 2009; nine Ka-31 delivered late 2010 to mid-2011 (Huitong; Wikipedia). Wikipedia notes Chinese Ka-28s are believed to have more advanced avionics than other export examples. An August 2023 image shows a Ka-28 with new rectangular ESM antennas similar to those on the Z-20F, so the fleet was still being updated; Ka-28 and Ka-31 were both evaluated aboard a Type 075 LHD (2024 and 2022)."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 11.3,
+          "unit": "m",
+          "min": 10.4,
+          "max": 11.3,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kamov-ka27",
+            "fas-ka27-helix"
+          ],
+          "note": "Fuselage length 11.3 m (Wikipedia, Ka-27); FAS lists 10.4 m. The coaxial layout needs no tail rotor, so the helicopter is short for its weight."
+        },
+        "wingspan_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Rotary-wing: see rotor_diameter_m."
+        },
+        "rotor_diameter_m": {
+          "value": 15.8,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kamov-ka27",
+            "fas-ka27-helix"
+          ],
+          "note": "Two contra-rotating three-blade rotors, 15.8 m (Wikipedia) / 15.75 m (FAS)."
+        },
+        "height_m": {
+          "value": 5.5,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kamov-ka27",
+            "fas-ka27-helix"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 6500,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kamov-ka27"
+          ],
+          "note": "Ka-27 figure."
+        },
+        "mtow_kg": {
+          "value": 12000,
+          "unit": "kg",
+          "min": 11000,
+          "max": 12000,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kamov-ka27",
+            "fas-ka27-helix"
+          ],
+          "note": "Wikipedia: Ka-28 maximum take-off weight raised to 12,000 kg with more fuel than the Ka-27PL (gross weight 11,000 kg, also the FAS figure)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 270,
+          "unit": "km/h",
+          "min": 260,
+          "max": 270,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kamov-ka27",
+            "fas-ka27-helix"
+          ],
+          "note": "Wikipedia 270 km/h; FAS maximum allowable 260 km/h."
+        },
+        "cruise_speed_kmh": {
+          "value": 205,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kamov-ka27",
+            "fas-ka27-helix"
+          ],
+          "note": "Cruise 205 km/h at 1,500 m; economy speed 115 km/h (FAS)."
+        },
+        "ceiling_m": {
+          "value": 5000,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kamov-ka27",
+            "fas-ka27-helix"
+          ]
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No radius or time-on-station figure appeared in the sources opened."
+        },
+        "ferry_range_km": {
+          "value": 900,
+          "unit": "km",
+          "min": 800,
+          "max": 980,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-asw-helos-2019",
+            "wiki-kamov-ka27",
+            "fas-ka27-helix"
+          ],
+          "note": "Naval Technology 900 km; Wikipedia 980 km (Ka-27); FAS 432 nm (800 km) cruise range. The Ka-28 carries more fuel than the Ka-27PL."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No endurance figure for the Ka-28 in the sources opened."
+        },
+        "propulsion": "2 x Klimov (Isotov) TV3-117V-series turboshaft, about 1,660 kW each; coaxial contra-rotating rotors, no tail rotor"
+      },
+      "crew": {
+        "value": 3,
+        "unit": "count",
+        "min": 1,
+        "max": 6,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kamov-ka27"
+        ],
+        "note": "Wikipedia: one to three flight crew plus two or three mission specialists; the exact PLAN crew is not published."
+      },
+      "basing": "shipboard_helo",
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Weapons are carried in an internal ventral bay rather than on pylons."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Qualitative assessment only: conventional helicopter with no signature-reduction measures described in any source consulted; rotor and hub returns dominate. No published RCS figure."
+      },
+      "sensors": [
+        {
+          "sensor_id": "RU_RADAR_OSMINOG",
+          "count": 1,
+          "note": "Chin-mounted Osminog (\"Splash Drop\") surface-search radar, export fit (Huitong). Roster id of the Russian system is used because the hardware is Russian-supplied."
+        },
+        {
+          "sensor_id": "RU_SONAR_VGS3",
+          "count": 1,
+          "note": "VGS-3 dipping sonar (Naval Technology; Huitong)."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "Huitong: the Ka-28 could provide over-the-horizon targeting for the Sovremenny class's SS-N-22 (Moskit) missiles, and an indigenous datalink was rumoured for the Ka-31. Integration with Chinese datalinks is not documented."
+        }
+      ],
+      "other_sensors_note": "APM-73V magnetic anomaly detector under the tail boom (Huitong); radar-warning receivers and new rectangular ESM antennas added by 2023 (Huitong). FAS lists radar, MAD, dipping sonar, sonobuoys and RWR for the Ka-27 Helix-A.",
+      "armament": [
+        {
+          "weapon_id": "RU_TORP_APR3",
+          "launcher": "internal weapons bay",
+          "rounds": {
+            "value": 1,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "huitong-helicopters-2",
+              "wiki-kamov-ka27"
+            ],
+            "note": "One APR-3E air-dropped ASW missile-torpedo in the bay (Huitong); Wikipedia lists one torpedo (AT-1M, VTT-1, UMGT-1 or APR-2) for the Ka-27. Historical alternative: Huitong says the Ka-28 \"used to\" carry 6-8 PLAB-250-120 depth charges; Naval Technology names PLAB-250-120 anti-submarine bombs and OMAB bombs for the Ka-27/28 without a count."
+          },
+          "note": "Roster id of the Russian weapon is used. Whether Chinese torpedoes have been integrated is not documented."
+        },
+        {
+          "weapon_id": "RU_SONOBUOY_RGB",
+          "launcher": "internal bay / dispenser",
+          "rounds": {
+            "value": 12,
+            "unit": "count",
+            "min": 12,
+            "max": 36,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "fas-ka27-helix",
+              "wiki-kamov-ka27",
+              "huitong-helicopters-2"
+            ],
+            "note": "RGB-16 sonobuoys (Huitong). FAS lists 12 sonobuoys for the Ka-27 Helix-A; Wikipedia says up to 36 RGB-NM buoys can be carried in place of weapons."
+          },
+          "note": "Buoys compete with weapons for bay volume."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASW_KILLER",
+          "name": "ASW attack (torpedo)",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "RU_TORP_APR3",
+              "count": 1
+            },
+            {
+              "weapon_id": "RU_SONOBUOY_RGB",
+              "count": 12
+            }
+          ],
+          "basis": "One torpedo in the bay per Huitong/Wikipedia; carrying a partial buoy load at the same time is an analyst assumption.",
+          "sources": [
+            "huitong-helicopters-2",
+            "wiki-kamov-ka27",
+            "fas-ka27-helix"
+          ]
+        },
+        {
+          "id": "ASW_HUNTER",
+          "name": "ASW search (sonobuoys, no torpedo)",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "RU_SONOBUOY_RGB",
+              "count": 36
+            }
+          ],
+          "basis": "Wikipedia: up to 36 sonobuoys as an alternative to weapons.",
+          "sources": [
+            "wiki-kamov-ka27"
+          ]
+        },
+        {
+          "id": "ASW_DEPTH_CHARGE",
+          "name": "Depth-charge attack",
+          "role": "ASW",
+          "weapons": [],
+          "basis": "Six to eight PLAB-250-120 depth charges in place of the torpedo (Huitong, Naval Technology); no roster id exists for the depth charge, so the weapons list is left empty.",
+          "sources": [
+            "huitong-helicopters-2",
+            "navaltech-asw-helos-2019"
+          ]
+        },
+        {
+          "id": "AEW",
+          "name": "Ka-31 radar picket",
+          "role": "AEW",
+          "weapons": [],
+          "basis": "Unarmed AEW variant; see variants.",
+          "sources": [
+            "aft-ka31",
+            "huitong-helicopters-2"
+          ]
+        }
+      ],
+      "operates_from": [
+        "CN_DDG_SOVREMENNY",
+        "CN_DDG_052B",
+        "CN_DDG_052C",
+        "CN_DDG_052D",
+        "CN_CG_055",
+        "CN_LHD_075"
+      ],
+      "operates_from_note": "Huitong: Ka-28 expected aboard the four Sovremenny-class destroyers and the Type 052B/C/D and 055 destroyers; Ka-31 for Luyang I/II and Sovremenny-class destroyers; both evaluated aboard a Type 075 LHD. Wikipedia says the Ka-31s were ordered for the carriers; in practice the carriers use the larger Z-18J.",
+      "variants": [
+        {
+          "name": "Ka-31",
+          "type": "HELO_AEW",
+          "role": "Shipborne radar picket",
+          "differences": "Helix airframe carrying a large planar antenna (about 6 m wide and 1 m high, 6 m2) that is stowed flat under the belly, lowered vertically on station and rotated at 6 rpm for 360-degree coverage. Crew of two (pilot and navigator).",
+          "radar": {
+            "sensor_id": "RU_RADAR_E801",
+            "note": "E-801 / E-801M Oko, L-band (Wikipedia). Roster id of the Russian system is used."
+          },
+          "radar_range_vs_fighter_km": {
+            "value": 150,
+            "unit": "km",
+            "min": 110,
+            "max": 150,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-ka31",
+              "huitong-helicopters-2",
+              "wiki-kamov-ka31"
+            ],
+            "note": "Fighter-size target: up to 150 km (Airforce Technology, Huitong); Wikipedia gives 110 km."
+          },
+          "radar_range_vs_ship_km": {
+            "value": 200,
+            "unit": "km",
+            "min": 100,
+            "max": 200,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-ka31",
+              "huitong-helicopters-2",
+              "wiki-kamov-ka31"
+            ],
+            "note": "Surface ships: 100-200 km (Airforce Technology), 200 km (Wikipedia, Huitong); horizon-limited at the 3,500 m station altitude."
+          },
+          "simultaneous_tracks": {
+            "value": 40,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-ka31",
+              "wiki-kamov-ka31",
+              "huitong-helicopters-2"
+            ]
+          },
+          "patrol_altitude_m": {
+            "value": 3500,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-ka31",
+              "wiki-kamov-ka31"
+            ],
+            "note": "Maximum operating / on-station altitude."
+          },
+          "patrol_speed_kmh": {
+            "value": 100,
+            "unit": "km/h",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-ka31",
+              "huitong-helicopters-2"
+            ]
+          },
+          "max_speed_kmh": {
+            "value": 250,
+            "unit": "km/h",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-ka31",
+              "wiki-kamov-ka31"
+            ]
+          },
+          "endurance_h": {
+            "value": 2.5,
+            "unit": "h",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-ka31",
+              "wiki-kamov-ka31",
+              "huitong-helicopters-2"
+            ],
+            "note": "On-station endurance at 3,500 m."
+          },
+          "range_km": {
+            "value": 600,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-ka31",
+              "wiki-kamov-ka31"
+            ],
+            "note": "With antenna stowed."
+          },
+          "mtow_kg": {
+            "value": 12200,
+            "unit": "kg",
+            "min": 12200,
+            "max": 12500,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-ka31",
+              "huitong-helicopters-2",
+              "wiki-kamov-ka31"
+            ],
+            "note": "Airforce Technology and Huitong 12,200 kg; Wikipedia gives a 12,500 kg gross weight."
+          },
+          "in_service": {
+            "value": 9,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-planaf",
+              "huitong-helicopters-2",
+              "wiki-kamov-ka31"
+            ]
+          },
+          "sources": [
+            "aft-ka31",
+            "wiki-kamov-ka31",
+            "huitong-helicopters-2",
+            "wiki-planaf"
+          ]
+        },
+        {
+          "name": "Ka-27PS",
+          "role": "Search and rescue",
+          "differences": "Three delivered with the first batch; EO/IR turret added by 2016 (Huitong). IISS via Wikipedia: 3.",
+          "sources": [
+            "huitong-helicopters-2",
+            "wiki-planaf"
+          ]
+        }
+      ],
+      "notes": "Employment: the Ka-28 is the destroyer ASW helicopter of the Sovremenny, Type 052B/C and early 052D generation. Unlike the Z-9C it carries a full sensor set and a weapon in one airframe, so a single helicopter can act as hunter and killer, and the coaxial layout keeps it short for a 12-tonne machine. It can also give over-the-horizon target reports for the ship's anti-ship missiles (Moskit on the Sovremenny class). Constraints: only about 14 airframes, far fewer than the number of destroyer hangars, so (analyst inference) many destroyers embark a Z-9 instead; it is Russian-supplied and Russian-armed (one APR-3E torpedo or 6-8 depth charges, RGB-series buoys), with no evidence in the sources consulted of Chinese torpedoes being integrated; apart from Chinese ESM additions the sensors are the original Russian export fit. The nine Ka-31s give a surface action group without a carrier a low-altitude radar picket: against a fighter-size target about 110-150 km, 40 tracks, 2.5 h on station at 3,500 m and only 100 km/h patrol speed, with a two-man crew, so it is a warning sensor rather than a fighter-control platform; Huitong notes it could also support over-the-horizon missile targeting. Outlook: Huitong expects replacement by Chinese helicopters (it names the Z-9F; the Z-20F is the destroyer-size successor) and the zh-Wikipedia Z-18 article describes the Z-18J as the Ka-31's replacement afloat. Performance figures are those published for the Russian Ka-27/Ka-28 and Ka-31, not PLAN-specific data.",
+      "sources": [
+        "wiki-kamov-ka27",
+        "wiki-kamov-ka31",
+        "aft-ka31",
+        "fas-ka27-helix",
+        "navaltech-asw-helos-2019",
+        "huitong-helicopters-2",
+        "wiki-planaf",
+        "wiki-zh-z18",
+        "twz-z20f-first-look-2019"
+      ]
+    },
+    {
+      "id": "CN_UAV_WZ7",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "UAV",
+      "class_name": "Guizhou WZ-7 Xianglong (Soaring Dragon)",
+      "nato_name": null,
+      "display_name": "WZ-7 Soaring Dragon high-altitude reconnaissance UAV",
+      "variant_modelled": "Production WZ-7 (twin canted fins, joined wing) as operated by the PLAAF and by PLAN Aviation (naval aircraft unofficially called WZ-7H)",
+      "role": "Jet-powered, joined-wing, high-altitude long-endurance reconnaissance UAV designed by Chengdu and built by Guizhou. It flies at about 18 km and 750 km/h carrying side-looking radar, optical and probably electronic-intelligence payloads, and is used for wide-area maritime surveillance, shadowing foreign warships and supporting PLAN task groups; it is assessed as a possible source of targeting data for anti-ship ballistic and cruise missiles.",
+      "status": {
+        "state": "in service",
+        "in_service": {
+          "value": 20,
+          "unit": "count",
+          "min": 14,
+          "max": 20,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-wz7",
+            "bellingcat-wz7-2018",
+            "huitong-uav-2"
+          ],
+          "note": "Whole PLA fleet: Wikipedia gives 12 with the PLAAF (as of 2022, citing IISS Military Balance 2023) and 8 with PLAN Aviation (as of 2018, citing Rupprecht), total 20; it also notes the number built is classified. Imagery-based counts are similar in scale: seven seen at three bases in early 2018 (Bellingcat), at least nine in Jilin in October 2019 and at least five in Tibet in December 2020 (Huitong). The lower bound of 14 is the sum of the Huitong imagery counts. The current Wikipedia PLANAF inventory lists the naval number as unknown."
+        },
+        "naval_in_service": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-wz7"
+          ],
+          "note": "PLAN Aviation, as of 2018 (Wikipedia citing Rupprecht, Modern Chinese Warplanes: Chinese Naval Aviation). Dated; current number unknown."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "In production at Guizhou; number classified (Wikipedia)."
+        },
+        "first_commissioned": 2018,
+        "fleets": "PLAAF and PLAN Aviation. Observed bases: Yishuntun / Shuangliao area, Jilin (north-east hub); Lingshui, Hainan; Shigatse, Tibet; Shadi, Guangdong",
+        "note": "Wikipedia: introduced 2018. Bellingcat documented deployments to Shigatse (3), Lingshui (2) and Yishuntun (2) by early 2018; Defense News says PLAAF service since at least 2019; The War Zone names Shuangliao in north-east China as the main operating hub and reports aircraft at Shadi in Guangdong; Huitong reports a naval version in PLAN service by March 2023. First public display at the 2021 Zhuhai Airshow. The DoD 2023 report, as summarised by Erickson, lists the Xianglong HALE among the PLAN's fixed-wing medium-to-large UAVs."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 14,
+          "unit": "m",
+          "min": 12,
+          "max": 14.33,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "huitong-uav-2",
+            "wiki-wz7",
+            "defensenews-zhuhai-drones-2021"
+          ],
+          "note": "Huitong: 14 m. Wikipedia: 14.33 m for the 2011 prototype (the production aircraft was reportedly made smaller). Defense News: about 12 m."
+        },
+        "wingspan_m": {
+          "value": 22.8,
+          "unit": "m",
+          "min": 22,
+          "max": 24.86,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "huitong-uav-2",
+            "wiki-wz7",
+            "defensenews-zhuhai-drones-2021"
+          ],
+          "note": "Huitong: 22.8 m. Defense News: about 22 m. Wikipedia: 24.86 m for the prototype."
+        },
+        "height_m": {
+          "value": 3.9,
+          "unit": "m",
+          "min": 3.9,
+          "max": 5.41,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "huitong-uav-2",
+            "wiki-wz7"
+          ],
+          "note": "Huitong 3.9 m; Wikipedia 5.41 m for the single-fin prototype."
+        },
+        "mtow_kg": {
+          "value": 7500,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "huitong-uav-2"
+          ],
+          "note": "Reported weight per Huitong; no official figure."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No maximum-speed figure published; see cruise speed."
+        },
+        "cruise_speed_kmh": {
+          "value": 750,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "bellingcat-wz7-2018",
+            "wiki-wz7",
+            "huitong-uav-2"
+          ],
+          "note": "About 405 kt per Jane's as cited by Bellingcat; same figure on Wikipedia and Huitong."
+        },
+        "ceiling_m": {
+          "value": 18000,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "bellingcat-wz7-2018",
+            "twz-wz7-seaofjapan-2024",
+            "wiki-wz7",
+            "huitong-uav-2"
+          ],
+          "note": "Operating altitude 18,000 m (Jane's via Bellingcat; Wikipedia; Huitong); The War Zone: upwards of 60,000 ft."
+        },
+        "combat_radius_km": {
+          "value": 2000,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-wz7"
+          ],
+          "note": "Combat range per Wikipedia (prototype data from AirForces Monthly). Not an official figure."
+        },
+        "ferry_range_km": {
+          "value": 7000,
+          "unit": "km",
+          "min": 4500,
+          "max": 7000,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "bellingcat-wz7-2018",
+            "twz-wz7-seaofjapan-2024",
+            "wiki-wz7",
+            "huitong-uav-2"
+          ],
+          "note": "3,780 nm per Jane's via Bellingcat; about 4,350 miles per The War Zone; 7,000 km on Wikipedia. Huitong gives a lower 4,500 km."
+        },
+        "endurance_h": {
+          "value": 10,
+          "unit": "h",
+          "min": 10,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "twz-wz7-seaofjapan-2024",
+            "twz-wz7-japan-2023",
+            "wiki-wz7"
+          ],
+          "note": "At least 10 hours and possibly considerably more (The War Zone); Wikipedia: 10 hours at maximum speed with the turbojet. Short for a HALE aircraft."
+        },
+        "propulsion": "Single jet engine with dorsal intake. Prototype: Guizhou WP-13 turbojet; production engine not officially identified (Wikipedia says a turbofan; Defense News describes a domestically produced turbojet believed derived from a Russian design, and Huitong also suspects a turbojet)"
+      },
+      "crew": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-wz7",
+          "twz-wz7-japan-2023"
+        ],
+        "note": "Unmanned; ground-controlled via line-of-sight and satellite links."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-wz7-japan-2023",
+          "huitong-uav-2"
+        ],
+        "note": "No weapon stations; reconnaissance payloads only in every source consulted."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Qualitative assessment only: fighter-sized, non-stealthy joined-wing airframe with a dorsal intake; no signature-reduction claims in the sources consulted. Flies high and subsonic in view of long-range radars (Japan has intercepted it repeatedly)."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_WZ7",
+          "count": 1,
+          "note": "Side-looking synthetic-aperture radar: Huitong describes two SAR antennas on the lower fuselage sides; The War Zone says it can generate high-resolution radar maps and image ships, and notes a gondola-like fairing under the forward fuselage for radar or imaging sensors. Designation and range not published. Id coined here."
+        },
+        {
+          "sensor_id": "CN_EO_AIRBORNE_TURRET",
+          "count": 1,
+          "note": "Optical reconnaissance camera compartment behind the nose, plus small FLIR/TV windows for flight control (Huitong). Id coined here."
+        },
+        {
+          "sensor_id": "CN_ESM_UAV_ELINT",
+          "count": 1,
+          "note": "Electronic-intelligence payload: Huitong reads the small fairing under the rear fuselage as probably ELINT (The War Zone reads the same dome as a line-of-sight datalink antenna), and The War Zone reports a 2021 sighting tying a WZ-7 to a unit previously known for crewed electronic-warfare aircraft. Id coined here."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "Satellite-communications antenna in the nose bulge and line-of-sight datalink; Huitong says it can be controlled from an AEW aircraft such as the KJ-500. The War Zone notes it could act as a communications relay node for naval task groups."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "ISR_MARITIME",
+          "name": "Maritime surveillance / targeting support",
+          "role": "RECON",
+          "weapons": [],
+          "basis": "Unarmed reconnaissance fit as described by all sources; the payload may be modular (The War Zone).",
+          "sources": [
+            "twz-wz7-japan-2023",
+            "twz-wz7-philippines-2024",
+            "huitong-uav-2"
+          ]
+        }
+      ],
+      "notes": "Employment: the WZ-7 is the PLA's workhorse long-range maritime surveillance drone. Recorded activity: shadowing the cruiser USS Antietam through the Taiwan Strait on 24 July 2019; flights on 1 and 2 January 2023 through the Miyako Strait and south of the Sakishima Islands into the Philippine Sea, coinciding with the carrier Liaoning's transit (the first time Japan reported intercepting the type); a first known flight over the Sea of Japan on 26 March 2024, apparently crossing Russian or North Korean airspace; and a first sighting near the Philippines in April 2024. It also flies around Taiwan and along the Indian border. For a naval simulation its roles are (1) wide-area detection and tracking of surface groups with SAR and electronic intelligence from stand-off, (2) cueing and target refinement for land- and ship-based anti-ship missiles (Wikipedia notes the possible ASBM/cruise-missile targeting role), and (3) communications relay for surface action groups. Limitations: The War Zone judges it a regional system that falls short of a true HALE aircraft such as the RQ-4; endurance is only around 10 hours because of the thirsty jet engine; it is subsonic and not stealthy, and at 18 km it is within reach of modern long-range SAMs and fighters (analyst inference), so in wartime it would have to stand off from a defended task group. Sensor designations and performance are not public.",
+      "sources": [
+        "wiki-wz7",
+        "twz-wz7-japan-2023",
+        "twz-wz7-seaofjapan-2024",
+        "twz-wz7-philippines-2024",
+        "bellingcat-wz7-2018",
+        "defensenews-zhuhai-drones-2021",
+        "huitong-uav-2",
+        "wiki-planaf",
+        "dod-cmpr-2023-erickson-aviation-notes"
+      ]
+    },
+    {
+      "id": "CN_UAV_BZK005",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "UAV",
+      "class_name": "Harbin BZK-005 (naval BZK-005H / BZK-005B); entry also covers Tengden TB-001 and Hongdu GJ-11 / GJ-21",
+      "nato_name": null,
+      "display_name": "BZK-005 MALE reconnaissance UAV (with TB-001 and GJ-11 / GJ-21)",
+      "variant_modelled": "BZK-005 / BZK-005B piston-engined medium-altitude long-endurance reconnaissance UAV as flown by PLAN Aviation. The roster groups two unrelated aircraft under this id; the twin-engined TB-001 and the stealth flying-wing GJ-11 / naval GJ-21 are given their own figures in \"variants\"",
+      "role": "The BZK-005 is a single pusher-propeller, twin-boom MALE drone with 40-hour endurance, satellite control, an electro-optical turret and (on later aircraft) a chin radar or ELINT pods. PLAN Aviation and the PLAAF use it for persistent maritime surveillance of the East and South China Seas, sometimes in company with Y-8/Y-9 special-mission aircraft. The TB-001 is a larger twin-engined MALE drone used for long-range reconnaissance toward Japan and Taiwan. The GJ-11 is a jet-powered stealth flying-wing strike/reconnaissance UCAV in PLAAF service, and the GJ-21 is its catapult-launched naval version for the Type 076 assault ship.",
+      "status": {
+        "state": "in service (BZK-005, TB-001, GJ-11); GJ-21 in early service / shipboard trials",
+        "in_service": {
+          "value": 21,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-bzk005"
+          ],
+          "note": "BZK-005 with PLAN Aviation: 21, alongside 84 with the PLAAF, per the Wikipedia operator list (underlying edition not shown). The Wikipedia PLANAF inventory table lists the naval number as unknown. Treat as indicative only."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public production figures for any of the three types."
+        },
+        "first_commissioned": null,
+        "fleets": "PLAN Aviation and PLAAF UAV units; deployments reported to the Spratly Islands and Tibet, and flights over the East China Sea near Japan and Taiwan (Huitong)",
+        "note": "BZK-005: unveiled at Zhuhai in 2006; a service aircraft crashed in Hebei in August 2011, so the type was operational by about 2011, but no service-entry year is published. Intercepted by Japan over the East China Sea in April 2019; seen with a radome and relocated optics (BZK-005B configuration) in the Miyako Strait in August 2021; an ELINT version (BZK-005D) was first seen near Japan in August 2024 (Huitong). The DoD 2023 report, as summarised by Erickson, lists the BZK-005 MALE among PLAN medium-to-large UAVs and the BZK-005 and TW-328/TB001 as maritime ISR systems."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 9,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-bzk005"
+          ],
+          "note": "BZK-005, Wikipedia infobox."
+        },
+        "wingspan_m": {
+          "value": 19,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-bzk005"
+          ],
+          "note": "BZK-005, Wikipedia infobox."
+        },
+        "mtow_kg": {
+          "value": 1250,
+          "unit": "kg",
+          "min": 1200,
+          "max": 1500,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-bzk005",
+            "huitong-uav-1"
+          ],
+          "note": "Wikipedia: 1,250 kg (text elsewhere says about 1,200 kg); Huitong and the export BZK-005E: 1,500 kg."
+        },
+        "payload_kg": {
+          "value": 150,
+          "unit": "kg",
+          "min": 150,
+          "max": 370,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-bzk005",
+            "huitong-uav-1"
+          ],
+          "note": "Wikipedia: 150 kg; Huitong and the BZK-005E: 370 kg; the armed BZK-005C is credited with about 300 kg of weapons."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No maximum-speed figure published for the BZK-005."
+        },
+        "cruise_speed_kmh": {
+          "value": 170,
+          "unit": "km/h",
+          "min": 150,
+          "max": 180,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-bzk005",
+            "huitong-uav-1"
+          ],
+          "note": "Cruise 150-180 km/h (Wikipedia, Huitong); about 170 km/h in the Wikipedia text."
+        },
+        "ceiling_m": {
+          "value": 8000,
+          "unit": "m",
+          "min": 7500,
+          "max": 8000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-bzk005",
+            "huitong-uav-1"
+          ],
+          "note": "Wikipedia 8,000 m; Huitong 7,500 m."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published radius. Satellite control gives beyond-line-of-sight reach of thousands of kilometres (Huitong); at 150-180 km/h the practical limit is transit time."
+        },
+        "ferry_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No range figure in the sources opened."
+        },
+        "endurance_h": {
+          "value": 40,
+          "unit": "h",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "twz-drones-japan-2021",
+            "wiki-bzk005",
+            "huitong-uav-1"
+          ],
+          "note": "Up to 40 hours (The War Zone, Wikipedia, Huitong); payload-dependent."
+        },
+        "propulsion": "Single piston engine driving a three-blade pusher propeller; twin tail booms with V-shaped fins (Huitong, The War Zone)"
+      },
+      "crew": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-bzk005",
+          "twz-drones-japan-2021"
+        ],
+        "note": "Unmanned."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 0,
+        "unit": "count",
+        "min": 0,
+        "max": 2,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-bzk005",
+          "huitong-uav-1"
+        ],
+        "note": "Reconnaissance versions are unarmed. The BZK-005C attack variant (shown 2018) has two underwing pylons for about 300 kg of weapons; it is not known to be in naval service. TB-001: four underwing hardpoints. GJ-11: two internal weapon bays."
+      },
+      "signature": {
+        "rcs_class": "reduced",
+        "rcs_basis": "Huitong describes a signature-conscious fuselage and extensive composite construction intended to reduce radar cross-section; small, slow piston aircraft. Qualitative only. The GJ-11 / GJ-21 variant is a purpose-designed low-observable flying wing (see variants)."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_EO_AIRBORNE_TURRET",
+          "count": 1,
+          "note": "EO/IR full-motion-video turret: in the nose on the original BZK-005, moved to the mid-fuselage on the BZK-005B (The War Zone, Huitong). Id coined here."
+        },
+        {
+          "sensor_id": "CN_RADAR_BZK005",
+          "count": 1,
+          "note": "Chin-mounted radar (SAR per Huitong) on the BZK-005B / BZK-005E configuration, photographed by the JASDF in August 2021. Designation and range not published. Id coined here."
+        },
+        {
+          "sensor_id": "CN_ESM_UAV_ELINT",
+          "count": 1,
+          "note": "BZK-005D only: ELINT pods under the wings or fuselage and blade antennas under the nose (Huitong). Id coined here."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "Satellite-communications antenna in the dorsal nose dome for beyond-line-of-sight control and live data relay (Wikipedia, Huitong, The War Zone)."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "ISR_MARITIME",
+          "name": "BZK-005 maritime surveillance",
+          "role": "RECON",
+          "weapons": [],
+          "basis": "Unarmed reconnaissance fit as intercepted by Japan (The War Zone).",
+          "sources": [
+            "twz-drones-japan-2021",
+            "wiki-bzk005"
+          ]
+        },
+        {
+          "id": "ISR_TB001",
+          "name": "TB-001 long-range reconnaissance",
+          "role": "RECON",
+          "weapons": [],
+          "basis": "TB-001s intercepted by Japan carried sensors and a probable ELINT pod but no stores (The War Zone).",
+          "sources": [
+            "twz-drones-japan-2021"
+          ]
+        },
+        {
+          "id": "STRIKE_GJ11",
+          "name": "GJ-11 / GJ-21 internal-bay strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_BOMB_PGM",
+              "count": 2
+            }
+          ],
+          "basis": "Two internal bays for air-to-surface munitions are confirmed by Chinese state media via Janes and The War Zone; one 500 kg-class guided bomb per bay is an analyst assumption (a 2021 AVIC model showed four small-diameter-class bombs in one bay and one roughly 454 kg weapon in the other). Weapon id coined here as a generic precision-guided bomb.",
+          "sources": [
+            "janes-gj11-details-2026",
+            "twz-gj11-veil-2026",
+            "defensenews-zhuhai-drones-2021"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Tengden TB-001 \"Twin-tailed Scorpion\" (TW-328)",
+          "type": "UAV",
+          "role": "Armed-capable MALE; used for long-range reconnaissance",
+          "operator_note": "Huitong attributes the aircraft photographed by Japan in August 2021 to the PLA Rocket Force (serials JD-105x); the DoD 2023 report (Erickson notes) lists the TW-328/TB001 under maritime ISR; The War Zone attributes it only to the PLA. It is not established that PLAN Aviation operates it.",
+          "length_m": {
+            "value": 10,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-tb001",
+              "huitong-uav-2"
+            ]
+          },
+          "wingspan_m": {
+            "value": 20,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-tb001",
+              "huitong-uav-2"
+            ]
+          },
+          "height_m": {
+            "value": 3.3,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-tb001",
+              "huitong-uav-2"
+            ]
+          },
+          "mtow_kg": {
+            "value": 2800,
+            "unit": "kg",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-tb001",
+              "huitong-uav-2"
+            ],
+            "note": "Three-engined TB-001A: 3,200 kg."
+          },
+          "payload_kg": {
+            "value": 1200,
+            "unit": "kg",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-tb001",
+              "huitong-uav-2"
+            ],
+            "note": "TB-001A: 1,500 kg."
+          },
+          "max_speed_kmh": {
+            "value": 300,
+            "unit": "km/h",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "huitong-uav-2"
+            ]
+          },
+          "ceiling_m": {
+            "value": 8000,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-tb001",
+              "huitong-uav-2"
+            ],
+            "note": "TB-001A: 9,500 m."
+          },
+          "range_km": {
+            "value": 6000,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-tb001"
+            ]
+          },
+          "endurance_h": {
+            "value": 35,
+            "unit": "h",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-tb001",
+              "huitong-uav-2"
+            ],
+            "note": "With 1,000 kg payload (Wikipedia)."
+          },
+          "hardpoints": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "twz-drones-japan-2021",
+              "wiki-tb001"
+            ]
+          },
+          "datalink_range_km": {
+            "value": 3000,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-tb001"
+            ],
+            "note": "Satellite link; 280 km line-of-sight to a ground station."
+          },
+          "propulsion": "Two turbocharged piston engines (Limbach L2400DX, 118 kW each, per Huitong) on a twin-boom airframe; TB-001A adds a third engine in the tail",
+          "sensors_note": "EO/IR turret, belly ELINT pod, satellite antenna in the nose bulge, possible surface-search or SAR radar under the nose, wingtip ESM antennas (Huitong; The War Zone).",
+          "weapons_note": "Marketed with guided bombs and small air-to-surface missiles (Wikipedia lists FT-series bombs and AR-series missiles), but the aircraft flown near Japan were unarmed.",
+          "operations": "Flew alone into the East China Sea north-west of Okinawa on 24 August 2021 and through the Miyako Strait on 26 August 2021 with Y-9 special-mission aircraft; continued long-range reconnaissance in the western Pacific near Japan and Taiwan (The War Zone, Huitong).",
+          "sources": [
+            "wiki-tb001",
+            "huitong-uav-2",
+            "twz-drones-japan-2021",
+            "dod-cmpr-2023-erickson-aviation-notes"
+          ]
+        },
+        {
+          "name": "Hongdu GJ-11 Xuanlong (\"Mysterious Dragon\", formerly Sharp Sword) and naval GJ-21",
+          "type": "UAV",
+          "role": "Low-observable strike / SEAD / reconnaissance UCAV; GJ-21 is the CATOBAR shipborne version",
+          "status_note": "GJ-11: the PLAAF announced service entry in November 2025 (Janes); three aircraft were deployed to Shigatse in August-September 2025 and the type flies regularly from Malan in Xinjiang; first live weapon release publicised in November 2026; airframes seen appear to be low-rate production examples (The War Zone). GJ-21: two shown at the 3 September 2025 parade and reported in PLAN service from 2025; simulated catapult launches and arrested landings ashore in late 2025; mock-ups on the Type 076 Sichuan in early 2026; Chinese state media claimed the first launch and recovery aboard Sichuan on 30 October 2026, which Janes and The War Zone could not independently verify (no footage released).",
+          "length_m": {
+            "value": 12.2,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-gj11",
+              "huitong-uav-2"
+            ],
+            "note": "Wikipedia (Sharp Sword prototype) 12.2 m; Huitong estimates over 12 m."
+          },
+          "wingspan_m": {
+            "value": 14.4,
+            "unit": "m",
+            "min": 14,
+            "max": 14.4,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-gj11",
+              "huitong-uav-2"
+            ],
+            "note": "Wikipedia 14.4 m (14 m in its text); Huitong estimates over 14 m. GJ-21 has folding wings."
+          },
+          "height_m": {
+            "value": 2.7,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-gj11"
+            ]
+          },
+          "mtow_kg": {
+            "value": 14000,
+            "unit": "kg",
+            "min": 14000,
+            "max": 20215,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "huitong-uav-2",
+              "wiki-gj11"
+            ],
+            "note": "Very uncertain. Huitong estimates more than 14 t; Wikipedia lists 20,215 kg (with 6,350 kg empty) for the prototype without a clear source. No official figure."
+          },
+          "payload_kg": {
+            "value": 2000,
+            "unit": "kg",
+            "min": 900,
+            "max": 2000,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-gj11",
+              "huitong-uav-2",
+              "twz-gj11-veil-2026",
+              "twz-gj11-parade-2019"
+            ],
+            "note": "Up to about 2,000 kg in two internal bays (Wikipedia, Huitong). The War Zone: each bay takes at least a 1,000 lb-class weapon and possibly a 2,000 lb-class one."
+          },
+          "combat_radius_km": {
+            "value": 1500,
+            "unit": "km",
+            "min": 1000,
+            "max": 1500,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "huitong-uav-2",
+              "twz-gj11-veil-2026"
+            ],
+            "note": "Huitong estimate (over 1,500 km; an earlier estimate was over 1,000 km). The War Zone judges it could have at least twice the combat radius of a comparable crewed fighter. No official figure."
+          },
+          "max_speed_kmh": {
+            "value": null,
+            "unit": "km/h",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published; subsonic flying wing with a single non-afterburning turbofan."
+          },
+          "weapon_bays": {
+            "value": 2,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "janes-gj11-details-2026",
+              "twz-gj11-veil-2026",
+              "defensenews-zhuhai-drones-2021"
+            ]
+          },
+          "propulsion": "Single non-afterburning turbofan with dorsal intake and shielded flat exhaust; Janes estimates a Guizhou WS-13 (via Wikipedia and The War Zone)",
+          "rcs_class": "low",
+          "rcs_basis": "Tailless flying wing with dorsal intake, shielded exhaust, serrated bay doors and radar-absorbent coatings (Wikipedia, The War Zone). Qualitative; no published figure.",
+          "sensors_note": "Chin-mounted electro-optical targeting system, small radome, datalink and satellite link (Wikipedia; The War Zone). Controlled man-in-the-loop from the ground in released footage; teaming with J-20 / two-seat J-20S and J-16 / J-16D aircraft has been shown.",
+          "weapons_note": "State media: a variety of air-to-surface munitions for strike and SEAD; specific types not identified. An AVIC video showed navalised derivatives releasing MALD-like decoys and swarming warships (The War Zone, 2021).",
+          "naval_note": "GJ-21 adds a catapult launch bar, arrestor hook and folding wings for electromagnetic catapult launch from the Type 076 (one catapult, three arresting wires); analysts expect it could also fly from Fujian. Numbers embarked are not known.",
+          "operates_from": [
+            "CN_LHD_076"
+          ],
+          "sources": [
+            "wiki-gj11",
+            "huitong-uav-2",
+            "twz-gj11-parade-2019",
+            "twz-gj11-decoys-2021",
+            "twz-gj11-mysterious-dragon-2025",
+            "twz-gj11-veil-2026",
+            "twz-gj21-type076-2026",
+            "janes-gj11-details-2026",
+            "janes-gj21-type076-2026",
+            "aviationist-gj21-2026",
+            "defensenews-zhuhai-drones-2021"
+          ]
+        },
+        {
+          "name": "BZK-005C",
+          "role": "Armed reconnaissance",
+          "differences": "Two underwing pylons, about 300 kg of bombs or missiles; revealed November 2018; not known in naval service.",
+          "sources": [
+            "wiki-bzk005",
+            "huitong-uav-1"
+          ]
+        },
+        {
+          "name": "BZK-005D",
+          "role": "Electronic intelligence",
+          "differences": "ELINT pods and blade antennas; in PLAN service, first seen by Japan in August 2024 (Huitong).",
+          "sources": [
+            "huitong-uav-1"
+          ]
+        }
+      ],
+      "notes": "Roster issue: this id lumps three very different aircraft. For a simulation they should be separate units: (1) BZK-005, a slow (150-180 km/h), 40-hour, unarmed surveillance drone giving persistent optical/radar/ELINT coverage of the near seas, which Japan has intercepted since 2019 and which has flown in company with Y-8Q and Y-9JB aircraft; it is slow and vulnerable (analyst inference) and contributes only detection and tracking. (2) TB-001, a bigger twin-engined drone with 35-hour endurance and four hardpoints, flown unarmed on long reconnaissance tracks through the Miyako Strait; the sources consulted attribute it to the Rocket Force or to the PLA generally rather than to the Navy, which suggests a missile-targeting support role (analyst inference). (3) GJ-11 / GJ-21, a stealthy flying-wing UCAV with two internal bays (about 2,000 kg), in PLAAF service since November 2025 and, as the GJ-21, beginning catapult operations from the Type 076 Sichuan in late 2026 by Chinese claim. The GJ-21 is the first Chinese shipborne stealth strike/reconnaissance aircraft; its likely naval tasks are penetrating reconnaissance and targeting of surface groups, defence suppression and strike, but its weapons, sensors and embarked numbers are not public, and its shipboard status rests on unverified state-media reports. Nearly every figure in this entry is an unofficial estimate.",
+      "sources": [
+        "wiki-bzk005",
+        "wiki-tb001",
+        "wiki-gj11",
+        "huitong-uav-1",
+        "huitong-uav-2",
+        "twz-drones-japan-2021",
+        "twz-gj11-parade-2019",
+        "twz-gj11-decoys-2021",
+        "twz-gj11-mysterious-dragon-2025",
+        "twz-gj11-veil-2026",
+        "twz-gj21-type076-2026",
+        "janes-gj11-details-2026",
+        "janes-gj21-type076-2026",
+        "aviationist-gj21-2026",
+        "defensenews-zhuhai-drones-2021",
+        "wiki-planaf",
+        "dod-cmpr-2023-erickson-aviation-notes"
+      ]
+    },
+    {
+      "id": "CN_UAV_WZ8",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "UAV",
+      "class_name": "AVIC WZ-8",
+      "nato_name": null,
+      "display_name": "WZ-8 air-launched high-speed reconnaissance UAV",
+      "variant_modelled": "WZ-8 as displayed in 2019 and 2021 and as assessed in service with the PLAAF 10th Bomber Division",
+      "role": "Rocket-powered, air-launched, near-space reconnaissance drone. It is carried under an H-6 bomber, released, accelerates on two liquid-fuel rocket engines to about Mach 3 or more at 30 km altitude or higher, overflies or skirts the target area and glides back to land on a runway. It exists to collect imagery quickly over defended areas when satellites are unavailable or too slow: pre-strike targeting for long-range missiles, locating high-value targets such as carrier groups, and battle-damage assessment.",
+      "status": {
+        "state": "in service (limited; a small specialised unit)",
+        "in_service": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Number not public. Two real airframes were paraded in October 2019; a leaked US intelligence assessment dated January 2023 (reported by the Washington Post and Aviation Week, summarised on Wikipedia) said China had almost certainly established its first unit."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public information."
+        },
+        "first_commissioned": 2019,
+        "fleets": "PLAAF Eastern Theater Command Air Force, 10th Bomber Division. Base reporting differs: Luhe near Nanjing with the 30th Air Regiment (The War Zone, 2021), Anqing (Defense News, 2021), Lu'an in Anhui (leaked 2023 US assessment via Wikipedia and Aviation Week)",
+        "note": "Approximate. Unconfirmed reports had it in service from June 2018 (The War Zone; Huitong cites June 2018 satellite imagery); aircraft with 30th Air Regiment serials were photographed in September 2019; public debut at the 1 October 2019 parade; displayed at the 2021 Zhuhai Airshow. The DoD 2023 report, as summarised by Erickson, lists the supersonic WZ-8 among PLAAF unmanned systems. This is a PLAAF, not a naval, system; it is on the roster as a maritime-strike enabler."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 11.5,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-wz8"
+          ],
+          "note": "Wikipedia figure; no official dimensions."
+        },
+        "wingspan_m": {
+          "value": 6.7,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-wz8"
+          ],
+          "note": "Wikipedia figure; arrowhead/delta planform."
+        },
+        "height_m": {
+          "value": 2.2,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-wz8"
+          ]
+        },
+        "mtow_kg": {
+          "value": null,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No launch-weight figure published."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 3500,
+          "unit": "km/h",
+          "min": 3500,
+          "max": 3704,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "huitong-uav-2",
+            "wiki-wz8"
+          ],
+          "note": "Huitong: cruise about 3,500 km/h; Wikipedia: Mach 3, which it converts to 3,704 km/h. See max_speed_mach for the spread of estimates."
+        },
+        "max_speed_mach": {
+          "value": 3,
+          "unit": "mach",
+          "min": 3,
+          "max": 4.5,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-wz8",
+            "huitong-uav-2",
+            "twz-wz8-rocket-2019"
+          ],
+          "note": "Mach 3 cruise (Wikipedia; Huitong says above Mach 3). The War Zone's 2019 engineering estimate was Mach 3.5-4.5. No official figure; described officially only as supersonic / high-speed."
+        },
+        "cruise_speed_kmh": {
+          "value": 3500,
+          "unit": "km/h",
+          "min": 3500,
+          "max": 3704,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "huitong-uav-2",
+            "wiki-wz8"
+          ],
+          "note": "Cruise and maximum are effectively the same powered dash; see max_speed_kmh."
+        },
+        "ceiling_m": {
+          "value": 30000,
+          "unit": "m",
+          "min": 30000,
+          "max": 50000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "huitong-uav-2",
+            "wiki-wz8",
+            "twz-wz8-rocket-2019"
+          ],
+          "note": "Huitong: cruising altitude above 30,000 m. Wikipedia lists a 50,000 m ceiling. The War Zone estimated a practical limit of about 135,000-140,000 ft (41-43 km) for an aircraft relying on aerodynamic controls. Defense News: \"near-space\" altitudes."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not a radius-of-action aircraft: reach is the H-6 carrier's radius plus the drone's own flight distance (see ferry_range_km), with recovery to a land runway."
+        },
+        "ferry_range_km": {
+          "value": 2400,
+          "unit": "km",
+          "min": 1500,
+          "max": 2400,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "twz-wz8-rocket-2019",
+            "huitong-uav-2"
+          ],
+          "note": "Distance flown after release, powered dash plus glide. The War Zone estimated roughly 1,500 miles (about 2,400 km) in total; Huitong estimates 1,500 km. Wikipedia lists 8,000 km, which is not consistent with a rocket-powered vehicle or with the other estimates and is disregarded here."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published. Powered flight is brief: The War Zone illustrated the profile with a 20-minute cruise covering about 1,100 miles."
+        },
+        "propulsion": "Two liquid-fuel rocket engines side by side (reported as YF-50 series); not air-breathing; cannot take off under its own power"
+      },
+      "crew": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-wz8",
+          "twz-wz8-rocket-2019"
+        ],
+        "note": "Unmanned."
+      },
+      "basing": "land",
+      "basing_note": "Air-launched from an H-6 carrier aircraft and recovered by gliding to a conventional runway landing.",
+      "launch_aircraft": [
+        {
+          "platform_id": "CN_BMR_H6MW",
+          "note": "Modified H-6M reported as the carrier (Wikipedia; Huitong; The War Zone notes older H-6Ms possibly designated H-6MW). Id coined here; this variant is not on the roster."
+        },
+        {
+          "platform_id": "CN_BMR_H6N",
+          "note": "The War Zone and Defense News describe the WZ-8 as designed for launch from the H-6N. Usable as the roster stand-in for the carrier aircraft."
+        }
+      ],
+      "hardpoints": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-wz8-rocket-2019",
+          "defensenews-zhuhai-drones-2021"
+        ],
+        "note": "Reconnaissance vehicle; no weapon stations. Wikipedia notes speculation that it could be weaponised."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "No signature claims in the sources consulted. Survivability comes from speed and altitude, not stealth: The War Zone judged it hard to intercept at its flight regime. Sustained Mach 3+ flight implies strong skin heating and therefore a large infra-red signature (analyst inference)."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_EO_WZ8",
+          "count": 1,
+          "note": "Reconnaissance payload not officially described. Wikipedia reports electro-optical imaging and synthetic-aperture radar; Huitong suggests conformal SAR in the wing leading edges; The War Zone found the payload arrangement unclear (smooth flat belly, a nose aperture possibly for satellite communications or celestial navigation). Id coined here."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "Dorsal satellite-communications antennas reported by Huitong; whether imagery is relayed in flight or recovered after landing is not established."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "RECON_DASH",
+          "name": "High-speed reconnaissance / battle-damage assessment sortie",
+          "role": "RECON",
+          "weapons": [],
+          "basis": "Mission as described by Defense News, The War Zone and the leaked US assessment summarised on Wikipedia.",
+          "sources": [
+            "defensenews-zhuhai-drones-2021",
+            "twz-wz8-rocket-2019",
+            "wiki-wz8"
+          ]
+        }
+      ],
+      "notes": "Employment: a one-shot, pre-planned reconnaissance dash rather than a persistent sensor. Defense News gives its tasks as reconnaissance of strategic high-value targets, pre-strike targeting for long-range missiles and post-strike assessment. The leaked 2023 US assessment (as summarised on Wikipedia) judged that the unit could collect against Taiwan and western South Korea. The War Zone's analysis adds maritime uses: searching the western Pacific or South China Sea for carrier strike groups, and confirming the results of ballistic and cruise missile strikes so that follow-up missiles are not wasted, with the advantage that it still works when satellites are jammed, destroyed or out of position. In a naval simulation it is a way to refresh a stale track on a carrier group before an anti-ship ballistic missile salvo and to assess damage afterwards. Constraints: each sortie ties up an H-6 carrier aircraft and must be recovered to a runway; rocket propulsion limits range (unofficial estimates 1,500-2,400 km after release) and powered flight lasts minutes; The War Zone saw no reaction-control thrusters or thrust vectoring, so altitude is probably capped where aerodynamic controls stop working; the sensor fit, its swath and whether data is relayed in real time are unknown; the fleet is small. Interception requires a long-range, high-altitude SAM or ABM-class interceptor (analyst inference from the flight regime). Sources disagree on the base (Luhe, Anqing or Lu'an) and on the carrier aircraft (H-6M/H-6MW or H-6N). All performance figures are estimates; the Washington Post report of the leaked document could not be opened and is used only through Wikipedia's summary and the Aviation Week teaser.",
+      "sources": [
+        "wiki-wz8",
+        "twz-wz8-rocket-2019",
+        "twz-wz8-luhe-base-2021",
+        "defensenews-zhuhai-drones-2021",
+        "avweek-wz8-leak-2023",
+        "huitong-uav-2",
+        "dod-cmpr-2023-erickson-aviation-notes"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-harbin-z9",
+      "title": "Harbin Z-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_Z-9",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zh-z9",
+      "title": "直-9 (Harbin Z-9), Chinese-language article",
+      "publisher": "Wikipedia (zh)",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-9",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-as565-panther",
+      "title": "Eurocopter AS565 Panther",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eurocopter_AS565_Panther",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-dauphin-z9",
+      "title": "AS 565 Panther / SA 360 Dauphin 2 / Z-9",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ac/row/dauphin.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-asw-helos-2019",
+      "title": "The world's ten best anti-submarine warfare (ASW) helicopters",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/features/feature-the-worlds-best-anti-submarine-warfare-asw-helicopters-4153353/",
+      "published": "2019-06-01",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "huitong-helicopters-1",
+      "title": "Chinese Military Aviation - Helicopters I (Z-8 and Z-9 families)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "http://chinese-military-aviation.blogspot.com/p/helicopters-i.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "huitong-helicopters-2",
+      "title": "Chinese Military Aviation - Helicopters II (Mi-17 family, Ka-27/28, Ka-31)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "http://chinese-military-aviation.blogspot.com/p/helicopters-ii.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "huitong-helicopters-3",
+      "title": "Chinese Military Aviation - Helicopters III (Z-18 and Z-20 families)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "http://chinese-military-aviation.blogspot.com/p/helicopters-iii.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "huitong-uav-1",
+      "title": "Chinese Military Aviation - UAV/UCAV (BZK-005 and tactical UAVs)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "http://chinese-military-aviation.blogspot.com/p/uav.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "huitong-uav-2",
+      "title": "Chinese Military Aviation - UAV/UCAV II (WZ-7, TB-001, WZ-8, GJ-11, GJ-21)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "http://chinese-military-aviation.blogspot.com/p/uavucav-ii.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-changhe-z18",
+      "title": "Changhe Z-18",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Changhe_Z-18",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zh-z18",
+      "title": "直-18 (Changhe Z-18), Chinese-language article",
+      "publisher": "Wikipedia (zh)",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-18",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-changhe-z8",
+      "title": "Changhe Z-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Changhe_Z-8",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-harbin-z20",
+      "title": "Harbin Z-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_Z-20",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zh-z20",
+      "title": "直-20 (Harbin Z-20), Chinese-language article",
+      "publisher": "Wikipedia (zh)",
+      "url": "https://zh.wikipedia.org/wiki/%E7%9B%B4-20",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-z20f-first-look-2019",
+      "title": "Here Is Our First Clear Look At China's Z-20F Seahawk Helicopter Clone (Updated)",
+      "publisher": "The War Zone (Tyler Rogoway)",
+      "url": "https://www.twz.com/30404/here-is-our-first-clear-look-at-chinas-z-20f-its-seahawk-helicopter-clone",
+      "published": "2019-10-13",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-z20f-kd10-2021",
+      "title": "This Is Our Best Look Yet At China's Z-20F Seahawk Clone Toting Air-To-Surface Missiles",
+      "publisher": "The War Zone (Joseph Trevithick)",
+      "url": "https://www.twz.com/38680/this-is-our-best-look-yet-at-chinas-z-20f-seahawk-clone-toting-air-to-ground-missiles",
+      "published": "2021-01-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-ccg-z20-2025",
+      "title": "China Coast Guard's 'monster ship' embarks Z-20 helicopter",
+      "publisher": "Janes (Ridzwan Rahmat)",
+      "url": "https://www.janes.com/osint-insights/defence-news/air/china-coast-guards-monster-ship-embarks-z-20-helicopter",
+      "published": "2025-06-26",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-kamov-ka27",
+      "title": "Kamov Ka-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-27",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kamov-ka31",
+      "title": "Kamov Ka-31",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-31",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-ka31",
+      "title": "Ka-31 Radar Picket Naval Airborne Early Warning Helicopter",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/ka31/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-ka27-helix",
+      "title": "Ka-27 / Ka-29 / Ka-32 Helix",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ac/row/ka-29.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-planaf",
+      "title": "People's Liberation Army Naval Air Force (inventory table citing IISS Military Balance 2026, p. 254)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Liberation_Army_Naval_Air_Force",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "dod-cmpr-2023-erickson-aviation-notes",
+      "title": "Andrew S. Erickson compilation page (18 December 2024): annotated highlights of the DoD 2023 China Military Power Report (naval aviation and UAS notes, CMPR 2023 pp. 58-59, 64, 167)",
+      "publisher": "andrewerickson.com, summarising the US Department of Defense annual China Military Power Report (the DoD-hosted PDF returned HTTP 403)",
+      "url": "https://www.andrewerickson.com/?p=30145",
+      "published": "2024-12-18",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-wz7",
+      "title": "Guizhou WZ-7 Soaring Dragon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guizhou_Soar_Dragon",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-wz7-japan-2023",
+      "title": "Japanese Fighters Intercept China's High-Flying WZ-7 Drone For First Time",
+      "publisher": "The War Zone (Thomas Newdick)",
+      "url": "https://www.twz.com/japanese-fighters-intercept-chinas-high-flying-wz-7-drone-for-first-time",
+      "published": "2023-01-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-wz7-seaofjapan-2024",
+      "title": "China's WZ-7 High-Altitude Drone Makes First Known Flight Over Sea Of Japan",
+      "publisher": "The War Zone (Joseph Trevithick)",
+      "url": "https://www.twz.com/air/first-known-chinese-wz-7-high-altitude-drone-flight-over-sea-of-japan",
+      "published": "2024-03-26",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-wz7-philippines-2024",
+      "title": "China's High-Altitude WZ-7 Drone Has Appeared Near The Philippines",
+      "publisher": "The War Zone (Joseph Trevithick)",
+      "url": "https://www.twz.com/air/chinas-high-altitude-wz-7-drone-has-appeared-near-the-philippines",
+      "published": "2024-04-18",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "bellingcat-wz7-2018",
+      "title": "Soar Dragon UAVs Deploy to Yishuntun Airbase",
+      "publisher": "Bellingcat (originally Offiziere.ch)",
+      "url": "https://www.bellingcat.com/news/rest-of-world/2018/03/23/soar-dragon-uavs-deploy-yishuntun-airbase/",
+      "published": "2018-03-23",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "defensenews-zhuhai-drones-2021",
+      "title": "Chinese airshow offers glimpse at military's new drones",
+      "publisher": "Defense News (Mike Yeo)",
+      "url": "https://www.defensenews.com/unmanned/2021/09/30/chinese-airshow-offers-glimpse-at-militarys-new-drones/",
+      "published": "2021-09-30",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-bzk005",
+      "title": "Harbin BZK-005",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harbin_BZK-005",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-tb001",
+      "title": "Tengden TB-001",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tengden_TB-001",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-gj11",
+      "title": "Hongdu GJ-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hongdu_GJ-11",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-drones-japan-2021",
+      "title": "Japanese Fighters Intercept Three Chinese Drones In As Many Days",
+      "publisher": "The War Zone (Joseph Trevithick and Tyler Rogoway)",
+      "url": "https://www.twz.com/42154/japanese-fighters-intercept-three-chinese-drones-in-as-many-days",
+      "published": "2021-08-26",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-gj11-parade-2019",
+      "title": "China Showcases Stealthier Sharp Sword Unmanned Combat Air Vehicle Configuration",
+      "publisher": "The War Zone (Joseph Trevithick)",
+      "url": "https://www.twz.com/30111/china-showcases-stealthier-sharp-sword-unmanned-combat-air-vehicle-configuration",
+      "published": "2019-10-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-gj11-decoys-2021",
+      "title": "Chinese Flying Wing Drones Launch Swarming Decoys At Enemy Warships In Industry Video",
+      "publisher": "The War Zone (Joseph Trevithick)",
+      "url": "https://www.twz.com/42694/chinese-flying-wing-drones-launch-swarming-decoys-at-enemy-warships-in-industry-video",
+      "published": "2021-10-09",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-gj11-mysterious-dragon-2025",
+      "title": "China's Stealthy GJ-11 'Mysterious Dragon' Soars Out Of The Shadows",
+      "publisher": "The War Zone (Thomas Newdick)",
+      "url": "https://www.twz.com/air/chinas-gj-11-mysterious-dragon-stealth-drone-soars-out-of-the-shadows",
+      "published": "2025-11-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-gj11-veil-2026",
+      "title": "China Lifts The Veil On Its GJ-11 Mysterious Dragon Stealth UCAV",
+      "publisher": "The War Zone (Thomas Newdick)",
+      "url": "https://www.twz.com/air/china-lifts-the-veil-on-the-gj-11-mysterious-dragon-stealth-ucav",
+      "published": "2026-11-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-gj21-type076-2026",
+      "title": "Stealthy GJ-21 Drone Has Launched And Recovered From Type 076 Amphibious Assault Ship, China Claims",
+      "publisher": "The War Zone (Joseph Trevithick)",
+      "url": "https://www.twz.com/air/stealthy-gj-21-drone-has-launched-and-recovered-from-type-076-amphibious-assault-ship-china-claims",
+      "published": "2026-10-30",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-gj11-details-2026",
+      "title": "New details emerge on China's GJ-11 stealth UAV",
+      "publisher": "Janes (Akhil Kadidal)",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/new-details-emerge-on-chinas-gj-11-stealth-uav",
+      "published": "2026-11-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-gj21-type076-2026",
+      "title": "China claims maiden UCAV operations from Type 076 ship",
+      "publisher": "Janes (Akhil Kadidal)",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/china-claims-maiden-ucav-operations-from-type-076-ship",
+      "published": "2026-11-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-gj21-2026",
+      "title": "New Images Show China's GJ-21 Naval UCAV with Landing Gear Extended",
+      "publisher": "The Aviationist (Parth Satam)",
+      "url": "https://theaviationist.com/2026/05/01/new-images-china-gj-21-naval-ucav/",
+      "published": "2026-05-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-wz8",
+      "title": "AVIC WZ-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AVIC_WZ-8",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-wz8-rocket-2019",
+      "title": "China's High-Speed Drone Is Rocket-Powered And All About Doing What Satellites Can't",
+      "publisher": "The War Zone (Tyler Rogoway)",
+      "url": "https://www.twz.com/30121/chinas-high-speed-recon-drone-is-rocket-powered-and-all-about-doing-what-satellites-cant",
+      "published": "2019-10-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-wz8-luhe-base-2021",
+      "title": "Mysterious Secluded Facility With Large Hangar Emerges At Chinese Bomber Base",
+      "publisher": "The War Zone (Joseph Trevithick)",
+      "url": "https://www.twz.com/40672/mysterious-secluded-facility-with-large-hangar-emerges-at-chinese-bomber-base",
+      "published": "2021-05-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "avweek-wz8-leak-2023",
+      "title": "Leaked Document Shows Maturity In Chinese Supersonic Drone (public teaser; full text behind subscription)",
+      "publisher": "Aviation Week (Chen Chuanren)",
+      "url": "https://aviationweek.com/defense-space/aircraft-propulsion/leaked-document-shows-maturity-chinese-supersonic-drone",
+      "published": "2023-04-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    }
+  ]
+}

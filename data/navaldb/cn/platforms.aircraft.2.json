@@ -1,0 +1,2023 @@
+{
+  "country": "CN",
+  "category": "platforms.aircraft",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_BMR_H6K",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "BOMBER",
+      "class_name": "Xi'an H-6K",
+      "nato_name": "Badger",
+      "display_name": "H-6K Badger missile-carrier bomber",
+      "variant_modelled": "H-6K (PLAAF standard missile carrier, D-30KP-2 turbofans, six underwing pylons). Some late aircraft carry a nose refuelling probe.",
+      "role": "The PLA Air Force's main long-range stand-off strike aircraft: a re-engined, re-nosed derivative of the Tu-16 Badger with six underwing pylons whose job is to haul six large cruise missiles (CJ-20 land-attack or YJ-12 supersonic anti-ship) or two to four KD-21 air-launched ballistic missiles to a launch point well outside defended airspace. It is a missile truck, not a penetrating bomber. Since the 2023 transfer of naval bombers to the air force it is also the PLA's principal land-based maritime strike platform.",
+      "status": {
+        "in_service": {
+          "value": 110,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-pla-aircraft-list"
+          ],
+          "note": "IISS Military Balance 2026 (p. 255) as relayed by Wikipedia's list of active PLA aircraft: 110 H-6K, alongside 40 H-6H/M, 27 H-6G, 18 H-6J, 12+ H-6N, 12 H-6A and 15 H-6U/DU tankers. I could not open the IISS volume itself, hence low confidence. The Wikipedia H-6 article gives no current H-6K count (only about 15 H-6K in 2015); for all variants it gives about 219 in active service (April 2025) and 231+ (labelled 2020 in its infobox and body, but footnoted to IISS Military Balance 2010), so the 231 figure is of uncertain date. DoD CMPR 2024 gives 500 \"bombers/attack\" aircraft for the whole PLA, a category that also includes JH-7 and Q-5 class types."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Production status in 2026 is not public. DoD says only that the PRC \"has fielded greater numbers of the H-6K\" in recent years."
+        },
+        "first_commissioned": 2009,
+        "fleets": "PLA Air Force only. Units named in sources consulted: 8th Bomber Division (Southern Theater Command), 10th Bomber Division / 29th Air Regiment at Anqing (Eastern Theater Command), 36th Bomber Division (Central Theater Command).",
+        "note": "First flight 5 January 2007, service entry October 2009 (Wikipedia); TWZ also gives service entry as 2009."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 34.8,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Wikipedia specification table (credited there to Sinodefence.com) for the H-6 family; it is not variant-specific and no separately published H-6K/J/N airframe figure was found. The H-6K-series nose and nacelles were redesigned, so treat as approximate."
+        },
+        "wingspan_m": {
+          "value": 33,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Wikipedia specification table (credited there to Sinodefence.com) for the H-6 family; it is not variant-specific and no separately published H-6K/J/N airframe figure was found. The H-6K-series nose and nacelles were redesigned, so treat as approximate."
+        },
+        "mtow_kg": {
+          "value": 95000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Wikipedia specification table (credited there to Sinodefence.com) for the H-6 family; it is not variant-specific and no separately published H-6K/J/N airframe figure was found. The H-6K-series nose and nacelles were redesigned, so treat as approximate. Empty weight in the same table is 37,200 kg."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1050,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Family figure from Wikipedia/Sinodefence table; high subsonic."
+        },
+        "cruise_speed_kmh": {
+          "value": 768,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Family figure (Mach 0.75) from Wikipedia/Sinodefence table."
+        },
+        "ceiling_m": {
+          "value": 12800,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Family figure from Wikipedia/Sinodefence table."
+        },
+        "combat_radius_km": {
+          "value": 3500,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "dod-cmpr-2025",
+            "wiki-h6"
+          ],
+          "note": "DoD CMPR 2025 strike-range table uses \"~3,500km\" as the H-6K/N combat radius and warns the real figure varies with mission profile, payload and refuelling. The same 3,500 km is the long-standing Chinese-claimed figure quoted by Wikipedia. Air Power Australia credits the Badger family generally with 1,300-1,800 nm (about 2,400-3,300 km). Payload for the quoted radius is not stated; six external missiles will cost range."
+        },
+        "ferry_range_km": {
+          "value": 6000,
+          "unit": "km",
+          "min": 6000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-h6",
+            "twz-kd21-operational-2025"
+          ],
+          "note": "Wikipedia's specification table gives \"Range 6,000 km\" (not labelled as ferry range) alongside a 3,500 km \"combat range\"; TWZ says the H-6 is \"widely credited\" with about 3,700 miles (roughly 5,950 km) without saying whether that is a combat or ferry figure, and that the turbofan H-6K flies farther by an unstated margin. Treat 6,000 km as a floor. CONSISTENCY WARNING: 6,000 km is less than twice the ~3,500 km combat radius used by DoD, so the two published figures cannot both be literal ferry range and loaded radius; either the radius is generous (light load, high-altitude profile) or the 6,000 km figure is a loaded range rather than a ferry range. No source gives a true H-6K ferry range, so no max is set; a fuel model should derive radius from one figure, not use both."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "2 x Soloviev D-30KP-2 turbofans (about 118 kN each) in enlarged wing-root nacelles, replacing the WP-8 turbojets of earlier H-6s",
+        "refuelling": "Not on the baseline aircraft; some H-6K have been seen with a nose refuelling probe (TWZ 2025; Janes headline cited by Wikipedia)."
+      },
+      "crew": {
+        "value": 4,
+        "unit": "count",
+        "min": 3,
+        "max": 4,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-h6",
+          "apa-badger"
+        ],
+        "note": "Wikipedia family table gives 4; Air Power Australia describes the H-6K as having three or four crew on ejection seats in a glass cockpit."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "Large, non-stealthy 1950s-origin airframe with external missiles on pylons; commentators quoted by Asia Times describe the type as large, slow and easily detected. No published RCS figure."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "dod-cmpr-2024",
+          "dod-cmpr-2023",
+          "wiki-h6",
+          "apa-badger"
+        ],
+        "note": "Six underwing pylons. DoD CMPR 2024: \"The H-6K can carry six LACMs\" and \"carries six supersonic long-range YJ-12 ASCMs\". The phrase \"six weapons pylons instead of four\" in DoD CMPR 2023 is written about the H-6J, described there as \"a naval variant of the H-6K\", not about the H-6K itself; Wikipedia and Air Power Australia also give six. The internal bomb bay is retained and has been used for free-fall bombs. Air Power Australia notes a possible centreline station."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_H6K",
+          "count": 1,
+          "note": "Large-aperture surface-search / attack radar in the solid nose radome that replaced the glazed navigator nose. No designation or range figure in the sources consulted."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "New electronics and data links are reported; an electro-optical / FLIR turret is carried under the nose. The aircraft cannot find a ship at missile range by itself - see notes."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "LACM",
+          "name": "Stand-off land attack",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_LACM_CJ20",
+              "count": 6
+            }
+          ],
+          "basis": "Stated by US DoD (\"The H-6K can carry six LACMs\"); CMPR 2025 pairs the H-6 with CJ-20 for a 4,000-5,500 km total reach.",
+          "sources": [
+            "dod-cmpr-2024",
+            "dod-cmpr-2025"
+          ]
+        },
+        {
+          "id": "ASUW",
+          "name": "Maritime strike, maximum YJ-12 load",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ12",
+              "count": 6
+            }
+          ],
+          "basis": "Stated by US DoD CMPR 2024 in its H-6K paragraph (\"This aircraft carries six supersonic long-range YJ-12 ASCMs\"); Wikipedia: H-6K \"can carry up to six YJ-12\". DoD CMPR 2023 says only that PLAAF H-6Ks were photographed carrying YJ-12s in 2020 (its six-pylon, six-YJ-12 statement there is about the H-6J). Observed loads are often smaller.",
+          "sources": [
+            "dod-cmpr-2024",
+            "dod-cmpr-2023",
+            "wiki-h6"
+          ]
+        },
+        {
+          "id": "ALBM2",
+          "name": "KD-21 air-launched ballistic missile, operational load seen 2025",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_KD21",
+              "count": 2
+            }
+          ],
+          "basis": "Observed in PLA imagery: two KD-21 on the centre wing pylons (Zhuhai 2022 inert rounds; April 2025 drill imagery of a 10th Bomber Division aircraft).",
+          "sources": [
+            "twz-kd21-operational-2025",
+            "twz-h6k-albm-2022",
+            "janes-kd21-2024"
+          ]
+        },
+        {
+          "id": "ALBM4",
+          "name": "KD-21 air-launched ballistic missile, maximum (inferred) load",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_KD21",
+              "count": 4
+            }
+          ],
+          "basis": "Partly observed, partly inferred: in PLA imagery published mid-2024 The Aviationist could see three KD-21 on one H-6K (two under the left wing, one under the right) and judged the right wing \"likely\" carried a fourth. Treat four as a maximum, not a confirmed or routine load. TWZ (2022) wrote that carrying more than two \"would likely impose a severe performance penalty\" (nature unspecified).",
+          "sources": [
+            "aviationist-h6k-four-kd21-2024",
+            "wiki-yj21",
+            "twz-h6k-albm-2022"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT. A stand-off missile carrier. DoD assesses that six-LACM H-6Ks can range Second Island Chain targets (Guam) from mainland airfields, and its 2025 report draws H-6 reach rings of 3,100-4,000 km with YJ-12/YJ-83 (anti-ship) and 4,000-5,500 km with YJ-21/CJ-20 (land attack) - bomber radius of about 3,500 km plus missile range. DoD credits the air-launched YJ-12 with 270 nm (500 km); CSIS and Chinese media say about 400 km. KD-21. The missile stencilled 2PZD-21 appeared on an H-6K at Zhuhai in November 2022, was filmed being released in May 2024, was seen apparently four-up (three visible, fourth inferred) in mid-2024 and was judged operational with the PLAAF in April 2025. Its range is not public; it may derive from the CM-401 (CASIC brochure figure just over 180 miles surface-launched, terminal Mach 4-6). TWZ judges it primarily a land-attack weapon (KD prefix, issued to the air force), whereas DoD calls it a bomber-launched version of the YJ-21 hypersonic anti-ship ballistic missile - model it as dual-role with the anti-ship mode unproven. LIMITATIONS. The H-6K is large, subsonic and non-stealthy; it needs fighter escort (four J-16s accompanied the two H-6s on the December 2025 combined patrol), jamming support and, above all, third-party targeting - satellites, AEW/ELINT aircraft, over-the-horizon radar - to use anti-ship missiles at range. Critics quoted by Asia Times note that to mass a YJ-12 salvo the bombers must close to within roughly 480 km of a carrier group, inside its fighter cover, and that escorting them 2,800 km out is itself a major problem. OPERATIONS. Routine flights through the Miyako Strait and Bashi Channel into the Philippine Sea, circumnavigation and ADIZ flights around Taiwan, deployments to Woody Island, and combined patrols with Russian Tu-95s (DoD counts nine by November 2024; another followed on 9 December 2025). Older H-6G/H/M airframes remain in service alongside; the H-6G with large jamming pods acts as a stand-off escort jammer. Free-fall bombs (the family table quotes 12,000 kg) and KD-63 (YJ-63) missiles are also listed by Wikipedia.",
+      "sources": [
+        "dod-cmpr-2025",
+        "dod-cmpr-2024",
+        "dod-cmpr-2023",
+        "twz-kd21-operational-2025",
+        "twz-h6k-albm-2022",
+        "twz-h6k-albm-firing-2024",
+        "twz-h6n-photos-2019",
+        "janes-kd21-2024",
+        "aviationist-h6k-four-kd21-2024",
+        "asiatimes-h6j-killchain-2026",
+        "csis-mt-h6j-2018",
+        "apa-badger",
+        "jhuapl-dahm-sma-2020",
+        "twz-joint-patrol-2025",
+        "wiki-h6",
+        "wiki-yj21",
+        "wiki-pla-aircraft-list"
+      ]
+    },
+    {
+      "id": "CN_BMR_H6J",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "BOMBER",
+      "class_name": "Xi'an H-6J",
+      "nato_name": "Badger",
+      "display_name": "H-6J Badger maritime strike bomber",
+      "variant_modelled": "H-6J - maritime-strike version of the H-6K built for PLAN Aviation; transferred to the PLA Air Force in 2023.",
+      "role": "Maritime strike missile carrier: an H-6K airframe fitted out for the anti-ship mission with six YJ-12 supersonic anti-ship missiles and outboard reconnaissance / electronic-support pods. Built to replace the navy's two-missile H-6G and to threaten surface groups out to the Second Island Chain. Roster note: although listed as \"naval\", every H-6J was handed to the PLAAF in 2023 and now flies in air force units that keep the maritime strike task.",
+      "status": {
+        "in_service": {
+          "value": 18,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-pla-aircraft-list",
+            "asiatimes-h6j-killchain-2026"
+          ],
+          "note": "IISS Military Balance 2026 as relayed by Wikipedia lists 18 H-6J under the PLAAF. Asia Times uses an 18-aircraft regiment as its illustrative unit. Wikipedia (citing CASI) says two naval bomber regiments moved to the air force in 2023, and some of those aircraft are older H-6G. CSIS counted at least four at Guiping-Mengshu in September 2018."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "first_commissioned": 2018,
+        "fleets": "PLA Air Force since 2023 (ex PLAN Aviation, Southern Theater Command Navy; first seen at Guiping-Mengshu, Guangxi). DoD: the Southern Theater Command was the first to receive the type.",
+        "note": "First identified in satellite imagery of 7 September 2018 (CSIS). The Chinese defence ministry confirmed it operational in 2020 (Asia Times). DoD CMPR 2024: the PLAN \"transferred several shore-based aircraft to the PLAAF. This includes all its H-6J bombers and JH-7 maritime strike aircraft\", which \"continue to remain available for maritime strike missions\"."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 34.8,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Wikipedia specification table (credited there to Sinodefence.com) for the H-6 family; it is not variant-specific and no separately published H-6K/J/N airframe figure was found. The H-6K-series nose and nacelles were redesigned, so treat as approximate."
+        },
+        "wingspan_m": {
+          "value": 33,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Wikipedia specification table (credited there to Sinodefence.com) for the H-6 family; it is not variant-specific and no separately published H-6K/J/N airframe figure was found. The H-6K-series nose and nacelles were redesigned, so treat as approximate."
+        },
+        "mtow_kg": {
+          "value": 95000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Wikipedia specification table (credited there to Sinodefence.com) for the H-6 family; it is not variant-specific and no separately published H-6K/J/N airframe figure was found. The H-6K-series nose and nacelles were redesigned, so treat as approximate. Empty weight in the same table is 37,200 kg."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1050,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Family figure from Wikipedia/Sinodefence table."
+        },
+        "cruise_speed_kmh": {
+          "value": 768,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Family figure (Mach 0.75)."
+        },
+        "ceiling_m": {
+          "value": 12800,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Family figure."
+        },
+        "combat_radius_km": {
+          "value": 3500,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "asiatimes-h6j-killchain-2026",
+            "dod-cmpr-2025"
+          ],
+          "note": "Asia Times, citing Chinese media, gives about 3,500 km for the H-6J; DoD CMPR 2025 uses ~3,500 km for the sister H-6K/N. CSIS says only that the range covers most of the South China Sea. Radius with a full six-missile load is not stated."
+        },
+        "ferry_range_km": {
+          "value": 6000,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Family figure; see H-6K entry."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "2 x Soloviev D-30KP-2 turbofans (as H-6K); DoD describes \"upgraded engines\""
+      },
+      "crew": {
+        "value": 4,
+        "unit": "count",
+        "min": 3,
+        "max": 4,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-h6"
+        ],
+        "note": "Family figure; three or four in the H-6K-series cockpit."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "As H-6K: large non-stealthy airframe with external stores. No published figure."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 6,
+        "unit": "count",
+        "min": 6,
+        "max": 8,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "dod-cmpr-2023",
+          "asiatimes-h6j-killchain-2026"
+        ],
+        "note": "DoD CMPR 2023: \"six weapons pylons instead of four\" and \"six weapons pylons for ASCMs\". Asia Times reports eight wing hardpoints, the extra outboard pair carrying the two reconnaissance pods rather than missiles."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_H6K",
+          "count": 1,
+          "note": "Nose surface-search radar as on the H-6K. No public range figure."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "Two external reconnaissance pods on the outer wing stations extend maritime target detection beyond the nose radar, according to a PLA officer quoted on CCTV (via Asia Times). Probably passive electronic-support pods; type not published."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "ASUW",
+          "name": "Maritime strike, maximum YJ-12 load",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ12",
+              "count": 6
+            }
+          ],
+          "basis": "Stated by US DoD: \"This aircraft carries six supersonic long-range YJ-12 ASCMs and can attack warships out to the Second Island Chain.\"",
+          "sources": [
+            "dod-cmpr-2023",
+            "asiatimes-h6j-killchain-2026"
+          ]
+        },
+        {
+          "id": "ASUW_OBSERVED",
+          "name": "Maritime strike, load seen on patrols",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ12",
+              "count": 4
+            }
+          ],
+          "basis": "Observed: CCTV imagery (August 2021) and Japanese intercept photographs (June 2022) show H-6Js carrying four YJ-12 each, per references collected by Wikipedia.",
+          "sources": [
+            "wiki-h6"
+          ]
+        }
+      ],
+      "notes": "ROSTER CORRECTION. The H-6J was the navy's bomber from 2018 to 2023 but is no longer a PLAN aircraft: DoD states all H-6Js were absorbed by the PLAAF in the 2023 reorganisation of shore-based naval aviation. The mission did not change. CAPABILITY. Roughly twice the anti-ship load of the H-6G it replaced (CSIS: \"a significantly greater number\"; the H-6G carried two YJ-12 per Wikipedia, four pylons per DoD). DoD credits the YJ-12 with 270 nm (500 km); Chinese media and CSIS say about 400 km at better than 1 km/s. A regiment-size raid is therefore of the order of 100 supersonic sea-skimmers arriving together - Asia Times works the example of 18 aircraft and 108 missiles, and argues (its own arithmetic, not official data) that more than eight H-6Js could saturate the 12 fire-control channels it assigns to a single Aegis ship. EMPLOYMENT AND WEAKNESS. Chinese accounts describe H-6Js attacking with H-6G electronic-warfare escorts jamming ship radars and AEW aircraft, and fighters holding off carrier aircraft. The kill chain is the weak point: the bomber depends on off-board surveillance and relayed targeting data, must close to roughly 480 km to mass a salvo, and is hard to escort or refuel far beyond the First Island Chain. A simulation should make an H-6J strike only as good as the targeting track it is fed. The type has trained over contested waters including the South China Sea.",
+      "sources": [
+        "dod-cmpr-2024",
+        "dod-cmpr-2023",
+        "dod-cmpr-2025",
+        "csis-mt-h6j-2018",
+        "asiatimes-h6j-killchain-2026",
+        "jhuapl-dahm-sma-2020",
+        "wiki-h6",
+        "wiki-planaf",
+        "wiki-pla-aircraft-list"
+      ]
+    },
+    {
+      "id": "CN_BMR_H6N",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "BOMBER",
+      "class_name": "Xi'an H-6N",
+      "nato_name": "Badger",
+      "display_name": "H-6N Badger air-launched ballistic missile carrier",
+      "variant_modelled": "H-6N - H-6K derivative with nose refuelling probe, bomb bay deleted and a semi-recessed centreline station for one large air-launched ballistic missile (JL-1 Jinglei-1 / CH-AS-X-13).",
+      "role": "Carrier aircraft for China's large air-launched ballistic missile and the air leg of the nuclear triad. The fuselage underside is recessed to hang one DF-21-class missile; a nose refuelling probe extends reach. The missile carries a manoeuvring re-entry vehicle and is assessed by DoD as a precise theatre weapon, nuclear-capable, with a possible conventional / anti-ship version.",
+      "status": {
+        "in_service": {
+          "value": 20,
+          "unit": "count",
+          "min": 12,
+          "max": 20,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "bulletin-nn-china-2025",
+            "wiki-pla-aircraft-list"
+          ],
+          "note": "FAS Nuclear Notebook 2025 says the numbers \"are unknown\" and \"cautiously\" estimates 20 aircraft assigned up to 20 missiles in the one known nuclear-tasked unit; IISS Military Balance 2026 (relayed by Wikipedia) lists 12+, which is a floor rather than a contradiction. TWZ saw at least four in 2019. Both figures are estimates differing by up to 40%, so confidence is low; 20 is kept as the only explicit point estimate, with 12 as the minimum. The true number is not public."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "first_commissioned": 2020,
+        "fleets": "PLA Air Force, Central Theater Command: 106th Brigade, Neixiang Air Base, Henan - the only PLAAF unit publicly known to hold a nuclear mission. The base has mountain tunnels wide enough for the bomber.",
+        "note": "Publicly revealed at the 1 October 2019 parade; DoD: \"In 2020, the PLAAF operationally fielded the H-6N bomber\". Wikipedia suggests service entry may have been as early as 2018. An H-6N carrying the missile was first photographed in October 2020."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 34.8,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Wikipedia specification table (credited there to Sinodefence.com) for the H-6 family; it is not variant-specific and no separately published H-6K/J/N airframe figure was found. The H-6K-series nose and nacelles were redesigned, so treat as approximate."
+        },
+        "wingspan_m": {
+          "value": 33,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Wikipedia specification table (credited there to Sinodefence.com) for the H-6 family; it is not variant-specific and no separately published H-6K/J/N airframe figure was found. The H-6K-series nose and nacelles were redesigned, so treat as approximate."
+        },
+        "mtow_kg": {
+          "value": 95000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Wikipedia specification table (credited there to Sinodefence.com) for the H-6 family; it is not variant-specific and no separately published H-6K/J/N airframe figure was found. The H-6K-series nose and nacelles were redesigned, so treat as approximate. Empty weight in the same table is 37,200 kg."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1050,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Family figure from Wikipedia/Sinodefence table; not valid with the missile aboard."
+        },
+        "cruise_speed_kmh": {
+          "value": 768,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Family figure (Mach 0.75)."
+        },
+        "ceiling_m": {
+          "value": 12800,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Family figure."
+        },
+        "combat_radius_km": {
+          "value": 3500,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "dod-cmpr-2025"
+          ],
+          "note": "DoD CMPR 2025: \"H-6K/N bomber (~3,500km) combat radius\", unrefuelled. DoD: air-to-air refuelling \"provides it greater reach over non-air refuellable H-6 variants\"; no refuelled figure is published. FAS classes it an intermediate-range bomber without intercontinental reach."
+        },
+        "ferry_range_km": {
+          "value": 6000,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-h6"
+          ],
+          "note": "Family figure; see H-6K entry."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "2 x Soloviev D-30KP-2 turbofans (as H-6K)",
+        "refuelling": "Nose-mounted probe; tanked by Y-20U (first public image January 2025; flew in formation with Y-20U tankers at the September 2025 parade) and Il-78."
+      },
+      "crew": {
+        "value": 4,
+        "unit": "count",
+        "min": 3,
+        "max": 4,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-h6"
+        ],
+        "note": "Family figure; three or four in the H-6K-series cockpit."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "As H-6K, with a missile roughly the size of a DF-21 carried externally under the fuselage. No published figure."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-h6n-photos-2019",
+          "dod-cmpr-2024"
+        ],
+        "note": "Counts only the confirmed semi-recessed centreline station that replaced the bomb bay. The H-6K underwing pylons appear to be retained (Wikipedia says the type may also carry KD-20 or KD-63 cruise missiles) but no source consulted states a wing-pylon count or shows wing stores in use."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_H6K",
+          "count": 1,
+          "note": "Nose radar as H-6K. Targeting for the missile is off-board."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "ALBM",
+          "name": "One air-launched ballistic missile (JL-1 / CH-AS-X-13)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ALBM_JL1",
+              "count": 1
+            }
+          ],
+          "basis": "Observed in PLA imagery (October 2020) and stated by US DoD; one missile per aircraft (FAS: 20 aircraft, up to 20 missiles).",
+          "sources": [
+            "dod-cmpr-2024",
+            "bulletin-nn-china-2025",
+            "twz-jl1-debut-2025",
+            "wiki-h6"
+          ]
+        }
+      ],
+      "notes": "THE MISSILE. US designation CH-AS-X-13; shown publicly for the first time on 3 September 2025 as the JL-1 (Jinglei-1, \"sudden thunder\") in the nuclear block of the Beijing parade - not to be confused with the retired Julang-1 SLBM. \"KF-21\" is an unconfirmed name. It resembles a DF-21D with a three-fin tail. Range is disputed: a 2018 report cited by CSIS gave up to 3,000 km; Chinese state media at the 2025 parade claimed about 8,000 km, which TWZ reports as an unverified claim. DoD says it \"appears to be armed with a maneuvering reentry vehicle\" and, with the DF-26, \"likely can conduct nuclear precision strikes against targets in the Indo-Pacific theater\"; DoD 2025 calls it well suited to a low-yield warhead, and FAS reports a DIA assessment of August 2024 that the missile \"has now been deployed\". A conventional anti-ship version (DF-21D-style double-cone nose, or a DF-17-like glide vehicle) has been reported but is not confirmed, so this aircraft should not be assumed to be an anti-ship shooter. The roster id CN_ASM_KD21 is a different, smaller wing-carried missile used by the H-6K. EMPLOYMENT. One brigade, one missile per sortie; value lies in adding a recallable, relocatable theatre nuclear option and in complicating missile-defence geometry by launching from unexpected azimuths. Two H-6Ns flew the November 2024 combined patrol with Russian Tu-95s - the first time China sent nuclear-capable bombers on one. Like all H-6s it is subsonic and unstealthy and would launch from deep inside Chinese-controlled airspace. An H-6N accident on 30 September 2021 is recorded by Aviation Safety Network (via Wikipedia).",
+      "sources": [
+        "dod-cmpr-2025",
+        "dod-cmpr-2024",
+        "bulletin-nn-china-2025",
+        "fas-parade-2025",
+        "csis-mt-albm-2018",
+        "twz-jl1-debut-2025",
+        "twz-h6n-photos-2019",
+        "twz-kd21-operational-2025",
+        "wiki-h6",
+        "wiki-df21",
+        "wiki-pla-aircraft-list"
+      ]
+    },
+    {
+      "id": "CN_AEW_KJ600",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "AEW",
+      "class_name": "Xi'an KJ-600",
+      "nato_name": null,
+      "display_name": "KJ-600 carrier airborne early warning aircraft",
+      "variant_modelled": "KJ-600 as embarked on Fujian from 2025 (twin WJ-6C turboprops, rotodome with AESA).",
+      "role": "China's first fixed-wing carrier airborne early warning and control aircraft, a twin-turboprop rotodome design in the mould of the E-2 Hawkeye. It gives a carrier group a high-altitude radar picket and fighter-control station where earlier Chinese carriers had only AEW helicopters. Catapult launch only, so it is tied to Fujian and later CATOBAR carriers.",
+      "status": {
+        "in_service": {
+          "value": 6,
+          "unit": "count",
+          "min": 3,
+          "max": 6,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-kj600",
+            "wiki-pla-aircraft-list",
+            "twz-fujian-catapult-ops-2025",
+            "twz-aew-fleet-2023"
+          ],
+          "note": "Wikipedia: 6+ with PLAN Aviation as of 2026, serial production \"likely\" under way; IISS Military Balance 2026 (via Wikipedia) lists 3+. At least three were seen working from Fujian in September 2025 (TWZ, Janes, The Aviationist); six prototypes existed by March 2023 (TWZ). How many are production-standard is unknown."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public production figure. A cargo (COD) derivative is reported as likely in development."
+        },
+        "first_commissioned": 2025,
+        "fleets": "PLAN Aviation; embarked on Fujian (CV-18).",
+        "note": "First flight 29 August 2020; a sixth prototype seen March 2023; flew in the 3 September 2025 parade; catapult launches and arrested recoveries aboard Fujian shown on 22 September 2025; Fujian commissioned 5 November 2025."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 18.14,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-kj600"
+          ],
+          "note": "From the Wikipedia KJ-600 specification table, which carries no citation. No official or manufacturer figure exists; the aircraft is described by TWZ, Janes and NIDS only as very similar in size and layout to the E-2 Hawkeye."
+        },
+        "wingspan_m": {
+          "value": 25,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-kj600"
+          ],
+          "note": "From the Wikipedia KJ-600 specification table, which carries no citation. No official or manufacturer figure exists; the aircraft is described by TWZ, Janes and NIDS only as very similar in size and layout to the E-2 Hawkeye."
+        },
+        "mtow_kg": {
+          "value": 30481,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-kj600"
+          ],
+          "note": "From the Wikipedia KJ-600 specification table, which carries no citation. No official or manufacturer figure exists; the aircraft is described by TWZ, Janes and NIDS only as very similar in size and layout to the E-2 Hawkeye. Listed there as gross weight (67,200 lb); the same table gives an empty weight of 25,401 kg, which is implausibly close to it - treat both with caution."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 693,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-kj600"
+          ],
+          "note": "From the Wikipedia KJ-600 specification table, which carries no citation. No official or manufacturer figure exists; the aircraft is described by TWZ, Janes and NIDS only as very similar in size and layout to the E-2 Hawkeye."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "ceiling_m": {
+          "value": 15000,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-kj600"
+          ],
+          "note": "From the Wikipedia KJ-600 specification table, which carries no citation. No official or manufacturer figure exists; the aircraft is described by TWZ, Janes and NIDS only as very similar in size and layout to the E-2 Hawkeye. Looks high for a turboprop of this class; use with caution."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure. NIDS judges the KJ-600 still falls short of the E-2D \"in terms of operational reach\". Wikipedia lists a 1,250 km \"range\" without citation."
+        },
+        "ferry_range_km": {
+          "value": 2800,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-kj600"
+          ],
+          "note": "From the Wikipedia KJ-600 specification table, which carries no citation. No official or manufacturer figure exists; the aircraft is described by TWZ, Janes and NIDS only as very similar in size and layout to the E-2 Hawkeye."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "2 x WJ-6C turboprops (about 3,800 kW each) with six-blade propellers on the prototypes; TWZ expects the series aircraft to move to the AEP500"
+      },
+      "crew": {
+        "value": 5,
+        "unit": "count",
+        "min": 5,
+        "max": 6,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kj600"
+        ],
+        "note": "Wikipedia gives 5-6, uncited."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Analyst judgement: conventional metal twin-turboprop with large rotating radome and propeller discs; an active emitter whenever its radar is on. No published figure."
+      },
+      "basing": "carrier",
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_KJ600",
+          "count": 1,
+          "note": "AESA antenna in a rotating dorsal rotodome, 360-degree coverage. TWZ: a single mechanically rotated AESA, allegedly the KLC-7 from CETC's 14th Institute; Wikipedia says two AESA arrays in the rotodome. No band or range figure is public."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "Fighter control and fleet data-link role assumed from its AEW&C function (\"flying eyes and brain\" of the group in Chinese publicity); details not public."
+        }
+      ],
+      "armament": [],
+      "loadouts": [],
+      "notes": "WHAT IT CHANGES. Liaoning and Shandong rely on Z-18J AEW helicopters. NIDS expects the KJ-600 to give Fujian's group high-altitude, long-range surveillance for the first time, and Chinese publicity presents it as the controller (\"flying eyes and brain\") for the J-15T and J-35; DoD lists it in Fujian's intended air wing. TWZ calls it and the J-35 the most important elements of that wing. LIMITS. It can only fly from a catapult carrier (size and weight), so in 2026 there is exactly one deck for it; the number embarked is not public (three seen together) and the type is new - crews, sortie rates and tactics are immature. NIDS judges it still inferior to the E-2D in reach. Lacking any published radar figure, a simulation should treat its sensor as E-2-class by analogy and flag that as an assumption. It has no weapons and no known refuelling probe in the sources consulted. Dahm notes it could also fly from the South China Sea island airfields in support of carrier operations. HISTORY. Mock-up seen on the Wuhan carrier test building by 2017; AeroTime reported the programme followed the abandoned JZY-1 demonstrator.",
+      "sources": [
+        "dod-cmpr-2025",
+        "dod-cmpr-2024",
+        "nids-commentary-400-fujian",
+        "csis-chinapower-fujian",
+        "jhuapl-dahm-sma-2020",
+        "twz-fujian-catapult-ops-2025",
+        "twz-aew-fleet-2023",
+        "janes-fujian-airwing-2025",
+        "aviationist-fujian-ops-2025",
+        "aerotime-kj600-2021",
+        "wiki-kj600",
+        "wiki-pla-aircraft-list"
+      ]
+    },
+    {
+      "id": "CN_AEW_KJ500",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "AEW",
+      "class_name": "Shaanxi KJ-500 (Y-9W, GX-10)",
+      "nato_name": null,
+      "display_name": "KJ-500 / KJ-500H airborne early warning and control aircraft",
+      "variant_modelled": "KJ-500H (PLAN Aviation) / KJ-500 (PLAAF); the probe-equipped KJ-500A is the current production standard for the air force.",
+      "role": "The PLA's standard airborne early warning and control aircraft: a Y-9 four-turboprop carrying a fixed dorsal radome with three AESA faces for continuous 360-degree air surveillance, plus ELINT and ESM arrays and a heavy communications fit. It extends the land- and ship-based air picture well past the horizon, cues fighters and long-range SAMs, and supports maritime strike with over-the-horizon tracks. Naval aircraft are designated KJ-500H.",
+      "status": {
+        "in_service": {
+          "value": 60,
+          "unit": "count",
+          "min": 50,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-kj500",
+            "wiki-pla-aircraft-list",
+            "twz-aew-fleet-2023"
+          ],
+          "note": "IISS Military Balance 2025/2026 as relayed by Wikipedia: 40 with the PLAAF and 20+ KJ-500H with PLAN Aviation (60+ built). TWZ (April 2023) counted about 18-20 PLAAF KJ-500, 7-8 KJ-500A and about 25 naval aircraft, with more than 40 visible in satellite imagery and production continuing. DoD says production \"continued at a rapid pace\"."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "In production (KJ-500A standard); no public total."
+        },
+        "first_commissioned": 2015,
+        "fleets": "PLAAF (at least three regiments) and PLAN Aviation (one regiment per theater navy). Naval aircraft noted at Lingshui (Hainan) and Yongzhou Lingling, with detachments to Fiery Cross Reef.",
+        "note": "Two prototypes by late 2013; first series aircraft to the PLAAF at the end of 2014 (TWZ: \"entered service with the PLAAF at the end of 2014\") or 2015 (Dahm, JHU/APL, citing Janes: \"The PLAAF received its first KJ-500 in 2015\"); PLAN around late 2015 (TWZ). The year field keeps 2015, the A-grade source's figure; read it as 2014-2015, the gap being a matter of weeks around the turn of the year. KJ-500A with refuelling probe first seen April 2018, in service about late 2020, shown at Zhuhai 2022."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 36.065,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y9"
+          ],
+          "note": "Baseline Shaanxi Y-9 airframe figure (Wikipedia, credited there to Jane's All the World's Aircraft 2010-11); not specific to this special-mission variant."
+        },
+        "wingspan_m": {
+          "value": 38,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y9"
+          ],
+          "note": "Baseline Shaanxi Y-9 airframe figure (Wikipedia, credited there to Jane's All the World's Aircraft 2010-11); not specific to this special-mission variant."
+        },
+        "mtow_kg": {
+          "value": 77000,
+          "unit": "kg",
+          "min": 65000,
+          "max": 77000,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kj500",
+            "wiki-y9"
+          ],
+          "note": "Wikipedia quotes 77 tons from a 2016 China Military Online article on the KJ-500; the baseline Y-9 transport is 65,000 kg (Jane's via Wikipedia). I could not open the Chinese original."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 550,
+          "unit": "km/h",
+          "min": 550,
+          "max": 660,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kj500",
+            "wiki-y9"
+          ],
+          "note": "Wikipedia (from China Military Online, 2016) gives 550 km/h as the KJ-500 maximum; the clean Y-9 transport is listed at 660 km/h."
+        },
+        "cruise_speed_kmh": {
+          "value": 550,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "jhuapl-dahm-sma-2020"
+          ],
+          "note": "Dahm (JHU/APL) uses 550 km/h (297 kn) as the cruising speed of Y-9 special mission aircraft."
+        },
+        "ceiling_m": {
+          "value": 10400,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y9"
+          ],
+          "note": "Baseline Shaanxi Y-9 airframe figure (Wikipedia, credited there to Jane's All the World's Aircraft 2010-11); not specific to this special-mission variant. Dahm computes KJ-500 radar coverage for an orbit at 25,000 ft (about 7,600 m)."
+        },
+        "combat_radius_km": {
+          "value": 750,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "jhuapl-dahm-sma-2020"
+          ],
+          "note": "PATROL RADIUS WITH LONG LOITER, NOT A MAXIMUM RADIUS. Dahm (JHU/APL) calculates that a Y-9 special mission aircraft cruising at 550 km/h \"can operate for 5-8 hours up to 750 kilometers (400 nautical miles) from the PLA SCS outposts\", assuming endurance of 80-100% of advertised maximum, and 3-5 hours at the far reaches of the South China Sea. The figure is measured from the Spratly island-reef airfields, not mainland bases (Dahm notes mainland airfields add about 2,000 km to such flights). With less time on station the radius would be larger; the KJ-500's quoted 12 h endurance and the KJ-500A's refuelling probe extend it further. Not a manufacturer figure."
+        },
+        "ferry_range_km": {
+          "value": 5700,
+          "unit": "km",
+          "min": 5000,
+          "max": 5700,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kj500",
+            "wiki-y9",
+            "jhuapl-dahm-sma-2020"
+          ],
+          "note": "Wikipedia: 5,700 km (China Military Online for the KJ-500; same as the Y-9 maximum-fuel range). Dahm: Y-9 reported range \"over 5,000 kilometers\"."
+        },
+        "endurance_h": {
+          "value": 10,
+          "unit": "h",
+          "min": 10,
+          "max": 12,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "jhuapl-dahm-sma-2020",
+            "wiki-kj500",
+            "wiki-y9"
+          ],
+          "note": "Dahm: mission endurance \"over ten hours\" for Y-9 airframes. Wikipedia quotes 12 hours (China Military Online) for the KJ-500 and about 10.5 hours (Janes) for the Y-9; one line of the Wikipedia Y-9 page gives a five-hour figure for the Y-9W that conflicts with every other source."
+        },
+        "propulsion": "4 x WJ-6C turboprops (about 3,800 kW each) with six-blade composite propellers",
+        "refuelling": "KJ-500A only (probe above the cockpit). The naval KJ-500H had not been seen with a probe as of 2023."
+      },
+      "crew": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Flight and mission crew size not stated in the sources consulted."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Analyst judgement: four-engine turboprop transport airframe with fixed dorsal radome; a powerful emitter while its radar is operating. No published figure."
+      },
+      "basing": "land",
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_KJ500",
+          "count": 1,
+          "note": "Three fixed AESA faces in a dorsal radome, each covering 120 degrees, for 360-degree coverage without rotation (allegedly a 38th Institute design). Chinese state media claimed a 470 km detection range against fighter-size targets (China Daily 2015, relayed by Wikipedia - a claim, not verified). Dahm assesses it as air-search optimised with a separate probable surface-search radar in the nose."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "SATCOM dome on the radome, two HF wires, and up to eighteen VHF/UHF blade antennas for voice and data links. ELINT arrays on the aft fuselage sides and ESM antennas on wingtips, tail and above the nose give a passive picture and threat warning."
+        }
+      ],
+      "armament": [],
+      "loadouts": [],
+      "notes": "EMPLOYMENT. DoD: KJ-500s \"amplify the PLAAF's ability to detect, track, and target threats in varying conditions, in larger volumes, and at greater distances\" and extend the range of the integrated air defence network \"well past the range of its ground-based radars\"; they were integrated into the JOINT SWORD surge operations around Taiwan. They routinely orbit over the Taiwan Strait and deploy to South China Sea outposts - Dahm plots line-of-sight radar coverage from one KJ-500 at 25,000 ft over the Spratlys and notes its passive ELINT collection range equals its radar horizon. For a naval simulation the KJ-500H is the land-based AEW that covers surface groups and bomber raids inside roughly 750 km of a friendly airfield (Dahm's figure for 5-8 h on station; a larger radius is possible with less loiter) and supplies over-the-horizon tracks. FLEET LOGIC. TWZ notes China builds many medium turboprop AEW aircraft for regional \"aerial vigilance\" from dispersed bases rather than a few large jets; in 2023 it counted at least 60 fixed-wing AEW&C aircraft of all Chinese types, about twice the US E-3 fleet. Older AEW production reportedly stopped in 2018 once the KJ-500 was fully operational. VARIANTS. KJ-500H (navy; missile-approach warners; low-visibility markings from 2022), KJ-500A (probe; about half the fleet by 2026 per Wikipedia). Export interest from Pakistan and Algeria is reported. VULNERABILITY (analyst judgement). A large, slow, high-value emitter and so a priority target; countermeasure dispensers and warning sensors are fitted but it depends on fighter cover and stand-off distance.",
+      "sources": [
+        "dod-cmpr-2025",
+        "dod-cmpr-2024",
+        "jhuapl-dahm-sma-2020",
+        "twz-aew-fleet-2023",
+        "wiki-kj500",
+        "wiki-y9",
+        "wiki-pla-aircraft-list",
+        "wiki-planaf"
+      ]
+    },
+    {
+      "id": "CN_AEW_KJ200",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "AEW",
+      "class_name": "Shaanxi KJ-200 (Y-8W, GX-5)",
+      "nato_name": "Moth",
+      "display_name": "KJ-200H Moth airborne early warning aircraft",
+      "variant_modelled": "KJ-200H (PLAN Aviation), original configuration with \"balance beam\" radar and no refuelling probe.",
+      "role": "Second-generation Chinese airborne early warning aircraft: a Y-8F-600 turboprop carrying a strut-mounted, two-sided \"balance beam\" AESA above the fuselage in the manner of the Swedish Erieye. It was the navy's main land-based AEW platform in the 2010s and is now a secondary type behind the KJ-500H, still useful as a regional radar picket and control post.",
+      "status": {
+        "in_service": {
+          "value": 6,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "twz-aew-fleet-2023",
+            "wiki-kj200",
+            "wiki-pla-aircraft-list"
+          ],
+          "note": "Naval KJ-200H only: TWZ says the PLAN received six; IISS Military Balance 2025/2026 (via Wikipedia) lists six with PLAN Aviation. The PLAAF additionally has four or five (TWZ: five produced; IISS: four). Wikipedia gives 11 built in total."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kj500",
+            "jhuapl-dahm-sma-2020"
+          ],
+          "note": "Out of production: Wikipedia (citing IISS Military Balance 2022) says production of older AEW types ceased in 2018; Dahm (2020) describes the KJ-200 as being phased out in favour of the KJ-500 and notes Poly Technologies offered surplus KJ-200s for export in 2019."
+        },
+        "first_commissioned": 2007,
+        "fleets": "PLAN Aviation (KJ-200H) and PLAAF (KJ-200 / KJ-200A / KJ-200B).",
+        "note": "Radar testbed flew 8 November 2001; second prototype flew January 2005 and crashed on 3 June 2006 from wing icing, halting the programme for about a year; entered service 2007 (PLAAF); first shown publicly at the 2009 National Day parade. The date the navy received its KJ-200Hs is not given in the sources consulted."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 34.02,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y8"
+          ],
+          "note": "Baseline Shaanxi Y-8 airframe figure from the Wikipedia Y-8 specification table; the KJ-200 uses the heavily reworked Y-8F-600 airframe and no variant-specific figure was found."
+        },
+        "wingspan_m": {
+          "value": 38,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y8"
+          ],
+          "note": "Baseline Shaanxi Y-8 airframe figure from the Wikipedia Y-8 specification table; the KJ-200 uses the heavily reworked Y-8F-600 airframe and no variant-specific figure was found."
+        },
+        "mtow_kg": {
+          "value": 61000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y8"
+          ],
+          "note": "Baseline Shaanxi Y-8 airframe figure from the Wikipedia Y-8 specification table; the KJ-200 uses the heavily reworked Y-8F-600 airframe and no variant-specific figure was found."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 660,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y8"
+          ],
+          "note": "Baseline Shaanxi Y-8 airframe figure from the Wikipedia Y-8 specification table; the KJ-200 uses the heavily reworked Y-8F-600 airframe and no variant-specific figure was found."
+        },
+        "cruise_speed_kmh": {
+          "value": 550,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y8"
+          ],
+          "note": "Baseline Shaanxi Y-8 airframe figure from the Wikipedia Y-8 specification table; the KJ-200 uses the heavily reworked Y-8F-600 airframe and no variant-specific figure was found."
+        },
+        "ceiling_m": {
+          "value": 10400,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y8"
+          ],
+          "note": "Baseline Shaanxi Y-8 airframe figure from the Wikipedia Y-8 specification table; the KJ-200 uses the heavily reworked Y-8F-600 airframe and no variant-specific figure was found."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "ferry_range_km": {
+          "value": 5000,
+          "unit": "km",
+          "min": 3100,
+          "max": 5000,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "twz-aew-fleet-2023"
+          ],
+          "note": "TWZ (Rupprecht and Newdick) gives a range of 5,000 km for the KJ-200 on its Y-8F-600 airframe with JL-4 six-blade propellers. Dahm quotes only 3,100 km as the nominal range of legacy Y-8 airframes generally."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published for the KJ-200. Dahm gives \"just under six hours\" for legacy Y-8 airframes and over ten hours for the Y-9; the Y-8F-600-based KJ-200 probably lies between."
+        },
+        "propulsion": "4 x WJ-6-series turboprops driving JL-4 six-blade composite propellers"
+      },
+      "crew": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Crew total not published; TWZ notes eight operator consoles in the mission cabin."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Analyst judgement: four-engine turboprop transport airframe with a large dorsal antenna beam. No published figure."
+      },
+      "basing": "land",
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_KJ200",
+          "count": 1,
+          "note": "JY-06 two-sided AESA in a strut-mounted \"balance beam\" (probably 38th Research Institute, Hefei), resembling the Ericsson Erieye. A linear array of this kind looks to either beam; small nose and tail radomes were added, most likely to fill the fore-and-aft gaps. No band or range figure is public."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "C3I cabin with eight consoles; later PLAAF KJ-200B adds SATCOM and side-looking ESM. Naval KJ-200H had not been upgraded as of 2023."
+        }
+      ],
+      "armament": [],
+      "loadouts": [],
+      "notes": "STATUS. A small legacy fleet. The six naval KJ-200H remained in their original configuration in 2023 (two-digit serials from 2019, low-visibility markings from January 2023) while the PLAAF aircraft were being rebuilt as KJ-200A (new nose, some with a refuelling probe) and KJ-200B (SATCOM, larger nose, side-looking ESM). All AEW production moved to the KJ-500 and the type is being phased out, so numbers may fall further by the time of use - treat the count as an upper bound. EMPLOYMENT. Regional radar picket and control aircraft; KJ-200s operate routinely in the Taiwan Strait and deploy to island outposts including Fiery Cross Reef, and a KJ-200 and a US Navy P-3 passed within about 300 m of each other over the South China Sea in February 2017. LIMITATIONS (analyst judgement). Older, smaller-capacity mission system than the KJ-500, and a side-looking primary array whose nose and tail sectors depend on small auxiliary antennas rather than a three-face or rotating main array. NATO-style reporting name \"Moth\" is used in DoD reporting. Roster note: the sensor id CN_RADAR_KJ200 is newly coined - the roster has no entry for the JY-06 radar.",
+      "sources": [
+        "dod-cmpr-2024",
+        "jhuapl-dahm-sma-2020",
+        "twz-aew-fleet-2023",
+        "wiki-kj200",
+        "wiki-y8",
+        "wiki-kj500",
+        "wiki-pla-aircraft-list"
+      ]
+    },
+    {
+      "id": "CN_MPA_KQ200",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "MPA",
+      "class_name": "Shaanxi KQ-200 (Y-8Q / Y-9Q, GX-6)",
+      "nato_name": null,
+      "display_name": "KQ-200 maritime patrol and anti-submarine aircraft",
+      "variant_modelled": "KQ-200 production standard (chin search radar, MAD tail boom, EO turret, internal weapons bay, sonobuoy launchers).",
+      "role": "The PLA Navy's land-based anti-submarine and maritime patrol aircraft - a four-turboprop in the P-3 class with a surface-search radar under the nose, a magnetic anomaly detector boom, sonobuoys and an internal bay for lightweight torpedoes and depth charges. It is the navy's first combat-capable fixed-wing ASW aircraft and its main means of prosecuting submarines beyond helicopter range inside and around the first island chain.",
+      "status": {
+        "in_service": {
+          "value": 30,
+          "unit": "count",
+          "min": 30,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-kq200",
+            "wiki-pla-aircraft-list",
+            "jhuapl-dahm-sma-2020"
+          ],
+          "note": "IISS Military Balance 2026 (via Wikipedia): 30+ with PLAN Aviation. I could not open the IISS volume. As a cross-check, Dahm found seven at a single Hainan airfield (Qionghai-Bo'ao) in July 2020, and Defense News saw four at Lingshui in May 2017."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "A new production line may have opened in late 2016 (Naval News via Wikipedia); current rate not public."
+        },
+        "first_commissioned": 2015,
+        "fleets": "PLAN Aviation only; Southern Theater by 2017 (Lingshui, later Qionghai-Bo'ao, Hainan) and all three theater navies by 2023. Detachments to Fiery Cross Reef.",
+        "note": "Two prototypes seen in late 2011, flight test from late 2012, first production aircraft early 2015, PLAN service from 2015 (Dahm; Defense News calls 2015 likely but unconfirmed). One aircraft may have crashed in the Gulf of Tonkin in March 2022 (CMSI via Wikipedia)."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published figure for the KQ-200 including its MAD boom. Parent airframes are 34.0 m (Y-8) and 36.1 m (Y-9) long."
+        },
+        "wingspan_m": {
+          "value": 38,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y8",
+            "wiki-y9"
+          ],
+          "note": "Both candidate parent airframes (Y-8 and Y-9) have a 38 m span per Wikipedia; not a KQ-200-specific figure."
+        },
+        "mtow_kg": {
+          "value": 61000,
+          "unit": "kg",
+          "min": 61000,
+          "max": 65000,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y8",
+            "wiki-y9"
+          ],
+          "note": "Parent-airframe figures only: Y-8 61,000 kg, Y-9 65,000 kg (Wikipedia). No KQ-200-specific figure found."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 600,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kq200"
+          ],
+          "note": "Wikipedia, attributed there to CMSI China Maritime Report 38, p. 10. I could not open the CMSI PDF itself."
+        },
+        "cruise_speed_kmh": {
+          "value": 550,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "jhuapl-dahm-sma-2020"
+          ],
+          "note": "Dahm uses 550 km/h (297 kn) as the cruising speed of Y-9 special mission aircraft, the KQ-200 included."
+        },
+        "ceiling_m": {
+          "value": 10400,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y8",
+            "wiki-y9"
+          ],
+          "note": "Parent-airframe service ceiling. ASW work is flown far lower; Dahm models KQ-200 radar search at 10,000 ft."
+        },
+        "combat_radius_km": {
+          "value": 750,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "jhuapl-dahm-sma-2020"
+          ],
+          "note": "PATROL RADIUS WITH LONG LOITER, NOT A MAXIMUM RADIUS. Dahm (JHU/APL) calculates that a Y-9 special mission aircraft cruising at 550 km/h \"can operate for 5-8 hours up to 750 kilometers (400 nautical miles) from the PLA SCS outposts\", assuming endurance of 80-100% of advertised maximum, and 3-5 hours at the far reaches of the South China Sea. Measured from the Spratly island-reef airfields, not mainland bases. Less loiter would allow a larger radius; low-level ASW prosecution would shorten time on station."
+        },
+        "ferry_range_km": {
+          "value": 5000,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "jhuapl-dahm-sma-2020",
+            "wiki-kq200"
+          ],
+          "note": "Dahm: Y-9 special mission aircraft \"operational range of 5,000 kilometers (2,700 nautical miles)\"; Wikipedia quotes the same 5,000 km ferry range from CMSI Report 38."
+        },
+        "endurance_h": {
+          "value": 8,
+          "unit": "h",
+          "min": 8,
+          "max": 10,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-kq200",
+            "jhuapl-dahm-sma-2020"
+          ],
+          "note": "Wikipedia (from CMSI Report 38): 8+ hours. Dahm: over ten hours for Y-9 airframes at cruise."
+        },
+        "propulsion": "4 x WJ-6C turboprops with six-blade propellers"
+      },
+      "crew": {
+        "value": 13,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kq200"
+        ],
+        "note": "Two pilots plus 11 mission crew, per Wikipedia citing CMSI Report 38, p. 10."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Analyst judgement: four-engine turboprop transport airframe. No published figure."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Wing hardpoints for anti-ship missiles have been suggested but neither Defense News nor Dahm could confirm them; weapons are carried in the internal bay."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_KQ200",
+          "count": 1,
+          "note": "Surface-search radar in a chin radome plus a magnetic anomaly detector in the long tail boom (DoD: \"similar to that of the U.S. Navy's P-3\"). No designation or range figure in the sources consulted."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "EO/IR turret behind the nose wheel; at least nineteen VHF/UHF blade antennas for voice, data links and sonobuoy reception, and long HF wires for low-frequency long-range communications. DoD thinks some blades are for electronic surveillance."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_TORP_YU7",
+          "launcher": "internal weapons bay forward of the main landing gear",
+          "rounds": {
+            "value": 10,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-kq200"
+            ],
+            "note": "Wikipedia lists 10 x Yu-7, citing CMSI Report 38, p. 13; not verified against the original. Presumably a maximum, traded against depth charges."
+          },
+          "note": "Lightweight ASW torpedoes. Whether the newer Yu-11 is also carried is not stated in the sources consulted."
+        },
+        {
+          "weapon_id": "CN_SONOBUOY",
+          "launcher": "four internal rotary launchers",
+          "rounds": {
+            "value": 100,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-kq200"
+            ],
+            "note": "Wikipedia: 100 sonobuoys of SQ-4 / SQ-5 type from four internal rotary cabinets, citing CMSI Report 38, p. 12. In 2017 Defense News had not yet seen evidence of the dispensers."
+          },
+          "note": "Expendable sensors, listed here because the roster files sonobuoys under ASW weapons."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASW",
+          "name": "Anti-submarine patrol",
+          "role": "ASW",
+          "weapons": [
+            {
+              "weapon_id": "CN_TORP_YU7",
+              "count": 10
+            },
+            {
+              "weapon_id": "CN_SONOBUOY",
+              "count": 100
+            }
+          ],
+          "basis": "Maximum figures reported by CMSI China Maritime Report 38 as relayed by Wikipedia; depth charges can replace torpedoes. A typical patrol mix is not public - any split is an analyst assumption.",
+          "sources": [
+            "wiki-kq200",
+            "jhuapl-dahm-sma-2020"
+          ]
+        }
+      ],
+      "notes": "DESIGNATION. Chinese system name KQ-200 (kong qian, \"air-submarine\"); project name Gaoxin-6. Sources disagree whether the airframe is a Y-8 (Y-8Q: Defense News, Wikipedia) or a Y-9 (Y-9Q: Dahm; DoD says \"a variant of the Y-9\"); the roster's \"Y-8Q\" is one of two accepted names. CAPABILITY. Radar and EO search for surface contacts and periscopes, sonobuoy fields for localisation, MAD for final confirmation, torpedoes or depth charges for attack; mines are plausible but not confirmed in the sources consulted, and anti-ship missiles are unconfirmed. Dahm plots surface-search coverage for two KQ-200s at 10,000 ft from the Spratly bases. ASSESSMENT. DoD credits surface combatants and special mission aircraft with improving PLAN ASW but states the navy \"continues to lack a robust deep-water ASW capability\". CMSI describes a deliberate build-up of fixed-wing patrol aircraft and close work between PLAN academics and operators on ASW tactics. For a simulation: a competent P-3-class search aircraft with a young crew force, effective for 5-8 hours on station inside about 750 km of its bases (Dahm's figure, computed from the Spratly reef airfields; the same radius from Hainan or the mainland coast reaches correspondingly less of the southern South China Sea), with no self-defence beyond escorts and vulnerable outside friendly fighter cover. About 30 airframes spread over three fleets implies only a handful on station at any time (analyst inference).",
+      "sources": [
+        "dod-cmpr-2024",
+        "dod-cmpr-2023",
+        "jhuapl-dahm-sma-2020",
+        "cmsi-cmr38",
+        "defnews-y8q-2017",
+        "wiki-kq200",
+        "wiki-y8",
+        "wiki-y9",
+        "wiki-pla-aircraft-list",
+        "wiki-planaf"
+      ]
+    },
+    {
+      "id": "CN_EW_Y9",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "EW",
+      "class_name": "Shaanxi Y-9JB (GX-8) ELINT; Y-8G (GX-3) and Y-9G (GX-11) stand-off jammers",
+      "nato_name": null,
+      "display_name": "Y-9JB / Y-8G / Y-9G electronic intelligence and jamming aircraft",
+      "variant_modelled": "Y-9JB (GX-8) SIGINT/ELINT aircraft as flown by PLAN Aviation and the PLAAF. The PLAAF-only Y-8G / Y-9G / Y-9LG jammers share the airframe and are described in the notes.",
+      "role": "Two related families of four-turboprop special mission aircraft. The Y-9JB is a passive signals- and electronic-intelligence collector that locates and identifies radars and communications - in a naval war, a way to find and classify emitting ships and to cue strike aircraft. The Y-8G and its successors the Y-9G and Y-9LG are stand-off jammers that blind radars and communications from long range in support of bomber and fighter packages.",
+      "status": {
+        "in_service": {
+          "value": 10,
+          "unit": "count",
+          "min": 8,
+          "max": 10,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-pla-aircraft-list",
+            "wiki-y9"
+          ],
+          "note": "Naval Y-9 ELINT aircraft only (the modelled variant): IISS Military Balance 2026 via Wikipedia's list of active PLA aircraft gives 10 \"Y-9JZ\" with PLAN Aviation; the Wikipedia Shaanxi Y-9 article's operators section gives \"8 unit Y-9JZ (GX-8)\" for the navy, citing Rupprecht (2018). Other fleets in the same IISS-derived list: PLAN 4 Y-8JB and 3 Y-8X (older ELINT); PLAAF 17 Y-8CB/DZ/G/XZ electronic warfare, 8+ Y-9G/XZ, 17+ Y-9LG/X. DoD CMPR 2024 counts about 250 special mission aircraft of all kinds across the PLAAF and PLAN."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Y-9 special mission aircraft were reported in mass production in 2019; no public totals by variant."
+        },
+        "first_commissioned": 2014,
+        "fleets": "Y-9JB: PLAN Aviation and PLAAF. Y-8G / Y-9G / Y-9LG: PLAAF only.",
+        "note": "No service-entry dates are published. The year 2014 recorded here is a LOW-CONFIDENCE ESTIMATE for the modelled Y-9JB: it is the year the GX-8 was first intercepted on an operational flight (Janes, \"Japan intercepts new Chinese GX-8 ELINT aircraft\", cited by the Wikipedia Y-9 article), i.e. the earliest year it is documented flying operational missions, not a declared service entry. Dahm (JHU/APL) records that the Y-9JB has replaced the Y-8JB in both PLAAF and PLANAF and was seen in late 2019 in a new paint scheme with \"China Navy\" titles, confirming naval service by then. The Y-9 transport family entered PLAAF service in 2012 (Wikipedia). The Y-9G jammer (GX-11) made its public debut in 2019 (DoD); the Y-9LG broke cover at the Falcon Strike 2024 exercise in Thailand (Janes). The Y-9JB replaced the Y-8JB (GX-2), and the Y-9G is replacing the Y-8G."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 36.065,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y9"
+          ],
+          "note": "Baseline Shaanxi Y-9 airframe figure (Wikipedia, credited there to Jane's All the World's Aircraft 2010-11); not specific to this special-mission variant."
+        },
+        "wingspan_m": {
+          "value": 38,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y9"
+          ],
+          "note": "Baseline Shaanxi Y-9 airframe figure (Wikipedia, credited there to Jane's All the World's Aircraft 2010-11); not specific to this special-mission variant."
+        },
+        "mtow_kg": {
+          "value": 65000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y9"
+          ],
+          "note": "Baseline Shaanxi Y-9 airframe figure (Wikipedia, credited there to Jane's All the World's Aircraft 2010-11); not specific to this special-mission variant. The older Y-8G uses the smaller Y-8 airframe (34.02 m, 61,000 kg)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 660,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y9"
+          ],
+          "note": "Baseline Shaanxi Y-9 airframe figure (Wikipedia, credited there to Jane's All the World's Aircraft 2010-11); not specific to this special-mission variant."
+        },
+        "cruise_speed_kmh": {
+          "value": 550,
+          "unit": "km/h",
+          "min": 550,
+          "max": 560,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "jhuapl-dahm-sma-2020",
+            "wiki-y9"
+          ],
+          "note": "Dahm: 550 km/h (297 kn) cruising speed for Y-9 special mission aircraft; Wikipedia lists 560 km/h for the transport."
+        },
+        "ceiling_m": {
+          "value": 10400,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-y9"
+          ],
+          "note": "Baseline Shaanxi Y-9 airframe figure (Wikipedia, credited there to Jane's All the World's Aircraft 2010-11); not specific to this special-mission variant."
+        },
+        "combat_radius_km": {
+          "value": 750,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "jhuapl-dahm-sma-2020"
+          ],
+          "note": "PATROL RADIUS WITH LONG LOITER, NOT A MAXIMUM RADIUS. Dahm (JHU/APL) calculates that a Y-9 special mission aircraft cruising at 550 km/h \"can operate for 5-8 hours up to 750 kilometers (400 nautical miles) from the PLA SCS outposts\", assuming endurance of 80-100% of advertised maximum, and 3-5 hours farther out. Measured from the Spratly island-reef airfields, not mainland bases. Less loiter would allow a larger radius."
+        },
+        "ferry_range_km": {
+          "value": 5700,
+          "unit": "km",
+          "min": 5000,
+          "max": 5700,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-y9",
+            "jhuapl-dahm-sma-2020"
+          ],
+          "note": "Wikipedia: 5,700 km with maximum fuel (Jane's). Dahm: \"over 5,000 kilometers\", against a nominal 3,100 km for the legacy Y-8 airframe used by the Y-8G."
+        },
+        "endurance_h": {
+          "value": 10,
+          "unit": "h",
+          "min": 10,
+          "max": 10.5,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "jhuapl-dahm-sma-2020",
+            "wiki-y9"
+          ],
+          "note": "Dahm: over ten hours for Y-9 airframes, just under six for legacy Y-8s such as the Y-8G. Wikipedia quotes about 10.5 hours from Janes."
+        },
+        "propulsion": "4 x WJ-6C turboprops (about 3,800 kW each) with six-blade propellers"
+      },
+      "crew": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Mission crew size not published; the Y-9 transport has a flight crew of four per Wikipedia."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Analyst judgement: four-engine turboprop transport airframe covered in antenna fairings. The ELINT version is electronically silent on station; the jammers are by definition powerful emitters. No published figure."
+      },
+      "basing": "land",
+      "sensors": [
+        {
+          "sensor_id": "CN_ESM_Y9JB",
+          "count": 1,
+          "note": "Y-9JB collection suite as described by Dahm from imagery: probable ELINT arrays on both sides of the aft and forward fuselage, wingtip and tail ESM antennas, a seven-blade ventral interferometer for direction finding, a field of blade antennas over the wing probably for COMINT, a bulbous nose that may house a SAR, a chin radome that may hold a surface-search radar, an EO/IR turret and a dorsal SATCOM dome. No performance figures are public; passive detection range is bounded by the radio horizon at altitude."
+        },
+        {
+          "sensor_id": "CN_ECM_Y9G",
+          "count": 1,
+          "note": "Y-8G / Y-9G jamming suite: large antenna housings on both sides of the forward fuselage (the Y-8G's \"mumps\" cheeks). Dahm judges that given their size they \"likely generate substantial electronic interference across a broad frequency range\". The Y-9LG adds a dorsal balance-beam antenna, possibly an AESA, indicating long-range stand-off jamming. Fitted to the PLAAF jammers, not to the Y-9JB."
+        },
+        {
+          "sensor_id": "CN_DATALINK",
+          "count": 1,
+          "note": "The Y-9JB has about half the VHF/UHF blade antennas of the KJ-500 or KQ-200, which Dahm reads as a surveillance and data-collection role with no command-and-control function - it reports rather than directs."
+        }
+      ],
+      "armament": [],
+      "loadouts": [],
+      "notes": "ROSTER NOTE. This id bundles distinct aircraft: (1) Y-9JB (GX-8) passive SIGINT/ELINT, navy and air force - some references, including IISS as relayed by Wikipedia, call it Y-9JZ; Chinese state media call it only a \"technical reconnaissance aircraft\"; (2) Y-8G (GX-3) and Y-9G (GX-11) communications/radar jammers, air force only; (3) the newer Y-9LG stand-off jammer. Model them as two capabilities: a passive collector and a stand-off jammer. ELINT EMPLOYMENT. Y-9JBs have been photographed by Japanese interceptors over the East China Sea and Sea of Japan, and Dahm expects the navy's Southern Theater special mission division to deploy them to the Spratly outposts; he notes line-of-sight collection range equals the radar coverage range for the same altitude, and that the aircraft may cross-check passive hits with its own radar. In a maritime fight its value is geolocating and classifying emitting warships and aircraft for the over-the-horizon targeting network; a force in emission control gives it little. JAMMER EMPLOYMENT. DoD: the Y-9 GX-11 \"can disrupt an adversary's battlespace awareness at long ranges\". Y-8Gs have escorted H-6 bombers on simulated strikes over the East China Sea and Philippine Sea. As of mid-2020 the navy had no purpose-built electronic attack aircraft - only the PLAAF flies them - and relied instead on large jamming pods carried by H-6G bombers and JH-7s (both since transferred to the air force) and now on the carrier-based J-15D. LIMITATIONS. Slow, unarmed, high-value aircraft that must stand off behind fighter cover; Dahm computes 5-8 hours on station at up to 750 km from the Spratly island-reef airfields; patrols from mainland bases cover correspondingly less of the southern South China Sea. No public data on jammer power, bands or effective range - any figures used in a simulation are assumptions. Sensor ids CN_ESM_Y9JB and CN_ECM_Y9G are newly coined.",
+      "sources": [
+        "dod-cmpr-2024",
+        "dod-cmpr-2025",
+        "jhuapl-dahm-sma-2020",
+        "janes-y9lg-2024",
+        "wiki-y9",
+        "wiki-y8",
+        "wiki-pla-aircraft-list",
+        "wiki-planaf"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dod-cmpr-2025",
+      "title": "Annual Report to Congress: Military and Security Developments Involving the People's Republic of China 2025",
+      "publisher": "US Department of War / Department of Defense (copy hosted by andrewerickson.com)",
+      "url": "https://www.andrewerickson.com/wp-content/uploads/2025/12/China-Military-Power-Report_20251223.pdf",
+      "published": "2025-12-23",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "dod-cmpr-2024",
+      "title": "Annual Report to Congress: Military and Security Developments Involving the People's Republic of China 2024",
+      "publisher": "US Department of Defense (copy hosted by andrewerickson.com)",
+      "url": "https://www.andrewerickson.com/wp-content/uploads/2024/12/DoD_China-Report_2024.pdf",
+      "published": "2024-12-18",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "dod-cmpr-2023",
+      "title": "Annual Report to Congress: Military and Security Developments Involving the People's Republic of China 2023",
+      "publisher": "US Department of Defense (copy hosted by andrewerickson.com)",
+      "url": "http://www.andrewerickson.com/wp-content/uploads/2024/01/DoD_China-Report_2023.pdf",
+      "published": "2023-10-19",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "jhuapl-dahm-sma-2020",
+      "title": "Special Mission Aircraft and Unmanned Systems (South China Sea Military Capability Series), J. Michael Dahm",
+      "publisher": "Johns Hopkins University Applied Physics Laboratory",
+      "url": "https://www.jhuapl.edu/sites/default/files/2022-12/SpecialMissionAircraftandUnmannedSystems.pdf",
+      "published": "2020",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "bulletin-nn-china-2025",
+      "title": "Chinese nuclear weapons, 2025 (Nuclear Notebook), Kristensen, Korda, Johns, Knight",
+      "publisher": "Bulletin of the Atomic Scientists / Federation of American Scientists",
+      "url": "https://thebulletin.org/premium/2025-03/chinese-nuclear-weapons-2025/",
+      "published": "2025-03-12",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "fas-parade-2025",
+      "title": "Nuclear Weapons At China's 2025 Victory Day Parade",
+      "publisher": "Federation of American Scientists",
+      "url": "https://fas.org/publication/nuclear-weapons-at-chinas-2025-victory-day-parade/",
+      "published": "2025-09-04",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-h6j-2018",
+      "title": "China's PLANAF Acquires New H-6J Bomber",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/chinas-planaf-acquires-new-h-6j-bomber/",
+      "published": "2018-10-12",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-albm-2018",
+      "title": "Report: China Developing Nuclear-Capable ALBM",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/report-china-developing-nuclear-capable-albm/",
+      "published": "2018-04-11",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-chinapower-fujian",
+      "title": "How Advanced Is China's Third Aircraft Carrier?",
+      "publisher": "CSIS ChinaPower",
+      "url": "https://chinapower.csis.org/china-type-003-fujian-aircraft-carrier/",
+      "published": "2025-11-07",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "nids-commentary-400-fujian",
+      "title": "China's Aircraft Carrier Fujian: Milestone Achieved, Challenges Ahead in Carrier Aviation (NIDS Commentary No. 400)",
+      "publisher": "National Institute for Defense Studies, Japan Ministry of Defense",
+      "url": "https://www.nids.mod.go.jp/english/publication/commentary/pdf/commentary400e.pdf",
+      "published": "2025-10-03",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "cmsi-cmr38",
+      "title": "China Maritime Report No. 38: PLAN Anti-Submarine Warfare Aircraft - Sensors, Weapons, and Operational Concepts (Tirk and Salisbury) - repository landing page and abstract",
+      "publisher": "US Naval War College China Maritime Studies Institute",
+      "url": "https://digital-commons.usnwc.edu/cmsi-maritime-reports/38/",
+      "published": "2024-05",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "twz-aew-fleet-2023",
+      "title": "China's Massive Fleet Of Radar Planes And The Strategy Behind It",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/chinas-massive-fleet-of-radar-planes-and-the-strategy-behind-it",
+      "published": "2023-04-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-h6k-albm-2022",
+      "title": "China's H-6K Bomber Spotted With New Air-Launched Ballistic Missile",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/chinas-h-6k-bomber-spotted-with-new-air-launched-ballistic-missile",
+      "published": "2022-11-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-h6k-albm-firing-2024",
+      "title": "China's H-6K Bomber Seen Firing Air-Launched Ballistic Missile For First Time",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/chinas-h-6k-bomber-seen-firing-air-launched-ballistic-missile-for-first-time",
+      "published": "2024-05-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-kd21-operational-2025",
+      "title": "China's KD-21 Air-Launched Ballistic Missile Appears To Be Operational",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/chinas-kd-21-air-launched-ballistic-missile-appears-to-be-operational",
+      "published": "2025-04-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-jl1-debut-2025",
+      "title": "China's JL-1 Air Launched Ballistic Missile's Official Debut Is A Big Deal",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/chinas-jl-1-air-launched-ballistic-missiles-official-debut-is-a-big-deal",
+      "published": "2025-09-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-h6n-photos-2019",
+      "title": "New Photos Point To Chinese Bomber Being Able To Carry Huge Anti-Ship Ballistic Missiles",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/29975/new-photos-point-to-chinese-bomber-being-able-to-carry-huge-anti-ship-ballistic-missiles",
+      "published": "2019-09-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-fujian-catapult-ops-2025",
+      "title": "China's Aircraft Carrier Capability Just Made A Stunning Leap Forward",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/chinas-aircraft-carrier-capability-just-made-a-stunning-leap-forward",
+      "published": "2025-09-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-joint-patrol-2025",
+      "title": "Joint Chinese-Russian Bomber Patrol Sends Japanese, South Korean Fighters Scrambling",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/joint-chinese-russian-bomber-patrol-sends-japanese-south-korean-fighters-scrambling",
+      "published": "2025-12-09",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-kd21-2024",
+      "title": "Chinese bomber launches new ballistic missile",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/defence/chinese-bomber-launches-new-ballistic-missile",
+      "published": "2024-05-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-y9lg-2024",
+      "title": "Chinese Y-9LG electronic warfare aircraft breaks cover",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/defence/chinese-y-9lg-electronic-warfare-aircraft-breaks-cover",
+      "published": "2024-09-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-fujian-airwing-2025",
+      "title": "China showcases carrier air wing capabilities aboard Fujian",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/sea/china-showcases-carrier-air-wing-capabilities-aboard-fujian",
+      "published": "2025-09-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-h6k-four-kd21-2024",
+      "title": "China's H-6K Bomber Spotted Carrying Four \"Carrier Killer\" Ballistic Missiles For The First Time",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2024/07/14/chinas-h-6k-bomber-spotted-carrying-four-carrier-killer-ballistic-missiles-for-the-first-time/",
+      "published": "2024-07-14",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-fujian-ops-2025",
+      "title": "J-35, J-15 and KJ-600 Shown Operating Off PLA Navy's Fujian Carrier",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/09/22/j-35-j-15-kj-600-fujian-flight-ops/",
+      "published": "2025-09-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asiatimes-h6j-killchain-2026",
+      "title": "China's ship-hunting H-6J has a vulnerable kill chain",
+      "publisher": "Asia Times",
+      "url": "https://asiatimes.com/2026/01/chinas-ship-hunting-h-6j-has-a-vulnerable-kill-chain/",
+      "published": "2026-01-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "defnews-y8q-2017",
+      "title": "China deploys new anti-submarine aircraft to fringes of South China Sea",
+      "publisher": "Defense News",
+      "url": "https://www.defensenews.com/space/2017/06/22/china-deploys-new-anti-submarine-aircraft-to-fringes-of-south-china-sea/",
+      "published": "2017-06-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aerotime-kj600-2021",
+      "title": "KJ-600, China's Hawkeye, successfully completes flight test",
+      "publisher": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/27336-kj-600-china-s-hawkeye-successfully-completes-flight-test",
+      "published": "2021-02-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "apa-badger",
+      "title": "XAC (Xian) H-6 Badger (Technical Report APA-TR-2007-0705), Carlo Kopp",
+      "publisher": "Air Power Australia",
+      "url": "https://www.ausairpower.net/APA-Badger.html",
+      "published": "2011-01",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-h6",
+      "title": "Xi'an H-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_H-6",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kj600",
+      "title": "Xi'an KJ-600",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_KJ-600",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kj500",
+      "title": "Shaanxi KJ-500",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_KJ-500",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kj200",
+      "title": "KJ-200",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/KJ-200",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kq200",
+      "title": "Shaanxi KQ-200",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_KQ-200",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-y8",
+      "title": "Shaanxi Y-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_Y-8",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-y9",
+      "title": "Shaanxi Y-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi_Y-9",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-pla-aircraft-list",
+      "title": "List of active People's Liberation Army aircraft (relays IISS Military Balance 2026 counts)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_active_People%27s_Liberation_Army_aircraft",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-planaf",
+      "title": "People's Liberation Army Naval Air Force",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Liberation_Army_Naval_Air_Force",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-yj21",
+      "title": "YJ-21",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/YJ-21",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-df21",
+      "title": "DF-21 (includes KF-21 / CH-AS-X-13 / JL-1 air-launched variant section)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CH-AS-X-13",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

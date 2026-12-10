@@ -18,7 +18,12 @@
  * most of this game's texture.
  */
 
-export const HULL_NAMES = {
+import { PLATFORMS } from './platforms.db.js';
+import { GEN_HULL_NAMES } from './navaldb.gen.js';
+import { opfor, classesFor, shortName } from './opfor.js';
+import { weapon } from './weapons.db.js';
+
+const BLUE_HULL_NAMES = {
   DDG_FLIGHT_IIA: [
     ['USS MERIDIAN', 'DDG-121'], ['USS CUTLASS', 'DDG-118'], ['USS RESOLUTE', 'DDG-124'],
     ['USS BLACKWOOD', 'DDG-127'], ['USS ANNAPOLIS', 'DDG-130'],
@@ -39,14 +44,22 @@ export const HULL_NAMES = {
   SSN_VIRGINIA: [
     ['USS RAVENNA', 'SSN-796'], ['USS MONTPELIER', 'SSN-802'],
   ],
-  CG_SLAVA: [['VOLNA', null], ['GROZNY', null]],
-  DDG_UDALOY: [['GROMKIY', null], ['BESSTRASHNY', null], ['ADMIRAL LEVCHENKO', null]],
-  FFG_STEREGUSHCHY: [['SMETLIVY', null], ['ZORKIY', null], ['DERZKIY', null], ['STOIKIY', null]],
-  SSGN_AKULA: [['B-471 KRASNODAR', null], ['B-448 TAMBOV', null]],
-  MPA_BEAR: [['MEDVED 04', null], ['MEDVED 07', null]],
-  BOMBER_BACKFIRE: [['RAIDER 1', null], ['RAIDER 2', null], ['RAIDER 3', null], ['RAIDER 4', null],
-    ['RAIDER 5', null], ['RAIDER 6', null], ['RAIDER 7', null], ['RAIDER 8', null]],
 };
+
+/*
+ * The opposing fleets are named from the database: every generated class
+ * carries the real hull names and pennant numbers of the ships in service, so
+ * the cruiser on the plot is MARSHAL USTINOV or NANCHANG rather than an invented
+ * word. Aircraft get the reporting name their side would be called over the net.
+ */
+export const HULL_NAMES = { ...GEN_HULL_NAMES, ...BLUE_HULL_NAMES };
+// American hulls are hailed with their prefix; the database stores the bare name.
+for (const [cls, pool] of Object.entries(GEN_HULL_NAMES)) {
+  const p = PLATFORMS[cls];
+  if (!p || p.nation !== 'US' || BLUE_HULL_NAMES[cls]) continue;
+  const prefix = p.auxiliary || /^T-/.test(p.type || '') ? 'USNS' : 'USS';
+  HULL_NAMES[cls] = pool.map(([name, hull]) => [`${prefix} ${name}`, hull]);
+}
 
 export const MERCHANT_NAMES = [
   'MV NORDIC AURORA', 'MV KESTREL TRADER', 'MV BALTIC PIONEER', 'MV STAR OF LEITH',
@@ -75,19 +88,89 @@ export const BLUE_CATALOGUE = [
   { cls: 'LPD', label: 'San Antonio LPD', role: 'HVU', max: 2, hint: 'The landing force. Cannot defend herself, cannot outrun anything.' },
   { cls: 'AOE', label: 'Lewis and Clark T-AKE', role: 'HVU', max: 2, hint: 'Replenishment. Without her you have four days of missiles and a parade.' },
   { cls: 'SSN_VIRGINIA', label: 'Virginia SSN', role: 'SUB', max: 2, hint: 'The unit they cannot find — and cannot be reached quickly either.' },
+  // The rest of the fleet, from the database.
+  ...[
+    ['US_CG_TICONDEROGA', 'Ticonderoga CG', 'ESCORT', 1, 2, 'The air-defence commander\'s ship: 122 cells and four illuminators. Old, and it shows in the engineering.'],
+    ['US_DDG_BURKE_III', 'Burke Flight III DDG', 'ESCORT', 1, 3, 'The newest destroyer. Her SPY-6 radar sees smaller things further out than anything else you have.'],
+    ['US_DDG_BURKE_I', 'Burke Flight I DDG', 'ESCORT', 1, 3, 'The original Aegis destroyer: 90 cells, a towed array, and no hangar.'],
+    ['US_DDG_ZUMWALT', 'Zumwalt DDG', 'ESCORT', 1, 2, 'Very hard to see on radar, 80 big cells, and no area air defence to speak of.'],
+    ['US_LCS_FREEDOM', 'Freedom LCS', 'ESCORT', 0, 3, 'Fast and lightly armed. A helicopter, a 57 mm gun and a point-defence launcher.'],
+    ['US_LCS_INDEPENDENCE', 'Independence LCS', 'ESCORT', 0, 3, 'Fast trimaran with eight Naval Strike Missiles and a big flight deck. Thin-skinned.'],
+    ['US_CVN_NIMITZ', 'Nimitz-class carrier', 'INNER', null, 2, 'The backbone of the carrier force. Steam catapults: a slightly slower deck than a Ford.'],
+    ['US_LHA_AMERICA', 'America LHA', 'HVU', null, 2, 'Big-deck amphibious flagship. Point defence only.'],
+    ['US_LHD_WASP', 'Wasp LHD', 'HVU', null, 2, 'Big-deck amphibious assault ship with a well deck. Point defence only.'],
+    ['US_LSD_WHIDBEY', 'Whidbey Island LSD', 'HVU', null, 2, 'Carries the landing craft. Slow, old and nearly unarmed.'],
+    ['US_TAO_LEWIS', 'John Lewis T-AO', 'HVU', null, 2, 'Fleet oiler, civilian-crewed. No weapons at all.'],
+    ['US_TAOE_SUPPLY', 'Supply T-AOE', 'HVU', null, 2, 'The one replenishment ship fast enough to keep up with a carrier.'],
+    ['US_SSN_VIRGINIA_V', 'Virginia Block V SSN', 'SUB', null, 2, 'A Virginia lengthened to carry 40 Tomahawks.'],
+    ['US_SSN_LA', 'Los Angeles SSN', 'SUB', null, 2, 'The Cold War attack boat, still most of the force. Louder than a Virginia.'],
+    ['US_SSN_SEAWOLF', 'Seawolf SSN', 'SUB', null, 1, 'The quietest and best-armed attack boat built: eight tubes, fifty weapons. There are three.'],
+  ].filter(([cls]) => PLATFORMS[cls]).map(([cls, label, role, screen, max, hint]) => ({
+    cls, label, role, max, ...(screen != null ? { screen } : {}), hint,
+  })),
 ];
 
-export const RED_CATALOGUE = [
-  { cls: 'CG_SLAVA', label: 'Slava-class CG', role: 'LEAD', max: 3, hint: 'Sixteen supersonic anti-ship missiles that outrange everything you own.' },
-  { cls: 'DDG_UDALOY', label: 'Udaloy DDG', role: 'ESCORT', max: 4, hint: 'ASW destroyer with a useful surface fit.' },
-  { cls: 'FFG_STEREGUSHCHY', label: 'Steregushchy FFG', role: 'ESCORT', max: 4, hint: 'Small, quiet, and carries Kh-35.' },
-];
+/**
+ * What the opposing navy can put in a surface action group.
+ *
+ * Built from the platform table rather than written out, because the list of
+ * real classes is whatever the database has produced. A cruiser is offered as
+ * the lead; everything else screens it.
+ */
+export function redCatalogue(nation) {
+  const lead = opfor(nation).roles.LEAD;
+  return classesFor(nation, 'surface').map((cls) => {
+    const p = PLATFORMS[cls];
+    const big = cls === lead || p.type === 'CG' || p.type === 'CGN' || p.type === 'CV';
+    return {
+      cls, label: shortName(cls), role: big ? 'LEAD' : 'ESCORT',
+      max: big ? 3 : 4, hint: firstSentence(p.role),
+    };
+  });
+}
 
-export const RED_OTHER = [
-  { key: 'subs', cls: 'SSGN_AKULA', label: 'Akula SSGN', max: 3, hint: 'Somewhere. That is the whole problem.' },
-  { key: 'mpa', cls: 'MPA_BEAR', label: 'Tu-142 Bear-F', max: 3, hint: 'Finds you, then tells everybody.' },
-  { key: 'bombers', cls: 'BOMBER_BACKFIRE', label: 'Tu-22M Backfire', max: 8, hint: 'The raid. Held at Volsk NAS until they have a targeting solution.' },
-];
+/**
+ * The longest reach of any class of one kind in a navy's catalogue: the figure to assume for a
+ * contact whose class is not yet known. `group` is 'surface', 'subs', 'mpa' or 'bombers';
+ * `category` is the weapon category ('ASM', 'SAM', 'TORPEDO').
+ */
+export function worstReach(nation, group, category = 'ASM') {
+  let best = null;
+  for (const cls of classesFor(nation, group)) {
+    for (const w of PLATFORMS[cls]?.weapons || []) {
+      const d = weapon(w.id);
+      if (d && d.category === category && (!best || d.range > best.range)) best = d;
+    }
+  }
+  return best;
+}
+
+/**
+ * Everything that is not in the surface group. Each row has a count and a
+ * CLASS, because "a submarine" is not one thing: a Kilo on batteries and a
+ * Yasen-M with forty cruise missiles are different missions.
+ */
+export function redOther(nation) {
+  const o = opfor(nation);
+  return [
+    { key: 'subs', clsKey: 'subCls', role: 'SUB', max: 3, options: classesFor(nation, 'subs'), dflt: o.roles.SUB },
+    { key: 'mpa', clsKey: 'mpaCls', role: 'MPA', max: 3, options: classesFor(nation, 'mpa'), dflt: o.roles.MPA },
+    { key: 'bombers', clsKey: 'bomberCls', role: 'BOMBER', max: 8, options: classesFor(nation, 'bombers'), dflt: o.roles.BOMBER },
+  ].map(r => ({ ...r, label: (cls) => shortName(cls), hint: (cls) => firstSentence(PLATFORMS[cls]?.role) }));
+}
+
+function firstSentence(t) {
+  // The database's role text is written for the manual; a pick-list wants one line. Take the first
+  // sentence, drop asides in brackets, and if it still runs on, stop at the last natural break.
+  const m = String(t || '').match(/^.*?[.!?](?=\s+[A-Z]|$)/);
+  let out = (m ? m[0] : String(t || '')).replace(/\s*\([^)]*\)/g, '').replace(/\s+,/g, ',');
+  if (out.length > 110) {
+    const head = out.slice(0, 110);
+    const cut = Math.max(head.indexOf(': '), head.indexOf('; '), head.indexOf(' — '));
+    out = cut > 30 ? head.slice(0, cut).replace(/[,:;\s]+$/, '') + '.' : head.replace(/\s+\S*$/, '') + ' …';
+  }
+  return out;
+}
 
 /**
  * How hot the engagement starts.
@@ -216,7 +299,7 @@ export function layoutBlue(counts, anchor) {
 export function layoutRed(counts, anchor) {
   const flat = [];
   for (const e of counts || []) {
-    if (!RED_CATALOGUE.find(c => c.cls === e.cls)) continue;
+    if (!PLATFORMS[e.cls]) continue;
     for (let i = 0; i < (e.n || 0); i++) flat.push(e.cls);
   }
   return flat.map((cls, i) => {

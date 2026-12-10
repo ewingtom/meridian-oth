@@ -1,0 +1,3194 @@
+{
+  "country": "RU",
+  "category": "weapons.strike",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_ASM_KH22",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "Kh-22 Burya (K-22 complex); Tu-22M3 variants Kh-22N / Kh-22NA / Kh-22NP",
+      "nato_name": "AS-4 Kitchen",
+      "display_name": "Kh-22 (AS-4 Kitchen)",
+      "export_name": null,
+      "variant_modelled": "Kh-22N conventional anti-ship round with active radar seeker, as carried by the Tu-22M3",
+      "variants_note": "Soviet-era family: Kh-22 (active radar anti-ship), Kh-22PSI (inertial, nuclear, area targets, adopted 1971), Kh-22P/MP/NP (passive radar-homing), Kh-22M/MA (1974), Kh-22N/NA/NP for the Tu-22M3 (1976). The \"A\" sub-variants are inertial with terrain-reference correction for fixed targets. The experimental K-22B reached about Mach 6 and 70 km altitude but was never produced. The Kh-32 (separate entry RU_ASM_KH32) is the modern rebuild in the same airframe.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 500,
+        "unit": "km",
+        "min": 350,
+        "max": 600,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "fas-as4",
+          "missilery-x22",
+          "wiki-kh22",
+          "twz-bomber-ops-2022",
+          "apa-regional-pgm"
+        ],
+        "note": "Maximum range from a high, fast launch on the high-altitude profile. FAS: 460-500 km. Missilery.info launch table: 400 km (launch at 10 km / 950 km/h), 500 km (12 km / 1,400 km/h), 550 km (14 km / 1,720 km/h), up to 600 km quoted for later variants. Wikipedia: 600 km for Kh-22M/MA. Kopp: 270-550 km depending on variant and launch conditions. Butowski (TWZ) credits only about 350 km (217 miles) and notes real launches against Ukraine were typically made 150-250 km from the target. On the low-altitude profile range falls to roughly 140-300 km (Missilery.info)."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No minimum range found in the sources consulted."
+      },
+      "speed_cruise_mach": {
+        "value": 3.5,
+        "unit": "mach",
+        "min": 3,
+        "max": 4.6,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "missilery-x22",
+          "twz-bomber-ops-2022",
+          "fas-as4",
+          "wiki-kh22"
+        ],
+        "note": "Missilery.info: Mach 3.5-4.6 across variants. Butowski (TWZ): Mach 3 in cruise. FAS: maximum 4,000 km/h (about Mach 3.7 at altitude). Wikipedia: about Mach 3.5 in the lower-altitude mode."
+      },
+      "speed_terminal_mach": {
+        "value": 4.6,
+        "unit": "mach",
+        "min": 4.15,
+        "max": 4.6,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-kh22",
+          "apa-regional-pgm",
+          "twz-bomber-ops-2022"
+        ],
+        "note": "Terminal dive speed. Wikipedia and Kopp: about Mach 4.6. Butowski (TWZ): Mach 4.15."
+      },
+      "flight_profile": {
+        "type": "high_dive",
+        "cruise_alt_m": {
+          "value": 24000,
+          "unit": "m",
+          "min": 22500,
+          "max": 27000,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "fas-as4",
+            "apa-regional-pgm",
+            "missilery-x22",
+            "wiki-kh22"
+          ],
+          "note": "High-altitude profile. FAS: ceiling 24,000 m. Kopp: cruise at 80,000 ft (about 24.4 km). Missilery.info: 22.5-25 km on the upper trajectory. Wikipedia: climbs to about 27,000 m."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not a sea-skimmer: the missile dives on the target from cruise altitude (Missilery.info gives a 30 degree dive angle)."
+        },
+        "note": "Two profiles. High: rocket climb to roughly 22-27 km, cruise, then a steep supersonic dive (about 30 degrees to the horizon per Missilery.info). Low: climb to about 12 km and a shallower dive at about Mach 3.5 (Wikipedia); from a low-level launch the missile levels at about 1,000 m and pops up near the target, with a sharp loss of range (Missilery.info). There is no sea-skimming phase."
+      },
+      "guidance": {
+        "midcourse": "inertial autopilot with radio altimeter; no satellite navigation",
+        "terminal": "active radar homing (anti-ship variants); passive radar homing on the P/MP/NP variants; inertial with terrain-reference correction on the nuclear/area-attack PSI/MA/NA variants",
+        "seeker_range_km": {
+          "value": 250,
+          "unit": "km",
+          "min": 250,
+          "max": 270,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "missilery-x22"
+          ],
+          "note": "Missilery.info gives a capture-and-track range of 250-270 km (target detection up to 340 km) against a cruiser-size target. This is a Soviet design value for the original Kh-22, whose seeker tracked the target continuously from before launch. The Kh-22N flown by the Tu-22M3 flies inertially and switches its active seeker on only in the final stage; the acquisition range in that mode is not published and is certainly much shorter."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "The original active seeker worked on a single fixed frequency with coarse resolution and could acquire only large radar targets (Missilery.info); that vulnerability to jamming is the stated reason for the Kh-32 programme (Wikipedia Kh-32). Wikipedia credits the Kh-22M/MA with a mid-course datalink, which no other source consulted confirms, so the missile is treated here as fire-and-forget: either locked on before launch (early variants) or flown inertially to a terminal seeker switch-on (Kh-22M/N). Against land targets the radar seeker locks onto whatever returns most strongly, which is why accuracy against cities is poor."
+      },
+      "warhead_kg": {
+        "value": 950,
+        "unit": "kg",
+        "min": 900,
+        "max": 1000,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-x22",
+          "fas-as4",
+          "wiki-kh22",
+          "apa-regional-pgm"
+        ],
+        "note": "Missilery.info: 930-950 kg combined shaped-charge/fragmentation warhead with about 500 kg of explosive. FAS and Wikipedia: 1,000 kg (Wikipedia 960 kg for Kh-22M). Kopp: 900 kg shaped charge."
+      },
+      "warhead_type": "HE shaped-charge / fragmentation (about 500 kg explosive fill); alternative thermonuclear warhead of 350 kt to 1 Mt on nuclear variants",
+      "launch_weight_kg": {
+        "value": 5780,
+        "unit": "kg",
+        "min": 5635,
+        "max": 6000,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-as4",
+          "wiki-kh22",
+          "missilery-x22"
+        ],
+        "note": "FAS: 5,780-6,000 kg. Wikipedia: 5,820 kg (5,780 kg for Kh-22M). Missilery.info: 5,635-5,780 kg, 5,900-6,000 kg for later variants."
+      },
+      "length_m": {
+        "value": 11.65,
+        "unit": "m",
+        "min": 11.3,
+        "max": 11.67,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kh22",
+          "missilery-x22",
+          "fas-as4"
+        ],
+        "note": "FAS gives 11.3-11.65 m; Missilery.info 11.65-11.67 m."
+      },
+      "diameter_m": {
+        "value": 0.92,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kh22",
+          "fas-as4",
+          "missilery-x22"
+        ]
+      },
+      "wingspan_m": {
+        "value": 3,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kh22",
+          "fas-as4",
+          "missilery-x22"
+        ]
+      },
+      "propulsion": "R-201-300 two-chamber liquid-fuel rocket (boost chamber about 8,460 kgf, sustain chamber about 1,400 kgf) burning TG-02 fuel and nitric-acid oxidiser, about 3 t of propellant",
+      "ioc_year": {
+        "value": 1968,
+        "unit": "year",
+        "min": 1967,
+        "max": 1968,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-kh22",
+          "missilery-x22"
+        ],
+        "note": "Wikipedia: entered service 1968. Missilery.info: state tests completed and adopted 1967; Kh-22M/MA adopted 1974; Tu-22M3 variants (Kh-22N/NA/NP) adopted 1976."
+      },
+      "rounds_per_aircraft": {
+        "value": 1,
+        "unit": "count",
+        "min": 1,
+        "max": 3,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-bomber-ops-2022",
+          "apa-regional-pgm",
+          "wiki-tu22m"
+        ],
+        "note": "Tu-22M3: normally one; two or three (fuselage station plus wing pylons) only at the expense of fuel and radius, and the Tu-22M3 has no in-flight refuelling (Butowski, TWZ). Kopp: up to three, typically one or two. Wikipedia: up to three Kh-22/Kh-32."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_BMR_TU22M3"
+      ],
+      "notes": "The classic Soviet \"carrier killer\": a six-tonne liquid-fuel missile built for regimental salvoes by Backfires against US carrier groups, with a warhead claimed to blow a hole 5 m across and 12 m deep in a large warship (Soviet test figure repeated by Kopp and Wikipedia). For a simulation its strengths are speed, a steep dive that defeats low-elevation point defences, and a very large warhead; its weaknesses are an obsolete fixed-frequency seeker that is easy to jam or decoy and sees only large radar targets, a large radar and infra-red signature in the high cruise, the need for the bomber or an off-board source to fix the target accurately before release (with its own radar the Tu-22M3 must close to within detection range of the ship, inside the reach of naval fighters, unless third-party targeting is available), and toxic hypergolic propellants that make ground handling slow and hazardous. Employment today is almost entirely against land targets in Ukraine, where the radar seeker makes it inaccurate: of two missiles fired at Kremenchuk on 27 June 2022 one hit a shopping mall and the other fell about 450 m away, and Butowski observed that it is impossible to know which large radar-reflective structure it will hit. Combat record (Wikipedia, citing Ukrainian and UK official statements): heavy use from May 2022 (Kremenchuk, Serhiivka, Dnipro 14 January 2023, Odesa July 2023); many missiles are thought to have failed from age; Ukraine claimed its first two Kh-22/32 shoot-downs only on 19 April 2024, and General Syrskyi stated in August 2024 that 2 of 362 Kh-22/32 fired (0.55%) had been intercepted, a rate that reflects how few defensive systems can engage a Mach 3-4 target diving from the stratosphere. Stocks are Soviet-era and ageing (Ukraine transferred 386 missiles to Russia; at least 1,000 of all variants were built). The launch fleet is the binding constraint: Tu-22M3 strength has fallen from about 60 airframes in 2022 through losses on the ground and in the air (Soltsy 2023, a shoot-down on 19 April 2024, at least four at Belaya on 1 June 2025, a crash on 15 June 2026), and Defense Express estimated only 9-10 operable aircraft in mid-2026 (an adversary estimate). Naval Aviation no longer owns the type: the Northern and Pacific Fleet Tu-22M3s passed to Long-Range Aviation in 2011. Nuclear variants exist and the Tu-22M3/Kh-22 remains on the FAS list of non-strategic nuclear delivery systems.",
+      "sources": [
+        "fas-as4",
+        "missilery-x22",
+        "wiki-kh22",
+        "twz-bomber-ops-2022",
+        "apa-regional-pgm",
+        "wiki-tu22m",
+        "wiki-kh32",
+        "bulletin-nn-russia-2026",
+        "euromaidan-tu22m3-2026",
+        "twz-spiderweb-bombers-2025"
+      ]
+    },
+    {
+      "id": "RU_ASM_KH32",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "Kh-32",
+      "nato_name": null,
+      "display_name": "Kh-32",
+      "export_name": null,
+      "variants_note": "Deep modernisation of the Kh-22 in an externally identical airframe: lighter warhead, larger tanks, more powerful engine, new jam-resistant seeker. No NATO reporting name was found in the sources consulted.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 1000,
+        "unit": "km",
+        "min": 600,
+        "max": 1000,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kh32",
+          "rbth-kh32-2016",
+          "euromaidan-kh32-intercept-2024",
+          "twz-bomber-ops-2022"
+        ],
+        "note": "Wikipedia and Euromaidan Press give 600-1,000 km; RBTH (Russian state media, 2016) gives up to 1,000 km. Butowski (TWZ) says only that range is \"about twice\" the Kh-22, which on his 350 km Kh-22 figure is about 700 km. All published figures trace to Russian press reporting; none is an official or independently measured value."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No minimum range published."
+      },
+      "speed_cruise_mach": {
+        "value": 4.1,
+        "unit": "mach",
+        "min": 3.5,
+        "max": 4.6,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kh22",
+          "wiki-kh32",
+          "euromaidan-kh32-intercept-2024"
+        ],
+        "note": "Wikipedia (Kh-22 article): at least 5,000 km/h (Mach 4.1). Wikipedia (Kh-32 article) and Euromaidan Press: Mach 3.5-4.6."
+      },
+      "speed_terminal_mach": {
+        "value": 5,
+        "unit": "mach",
+        "min": 4.6,
+        "max": 5,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kh22",
+          "rbth-kh32-2016"
+        ],
+        "note": "Wikipedia (Kh-22 article variant list): Mach 5. RBTH: the diving missile exceeds 5,400 km/h (about Mach 5 at stratospheric altitude). Russian-press figures, unverified."
+      },
+      "flight_profile": {
+        "type": "high_dive",
+        "cruise_alt_m": {
+          "value": 40000,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-kh32",
+            "wiki-kh22",
+            "rbth-kh32-2016"
+          ],
+          "note": "Wikipedia: flight ceiling 40,000 m, climbs to 40 km, levels off and then dives steeply. RBTH: up to 130,000 ft. A claim originating in Russian media; rests on reliability-C sources only."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Steep dive from cruise altitude; no sea-skimming phase."
+        },
+        "note": "Climb to the stratosphere (claimed 40 km), cruise, then a steep dive onto the target. The cruise altitude is above the engagement ceiling claimed for most naval SAMs, which is the point of the design; the terminal dive is still within the envelope of upper-tier interceptors."
+      },
+      "guidance": {
+        "midcourse": "inertial with radio-command correction and terrain-reference; reported not to depend on GPS/GLONASS",
+        "terminal": "active radar homing (new jam-resistant seeker replacing the fixed-frequency Kh-22 unit)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No seeker range published."
+        },
+        "datalink": true,
+        "salvo_cooperation": "None published.",
+        "note": "Euromaidan Press describes a jam-resistant radar-inertial system with radio command correction and terrain contour matching; RBTH says guidance is inertial plus a radar homing head and is independent of satellite navigation. \"datalink\": true reflects the reported radio-command correction and is low confidence. Butowski notes the seeker radome is shorter than the Kh-22 cone, the only external difference."
+      },
+      "warhead_kg": {
+        "value": 500,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kh32",
+          "rbth-kh32-2016",
+          "wiki-kh22"
+        ],
+        "note": "Warhead halved relative to the Kh-22 to make room for fuel. RBTH says nuclear or conventional. Reliability-C sources only."
+      },
+      "warhead_type": "HE; nuclear option reported by Russian media",
+      "launch_weight_kg": {
+        "value": 6000,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "rbth-kh32-2016"
+        ],
+        "note": "RBTH: each missile weighs about six tons. No precise figure published; the airframe is that of the Kh-22 (5,780-6,000 kg)."
+      },
+      "length_m": {
+        "value": 11.65,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kh22",
+          "wiki-kh32"
+        ],
+        "note": "Not separately published. The figure is the Kh-22 length (Wikipedia, Kh-22 article: 11.65 m). It is applied because the Wikipedia Kh-32 article states the Kh-32 'uses the same body as the Kh-22 with externally identical dimensions' (a statement tagged there as needing a citation); that article gives no dimensions of its own."
+      },
+      "diameter_m": {
+        "value": 0.92,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kh22",
+          "wiki-kh32"
+        ],
+        "note": "Not separately published. Kh-22 body diameter (Wikipedia, Kh-22 article: 92 cm), applied on the strength of the Wikipedia Kh-32 article's uncited statement that the two missiles share an externally identical body."
+      },
+      "ioc_year": {
+        "value": 2016,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kh32",
+          "euromaidan-kh32-intercept-2024"
+        ],
+        "note": "Accepted into service in 2016 per Wikipedia (flagged there as needing a citation) and Euromaidan Press (\"late 2016\"). Development began in the late 1980s, first tests 1998, resumed 2008, flight tests July 2013."
+      },
+      "rounds_per_aircraft": {
+        "value": 2,
+        "unit": "count",
+        "min": 1,
+        "max": 3,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rbth-kh32-2016",
+          "wiki-tu22m"
+        ],
+        "note": "RBTH: two per bomber. Wikipedia lists up to three Kh-22/Kh-32 on the Tu-22M3."
+      },
+      "status": "limited service",
+      "carried_by": [
+        "RU_BMR_TU22M3"
+      ],
+      "notes": "The Kh-32 is what the Kh-22 should have become: the same six-tonne liquid-fuel airframe with half the warhead, roughly double the range, a 40 km cruise altitude and a frequency-agile seeker intended to survive the jamming that would blind the original. Russian sources present it as immune to interception (RBTH quoted an industry source claiming that neither S-400 nor Patriot could detect it on approach), which is marketing rather than evidence: Ukraine reported shooting down two Kh-22/32 on 19 April 2024, and wreckage photographed afterwards was identified as a Kh-32 built in the third quarter of 2023 with fragment damage from a SAM. The 2023 build date shows the missile is in low-rate production. Butowski (TWZ) estimated stocks of roughly 100-150 at the start of the 2022 invasion. Both aircraft availability and inventory are limiting: the Kh-32 was meant for the Tu-22M3M upgrade, of which only two had been delivered (2018 and 2023) against a plan for 30 (Nuclear Notebook 2026), though its wartime use implies that more aircraft than those two can fire it (an inference, not a sourced statement), and the operable Tu-22M3 fleet had shrunk to perhaps 9-10 aircraft by mid-2026 (Defense Express estimate). For simulation purposes: treat the seeker as modern and hard to jam, keep the weakness that the launching bomber needs targeting good enough to put the missile within seeker range of a moving ship at 600-1,000 km (in practice off-board targeting), and note that every performance figure here is a Russian-press claim held at low confidence.",
+      "sources": [
+        "wiki-kh32",
+        "wiki-kh22",
+        "rbth-kh32-2016",
+        "euromaidan-kh32-intercept-2024",
+        "twz-bomber-ops-2022",
+        "bulletin-nn-russia-2026",
+        "wiki-tu22m",
+        "euromaidan-tu22m3-2026"
+      ]
+    },
+    {
+      "id": "RU_ASM_KH31",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "Kh-31A / Kh-31AD (anti-ship) and Kh-31P / Kh-31PD / Kh-31PK (anti-radiation)",
+      "nato_name": "AS-17 Krypton",
+      "display_name": "Kh-31A/AD and Kh-31P/PD (AS-17 Krypton)",
+      "export_name": "Kh-31A / Kh-31AD / Kh-31P / Kh-31PD (exported under the same names; KR-1 for China)",
+      "variant_modelled": "Top-level figures are for the Kh-31AD anti-ship missile (current production); the \"variants\" block gives the Kh-31A, Kh-31P and Kh-31PD separately.",
+      "variants_note": "One ramjet airframe, two seeker families. Kh-31A (1989): active radar anti-ship, 4.7 m, 610 kg, 50-70 km. Kh-31AD (series production from 2013): stretched to 5.34 m, 715 kg, 110 kg warhead, 120-160 km. Kh-31P (1988): passive anti-radiation, 110 km, interchangeable band-specific seekers. Kh-31PD (series production from 2012): stretched, wide-band seeker, 180-250 km. Kh-31PK: Kh-31P with proximity fuze. MA-31 was the US Navy target drone bought from Russia in the 1990s.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 160,
+        "unit": "km",
+        "min": 120,
+        "max": 160,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-x31a"
+        ],
+        "note": "Kh-31AD: 120-160 km (manufacturer figure as relayed by Missilery.info; the spread reflects launch altitude and speed). Wikipedia gives no Kh-31AD range (its 120-160 km figure is for the Kh-31PK) and is not cited for this datum. The older Kh-31A reaches 70 km against a destroyer-size target from a 15 km launch altitude, 50 km from 10 km, and only 25 km against a missile boat (Missilery.info)."
+      },
+      "min_range_km": {
+        "value": 7.5,
+        "unit": "km",
+        "min": 5,
+        "max": 7.5,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-kh31",
+          "missilery-x31a"
+        ],
+        "note": "Kh-31A: 7.5 km (Wikipedia), 5-7 km (Missilery.info). Not published for the Kh-31AD."
+      },
+      "speed_cruise_mach": {
+        "value": 2.1,
+        "unit": "mach",
+        "min": 1.8,
+        "max": 3.5,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "missilery-x31a",
+          "wiki-kh31",
+          "apa-regional-pgm"
+        ],
+        "note": "No Kh-31AD speed is published; all figures are Kh-31A or MA-31 derived. Average flight speed 600-700 m/s and maximum 1,000 m/s (Missilery.info, unassigned to variant; Wikipedia gives 2,160-2,520 km/h for the Kh-31A/P), i.e. roughly Mach 1.8-2.1 at low altitude; the Mach value is a conversion. The max of 3.5 is the US Navy MA-31 target drone at 15,000 m (Wikipedia), Mach 2.7 at low level; Kopp gives Mach 2.7 at sea level and Mach 4.5 at altitude. Confidence lowered to low 2026-12-08 after judge audit."
+      },
+      "speed_terminal_mach": {
+        "value": 2.7,
+        "unit": "mach",
+        "min": 2,
+        "max": 2.9,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kh31",
+          "apa-regional-pgm",
+          "missilery-x31a"
+        ],
+        "note": "No Kh-31AD terminal speed is published; derived from the Kh-31A/MA-31. Low-level speed: Mach 2.7 for the MA-31 target drone (Wikipedia) and at sea level per Kopp. Missilery.info maximum of 1,000 m/s (unassigned to variant) is about Mach 2.9 at sea level. Confidence lowered to low 2026-12-08 after judge audit."
+      },
+      "flight_profile": {
+        "type": "hi_lo",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Cruise altitude not published. Launch altitude is 100 m to 15,000 m and range depends strongly on it."
+        },
+        "terminal_alt_m": {
+          "value": 100,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "missilery-x31a"
+          ],
+          "note": "Missilery.info: the missile reaches the seeker acquisition point about 7.5 km from the target at about 100 m altitude, then performs a pop-up (\"jump\") manoeuvre after lock-on so as not to arrive at a grazing angle. Wikipedia describes the Kh-31A as sea-skimming on approach without giving a height."
+        },
+        "note": "Anti-ship rounds: a solid booster accelerates the missile to about Mach 1.8, the kerosene ramjet takes over, the missile descends to low level for the run-in and makes a terminal pop-up. Anti-radiation rounds stay high throughout: a programmed climb, then a dive on the emitter once the seeker sight angle is reached."
+      },
+      "guidance": {
+        "midcourse": "inertial (autonomous fly-out to the seeker acquisition point)",
+        "terminal": "active radar (Kh-31A/AD; seeker rendered \"ARS-31\" on Missilery.info, usually written ARGS-31); passive radar-homing (Kh-31P/PD/PK)",
+        "seeker_range_km": {
+          "value": 20,
+          "unit": "km",
+          "min": 7,
+          "max": 20,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-x31a"
+          ],
+          "note": "Kh-31A active seeker: locks on autonomously at 7-20 km from the target; field of view +/-27 degrees in azimuth, +10 to -20 degrees in elevation (Missilery.info)."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "Anti-radiation seekers: the Kh-31P uses the L-111E family of interferometer seekers, three interchangeable units each covering part of the threat band (Wikipedia, Kopp; Missilery.info names the PRGS-4/5/6 series); the Kh-31PD has a single wide-band seeker (L-112E per Missilery.info; Wikipedia attributes an L-130 multi-band seeker to the Kh-31PM). Design targets were Patriot, Improved Hawk and Nike Hercules radars. The passive seeker can be locked before launch (target within +/-15 degrees) or acquire after launch (+/-30 degrees)."
+      },
+      "warhead_kg": {
+        "value": 110,
+        "unit": "kg",
+        "min": 87,
+        "max": 110,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-x31a",
+          "missilery-x31p"
+        ],
+        "note": "Kh-31AD and Kh-31PD: 110 kg. Kh-31A: 94 kg penetrating (Wikipedia; 90-95.9 kg Missilery.info). Kh-31P: 87 kg (Wikipedia; 87-90 kg Missilery.info)."
+      },
+      "warhead_type": "HE penetrating (Kh-31A/AD); HE fragmentation (Kh-31P), cassette-type universal warhead (Kh-31PD)",
+      "launch_weight_kg": {
+        "value": 715,
+        "unit": "kg",
+        "min": 600,
+        "max": 715,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-x31a",
+          "missilery-x31p"
+        ],
+        "note": "Kh-31AD/PD: 715 kg. Kh-31A: 610 kg; Kh-31P: 600 kg (Wikipedia, Missilery.info)."
+      },
+      "length_m": {
+        "value": 5.34,
+        "unit": "m",
+        "min": 4.7,
+        "max": 5.34,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-x31a",
+          "missilery-x31p",
+          "wiki-kh31"
+        ],
+        "note": "Kh-31AD/PD: 5.34 m (Wikipedia rounds to 5.3 m). Kh-31A/P: 4.7 m."
+      },
+      "diameter_m": {
+        "value": 0.36,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-x31a",
+          "wiki-kh31"
+        ]
+      },
+      "ioc_year": {
+        "value": 1989,
+        "unit": "year",
+        "min": 1988,
+        "max": 1989,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-kh31",
+          "missilery-x31p"
+        ],
+        "note": "Kh-31P entered Soviet service in 1988 (recommended for service after state tests ended in March 1988; series production from 1987) and the Kh-31A in 1989. Kh-31PD in series production from 2012, Kh-31AD from 2013 (Wikipedia)."
+      },
+      "variants": [
+        {
+          "name": "Kh-31A",
+          "role": "anti-ship, active radar",
+          "range_km": {
+            "value": 70,
+            "unit": "km",
+            "min": 25,
+            "max": 70,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-kh31",
+              "missilery-x31a"
+            ],
+            "note": "70 km against a destroyer from 15 km launch altitude; 50 km from 10 km; 25 km against a missile boat."
+          },
+          "warhead_kg": {
+            "value": 94,
+            "unit": "kg",
+            "min": 90,
+            "max": 95.9,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-kh31",
+              "missilery-x31a"
+            ],
+            "note": "Missilery.info: 90-95.9 kg."
+          },
+          "launch_weight_kg": {
+            "value": 610,
+            "unit": "kg",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "wiki-kh31",
+              "missilery-x31a"
+            ]
+          },
+          "length_m": {
+            "value": 4.7,
+            "unit": "m",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "wiki-kh31",
+              "missilery-x31a"
+            ]
+          }
+        },
+        {
+          "name": "Kh-31AD",
+          "role": "anti-ship, active radar, extended range",
+          "range_km": {
+            "value": 160,
+            "unit": "km",
+            "min": 120,
+            "max": 160,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-x31a"
+            ],
+            "note": "Quoted as 120-160 km."
+          },
+          "warhead_kg": {
+            "value": 110,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-x31a"
+            ]
+          },
+          "launch_weight_kg": {
+            "value": 715,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-x31a"
+            ]
+          },
+          "length_m": {
+            "value": 5.34,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-x31a"
+            ]
+          }
+        },
+        {
+          "name": "Kh-31P",
+          "role": "anti-radiation, passive",
+          "range_km": {
+            "value": 110,
+            "unit": "km",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "wiki-kh31",
+              "missilery-x31p"
+            ]
+          },
+          "min_range_km": {
+            "value": 15,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-x31p"
+            ]
+          },
+          "warhead_kg": {
+            "value": 87,
+            "unit": "kg",
+            "min": 87,
+            "max": 90,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-kh31",
+              "missilery-x31p"
+            ],
+            "note": "Missilery.info: 87-90 kg."
+          },
+          "launch_weight_kg": {
+            "value": 600,
+            "unit": "kg",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "wiki-kh31",
+              "missilery-x31p"
+            ]
+          },
+          "length_m": {
+            "value": 4.7,
+            "unit": "m",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "wiki-kh31",
+              "missilery-x31p"
+            ]
+          }
+        },
+        {
+          "name": "Kh-31PD",
+          "role": "anti-radiation, passive wide-band, extended range",
+          "range_km": {
+            "value": 250,
+            "unit": "km",
+            "min": 180,
+            "max": 250,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-x31p"
+            ],
+            "note": "Quoted as 180-250 km depending on launch altitude and speed."
+          },
+          "min_range_km": {
+            "value": 15,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-x31p"
+            ]
+          },
+          "warhead_kg": {
+            "value": 110,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-x31p"
+            ]
+          },
+          "launch_weight_kg": {
+            "value": 715,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-x31p"
+            ]
+          },
+          "length_m": {
+            "value": 5.34,
+            "unit": "m",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-x31p"
+            ]
+          }
+        }
+      ],
+      "status": "operational",
+      "carried_by": [
+        "RU_FTR_SU30SM",
+        "RU_FTR_SU35S",
+        "RU_STK_SU34",
+        "RU_STK_SU24M",
+        "RU_FTR_MIG29K"
+      ],
+      "notes": "The standard supersonic tactical missile of Russian fighter-bombers, and the roster entry covers two different weapons that share an airframe. As an anti-ship missile the Kh-31A/AD is fast but light: the manufacturer rates it against ships up to destroyer size (4,500 t) and estimates an average of two hits to disable a destroyer and one for a missile boat (Missilery.info), so it is a frigate-and-below weapon that needs several hits on anything larger. The original Kh-31A is short-ranged (50-70 km from high altitude, far less from low level or against small targets) and its seeker only acquires at 7-20 km, so the launch aircraft has to come well inside the envelope of any area-defence SAM; the AD roughly doubles the reach. Speed is the defence problem: about Mach 2-2.7 on a low run-in with a terminal pop-up, which is why the US Navy bought the airframe as the MA-31 threat-representative target. As an anti-radiation missile the Kh-31P/PD is the main Russian SEAD weapon: RUSI records Su-30SM and Su-35S regularly firing Kh-31P and Kh-58 at Ukrainian SAM radars, and Ukrainian sources credit the two types with destroying some Osa and Buk systems; a Su-34 is reported to have used Kh-31P against a Georgian radar near Gori in August 2008. Anti-ship combat record: on 3 March 2022 a Kh-31 fired by a Russian aircraft sank the Ukrainian patrol vessel Sloviansk (Wikipedia, citing The Maritime Executive). Carriage: Missilery.info lists the Su-30MK family, Su-35, MiG-29K/KUB and MiG-35; Wikipedia adds Su-34, Su-24M, Su-27SM and Su-25, and lists the Su-33 for the Kh-31A, which is not reflected here because the Su-33 has no documented operational anti-ship missile fit. Kopp gives up to six rounds on a Su-30MK. Russia took delivery of 222 missiles in 2009-10 (Wikipedia); wartime production figures were not found. Soft-kill is relevant: the active seeker acquires late (7-20 km) within a narrow basket (+/-27 degrees).",
+      "sources": [
+        "wiki-kh31",
+        "missilery-x31a",
+        "missilery-x31p",
+        "apa-regional-pgm",
+        "rusi-air-war-2022"
+      ]
+    },
+    {
+      "id": "RU_ASM_KH59MK",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "Kh-59MK (anti-ship derivative of the Kh-59M Ovod-M)",
+      "nato_name": "AS-18 Kazoo (reporting name of the Kh-59M family)",
+      "display_name": "Kh-59MK (AS-18 Kazoo)",
+      "export_name": "Kh-59MK",
+      "variants_note": "Kh-59 Ovod (AS-13 Kingbolt, TV-guided, rocket) -> Kh-59M Ovod-M (AS-18 Kazoo, turbojet, TV command guidance with datalink pod, 115 km) -> Kh-59MK (active-radar anti-ship, 285 km, no datalink pod needed) -> Kh-59MK2 (land attack, 285-290 km; Wikipedia lists the Su-57 as its launch platform) -> Kh-69. The roster entry is the anti-ship MK.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 285,
+        "unit": "km",
+        "min": 145,
+        "max": 285,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-x59mk",
+          "armyrec-kh59mk-china-2016",
+          "wiki-kh59"
+        ],
+        "note": "Manufacturer figure against a destroyer/cruiser-size target. Against a boat-size target (radar cross-section about 300 m2) the maximum is 145 km (Missilery.info), limited by seeker acquisition."
+      },
+      "min_range_km": {
+        "value": 5,
+        "unit": "km",
+        "min": 5,
+        "max": 25,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "missilery-x59mk"
+        ],
+        "note": "Missilery.info table gives 5-25 km; the column assignment on the page is ambiguous."
+      },
+      "speed_cruise_mach": {
+        "value": 0.85,
+        "unit": "mach",
+        "min": 0.72,
+        "max": 0.9,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-x59mk",
+          "armyrec-kh59mk-china-2016",
+          "wiki-kh59"
+        ],
+        "note": "Missilery.info: 900-1,050 km/h (about Mach 0.73-0.86 at sea level; the Mach value is a conversion of the upper figure). Navy Recognition: maximum Mach 0.9. Wikipedia (Kh-59 family): Mach 0.72-0.88."
+      },
+      "speed_terminal_mach": {
+        "value": 0.85,
+        "unit": "mach",
+        "min": 0.72,
+        "max": 0.9,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-x59mk",
+          "wiki-kh59"
+        ],
+        "note": "Subsonic throughout; no terminal sprint. Same basis as the cruise figure."
+      },
+      "flight_profile": {
+        "type": "sea_skimming",
+        "cruise_alt_m": {
+          "value": 15,
+          "unit": "m",
+          "min": 7,
+          "max": 15,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-x59mk",
+            "wiki-kh59"
+          ],
+          "note": "Missilery.info: 10-15 m in cruise. Wikipedia gives about 7 m over water for the Kh-59M family."
+        },
+        "terminal_alt_m": {
+          "value": 7,
+          "unit": "m",
+          "min": 4,
+          "max": 7,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-x59mk"
+          ],
+          "note": "Missilery.info: 4-7 m near the target."
+        },
+        "note": "Low-altitude subsonic sea-skimmer for the whole flight (lo-lo). Launch envelope for the family is 200 m to 11 km altitude at 600-1,000 km/h (Wikipedia)."
+      },
+      "guidance": {
+        "midcourse": "inertial",
+        "terminal": "active radar (ARGS-59E)",
+        "seeker_range_km": {
+          "value": 25,
+          "unit": "km",
+          "min": 15,
+          "max": 25,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-x59mk"
+          ],
+          "note": "ARGS-59E detection range: 25 km against a destroyer-type target (radar cross-section above 5,000 m2), 15 km against a boat-type target (above 300 m2). Scan +/-45 degrees in azimuth, +10 to -20 degrees in elevation."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "Fire-and-forget, unlike the TV-guided Kh-59M, which needs a datalink pod on the launch aircraft and an operator in the loop. With a 15-25 km seeker and no mid-course update, a 285 km shot at a moving ship depends on accurate targeting at launch."
+      },
+      "warhead_kg": {
+        "value": 320,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-x59mk",
+          "armyrec-kh59mk-china-2016",
+          "wiki-kh59"
+        ]
+      },
+      "warhead_type": "HE penetrating with delay fuze",
+      "launch_weight_kg": {
+        "value": 930,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-x59mk",
+          "wiki-kh59"
+        ],
+        "note": "Missilery.info: not more than 930 kg. Kopp gives 920 kg for the Kh-59M family."
+      },
+      "length_m": {
+        "value": 5.7,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-x59mk",
+          "wiki-kh59"
+        ]
+      },
+      "diameter_m": {
+        "value": 0.38,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-x59mk",
+          "wiki-kh59"
+        ],
+        "note": "Main body 0.38 m; 0.42 m at the seeker section (Missilery.info)."
+      },
+      "wingspan_m": {
+        "value": 1.3,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-x59mk",
+          "wiki-kh59"
+        ]
+      },
+      "propulsion": "36MT small turbofan (450 kgf static thrust) carried under the body; the Kh-59M family retains a solid booster (Wikipedia)",
+      "ioc_year": {
+        "value": 2008,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "armyrec-kh59mk-china-2016",
+          "missilery-x59mk"
+        ],
+        "note": "Not a Russian service-entry date. 2008 is the start of export deliveries to China for the PLAN Su-30MK2 (SIPRI data relayed by Navy Recognition; about 200 Kh-59MK/MK2 by end-2015). First shown at MAKS-2001 (Missilery.info). No Russian service-entry date was found, and no source opened documents Russian service. Revised 2026-12-08 after judge audit (estimate flag set; previously estimate=false)."
+      },
+      "status": "export only (China, Su-30MK2, from 2008); Russian service unconfirmed",
+      "carried_by": [
+        "RU_FTR_SU30SM",
+        "RU_STK_SU34",
+        "RU_STK_SU24M"
+      ],
+      "notes": "A heavyweight subsonic anti-ship missile for the Su-30 family: a 320 kg penetrating warhead, twice that of the Kh-35 and three times the Kh-31, on a 285 km sea-skimming profile. It was developed to arm Chinese naval Su-30MK2s, and China received about 200 Kh-59MK/MK2 between 2008 and 2015. No source opened for this task documents the anti-ship Kh-59MK in Russian operational service; Russian units use the land-attack members of the family instead (RUSI records the Su-34 fleet regularly firing Kh-59 at fixed targets in Ukraine; Kh-59M strikes are documented from April 2022), so the status records export service only. CARRIED_BY CAVEAT: the carrier list is not a documented Russian fit; it lists Russian aircraft that are Kh-59-family shooters or that the manufacturer associates with the missile (\"part of the armament of Su-30 type aircraft systems\" per Missilery.info; Su-34 per RUSI for land-attack Kh-59s; Su-24M per Wikipedia for the Kh-59/59M). It is kept so that scenarios can model a hypothetical Russian Kh-59MK fit, not as evidence that one exists. A scenario designer should treat Russian Naval Aviation use of the Kh-59MK as a plausible option, not an established fit; the Kh-35U and Kh-31A/AD are the documented Russian air-launched anti-ship weapons. Limitations: subsonic with no terminal manoeuvre claims, a short-ranged seeker, and at 930 kg only two can sensibly be carried by a fighter (Kopp gives two on wing stations for the Kh-59M on the Su-30MK).",
+      "sources": [
+        "missilery-x59mk",
+        "armyrec-kh59mk-china-2016",
+        "wiki-kh59",
+        "apa-regional-pgm",
+        "rusi-air-war-2022"
+      ]
+    },
+    {
+      "id": "RU_ALBM_KINZHAL",
+      "country": "RU",
+      "category": "ASBM",
+      "designation": "Kh-47M2 Kinzhal (9-A-7760 complex; missile 9-S-7760)",
+      "nato_name": "AS-24 Killjoy",
+      "display_name": "Kh-47M2 Kinzhal",
+      "export_name": null,
+      "variants_note": "Air-launched derivative of the 9M723 ballistic missile of the Iskander-M system with a modified guidance section. Carried by the MiG-31K and the upgraded MiG-31I; carriage by the Tu-22M3M (up to four claimed) and Su-34 is reported or planned but unconfirmed in service.",
+      "category_note": "The schema has no air-launched ballistic missile category. ASBM is used because Russia claims an anti-ship role; almost all real use has been against fixed land targets.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 2000,
+        "unit": "km",
+        "min": 460,
+        "max": 2000,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "csis-mt-kinzhal",
+          "crs-r45811",
+          "bulletin-nn-russia-2026",
+          "wiki-kinzhal",
+          "twz-bomber-ops-2022"
+        ],
+        "note": "Russian-declared reach of the MiG-31K plus missile. CSIS: 1,500-2,000 km; CRS: up to 1,200 miles (about 1,930 km) when launched from the MiG-31, noting the claims are not publicly verified by US intelligence; Nuclear Notebook: up to 2,000 km from the MiG-31K and up to 3,000 km from the Tu-22M3. Wikipedia states that the 2,000 km figure includes the range of the launch aircraft and estimates the missile itself at 460-480 km after release, similar to Iskander. Do not add the full 2,000 km to the aircraft radius; see range_after_release_km."
+      },
+      "range_after_release_km": {
+        "value": 480,
+        "unit": "km",
+        "min": 300,
+        "max": 1000,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kinzhal",
+          "twz-bomber-ops-2022"
+        ],
+        "note": "Missile fly-out distance after release, the figure a simulation should apply from the launch point. Value: the independent estimate of 460-480 km relayed by Wikipedia (similar to Iskander), taken at its upper end. Min: launches from the airspace over Crimea at 186-249 miles (about 300-400 km) from the target (Butowski, TWZ). Max: the Russian MoD claim of a strike on Delatyn in March 2022 from 'more than 1,000 km' (TWZ); this is a launch-distance claim, unverified, and should not be used as the planning value. No authoritative figure exists. Revised 2026-12-08 after judge audit (previously 1,000 km)."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No minimum range published."
+      },
+      "speed_cruise_mach": {
+        "value": 5.5,
+        "unit": "mach",
+        "min": 4,
+        "max": 10,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "militarnyi-missile-costs-2025",
+          "csis-mt-kinzhal",
+          "wiki-kinzhal",
+          "crs-r45811"
+        ],
+        "note": "Mid-course (manoeuvring-phase) speed. Militarnyi: about Mach 5.5 in the manoeuvring part of the path, roughly halving on approach to the target. CSIS: rapidly accelerates to Mach 4 after launch and 'may reach' up to Mach 10. Mach 10 (CSIS, Wikipedia, CRS relaying Russian media) is a claimed peak, not a sustained cruise speed, and is kept only as the max. Revised 2026-12-08 after judge audit (previously 10)."
+      },
+      "speed_terminal_mach": {
+        "value": 3.6,
+        "unit": "mach",
+        "min": 3.6,
+        "max": 5.5,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-kinzhal",
+          "militarnyi-missile-costs-2025"
+        ],
+        "note": "A Ukrainian Patriot operator stated that an intercepted missile was flying at about 1,240 m/s (Mach 3.6) (via Wikipedia). Militarnyi: about Mach 5.5 in the manoeuvring phase, roughly halving near the target. The terminal phase is therefore supersonic to low-hypersonic, not Mach 10."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Apogee not published."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Steep ballistic descent; not applicable."
+        },
+        "note": "Released at high altitude and supersonic speed from the MiG-31K, then a depressed quasi-ballistic trajectory. The UK Parliamentary Office of Science and Technology (relayed by Wikipedia) describes it as capable of limited manoeuvres on a quasi-ballistic trajectory; CSIS notes an erratic trajectory and high manoeuvrability claims. The US Defense Intelligence Agency reported a terminal-phase manoeuvring upgrade in spring 2025 (via Wikipedia). It is a manoeuvring ballistic missile, not a hypersonic glide vehicle or cruise missile (CRS)."
+      },
+      "guidance": {
+        "midcourse": "inertial with satellite navigation and mid-course update",
+        "terminal": "not publicly established; inertial/satellite against fixed targets, with a terminal seeker for moving targets claimed but unverified",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No seeker is confirmed, so no range can be given."
+        },
+        "datalink": true,
+        "salvo_cooperation": "None published.",
+        "note": "CSIS does not specify the guidance. Wikipedia lists INS with mid-course update and Russian claims (October 2023) of in-flight retargeting; \"datalink\": true reflects those claims at low confidence. CRS records that the missile is \"reportedly\" capable of striking both ground and naval targets, and that such claims have not been publicly verified. No test against a moving ship has been documented in the sources consulted."
+      },
+      "warhead_kg": {
+        "value": 480,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-kinzhal",
+          "militarnyi-missile-costs-2025"
+        ],
+        "note": "CSIS: 480 kg payload. Militarnyi gives 480 kg for the parent 9M723 and describes the Kinzhal warhead as an all-titanium penetrator."
+      },
+      "warhead_type": "conventional HE / penetrator, or nuclear (dual-capable; Wikipedia gives a 5-50 kt low-yield option)",
+      "launch_weight_kg": {
+        "value": 4300,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-kinzhal",
+          "wiki-kinzhal"
+        ],
+        "note": "CSIS: approximately 4,300 kg (one report)."
+      },
+      "length_m": {
+        "value": 8,
+        "unit": "m",
+        "min": 7.2,
+        "max": 8,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "csis-mt-kinzhal",
+          "wiki-kinzhal"
+        ],
+        "note": "CSIS: 8.0 m. Wikipedia: 7.2 m (estimated)."
+      },
+      "diameter_m": {
+        "value": 1,
+        "unit": "m",
+        "min": 1,
+        "max": 1.2,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "csis-mt-kinzhal",
+          "wiki-kinzhal"
+        ],
+        "note": "CSIS: 1.0 m. Wikipedia: 1.2 m (estimated)."
+      },
+      "ioc_year": {
+        "value": 2017,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-kinzhal",
+          "wiki-kinzhal"
+        ],
+        "note": "Experimental combat duty in the Southern Military District from December 2017."
+      },
+      "rounds_per_aircraft": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-mig31",
+          "bulletin-nn-russia-2026"
+        ],
+        "note": "One per MiG-31K (two aircraft each carried one during Zapad in September 2025). Up to four claimed for the Tu-22M3M by Russian state media, which the Nuclear Notebook says remains to be seen."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FTR_MIG31"
+      ],
+      "notes": "Marketed by Russia as an unstoppable hypersonic carrier-killer; the evidence supports a fast, hard-to-intercept air-launched Iskander with an unproven anti-ship capability. What is solid: it is operational, dual-capable, carried one at a time by a dedicated MiG-31K/I that gives up its air-to-air role and therefore needs fighter escort (Nuclear Notebook), and it has been used in combat since 18 March 2022 (Deliatyn depot). What is contested: range (the 2,000 km figure almost certainly includes the aircraft radius), speed (Mach 10 is a peak claim; observed terminal speeds are nearer Mach 3.6-5.5) and above all terminal guidance against moving ships, for which there is no public test evidence. Interceptability: the first Patriot interception was on 4 May 2023 over Kyiv (confirmed by the Pentagon), and Ukraine claimed six of six on 16 May 2023 (disputed by Russia; a Patriot battery was damaged). It is thus within the envelope of PAC-3 class defences, and by inference (not a sourced statement) of naval terminal-phase ballistic-missile-defence interceptors, but Wikipedia relays a Financial Times report (October 2025) that Ukrainian interception rates against Russian ballistic missiles fell from 37% in August to 6% in September 2025 after Russian manoeuvre and trajectory upgrades, so a simulation should model a difficult, low-probability engagement rather than immunity or easy kills. Inventory: Ukrainian intelligence put pre-war stock at 35-40 (TWZ); leaked procurement documents show 44 ordered for 2024 and 144 for 2025 at about RUB 366 million (roughly USD 4.5 million) each (Militarnyi). Carriers: ten MiG-31K had been converted by May 2018 and a separate regiment formed in 2021; the current number is not public, and Wikipedia reports a Ukrainian strike on Savasleyka on 25 November 2026 that reportedly hit three MiG-31K. Deployments have included Kaliningrad (2022), Syria (a launch from Khmeimim in June 2021), an Arctic launch from Olenya in November 2019 and standing Black Sea patrols ordered in October 2023. For anti-ship scenarios the limiting factor is targeting: a ballistic flight of several minutes against a ship moving at 30 knots requires either a working terminal seeker or continuous mid-course updates, neither of which is demonstrated.",
+      "sources": [
+        "csis-mt-kinzhal",
+        "crs-r45811",
+        "bulletin-nn-russia-2026",
+        "wiki-kinzhal",
+        "wiki-mig31",
+        "twz-bomber-ops-2022",
+        "militarnyi-missile-costs-2025"
+      ]
+    },
+    {
+      "id": "RU_LACM_KH101",
+      "country": "RU",
+      "category": "LACM",
+      "designation": "Kh-101 (conventional; izdeliye 504AP is the sub-variant with countermeasures) / Kh-102 (nuclear)",
+      "nato_name": "AS-23A Kodiak (Kh-101) / AS-23B Kodiak (Kh-102)",
+      "display_name": "Kh-101 / Kh-102",
+      "export_name": null,
+      "variants_note": "Kh-101: conventional, 400-450 kg warhead. Kh-102: nuclear, about 250 kt. Wartime sub-variants: izdeliye 504AP with an L-504 chaff/flare dispenser (from late 2022), a three-lens optical correlator, a dual-warhead version of about 800 kg with roughly half the range (from early 2024), and a cluster-warhead version. Kh-BD is a reported longer-range (over 6,500 km) derivative for the Tu-160, 32 ordered for 2024-2026.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 3500,
+        "unit": "km",
+        "min": 2500,
+        "max": 4500,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-kh101",
+          "twz-bomber-ops-2022",
+          "csis-mt-kh101",
+          "twz-kh101-two-warheads-2024",
+          "militarnyi-missile-costs-2025"
+        ],
+        "note": "Sources disagree materially. CSIS: 2,500-2,800 km, with an unconfirmed Russian Ministry of Defence claim of 4,500 km. Butowski (TWZ): about 3,500 km (2,175 miles); Wikipedia: about 3,500 km. Newdick (TWZ): roughly 3,000-4,000 km. Militarnyi: over 2,500 km. The dual-warhead version is assessed by the UK Ministry of Defence to have about half the range, roughly 1,500-2,000 km (via TWZ)."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No minimum range published."
+      },
+      "speed_cruise_mach": {
+        "value": 0.58,
+        "unit": "mach",
+        "min": 0.57,
+        "max": 0.79,
+        "confidence": "high",
+        "estimate": true,
+        "sources": [
+          "csis-mt-kh101",
+          "wiki-kh101"
+        ],
+        "note": "CSIS: cruise Mach 0.58, maximum Mach 0.78. Wikipedia: 700-720 km/h (Mach 0.57-0.59) cruise, 970 km/h (Mach 0.79) maximum."
+      },
+      "speed_terminal_mach": {
+        "value": 0.78,
+        "unit": "mach",
+        "min": 0.78,
+        "max": 0.79,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-kh101",
+          "wiki-kh101"
+        ],
+        "note": "Maximum speed, used for the terminal run. Subsonic throughout."
+      },
+      "flight_profile": {
+        "type": "hi_lo",
+        "cruise_alt_m": {
+          "value": 6000,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "csis-mt-kh101"
+          ],
+          "note": "CSIS: cruise altitude about 6,000 m on the economical leg. Single source."
+        },
+        "terminal_alt_m": {
+          "value": 60,
+          "unit": "m",
+          "min": 30,
+          "max": 70,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "csis-mt-kh101",
+            "wiki-kh101"
+          ],
+          "note": "Terrain-following at about 30-60 m (CSIS) or 30-70 m (Wikipedia)."
+        },
+        "note": "Long economical transit at medium altitude where the route is safe, then terrain-following at 30-70 m with pre-planned dog-leg routing around known air defences. Flight endurance is estimated at about 10 hours (CSIS). Launches against Ukraine are made from deep inside Russian airspace (for example the Volgograd area and the Caspian Sea) by bombers that never approach the defended area."
+      },
+      "guidance": {
+        "midcourse": "inertial + GLONASS + terrain-contour matching + electro-optical scene correlation (Otblesk-U, DSMAC-type)",
+        "terminal": "electro-optical scene matching against a stored image (TV / imaging infra-red terminal sensor per CSIS)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable: scene-matching sensor, not a search seeker."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published; salvo timing and routing are planned before launch.",
+        "note": "Butowski: INS, satellite receiver, TERCOM and DSMAC. Defense Express (February 2023): the upgraded missile replaced a single swivelling lens with three fixed lenses and carries an L-504 unit that ejects chaff automatically when it detects radar illumination. Designed against fixed targets; Wikipedia mentions a terminal sensor for small moving targets but no anti-ship use or capability is documented."
+      },
+      "cep_m": {
+        "value": 10,
+        "unit": "m",
+        "min": 6,
+        "max": 20,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "csis-mt-kh101",
+          "wiki-kh101"
+        ],
+        "note": "CSIS: reported as 6 m, generally stated as 10-20 m. Wikipedia: 6-10 m."
+      },
+      "warhead_kg": {
+        "value": 450,
+        "unit": "kg",
+        "min": 400,
+        "max": 450,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-kh101",
+          "twz-kh101-two-warheads-2024",
+          "wiki-kh101"
+        ],
+        "note": "CSIS: 450 kg (HE, penetrating or cluster). TWZ: about 1,000 lb (about 455 kg). Wikipedia infobox: 400 kg. The dual-warhead version is claimed to carry about 800 kg in total (Ukrainian sources via TWZ; unverified)."
+      },
+      "warhead_type": "HE-fragmentation, penetrating or cluster (Kh-101); thermonuclear about 250 kt (Kh-102; some reports up to 450 kt)",
+      "launch_weight_kg": {
+        "value": 2400,
+        "unit": "kg",
+        "min": 2200,
+        "max": 2400,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-kh101",
+          "wiki-kh101",
+          "twz-bomber-ops-2022"
+        ],
+        "note": "CSIS: 2,300-2,400 kg; Wikipedia: 2,200-2,400 kg; TWZ: 2,200-2,400 kg (4,850-5,290 lb)."
+      },
+      "length_m": {
+        "value": 7.45,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-kh101",
+          "wiki-kh101"
+        ]
+      },
+      "diameter_m": {
+        "value": 0.51,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-kh101"
+        ]
+      },
+      "propulsion": "TRDD-50A turbofan (about 450 kgf); launched without a booster",
+      "ioc_year": {
+        "value": 2012,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-kh101",
+          "wiki-kh101"
+        ],
+        "note": "Accepted for service in 2012. First combat use 17 November 2015 from Tu-160s over Syria."
+      },
+      "rounds_per_aircraft": {
+        "value": 8,
+        "unit": "count",
+        "min": 8,
+        "max": 12,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-kh101",
+          "bulletin-nn-russia-2026"
+        ],
+        "note": "Tu-95MS/MSM: eight, carried externally on underwing pylons. Tu-160: twelve internally on two six-round rotary launchers. Operational sorties can carry fewer (TWZ photographs show four on a Tu-95MS)."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_BMR_TU95MS",
+        "RU_BMR_TU160"
+      ],
+      "notes": "Russia's principal long-range conventional air-launched cruise missile and, as the Kh-102, the modern nuclear bomber weapon. Low-observable shaping and radar-absorbent material are reported (no radar cross-section figure is public), it flies low and subsonic, and it has been the backbone of Russian strategic strikes on Ukraine since 2022. It is a land-attack weapon: nothing in the sources indicates an anti-ship mode, so in a naval simulation its role is strikes on ports, airfields, air-defence sites and fixed infrastructure from bombers launching 1,500+ km away. Vulnerabilities: it is subsonic and has been shot down in large numbers by fighters, SAMs and gun systems; the UK Ministry of Defence assessed that Russia modified the missile because too many were being intercepted (TWZ), hence the chaff/flare dispenser and the heavier, shorter-ranged warhead fit. US officials reported significant failure rates early in the war, which RUSI attributed mainly to interception. Production: Butowski estimated only three or four a month in 2022; a Ukrainian analysis cited by the Financial Times (via Wikipedia) put output at 56 a year before the war rising to 420 in 2023; leaked procurement documents show orders of 525 for 2024, 700 for 2025 and 30 for 2026 at about USD 2-2.4 million each (Militarnyi). Launch platforms are finite: Operation Spiderweb on 1 June 2025 destroyed or damaged several Tu-95MS at Olenya and Belaya (TWZ reports up to five destroyed), out of a fleet of a little under 50 before the war, and about 16 Tu-160. Salvo sizes in Ukraine have reached several dozen missiles from a handful of bombers.",
+      "sources": [
+        "csis-mt-kh101",
+        "wiki-kh101",
+        "twz-bomber-ops-2022",
+        "twz-kh101-two-warheads-2024",
+        "twz-kh101-flares-2023",
+        "defence-ua-kh101-upgrade-2023",
+        "militarnyi-missile-costs-2025",
+        "bulletin-nn-russia-2026",
+        "twz-spiderweb-bombers-2025"
+      ]
+    },
+    {
+      "id": "RU_LACM_KH55",
+      "country": "RU",
+      "category": "LACM",
+      "designation": "Kh-55 / Kh-55SM (nuclear, RKV-500A / RKV-500B) and Kh-555 (conventional conversion)",
+      "nato_name": "AS-15A Kent-A (Kh-55) / AS-15B Kent-B (Kh-55SM); Kh-555 is reported as AS-22 Kluge",
+      "display_name": "Kh-55 / Kh-555 (AS-15 Kent)",
+      "export_name": "Kh-65SE (600 km, 410 kg HE; offered, never sold)",
+      "variant_modelled": "Top-level figures are the baseline Kh-55; the \"variants\" block separates the Kh-55SM and Kh-555.",
+      "variants_note": "Kh-55 (1983): nuclear, 2,500 km. Kh-55SM (1987): conformal tanks, 3,000 km, the current nuclear round. Kh-555: conventional conversion with satellite navigation and optical scene correlation, 400-410 kg warhead. Wikipedia notes the AS-22 label is applied inconsistently (to Kh-555 in some places and to Kh-69 in others).",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 2500,
+        "unit": "km",
+        "min": 2000,
+        "max": 3500,
+        "confidence": "high",
+        "estimate": true,
+        "sources": [
+          "csis-mt-kh55",
+          "wiki-kh55",
+          "missilery-x55",
+          "apa-regional-pgm"
+        ],
+        "note": "Baseline Kh-55: 2,500 km (CSIS, Wikipedia, Missilery.info table, Kopp). Kh-55SM: 3,000 km (CSIS, Wikipedia, Kopp; Missilery.info 3,500 km). Kh-555: 3,500 km per CSIS but 2,000 km per Missilery.info, an unresolved disagreement."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No minimum range published."
+      },
+      "speed_cruise_mach": {
+        "value": 0.7,
+        "unit": "mach",
+        "min": 0.5,
+        "max": 0.77,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "missilery-x55",
+          "wiki-kh55"
+        ],
+        "note": "Missilery.info: main mode Mach 0.5-0.7; cruise 260 m/s (about Mach 0.77 at low level); route speed 720-830 km/h in tests. Wikipedia gives Mach 0.75 for the related Kh-SD. CSIS gives no speed."
+      },
+      "speed_terminal_mach": {
+        "value": 0.77,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "missilery-x55"
+        ],
+        "note": "Conversion of the 260 m/s cruise figure; subsonic throughout with no terminal sprint."
+      },
+      "flight_profile": {
+        "type": "lo_lo",
+        "cruise_alt_m": {
+          "value": 100,
+          "unit": "m",
+          "min": 40,
+          "max": 110,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "missilery-x55",
+            "wiki-kh55"
+          ],
+          "note": "Missilery.info: 40-110 m (50-100 m on route). Wikipedia: under 110 m."
+        },
+        "terminal_alt_m": {
+          "value": 100,
+          "unit": "m",
+          "min": 40,
+          "max": 110,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "missilery-x55"
+          ],
+          "note": "Same terrain-following height band as the cruise; no separate terminal figure published."
+        },
+        "note": "Subsonic terrain-following flight for essentially the whole route. Launch altitude 20 m to 12,000 m."
+      },
+      "guidance": {
+        "midcourse": "inertial with Doppler and terrain-contour (TERCOM-type) map correction; Kh-555 adds satellite navigation",
+        "terminal": "none on the Kh-55/55SM (area nuclear weapon); electro-optical scene correlator on the Kh-555",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable: no search seeker."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "Kopp describes the BSU-55 system: low-drift inertial unit, radar altimeter, digital map memory and Kalman filtering. No anti-ship capability."
+      },
+      "cep_m": {
+        "value": 25,
+        "unit": "m",
+        "min": 20,
+        "max": 100,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "csis-mt-kh55",
+          "missilery-x55"
+        ],
+        "note": "CSIS: 25 m for the Kh-55. Missilery.info: no more than 100 m for the Kh-55 and about 20 m for the Kh-555."
+      },
+      "warhead_kg": {
+        "value": 410,
+        "unit": "kg",
+        "min": 400,
+        "max": 410,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-kh55",
+          "missilery-x55"
+        ],
+        "note": "Payload 410 kg (CSIS, Missilery.info). Kh-555: 400 kg unitary HE, penetrating or submunition (CSIS). The nuclear warhead itself is about 130 kg (Wikipedia)."
+      },
+      "warhead_type": "thermonuclear, 200 kt (CSIS 200-250 kt) on Kh-55/55SM; HE unitary, penetrating or submunition on Kh-555",
+      "launch_weight_kg": {
+        "value": 1210,
+        "unit": "kg",
+        "min": 1185,
+        "max": 1700,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-kh55",
+          "missilery-x55",
+          "apa-regional-pgm"
+        ],
+        "note": "Kh-55: 1,210 kg (CSIS), 1,185 kg (Missilery.info). Kh-55SM: 1,500 kg (CSIS), 1,465 kg (Missilery.info), 1,700 kg (Kopp). Kh-555: 1,280 kg (Missilery.info)."
+      },
+      "length_m": {
+        "value": 6.04,
+        "unit": "m",
+        "min": 5.88,
+        "max": 6.04,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-kh55",
+          "missilery-x55",
+          "wiki-kh55"
+        ],
+        "note": "CSIS and Wikipedia: 6.04 m. Missilery.info: 5.88 m for the Kh-55 and 6.04 m for the Kh-55SM."
+      },
+      "diameter_m": {
+        "value": 0.514,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-kh55",
+          "wiki-kh55",
+          "missilery-x55"
+        ],
+        "note": "Body diameter. The Kh-55SM is 0.77 m across the conformal tanks."
+      },
+      "wingspan_m": {
+        "value": 3.1,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kh55",
+          "missilery-x55"
+        ]
+      },
+      "propulsion": "R95-300 small turbofan (300-400 kgf); later production TRDD-50A (Wikipedia)",
+      "ioc_year": {
+        "value": 1983,
+        "unit": "year",
+        "min": 1983,
+        "max": 1984,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kh55",
+          "missilery-x55",
+          "csis-mt-kh55"
+        ],
+        "note": "Adopted 31 December 1983 (Wikipedia, Missilery.info); CSIS gives 1984. Kh-55SM 1987."
+      },
+      "variants": [
+        {
+          "name": "Kh-55SM",
+          "role": "nuclear, extended range",
+          "range_km": {
+            "value": 3000,
+            "unit": "km",
+            "min": 3000,
+            "max": 3500,
+            "confidence": "high",
+            "estimate": true,
+            "sources": [
+              "csis-mt-kh55",
+              "wiki-kh55",
+              "apa-regional-pgm"
+            ],
+            "note": "Missilery.info gives 3,500 km."
+          },
+          "launch_weight_kg": {
+            "value": 1500,
+            "unit": "kg",
+            "min": 1465,
+            "max": 1700,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "csis-mt-kh55",
+              "missilery-x55",
+              "apa-regional-pgm"
+            ],
+            "note": "CSIS 1,500 kg; Missilery.info 1,465 kg; Kopp 1,700 kg."
+          }
+        },
+        {
+          "name": "Kh-555",
+          "role": "conventional land attack",
+          "range_km": {
+            "value": 3500,
+            "unit": "km",
+            "min": 2000,
+            "max": 3500,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "csis-mt-kh55",
+              "missilery-x55"
+            ],
+            "note": "CSIS: 3,500 km. Missilery.info: 2,000 km. Unresolved; a conventional warhead heavier than the nuclear one argues for the lower end."
+          },
+          "warhead_kg": {
+            "value": 400,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "csis-mt-kh55"
+            ]
+          },
+          "launch_weight_kg": {
+            "value": 1280,
+            "unit": "kg",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-x55"
+            ]
+          }
+        }
+      ],
+      "rounds_per_aircraft": {
+        "value": 6,
+        "unit": "count",
+        "min": 6,
+        "max": 12,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "bulletin-nn-russia-2026",
+          "missilery-x55",
+          "csis-mt-kh55"
+        ],
+        "note": "Tu-95MS: six on the internal MKU-6-5 rotary launcher (the Tu-95MS16 could add up to ten externally, hardpoints the Nuclear Notebook says were probably removed). Tu-160: twelve Kh-55SM on two rotary launchers."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_BMR_TU95MS",
+        "RU_BMR_TU160"
+      ],
+      "notes": "A small subsonic terrain-following cruise missile carried internally by the Tu-95MS and Tu-160. In 2026 the nuclear Kh-55SM is still the bombers' internal nuclear weapon alongside the newer Kh-102 (Nuclear Notebook 2026: both bomber types can carry the AS-15, and the upgraded Tu-95MSM carries six AS-15 internally plus eight AS-23B externally). The conventional Kh-555 conversion was produced in small numbers (Butowski estimates about 40 converted in the mid-2000s, 35 fired over Syria in November 2015) and he regarded the stock as exhausted by 2022, although Ukrainian reporting continues to list Kh-555 in mixed salvoes. Since November 2022 Russia has also fired old Kh-55 with the nuclear warhead replaced by inert ballast purely to soak up Ukrainian air defences (UK Ministry of Defence, via Wikipedia); one such missile flew some 500 km across Poland in December 2022 and was found near Bydgoszcz the following April. For a naval simulation the missile is relevant only as a strike weapon against fixed shore targets and as a decoy to saturate defences; it has no anti-ship capability, flies at about Mach 0.7 without stealth shaping, and is an easy target for any modern point or area defence once detected. Russia was reported to hold 872 operational Kh-55 in 2006 (CSIS), including 575 bought back from Ukraine in 1999.",
+      "sources": [
+        "csis-mt-kh55",
+        "wiki-kh55",
+        "missilery-x55",
+        "apa-regional-pgm",
+        "bulletin-nn-russia-2026",
+        "twz-bomber-ops-2022",
+        "twz-kh101-flares-2023"
+      ]
+    },
+    {
+      "id": "RU_ARM_KH58",
+      "country": "RU",
+      "category": "ARM",
+      "designation": "Kh-58 / Kh-58U / Kh-58UShK (export Kh-58E, Kh-58UShE, Kh-58UShKE)",
+      "nato_name": "AS-11 Kilter",
+      "display_name": "Kh-58 (AS-11 Kilter)",
+      "export_name": "Kh-58E / Kh-58UShE / Kh-58UShKE",
+      "variant_modelled": "Kh-58U (longer range, lock-on after launch), the standard Russian service round",
+      "variants_note": "Kh-58 (1982, Su-24M, up to 120 km). Kh-58U (1991, up to 250 km, lock-on after launch). Kh-58E / EM export versions. Kh-58UShE: new wide-band seeker in a new radome for the Su-30MK. Kh-58UShKE: shortened (4.19 m) with folding fins for the internal bays of the Su-57; Kh-58UShKE(TP) adds an imaging infra-red channel (shown 2015).",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 250,
+        "unit": "km",
+        "min": 120,
+        "max": 250,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-kh58",
+          "missilery-x58u"
+        ],
+        "note": "Strongly dependent on launch height and speed. Kh-58U: 250 km (Wikipedia; Missilery.info 245-250 km from 10 km altitude). Original Kh-58: about 120 km from 10,000 m and 160 km from 15,000 m, but only about 36 km from low level (Wikipedia); Missilery.info gives 60 km from a 100 m launch. Kh-58E export: 46-200 km."
+      },
+      "min_range_km": {
+        "value": 10,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-x58u"
+        ]
+      },
+      "speed_cruise_mach": {
+        "value": 3.6,
+        "unit": "mach",
+        "min": 3.6,
+        "max": 3.9,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-kh58",
+          "missilery-x58u"
+        ],
+        "note": "Wikipedia: Mach 3.6. Missilery.info: 4,200 km/h (about Mach 3.9 at altitude)."
+      },
+      "speed_terminal_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Terminal speed not published; the motor burns for under 20 seconds and the missile coasts, so terminal speed is well below the Mach 3.6 peak at long range."
+      },
+      "flight_profile": {
+        "type": "high_dive",
+        "cruise_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published. Launch altitude 100 m to 22 km."
+        },
+        "terminal_alt_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Dives on the emitter; proximity fuze fires about 5 m above the target."
+        },
+        "note": "Ejected by a pneumatic catapult, boost at about 6,000 kgf for 3.6 s then sustain at about 1,000 kgf for 15 s. The missile climbs until the pre-set bearing to the target is met, turns onto the emitter, switches to passive homing and performs a pop-up before diving (Missilery.info)."
+      },
+      "guidance": {
+        "midcourse": "inertial autopilot",
+        "terminal": "passive radar homing",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published; acquisition is limited by the emitter's power and the radar horizon rather than by the seeker."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "Seeker coverage is given in Soviet band letters A, A-prime, B, B-prime and C; the Kh-58UShKE wide-band head covers pulsed radars from 1.2 to 11 GHz plus continuous-wave emitters in band A (Missilery.info). Earlier rounds were fitted with seekers tuned to specific threat radars (Nike Hercules, Patriot). The launch aircraft needs an emitter-location system to cue the missile: the Fantasmagoria pod on the Su-24M, the Vyuga-17 pod on the Su-17M4, or the built-in ESM suites of later aircraft. The carrier does not guide the missile after launch. Stated accuracy: circular error 5-8 m in one table, 20 m (about 80 percent hit probability) elsewhere on the same page. Like all anti-radiation missiles it is defeated if the target radar shuts down unless the inertial memory is good enough to carry it in; no figure for that is published."
+      },
+      "warhead_kg": {
+        "value": 149,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kh58",
+          "missilery-x58u"
+        ],
+        "note": "149 kg HE blast warhead containing 58.5 kg of explosive; lethal radius about 20 m; proximity (about 5 m) and impact fuzes."
+      },
+      "warhead_type": "HE blast/fragmentation with proximity fuze",
+      "launch_weight_kg": {
+        "value": 650,
+        "unit": "kg",
+        "min": 640,
+        "max": 650,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kh58",
+          "missilery-x58u"
+        ],
+        "note": "Missilery.info: 640-650 kg."
+      },
+      "length_m": {
+        "value": 4.8,
+        "unit": "m",
+        "min": 4.19,
+        "max": 4.85,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kh58",
+          "missilery-x58u"
+        ],
+        "note": "Wikipedia: 4.80 m. Missilery.info: 4.813-4.85 m; Kh-58UShKE 4.19 m."
+      },
+      "diameter_m": {
+        "value": 0.38,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kh58",
+          "missilery-x58u"
+        ]
+      },
+      "wingspan_m": {
+        "value": 1.17,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kh58",
+          "missilery-x58u"
+        ],
+        "note": "0.8 m for the folding-fin Kh-58UShKE."
+      },
+      "ioc_year": {
+        "value": 1982,
+        "unit": "year",
+        "min": 1980,
+        "max": 1982,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-kh58",
+          "missilery-x58u"
+        ],
+        "note": "Wikipedia: deployed 1982 on the Su-24M; Missilery.info: adopted 1980, joint tests completed 1982. Kh-58U in service 1991."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_STK_SU24M",
+        "RU_FTR_SU35S",
+        "RU_FTR_SU30SM"
+      ],
+      "notes": "The heavy Soviet anti-radiation missile: a 650 kg solid-rocket weapon with a 149 kg warhead, built to kill Hawk, Nike Hercules and Patriot radars from outside their engagement range. For naval scenarios it is the weapon a Su-24M or Su-30SM would use against a ship's air-search and fire-control radars, forcing emission control or drawing down the SAM magazine; Wikipedia mentions an unverified \"Kh-58A\" naval/active-seeker variant that should not be modelled. Range figures above assume a high, fast launch; from low level the reach collapses to 36-60 km. Wikipedia notes that as of 2004 the Kh-58U was still Russia's primary anti-radiation missile and is being superseded by the Kh-31P/PD. Combat record: Iraqi MiG-25BMs used it against Iranian Hawk batteries in 1987-88; a Russian Kh-58 fired at a Georgian radar near Tsitelubani in August 2007 missed and failed to explode; in Ukraine RUSI records Su-30SM and Su-35S regularly firing Kh-31P and Kh-58 to suppress SAM radars, and Ukrainian Air Force sources credit the two types with destroying some Osa and Buk systems. Carriage here lists the Su-24M (the original carrier, per Wikipedia and Missilery.info) and the two fighter types RUSI names; Missilery.info adds that the Kh-58UShKE is cleared on AKU-58 ejector racks externally and UVKU-50 launchers internally (Su-57), and other Flanker-family strike aircraft are likely carriers though not confirmed in the sources opened. The Rosoboronexport catalogue page for the Kh-58UShKE could not be opened in this task, so the commonly quoted 245 km export figure rests on Missilery.info.",
+      "sources": [
+        "wiki-kh58",
+        "missilery-x58u",
+        "rusi-air-war-2022"
+      ]
+    },
+    {
+      "id": "RU_CDS_BASTION",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "K-300P Bastion-P (3K55) mobile coastal missile system firing the 3M55 P-800 Oniks; K-300S Bastion-S silo variant",
+      "nato_name": "SSC-5 Stooge",
+      "display_name": "K-300P Bastion-P coastal missile system",
+      "export_name": "Bastion-P / Bastion-E with Yakhont (Vietnam, Syria)",
+      "variants_note": "A launcher-and-command system rather than a missile: the round is the P-800 Oniks (see RU_ASM_P800, export Yakhont). K-300P is the road-mobile version; K-300S is a silo version. In 2026 Ukrainian sources report Bastion launchers in Crimea adapted to fire the 3M22 Tsirkon.",
+      "launch_platforms": [
+        "coastal"
+      ],
+      "missile": {
+        "weapon_id": "RU_ASM_P800",
+        "note": "All missile performance below is that of the Oniks/Yakhont as quoted for the coastal system; the P-800 entry is authoritative for the missile itself."
+      },
+      "fire_control_radar": "RU_RADAR_MONOLIT",
+      "range_km": {
+        "value": 350,
+        "unit": "km",
+        "min": 300,
+        "max": 600,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "armyrec-bastion-syria-2016",
+          "tass-bastion-500km-2023",
+          "csis-mt-ss-n-26",
+          "wiki-bastion",
+          "weaponsystems-bastion",
+          "wiki-p800"
+        ],
+        "note": "Anti-ship range of the domestic 3M55 Oniks round: 350 km, as officially stated by Defence Minister Shoigu at a meeting chaired by President Putin after the 15 November 2016 Syria strikes, with almost 450 km against land targets (Army Recognition, Dec 2016). TASS (June 2023, open-source data) gives about 500 km for the system. The 300 km figure (CSIS, Wikipedia, Weaponsystems.net) is the export Yakhont / declared combined high-low trajectory value and is the min. Wikipedia (P-800 article) credits the domestic Oniks with 600 km and Oniks-M with 800 km; the 600 km is kept as the max. In practice range against ships is limited by targeting, not by the missile. Revised 2026-12-08 after judge audit (previously 300 km)."
+      },
+      "range_lo_lo_km": {
+        "value": 120,
+        "unit": "km",
+        "confidence": "high",
+        "estimate": true,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "wiki-bastion",
+          "weaponsystems-bastion"
+        ],
+        "note": "All-low-altitude (sea-skimming) trajectory."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No minimum range published for the coastal system."
+      },
+      "speed_cruise_mach": {
+        "value": 2.5,
+        "unit": "mach",
+        "min": 2.2,
+        "max": 2.6,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-bastion",
+          "weaponsystems-bastion",
+          "csis-mt-ss-n-26",
+          "wiki-p800"
+        ],
+        "note": "Wikipedia (Bastion) and Weaponsystems.net: Mach 2.5. CSIS: up to 750 m/s, which it renders as Mach 2.2; Wikipedia (P-800) renders the same 750 m/s as Mach 2.6 at altitude."
+      },
+      "speed_terminal_mach": {
+        "value": 2,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "wiki-p800"
+        ],
+        "note": "CSIS: up to 680 m/s (Mach 2) at low altitude."
+      },
+      "flight_profile": {
+        "type": "hi_lo",
+        "cruise_alt_m": {
+          "value": 14000,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": true,
+          "sources": [
+            "csis-mt-ss-n-26",
+            "wiki-bastion",
+            "wiki-p800"
+          ]
+        },
+        "terminal_alt_m": {
+          "value": 10,
+          "unit": "m",
+          "min": 5,
+          "max": 15,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "csis-mt-ss-n-26",
+            "wiki-bastion"
+          ],
+          "note": "CSIS: about 10-15 m approaching the target. Wikipedia (Bastion): sea-skimming at 5 m."
+        },
+        "note": "Vertical launch from the canister on a solid booster, ramjet cruise at up to 14 km, then descent below the radar horizon for a supersonic sea-skimming run-in; or a low-altitude flight throughout at 120 km range. Against fixed land targets modified software lets the missile dive onto the target (Wikipedia)."
+      },
+      "guidance": {
+        "midcourse": "inertial (with satellite navigation in the early phase per Wikipedia); target data from the battery command post",
+        "terminal": "active / passive radar homing",
+        "seeker_range_km": {
+          "value": 50,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-p800"
+          ],
+          "note": "Wikipedia (P-800): 50 km in active mode. Reliability-C source only."
+        },
+        "datalink": false,
+        "salvo_cooperation": "Not established in the sources opened for this entry; see the P-800 entry.",
+        "note": "Targeting comes from the Monolit-B coastal radar (see system block), from other coastal radars, from targeting helicopters or from external sources. Weaponsystems.net notes that range is limited by the effectiveness of the coastal radar systems: a radar on the shore cannot see a surface ship at 300 km, so long shots need off-board cueing (aircraft, UAV, satellite, passive bearings)."
+      },
+      "warhead_kg": {
+        "value": 250,
+        "unit": "kg",
+        "min": 200,
+        "max": 300,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "wiki-bastion",
+          "wiki-p800"
+        ],
+        "note": "CSIS: 200 kg HE or 250 kg semi-armour-piercing. Wikipedia (Bastion): 200-250 kg. Wikipedia (P-800): 300 kg for the national version, 200 kg for export."
+      },
+      "warhead_type": "HE semi-armour-piercing; the coastal 3M55 \"might also be dual-capable\" (Nuclear Notebook 2026)",
+      "launch_weight_kg": {
+        "value": 3000,
+        "unit": "kg",
+        "min": 3000,
+        "max": 3100,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "wiki-p800"
+        ],
+        "note": "CSIS: 3,000 kg for the surface-launched round. Wikipedia: 3,000-3,100 kg."
+      },
+      "length_m": {
+        "value": 8.6,
+        "unit": "m",
+        "min": 8.6,
+        "max": 8.9,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "wiki-p800"
+        ],
+        "note": "CSIS: 8.6 m. Wikipedia: 8.9 m."
+      },
+      "diameter_m": {
+        "value": 0.67,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "csis-mt-ss-n-26",
+          "wiki-p800"
+        ],
+        "note": "CSIS: 0.67 m. Wikipedia rounds to 0.7 m."
+      },
+      "ioc_year": {
+        "value": 2010,
+        "unit": "year",
+        "min": 2010,
+        "max": 2015,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-p800",
+          "wiki-bastion",
+          "csis-mt-ss-n-26"
+        ],
+        "note": "First three complexes delivered in 2010 to the 11th Coastal Missile-Artillery Brigade near Anapa (Wikipedia, P-800). Wikipedia (Bastion) gives in service from 2011; CSIS and Wikipedia (P-800) give 2015 as the official service date of the ground system."
+      },
+      "system": {
+        "launchers_per_battery": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-bastion",
+            "wiki-p800",
+            "weaponsystems-bastion"
+          ],
+          "note": "Standard battery: four K-340P self-propelled launchers on the MZKT-7930 8x8 chassis. The command vehicle may control up to 12 launchers (Weaponsystems.net)."
+        },
+        "missiles_per_launcher": {
+          "value": 2,
+          "unit": "count",
+          "min": 2,
+          "max": 3,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-bastion",
+            "wiki-p800",
+            "united24-bastion-crimea-2026"
+          ],
+          "note": "Two canisters per launcher (Wikipedia both articles; UNITED24). Weaponsystems.net says three per vehicle, which is not supported elsewhere and matches no imagery description in the other sources; treated as an error."
+        },
+        "ready_missiles_per_battery": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-bastion",
+            "wiki-p800"
+          ],
+          "note": "Four launchers x two missiles. Four K-342P transport-loading vehicles carry reloads; the reload count per battery is not published."
+        },
+        "command_vehicles": {
+          "value": 1,
+          "unit": "count",
+          "min": 1,
+          "max": 2,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-bastion",
+            "wiki-p800"
+          ],
+          "note": "One or two command and control vehicles (Kamaz 43101 6x6 chassis), plus a support vehicle."
+        },
+        "transloaders": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-bastion",
+            "wiki-p800"
+          ]
+        },
+        "deployment_time_min": {
+          "value": 5,
+          "unit": "min",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-bastion",
+            "weaponsystems-bastion"
+          ],
+          "note": "Ready to fire within five minutes of halting."
+        },
+        "launch_interval_s": {
+          "value": 2,
+          "unit": "s",
+          "min": 2,
+          "max": 5,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-bastion"
+          ],
+          "note": "2-5 seconds between missiles from one launcher."
+        },
+        "autonomous_standby_days": {
+          "value": 5,
+          "unit": "days",
+          "min": 3,
+          "max": 30,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-bastion"
+          ],
+          "note": "3-5 days on standby; up to 30 days with a combat-duty support vehicle."
+        },
+        "launcher_separation_km": {
+          "value": 25,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-bastion"
+          ],
+          "note": "Launchers can be sited up to 25 km from the command vehicles."
+        },
+        "radar_active_range_km": {
+          "value": 70,
+          "unit": "km",
+          "min": 35,
+          "max": 70,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "weaponsystems-bastion"
+          ],
+          "note": "Monolit-B active mode 35-70 km (surface targets, horizon-limited). Reliability-C source only."
+        },
+        "radar_passive_range_km": {
+          "value": 200,
+          "unit": "km",
+          "min": 150,
+          "max": 200,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "weaponsystems-bastion"
+          ],
+          "note": "Monolit-B passive mode 150-200 km against emitting targets. Reliability-C source only."
+        },
+        "russian_systems": {
+          "value": 40,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-bastion"
+          ],
+          "note": "Wikipedia operators list: 40 systems with the Russian Navy coastal missile forces; the unit of count (launchers or battery sets) is not clear and no primary source was opened."
+        }
+      },
+      "status": "operational",
+      "carried_by": [],
+      "notes": "The heavy tier of Russian coastal defence: a road-mobile battery of four twin launchers that can halt, fire eight supersonic Oniks in a few seconds and move again within minutes, covering the approaches to a base or strait out to 300 km (subject to targeting). It is paired with the lighter Bal (Kh-35) in coastal missile brigades. For a simulation it should be modelled as a shoot-and-scoot land unit with a small ready salvo, slow reload from transloaders, and a detection problem: its own Monolit-B radar reaches only the radar horizon in active mode and about 150-200 km passively against emitting ships, so over-the-horizon shots require external cueing. Deployments documented in the sources opened: Black Sea Fleet (11th brigade near Anapa from 2010; Crimea from March 2015), Kaliningrad (two launchers reported November 2016, CSIS), the Kurils (announced 2011, deployed 2016; a battery on Matua on round-the-clock watch from December 2021 per TASS; Paramushir 2022), the Northern Fleet (Bastion received from 2015; test firings from Kotelny island in the Arctic are pictured by the Barents Observer) and the Pacific Fleet. Combat record: first land-attack use from Syria on 15 November 2016; in Ukraine Bastion has been the primary launcher for Oniks strikes on Odesa and the northern Black Sea coast since 2022. Oniks is hard to intercept: Ukraine's commander-in-chief said in August 2024 that 12 of 211 Oniks fired (5.7 percent) had been shot down, with electronic warfare having some effect. The launchers themselves are vulnerable once located: Ukraine reported strikes on Bastion positions in Crimea in March and on 16 August 2026, and the Ukrainian Navy states that Russia has adapted Bastion infrastructure to launch 3M22 Tsirkon (not independently verified). Exports: Vietnam (at least two systems) and Syria (72 Yakhont ordered in 2009; CSIS describes 36 launchers, Wikipedia two systems of 36 missiles each).",
+      "sources": [
+        "csis-mt-ss-n-26",
+        "wiki-bastion",
+        "wiki-p800",
+        "weaponsystems-bastion",
+        "tass-bastion-matua-2021",
+        "barents-bal-sredny-2019",
+        "united24-bastion-crimea-2026",
+        "bulletin-nn-russia-2026"
+      ]
+    },
+    {
+      "id": "RU_CDS_BAL",
+      "country": "RU",
+      "category": "ASCM",
+      "designation": "3K60 Bal mobile coastal missile system firing the Kh-35 (3M24) / Kh-35U; export Bal-E",
+      "nato_name": "SSC-6 Sennight",
+      "display_name": "3K60 Bal coastal missile system",
+      "export_name": "Bal-E (Kh-35E / Kh-35UE); Rubezh-ME is a lighter four-tube export derivative",
+      "variants_note": "A launcher-and-command system; the round is the Kh-35 / Kh-35U (see RU_ASM_KH35). The original Bal used the 120-130 km Kh-35; current Russian batteries are credited with the 260 km Kh-35U. A new missile with a range over 500 km and a land-attack mode was reported by a TASS industry source in October 2021 and is not confirmed in service.",
+      "launch_platforms": [
+        "coastal"
+      ],
+      "missile": {
+        "weapon_id": "RU_ASM_KH35",
+        "note": "Missile performance below is as quoted for the coastal system; the Kh-35 entry is authoritative for the missile itself."
+      },
+      "fire_control_radar": "RU_RADAR_GARPUNB",
+      "range_km": {
+        "value": 260,
+        "unit": "km",
+        "min": 120,
+        "max": 300,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-kh35",
+          "tass-bal-500km-2021",
+          "missilery-bal-e",
+          "armyrec-bal-kh35-upgrade-2015",
+          "barents-bal-sredny-2019"
+        ],
+        "note": "With the Kh-35U: 260 km (TASS, Wikipedia). With the original Kh-35/Kh-35E: 120 km (TASS, Navy Recognition) to 130 km (Missilery.info, Wikipedia); the Barents Observer quotes \"up to 150 km\" for the Northern Fleet system. A modernised Kh-35E guided through a UAV is credited with up to 300 km (TASS 2015/2021). The reported new 500+ km missile is excluded."
+      },
+      "min_range_km": {
+        "value": 7,
+        "unit": "km",
+        "min": 5,
+        "max": 7,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-kh35",
+          "missilery-bal-e"
+        ],
+        "note": "7 km with the Kh-35U; 5 km with the Kh-35E."
+      },
+      "speed_cruise_mach": {
+        "value": 0.8,
+        "unit": "mach",
+        "min": 0.8,
+        "max": 0.85,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kh35"
+        ],
+        "note": "Kh-35: Mach 0.8; Kh-35U: Mach 0.8-0.85. Reliability-C source in this file; see the Kh-35 entry for manufacturer-sourced figures."
+      },
+      "speed_terminal_mach": {
+        "value": 0.85,
+        "unit": "mach",
+        "min": 0.8,
+        "max": 0.85,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kh35"
+        ],
+        "note": "Subsonic throughout; upper figure quoted for the Kh-35U."
+      },
+      "flight_profile": {
+        "type": "sea_skimming",
+        "cruise_alt_m": {
+          "value": 15,
+          "unit": "m",
+          "min": 10,
+          "max": 15,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kh35"
+          ],
+          "note": "10-15 m in cruise."
+        },
+        "terminal_alt_m": {
+          "value": 4,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kh35"
+          ],
+          "note": "About 4 m in the terminal phase."
+        },
+        "note": "Subsonic sea-skimmer for the whole flight (lo-lo), the Russian equivalent of Harpoon."
+      },
+      "guidance": {
+        "midcourse": "inertial; Kh-35U adds satellite navigation",
+        "terminal": "active radar (ARGS-35E X-band); Kh-35U has an active/passive seeker",
+        "seeker_range_km": {
+          "value": 20,
+          "unit": "km",
+          "min": 20,
+          "max": 50,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-kh35"
+          ],
+          "note": "ARGS-35E lock-on up to about 20 km; the Kh-35U seeker is credited with 50 km."
+        },
+        "datalink": false,
+        "salvo_cooperation": "Salvo of up to 32 missiles from four launchers at 3 s intervals, arriving together to saturate defences.",
+        "note": "The battery command posts carry their own surface-search radar with active and passive channels; in passive mode two command vehicles triangulate an emitting target (Missilery.info). The roster identifies this radar family as Garpun-Bal (RU_RADAR_GARPUNB); the name does not appear on the pages opened for this entry. The 260-300 km missiles out-range the radar horizon, and TASS reported that the upgraded system needs external target designation, probably from a UAV."
+      },
+      "warhead_kg": {
+        "value": 145,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kh35"
+        ],
+        "note": "145 kg HE-fragmentation penetrator. Reliability-C source in this file."
+      },
+      "warhead_type": "HE-fragmentation penetrating",
+      "launch_weight_kg": {
+        "value": 670,
+        "unit": "kg",
+        "min": 610,
+        "max": 670,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kh35"
+        ],
+        "note": "Surface-launched Kh-35U with booster: 670 kg. Surface-launched Kh-35: 620 kg (the same article's infobox gives 610 kg)."
+      },
+      "length_m": {
+        "value": 4.4,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kh35"
+        ],
+        "note": "Surface-launched round with booster."
+      },
+      "diameter_m": {
+        "value": 0.42,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kh35"
+        ]
+      },
+      "ioc_year": {
+        "value": 2008,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-kh35",
+          "armyrec-bal-kh35-upgrade-2015",
+          "missilery-bal-e"
+        ],
+        "note": "Tested in autumn 2004; adopted in 2008."
+      },
+      "system": {
+        "launchers_per_battery": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "missilery-bal-e",
+            "wiki-kh35"
+          ],
+          "note": "Up to four self-propelled launchers on the MZKT-7930 (MAZ-7930) 8x8 chassis."
+        },
+        "missiles_per_launcher": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "missilery-bal-e",
+            "wiki-kh35"
+          ]
+        },
+        "salvo_size": {
+          "value": 32,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "missilery-bal-e",
+            "wiki-kh35",
+            "tass-bal-500km-2021",
+            "armyrec-bal-kh35-upgrade-2015"
+          ]
+        },
+        "total_missiles_with_reloads": {
+          "value": 64,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "missilery-bal-e",
+            "tass-bal-500km-2021"
+          ],
+          "note": "32 ready plus 32 on up to four transport-loading vehicles."
+        },
+        "command_vehicles": {
+          "value": 2,
+          "unit": "count",
+          "min": 1,
+          "max": 2,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-bal-e"
+          ],
+          "note": "Up to two self-propelled command and communications posts, plus one communications vehicle; up to 11 vehicles in all (Navy Recognition)."
+        },
+        "transloaders": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-bal-e"
+          ],
+          "note": "Up to four."
+        },
+        "launch_interval_s": {
+          "value": 3,
+          "unit": "s",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-bal-e"
+          ]
+        },
+        "reload_time_min": {
+          "value": 40,
+          "unit": "min",
+          "min": 30,
+          "max": 40,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-bal-e"
+          ],
+          "note": "30-40 minutes for a second salvo."
+        },
+        "deployment_time_min": {
+          "value": 10,
+          "unit": "min",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-bal-e"
+          ]
+        },
+        "distance_from_shore_km": {
+          "value": 10,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-bal-e",
+            "wiki-kh35"
+          ],
+          "note": "Launch positions can be up to 10 km inland, masked from the sea."
+        }
+      },
+      "status": "operational",
+      "carried_by": [],
+      "notes": "The lighter, far more numerous tier of Russian coastal defence: each battery can ripple 32 subsonic sea-skimming Kh-35 at 3-second intervals and can reload for a second salvo of 32 in 30-40 minutes. Individually the missile is a modest threat (145 kg warhead, subsonic, comparable to Harpoon), but the salvo size is designed to saturate a small surface group, and the battery is cheap, mobile and can fire from masked positions up to 10 km inland. Against a large combatant it is a mission-kill weapon at best. As with Bastion, sensor reach is the limit: the battery's own radar is horizon-limited in active mode, so engagements beyond the radar horizon need passive triangulation of an emitting target or external cueing, and the Kh-35U's 260 km is only usable with UAV, aircraft or satellite targeting. Deployments documented in the sources opened: Black Sea Fleet 11th brigade (Utash, Krasnodar; a Bal set moved to Crimea in 2014) and 15th brigade (Sevastopol); Caspian Flotilla 46th division (Dagestan; crews trained on the system from 2011); Pacific Fleet 72nd regiment (Smolyaninovo, Primorye); Baltic/Western Military District from 2016; Northern Fleet 536th Coastal Missile and Artillery Brigade, which moved a Bal unit to the Sredny Peninsula about 70 km from Norway's Vardo radar in August 2019; further sets delivered 2017-2020. Russia has fired Kh-35 in the war against Ukraine (the source does not say from which launcher): Ukraine's commander-in-chief stated in August 2024 that 1 of 15 Kh-35 (6.7 percent) had been intercepted, a very small sample. Export: Vietnam operates Bal-E; a sale to Azerbaijan was suspended.",
+      "sources": [
+        "missilery-bal-e",
+        "wiki-kh35",
+        "tass-bal-500km-2021",
+        "armyrec-bal-kh35-upgrade-2015",
+        "barents-bal-sredny-2019"
+      ]
+    },
+    {
+      "id": "RU_UUV_POSEIDON",
+      "country": "RU",
+      "category": "TORPEDO_HEAVY",
+      "designation": "2M39 Poseidon (formerly Status-6 Oceanic Multipurpose System; Skif is a reported seabed-emplaced variant)",
+      "nato_name": "Kanyon",
+      "display_name": "2M39 Poseidon nuclear-powered torpedo",
+      "export_name": null,
+      "category_note": "The schema has no category for a nuclear-powered, nuclear-armed autonomous underwater vehicle. TORPEDO_HEAVY and the torpedo field set are used as the closest fit; Poseidon is far larger and heavier than any heavyweight torpedo and is a strategic weapon.",
+      "variants_note": "One known configuration, launched from dedicated 2P39 launchers in flooded hangars on special-purpose submarines. Not operational as of 2026.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": 10000,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-poseidon",
+          "armyrecognition-khabarovsk-trials-2026",
+          "bulletin-nn-russia-2026"
+        ],
+        "note": "About 10,000 km is the commonly cited figure (Wikipedia; Army Recognition); the Nuclear Notebook describes it only as intercontinental-range, and nuclear propulsion makes range effectively a matter of reliability. No verified figure."
+      },
+      "speed_kn": {
+        "value": 70,
+        "unit": "kn",
+        "min": 54,
+        "max": 100,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "hisutton-poseidon",
+          "hisutton-poseidon-counter",
+          "armyrecognition-khabarovsk-trials-2026",
+          "wiki-poseidon"
+        ],
+        "note": "H I Sutton: 70 kn, near the practical limit for a torpedo-shaped body. Army Recognition: 60-70 kn most consistently reported. Wikipedia: more recent information about 54 kn (100 km/h), a Pentagon estimate of about 56 kn, and early claims of 100 kn. Sutton treats supercavitation and the 100+ kn claims as not credible."
+      },
+      "max_depth_m": {
+        "value": 1000,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "hisutton-poseidon",
+          "wiki-poseidon",
+          "armyrecognition-khabarovsk-trials-2026"
+        ],
+        "note": "Reported as 1,000 m or more. Wikipedia gives a typical low-speed transit depth of 50-100 m in the quiet mode."
+      },
+      "guidance": {
+        "midcourse": "autonomous inertial navigation on a pre-planned route; reported not to rely on satellite navigation",
+        "terminal": "none known (fixed coastal targets); any homing capability against moving ships is unverified",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No seeker is known."
+        },
+        "datalink": false,
+        "salvo_cooperation": "None published.",
+        "note": "H I Sutton: expected to use simple, relatively direct routes and to rely on speed and depth rather than stealth for survival; does not depend on satellites in the second-strike role. Wikipedia lists GLONASS and \"AI\" guidance, which is unsourced. Official Russian material has shown attacks on an aircraft carrier group as well as a coastal port; Sutton questions how effective it could be against moving targets."
+      },
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Warhead mass not published."
+      },
+      "warhead_yield_mt": {
+        "value": 2,
+        "unit": "Mt",
+        "min": 2,
+        "max": 25,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "hisutton-poseidon",
+          "tass-poseidon-30-2019",
+          "wiki-poseidon",
+          "armyrecognition-khabarovsk-trials-2026"
+        ],
+        "note": "About 2 megatons is the figure reported by TASS sources and H I Sutton. Other estimates run to 20-25 Mt (Army Recognition) and early press speculation to 100 Mt; the Nuclear Notebook says only \"possibly in the multi-megaton range\". A cobalt-salted \"dirty\" warhead has been speculated and is unconfirmed."
+      },
+      "warhead_type": "thermonuclear, multi-megaton class (reported)",
+      "diameter_mm": {
+        "value": 2000,
+        "unit": "mm",
+        "min": 1500,
+        "max": 2000,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "hisutton-poseidon",
+          "wiki-poseidon",
+          "armyrecognition-khabarovsk-trials-2026"
+        ],
+        "note": "H I Sutton: about 2 m (estimate). Wikipedia: 1.6-2 m. Army Recognition: 1.8-2.0 m most common, 1.5-2.0 m overall."
+      },
+      "length_m": {
+        "value": 20,
+        "unit": "m",
+        "min": 16,
+        "max": 24,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-poseidon",
+          "armyrecognition-khabarovsk-trials-2026",
+          "hisutton-poseidon"
+        ],
+        "note": "About 20 m is most commonly given (Wikipedia infobox, Army Recognition); Russian media in 2015 and H I Sutton's specification give 24 m; Sutton's imagery analysis of a test round suggested 18-19 m; Army Recognition gives 16-24 m as the full spread."
+      },
+      "launch_weight_kg": {
+        "value": 100000,
+        "unit": "kg",
+        "min": 55000,
+        "max": 110000,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-poseidon",
+          "armyrecognition-khabarovsk-trials-2026"
+        ],
+        "note": "Up to about 100 t; estimates range from about 55 t to 110 t (Wikipedia; Army Recognition). H I Sutton's 'possibly 100 tons' applies to the Skif seabed-launch system, not the submarine-launched torpedo, and is not cited for this datum."
+      },
+      "propulsion": "compact nuclear reactor driving a pump-jet; reactor type is classified (liquid-metal-cooled and gas-cooled designs are both speculated)",
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not in service. Delivery to the Navy was scheduled for 2027 (Nuclear Notebook 2026; H I Sutton reported the same target in 2019); the Nuclear Notebook assessed in March 2026 that Poseidon was not believed to be operational."
+      },
+      "rounds_per_submarine": {
+        "value": 6,
+        "unit": "count",
+        "min": 4,
+        "max": 8,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "bulletin-nn-russia-2026",
+          "twz-belgorod-operational-2022",
+          "armyrecognition-khabarovsk-trials-2026",
+          "tass-poseidon-30-2019"
+        ],
+        "note": "Belgorod: up to six (Nuclear Notebook, TWZ), though Army Recognition reports that the current configuration gives four 2P39 launchers and calls the question unresolved. Khabarovsk: six. A 2019 TASS source spoke of a maximum of eight per submarine and 32 in total across four boats."
+      },
+      "status": "in development",
+      "carried_by": [
+        "RU_SSAN_BELGOROD"
+      ],
+      "notes": "A strategic second-strike weapon, not a tactical torpedo: a roughly 20 m, 100-tonne nuclear-powered underwater vehicle intended to cross an ocean deep and fast and detonate a multi-megaton warhead against a coastal city or naval base, bypassing missile defence. Status as of December 2026: in development and testing, not operational. Test history from the sources opened: first reported launch from the test submarine Sarov on 27 November 2016 (Pentagon, via Wikipedia); underwater trials from December 2018; an aborted test in November 2022, a mock-up ejection test in January 2023 and a possible test in June 2023 (Nuclear Notebook); and on 28 October 2025 a launch from a submarine in which the on-board nuclear power unit was reportedly started for the first time (Army Recognition; the Nuclear Notebook also records an October 2025 test). Carriers: Belgorod (Project 09852, commissioned 8 July 2022) is the only commissioned carrier; Khabarovsk (Project 09851, six launchers) was rolled out in November 2025 and began factory sea trials on 17 August 2026, intended for the Pacific Fleet with a base being prepared on Kamchatka; a further boat (Orenburg) is planned. A 2019 TASS source described a force of four carriers, two each in the Northern and Pacific Fleets, with about 30-32 weapons. In a naval combat simulation Poseidon should normally be absent or scripted: it has no demonstrated capability against manoeuvring ships, a multi-megaton underwater burst is outside any tactical model, and the weapon is not fielded. If modelled, the relevant facts are that at the reported 60-70 kn and up to 1,000 m it would sit at or beyond the speed and depth envelope of existing anti-submarine torpedoes (which is why the counters H I Sutton proposes are barriers and new weapons rather than existing ones), that at that speed it is loud (H I Sutton: not a quiet vehicle, stealth is unlikely to be the design driver; Wikipedia relays a Russian designers' claim of a 2-3 km detection radius at about 30 kn rising to tens of kilometres above 40 kn, which is unverified), and that proposed counters are seabed sensor barriers with moored torpedo-mines, nuclear depth charges, or sinking the carrier submarine before launch. Transit times computed by Army Recognition: about 77-90 hours for 10,000 km at 70-60 kn. Seabed emplacement (Skif) would breach the 1972 Seabed Arms Control Treaty outside the 12-mile limit. RU_SSAN_KHABAROVSK is not in the roster and is not referenced as a carrier here because the boat is not in service.",
+      "sources": [
+        "bulletin-nn-russia-2026",
+        "hisutton-poseidon",
+        "hisutton-poseidon-counter",
+        "wiki-poseidon",
+        "armyrecognition-khabarovsk-trials-2026",
+        "twz-belgorod-operational-2022",
+        "tass-poseidon-30-2019"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "csis-mt-kinzhal",
+      "title": "Kh-47M2 Kinzhal",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/kinzhal/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-kh101",
+      "title": "Kh-101 / Kh-102",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/kh-101-kh-102/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-kh55",
+      "title": "Kh-55 (AS-15 Kent)",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/kh-55/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-ss-n-26",
+      "title": "P-800 Oniks/Yakhont/Bastion (SS-N-26 Strobile)",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-r45811",
+      "title": "Hypersonic Weapons: Background and Issues for Congress (R45811, updated 27 August 2025)",
+      "publisher": "Congressional Research Service (Kelley M. Sayler); copy hosted by the Federation of American Scientists",
+      "url": "https://sgp.fas.org/crs/weapons/R45811.pdf",
+      "published": "2025-08-27",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "bulletin-nn-russia-2026",
+      "title": "Russian nuclear weapons, 2026 (Nuclear Notebook)",
+      "publisher": "Bulletin of the Atomic Scientists / Federation of American Scientists",
+      "url": "https://thebulletin.org/premium/2026-05/russian-nuclear-weapons-2026/",
+      "published": "2026-05",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "rusi-air-war-2022",
+      "title": "The Russian Air War and Ukrainian Requirements for Air Defence (summary page)",
+      "publisher": "RUSI (Bronk, Reynolds, Watling)",
+      "url": "https://www.rusi.org/explore-our-research/publications/special-resources/russian-air-war-and-ukrainian-requirements-air-defence",
+      "published": "2022-11-07",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "apa-regional-pgm",
+      "title": "Precision Guided Munitions in the Region (Technical Report APA-TR-2007-0109)",
+      "publisher": "Air Power Australia (Carlo Kopp)",
+      "url": "http://www.ausairpower.net/APA-Regional-PGM.html",
+      "published": "2007-01",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-as4",
+      "title": "Raduga Kh-22 (AS-4 Kitchen)",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/bomber/as-4.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-x22",
+      "title": "Kh-22 air-launched cruise missile (K-22 complex)",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/x22",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-x31a",
+      "title": "Kh-31A / Kh-31AD anti-ship missile",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/x31a",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-x31p",
+      "title": "Kh-31P / Kh-31PD anti-radiation missile",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/x31p",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-x59mk",
+      "title": "Kh-59MK anti-ship missile",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/x59mk",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-x58u",
+      "title": "Kh-58U / Kh-58E / Kh-58UShKE anti-radiation missile",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/x58u",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-x55",
+      "title": "Kh-55 / Kh-55SM / Kh-555 strategic cruise missile",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/x55",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-bal-e",
+      "title": "Bal-E coastal missile system",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/bal-e",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-bomber-ops-2022",
+      "title": "Russia's Secretive Long-Range Bomber Operations Against Ukraine",
+      "publisher": "The War Zone (Piotr Butowski)",
+      "url": "https://www.twz.com/russias-secretive-long-range-bomber-operations-against-ukraine",
+      "published": "2022-09-14",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-kh101-two-warheads-2024",
+      "title": "Russia Now Firing Kh-101 Cruise Missiles Modified With Two Warheads At Ukraine",
+      "publisher": "The War Zone (Thomas Newdick)",
+      "url": "https://www.twz.com/air/russia-now-firing-kh-101-cruise-missiles-modified-with-two-warheads-at-ukraine",
+      "published": "2024-05-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-kh101-flares-2023",
+      "title": "Russian Kh-101 Cruise Missile Filmed Firing-Off Decoy Flares",
+      "publisher": "The War Zone (Joseph Trevithick)",
+      "url": "https://www.twz.com/russian-kh-101-cruise-missile-filmed-firing-off-decoy-flares",
+      "published": "2023-12-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-spiderweb-bombers-2025",
+      "title": "What Ukraine's Unprecedented Drone Attack Means For Russia's Bomber Force",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/what-ukraines-unprecedented-drone-attack-means-for-russian-bomber-force",
+      "published": "2025-06-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-belgorod-operational-2022",
+      "title": "Russia's giant nuclear torpedo-carrying submarine declared operational",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/russias-giant-nuclear-torpedo-carrying-submarine-declared-operational",
+      "published": "2022-07-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "defence-ua-kh101-upgrade-2023",
+      "title": "Upgraded Russian Kh-101 Cruise Missile: New Guidance System, Electronics and Radio Traps",
+      "publisher": "Defense Express",
+      "url": "https://en.defence-ua.com/weapon_and_tech/upgraded_russian_kh_101_cruise_missile_new_guidance_system_electronics_and_radio_traps-5765.html",
+      "published": "2023-02-16",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "militarnyi-missile-costs-2025",
+      "title": "From Kalibr to Kinzhal: How Much Do Russian Missiles Really Cost?",
+      "publisher": "Militarnyi (Oleksandr Yan)",
+      "url": "https://militarnyi.com/en/articles/from-kalibr-to-kinzhal-how-much-do-russian-missiles-really-cost/",
+      "published": "2025-10-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "euromaidan-kh32-intercept-2024",
+      "title": "Ukraine air defense intercept state-of-the-art Russian Kh-32 missile produced in 2023",
+      "publisher": "Euromaidan Press (Alya Shandra)",
+      "url": "https://euromaidanpress.com/2024/04/20/ukraine-air-defense-intercept-state-of-the-art-russian-kh-32-missile-produced-in-2023/",
+      "published": "2024-04-20",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "euromaidan-tu22m3-2026",
+      "title": "Russia started war with 41 Tu-22M3 irreplaceable bombers. It may have nine left",
+      "publisher": "Euromaidan Press (citing Defense Express)",
+      "url": "https://euromaidanpress.com/2026/06/16/russia-started-war-with-41-tu-22m3-irreplaceble-bombers-it-may-have-nine-left/",
+      "published": "2026-06-16",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "rbth-kh32-2016",
+      "title": "New Russian cruise missiles to hit targets from the stratosphere",
+      "publisher": "Russia Beyond the Headlines (Nikolai Litovkin)",
+      "url": "https://www.rbth.com/defence/2016/08/30/new-russian-cruise-missiles-to-hit-targets-from-the-stratosphere_625441",
+      "published": "2016-08-30",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "armyrec-kh59mk-china-2016",
+      "title": "China's PLAN Received about 200 Kh-59MK Anti-Ship Missiles for Su-30MK2 by end-2015",
+      "publisher": "Army Recognition / Navy Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2016/chinas-plan-received-about-200-kh-59mk-anti-ship-missiles-for-su-30mk2-by-end-2015",
+      "published": "2016-03-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-bal-kh35-upgrade-2015",
+      "title": "Russia's Bal-E coastal defense system to be equipped with upgraded Kh-35 missile",
+      "publisher": "Army Recognition / Navy Recognition (relaying TASS)",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2015/russias-bal-e-coastal-defense-system-to-be-equipped-with-upgraded-kh-35-missile",
+      "published": "2015-10-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrecognition-khabarovsk-trials-2026",
+      "title": "Khabarovsk nuclear submarine (Poseidon carrier) begins sea trials",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/navy-news/2026/khabarovsk-nuclear-submarine-poseidon-sea-trials",
+      "published": "2026-08-18",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-bastion-matua-2021",
+      "title": "Russian Bastion coastal defense missile systems go on combat alert on Kuril Islands",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1369601",
+      "published": "2021-12-02",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-bal-500km-2021",
+      "title": "Bal coastal defense system: new missile with range over 500 km (defence-industry source)",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1351175",
+      "published": "2021-10-19",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-poseidon-30-2019",
+      "title": "Russian Navy to put over 30 Poseidon strategic underwater drones on combat duty - source",
+      "publisher": "TASS",
+      "url": "http://tass.com/defense/1039603",
+      "published": "2019-01-12",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "hisutton-poseidon",
+      "title": "Poseidon Torpedo",
+      "publisher": "Covert Shores (H I Sutton)",
+      "url": "http://www.hisutton.com/Poseidon_Torpedo.html",
+      "published": "2019-02-22",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "hisutton-poseidon-counter",
+      "title": "Countering Russian Poseidon Torpedo",
+      "publisher": "Covert Shores (H I Sutton)",
+      "url": "http://www.hisutton.com/Countering_Russian_Poseidon_Torpedo.html",
+      "published": "2018-08-15",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "weaponsystems-bastion",
+      "title": "3K55 Bastion (SS-C-5 Stooge)",
+      "publisher": "Weaponsystems.net",
+      "url": "https://old.weaponsystems.net/weaponsystem/DD06%20-%203K55%20Bastion%20(SS-C-5%20Stooge).html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "barents-bal-sredny-2019",
+      "title": "Russia deploys missile system 70 km from Norway's Vardo radar",
+      "publisher": "The Barents Observer (Thomas Nilsen)",
+      "url": "https://thebarentsobserver.com/en/security/2019/08/russia-deploys-bastion-missile-system-70-km-norways-vardo-radar",
+      "published": "2019-08-07",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "united24-bastion-crimea-2026",
+      "title": "Ukraine Hits Russia's Bastion Launch Sites in Crimea Used to Fire Oniks and Zircon Missiles",
+      "publisher": "UNITED24 Media (relaying the Ukrainian Navy)",
+      "url": "https://united24media.com/war-in-ukraine/ukraine-hits-russias-bastion-launch-sites-in-crimea-used-to-fire-oniks-and-zircon-missiles-21731",
+      "published": "2026-08-16",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kh22",
+      "title": "Kh-22",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kh-22",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kh32",
+      "title": "Kh-32",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kh-32",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kh31",
+      "title": "Kh-31",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kh-31",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kh59",
+      "title": "Kh-59",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kh-59",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kinzhal",
+      "title": "Kh-47M2 Kinzhal",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kh-47M2_Kinzhal",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kh101",
+      "title": "Kh-101",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kh-101",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kh55",
+      "title": "Kh-55",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kh-55",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kh58",
+      "title": "Kh-58",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kh-58",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-bastion",
+      "title": "K-300P Bastion-P",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/K-300P_Bastion-P",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-p800",
+      "title": "P-800 Oniks",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/P-800_Oniks",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kh35",
+      "title": "Kh-35 (includes the Bal coastal system)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kh-35",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-poseidon",
+      "title": "Status-6 Oceanic Multipurpose System (Poseidon)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Status-6_Oceanic_Multipurpose_System",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-tu22m",
+      "title": "Tupolev Tu-22M",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-22M",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-mig31",
+      "title": "Mikoyan MiG-31",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "armyrec-bastion-syria-2016",
+      "title": "Bastion coastal defense missile system proves land attack capability in Syria",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/focus-analysis-conflicts/army/conflicts-in-the-world/syria-conflict-news/bastion-coastal-defense-missile-system-proves-land-attack-capability-in-syria-52511161",
+      "published": "2016-12-06",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-bastion-500km-2023",
+      "title": "Bastion coastal defense system (IMDS-2023 report)",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1637051",
+      "published": "2023-06-23",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "B"
+    }
+  ]
+}

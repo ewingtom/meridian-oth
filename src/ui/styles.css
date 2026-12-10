@@ -154,6 +154,40 @@ html, body {
 #topbar .seg.grow { flex: 1; border-right: none; min-width: 0; overflow: hidden; }
 #topbar .seg.grow .v { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 #topbar .seg { white-space: nowrap; }
+
+/* ── objectives ───────────────────────────────────────────────────────────
+   The top bar names the next objective; clicking it opens all of them. The
+   list used to exist only in the score, so a player learned what the mission
+   wanted from the debrief. */
+#obj-seg { cursor: pointer; }
+#obj-seg:hover .v, #obj-seg:focus-visible .v { color: var(--accent); }
+#obj-seg #obj-text { flex: 0 1 auto; }
+#obj-left { color: var(--txt); font-variant-numeric: tabular-nums; }
+#obj-left.low { color: var(--warn); }
+#obj-panel {
+  position: absolute; top: 50px; right: 6px; width: min(420px, 92vw);
+  max-height: calc(100vh - 170px); overflow-y: auto; display: none; z-index: 4;
+  padding-bottom: 6px;
+}
+#obj-panel.on { display: block; }
+.obj-row {
+  display: grid; grid-template-columns: 74px 1fr; gap: 2px 10px;
+  padding: 8px 12px; border-top: 1px solid var(--line);
+  font-family: var(--mono); font-size: 11px; line-height: 1.5;
+}
+.obj-row .st { font-size: 9px; letter-spacing: .08em; padding-top: 2px; color: var(--dim); }
+.obj-row.done .st { color: var(--good); }
+.obj-row.lost .st { color: var(--danger); }
+.obj-row .tx { color: var(--txt-hi); }
+.obj-row .dt { grid-column: 2; color: var(--dim); font-size: 10px; }
+.obj-row .kd { grid-column: 2; color: var(--dim); font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+.obj-clock {
+  padding: 8px 12px; font-family: var(--mono); font-size: 11px; color: var(--txt);
+  display: flex; justify-content: space-between; gap: 10px;
+}
+.obj-clock b { color: var(--txt-hi); font-weight: 600; font-variant-numeric: tabular-nums; }
+.brief .obj-row { padding-left: 0; padding-right: 0; }
+.brief .obj-clock { padding-left: 0; padding-right: 0; }
 #topbar .brand {
   font-family: var(--sans); font-weight: 700; letter-spacing: 0.22em;
   font-size: 12px; color: var(--txt-hi);
@@ -379,6 +413,9 @@ button.act.danger:hover:not(:disabled) { background: rgba(255,95,86,0.26); color
 .sig.out { animation: sigout .3s ease-in forwards; }
 @keyframes sigout { to { opacity: 0; transform: translateX(-22px); max-height: 0; } }
 .sig.flash { border-left-color: #ff5f56; }
+/* Staff advice: same card as a signal, in the staff's own colour, and it asks nothing. */
+.sig.coach { border-left-color: var(--good); }
+.sig.coach .sig-h .pri { color: var(--warn); }
 .sig.priority { border-left-color: var(--warn); }
 .sig-h {
   display: flex; justify-content: space-between; align-items: baseline; gap: 8px;
@@ -522,6 +559,11 @@ button.act.danger:hover:not(:disabled) { background: rgba(255,95,86,0.26); color
   transition: opacity .45s ease, transform .55s cubic-bezier(.2,.8,.25,1);
 }
 .screen.hidden .screen-inner { opacity: 0; transform: translateY(-14px) scale(0.985); }
+/* The menu grew taller than most windows (navies, help, drills, missions), and a fixed screen
+   centred on the window cut it off at both ends with no way to reach the rest. It now scrolls;
+   the auto margins keep it centred whenever it does fit. */
+#screen-menu { overflow-y: auto; align-items: flex-start; }
+#screen-menu .screen-inner { max-height: none; margin: auto 0; }
 
 /* The HUD arrives the same way: panels slide in from their own edge, staggered,
    rather than the entire interface snapping into existence in one frame. */
@@ -589,7 +631,7 @@ button.act.danger:hover:not(:disabled) { background: rgba(255,95,86,0.26); color
 .brief p:last-child { margin-bottom: 0; }
 .brief .stamp { color: var(--dimmer); font-size: 10px; letter-spacing: .18em; margin-bottom: 18px; }
 
-.menu-btns { display: flex; gap: 12px; justify-content: center; margin-top: 22px; flex: 0 0 auto; }
+.menu-btns { display: flex; gap: 12px; justify-content: center; margin-top: 22px; flex: 0 0 auto; flex-wrap: wrap; }
 .menu-btns button {
   font-family: var(--mono); font-size: 12px; letter-spacing: .2em; text-transform: uppercase;
   background: rgba(94,200,255,0.08); color: var(--accent);
@@ -608,6 +650,45 @@ button.act.danger:hover:not(:disabled) { background: rgba(255,95,86,0.26); color
 .score-row .det { color: var(--dimmer); font-size: 10px; }
 .score-row .pt { color: var(--txt-hi); font-variant-numeric: tabular-nums; }
 .score-row .pt.neg { color: var(--danger); }
+/* ── chart review ─────────────────────────────────────────────────────────
+   Opened from the debrief: the final plot, with layers for the truth and for
+   the other side's picture. */
+#review-bar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 40; display: none;
+  padding: 10px 16px; gap: 6px 18px; flex-wrap: wrap; align-items: center;
+  background: linear-gradient(180deg, rgba(6,11,16,0.96), rgba(6,11,16,0.80));
+  border-bottom: 1px solid var(--line-hi); font-family: var(--mono);
+}
+#review-bar.on { display: flex; }
+#review-bar .rv-title { font-size: 12px; letter-spacing: .18em; color: var(--txt-hi); }
+#review-bar .rv-title span { color: var(--dim); letter-spacing: .04em; font-size: 10.5px; }
+#review-bar .rv-btns { display: flex; gap: 6px; flex-wrap: wrap; margin-left: auto; }
+#review-bar button {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase;
+  padding: 7px 12px; cursor: pointer; background: transparent; color: var(--dim);
+  border: 1px solid var(--line);
+}
+#review-bar button.on { color: var(--accent); border-color: var(--accent); background: var(--accent-dim); }
+#review-bar button.back { color: var(--txt-hi); border-color: var(--line-hi); }
+#review-bar .rv-time { display: flex; align-items: center; gap: 10px; flex: 1 1 360px; min-width: 260px; }
+#review-bar .rv-time input[type=range] { flex: 1; accent-color: var(--accent); }
+#review-bar .rv-time #rv-clock { font-size: 10.5px; color: var(--txt-hi); white-space: nowrap; min-width: 150px; }
+#review-bar .rv-legend { flex-basis: 100%; font-size: 10.5px; color: var(--dim); line-height: 1.6; }
+#review-bar .rv-legend b { font-weight: 600; }
+
+.replay-here {
+  margin-top: 6px; font-family: var(--mono); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase;
+  padding: 5px 9px; cursor: pointer; background: transparent; color: var(--accent); border: 1px solid var(--line-hi);
+}
+.replay-here:hover { background: var(--accent-dim); }
+/* The debrief's ledgers: a sub-heading per side, and small notes under a list. */
+.led-sub {
+  font-family: var(--mono); font-size: 9.5px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent); margin: 14px 0 2px;
+}
+.brief p.led-note { font-family: var(--mono); font-size: 10.5px; color: var(--dim); margin: 6px 0 4px; }
+.led-note b, .score-row .det b { color: var(--txt-hi); font-weight: 600; }
+.score-row .det { line-height: 1.6; }
 .rank {
   font-family: var(--mono); font-size: 30px; letter-spacing: .22em; color: var(--accent);
   text-align: center; padding: 16px 0;
@@ -904,6 +985,8 @@ body.cheap-ui #topbar {
   color: var(--accent); margin: 0 0 3px;
 }
 .setup-hd .sub { font-family: var(--mono); font-size: 10.5px; color: var(--muted); }
+#setup-mission { color: var(--txt); margin-top: 5px; max-width: 78ch; line-height: 1.5; }
+#setup-mission b { color: var(--accent); font-weight: 600; letter-spacing: .08em; }
 .setup-hd-r { display: flex; gap: 8px; }
 .setup-cols {
   /* min-height, not just flex-grow. The footer is fixed-size and the posture
@@ -931,6 +1014,17 @@ body.cheap-ui #topbar {
   padding: 10px 0 6px; border-bottom: 1px solid var(--line); margin-bottom: 6px;
 }
 .setup-sec.red { color: #ff8b84; }
+/* Which navy: a two-button switch at the head of the red column. */
+.setup-nation { display: flex; gap: 6px; margin: 0 0 12px; }
+.setup-nation button {
+  flex: 1; padding: 7px 8px; cursor: pointer;
+  font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--dim); background: rgba(255,255,255,0.03); border: 1px solid var(--line);
+}
+.setup-nation button:hover { color: var(--txt-hi); border-color: var(--line-hi); }
+.setup-nation button.on { color: #ffb3ad; border-color: #ff8b84; background: rgba(255,107,98,0.10); }
+.setup-row .nm.cycle { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+.setup-row .nm.cycle:hover { color: #ffb3ad; }
 .setup-row {
   display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center;
   padding: 6px 0; border-bottom: 1px solid rgba(122,178,214,0.08);
@@ -954,7 +1048,30 @@ body.cheap-ui #topbar {
   flex: 0 0 auto; display: flex; justify-content: space-between; align-items: flex-end;
   gap: 16px; border-top: 1px solid var(--line); padding-top: 12px;
 }
-#setup-posture { display: flex; gap: 8px; max-width: 62%; min-width: 0; }
+#setup-posture { display: flex; gap: 8px; max-width: 46%; min-width: 0; }
+/* The three levers beside the posture: patrol aircraft, early warning, sea state. */
+#setup-levers { display: flex; gap: 8px; min-width: 0; }
+.lever {
+  border: 1px solid var(--line); background: rgba(8, 16, 24, 0.55); padding: 8px 10px;
+  font-family: var(--mono); min-width: 132px;
+}
+.lever.changed { border-color: var(--warn); }
+.lever .ll { font-size: 9px; letter-spacing: .1em; text-transform: uppercase; color: var(--txt-hi); }
+.lever .lc { display: flex; align-items: center; gap: 8px; margin: 6px 0 4px; }
+.lever .lc button {
+  width: 22px; height: 22px; cursor: pointer; background: transparent; color: var(--accent);
+  border: 1px solid var(--line-hi); font-family: var(--mono); font-size: 13px; line-height: 1;
+}
+.lever .lv { font-size: 11px; color: var(--accent); min-width: 74px; text-align: center; }
+.lever .ln { font-size: 9px; color: var(--dim); line-height: 1.4; }
+.lever.changed .ln { color: var(--warn); }
+/* A narrow window cannot hold the posture, the levers and Begin on one line: let them wrap. */
+@media (max-width: 1280px) {
+  .setup-ft { flex-wrap: wrap; }
+  #setup-posture { max-width: 100%; flex: 1 1 100%; }
+  #setup-levers { flex: 1 1 auto; }
+  .lever { min-width: 0; flex: 1 1 0; }
+}
 .posture-opt {
   /* 1 1 0, not 1 1 200px: a 200px basis makes three of these demand 600px and
      wrap into a column three times as tall as the chart they sit under. */
@@ -994,6 +1111,14 @@ body.cheap-ui #topbar {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 8px; margin: 26px 0 22px; width: min(1020px, 92vw);
 }
+/* Who is on the other side. Two wide cards above the missions. */
+#opfor-pick {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 8px; margin: 22px 0 -14px; width: min(1020px, 92vw);
+}
+.mcard.opfor .mg { color: #ff8b84; margin-top: 0; margin-bottom: 3px; }
+.mcard.opfor.on { border-color: #ff8b84; background: rgba(255, 107, 98, 0.10); }
+.mcard.opfor.on .mt { color: #ffb3ad; }
 .mcard {
   text-align: left; padding: 11px 13px; cursor: pointer;
   border: 1px solid var(--line); background: rgba(8, 16, 24, 0.55);
@@ -1013,6 +1138,95 @@ body.cheap-ui #topbar {
 .mcard .mb {
   font-family: var(--mono); font-size: 10px; line-height: 1.55;
   color: var(--dim); margin-top: 7px;
+}
+/* The manual's "How it works" pages. The navy filter means nothing there, so it is hidden. */
+#enc-tabs.how .nat, #enc-tabs.how .enc-gap { display: none; }
+.enc-how { max-width: 720px; font-size: 12px; line-height: 1.7; color: var(--txt); }
+.enc-how h2 { margin: 0 0 2px; }
+.enc-how .pr-sub { color: var(--dim); margin-bottom: 14px; }
+.enc-how .pr-f { font-family: var(--mono); color: var(--txt-hi); padding: 6px 10px; border-left: 2px solid var(--accent); }
+.enc-how .pr-t { border-collapse: collapse; width: 100%; font-size: 11px; margin: 8px 0 12px; }
+.enc-how .pr-t th, .enc-how .pr-t td { text-align: left; vertical-align: top; padding: 4px 8px; border-bottom: 1px solid var(--line); }
+.enc-how .pr-d { color: var(--dim); font-size: 10px; }
+.enc-how .pr-rule { font-family: var(--mono); font-size: 10px; color: var(--dimmer); margin-top: 18px; }
+/* Buttons inside a briefing or debrief text: the manual link, the campaign's next step. */
+.brief button.how-link, #db-body button.how-link {
+  font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase;
+  background: transparent; color: var(--dim); border: 1px solid var(--line); padding: 8px 18px; cursor: pointer;
+}
+.brief button.how-link:hover, #db-body button.how-link:hover { color: var(--txt-hi); border-color: var(--line-hi); }
+.menu-btns.camp-btns { margin: 4px 0 22px; }
+.menu-btns.camp-btns button { font-size: 11px; letter-spacing: .14em; padding: 10px 20px; }
+/* The campaign: a full-width card under the missions, and its table in the debrief. */
+.mcard.campaign { grid-column: 1 / -1; border-color: rgba(120, 220, 160, 0.35); }
+.mcard.campaign .mg { color: var(--good); }
+.mcard.campaign .mt span { color: var(--dim); font-size: 10px; letter-spacing: .06em; margin-left: 8px; }
+.camp-abandon { margin-left: 14px; color: var(--danger); text-decoration: underline dotted; cursor: pointer; }
+.camp-t { border-collapse: collapse; width: 100%; font-family: var(--mono); font-size: 11px; margin: 6px 0 12px; }
+.camp-t th, .camp-t td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--line); }
+.camp-t tr.lost td { color: var(--danger); }
+.camp-t tr.away td { color: var(--dim); }
+.camp-t .camp-away { font-size: 9px; letter-spacing: .08em; text-transform: uppercase; color: var(--dimmer); margin-left: 6px; }
+/* The drills: five small cards in one row above the missions. */
+.drill-row { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 4px; }
+.drill-row .drill-h { grid-column: 1 / -1; font-family: var(--mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--good); }
+.mcard.drill { padding: 8px 9px; }
+.mcard.drill .mt { font-size: 10px; }
+.mcard.drill .mg { color: var(--good); }
+.mcard.drill .mb { font-size: 10px; line-height: 1.45; }
+@media (max-width: 900px) { .drill-row { grid-template-columns: repeat(2, 1fr); } }
+.drill-idea { font-family: var(--mono); color: var(--good); border-left: 2px solid var(--good); padding-left: 10px; }
+.db-lead { font-size: 13px; color: var(--txt-hi); text-align: center; }
+/* The help level: three cards in a row under the navies. */
+#assist-pick { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 22px 0 -14px; width: min(1020px, 92vw); flex: 0 0 auto; }
+.mcard.assist .mg { color: var(--good); margin-top: 0; margin-bottom: 3px; }
+.mcard.assist { align-self: stretch; display: flex; flex-direction: column; justify-content: flex-start; }
+#assist-pick .mcard .mb { font-size: 10px; }
+/* Today's sortie: a full-width card under the missions. */
+.mcard.daily { grid-column: 1 / -1; border-style: dashed; }
+.mcard.daily .mt span { color: var(--dim); letter-spacing: .04em; text-transform: none; font-size: 10.5px; }
+/* The debrief has six buttons; smaller than the menu's so they fit two rows at most. */
+.menu-btns.db-btns { gap: 8px; margin-top: 14px; }
+.menu-btns.db-btns button { padding: 10px 16px; font-size: 10.5px; letter-spacing: .14em; }
+.db-link {
+  font-family: var(--mono); font-size: 10.5px; color: var(--txt); margin-top: 10px; text-align: center;
+  user-select: all; word-break: break-all;
+}
+/* The six steps from finding to assessing, on the contact panel. State is carried by a shape
+   and a word as well as the tint. */
+.chain { display: grid; grid-template-columns: repeat(auto-fit, minmax(76px, 1fr)); gap: 3px; margin-top: 5px; }
+.chain-cell {
+  border: 1px solid var(--line); padding: 5px 6px; font-family: var(--mono); min-width: 0;
+  background: rgba(8, 16, 24, 0.5);
+}
+.chain-cell .ck { font-size: 9px; letter-spacing: .1em; color: var(--txt-hi); }
+.chain-cell .cw { font-size: 8.5px; letter-spacing: .12em; margin-top: 2px; }
+.chain-cell .cn { font-size: 9px; color: var(--dim); margin-top: 2px; overflow-wrap: break-word; line-height: 1.35; }
+.chain-cell.ok { border-color: rgba(120, 220, 160, 0.55); }
+.chain-cell.ok .cw, .chain-cell.ok .cs { color: var(--good); }
+.chain-cell.part { border-color: rgba(255, 200, 100, 0.55); border-style: dashed; }
+.chain-cell.part .cw, .chain-cell.part .cs { color: var(--warn); }
+.chain-cell.none { border-style: dotted; }
+.chain-cell.none .cw, .chain-cell.none .cs { color: var(--danger); }
+.chain-line { font-size: 9.5px; line-height: 1.5; color: var(--dim); margin-top: 5px; }
+.chain-line b { color: var(--txt-hi); }
+/* The alpha-strike button once armed, and the forecast shown under it. */
+.act.danger.armed { background: var(--danger); color: #0a0f14; border-color: var(--danger); }
+.solution.alpha-forecast { margin-top: 8px; border-color: var(--danger); }
+/* The player's best on this mission, at the foot of its card. */
+.mcard .mr {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--dim); margin-top: 7px;
+}
+/* Where the mission sits in the ladder and how long it runs; then, under the blurb, how hard. */
+.mcard .ml {
+  display: flex; justify-content: space-between; gap: 8px;
+  font-family: var(--mono); font-size: 9px; letter-spacing: .1em;
+  color: var(--txt); margin-top: 6px;
+}
+.mcard .md {
+  font-family: var(--mono); font-size: 9.5px; line-height: 1.5; font-style: italic;
+  color: var(--txt); margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--line);
 }
 
 /* ── saved watches ────────────────────────────────────────────────────────
@@ -1127,6 +1341,47 @@ body.cheap-ui #topbar {
 }
 .enc-line .lb { color: var(--accent); }
 .enc-line .sub { color: var(--dim); font-size: 10px; }
+.enc-tabs { flex-wrap: wrap; align-items: center; }
+.enc-tabs .enc-gap { flex: 1 1 24px; }
+.enc-tabs button.nat { padding: 6px 10px; }
+.enc-item.ref .n { color: var(--txt); }
+.enc-div {
+  font-family: var(--mono); font-size: 9px; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--dimmer); padding: 12px 10px 5px; border-top: 1px solid var(--line); margin-top: 8px;
+}
+/* One sourced figure: label, value with its citations, how sure, and the caveat. */
+.enc-ref {
+  display: grid; grid-template-columns: minmax(150px, 0.9fr) minmax(150px, 1.2fr) auto;
+  gap: 2px 14px; align-items: baseline;
+  font-family: var(--mono); font-size: 11px; padding: 6px 0;
+  border-bottom: 1px solid rgba(122,178,214,0.08);
+}
+.enc-ref .k { color: var(--dim); }
+.enc-ref .v { color: var(--txt-hi); font-variant-numeric: tabular-nums; }
+.enc-ref .v sup { color: var(--accent); font-size: 8.5px; margin-left: 2px; }
+.enc-ref .c { white-space: nowrap; text-align: right; }
+.enc-ref .n { grid-column: 1 / -1; color: var(--dim); font-size: 10px; line-height: 1.55; }
+.conf {
+  display: inline-block; font-size: 8.5px; letter-spacing: .12em; text-transform: uppercase;
+  padding: 1px 6px; border: 1px solid var(--line); margin-left: 5px; color: var(--dim);
+}
+.conf.high { color: var(--good); border-color: rgba(95,220,139,0.4); }
+.conf.medium { color: var(--warn); border-color: rgba(255,192,70,0.4); }
+.conf.low { color: var(--danger); border-color: rgba(255,95,86,0.4); }
+.conf.est { color: var(--unknown); border-color: rgba(255,210,63,0.35); }
+.enc-refnote {
+  font-family: var(--mono); font-size: 10px; line-height: 1.6; color: var(--dim);
+  margin-bottom: 8px;
+}
+.enc-note { color: var(--txt); line-height: 1.65; }
+.enc-src {
+  display: grid; grid-template-columns: 22px 1fr; gap: 6px;
+  font-family: var(--mono); font-size: 10.5px; line-height: 1.55; padding: 3px 0; color: var(--txt);
+}
+.enc-src .num { color: var(--accent); text-align: right; }
+.enc-src a { color: var(--txt-hi); text-decoration: underline dotted; }
+.enc-src a:hover { color: var(--accent); }
+.enc-src .pub { color: var(--dim); }
 @media (max-width: 820px) {
   .enc-cols { grid-template-columns: 1fr; }
   .enc-list { border-right: 0; border-bottom: 1px solid var(--line); max-height: 30%; }

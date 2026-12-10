@@ -1,0 +1,684 @@
+{
+  "country": "RU",
+  "category": "weapons.airdefence",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_ECM_TK25",
+      "country": "RU",
+      "category": "DECOY",
+      "designation": "TK-25 family (TK-25-2, TK-25-5; export TK-25E / TK-25E-5); TK-28 (index 5P-28); MP-405 / MP-405-1 Start",
+      "nato_name": null,
+      "display_name": "TK-25 / TK-28 (5P-28) / MP-405 shipboard jamming suites",
+      "export_name": "TK-25E (TK-25E-5 on Indian Talwar class; TK-25E on export Gepard 11661E per RussianShips.info - Naval Technology calls the Gepard ECM fit 'ASOR-11661')",
+      "variants_note": "Three generations share this id. (1) MP-405 / MP-405-1 'Start': the late-Soviet small/medium-ship set that the TK-25 builds on (FOI); fitted to Neustrashimy (Project 11540) and, as MP-405-1, to Project 22800 Karakurt. Russian listings disagree on whether it is purely an intercept (ESM) set or a full suppression complex (RussianShips.info: 'ESM radar system'; Russian Wikipedia: 'radio-technical suppression complex'). (2) TK-25: the current 'ship radio-electronic suppression complex' (korabelnyi kompleks REP) developed by TNIIS, Taganrog (part of KRET), built in different configurations according to ship role and displacement - TK-25-2 is listed for Project 20380 corvettes and the modernised Project 1155M Marshal Shaposhnikov, TK-25-5 for Project 11356R frigates and Project 20385; export sets carry an E (TK-25E-5 on the Indian Talwar class, TK-25E on export Gepard). Sources are inconsistent about which suffix goes with which class; the exact suffix-to-configuration mapping is not verified here. (3) TK-28: the larger 'multifunctional radio-electronic suppression complex' of Project 22350 Admiral Gorshkov frigates and the modernised Project 11442M Admiral Nakhimov. Russian press and listings also call the Project 22350 / 11442M EW system '5P-28' ('5P-28-11442M' on Nakhimov); TK-28 and 5P-28 are treated here as two designators for the same complex - an inference from the two names being applied to the same ships by different sources, not a statement found in a single source.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "type": "active onboard radar jammer (noise and deception/imitation jamming) with integrated radar-intercept (ESM) receiver; fixed antenna arrays on the superstructure. Not an expendable decoy - it is filed under DECOY because that is the schema's only soft-kill category.",
+      "effective_against": "Radar emitters only: air- and ship-borne search / target-acquisition radars, fire-control radars and the active radar seekers of anti-ship missiles (Naval Technology; FOI). No source describes any effect on infra-red, electro-optical, laser or passive/anti-radiation homing; those threats are left to the expendable decoy complexes (PK-10 Smely, Prosvet-M / KT-308) and to separate laser/optical systems (MDM-2, 5P-42 Filin, Grach).",
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure for jamming or intercept range was found on any page opened. The Rosoboronexport catalogue pages for TK-25E and MP-405E (the likeliest source of export-brochure figures) could not be opened during this task (TLS certificate failure)."
+      },
+      "frequency_coverage_ghz": {
+        "value": null,
+        "unit": "GHz",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure for RF coverage was found on a page that could be opened. See quoted_band_mhz for the one (ambiguous) figure in circulation."
+      },
+      "quoted_band_mhz": {
+        "value": null,
+        "unit": "MHz",
+        "min": 64,
+        "max": 2000,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-project-20380"
+        ],
+        "note": "Russian Wikipedia's 'TK-25 jamming station' list, cited there to the KRET product page for TK-25E (kret.com/ru/product/13 - not reachable during this task), gives 'range 64-2000 MHz'. Read literally as RF coverage this is hard to reconcile with a set described as countering fire-control radars and missile seekers, which work at centimetric wavelengths; it more plausibly describes the width of the jamming-signal spectrum. That reading is this compiler's inference, not a sourced statement. Do NOT use this as the operating band in a simulation. value is null on purpose: 64-2000 MHz is a band, kept only as min/max."
+      },
+      "simultaneous_threats_analysed": {
+        "value": 256,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-project-20380"
+        ],
+        "note": "Manufacturer (KRET) product-page figure for TK-25E - 'detects up to 256 targets' - seen only as relayed by Russian Wikipedia; the KRET page itself could not be opened. Applies to the TK-25E; no figure found for TK-28 or MP-405."
+      },
+      "threat_library_emitters": {
+        "value": 1000,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-project-20380"
+        ],
+        "note": "Radar-type catalogue of 1000 entries; KRET product-page figure for TK-25E as relayed by Russian Wikipedia."
+      },
+      "simultaneous_radars_jammed": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-project-20380"
+        ],
+        "note": "'Simultaneous jamming of up to 4 radars' - KRET product-page figure for TK-25E as relayed by Russian Wikipedia. Configuration (TK-25E-1/-2/-5) to which it applies is not stated. This is the nearest thing to an engagement-channel count for the soft-kill model."
+      },
+      "claimed_hit_probability_reduction_factor": {
+        "value": 3,
+        "unit": "x",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-project-20380"
+        ],
+        "note": "Manufacturer marketing claim, relayed by Russian Wikipedia from the KRET TK-25E product page: 'reduces the probability of the ship being hit by up to 3 times'. No threat type, seeker generation, geometry or test basis is given. Treat as an upper bound against older radar seekers, not as a measured figure."
+      },
+      "guidance": {
+        "midcourse": "not applicable (onboard jammer)",
+        "terminal": "not applicable",
+        "datalink": false,
+        "note": "Cued by its own intercept receiver: the complex detects and analyses threat emissions, then generates active jamming against the air- or ship-borne radar or the incoming missile's seeker (FOI, from KRET product information). The Talwar-class TK-25E-5 is described as a wideband ESM system with superstructure antenna arrays plus a 'multimode jammer'."
+      },
+      "ioc_year": {
+        "value": 2007,
+        "unit": "year",
+        "min": 2003,
+        "max": 2016,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-en-steregushchiy",
+          "navaltech-talwar",
+          "foi-r-4625-russian-ew-2018",
+          "wiki-ru-admiral-gorshkov-frigate"
+        ],
+        "note": "Inferred, not declared. 2007 = first Russian Navy TK-25 ship: the lead Project 20380 corvette Steregushchiy, which English Wikipedia lists with TK-25E-5. Its text gives commissioning as 14 November 2007, but its ships table says 28 February 2008. 2003 = export TK-25E-5: Naval Technology lists it in the Talwar-class fit and gives June 2003 for the commissioning of INS Talwar and Trishul. FOI (2018) says the Russian Navy 'procured [TK-25] the past decade'. 2016 = TK-28/5P-28: in early August 2016 Russian media reported that the EW system adapted for Project 22350 had completed trials aboard Admiral Gorshkov. Russian Wikipedia's text says 3 August, while its TASS reference carries 7 August 2016."
+      },
+      "status": "operational",
+      "associated_systems": [
+        {
+          "sensor_id": "RU_ESM_TK25",
+          "note": "The intercept/ESM half of the same shipboard complexes; the sensors file carries the detection side, this entry the jamming side."
+        },
+        {
+          "weapon_id": "RU_DECOY_PK10",
+          "note": "PK-10 Smely (KT-216 launchers) chaff / IR / laser-obscurant rounds - the passive soft-kill layer used together with the jammer on most classes."
+        },
+        {
+          "weapon_id": "RU_DECOY_KT308",
+          "note": "Prosvet-M decoy complex with KT-308 launchers on Project 22350, 20385 (disputed: RussianShips.info lists Prosvet-M for 20385, English Wikipedia lists 4 x PK-10 for the Gremyashchiy class), 11711 and 11442M (id not in roster; already used by a platform file)."
+        }
+      ],
+      "per_platform_fit": [
+        {
+          "platform_id": "RU_FSG_STEREGUSHCHIY",
+          "suite": "TK-25-2 (Naval Technology and English Wikipedia: TK-25E-5)",
+          "jammer": true,
+          "sources": [
+            "russianships-project-20380",
+            "wiki-ru-project-20380",
+            "navaltech-steregushchy",
+            "wiki-en-steregushchiy",
+            "foi-r-4625-russian-ew-2018"
+          ]
+        },
+        {
+          "platform_id": "RU_FSG_GREMYASHCHIY",
+          "suite": "TK-25-5 (English Wikipedia); RussianShips.info lists TK-25-2 for the 20380/20385 family",
+          "jammer": true,
+          "sources": [
+            "wiki-en-gremyashchiy",
+            "russianships-project-20380"
+          ],
+          "note": "Decoy fit disputed: RussianShips.info lists the Prosvet-M complex (KT-308 launcher) for Project 20385 in place of PK-10, while English Wikipedia's infobox gives 4 x PK-10. Neither source is clearly better."
+        },
+        {
+          "platform_id": "RU_FFG_GRIGOROVICH",
+          "suite": "TK-25 (TK-25-5); part of the ASOR-11356 complex",
+          "jammer": true,
+          "sources": [
+            "foi-r-4625-russian-ew-2018",
+            "russianships-project-11356",
+            "wiki-en-grigorovich"
+          ]
+        },
+        {
+          "platform_id": "RU_FFG_GORSHKOV",
+          "suite": "TK-28 / 5P-28, with the Prosvet-M protection suite (KT-308 and KT-216 decoy launchers)",
+          "jammer": true,
+          "sources": [
+            "foi-r-4625-russian-ew-2018",
+            "russianships-project-22350",
+            "wiki-ru-project-22350"
+          ]
+        },
+        {
+          "platform_id": "RU_CGN_KIROV_MOD",
+          "suite": "5P-28-11442M complex (FOI: TK-28 to be installed during the modernisation)",
+          "jammer": true,
+          "sources": [
+            "russianships-project-1144",
+            "foi-r-4625-russian-ew-2018",
+            "wiki-en-nakhimov"
+          ],
+          "note": "Fit installed in the 11442M modernisation, but the platform is not yet in service: English Wikipedia reports final sea trials began 1 June 2026, with no confirmed delivery or commissioning date as of this edit."
+        },
+        {
+          "platform_id": "RU_DDG_UDALOY_MOD",
+          "suite": "TK-25-2 added in the Project 1155M modernisation of Marshal Shaposhnikov, with a Sirius ELINT set",
+          "jammer": true,
+          "sources": [
+            "russianships-project-1155",
+            "wiki-ru-project-1155"
+          ]
+        },
+        {
+          "platform_id": "RU_FFG_NEUSTRASHIMY",
+          "suite": "MP-405 (MP-405-1) Start on Neustrashimy; TK-25 on Yaroslav Mudry",
+          "jammer": true,
+          "sources": [
+            "wiki-ru-project-11540",
+            "russianships-project-11540"
+          ],
+          "confidence": "low",
+          "note": "Russian Wikipedia: Neustrashimy has an MP-405-type system while Yaroslav Mudry has TK-25 instead. That description predates the refit: Neustrashimy was in dock repair at Yantar from early 2014 and completed repair and modernisation on 18 April 2023 (same article). Its post-refit EW fit is unverified - it may now carry TK-25."
+        },
+        {
+          "platform_id": "RU_FSG_KARAKURT",
+          "suite": "MP-405-1",
+          "jammer": true,
+          "sources": [
+            "wiki-ru-project-22800",
+            "russianships-project-22800",
+            "wiki-en-karakurt"
+          ],
+          "confidence": "low",
+          "note": "Sources conflict on whether MP-405-1 actively jams: RussianShips.info lists it only as an 'MP-405-1 ESM radar system'; Russian Wikipedia calls it a radio-technical suppression complex. jammer=true follows Russian Wikipedia and is low confidence."
+        },
+        {
+          "platform_id": "RU_FSG_BUYANM",
+          "suite": "Unverified: TK-25-2 appears only in the Russian Wikipedia infobox ('РЭБ ТК-25-2'), uncited there and never mentioned in the article text; RussianShips.info lists no ESM or jammer for Project 21631, only PK-10 Smely decoys (KT-216 launchers)",
+          "jammer": null,
+          "confidence": "low",
+          "sources": [
+            "wiki-ru-project-21631",
+            "russianships-project-21631"
+          ],
+          "note": "Removed from carried_by after the 2026-12-08 audit: the only source for a jammer is an uncited infobox line. Treat as decoys-only unless a better source is found."
+        },
+        {
+          "platform_id": "RU_DDG_SOVREMENNY",
+          "suite": "LEGACY, not TK-25: MP-401S Start intercept complex + MP-407 Start-2 active jamming station; Western listing: 2 Start (Bell Shroud) ESM, 2 Krab-13 (Bell Squat A) noise jammers, 2 Krab-14 (Bell Squat B) deception jammers, Wine Glass OTH-targeting ESM",
+          "jammer": true,
+          "sources": [
+            "russianships-project-956",
+            "wiki-ru-project-956",
+            "forecastintl-project-956"
+          ]
+        },
+        {
+          "platform_id": "RU_DDG_UDALOY",
+          "suite": "LEGACY: 2 x MP-401S Start + 2 x MP-407 Start-2 (Bell Shroud / Bell Crown intercept, Bell Squat jammer)",
+          "jammer": true,
+          "sources": [
+            "russianships-project-1155",
+            "wiki-en-udaloy"
+          ]
+        },
+        {
+          "platform_id": "RU_CG_SLAVA",
+          "suite": "LEGACY: MP-150 Gurzuf-A / MP-152 Gurzuf-B, MR-262 Ograda, MP-401 Start, MP-407 Start-2 (Kantata on Project 11641); Western names Side Globe intercept, Rum Tub jammers",
+          "jammer": true,
+          "sources": [
+            "russianships-project-1164",
+            "wiki-en-slava"
+          ]
+        },
+        {
+          "platform_id": "RU_CGN_KIROV",
+          "suite": "LEGACY (Project 11442 Pyotr Velikiy): MP-503 Kantata-M + MP-407 Start-2",
+          "jammer": true,
+          "sources": [
+            "russianships-project-1144"
+          ]
+        },
+        {
+          "platform_id": "RU_CV_KUZNETSOV",
+          "suite": "LEGACY: Kantata-11435 + MP-407 Start-2 (TK-146 Sozvezdie-BR was the Project 11436 fit)",
+          "jammer": true,
+          "sources": [
+            "russianships-project-11435"
+          ]
+        },
+        {
+          "platform_id": "RU_FFG_KRIVAK",
+          "suite": "LEGACY: MP-401S Start-S; no separate jamming station is listed",
+          "jammer": false,
+          "sources": [
+            "russianships-project-1135"
+          ]
+        },
+        {
+          "platform_id": "RU_LST_GREN",
+          "suite": "No intercept or jamming set listed - Prosvet-M decoys (KT-308-04) only",
+          "jammer": false,
+          "sources": [
+            "russianships-project-11711"
+          ]
+        }
+      ],
+      "carried_by": [
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FSG_GREMYASHCHIY",
+        "RU_FFG_GRIGOROVICH",
+        "RU_FFG_GORSHKOV",
+        "RU_CGN_KIROV_MOD",
+        "RU_DDG_UDALOY_MOD",
+        "RU_FFG_NEUSTRASHIMY",
+        "RU_FSG_KARAKURT"
+      ],
+      "notes": "WHAT IT IS. The standard radar-countermeasures (REP) fit of post-2000 Russian surface combatants: an intercept receiver that detects, analyses and classifies radar emissions, coupled to transmitters that put active jamming on air- and ship-borne radars and on incoming missiles' radar seekers. FOI (2018, drawing on KRET product information from the Armiya-2016 show) describes the TK-25 as mainly a self-protection system, developed by the Taganrog Research Institute of Communications (TNIIS) and built on the earlier MP-405, installed in different versions on Project 11356 frigates and Project 20380 corvettes. The larger TK-28 is on Project 22350 frigates together with the Prosvet-M protection suite and was specified for the Admiral Nakhimov modernisation. carried_by lists only ships with the TK-25 / TK-28 / MP-405 generation; per_platform_fit also records what the older ships in the roster carry instead, because a simulation needs a jammer entry for them too.\n\nDOCTRINE AND EMPLOYMENT. Russian shipboard EW is self-protection first: FOI notes that naval systems are 'above all designed to provide self-protection through a combination of active and passive countermeasures', that every combat ship has at least a radar-warning receiver and decoy launchers, that capability grows with ship size, that the degree of group (formation) protection 'varies greatly', and that the Navy has no dedicated EW ships. The jammer is therefore one layer of a combined soft-kill response with rocket-fired chaff/IR/laser-obscurant decoys (PK-10 Smely with KT-216 launchers; Prosvet-M with KT-308), alongside hard-kill SAM/CIWS. Project 22350 adds optical countermeasures (MDM-2 laser-warning/decoy system, 5P-42 Filin dazzler, Grach) which are separate systems, not part of the TK-28 jammer. TNIIS also offers the MP-411 containerised active jamming station that simulates false targets for small warships, civilian ships and harbours (FOI).\n\nPERFORMANCE - WHAT IS AND IS NOT KNOWN. Public performance data is very thin. The only numbers found are manufacturer claims for the export TK-25E relayed second-hand (256 threats analysed, a 1000-emitter library, up to 4 radars jammed at once, hit probability cut 'up to 3 times'); all are stored at low confidence. No public figure was found for effective radiated power, jamming range, RF coverage, reaction time, or for anything at all about TK-28 or MP-405 performance. Jamming techniques are described only generically (Naval Technology: 'multimode jammer'); the legacy Sovremenny fit is explicitly split into noise (Krab-13) and deception (Krab-14) jammers by Forecast International, and it is a reasonable but unsourced assumption that the digital successors do both.\n\nLEGACY SUITES AND NAMING TRAPS. Soviet-built ships carry MP-401(S) Start intercept sets with MP-407 Start-2 active jammers, and the big ships Kantata-M / Gurzuf / Ograda complexes; NATO reporting names for the antennas are Bell Shroud and Bell Crown (intercept), Bell Squat (jammers), Rum Tub, Side Globe, Wine Glass and Foot Ball. Sources conflict on nomenclature: Russian sources give MP-401 as the reconnaissance (intercept) complex and MP-407 as the active jamming station, whereas Forecast International's Sovremenny table lists 'MP-405M Start' as the surveillance ESM and 'MR-407' as an over-the-horizon-targeting ESM, with Krab-13/-14 as the jammers. The Russian usage is followed here. RussianShips.info labels every one of these sets, including TK-25 and TK-28, simply as an 'ESM radar system', which understates them.\n\nLIMITATIONS FOR THE MODEL. (1) Radar-only: no effect on IR/IIR, EO, laser or home-on-jam/passive seekers; an active jammer is also a beacon for anti-radiation and home-on-jam weapons (general EW principle, not a sourced statement about this system). (2) Channel-limited: the one published figure is 4 emitters jammed simultaneously, so saturation raids with many active seekers should overwhelm it. (3) Fit varies by hull and refit state - FOI stresses that modernity and performance differ greatly between ships; Yaroslav Mudry has TK-25 while sister Neustrashimy was listed with MP-405 (unverified since her 2014-2023 refit), and Indian Talwars have had the TK-25E-5 ESM replaced by Indian sets on some ships. (4) Export sets (E suffix) may differ from domestic ones; no source quantifies the difference.\n\nCOMBAT RECORD. No verified public account of a TK-25/TK-28 defeating or failing against a specific missile was found during this task. The best-known Russian loss, the cruiser Moskva (Project 1164, April 2022), carried the legacy suite, not TK-25; English Wikipedia's account says there was no record that the crew activated jamming, chaff or decoys, but that sentence is uncited there and analysts quoted alongside it attribute the loss mainly to detection, readiness and training failures. Treat any effectiveness value in the simulation as a game abstraction, not as a sourced figure.",
+      "sources": [
+        "foi-r-4625-russian-ew-2018",
+        "navaltech-steregushchy",
+        "navaltech-talwar",
+        "navaltech-gepard",
+        "forecastintl-project-956",
+        "russianships-project-20380",
+        "russianships-project-22350",
+        "russianships-project-11356",
+        "russianships-project-22800",
+        "russianships-project-11540",
+        "russianships-project-1155",
+        "russianships-project-1144",
+        "russianships-project-1164",
+        "russianships-project-11435",
+        "russianships-project-956",
+        "russianships-project-1135",
+        "russianships-project-11661",
+        "russianships-project-11711",
+        "russianships-project-21631",
+        "wiki-ru-project-20380",
+        "wiki-ru-project-22350",
+        "wiki-ru-admiral-gorshkov-frigate",
+        "wiki-ru-project-11540",
+        "wiki-ru-project-22800",
+        "wiki-ru-project-21631",
+        "wiki-ru-project-1155",
+        "wiki-ru-project-956",
+        "wiki-en-steregushchiy",
+        "wiki-en-gremyashchiy",
+        "wiki-en-grigorovich",
+        "wiki-en-gorshkov-class",
+        "wiki-en-talwar",
+        "wiki-en-karakurt",
+        "wiki-en-udaloy",
+        "wiki-en-slava",
+        "wiki-en-sovremenny",
+        "wiki-en-sinking-of-moskva",
+        "wiki-en-nakhimov"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "foi-r-4625-russian-ew-2018",
+      "title": "Russian Electronic Warfare - The Role of Electronic Warfare in the Russian Armed Forces (FOI-R--4625--SE), section 3.2.3 Naval Systems, pp. 58-60",
+      "publisher": "Swedish Defence Research Agency (FOI), Jonas Kjellen",
+      "url": "https://www.foi.se/rest-api/report/FOI-R--4625--SE",
+      "published": "2018-09",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "navaltech-steregushchy",
+      "title": "Project 20380 Steregushchy Class Corvettes",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/steregushchy-class/",
+      "published": "2013-02-19",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-talwar",
+      "title": "Talwar Class Guided Missile Frigate, India",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/talwarclassfrigate/",
+      "published": "2012-12-12",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-gepard",
+      "title": "Project 11661 Gepard Class Frigates",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/gepard-class/",
+      "published": "2011-04-26",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "forecastintl-project-956",
+      "title": "Warships Forecast: Project 956 (Sovremenny) - archived report (PDF)",
+      "publisher": "Forecast International",
+      "url": "https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=1255",
+      "published": "2016-11",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-project-20380",
+      "title": "Guard Ships - Project 20380, 20385",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_20380.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-22350",
+      "title": "Frigates - Project 22350",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_22350.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-11356",
+      "title": "Guard Ships - Project 11356 :: Talwar Class Frigates",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_11356.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-22800",
+      "title": "Small Missile Ships - Project 22800",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_22800.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-11540",
+      "title": "Guard Ships - Project 11540",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_11540.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-1155",
+      "title": "Large Anti-Submarine Ships - Project 1155",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_1155.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-1144",
+      "title": "Heavy Nuclear-powered Missile Cruiser Project 1144, 11442",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_1144.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-1164",
+      "title": "Guided Missile Cruisers - Project 1164",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_1164.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-11435",
+      "title": "Heavy aircraft-carrying cruiser - Project 11435",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_11435.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-956",
+      "title": "Destroyers - Project 956",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_956.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-1135",
+      "title": "Guard Ships - Project 1135",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_1135.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-11661",
+      "title": "Guard Ships - Project 11661",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_11661.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-11711",
+      "title": "Large landing ships - Project 11711",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_11711.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-21631",
+      "title": "Small Missile Ship - Project 21631",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_21631.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-project-20380",
+      "title": "Корветы проекта 20380 (section 'Станция помех ТК-25', citing the KRET TK-25E product page)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Корветы_проекта_20380",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-project-22350",
+      "title": "Фрегаты проекта 22350",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Фрегаты_проекта_22350",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-admiral-gorshkov-frigate",
+      "title": "Адмирал флота Советского Союза Горшков (фрегат)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Адмирал_флота_Советского_Союза_Горшков_(фрегат)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-project-11540",
+      "title": "Сторожевые корабли проекта 11540",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Сторожевые_корабли_проекта_11540",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-project-22800",
+      "title": "Малые ракетные корабли проекта 22800",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Малые_ракетные_корабли_проекта_22800",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-project-21631",
+      "title": "Малые ракетные корабли проекта 21631",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Малые_ракетные_корабли_проекта_21631",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-project-1155",
+      "title": "Большие противолодочные корабли проекта 1155",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Большие_противолодочные_корабли_проекта_1155",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-project-956",
+      "title": "Эскадренные миноносцы проекта 956",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Эскадренные_миноносцы_проекта_956",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-steregushchiy",
+      "title": "Steregushchiy-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steregushchiy-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-gremyashchiy",
+      "title": "Gremyashchiy-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gremyashchiy-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-grigorovich",
+      "title": "Admiral Grigorovich-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Admiral_Grigorovich-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-gorshkov-class",
+      "title": "Admiral Gorshkov-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Admiral_Gorshkov-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-talwar",
+      "title": "Talwar-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Talwar-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-karakurt",
+      "title": "Karakurt-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Karakurt-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-udaloy",
+      "title": "Udaloy-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Udaloy-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-slava",
+      "title": "Slava-class cruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-sovremenny",
+      "title": "Sovremenny-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sovremenny-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-sinking-of-moskva",
+      "title": "Sinking of the Moskva",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Moskva",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-nakhimov",
+      "title": "Russian battlecruiser Admiral Nakhimov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_battlecruiser_Admiral_Nakhimov",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

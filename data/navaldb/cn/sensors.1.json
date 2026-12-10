@@ -1,0 +1,1723 @@
+{
+  "country": "CN",
+  "category": "sensors",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_RADAR_346",
+      "country": "CN",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "H/LJG-346 (Type 346); reported in older Western literature as Type 348",
+      "nato_name": "Dragon Eye",
+      "display_name": "Type 346 Dragon Eye AESA (Type 052C, Liaoning)",
+      "technology": "AESA, four fixed faces giving 360-degree coverage; air-cooled arrays behind distinctive convex (bulged) covers",
+      "band": "S-band main arrays (CSIS and AFCEA call it an S-band AESA). Chinese-language and enthusiast sources describe small separate C-band arrays on each face for missile uplink, hence the common \"C/S-band\" or \"dual-band\" label; Wikipedia (en) calls the set C/S-band and its Type 052C article calls it G-band.",
+      "role": "Volume air search, tracking and fire control (mid-course guidance) for the HHQ-9 area-defence SAM; primary air-search radar of the carrier Liaoning.",
+      "status": "In service. First-generation set; not known to have been retrofitted with the later liquid-cooled arrays.",
+      "developer": "Nanjing Research Institute of Electronics Technology (CETC 14th Research Institute); production under CETC Glarun Group",
+      "ioc_year": {
+        "value": 2004,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "afcea-bussert-2015-carrier-group-leader",
+          "wiki-type346-radar"
+        ],
+        "note": "Entered service with the Type 052C destroyer in 2004."
+      },
+      "instrumented_range_km": {
+        "value": 400,
+        "unit": "km",
+        "min": 400,
+        "max": 450,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-zh-type346-radar"
+        ],
+        "note": "Chinese-language Wikipedia: its development history says the redesigned radar's maximum detection range rose by 7% to \"over 400 km\" (no variant named); its infobox labels 400 km as the 346A figure; and its performance table, headed simply \"346型雷达\" (Type 346 radar), gives maximum detection range \">450 km\". The 400 km value is therefore most directly a 346A figure; the first-generation air-cooled 346 is plausibly somewhat below the 346A, although the article's own table puts the 346 above 450 km. The 400-450 range is kept because both ends appear in the same source; the 2026-12-08 audit suggested capping at 400, which the table does not support. No target RCS is stated, no official figure exists, and the article itself is flagged for weak sourcing. Treat as an order-of-magnitude instrumented range against a large high-altitude target, not a detection range against a fighter."
+      },
+      "range_vs_targets": [
+        {
+          "target": "any stated target (fighter, sea-skimmer, low-observable)",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No open source consulted quotes a Type 346 detection range against a specified radar cross-section."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No track-capacity figure for this radar appears in any open source consulted."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No published figure. See notes for what is and is not known about engagement channels."
+      },
+      "tr_modules_per_face": {
+        "value": 5000,
+        "unit": "count",
+        "min": 4768,
+        "max": 5000,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-zh-type346-radar"
+        ],
+        "note": "Chinese-language Wikipedia: 3,456 transmit/receive channels per S-band face in the prototype, raised to 4,768 and then \"over 5,000\" in production. Single unverified secondary source."
+      },
+      "faces": 4,
+      "fitted_to": [
+        "CN_DDG_052C",
+        "CN_CV_LIAONING"
+      ],
+      "notes": "China's first shipborne active phased-array radar, and the sensor that gave the PLAN its first true area-air-defence ship (Type 052C, 2004). Developed by the 14th Institute in Nanjing; Kirchberger (cited by Wikipedia) records that China bought a prototype C-band active phased-array radar and its design package from Ukraine's Kvant design bureau in 2004, and foreign assistance to the programme is generally assumed. Four fixed arrays sit low on the forward superstructure of the Type 052C (six ships, all active) and on the island of Liaoning. The convex array covers are the recognition feature: they reflect an air-cooling arrangement that was replaced by liquid cooling and flat covers on the Type 346A. The radar provides search, track and mid-course uplink for HHQ-9; open sources disagree on whether HHQ-9 terminal homing is active radar or semi-active/TVM, but no separate mechanically steered illuminators are fitted to the Type 052C, so engagement capacity is set by the array and the combat system rather than by a countable number of directors. Neither the track capacity nor the number of simultaneous engagements has been published; any figure used in a simulation is a designer's assumption. Low-altitude coverage on the Type 052C is backed up by the Type 364 in its radome and long-range early warning by the VHF Type 517 Yagi radar aft. Being a first-generation air-cooled array with earlier-generation T/R modules, it should be modelled as noticeably less capable than the 346A/346B in power-aperture, reliability and ECCM. Detection-range figures circulating online (400+ km) are unsourced Chinese-internet claims with no stated target size.",
+      "sources": [
+        "wiki-type346-radar",
+        "wiki-zh-type346-radar",
+        "chinapower-type001a",
+        "afcea-bussert-2015-carrier-group-leader",
+        "afcea-bussert-2007-air-defense-destroyers",
+        "wiki-type052c",
+        "seaforces-type052c",
+        "navaltech-type052c",
+        "navaltech-liaoning",
+        "wiki-cv-liaoning",
+        "wiki-hq9"
+      ]
+    },
+    {
+      "id": "CN_RADAR_346A",
+      "country": "CN",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "H/LJG-346A (Type 346A)",
+      "nato_name": "Dragon Eye",
+      "display_name": "Type 346A Dragon Eye AESA (Type 052D, Shandong)",
+      "technology": "AESA, four fixed faces; liquid-cooled, flat array covers",
+      "band": "S-band main arrays (CSIS: \"Type 346A S-band AESA\"); C-band uplink arrays reported by secondary sources, hence \"C/S-band\" in some references",
+      "role": "Multifunction volume search, tracking and missile mid-course guidance for HHQ-9/HHQ-9B on the Type 052D/052DL; primary air-search radar of the carrier Shandong.",
+      "status": "In service and in production with the continuing Type 052D/052DL programme.",
+      "developer": "Nanjing Research Institute of Electronics Technology (CETC 14th Research Institute); CETC Glarun Group",
+      "ioc_year": {
+        "value": 2014,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-type052d"
+        ],
+        "note": "Wikipedia gives the Type 052D class as in service from March 2014."
+      },
+      "instrumented_range_km": {
+        "value": 400,
+        "unit": "km",
+        "min": 400,
+        "max": 450,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-type346-radar",
+          "wiki-zh-type346-radar"
+        ],
+        "note": "Wikipedia (en), citing CMSI China Maritime Report 5 and CASI, gives \"a reported range of 400 km\"; Chinese-language Wikipedia gives 400 km in its infobox and \">450 km\" in a table. No target RCS is stated. Not an official figure."
+      },
+      "range_vs_targets": [
+        {
+          "target": "any stated target (fighter, sea-skimmer, low-observable)",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No open source consulted quotes a Type 346A detection range against a specified radar cross-section."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No track-capacity figure for this radar appears in any open source consulted."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No published figure. See notes for what is and is not known about engagement channels."
+      },
+      "faces": 4,
+      "fitted_to": [
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_CV_SHANDONG"
+      ],
+      "notes": "Second-generation Dragon Eye. The change to liquid cooling allowed flat array covers (the quick visual distinction from the Type 052C's bulged covers) and, by general assessment, higher power and better reliability; AFCEA (Bussert 2013) simply calls it \"an improved Type 346A AESA\". Four arrays on the forward superstructure of every Type 052D and stretched Type 052DL (35 hulls reported in the class by 2026) and four on the island of Shandong; Janes (2019) also identified four square 346A-type panels on the land-based mock-up for the third carrier, but the Fujian island suite is covered by a separate entry. The radar is the search, track and uplink sensor for the ship's HHQ-9 family missiles. No separate illuminators are carried, so the number of simultaneous SAM engagements is not a countable director limit and has never been published. CRS says only that the Luyang III \"is equipped with phased-array radars and vertical launch missile systems\" and compares these outwardly to the equipment of US Navy cruisers and destroyers; no US government document consulted gives performance figures. The 346A is a horizon-limited S-band set like any shipborne radar: against sea-skimmers its detection range is set by antenna height rather than by power, and the class carries the fast-rotating Type 364 in its radome for the low-altitude gap. CSIS ChinaPower says only that the upgraded Type 052DL has \"an extended helicopter flight deck and new anti-stealth radar\"; that this new radar took the place of the aft VHF/L-band Yagi air-warning radar of early 052Ds is an inference from imagery-based commentary, not a CSIS statement. That radar is outside this entry. Chinese-language sources also refer to a GaN-module \"346AG\" standard; the open-source evidence for which hulls carry it is thin.",
+      "sources": [
+        "wiki-type346-radar",
+        "wiki-zh-type346-radar",
+        "chinapower-type001a",
+        "chinapower-naval-modernization",
+        "afcea-bussert-2013-052d",
+        "janes-tate-carrier-sensor-suite-2019",
+        "navaltech-type052d",
+        "seaforces-type052d",
+        "wiki-type052d",
+        "wiki-cv-shandong",
+        "crs-rl33153",
+        "wiki-hq9"
+      ]
+    },
+    {
+      "id": "CN_RADAR_346B",
+      "country": "CN",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "H/LJG-346B (Type 346B) - designation assessed by Janes, not officially confirmed",
+      "nato_name": "Dragon Eye",
+      "display_name": "Type 346B Dragon Eye AESA (Type 055)",
+      "technology": "AESA, four large fixed flat faces in the forward superstructure; S-band half of the Type 055 dual-band radar system",
+      "band": "S (described as C/S-band in some references)",
+      "role": "Long-range volume search and track, HHQ-9B fire control; reported ability to track satellites in low Earth orbit; presumed ballistic-missile tracking role.",
+      "status": "In service on all Type 055 hulls; further hulls fitting out.",
+      "developer": "Nanjing Research Institute of Electronics Technology (CETC 14th Research Institute)",
+      "ioc_year": {
+        "value": 2020,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "crs-rl33153",
+          "armyrecognition-type055-tenth-2025"
+        ],
+        "note": "Lead ship Nanchang commissioned January 2020."
+      },
+      "instrumented_range_km": {
+        "value": 400,
+        "unit": "km",
+        "min": 400,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "armyrecognition-type055-tenth-2025"
+        ],
+        "note": "Army Recognition: \"claimed detection ranges exceeding 400 km\", i.e. 400 km is a floor from Chinese claims, with no target RCS stated. Wikipedia (citing CMSI Report 5) says the larger panels give \"a reported 60% increase in range\" over the 346A, and Army Recognition phrases the same claim as \"up to 60 percent against low-observable targets\"; applied to the 346A's reported 400 km that would imply roughly 640 km, but no source states that number and it is not recorded here as a maximum."
+      },
+      "range_vs_targets": [
+        {
+          "target": "any stated target (fighter, sea-skimmer, low-observable)",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No open source consulted quotes a Type 346B detection range against a specified radar cross-section. The only quantitative claim is a relative one: about 60% better than the Type 346A (variously stated as range in general or range against low-observable targets)."
+          }
+        },
+        {
+          "target": "satellite in low Earth orbit",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "CCTV (reported by Janes, October 2020) said the radar can track satellites in low Earth orbit; no range or orbit altitude was given."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No track-capacity figure for this radar appears in any open source consulted."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No published figure. See notes for what is and is not known about engagement channels."
+      },
+      "array_area_increase_vs_346a_pct": {
+        "value": 40,
+        "unit": "percent",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "janes-tate-type055-radar-2020",
+          "armyrecognition-type055-tenth-2025",
+          "wiki-type055"
+        ],
+        "note": "Janes assesses the Type 055 arrays as about 40% larger than the Type 052D's Type 346A arrays, which would increase transmitted power and sensitivity. An estimate from imagery, not a declared figure."
+      },
+      "faces": 4,
+      "fitted_to": [
+        "CN_CG_055"
+      ],
+      "notes": "The largest shipborne radar arrays in PLAN service: four flat S-band faces set into the Type 055's forward superstructure, assessed by Janes to be about 40% larger in area than the Type 052D's 346A arrays. They form the long-range half of a dual-band system, with four smaller X-band faces in the integrated mast above (separate entry CN_RADAR_XBAND_055). The War Zone describes the division of labour: S-band for long-range search and track, X-band for smaller, stealthier, fast or low targets and weapons guidance, with some overlap for redundancy. A CCTV programme in October 2020 stated the radar can track satellites in low Earth orbit; Global Times extrapolated an anti-satellite capability, but Janes notes CCTV did not say HHQ-9B could engage satellites - treat anti-satellite or exo-atmospheric intercept as unproven, and BMD tracking as plausible but undeclared. Detection ranges are Chinese claims (\"exceeding 400 km\", \"60% better than the 346A\") with no target size attached; no US government source publishes figures. Track and engagement capacities are unpublished. The \"346B\" designation itself is an analyst assessment (Janes: \"likely designated H/LJG-346B\"); Chinese-language Wikipedia disputes that a 346B exists and describes the Type 055 radar as a gallium-nitride development of the 346A. For modelling: this is the PLAN's best air-defence sensor, on a ship intended as carrier-group air-defence commander; ten ships were in commission by 2026 with more fitting out. Like all hull-mounted S-band arrays it is horizon-limited against sea-skimmers.",
+      "sources": [
+        "janes-tate-type055-radar-2020",
+        "twz-type055-detailed-look-2022",
+        "twz-type055-reality-check-2017",
+        "armyrecognition-type055-tenth-2025",
+        "navaltech-type055",
+        "wiki-type346-radar",
+        "wiki-zh-type346-radar",
+        "wiki-type055",
+        "seaforces-type055",
+        "crs-rl33153"
+      ]
+    },
+    {
+      "id": "CN_RADAR_XBAND_055",
+      "country": "CN",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "Designation not public (X-band multifunction radar of the Type 055 dual-band system)",
+      "nato_name": null,
+      "display_name": "Type 055 integrated-mast X-band AESA",
+      "technology": "AESA (assessed), four fixed faces on the enclosed integrated mast",
+      "band": "X",
+      "role": "Horizon search and precise tracking of small, low-observable, low-flying and fast targets; weapons guidance; complements the S-band Type 346B.",
+      "status": "In service on all Type 055 hulls.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No range figure, even a claimed one, has been published for the Type 055 X-band radar."
+      },
+      "range_vs_targets": [
+        {
+          "target": "sea-skimming missile / low-flying target",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No published figure. Being mast-mounted it has a longer radar horizon than the superstructure-mounted S-band arrays, but no height or range is stated in the sources consulted."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No track-capacity figure for this radar appears in any open source consulted."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No published figure. See notes for what is and is not known about engagement channels."
+      },
+      "faces": 4,
+      "fitted_to": [
+        "CN_CG_055"
+      ],
+      "notes": "The existence, band and location of this radar are well attested (Janes relaying CCTV: a dual-band radar system with four large arrays in the superstructure and four smaller panels on the integrated mast; The War Zone; Army Recognition), but nothing quantitative is public: no designation, range, track capacity or channel count. The War Zone states it \"provides for more precise tracking of smaller, stealthier, and faster-moving targets, as well as weapons guidance\", and Army Recognition says the mast carries \"X-band radar for tracking low-flying objects\". The functional analogy drawn by Western writers is the US Dual Band Radar (SPY-3 X-band plus an S-band volume radar). Other fixed arrays on the mast are attributed to ESM/ECM, datalinks and possibly further radars, so not every panel visible on the mast is this radar. In the game model this is what gives the Type 055 a better low-altitude, small-target and terminal-engagement picture than the Type 052D, which has no equivalent fixed X-band multifunction array; whether it provides terminal illumination for any missile is not established in open sources. Naval Technology additionally lists an L-band radar on the class, and a 2015 AFCEA article expected a rotating L-band set; no rotating L-band antenna was fitted on the ships as built. All performance values here are deliberately null.",
+      "sources": [
+        "janes-tate-type055-radar-2020",
+        "twz-type055-detailed-look-2022",
+        "twz-type055-reality-check-2017",
+        "armyrecognition-type055-tenth-2025",
+        "navaltech-type055",
+        "afcea-bussert-2015-carrier-group-leader",
+        "wiki-type055",
+        "seaforces-type055"
+      ]
+    },
+    {
+      "id": "CN_RADAR_382",
+      "country": "CN",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "H/LJQ-382 (Type 382)",
+      "nato_name": "Top Plate (Western writers reuse the reporting name of the Russian Fregat parent)",
+      "display_name": "Type 382 3D air search radar",
+      "technology": "Mechanically rotated 3D radar with two back-to-back skewed planar arrays (on the Russian Fregat parent: pencil beam frequency-scanned in elevation, rotated in azimuth)",
+      "band": "S (NATO E-band on the Fregat parent, 12-15 cm wavelength). The Chinese nickname \"Sea Eagle S/C\" in the roster implies S/C-band operation, which the sources consulted do not confirm.",
+      "role": "Primary 3D air and surface search and target indication for HHQ-16 on the Type 054A; secondary/back-up 3D search on the carriers Liaoning and Shandong and the Type 075 LHD.",
+      "status": "In service; the most numerous medium-range 3D radar in the PLAN.",
+      "instrumented_range_km": {
+        "value": 300,
+        "unit": "km",
+        "min": 150,
+        "max": 300,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "afcea-bussert-2007-air-defense-destroyers",
+          "wiki-talwar",
+          "rusarmy-fregat-mae"
+        ],
+        "note": "PROXY from the Russian parent, not a Type 382 figure: AFCEA describes the Fregat M2EM as a \"300-kilometer range E-band Russian radar\", Wikipedia gives the M2EM an instrumented range of 300 km, and the Russian Fregat-MAE-1/MAE-2 tables give 300 km coverage (150 km for the basic MAE). No figure for the Chinese Type 382 itself has been published."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-size aircraft (Fregat parent, proxy)",
+          "range_km": {
+            "value": 130,
+            "unit": "km",
+            "min": 120,
+            "max": 230,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "rusarmy-fregat-mae",
+              "navaltech-type051c",
+              "wiki-sovremenny"
+            ],
+            "note": "PROXY from Fregat variants: 125-130 km (Fregat-MAE / MAE-1) and 200 km (MAE-2) per the Russian specification table; 120 km for Fregat-MAE-5 per Naval Technology; 230 km for Top Plate (MR-760) per Wikipedia. Best value set to 130 km (the basic Fregat-MAE figure, close to the MAE-1 and MAE-5 figures) rather than the most capable MAE-2's 200 km, after the 2026-12-08 audit: most variants cluster at 120-130 km. Whether the Type 382 matches, exceeds (CSIS's Schwartz called it \"quite advanced\" relative to the Russian radar) or falls short of these is not known."
+          }
+        },
+        {
+          "target": "sea-skimming anti-ship missile (Fregat parent, proxy)",
+          "range_km": {
+            "value": 43,
+            "unit": "km",
+            "min": 27,
+            "max": 50,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "rusarmy-fregat-mae",
+              "navaltech-type051c"
+            ],
+            "note": "PROXY from Fregat variants: 27-30 km (MAE / MAE-1), 43 km (MAE-2) per the Russian table; 50 km for Fregat-MAE-5 per Naval Technology. Horizon-limited in practice by antenna height."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 40,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "navaltech-type051c",
+          "wiki-sovremenny"
+        ],
+        "note": "PROXY: Naval Technology gives 40 simultaneous tracks for the Fregat-MAE-5 on the Type 051C, and Wikipedia gives the same figure for Top Plate on the Sovremenny class. No figure published for the Type 382."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Search radar only; it provides target indication. HHQ-16 engagements on the Type 054A are limited by the four Front Dome type illuminators (see CN_RADAR_MR90)."
+      },
+      "antenna_rotation_rpm": {
+        "value": 15,
+        "unit": "rpm",
+        "min": 6,
+        "max": 15,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "rusarmy-fregat-mae",
+          "wiki-ru-fregat-radar",
+          "wiki-talwar"
+        ],
+        "note": "PROXY from the Fregat family: Fregat-MAE, MAE-1 and MAE-2 all 15 rpm per the Russian specification table (a 4-second data rate; two back-to-back faces halve the revisit time). The Fregat M2EM rotates at \"12 or 6 rpm\" (Wikipedia, Talwar class), hence the 6-15 rpm range. Not confirmed for the Type 382."
+      },
+      "fitted_to": [
+        "CN_FFG_054A",
+        "CN_CV_LIAONING",
+        "CN_CV_SHANDONG",
+        "CN_LHD_075",
+        "CN_DDG_SOVREMENNY"
+      ],
+      "fitted_to_note": "CN_DDG_SOVREMENNY is CONDITIONAL on the refit and applies only to the refitted Project 956EM Taizhou (138): Army Recognition (April 2026) describes \"a 3D air search radar comparable to the Type 382\", not a confirmed Type 382, and says nothing about sensor changes on the other three hulls. Unrefitted Sovremennys carry Russian Fregat / MR-760 sets (Wikipedia: Top Plate), which are a separate roster item (RU_RADAR_MR710 family), not this radar.",
+      "notes": "The Type 382 is the back-to-back planar \"Top Plate\"-style radar on the mainmast of every Type 054A frigate (46 reported active in 2026) and above the Dragon Eye arrays on the first two carriers; Wikipedia (citing Wertheim) also lists an \"H/LJQ-382 long-range 3D search radar\" on the Type 075. Its relationship to the Russian Fregat-MAE family is the key open question: Kirchberger and Jane's Fighting Ships (2015) identified it as the Fregat or a reverse-engineered copy, Wertheim (2020) simply uses \"Top Plate\" alongside the Chinese designation, and Schwartz (CSIS, 2015) judged the Chinese radar \"quite advanced\" compared with the Russian one. China imported genuine Fregat sets with the Project 956 destroyers, the Type 052B (Fregat-MAE-3 / MR-750A) and the Type 051C (Fregat-MAE-5); those imported sets are a different roster item and are not this radar. Because no Type 382 performance data are public, every number in this entry is a clearly labelled proxy from the Fregat parent and should be treated as low confidence. Employment: on the Type 054A it is the only 3D volume search sensor, cueing four mechanically steered semi-active illuminators for HHQ-16 - so the frigate has a rotating-radar data rate (seconds, not continuous) and a hard limit on simultaneous engagements, which is the principal air-defence weakness of the class against saturation raids. The refitted Project 956EM Taizhou (shown April 2026) received \"a 3D air search radar comparable to the Type 382\" in place of the Russian MR-750 according to Army Recognition, so the Sovremenny linkage rests on a \"comparable to\" description rather than a confirmed designation. Janes notes the newest carrier design abandons this rotating radar for fixed arrays, and the Type 054B has likewise moved to a rotating dual-face AESA.",
+      "sources": [
+        "wiki-type382-radar",
+        "janes-tate-carrier-sensor-suite-2019",
+        "wiki-type054a",
+        "seaforces-type054a",
+        "wiki-type075",
+        "wiki-cv-liaoning",
+        "wiki-cv-shandong",
+        "armyrecognition-taizhou-refit-2026",
+        "wiki-sovremenny",
+        "rusarmy-fregat-mae",
+        "wiki-ru-fregat-radar",
+        "navaltech-type051c",
+        "afcea-bussert-2007-air-defense-destroyers",
+        "wiki-talwar",
+        "wiki-type052b",
+        "wiki-type051c"
+      ]
+    },
+    {
+      "id": "CN_RADAR_517",
+      "country": "CN",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "Type 517 (H/LJQ-517; variants reported as 517A, 517B, 517H-1, 517M)",
+      "nato_name": "Knife Rest",
+      "display_name": "Type 517 VHF long-range air search radar (Knife Rest)",
+      "technology": "Mechanically rotated 2D metric-wave radar with Yagi-Uda antenna array (four antennas in two crossed-brace pairs on a tubular mast)",
+      "band": "VHF (NATO A-band, metre wave); 180-210 MHz per the published specification",
+      "role": "Long-range 2D air warning; valued by the PLAN as a counter-stealth early-warning sensor. Cueing only - no height finding and no fire-control quality track.",
+      "status": "In service on older destroyers and frigates (Type 052C, early Type 052D by some identifications, Type 053H3, refitted Type 052); apparently not carried by Type 052DL hulls, which CSIS says have a \"new anti-stealth radar\" (that it replaces the Yagi is an inference, not stated by CSIS).",
+      "frequency_mhz": {
+        "value": 195,
+        "unit": "MHz",
+        "min": 180,
+        "max": 210,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "joho-lrasr-vhf-listing",
+          "wiki-type517-radar"
+        ],
+        "note": "Specification sheet gives 180-210 MHz. The sheet is a Chinese trading-company listing for an unnamed \"meter-band\" long-range radar whose figures Wikipedia attributes to the Type 517; the linkage is Wikipedia's, not the vendor's."
+      },
+      "instrumented_range_km": {
+        "value": 350,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "joho-lrasr-vhf-listing",
+          "wiki-type517-radar"
+        ],
+        "note": "Quoted as 350 km against a 4 m2 target (see range_vs_targets). No separate instrumented-range figure is published."
+      },
+      "range_vs_targets": [
+        {
+          "target": "aircraft, 4 m2 RCS",
+          "range_km": {
+            "value": 350,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "joho-lrasr-vhf-listing",
+              "wiki-type517-radar"
+            ],
+            "note": "Vendor specification figure, repeated by Wikipedia (which also cites a 2011 Chinese-language book). Assumes the target is above the radar horizon, i.e. at high altitude."
+          }
+        },
+        {
+          "target": "stealth aircraft, 0.1 m2 RCS (as claimed)",
+          "range_km": {
+            "value": 100,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "joho-lrasr-vhf-listing",
+              "wiki-type517-radar"
+            ],
+            "note": "Vendor marketing claim. Note the two claims are mutually consistent only as a radar-equation scaling of the 4 m2 figure; a real low-observable aircraft does not necessarily present 0.1 m2 at VHF, which is the whole point of the band. Treat as a brochure number."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 20,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "joho-lrasr-vhf-listing",
+          "wiki-type517-radar"
+        ],
+        "note": "Specification: 20 or more targets tracked simultaneously."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable: 2D early-warning radar with no engagement function."
+      },
+      "antenna_rotation_rpm": {
+        "value": 6,
+        "unit": "rpm",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "joho-lrasr-vhf-listing",
+          "wiki-type517-radar"
+        ],
+        "note": "Specification figure: 6 rpm, i.e. one look every 10 seconds."
+      },
+      "accuracy_note": "Specification: range error 200 m or less, bearing error 1 degree or less; beamwidth 5 degrees horizontal by 30 degrees vertical; elevation coverage 30 degrees.",
+      "fitted_to": [
+        "CN_DDG_052C",
+        "CN_DDG_052D"
+      ],
+      "notes": "A Chinese shipborne descendant of the Soviet P-8/P-10 \"Knife Rest\" metric-wave radar, instantly recognisable as the large Yagi \"bedstead\" on the after mast or hangar roof of Type 052C and early Type 052D destroyers. AFCEA (Bussert 2015) calls the 052-series fit \"Type 517H ... Soviet-era P-band Yagi antennas\" and notes they are sited aft \"for anti-stealth purposes and possibly topside weight concerns\". Variant naming is inconsistent between sources and none of it is official: Wikipedia's Type 052C infobox says \"Type 517\", Naval Technology says \"Type 517H-1 long-range 2D air search radar\" for the 052C and \"Type 517H\" for the 052D, Seaforces says \"H/LJQ-517B\" for both, Wikipedia's 052D infobox says \"Type 518 or Type 517B\", and the roster's \"517M\" suffix was not found in any source opened for this entry. The Yagi set on early Type 052Ds is therefore listed under both this entry and CN_RADAR_518; they are almost certainly one physical radar with two competing identifications. What matters for a simulation: (1) it is 2D - bearing and range only, no height; (2) with a 5-degree beam and a 10-second scan it provides early warning and cueing, never a weapons-quality track; (3) metric wavelengths degrade the shaping-based signature reduction of fighter-sized low-observable aircraft, so it is the PLAN's shipborne counter-stealth cue for the Dragon Eye, though the handover from a coarse VHF plot to an S-band track is itself a known difficulty (AFCEA makes the same point about L-band cueing); (4) VHF Yagi arrays have high sidelobes and are comparatively easy to detect and jam, and are poor against low-altitude targets because of multipath lobing over the sea. Outside the roster, Wikipedia also lists a Type 517H-1 on the Type 053H3 frigates and a Type 517 (replacing the original Type 518) on the refitted Type 052 destroyers. CSIS describes the Type 052DL only as having a \"new anti-stealth radar\"; that it replaces the Yagi on those hulls is this file's inference, not a CSIS statement. Source independence: every performance figure in this entry comes from one unnamed trading-company listing; Wikipedia's specification block reproduces the same figures, so the two citations are not independent, and the attribution of these figures to the Type 517 rests on Wikipedia alone.",
+      "sources": [
+        "wiki-type517-radar",
+        "joho-lrasr-vhf-listing",
+        "afcea-bussert-2015-carrier-group-leader",
+        "navaltech-type052c",
+        "navaltech-type052d",
+        "seaforces-type052c",
+        "seaforces-type052d",
+        "wiki-type052c",
+        "wiki-type052d",
+        "wiki-type053h3",
+        "wiki-type052",
+        "chinapower-naval-modernization"
+      ]
+    },
+    {
+      "id": "CN_RADAR_518",
+      "country": "CN",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "Type 518 (export REL-2; Chinese name Hai Ying, \"Sea Eagle\")",
+      "nato_name": null,
+      "display_name": "Type 518 Hai Ying L-band long-range air search radar",
+      "technology": "Mechanically rotated 2D long-range surveillance radar; low-sidelobe cosecant-squared antenna, pulse-to-pulse frequency agility, 4-phase-code pulse compression, adaptive MTI",
+      "band": "L",
+      "role": "Long-range air surveillance against high-altitude aircraft; in the 2014-era Western reporting, the claimed counter-stealth early-warning radar of the Type 052D.",
+      "status": "Uncertain. The original Type 518 was removed from the two Type 052 (Luhu) destroyers in their 2010-11 refits. Its attribution to the Type 052D is disputed (see notes); the roster's attribution to the Type 052C is not supported by any source consulted.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No range figure for the Type 518 is given by any source consulted."
+      },
+      "range_vs_targets": [
+        {
+          "target": "any stated target",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No published figure."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No track-capacity figure for this radar appears in any open source consulted."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable: early-warning radar with no engagement function."
+      },
+      "fitted_to": [
+        "CN_DDG_052D"
+      ],
+      "notes": "ROSTER CAUTION. Two different things are called \"Type 518\" in open sources. (1) The real, documented Type 518 Hai Ying / REL-2 is an L-band long-range 2D air-surveillance radar built by Nanjing Changjiang Machinery, fitted as the large reflector antenna on the two Type 052 Luhu destroyers in the 1990s and replaced by a Type 517 in their 2010-11 refits (Harbin was decommissioned in August 2026). (2) A 2014 USNI News article, repeated by Wikipedia, stated that the Type 052D carries \"a Type 518 L-band radar\" alongside the Type 346A and discussed it as a counter-stealth sensor; AFCEA (2015) similarly speculated that the Type 055 would carry \"a mechanically rotating planar L-band 3D\" radar, \"possibly Type 518\", resembling SMART-L - which did not happen. The radar actually visible on the after superstructure of early Type 052Ds is a Yagi array that other references identify as a VHF Type 517-series set (Naval Technology: \"Type 517H\"; Seaforces: \"H/LJQ-517B\"); Wikipedia's Type 052D infobox hedges with \"Type 518 or Type 517B\". A Yagi of that size is characteristic of metric-wave rather than L-band operation, so the VHF identification is the more physically plausible, but nothing official settles it. For the Type 052C, every source consulted lists a Type 517-series radar, not a Type 518. Recommendation for the simulation: model the early Type 052D after-radar once, as a 2D long-range early-warning set with counter-stealth cueing value but no fire-control quality (use CN_RADAR_517 behaviour), and do not give the ship both. No range, track or accuracy figures for the Type 518 exist in the open sources consulted; the only technical description is the feature list in Wikipedia (frequency agility, pulse compression, low-sidelobe antenna, adaptive MTI), drawn from Bussert and Elleman's 2011 book. The \"Sea Eagle\" name here is the L-band Hai Ying; the roster also applies \"Sea Eagle S/C\" to the unrelated Type 382.",
+      "sources": [
+        "wiki-type518-radar",
+        "wiki-type052d",
+        "wiki-type052",
+        "afcea-bussert-2015-carrier-group-leader",
+        "navaltech-type052d",
+        "seaforces-type052d",
+        "seaforces-type052c",
+        "wiki-type052c",
+        "navaltech-type052c"
+      ]
+    },
+    {
+      "id": "CN_RADAR_364",
+      "country": "CN",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "Type 364 (H/LJQ-364; Seagull-C; export SR-64)",
+      "nato_name": null,
+      "display_name": "Type 364 Seagull-C low-altitude air / surface search radar",
+      "technology": "Mechanically rotated 2D radar, cut-parabolic antenna normally enclosed in a spherical radome; coherent pulse compression and adaptive moving-target detection",
+      "band": "C (NATO G/H-band) per Naval Technology and the Wikipedia infobox, consistent with the \"Seagull-C\" name (the sister Type 360 Seagull-S is E/F-band); a vendor specification sheet reproduced in the Wikipedia text says S-band",
+      "role": "Short-range, high-data-rate search for low-flying aircraft and sea-skimming missiles; target designation to CIWS and short-range SAM; secondary surface search.",
+      "status": "In service; standard fit in the radome atop the mast or hangar of most PLAN destroyers built 2004-2020.",
+      "developer": "Yangzhou Marine Electronic Instruments Research Institute (CSIC 723rd Research Institute)",
+      "instrumented_range_km": {
+        "value": 75,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "joho-cpc-low-altitude-listing",
+          "wiki-type364-radar"
+        ],
+        "note": "Quoted as 75 km against a 2 m2 aircraft; no separate instrumented range is published. Figure comes from a trading-company specification sheet that Wikipedia attributes to the Type 364 - the sheet itself does not name the radar."
+      },
+      "range_vs_targets": [
+        {
+          "target": "aircraft, 2 m2 RCS",
+          "range_km": {
+            "value": 75,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "joho-cpc-low-altitude-listing",
+              "wiki-type364-radar"
+            ],
+            "note": "Vendor specification figure."
+          }
+        },
+        {
+          "target": "sea-skimming missile size target, 0.1 m2 RCS",
+          "range_km": {
+            "value": 12,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "joho-cpc-low-altitude-listing",
+              "wiki-type364-radar"
+            ],
+            "note": "Vendor specification figure: 12 km against 0.1 m2. This is the number that matters for CIWS cueing: a subsonic sea-skimmer covers 12 km in about 40 seconds, a Mach 2+ missile in under 20."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 20,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "joho-cpc-low-altitude-listing",
+          "wiki-type364-radar"
+        ],
+        "note": "Specification: 20 or more targets tracked simultaneously."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable: search and target-designation radar. Engagement is by the CIWS / gun / SAM directors it cues."
+      },
+      "antenna_rotation_rpm": {
+        "value": 30,
+        "unit": "rpm",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "joho-cpc-low-altitude-listing",
+          "wiki-type364-radar"
+        ],
+        "note": "Specification: 30 rpm, i.e. a 2-second data rate."
+      },
+      "peak_power_kw": {
+        "value": 60,
+        "unit": "kW",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "joho-cpc-low-altitude-listing",
+          "wiki-type364-radar"
+        ],
+        "note": "Specification: 60 kW peak (100 W average per Wikipedia)."
+      },
+      "fitted_to": [
+        "CN_DDG_052C",
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_DDG_052B",
+        "CN_DDG_051C",
+        "CN_LPD_071"
+      ],
+      "fitted_to_note": "CN_FFG_054A was removed from this list after the 2026-12-08 audit because the fit is disputed: Seaforces lists an \"H/LJQ-364 sea/low altitude search radar\" on the Type 054A, but the English Wikipedia infobox lists the frigate's radome radar as an \"MR-36A surface search radar, I-band\" linked to the Type 360 family. If a simulation needs a low-altitude search set on the 054A, treat Type 364 behaviour as a possible but unconfirmed stand-in.",
+      "notes": "The small radar inside the spherical radome that tops the foremast (Type 052C) or sits above the hangar/aft mast on PLAN destroyers. Its job is the low-altitude gap: a fast-rotating (2-second) narrow-azimuth-beam set that picks up pop-up aircraft and sea-skimmers and hands them to the close-in weapon systems (the cueing role is the general assessment of its purpose; the specification sheet titles it a low-airspace detection radar \"for fire control system\"). Wikipedia describes it as having \"SSM targeting abilities\" and notes the radome is expected to improve performance. Published performance comes from one specification sheet (75 km against 2 m2, 12 km against 0.1 m2, 20+ tracks, 30 rpm, 60 kW peak, 2 x 25 degree beam); the sheet does not name the radar, Wikipedia's specification section reproduces the same figures, so the two citations are not independent, and the attribution to the Type 364 rests on Wikipedia alone. Confidence is therefore low throughout, and the band is disputed between that sheet (S) and the Jane's-derived references (C / G-band); C-band is adopted here because it matches the \"Seagull-C\" name. It is a 2D radar with a 25-degree elevation fan: no height data. Fit lists: Wikipedia infoboxes and/or Seaforces list it on the Type 052B, 052C, 052D, 051C and Type 071 (Naval Technology: \"a Type 364 G-band air search radar\" on the Type 071). The Type 054A link is weaker: Seaforces lists an \"H/LJQ-364 sea/low altitude search radar\" but Wikipedia lists the frigate's radome radar as the MR-36A / Type 360 family, so treat 054A as disputed. It does not appear in any Type 055 sensor list consulted. Limitation for modelling: if the specification-sheet figure is right, detection of a 0.1 m2 sea-skimmer at about 12 km gives a very short engagement timeline against supersonic missiles, so close-in defence on ships that depend on this radar should be modelled as last-ditch.",
+      "sources": [
+        "wiki-type364-radar",
+        "joho-cpc-low-altitude-listing",
+        "navaltech-type071",
+        "navaltech-type052d",
+        "wiki-type052c",
+        "wiki-type052d",
+        "wiki-type052b",
+        "wiki-type051c",
+        "seaforces-type052c",
+        "seaforces-type052d",
+        "seaforces-type052b",
+        "seaforces-type051c",
+        "seaforces-type054a",
+        "wiki-type054a"
+      ]
+    },
+    {
+      "id": "CN_RADAR_366",
+      "country": "CN",
+      "category": "RADAR_OTH_TARGETING",
+      "designation": "H/LJQ-366 (Type 366); derived from the Russian Mineral-ME (MR-600)",
+      "nato_name": "Band Stand",
+      "display_name": "Type 366 over-the-horizon targeting radar (Band Stand)",
+      "technology": "Combined active radar, passive ESM/ELINT receiver and targeting datalink in one large radome; \"microwave over-the-horizon radar\" that exploits the marine evaporation duct",
+      "band": "Active channel lower X-band (about 8-10 GHz; NATO I-band); passive channel receives about 1-12 GHz (figures for the Russian Mineral-ME parent)",
+      "role": "Over-the-horizon surface surveillance and anti-ship missile targeting (Wikipedia labels it the YJ-62 fire-control radar on the Type 052C; Naval Technology says it guides the anti-ship missiles with a Light Bulb datalink); passive detection and bearing triangulation of emitting ships; exchange of target data between similarly equipped ships and shore stations.",
+      "status": "In service across most of the PLAN surface fleet and at shore sites, including the Spratly outposts.",
+      "instrumented_range_km": {
+        "value": 250,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "jhuapl-dahm-air-surface-radar-2020",
+          "wiki-type366-radar"
+        ],
+        "note": "Advertised active detection range of the Russian Mineral-ME parent (Rosoboronexport data sheet as cited by JHU/APL): 250 km (135 nm). Achieved only when a surface/evaporation duct is present; without ducting the active channel is limited to the normal radar horizon. No separate figure for the Chinese Type 366 is published. PROXY of the parent system from one source (JHU/APL relaying the Rosoboronexport data sheet); kept at medium rather than low, unlike the Fregat proxies on CN_RADAR_382, because the relaying source is an A-grade study that explicitly links the Type 366 to Mineral-ME, whereas the Fregat figures come from a C-grade table."
+      },
+      "range_vs_targets": [
+        {
+          "target": "surface ship, active channel, with atmospheric ducting (advertised)",
+          "range_km": {
+            "value": 250,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": true,
+            "sources": [
+              "jhuapl-dahm-air-surface-radar-2020",
+              "wiki-type366-radar"
+            ],
+            "note": "Mineral-ME advertised figure; condition-dependent. Target size not stated (destroyer-size assumed in most commentary). PROXY of the parent system from one source (JHU/APL relaying the Rosoboronexport data sheet); kept at medium rather than low, unlike the Fregat proxies on CN_RADAR_382, because the relaying source is an A-grade study that explicitly links the Type 366 to Mineral-ME, whereas the Fregat figures come from a C-grade table."
+          }
+        },
+        {
+          "target": "emitting surface ship, passive channel (advertised)",
+          "range_km": {
+            "value": 450,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": true,
+            "sources": [
+              "jhuapl-dahm-air-surface-radar-2020",
+              "wiki-type366-radar"
+            ],
+            "note": "Mineral-ME advertised passive detection range: 450 km (243 nm). Requires the target to be radiating in the 1-12 GHz band and favourable propagation; yields bearing only from a single ship, so a fix needs two or more separated receivers or a moving baseline. PROXY of the parent system from one source (JHU/APL relaying the Rosoboronexport data sheet); kept at medium rather than low, unlike the Fregat proxies on CN_RADAR_382, because the relaying source is an A-grade study that explicitly links the Type 366 to Mineral-ME, whereas the Fregat figures come from a C-grade table."
+          }
+        },
+        {
+          "target": "surface ship, no ducting (ordinary radar horizon)",
+          "range_km": {
+            "value": 40,
+            "unit": "km",
+            "min": 30,
+            "max": 50,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "armyrecognition-taizhou-refit-2026",
+              "jhuapl-dahm-air-surface-radar-2020"
+            ],
+            "note": "Not a Type 366 specification. Army Recognition gives an \"organic sensor horizon of roughly 30 to 50 km\" for shipborne surface search on the refitted Taizhou, and JHU/APL notes the Mineral-ME datalink is advertised as limited by the surface horizon, about 35 km. Use as the fallback when ducting is absent."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No track-capacity figure is given in the sources consulted (the Rosoboronexport data sheet could not be opened)."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable: targeting sensor. It supplies target data to the anti-ship missile fire-control system."
+      },
+      "datalink_range_km": {
+        "value": 35,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "jhuapl-dahm-air-surface-radar-2020"
+        ],
+        "note": "JHU/APL: the shipborne Mineral-ME data link is advertised as limited by the surface horizon (approximately 35 km). PROXY of the parent system from one source (JHU/APL relaying the Rosoboronexport data sheet); kept at medium rather than low, unlike the Fregat proxies on CN_RADAR_382, because the relaying source is an A-grade study that explicitly links the Type 366 to Mineral-ME, whereas the Fregat figures come from a C-grade table."
+      },
+      "fitted_to": [
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_DDG_052C",
+        "CN_DDG_052B",
+        "CN_DDG_051C",
+        "CN_DDG_SOVREMENNY",
+        "CN_FFG_054A"
+      ],
+      "fitted_to_note": "Indigenous Type 366: Type 052D, 052DL, 052C, 054A. CN_DDG_052B, CN_DDG_051C and CN_DDG_SOVREMENNY were delivered with imported Russian Mineral-ME sets (see notes); the closest roster item for those is RU_RADAR_MONOLIT (Monolit-B / Mineral-M). They are kept here as a functional stand-in because the Type 366 is described as an evolution of the same Mineral-ME and no source consulted gives different figures for the imported sets, and because the refitted Taizhou is reported to carry \"an over-the-horizon radar similar to the Type 366\". This differs from CN_RADAR_382, where imported Fregat sets were excluded; a consumer wanting strict designation matching should map those three hulls to RU_RADAR_MONOLIT instead.",
+      "notes": "The large drum-shaped radome on or just above the bridge of nearly every modern PLAN destroyer and frigate. JHU/APL (Dahm, 2020) is the best open description: China acquired Mineral-ME with the Project 956 destroyers in the 1990s (AFCEA says Russia exported ten Mineral-ME systems to China), and it \"reportedly evolved into a Chinese-designed fourth-generation over-the-horizon radar called the H/LJQ-366\"; \"most ships in the PLA surface fleet are equipped\" with it, and seven near-identical installations on the Spratly outposts are assessed to be the same type. The system has three parts: an active lower-X-band radar, a passive receiver covering roughly 1-12 GHz, and a datalink. Advertised ranges are 250 km active and 450 km passive, but both depend on trapping energy in the evaporation duct just above the sea surface; the antenna is deliberately mounted low enough to sit in the duct. Ducting is neither permanent nor predictable without good meteorological data, and JHU/APL stresses that weather and hydrology forecasting \"greatly enhances exploitation\". A simulation should therefore treat the long active range as conditional (weather/season dependent) and the default as horizon-limited. The passive mode is the more robust long-range capability: it detects ships that radiate, and bearings from two or more separated Type 366 ships or shore stations are cross-fixed over the datalink (horizon-limited ship to ship, about 35 km). Against an emission-controlled target with no ducting, the ship is blind beyond the horizon and depends on helicopters, UAVs, maritime patrol aircraft, satellites or other external cueing for its long-range anti-ship missiles - the classic PLAN kill-chain dependency. Ships with Russian-supplied systems (Project 956E/EM, Type 052B, Type 051C) carried the original Mineral-ME; the refitted Taizhou is described as receiving \"an over-the-horizon radar similar to the Type 366\". The Type 055 has no Band Stand radome; its equivalent function is presumed to be integrated into the mast arrays. Some lists (including Wikipedia's Type 054A infobox) wrongly label this radome \"Type 344\"; the Type 344 is a gun fire-control radar. Designation is written both H/LJQ-366 and H/LJP-366 in the sources.",
+      "sources": [
+        "jhuapl-dahm-air-surface-radar-2020",
+        "wiki-type366-radar",
+        "afcea-bussert-2007-air-defense-destroyers",
+        "navaltech-type052c",
+        "navaltech-type051c",
+        "navaltech-type052d",
+        "armyrecognition-taizhou-refit-2026",
+        "wiki-sovremenny",
+        "wiki-type054a",
+        "seaforces-type054a",
+        "seaforces-type052d",
+        "seaforces-type052c",
+        "seaforces-type052b",
+        "wiki-type052c",
+        "wiki-type052d",
+        "wiki-type052b",
+        "wiki-type051c"
+      ]
+    },
+    {
+      "id": "CN_RADAR_344",
+      "country": "CN",
+      "category": "RADAR_FIRE_CONTROL",
+      "designation": "H/LJP-344 (Type 344); export MR34; later 344A",
+      "nato_name": null,
+      "display_name": "Type 344 gun / missile fire-control radar",
+      "technology": "Mechanically steered monopulse tracking director with co-mounted electro-optical tracker and laser rangefinder; Seaforces describes the Type 052D's H/LJP-344A as a phased-array development",
+      "band": "I/J (X/Ku)",
+      "role": "Fire control for the main gun (twin 100 mm on earlier ships, 130 mm on the Type 052D).",
+      "status": "In service since about 1990; standard main-gun director on PLAN destroyers from the Type 052 through the Type 052D.",
+      "developer": "CETC 20th Research Institute",
+      "ioc_year": {
+        "value": 1990,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-type344-radar"
+        ],
+        "note": "Wikipedia (citing the CASI radar industrial base report): introduced circa 1990."
+      },
+      "instrumented_range_km": {
+        "value": 25,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-type344-radar"
+        ],
+        "note": "Wikipedia infobox, citing CASI (Hundman 2025, pp. 87-88): approximately 25 km. Target type not stated."
+      },
+      "range_vs_targets": [
+        {
+          "target": "not stated (tracking range)",
+          "range_km": {
+            "value": 25,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-type344-radar"
+            ],
+            "note": "Approximately 25 km; the source does not say against what target."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-type344-radar"
+        ],
+        "note": "Wikipedia, citing CASI: tracks two targets simultaneously."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. A single mechanically steered director normally supports one gun engagement at a time; that is an inference, not a sourced figure."
+      },
+      "fitted_to": [
+        "CN_DDG_052D",
+        "CN_DDG_052DL",
+        "CN_DDG_052C",
+        "CN_DDG_052B",
+        "CN_LPD_071"
+      ],
+      "notes": "The dish-and-optics director on the bridge roof of PLAN destroyers that lays the main gun. According to Wikipedia (drawing on the CASI study of China's radar industrial base) it was the standard fire-control radar on PLAN destroyers when introduced around 1990, operates in I/J-band, tracks two targets, reaches roughly 25 km and integrates optoelectronic tracking and laser ranging, which gives it a passive/jam-resistant fallback. AFCEA (Bussert 2007) records that it replaced the earlier Type 343G for the low-signature twin 100 mm mount, and (2013) notes a \"Type 344 fire control director\" on the bridge of the first Type 052D hulls for the 130 mm H/PJ-38; Seaforces lists the 052D set as \"H/LJP-344A (phased array)\". Naval Technology lists \"a Type 344 I-band fire control radar\" on the Type 071 LPD. It is a single-channel gun director: one mount, one target at a time, with the radar/EO pair providing redundancy rather than extra channels. It has no role in HHQ-9 or HHQ-16 guidance. Roster/reference caution: Wikipedia's Type 054A infobox and Seaforces pair \"Type 344\" with \"Mineral-ME Band Stand\" as the anti-ship missile targeting radar; that is a conflation - the Band Stand radome is the Type 366, and Wikipedia lists a Type 347G as the 054A's 76 mm gun fire-control radar - so the Type 054A is not listed under fitted_to here. The Type 055's gun fire control is listed only as an \"optronic gunfire control system\" in the sources consulted, so it is not listed either.",
+      "sources": [
+        "wiki-type344-radar",
+        "afcea-bussert-2007-air-defense-destroyers",
+        "afcea-bussert-2013-052d",
+        "navaltech-type071",
+        "seaforces-type052d",
+        "seaforces-type052c",
+        "seaforces-type052b",
+        "wiki-type052c",
+        "wiki-type052d",
+        "wiki-type052b",
+        "wiki-type054a",
+        "seaforces-type054a",
+        "wiki-type055"
+      ]
+    },
+    {
+      "id": "CN_RADAR_345",
+      "country": "CN",
+      "category": "RADAR_FIRE_CONTROL",
+      "designation": "Type 345 (export MR35); Chinese derivative of the Thomson-CSF Castor-II",
+      "nato_name": null,
+      "display_name": "Type 345 fire-control radar for HHQ-7",
+      "technology": "Mechanically steered tracking radar director with command-link to the missile (command line-of-sight guidance); normally paired with a TV/IR tracker as on the French Crotale parent",
+      "band": "I/J (Wikipedia gives I/J-band on the Type 054 and J-band on the Type 053H3)",
+      "role": "Target and missile tracking and command guidance for the HHQ-7 (FM-90N) short-range point-defence SAM.",
+      "status": "Legacy. The only confirmed current HHQ-7 / Type 345 ship in PLAN service is the last Type 052 destroyer (Qingdao). On the two Type 054 frigates (2020 refit) and on PLAN Type 053H3 frigates (mid-life upgrades observed from 2015) the HQ-7 launcher has been replaced by HHQ-10, which does not use this command director; whether the Type 345 antenna physically remains is unconfirmed, and it no longer provides an HHQ-7 fire channel. Removed from the Type 051B Shenzhen when HHQ-7 was replaced by HHQ-16 in its 2014-16 refit.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No figure for the Type 345 is given in any source consulted. For orientation only: Wikipedia states that the surveillance and fire-direction radars of the (land) Crotale parent \"have a range of 20 km\", and the HQ-7 missile's slant range is given as 8 km against fast targets and 15 km against slow targets (US Army ATP 7-100.3 via Wikipedia)."
+      },
+      "range_vs_targets": [
+        {
+          "target": "any stated target",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No published figure for the Type 345."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No track-capacity figure for this radar appears in any open source consulted."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. HHQ-7 is command-guided through this single director, which implies one target engaged at a time per director; that is an inference from the guidance method, not a sourced figure."
+      },
+      "fitted_to": [
+        "CN_DDG_052"
+      ],
+      "fitted_to_note": "Type 052 Qingdao only (active, octuple HQ-7, Type 345 in the Wikipedia infobox). CN_FFG_054 and CN_FFG_053H3 were removed from this list after the 2026-12-08 audit: English Wikipedia records the Type 054's HQ-7 as \"replaced by 24-cell launcher HQ-10\" in a 2020 refit and the PLAN Type 053H3s' HQ-7 as \"replaced with 1 x 8-cell HQ-10\", observed from 2015. Both infoboxes still list the Type 345 among sensors (an apparent leftover), so the antenna may remain, but it guides no current missile. Historical fit (before the HHQ-10 refits): Type 054, Type 053H3, Type 051B.",
+      "notes": "The Type 345 is the tracker/command director that sits beside or above the eight-cell HHQ-7 launcher on 1990s-2000s Chinese escorts. It derives from the Castor-II director of the French naval Crotale, which China obtained along with the missile (HQ-7 is the Chinese Crotale). Guidance is command to line of sight: the director tracks both target and missile and steers the missile onto the sight line, so each director is one fire channel, the engagement is short-ranged (HQ-7: 8 km slant range against fast targets, 15 km against slow ones), and performance degrades in heavy clutter, multipath at very low altitude and under jamming, with the electro-optical channel as back-up. Target designation comes from the ship's search radar (Type 360 / Type 363 family). NONE of the platforms that carried it is in the current roster. The id CN_DDG_052 (Luhu - Qingdao active; Harbin decommissioned 28 August 2026) is coined here. The Type 054 Jiangkai I (Ma'anshan and Wenzhou, both active) and the PLAN Type 053H3 Jiangwei II frigates (Wikipedia: eight active) formerly carried it, but both classes have had HQ-7 replaced by HHQ-10 (Type 054 in 2020; 053H3 from about 2015), so they are no longer listed as carriers. The system is obsolescent: every new PLAN escort since the Type 054A uses VLS HHQ-16 and/or HHQ-10 instead, and the Type 051B's HHQ-7 was replaced by a 32-cell HHQ-16 VLS. ROSTER CAUTION: Seaforces pairs \"Type 345 fire control radar\" with \"MR-90 Front Dome (SAM)\" on the Type 054A. That appears to be a conflation of two different radars; the Type 054A has no HHQ-7 and its four SAM directors are Front Dome-type illuminators (CN_RADAR_MR90). No quantitative data for the Type 345 were found, so all performance fields are null.",
+      "sources": [
+        "wiki-type054",
+        "wiki-type053h3",
+        "wiki-type052",
+        "wiki-type051b",
+        "wiki-hq7",
+        "wiki-crotale",
+        "popsci-refits-2016",
+        "seaforces-type054a"
+      ]
+    },
+    {
+      "id": "CN_RADAR_MR90",
+      "country": "CN",
+      "category": "RADAR_FIRE_CONTROL",
+      "designation": "MR-90 Orekh (3R90); Chinese-built derivative on the Type 054A (Chinese designation not reliably published)",
+      "nato_name": "Front Dome",
+      "display_name": "MR-90 Orekh (Front Dome) SAM illuminator",
+      "technology": "Mechanically steered tracking and illumination director in a small radome; provides target illumination for semi-active radar homing missiles",
+      "band": "H/I (X-band) per Wikipedia; AFCEA (Bussert) describes Front Dome as F-band",
+      "role": "Target tracking and illumination for semi-active radar homing SAMs: Shtil / Shtil-1 (9M38 / 9M317) on Russian-built or Russian-equipped ships and HHQ-16 on the Type 054A.",
+      "status": "In service on the Type 054A (four per ship). Original Russian sets on the Type 052B and Project 956E/EM; on the refitted 956EM Taizhou they have been replaced by Chinese phased-array fire-control radars.",
+      "instrumented_range_km": {
+        "value": 30,
+        "unit": "km",
+        "min": 30,
+        "max": 70,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-buk"
+        ],
+        "note": "Wikipedia: \"3R90 Front Dome H/I band tracking and engagement radar with a maximum range of 30 km\". This matches the reach of the original 9M38 missile rather than later rounds; Shtil-1 is credited with 32 km (rail) to 50 km (VLS) and HHQ-16 with 40 km or more, so later illuminator standards must reach further. The same article says an \"E\" (extended) version has a range of 50 to 70 km, without making clear whether radar or system."
+      },
+      "range_vs_targets": [
+        {
+          "target": "aircraft target, illumination/tracking range (original 3R90)",
+          "range_km": {
+            "value": 30,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-buk"
+            ],
+            "note": "Single unsourced Wikipedia figure; target size not stated."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Each director tracks and illuminates along one line of sight; no multi-target track figure is published."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Per-illuminator figure not published. The widely used reading is one target per illuminator (hence four simultaneous HHQ-16 engagements for a Type 054A); this is an inference from the system-level figure in system_simultaneous_engagements, not a stated number."
+      },
+      "system_simultaneous_engagements": {
+        "value": 4,
+        "unit": "count",
+        "min": 2,
+        "max": 12,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-type054a",
+          "wiki-buk",
+          "navaltech-sovremenny",
+          "wiki-sovremenny"
+        ],
+        "note": "Best value is the Type 054A ship-level figure (the most numerous PLAN carrier): its infobox lists \"4 x MR-90 'Front Dome'\" illuminators, and the usual reading is one target per illuminator, so 4 is an inference, not a stated number. Per platform: Type 054A 4, Type 052B 4 (count not verified in the sources opened), Project 956E/EM as built 6 (Wikipedia: six Front Dome). The range 2-12 is the system-family brochure figure: Wikipedia's Buk comparison table gives simultaneous fire of 2-12 targets for Shtil-1, and Naval Technology's Sovremenny table gives \"2 to 12\" targets engaged simultaneously \"dependent on version\". 12 applies only to a ship with 12 illuminators; no PLAN ship carries more than 6. Revised from 12 after the 2026-12-08 audit."
+      },
+      "missiles_per_target": {
+        "value": 3,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-buk"
+        ],
+        "note": "Wikipedia's Buk comparison table: Shtil-1 \"directs to 3 missiles simultaneously at each target\". Naval Technology and the Sovremenny Wikipedia article say only that \"up to three missiles can be aimed simultaneously\", without saying per target, so they are not cited for the per-target reading."
+      },
+      "illuminators_per_ship": "Type 054A: 4. Type 052B: 4. Project 956E/EM as built: 6. Refitted 956EM Taizhou: replaced by Chinese phased-array fire-control radars.",
+      "fitted_to": [
+        "CN_FFG_054A",
+        "CN_DDG_052B",
+        "CN_DDG_SOVREMENNY"
+      ],
+      "notes": "The Front Dome is the reason the Type 054A's air defence saturates. HHQ-16 (like the Russian 9M317 it derives from) is a semi-active radar homing missile: it needs a ship-mounted illuminator painting the target through the terminal phase. A Type 054A has four such directors, distributed fore and aft and cued by the rotating Type 382. Arcs matter (analyst assumption - exact positions and arcs are not given in the sources consulted): because the directors are split fore and aft, not all four can bear on a single threat axis, so realistic simultaneous engagements against a raid from one bearing are fewer than four, each with up to three missiles per target; a simulation should model four directors with arcs rather than a flat \"four channels\". The directors are mechanically slewed, so re-targeting takes seconds. The brochure figure for the Russian system family is 2 to 12 simultaneous targets depending on how many illuminators the ship carries. Wikipedia (citing Kirchberger and Wertheim) says the HHQ-16 target illuminators \"may also be derived from the Russian MR-90\"; whether Type 054A sets are imported, licence-built or reverse-engineered, and what their Chinese designation is, is not established - Seaforces labels them \"Type 345 ... / MR-90 Front Dome (SAM)\", which appears to confuse them with the HHQ-7 director. Genuine Russian MR-90s were delivered with the two Type 052B destroyers (four each, with Shtil-1 on single-arm launchers; Wikipedia says VLS HQ-16 was installed during the 052B modernisation, without saying whether the Front Domes were retained) and the four Project 956E/EM destroyers (six each). The 956 refits replace Shtil with VLS HHQ-16: Army Recognition reports that on Taizhou (shown April 2026) the MR-90 was replaced by \"Chinese phased-array fire control radars\" said to raise tracking capacity and permit simultaneous multi-target engagement, so the Sovremenny link applies to unrefitted hulls and should be checked against the platform entry. Band is given inconsistently (H/I-band in Wikipedia; F-band in AFCEA, which also loosely calls them \"SAM datalinks\"). Reported 30 km range is for the original radar and should not be used to cap HHQ-16B/C range.",
+      "sources": [
+        "wiki-buk",
+        "navaltech-sovremenny",
+        "wiki-sovremenny",
+        "wiki-type054a",
+        "seaforces-type054a",
+        "wiki-type052b",
+        "seaforces-type052b",
+        "wiki-talwar",
+        "navaltech-talwar",
+        "wiki-hq16",
+        "armyrecognition-taizhou-refit-2026",
+        "afcea-bussert-2007-air-defense-destroyers",
+        "popsci-refits-2016"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "jhuapl-dahm-air-surface-radar-2020",
+      "title": "South China Sea Military Capability Series: Air and Surface Radar (J. Michael Dahm, NSAD-R-20-047)",
+      "publisher": "Johns Hopkins University Applied Physics Laboratory",
+      "url": "https://www.jhuapl.edu/Content/documents/AirandSurfaceRadar_v3.pdf",
+      "published": "2020-07",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "chinapower-type001a",
+      "title": "What Do We Know (so far) about China's Second Aircraft Carrier?",
+      "publisher": "CSIS ChinaPower Project",
+      "url": "https://chinapower.csis.org/china-aircraft-carrier-type-001a/",
+      "published": "2017-04-22",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "chinapower-naval-modernization",
+      "title": "How is China Modernizing its Navy?",
+      "publisher": "CSIS ChinaPower Project",
+      "url": "https://chinapower.csis.org/china-naval-modernization/",
+      "published": "2018-12-17",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-rl33153",
+      "title": "China Naval Modernization: Implications for U.S. Navy Capabilities - Background and Issues for Congress (RL33153, version of 24 April 2025)",
+      "publisher": "Congressional Research Service (mirrored by EveryCRSReport)",
+      "url": "https://www.everycrsreport.com/reports/RL33153.html",
+      "published": "2025-04-24",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "janes-tate-type055-radar-2020",
+      "title": "More details emerge about detection capabilities of Type 055 destroyer's radar (Andrew Tate)",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/more-details-emerge-about-detection-capabilities-of-type-055-destroyers-radar",
+      "published": "2020-10-13",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-tate-carrier-sensor-suite-2019",
+      "title": "Images show likely configuration of sensor suite for PLAN's next carrier (Andrew Tate)",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/images-show-likely-configuration-of-sensor-suite-for-plans-next-carrier",
+      "published": "2019-06-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-type055-detailed-look-2022",
+      "title": "Our Most Detailed Look Yet At China's Type 055 Super Destroyer (Joseph Trevithick)",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/our-most-detailed-look-yet-at-chinas-type-055-super-destroyer",
+      "published": "2022-08-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-type055-reality-check-2017",
+      "title": "China's Type 055 Super Destroyer Is A Reality Check For The US And Its Allies (Tyler Rogoway)",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/40563/chinas-type-055-super-destroyer-is-a-reality-check-for-the-us-and-its-allies",
+      "published": "2017-06-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrecognition-type055-tenth-2025",
+      "title": "China's tenth Type 055 destroyer starts sea trials to reinforce carrier protection in the Pacific",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-news-navy-2025/chinas-tenth-type-055-destroyer-starts-sea-trials-to-reinforce-carrier-protection-in-the-pacific",
+      "published": "2025-09-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrecognition-taizhou-refit-2026",
+      "title": "China replaces all Russian systems on Taizhou destroyer to gain wider and faster missile coverage",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/news/navy-news/2026/china-replaces-all-russian-systems-on-taizhou-destroyer-to-gain-wider-and-faster-missile-coverage",
+      "published": "2026-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afcea-bussert-2007-air-defense-destroyers",
+      "title": "China Adds Air Defense To Destroyers' Resume (James C. Bussert)",
+      "publisher": "AFCEA SIGNAL Magazine",
+      "url": "https://www.afcea.org/signal-media/international/china-adds-air-defense-destroyers-resume",
+      "published": "2007-10-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afcea-bussert-2013-052d",
+      "title": "China Destroyer Consolidates Innovations, Other Ship Advances (James C. Bussert)",
+      "publisher": "AFCEA SIGNAL Magazine",
+      "url": "https://www.afcea.org/signal-media/international/china-destroyer-consolidates-innovations-other-ship-advances",
+      "published": "2013-12-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "afcea-bussert-2015-carrier-group-leader",
+      "title": "China Develops Aircraft Carrier Group Leader (James C. Bussert)",
+      "publisher": "AFCEA SIGNAL Magazine",
+      "url": "https://www.afcea.org/signal-media/international/china-develops-aircraft-carrier-group-leader",
+      "published": "2015-11-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "popsci-refits-2016",
+      "title": "China Refits Older Warships for a Bigger Punch (Jeffrey Lin and P.W. Singer)",
+      "publisher": "Popular Science (Eastern Arsenal)",
+      "url": "https://www.popsci.com/china-refits-older-warships-for-bigger-punch",
+      "published": "2016-04-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type055",
+      "title": "Type 055 Class Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/type-055-class-destroyers/",
+      "published": "2020-09-11",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type052d",
+      "title": "Luyang-III Class / Type 052D Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/luyang-052d-destroyers/",
+      "published": "2017-04-19",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type052c",
+      "title": "Type 052C Class (Luyang II Class) Guided Missile Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/luyangclassmissilede/",
+      "published": "2010-10-06",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type051c",
+      "title": "Type 051C / Luzhou Class Guided Missile Destroyer",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/type051cluzhoclassgu/",
+      "published": "2010-12-19",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-sovremenny",
+      "title": "Sovremenny Class (Type 956) Destroyer",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/sovremenny/",
+      "published": "2000-03-26",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type071",
+      "title": "Type 071 Landing Platform Dock (LPD)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/type-071-landing-platform-dock-lpd/",
+      "published": "2016-02-09",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-liaoning",
+      "title": "Liaoning (ex-Varyag) Aircraft Carrier",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/varyag-aircraft-carrier-china/",
+      "published": "2012-09-24",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-talwar",
+      "title": "Talwar Class Guided Missile Frigate",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/talwarclassfrigate/",
+      "published": "2012-12-12",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "seaforces-type054a",
+      "title": "Type 054A Jiangkai II class Guided Missile Frigate",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Frigates/Type-054A-Jiangkai-II-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type052d",
+      "title": "Type 052D Luyang III class Guided Missile Destroyer",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-052D-Luyang-III-class-DDG.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type052c",
+      "title": "Type 052C Luyang II class Guided Missile Destroyer",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-052C-Luyang-II-class-DDG.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type055",
+      "title": "Type 055 Renhai class Guided Missile Destroyer",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-055-Renhai-class-DDG.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type052b",
+      "title": "Type 052B Luyang I class Guided Missile Destroyer",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-052B-Luyang-I-class-DDG.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type051c",
+      "title": "Type 051C Luzhou class Guided Missile Destroyer",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-051C-Luzhou-class-DDG.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "rusarmy-fregat-mae",
+      "title": "RLS Fregat-MAE, Fregat-MAE-1, Fregat-MAE-2 (specification table, in Russian)",
+      "publisher": "Rusarmy.com",
+      "url": "http://www.rusarmy.com/pvo/pvo_vmf/rls_fregat-mae_mae-1_mae-2.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "joho-lrasr-vhf-listing",
+      "title": "High Accuracy Air / Land Surveillance Radar System Of Long Range Detection (model LRASR) - product listing",
+      "publisher": "Wuhan JOHO Technology Co., Ltd (eo-irsystems.com)",
+      "url": "http://www.eo-irsystems.com/sale-7838642-high-accuracy-air-land-surveillance-radar-system-of-long-range-detection.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "joho-cpc-low-altitude-listing",
+      "title": "CPC Low Airspace Target Detection And Surveillance Radar System For Fire Control System - product listing",
+      "publisher": "Wuhan JOHO Technology Co., Ltd (eo-irsystems.com)",
+      "url": "http://www.eo-irsystems.com/sale-7838637-cpc-low-airspace-target-detection-and-surveillance-radar-system-for-fire-control-system.html",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type346-radar",
+      "title": "Type 346 radar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_346_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zh-type346-radar",
+      "title": "346型雷达 (Type 346 radar, Chinese-language article)",
+      "publisher": "Wikipedia (zh)",
+      "url": "https://zh.wikipedia.org/wiki/346%E5%9E%8B%E9%9B%B7%E8%BE%BE",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type382-radar",
+      "title": "Type 382 radar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_382_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type517-radar",
+      "title": "Type 517 radar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_517_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type518-radar",
+      "title": "Type 518 radar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_518_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type364-radar",
+      "title": "Type 364 radar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_364_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type366-radar",
+      "title": "Type 366 radar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_366_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type344-radar",
+      "title": "Type 344 radar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_344_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type055",
+      "title": "Type 055 destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_055_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type052d",
+      "title": "Type 052D destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_052D_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type052c",
+      "title": "Type 052C destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_052C_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type052b",
+      "title": "Type 052B destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_052B_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type052",
+      "title": "Type 052 destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_052_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type051b",
+      "title": "Type 051B destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_051B_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type051c",
+      "title": "Type 051C destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_051C_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type054a",
+      "title": "Type 054A frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_054A_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type054",
+      "title": "Type 054 frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_054_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type053h3",
+      "title": "Type 053H3 frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_053H3_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type075",
+      "title": "Type 075 landing helicopter dock",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_075_landing_helicopter_dock",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-cv-liaoning",
+      "title": "Chinese aircraft carrier Liaoning",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Liaoning",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-cv-shandong",
+      "title": "Chinese aircraft carrier Shandong",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Shandong",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sovremenny",
+      "title": "Sovremenny-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sovremenny-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-talwar",
+      "title": "Talwar-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Talwar-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-buk",
+      "title": "Buk missile system (naval versions: 3S90 Uragan / Shtil / Shtil-1)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buk_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-hq16",
+      "title": "HQ-16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HQ-16",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-hq7",
+      "title": "HQ-7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HQ-7",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-hq9",
+      "title": "HQ-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HQ-9",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-crotale",
+      "title": "Crotale (missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Crotale_(missile)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-fregat-radar",
+      "title": "Фрегат (радиолокационная станция) (Fregat radar, Russian-language article)",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B5%D0%B3%D0%B0%D1%82_(%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%D0%BB%D0%BE%D0%BA%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

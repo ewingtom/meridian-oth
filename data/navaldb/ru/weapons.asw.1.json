@@ -1,0 +1,2665 @@
+{
+  "country": "RU",
+  "category": "weapons.asw",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_TORP_5365",
+      "country": "RU",
+      "category": "TORPEDO_HEAVY",
+      "designation": "53-65K (533 mm oxygen-kerosene turbine wake-homing anti-ship torpedo)",
+      "nato_name": null,
+      "display_name": "53-65K wake-homing torpedo",
+      "export_name": "53-65KE",
+      "variants_note": "53-65 (1965, hydrogen-peroxide/kerosene turbine, 18 km at 45 kn); 53-65M (1969, peroxide, improved homing, 22 km at 44 kn); 53-65K (1969, single-mode oxygen/kerosene turbine, 19 km at 45 kn) - the K became the standard fleet weapon because oxygen was cheaper and safer to handle than high-test peroxide. 53-65KE is the export round (India, China with the first Kilos, Cuba, Bulgaria). Russian-language Wikipedia mentions a modernised version dating from 2011 but gives no data. The roster entry models the 53-65K.",
+      "launch_platforms": [
+        "submarine",
+        "surface"
+      ],
+      "range_km": {
+        "value": 19,
+        "unit": "km",
+        "min": 18,
+        "max": 22,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type53-torpedo",
+          "wiki-ru-53-65"
+        ],
+        "note": "53-65K: 19,000 m at its single 45 kn speed (NavWeaps; English Wikipedia). Family spread: 53-65 18 km, 53-65M 22 km at 44 kn. Russian Wikipedia quotes the family as \"up to 22 km\". Soviet-era published figure rather than an intelligence estimate."
+      },
+      "speed_kn": {
+        "value": 45,
+        "unit": "kn",
+        "min": 44,
+        "max": 45,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type53-torpedo"
+        ],
+        "note": "Single-speed 45 kn for the 53-65K (44 kn for the 53-65M). Russian Wikipedia gives a 45-68.5 kn bracket for the family (68.5 kn at 12 km is a high-speed setting of the peroxide 53-65, not of the K)."
+      },
+      "max_depth_m": {
+        "value": 14,
+        "unit": "m",
+        "min": 4,
+        "max": 14,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-53-65"
+        ],
+        "note": "Running depth band 4-14 m (Russian Wikipedia only). This is an anti-surface weapon that runs shallow and hunts a ship wake; it has no capability against a submerged submarine."
+      },
+      "guidance": {
+        "mode": "wake_homing",
+        "midcourse": "gyro-set straight run on a preset course / gyro angle (no wire)",
+        "terminal": "active acoustic wake-homing: an upward-looking (\"vertical-sounding\") sonar detects the bubble wake and the torpedo zig-zags along it up to the stern of the target",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not a ranging seeker - it acquires only on crossing the wake. No public figure for usable wake age/length."
+        },
+        "wire_guided": false,
+        "datalink": false,
+        "note": "Wake homing ignores noise-maker and towed acoustic decoys (which is why the US Navy pursued the hard-kill SSTD / Countermeasure Anti-Torpedo). It can only be defeated by hard kill, by wake disruption/manoeuvre, or by not having a wake (stopped ship). Non-contact electromagnetic fuze plus contact (Russian Wikipedia)."
+      },
+      "warhead_kg": {
+        "value": 300,
+        "unit": "kg",
+        "min": 300,
+        "max": 307.6,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type53-torpedo",
+          "wiki-ru-53-65"
+        ],
+        "note": "NavWeaps 300 kg explosive charge; both Wikipedias 307.6 kg."
+      },
+      "warhead_type": "HE blast with electromagnetic proximity (under-keel) and contact fuzing",
+      "diameter_mm": {
+        "value": 533,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type53-torpedo"
+        ]
+      },
+      "launch_weight_kg": {
+        "value": 2070,
+        "unit": "kg",
+        "min": 2070,
+        "max": 2300,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type53-torpedo",
+          "wiki-ru-53-65"
+        ],
+        "note": "NavWeaps 2,070-2,100 kg; English Wikipedia 2,070-2,300 kg across the family; Russian Wikipedia 2,070 kg."
+      },
+      "length_m": {
+        "value": 7.2,
+        "unit": "m",
+        "min": 7.2,
+        "max": 7.945,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type53-torpedo",
+          "wiki-ru-53-65"
+        ],
+        "note": "NavWeaps and English Wikipedia 7.2 m; Russian Wikipedia 7.945 m (probably a different family member / with tail fittings)."
+      },
+      "propulsion": "single-mode gas turbine burning kerosene with gaseous oxygen (53-65K); contra-rotating propellers. The base 53-65 and 53-65M use kerosene / high-test hydrogen peroxide.",
+      "ioc_year": {
+        "value": 1969,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type53-torpedo",
+          "wiki-ru-53-65"
+        ],
+        "note": "53-65K in production / service from 1969; parent 53-65 adopted 1965."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_SSN_AKULA",
+        "RU_SSN_VICTOR3",
+        "RU_SSBN_DELTA4",
+        "RU_SSK_KILO",
+        "RU_SSK_KILO636",
+        "RU_DDG_SOVREMENNY",
+        "RU_DDG_UDALOY",
+        "RU_DDG_UDALOY_MOD",
+        "RU_FFG_GRIGOROVICH",
+        "RU_FFG_KRIVAK",
+        "RU_FF_GRISHA"
+      ],
+      "notes": "The standard Russian anti-surface-ship torpedo for more than fifty years and still, per Russian-language Wikipedia, in service. It is a turbine-driven (noisy) weapon, un-guided until it crosses the wake, with a single speed and no wire - but it is simple, long-proven and immune to acoustic decoys. The firing geometry has to put the torpedo across the wake astern of the target, after which it follows the wake up to the ship (designer guidance, not a sourced doctrine statement: salvo sizes and firing ranges are not given in the sources opened). Shallow running (4-14 m) means it is useless against submarines - ASW is covered by SET-65 / TEST-71 / USET-80 / UGST in the same tubes. A wake-homer chases from astern, so real overtake speed against a 30 kn ship is only about 15 kn and long shots against a fast, alerted target can run out of endurance: for simulation the effective range against a 30 kn retiring target is well under half the nominal 19 km. The engine was reused in the SMDM self-propelled bottom mine (NavWeaps). Carriage verified on pages opened for this file: Akula (53-65K), Victor III (53-65K), Kilo 877 and 636 (53-65K; export 53-65KE), Delta IV (53-65M), Sovremenny, Udaloy, Krivak and Grisha (53-65K), Project 11356 (53-65KE listed; assumed 53-65K on the Russian 11356R). RU_DDG_UDALOY_MOD is included only because this database's platform entry keeps the 533 mm tubes after the Marshal Shaposhnikov rebuild; RussianShips.info does not list torpedoes for the rebuilt ship.",
+      "sources": [
+        "navweaps-ru-torp-postwwii",
+        "wiki-type53-torpedo",
+        "wiki-ru-53-65",
+        "russianships-pr971",
+        "russianships-pr671rtm",
+        "russianships-pr877",
+        "russianships-pr667bdrm",
+        "russianships-project-956",
+        "russianships-project-1155",
+        "russianships-project-11356",
+        "russianships-project-1135",
+        "russianships-project-1124"
+      ]
+    },
+    {
+      "id": "RU_TORP_USET80",
+      "country": "RU",
+      "category": "TORPEDO_HEAVY",
+      "designation": "USET-80 (universal homing electric torpedo, 533 mm)",
+      "nato_name": null,
+      "display_name": "USET-80 electric homing torpedo",
+      "export_name": null,
+      "variants_note": "USET-80 adopted 1980 as the \"universal\" (anti-submarine and anti-ship) electric torpedo of the third-generation boats. Sibling platform entries in this database name a USET-80K sub-variant for the Project 636.3 and Lada boats; no page opened for this file describes how the K differs, so its performance is assumed equal to the base weapon. Built at the Dastan plant in Bishkek, Kyrgyzstan (Russian Wikipedia) - i.e. outside Russia.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": 18,
+        "unit": "km",
+        "min": 18,
+        "max": 20,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-uset80",
+          "techinsider-fizik-2023",
+          "navweaps-ru-torp-postwwii"
+        ],
+        "note": "18 km at 43 kn (Russian Wikipedia; TechInsider 2023). NavWeaps gives \"about 20,000 m\"."
+      },
+      "speed_kn": {
+        "value": 45,
+        "unit": "kn",
+        "min": 40,
+        "max": 50,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-uset80",
+          "techinsider-fizik-2023",
+          "navweaps-ru-torp-postwwii"
+        ],
+        "note": "Maximum 45 kn, 43 kn over the full 18 km run (Russian Wikipedia; TechInsider). NavWeaps brackets it at 40-50 kn."
+      },
+      "max_depth_m": {
+        "value": 1000,
+        "unit": "m",
+        "min": 400,
+        "max": 1000,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-uset80",
+          "techinsider-fizik-2023",
+          "navweaps-ru-torp-postwwii"
+        ],
+        "note": "Russian Wikipedia gives 1,000 m as the maximum target-engagement depth and TechInsider says it was designed around roughly 1,000 m; NavWeaps says only \"over 400 m\". Sources differ widely - treat 1,000 m as the design claim."
+      },
+      "guidance": {
+        "mode": "active/passive acoustic + wake_homing channel",
+        "midcourse": "gyro-set run to the search area; no wire guidance is described in any source opened (autonomous homing weapon)",
+        "terminal": "two-channel homing: two-plane active/passive acoustic homing against submarines, plus a wake-detection channel against surface ships (sensor detects wake bubbles by acoustic scattering)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure found in the sources opened."
+        },
+        "wire_guided": false,
+        "datalink": false,
+        "note": "Lack of wire guidance is the main tactical weakness against a manoeuvring, decoy-equipped submarine: the firing boat cannot re-attack or steer the weapon after launch."
+      },
+      "warhead_kg": {
+        "value": 300,
+        "unit": "kg",
+        "min": 200,
+        "max": 300,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-uset80"
+        ],
+        "note": "Both sources give only a 200-300 kg bracket (alternative warhead fits). The upper bound is stored as the working value because it matches the other 533 mm heavyweights in this file (53-65K, UGST); treat the whole bracket as valid."
+      },
+      "warhead_type": "HE blast, proximity and contact fuzing",
+      "diameter_mm": {
+        "value": 533,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-uset80"
+        ]
+      },
+      "launch_weight_kg": {
+        "value": 2000,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-uset80"
+        ],
+        "note": "NavWeaps \"2,000+ kg\"; Russian Wikipedia 2,000 kg."
+      },
+      "length_m": {
+        "value": 7.9,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-uset80"
+        ]
+      },
+      "propulsion": "electric motor; battery described as seawater-activated silver-magnesium by Russian Wikipedia and TechInsider, as silver-zinc by NavWeaps (sources disagree)",
+      "ioc_year": {
+        "value": 1980,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-uset80",
+          "techinsider-fizik-2023"
+        ]
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_SSGN_OSCAR",
+        "RU_SSN_AKULA",
+        "RU_SSN_SIERRA",
+        "RU_SSBN_DELTA4",
+        "RU_SSK_KILO",
+        "RU_SSK_KILO636",
+        "RU_SSK_LADA"
+      ],
+      "notes": "For three decades the default heavyweight ASW torpedo of Russian nuclear and diesel submarines, and still the bulk of the inventory on unmodernised third-generation boats. Russian reporting treats it as obsolescent: TASS (2016) says the UGST Fizik \"was meant to replace the obsolete USET-80\", and a 2017 Russian article says even the new Severodvinsk initially went to sea with USET-80s, whose characteristics it calls unsatisfactory. The limitations that matter in a simulation are (1) no wire guidance, (2) 43-45 kn speed - only a small overtake margin on a fast SSN (TechInsider notes it could not run down a 35 kn Seawolf from astern), (3) a nominal 18 km run, well short of Western wire-guided heavyweights, and (4) a 1980-vintage analogue homing head whose resistance to modern countermeasures is doubtful. Its strengths are a wakeless, relatively quiet electric run and a very deep engagement depth. Serial production depended on the Dastan plant in Kyrgyzstan. Carriage verified on pages opened here: Oscar II, Akula, Sierra, Kilo (877/636) and Delta IV per RussianShips.info; Project 636.3 (USET-80K) per Militarnyi (2026: Improved Kilo boats carry \"UGST, 53-65, and USET-80K\"); Lada per the Admiralty Shipyards trials report for Velikiye Luki (2024: UGST, UGST-M and USET-80K torpedoes tested). Borei and Victor III were removed from carried_by after the 2026-12-08 audit: RussianShips.info lists Borei 533 mm weapons as SAET-60M, UGST and Vodopad, and Victor III as 53-65K, SET-65, Shkval and Vodopad, with no USET-80 on either, and no other source opened here places USET-80 on those classes. A scenario may still choose to load USET-80 on Victor III as a designer assumption.",
+      "sources": [
+        "navweaps-ru-torp-postwwii",
+        "wiki-ru-uset80",
+        "techinsider-fizik-2023",
+        "tass-futlyar-2016",
+        "dfnc-fizik2-2017",
+        "russianships-pr949",
+        "russianships-pr971",
+        "russianships-pr945",
+        "russianships-pr877",
+        "russianships-pr667bdrm",
+        "www1-velikie-luki-trials-2024",
+        "militarnyi-improved-kilo-2026"
+      ]
+    },
+    {
+      "id": "RU_TORP_UGST",
+      "country": "RU",
+      "category": "TORPEDO_HEAVY",
+      "designation": "UGST Fizik (Fizik-1); UGST-M Fizik-2 / Futlyar",
+      "nato_name": null,
+      "display_name": "UGST Fizik / Futlyar heavyweight torpedo",
+      "export_name": "UGST (export) / UGST-M",
+      "variants_note": "UGST = universal deep-water homing torpedo. Fizik (Fizik-1): development from 1986, shown 2003, formally adopted 2002 per Russian Wikipedia, small batches from Dagdizel from 2008, serial production and \"entry into service\" reported April 2015. Fizik-2 / Futlyar: improved homing with longer underwater lock-on range and, per Izvestia (2017), a new 19DT 800 kW turbine giving about 60 kn; state trials on Lake Issyk-Kul 2016, adoption reported July 2017 (Army Recognition: service entry 2018), after which Fizik-1 production was to stop. Russian sources are not consistent on whether \"Fizik-2\" and \"Futlyar\" are one weapon; this entry treats them as the same improved round. The export UGST is modular: a 7.2 m / 2,200 kg version for Russian tubes and a 6.1 m / 1,800 kg version, with a 40 km / 40-50 kn export performance cap quoted.",
+      "launch_platforms": [
+        "submarine",
+        "surface"
+      ],
+      "range_km": {
+        "value": 50,
+        "unit": "km",
+        "min": 40,
+        "max": 60,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "spsnaval-underwater-strike-2014",
+          "tass-futlyar-2016",
+          "wiki-ru-ugst",
+          "techinsider-fizik-2023",
+          "dfnc-fizik2-2017",
+          "navweaps-ru-torp-postwwii",
+          "armyrec-futlyar-2017"
+        ],
+        "note": "Up to 50 km in the economical speed mode (about 30-35 kn); about 40 km at 50 kn (DFNC relaying Izvestia; NavWeaps gives 40 km / 50 kn as the maximum, the export figure). TASS quotes 50 km for Futlyar; Army Recognition quotes \"60+ km\" for Futlyar from open sources; Russian Wikipedia also carries a 60 km claim. Exporter/manufacturer-derived brochure figures, not independently measured."
+      },
+      "speed_kn": {
+        "value": 50,
+        "unit": "kn",
+        "min": 50,
+        "max": 65,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-ugst",
+          "techinsider-fizik-2023",
+          "tass-futlyar-2016",
+          "dfnc-fizik2-2017",
+          "wiki-type53-torpedo"
+        ],
+        "note": "Two modes: 50 kn (mode I) and 35 kn (mode II; DFNC says 30 kn). Futlyar \"over 50 kn\" (TASS) / about 60 kn (Izvestia via DFNC); English and Russian Wikipedia repeat an unsourced 65 kn claim."
+      },
+      "cruise_speed_kn": {
+        "value": 35,
+        "unit": "kn",
+        "min": 30,
+        "max": 35,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "techinsider-fizik-2023",
+          "dfnc-fizik2-2017"
+        ],
+        "note": "Long-range mode: 35 kn (TechInsider table) or 30 kn (DFNC)."
+      },
+      "max_depth_m": {
+        "value": 500,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "spsnaval-underwater-strike-2014",
+          "armyrec-futlyar-2017",
+          "wiki-ru-ugst"
+        ],
+        "note": "Running / target depth to 500 m in every source; launch from a submarine at up to 400 m (Russian Wikipedia; TechInsider; TASS for Futlyar)."
+      },
+      "launch_depth_m": {
+        "value": 400,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "tass-futlyar-2016",
+          "wiki-ru-ugst",
+          "techinsider-fizik-2023"
+        ]
+      },
+      "guidance": {
+        "mode": "wire + active/passive acoustic + wake_homing",
+        "midcourse": "wire guidance (telecontrol) from the launching submarine, wire length quoted as 5-25 km depending on target type; alternatively a programmed course with preset turns",
+        "terminal": "active/passive acoustic homing with a planar array against submarines, plus a wake-detection channel against surface ships (Russian reporting loosely calls this \"heat-seeking\")",
+        "seeker_range_km": {
+          "value": 2.5,
+          "unit": "km",
+          "min": 1.2,
+          "max": 2.5,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-ru-ugst",
+            "techinsider-fizik-2023",
+            "dfnc-fizik2-2017"
+          ],
+          "note": "Response radius up to 2.5 km against submarines and up to 1.2 km against surface ships (Russian Wikipedia; TechInsider table, both apparently from Gidropribor/KTRV brochure data). DFNC states the reverse (wake detection at about 2.5 km, active sonar against submarines to about 1.2 km). Futlyar is said only to have a longer lock-on range. Wake search time up to 350 s."
+        },
+        "wire_guided": true,
+        "datalink": true,
+        "note": "The wire dispenser port is on the side of the body rather than through the propulsor shaft (English Wikipedia). A 2017 Russian article speculates Futlyar moved to a hose-type wire reel; unconfirmed."
+      },
+      "warhead_kg": {
+        "value": 300,
+        "unit": "kg",
+        "min": 200,
+        "max": 300,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-ugst",
+          "wiki-futlyar",
+          "navweaps-ru-torp-postwwii"
+        ],
+        "note": "Russian Wikipedia (UGST) and English Wikipedia (Futlyar) give 300 kg; NavWeaps gives 200 kg. The exporter describes several alternative warhead modules. No manufacturer page could be opened to settle it."
+      },
+      "warhead_type": "HE blast, modular warhead options; proximity and contact fuzing",
+      "diameter_mm": {
+        "value": 533,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-ugst",
+          "hisutton-pr885-severodvinsk"
+        ],
+        "note": "Stated as 533.4 mm / 534 mm by Russian sources."
+      },
+      "launch_weight_kg": {
+        "value": 2200,
+        "unit": "kg",
+        "min": 1800,
+        "max": 2200,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-ugst"
+        ],
+        "note": "2,200 kg for the 7.2 m version; 1,800 kg for the short 6.1 m export version."
+      },
+      "length_m": {
+        "value": 7.2,
+        "unit": "m",
+        "min": 6.1,
+        "max": 7.2,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-ugst",
+          "techinsider-fizik-2023",
+          "wiki-futlyar"
+        ],
+        "note": "7.2 m standard; 6.1 m short export version."
+      },
+      "propulsion": "axial-piston engine burning a single-component (Otto-type) liquid fuel, started by a powder charge, driving a low-noise pump-jet (Fizik-1). Fizik-2 / Futlyar reported with a 19DT 800 kW turbine.",
+      "ioc_year": {
+        "value": 2015,
+        "unit": "year",
+        "min": 2002,
+        "max": 2017,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "tass-futlyar-2016",
+          "dfnc-fizik2-2017",
+          "wiki-type53-torpedo",
+          "wiki-ru-ugst"
+        ],
+        "note": "Formally adopted 2002 (Russian Wikipedia) but only limited batches from 2008; TASS and DFNC put real service entry / serial production in 2015. Fizik-2 / Futlyar adopted 2017 (Izvestia via DFNC; English Wikipedia), service entry 2018 per Army Recognition."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_SSGN_YASENM",
+        "RU_SSGN_YASEN",
+        "RU_SSBN_BOREI",
+        "RU_SSK_KILO636",
+        "RU_SSK_LADA"
+      ],
+      "notes": "Russia's only modern wire-guided heavyweight and the intended replacement for USET-80 across the fleet. Thermal propulsion with a pump-jet gives it roughly Mk 48-class speed and more than twice the USET-80's reach; wire guidance lets the firing boat use its own sonar picture, re-attack, and steer around countermeasures. Russian commentary compares Fizik-2 with late-model Mk 48s; treat that as a claim. TASS (2016) gave the Futlyar fielding priority as Borei-A, then Yasen, then Yasen-M, with older boats re-armed \"as output grows\" - so in late 2026 assume UGST / Futlyar on the fourth-generation nuclear boats and progressively on new-build 636.3 and Lada, and USET-80 still common on Akula, Sierra, Oscar and Delta IV. Production is at a single plant (Dagdizel, Kaspiysk); no reliable public inventory figure was found, so the number of boats actually loaded with UGST / Futlyar is unknown. The published seeker radii (1.2-2.5 km) are short by Western standards, which makes the wire important: a simulation should penalise UGST shots fired without wire/sonar support. Carriage verified on pages opened here: Yasen (RussianShips.info \"UGST\"; H I Sutton \"UGST-M wire-guided\") and Borei (RussianShips.info). Project 636.3: Militarnyi (2026) lists \"heavy torpedoes of the UGST, 53-65, and USET-80K types\" for the Improved Kilo boats built for the Russian Navy; RussianShips.info's older Project 636 list (no separate 06363 torpedo list) does not name UGST, so the 636.3 fit rests on one secondary source and should be treated as a partial load rather than the standard one. Lada: Admiralty Shipyards (via www1.ru, 2024) reported UGST \"Fizik\", UGST-M \"Fizik-2\" and USET-80K among the weapons tested on Velikiye Luki; RussianShips.info's Project 677 page lists only older types (53-56B, SET-53M). Russian sources describe UGST as also usable from surface-ship tubes; no current Russian surface combatant is confirmed to carry it.",
+      "sources": [
+        "navweaps-ru-torp-postwwii",
+        "wiki-ru-ugst",
+        "wiki-type53-torpedo",
+        "wiki-futlyar",
+        "techinsider-fizik-2023",
+        "dfnc-fizik2-2017",
+        "tass-futlyar-2016",
+        "armyrec-futlyar-2017",
+        "spsnaval-underwater-strike-2014",
+        "hisutton-pr885-severodvinsk",
+        "russianships-pr885",
+        "russianships-pr955",
+        "www1-velikie-luki-trials-2024",
+        "militarnyi-improved-kilo-2026",
+        "russianships-pr677"
+      ]
+    },
+    {
+      "id": "RU_TORP_6576",
+      "country": "RU",
+      "category": "TORPEDO_HEAVY",
+      "designation": "65-76 Kit / 65-76A (650 mm long-range wake-homing anti-ship torpedo)",
+      "nato_name": null,
+      "display_name": "65-76A Kit 650 mm torpedo",
+      "export_name": null,
+      "variants_note": "65-73 (1973): unguided, nuclear warhead (English Wikipedia: 20 kt). 65-76 Kit (\"Whale\", 1976): conventional wake-homing version. 65-76A (developed in the 1980s, adopted 1991): improved on-board equipment for third-generation boats, issued as a set of three torpedoes plus one hydroacoustic countermeasure device. Western \"DT\" and \"DST92\" labels: 11 m, 4,500 kg with a 450 kg warhead, and 4,750 kg with a 557 kg warhead.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": 50,
+        "unit": "km",
+        "min": 50,
+        "max": 100,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type65-torpedo",
+          "wiki-ru-65-76",
+          "ria-kit-2018"
+        ],
+        "note": "50 km at the 50 kn high-speed setting; up to 100 km at the 30-35 kn cruise setting (English and Russian Wikipedia; RIA Novosti quoting Gidropribor gives 100 km maximum range and 50 kn maximum speed). The stored value is the high-speed range; use max for the slow setting."
+      },
+      "speed_kn": {
+        "value": 50,
+        "unit": "kn",
+        "min": 30,
+        "max": 50,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type65-torpedo",
+          "ria-kit-2018",
+          "wiki-ru-65-76"
+        ],
+        "note": "Two settings: 50 kn and about 30-35 kn. Russian Wikipedia mentions unsourced claims of up to 70 kn. Confidence medium (not high): the min/max mix two speed settings and the weapon is retired, so no current figure can be checked."
+      },
+      "max_depth_m": {
+        "value": 20,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-type65-torpedo"
+        ],
+        "note": "Anti-surface wake-homer running at about 20 m (English Wikipedia, for the DST92 variant); no anti-submarine capability. Can be launched from as deep as 480 m with the boat making 13 kn (Russian Wikipedia)."
+      },
+      "launch_depth_m": {
+        "value": 480,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-65-76"
+        ]
+      },
+      "guidance": {
+        "mode": "wake_homing",
+        "midcourse": "gyro-set run to the wake intercept point",
+        "terminal": "acoustic wake-following homing",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Acquires on crossing the wake; no public figure."
+        },
+        "wire_guided": false,
+        "datalink": false,
+        "note": "The English Wikipedia infobox lists \"active/passive sonar and wire guidance\", which contradicts NavWeaps, Russian Wikipedia and RIA (wake-homing only); the wake-homing description is used here."
+      },
+      "warhead_kg": {
+        "value": 450,
+        "unit": "kg",
+        "min": 450,
+        "max": 557,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type65-torpedo",
+          "wiki-ru-65-76"
+        ],
+        "note": "NavWeaps \"450+ kg\"; both Wikipedias 450 kg or 557 kg depending on variant (Russian Wikipedia: 765 kg TNT equivalent)."
+      },
+      "warhead_type": "HE blast (about 765 kg TNT equivalent); a nuclear option existed in the parallel 65-73",
+      "diameter_mm": {
+        "value": 650,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "ria-kit-2018",
+          "wiki-ru-65-76"
+        ]
+      },
+      "launch_weight_kg": {
+        "value": 4500,
+        "unit": "kg",
+        "min": 4000,
+        "max": 4750,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-type65-torpedo",
+          "wiki-ru-65-76",
+          "navweaps-ru-torp-postwwii"
+        ],
+        "note": "English Wikipedia 4,500 kg (DT) / 4,750 kg (DST92); Russian Wikipedia 4.45 t; NavWeaps \"4,000+ kg\"."
+      },
+      "length_m": {
+        "value": 11,
+        "unit": "m",
+        "min": 11,
+        "max": 11.3,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type65-torpedo",
+          "ria-kit-2018",
+          "wiki-ru-65-76"
+        ],
+        "note": "NavWeaps and English Wikipedia variant data 11.0 m; RIA \"over 11 m\"; Russian Wikipedia 11.3 m. (The English Wikipedia infobox figure of 9.14 m is inconsistent with its own variant list.)"
+      },
+      "propulsion": "gas turbine burning kerosene with high-test hydrogen peroxide (HTP), contra-rotating propellers",
+      "ioc_year": {
+        "value": 1976,
+        "unit": "year",
+        "min": 1976,
+        "max": 1991,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-type65-torpedo",
+          "ria-kit-2018"
+        ],
+        "note": "65-76 in 1976; the 65-76A the roster names was adopted in 1991 (RIA; English and Russian Wikipedia)."
+      },
+      "status": "retired",
+      "carried_by": [
+        "RU_SSGN_OSCAR",
+        "RU_SSN_AKULA",
+        "RU_SSN_VICTOR3"
+      ],
+      "notes": "The \"carrier killer\" torpedo: by far the heaviest conventional torpedo fielded, designed to break the back of a carrier or large auxiliary from outside the escort screen - Gidropribor's head of advanced planning claimed on Russian television in 2018 that one 65-76A can sink a carrier and that nothing comparable exists abroad (RIA). Wake homing makes it immune to acoustic decoys, and 100 km of slow-speed reach lets a boat fire from beyond the ASW screen, although at such ranges the shot depends on predicting where the wake will be an hour later. STATUS IS THE KEY ISSUE: a 65-76 practice torpedo (\"65-76 PV\") leaked HTP and exploded aboard K-141 Kursk on 12 August 2000, destroying the boat; the investigation blamed the weapon's fuel system and, per Russian Wikipedia, the commission judged the torpedo unreliable and the Ministry of Defence withdrew the whole Kit family from service (the official findings were reported in 2002). No source opened for this file shows it returned to the fleet; the 2018 RIA piece talks about it in the present tense but does not say it is embarked. This entry therefore records it as retired. Naval Technology notes that the 650 mm tubes can be fitted with liners to fire 533 mm weapons, and they also take the RPK-7 Veter. For a late-2026 scenario the default should be that no 65-76A is carried; a designer who wants a \"what-if\" load can use the figures here. carried_by lists the classes whose 650 mm tubes were built for it (RussianShips.info: Oscar II \"65-73, 65-76A\"; Victor III \"65-73, 65-76\"; for Akula and Sierra I that site names the 65-73 and 65-75, while Russian Wikipedia lists 971 among 65-76 carriers).",
+      "sources": [
+        "navweaps-ru-torp-postwwii",
+        "wiki-type65-torpedo",
+        "wiki-ru-65-76",
+        "ria-kit-2018",
+        "navaltech-akula",
+        "russianships-pr949",
+        "russianships-pr971",
+        "russianships-pr671rtm",
+        "russianships-pr945"
+      ]
+    },
+    {
+      "id": "RU_TORP_TEST71",
+      "country": "RU",
+      "category": "TORPEDO_HEAVY",
+      "designation": "TEST-71 / TEST-71M / TEST-71MK (533 mm wire-guided electric ASW torpedo)",
+      "nato_name": null,
+      "display_name": "TEST-71M wire-guided torpedo",
+      "export_name": "TEST-71ME / TEST-71MKE / TEST-71ME-NK",
+      "variants_note": "TEST-71 (1971, KTU-71 telecontrol, \"Sapfir\" active/passive homing, replaced TEST-68); TEST-71M (1981, KTU-81 wire-guidance set); TEST-71MK (1986, improved \"Keramika\" active homing head); TEST-71ME and TEST-71MKE are the export versions; TEST-71ME-NK is an export \"universal\" (anti-submarine and anti-ship) version for surface ships and submarines offered from the 1990s; TEST-3 (1977) was the version for Project 1124 small ASW ships (NavWeaps). The export successor marketed by Rosoboronexport is the TE-2 (533 mm electric, remote-controlled, 25 km, 450 m). The roster entry models the TEST-71M.",
+      "launch_platforms": [
+        "submarine",
+        "surface"
+      ],
+      "range_km": {
+        "value": 15,
+        "unit": "km",
+        "min": 15,
+        "max": 25,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-test71"
+        ],
+        "note": "NavWeaps lists two range/speed pairs for the family - 15 km at 40 kn and 25 km at 35 kn - without assigning them to individual variants. Russian Wikipedia ties its 15 km to 24 kn (speeds 35 and 24 kn for the base TEST-71; its 800 m at 35 kn is the homing-head acquisition radius, not a run). So 15 km at 40 kn is a NavWeaps-only pairing; on Russian Wikipedia's figures the 15 km run is at the slow setting. The conservative 15 km is stored; the later M / MK / ME models probably achieve the 20-25 km pair, but no opened source ties a figure to the TEST-71M specifically."
+      },
+      "speed_kn": {
+        "value": 40,
+        "unit": "kn",
+        "min": 24,
+        "max": 40,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-test71"
+        ],
+        "note": "NavWeaps: 40 kn (short-range setting) / 35 kn (long-range setting). Russian Wikipedia quotes 35 kn and 24 kn for the base TEST-71."
+      },
+      "max_depth_m": {
+        "value": 400,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-test71"
+        ],
+        "note": "About 400 m in both sources. (The TE-2 export successor is quoted at 450 m.)"
+      },
+      "guidance": {
+        "mode": "wire + active/passive acoustic",
+        "midcourse": "wire guidance from the launching unit (KTU-71; KTU-81 on the TEST-71M) using the ship or submarine sonar picture",
+        "terminal": "two-plane active/passive acoustic homing (\"Sapfir\"; \"Keramika\" on the MK)",
+        "seeker_range_km": {
+          "value": 0.8,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navweaps-ru-torp-postwwii",
+            "wiki-ru-test71"
+          ],
+          "note": "Homing head acquisition radius about 800 m (NavWeaps; Russian Wikipedia) - very short, so the weapon depends on wire guidance to be placed close to the target."
+        },
+        "wire_guided": true,
+        "datalink": true,
+        "note": "On Project 877 Kilos only two of the six tubes are fitted for wire guidance (this database's platform entry)."
+      },
+      "warhead_kg": {
+        "value": 205,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-test71"
+        ]
+      },
+      "warhead_type": "HE blast, acoustic proximity and contact fuzing",
+      "diameter_mm": {
+        "value": 533,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-test71"
+        ]
+      },
+      "launch_weight_kg": {
+        "value": 1750,
+        "unit": "kg",
+        "min": 1750,
+        "max": 1820,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-test71"
+        ],
+        "note": "TEST-71 1,750 kg; TEST-71MKE 1,820 kg (NavWeaps)."
+      },
+      "length_m": {
+        "value": 7.9,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-test71"
+        ]
+      },
+      "propulsion": "electric motor with silver-zinc battery, twin contra-rotating propellers",
+      "ioc_year": {
+        "value": 1971,
+        "unit": "year",
+        "min": 1971,
+        "max": 1986,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-test71"
+        ],
+        "note": "TEST-71 adopted 1971; TEST-71M 1981; TEST-71MK 1986."
+      },
+      "status": "limited service",
+      "carried_by": [
+        "RU_SSN_AKULA",
+        "RU_SSN_SIERRA",
+        "RU_SSK_KILO",
+        "RU_FF_GRISHA"
+      ],
+      "notes": "The Soviet Navy's first-line wire-guided ASW torpedo of the 1970s-80s and, until UGST arrived, the main wire-guided weapon available to Russian submarines. It is slow (35-40 kn - no overtake margin at all on a modern SSN, so it only works against a slow, unalerted or cornered target), short-ranged, and its homing head acquires at only about 800 m, but the wire lets the firing unit drive it onto a contact held on its own sonar and counter decoys by operator judgement. It is a pure ASW weapon in Russian service (the anti-ship capable ME-NK is export-only). STATUS: the Russian Wikipedia infobox marks the TEST-71 as withdrawn from service, without saying whether that covers the M / MK models; RussianShips.info still lists TEST-71M for Akula, Sierra and Kilo and TEST-71 / TEST-71M for the Project 1124 / 1124M Grisha corvettes, and export TEST-71ME rounds remain with Kilo operators. \"limited service\" is therefore a judgement: assume residual stocks on older Kilos, Grishas and unmodernised SSNs, with the age of the rounds an obvious serviceability question (designer judgement). No public figure for remaining inventory.",
+      "sources": [
+        "navweaps-ru-torp-postwwii",
+        "wiki-ru-test71",
+        "spsnaval-underwater-strike-2014",
+        "russianships-pr971",
+        "russianships-pr945",
+        "russianships-pr877",
+        "russianships-project-1124"
+      ]
+    },
+    {
+      "id": "RU_TORP_SHKVAL",
+      "country": "RU",
+      "category": "TORPEDO_HEAVY",
+      "designation": "VA-111 Shkval (M-5 underwater rocket)",
+      "nato_name": null,
+      "display_name": "VA-111 Shkval supercavitating torpedo",
+      "export_name": "Shkval-E",
+      "variants_note": "VA-111 with M-5 rocket: adopted 29 November 1977 with a nuclear warhead (150 kt per Russian Wikipedia and Army Recognition), about 7 km range in early rounds. Later \"Shkval 2\" rounds: conventional warhead, 11-15 km. Shkval-E (1992): export version, conventional warhead of not less than 210 kg TNT equivalent, range up to 10 km, described as less capable and without any terminal guidance. A homing \"terminal search\" version (run fast, slow down, search) is reported by NavWeaps as dating from 1998 but is not confirmed as fielded. KTRV was reported upgrading Shkval in 2016; a separate successor, Khishchnik (\"Raptor\"), was in development at Elektropribor Saratov as of 2017, with no data released. Iran's Hoot is thought to be a copy.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": 13,
+        "unit": "km",
+        "min": 7,
+        "max": 15,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "armyrec-khishchnik-2017",
+          "wiki-ru-shkval",
+          "navweaps-ru-torp-postwwii",
+          "wiki-va111-shkval",
+          "navaltech-supercavitating-2017"
+        ],
+        "note": "About 13 km (Army Recognition, against a 20 km requirement; Russian Wikipedia infobox). NavWeaps and English Wikipedia: early rounds 7 km, later rounds 11-15 km; Naval Technology: 15 km maximum; Shkval-E export up to 10 km. At 200 kn the 13 km run takes about 130 s."
+      },
+      "speed_kn": {
+        "value": 200,
+        "unit": "kn",
+        "min": 200,
+        "max": 250,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "armyrec-khishchnik-2017",
+          "flot-shakhidzhanov-underwater-rockets",
+          "navaltech-supercavitating-2017",
+          "wiki-ru-shkval"
+        ],
+        "note": "About 200 kn (over 100 m/s per GNPP Region's Shakhidzhanov; 375 km/h cruise per Russian Wikipedia). Leaves the tube at about 50 kn before the booster fires. Claims of 250-300 kn versions are unconfirmed."
+      },
+      "max_depth_m": {
+        "value": 6,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "armyrec-khishchnik-2017",
+          "wiki-ru-shkval"
+        ],
+        "note": "Runs at a fixed shallow depth of about 6 m after launch from up to 30 m (Army Recognition; Russian Wikipedia). With this profile it is in practice an anti-surface / anti-shallow-target weapon; the designer describes the class as \"submarine-water-submarine\", but no depth envelope against deep submarines is published."
+      },
+      "launch_depth_m": {
+        "value": 30,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "armyrec-khishchnik-2017",
+          "wiki-ru-shkval"
+        ]
+      },
+      "guidance": {
+        "mode": "inertial autopilot, no homing",
+        "midcourse": "autonomous inertial control on a preset course and depth (Shkval-E: one programmed turn of up to +/-20 degrees after launch)",
+        "terminal": "none - straight-running; fused on time/distance or contact",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No seeker: flow noise and the gas cavity make acoustic homing unworkable at supercavitating speed."
+        },
+        "wire_guided": false,
+        "datalink": false,
+        "note": "Cannot manoeuvre significantly without the body leaving the cavity; cannot be retargeted after launch."
+      },
+      "warhead_kg": {
+        "value": 210,
+        "unit": "kg",
+        "min": 210,
+        "max": 700,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-va111-shkval",
+          "wiki-ru-shkval",
+          "armyrec-khishchnik-2017",
+          "navweaps-ru-torp-postwwii"
+        ],
+        "note": "Conventional warhead 210 kg (both Wikipedias; \"not less than 210 kg TNT equivalent\" for Shkval-E); Army Recognition says about 250 kg; NavWeaps lists 700 kg, which probably describes the whole warhead section or the original nuclear fit. The original service warhead was nuclear (150 kt)."
+      },
+      "warhead_type": "originally nuclear (about 150 kt); current / export rounds conventional HE",
+      "nuclear_yield_kt": {
+        "value": 150,
+        "unit": "kt",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-ru-shkval",
+          "armyrec-khishchnik-2017"
+        ],
+        "note": "Original 1977 fit. Russian naval tactical nuclear weapons are held ashore in peacetime (see RU_ASW_RPK7 notes)."
+      },
+      "diameter_mm": {
+        "value": 533,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-va111-shkval",
+          "armyrec-khishchnik-2017",
+          "wiki-ru-shkval"
+        ]
+      },
+      "launch_weight_kg": {
+        "value": 2700,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "armyrec-khishchnik-2017",
+          "wiki-va111-shkval",
+          "wiki-ru-shkval"
+        ]
+      },
+      "length_m": {
+        "value": 8.2,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "armyrec-khishchnik-2017",
+          "wiki-va111-shkval"
+        ]
+      },
+      "propulsion": "solid-propellant booster to cavitation speed, then a hydro-reactive ramjet sustainer using seawater as oxidiser and working fluid with a metal fuel; a nose gas generator feeds the supercavity",
+      "ioc_year": {
+        "value": 1977,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "armyrec-khishchnik-2017",
+          "flot-shakhidzhanov-underwater-rockets",
+          "wiki-ru-shkval"
+        ]
+      },
+      "status": "limited service",
+      "carried_by": [
+        "RU_SSGN_OSCAR",
+        "RU_SSN_AKULA",
+        "RU_SSN_SIERRA",
+        "RU_SSN_VICTOR3"
+      ],
+      "notes": "Conceived as a nuclear-armed snap-shot weapon: a Soviet boat that suddenly found itself under attack would fire Shkval down the bearing of the incoming torpedo to kill or at least force evasive action from the attacker within about two minutes (English Wikipedia describes it as a countermeasure against torpedoes launched by undetected enemy submarines). With a conventional warhead and no homing it must physically hit - realistic only against a large, non-manoeuvring or unalerted surface target at short range. Known limitations (Army Recognition; Naval Technology): range so short that the launching submarine has to penetrate the ASW screen; the launch and the rocket are extremely loud and the wake points straight back at the firing boat; no seeker and almost no ability to turn; shallow fixed running depth. STATUS IS UNCERTAIN: Army Recognition (January 2017) states flatly that \"the Shkval was removed from the inventory\", while Naval Technology (June 2017) treated it as still in service and KTRV was reported upgrading it in 2016; RussianShips.info still lists VA-111 among the 533 mm loads of Oscar II, Akula, Sierra and Victor III. Hardware production depended on the Dastan plant in Kyrgyzstan. \"limited service\" here means: possibly a few rounds in stock, not a routine war-load. A simulation should default to zero embarked and treat Shkval as a scenario option; if used, model it as an unguided, very fast, straight-running weapon with a large error budget beyond a few kilometres, and a severe counter-detection penalty for the firer. Exported as Shkval-E; English Wikipedia lists Iran and Vietnam as operators. The US businessman Edmond Pope was convicted of espionage in Russia in 2000 over Shkval data and then pardoned.",
+      "sources": [
+        "navweaps-ru-torp-postwwii",
+        "wiki-va111-shkval",
+        "wiki-ru-shkval",
+        "armyrec-khishchnik-2017",
+        "navaltech-supercavitating-2017",
+        "flot-shakhidzhanov-underwater-rockets",
+        "wiki-ru-veter",
+        "russianships-pr949",
+        "russianships-pr971",
+        "russianships-pr945",
+        "russianships-pr671rtm"
+      ]
+    },
+    {
+      "id": "RU_TORP_PAKETNK",
+      "country": "RU",
+      "category": "TORPEDO_LIGHT",
+      "designation": "Paket-NK small-size anti-submarine / anti-torpedo complex: MTT 324 mm thermal torpedo + M-15 (AT) anti-torpedo, SM-588 launcher, Paket-A sonar",
+      "nato_name": null,
+      "display_name": "Paket-NK (MTT torpedo / M-15 anti-torpedo)",
+      "export_name": "Paket-E (Paket-E/NK)",
+      "variants_note": "One system, two different rounds fired from the same 324 mm SM-588 tubes: the MTT lightweight thermal ASW torpedo and the M-15 anti-torpedo (Army Recognition / TASS call them \"MPT torpedo and AT anti-torpedo\"). The top-level performance fields of this entry describe the MTT; the M-15 is in the \"anti_torpedo\" block. The SM-588 launcher is built in 1-, 2-, 4- or 8-tube modules and fires by powder gas generator. A dedicated Paket-A (export Paket-AE) target-designation sonar detects and tracks incoming torpedoes. RIA (2015), as cited by English Wikipedia's Steregushchiy-class article, reported that the anti-torpedo is reserved for the Russian Navy, i.e. export Paket-E may be offered with the torpedo only. Each ship class has its own control-console / power-supply variant, with common rounds.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 20,
+        "unit": "km",
+        "min": 10,
+        "max": 20,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-paketnk",
+          "armyrec-paket-boiky-2015",
+          "spsnaval-underwater-strike-2014"
+        ],
+        "note": "MTT torpedo: up to 20 km (Russian Wikipedia); \"about 10 nautical miles\" (18.5 km; Army Recognition 2015). The exporter's marketing text gives the Paket-E system an anti-submarine engagement zone of only 10 km, which is the practical figure when cueing comes from the ship's own sonar."
+      },
+      "speed_kn": {
+        "value": 50,
+        "unit": "kn",
+        "min": 30,
+        "max": 50,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-paketnk",
+          "armyrec-paket-boiky-2015"
+        ],
+        "note": "MTT: up to 50 kn at full speed, about 30 kn in search mode (Russian Wikipedia; Army Recognition \"30 to 50 knots\")."
+      },
+      "max_depth_m": {
+        "value": 600,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-paketnk"
+        ],
+        "note": "MTT can engage submarines down to 600 m (Russian Wikipedia only)."
+      },
+      "guidance": {
+        "mode": "active/passive acoustic",
+        "midcourse": "inertial run-out on fire-control data from the ship sonar / Paket-A sonar",
+        "terminal": "two-plane active/passive acoustic homing (MTT)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "wire_guided": false,
+        "datalink": false,
+        "note": "The complex can work stand-alone or inside the ship combat system; in the integrated mode detection, classification, target-motion analysis and launch against an incoming torpedo are automatic (Army Recognition)."
+      },
+      "warhead_kg": {
+        "value": 60,
+        "unit": "kg",
+        "min": 60,
+        "max": 70,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-paketnk",
+          "armyrec-paket-boiky-2015"
+        ],
+        "note": "MTT: 60 kg of explosive (Russian Wikipedia); Army Recognition gives 70 kg TNT equivalent."
+      },
+      "warhead_type": "HE (MTT); HE blast (M-15)",
+      "diameter_mm": {
+        "value": 324,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-paketnk",
+          "armyrec-paket-boiky-2015",
+          "spsnaval-underwater-strike-2014",
+          "russianships-project-20380"
+        ],
+        "note": "Tubes are described as 330 mm on English Wikipedia's Steregushchiy-class page; the rounds are 324 mm."
+      },
+      "launch_weight_kg": {
+        "value": 385,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "armyrec-paket-boiky-2015"
+        ],
+        "note": "MTT, \"approximately 385 kg\"."
+      },
+      "length_m": {
+        "value": 3.2,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "armyrec-paket-boiky-2015"
+        ],
+        "note": "MTT, \"about 3,200 mm\"."
+      },
+      "propulsion": "MTT: thermal-engine lightweight torpedo (MTT = small-size thermal torpedo; engine type not stated in the sources opened); M-15: solid-propellant rocket motor on hydro-reactive fuel",
+      "anti_torpedo": {
+        "designation": "M-15 anti-torpedo (AT)",
+        "range_km": {
+          "value": 1.4,
+          "unit": "km",
+          "min": 0.8,
+          "max": 1.4,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-ru-paketnk",
+            "milpress-sub-antitorpedo-2015",
+            "spsnaval-underwater-strike-2014"
+          ],
+          "note": "Engages incoming torpedoes out to 1,400 m (Russian Wikipedia; Mil.Press). The exporter's marketing text gives the torpedo-protection zone as 100-800 m."
+        },
+        "min_range_km": {
+          "value": 0.1,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "spsnaval-underwater-strike-2014"
+          ],
+          "note": "Inner edge of the protection zone, 100 m (exporter marketing text)."
+        },
+        "speed_kn": {
+          "value": 50,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-ru-paketnk",
+            "milpress-sub-antitorpedo-2015"
+          ],
+          "note": "Up to 50 kn (Russian Wikipedia). Mil.Press prints \"50 kph\", presumably a slip for knots."
+        },
+        "max_depth_m": {
+          "value": 800,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-ru-paketnk"
+          ],
+          "note": "Target torpedoes down to 800 m (Russian Wikipedia only)."
+        },
+        "warhead_kg": {
+          "value": 80,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-ru-paketnk",
+            "milpress-sub-antitorpedo-2015"
+          ],
+          "note": "80 kg (Mil.Press: up to 80 kg TNT equivalent)."
+        },
+        "diameter_mm": {
+          "value": 324,
+          "unit": "mm",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-ru-paketnk",
+            "milpress-sub-antitorpedo-2015"
+          ]
+        },
+        "guidance": "programmed inertial positioning under ship fire control, then active/passive acoustic homing on the incoming torpedo; blast-warhead hard kill",
+        "effective_against": "incoming heavyweight and lightweight torpedoes, acoustic and wake-homing alike (hard kill)"
+      },
+      "ioc_year": {
+        "value": 2008,
+        "unit": "year",
+        "min": 2008,
+        "max": 2019,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-paketnk",
+          "wiki-paketnk",
+          "armyrec-paket-2019",
+          "armyrec-paket-boiky-2015"
+        ],
+        "note": "Formally adopted 2008 after trials on the corvette Steregushchiy (Russian Wikipedia). The first live firing from an operational ship reported in open sources was from the corvette Boikiy in February 2015; TASS reported the full trials cycle complete in May-June 2019 and Russian Wikipedia dates serial production from 2019."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FFG_GORSHKOV",
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FSG_GREMYASHCHIY",
+        "RU_CGN_KIROV_MOD"
+      ],
+      "notes": "The standard close-in underwater weapon of every new-build Russian frigate and corvette: two fixed quadruple SM-588 launchers (eight tubes) on Projects 20380, 20385 and 22350 (RussianShips.info), also specified for modernised cruisers. It does two jobs: (1) short-range ASW with the MTT, a fast 324 mm thermal torpedo roughly in the class of Western 324 mm lightweights, and (2) hard-kill torpedo defence with the M-15 anti-torpedo, which is the system's distinctive feature - a hard-kill interceptor works against wake-homing torpedoes that acoustic decoys cannot seduce. Army Recognition notes it may in time replace the RBU rocket-launcher family for both ASW and torpedo defence. LOAD-OUT: the mix of MTT and M-15 in the eight tubes is not public (RussianShips.info lists \"8 MTT torpedoes\" for 20380 and names both round types without counts for 22350); any split such as 4 + 4 is an analyst assumption, and no reload arrangement is described in the sources opened. EFFECTIVENESS: no public test data on anti-torpedo kill probability; the 1.4 km / 100-800 m engagement zone leaves time for very few shots per incoming weapon, so a torpedo salvo could plausibly saturate it (designer judgement). The MTT's 10-20 km reach is far inside the stand-off range of a submarine's heavyweight torpedoes, so Paket is a self-defence system, not a prosecution weapon - ships rely on 91R missiles and the helicopter for stand-off ASW. A defence-industry source told TASS in 2019 that Baltic, Pacific and Northern Fleet ships had been supplied with rounds \"in the required quantities\". Submarines are separately reported to be getting anti-torpedoes (Mil.Press 2015; the related \"Lasta\" device appears in RussianShips.info's Borei countermeasure list). RU_CGN_KIROV_MOD: RussianShips.info lists a \"324 mm Paket-NK torpedo defense system\" for Admiral Nakhimov (Project 11442M).",
+      "sources": [
+        "wiki-ru-paketnk",
+        "wiki-paketnk",
+        "wiki-steregushchiy-class",
+        "armyrec-paket-boiky-2015",
+        "armyrec-paket-2019",
+        "milpress-sub-antitorpedo-2015",
+        "spsnaval-underwater-strike-2014",
+        "russianships-project-20380",
+        "russianships-project-22350",
+        "russianships-pr955",
+        "russianships-project-1144"
+      ]
+    },
+    {
+      "id": "RU_TORP_APR3",
+      "country": "RU",
+      "category": "TORPEDO_LIGHT",
+      "designation": "APR-3 Orel-M / APR-3E; APR-3M Grif / APR-3ME (air-dropped anti-submarine rocket-torpedo)",
+      "nato_name": null,
+      "display_name": "APR-3 / APR-3M air-dropped ASW missile-torpedo",
+      "export_name": "APR-3E / APR-3ME",
+      "variants_note": "Third generation of the Soviet air-dropped \"aviation anti-submarine rocket\" line (APR-1, APR-2 Yastreb, then APR-3 Orel-M adopted 1990-91; development of the line began in 1969). APR-3E is the export model (China, with Ka-28 / Be-200 packages). APR-3M \"Grif\" is the digital modernisation: trials complete and serial production with deliveries to the Russian MoD announced by GNPP Region in May 2019, integrated first on the Ka-27M; seeker range 2.5 km versus 2.0 km, target speeds to 80 km/h, engagement under two minutes. APR-3ME is its export version: lighter (470-475 kg) and shorter (3.2-3.25 m), strap-down inertial system, faster (up to 130 km/h). The APR-3 is also the payload option of the export 91RE1 / 91RE2 Kalibr ASW missiles (Missilery.info).",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 3,
+        "unit": "km",
+        "min": 2,
+        "max": 3,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-apr3e",
+          "missilery-apr3"
+        ],
+        "note": "This is not a stand-off weapon: it is dropped close to the datum and its \"range\" is the powered run. English Wikipedia gives \">3 km\" for the APR-3E; Missilery.info classifies it at 2 km. Engine burn time is 113 s at up to 120 km/h (33 m/s), consistent with a run of roughly 3-3.7 km. The practical kill zone is defined by the seeker acquisition radius (2.0-2.5 km) around the splash point."
+      },
+      "speed_kn": {
+        "value": 65,
+        "unit": "kn",
+        "min": 56,
+        "max": 70,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-apr3",
+          "wiki-apr3e",
+          "wiki-ru-apr3"
+        ],
+        "note": "APR-3E up to 120 km/h (65 kn), APR-3ME up to 130 km/h (70 kn) per Missilery.info; English Wikipedia \">56 kn\"; Russian Wikipedia infobox \"65 / 100 kn\" without explanation."
+      },
+      "max_depth_m": {
+        "value": 800,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-apr3",
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-apr3"
+        ],
+        "note": "Targets from periscope depth to 800 m (Missilery.info; NavWeaps; Russian Wikipedia). The English Wikipedia infobox figure of 540 m conflicts with its own text (800 m)."
+      },
+      "target_speed_max_kn": {
+        "value": 40,
+        "unit": "kn",
+        "min": 40,
+        "max": 43,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-apr3",
+          "wiki-ru-apr3",
+          "wiki-apr3e"
+        ],
+        "note": "Designed against submarines at up to 40 kn (English Wikipedia \">43 kn\"; APR-3M up to 80 km/h = 43 kn)."
+      },
+      "min_water_depth_m": {
+        "value": 60,
+        "unit": "m",
+        "min": 60,
+        "max": 100,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "missilery-apr3",
+          "wiki-apr3e"
+        ],
+        "note": "Missilery.info: effective in shallow areas of 60-150 m depth; English Wikipedia says at least 100 m of water is needed for the drop. Usable up to sea state 6."
+      },
+      "guidance": {
+        "mode": "active/passive acoustic",
+        "midcourse": "after parachute-retarded water entry the weapon glides down in an unpowered, silent spiral search (to about 200 m; deeper searches use the engine), on gyro / inertial control",
+        "terminal": "hydro-acoustic correlation-phase homing head; on acquisition the engine starts and the weapon runs straight at the target at high speed",
+        "seeker_range_km": {
+          "value": 2,
+          "unit": "km",
+          "min": 1.5,
+          "max": 2.5,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-apr3",
+            "navweaps-ru-torp-postwwii",
+            "wiki-ru-apr3",
+            "wiki-apr3e"
+          ],
+          "note": "Seeker response radius up to 2,000 m for APR-3 / APR-3E (Missilery.info; NavWeaps; Russian Wikipedia 1,800-2,000 m in search and 800-1,200 m in attack mode; English Wikipedia 1.5-2 km), up to 2,500 m for APR-3M / APR-3ME."
+        },
+        "wire_guided": false,
+        "datalink": false,
+        "note": "Because the search phase is unpowered and the attack takes only 1-2 minutes at 60-70 kn, the target gets very little warning and has almost no time to deploy countermeasures or evade; the trade-off is that the weapon must be dropped within about 2 km of the submarine. Manufacturer-claimed hit probability is \"up to 85 %\" (APR-3E) and \"at least 85 %\" (APR-3ME) with a 500 m RMS target-designation error - a brochure claim, not test data."
+      },
+      "warhead_kg": {
+        "value": 74,
+        "unit": "kg",
+        "min": 74,
+        "max": 76,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-apr3",
+          "wiki-apr3e",
+          "navweaps-ru-torp-postwwii"
+        ],
+        "note": "74 kg TNT equivalent (Missilery.info; English Wikipedia); NavWeaps 76 kg; Russian Wikipedia brackets 75-100 kg (100 kg is the APR-2 figure)."
+      },
+      "warhead_type": "HE blast with acoustic proximity and inertial contact fuzes",
+      "diameter_mm": {
+        "value": 350,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-apr3",
+          "wiki-apr3e",
+          "wiki-ru-apr3"
+        ]
+      },
+      "launch_weight_kg": {
+        "value": 525,
+        "unit": "kg",
+        "min": 450,
+        "max": 525,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-apr3",
+          "wiki-apr3e",
+          "wiki-ru-apr3",
+          "navweaps-ru-torp-postwwii"
+        ],
+        "note": "APR-3 / APR-3E 525 kg (plus about 25 kg of air-drop accessories); APR-3ME 470-475 kg; NavWeaps lists 450 kg."
+      },
+      "length_m": {
+        "value": 3.685,
+        "unit": "m",
+        "min": 3.2,
+        "max": 3.685,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-apr3e",
+          "wiki-ru-apr3",
+          "missilery-apr3",
+          "navweaps-ru-torp-postwwii"
+        ],
+        "note": "APR-3 / APR-3E 3.6-3.685 m; APR-3ME 3.2-3.25 m (NavWeaps lists 3.2 m)."
+      },
+      "propulsion": "two-mode solid-propellant turbo-water-jet (hydro-reactive fuel, adjustable thrust), burn time 113 s; unpowered spiral glide during search",
+      "ioc_year": {
+        "value": 1991,
+        "unit": "year",
+        "min": 1990,
+        "max": 2019,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-apr3",
+          "missilery-apr3",
+          "tass-apr3m-2019"
+        ],
+        "note": "APR-3 adopted 1990-91; APR-3M in serial production with deliveries from 2019 (TASS)."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_MPA_TU142",
+        "RU_MPA_IL38N",
+        "RU_HELO_KA27"
+      ],
+      "notes": "The Russian alternative to a conventional air-dropped lightweight torpedo: instead of a propeller-driven torpedo that searches under power for several minutes (UMGT-1), the APR sinks silently in a spiral while listening, then lights a rocket-fed water-jet and covers the last kilometre or two at 60-70 kn. Total time from splash to hit is quoted as one to two minutes. It is best against a well-localised contact (dipping-sonar or MAD/sonobuoy fix with error of a few hundred metres) and against fast, deep nuclear boats that could outrun an electric lightweight; it is poor as a search weapon because it has only one short powered run. GNPP Region (KTRV) describes the APR-3M as a \"hi-tech digital weapon\" and the line as among the most effective airborne ASW weapons; export promotion of the APR-3ME followed. Carriers named in the sources: Tu-142 and Il-38 aircraft, Ka-27 / Ka-28 and Mi-14 helicopters, with the APR-3M integrated on the modernised Ka-27M (TASS 2019). A Ka-27 carries a single weapon of this size (one torpedo or one APR, per English Wikipedia's Ka-27 stores list and this database's Ka-27 entry); the load on Tu-142 / Il-38 is not stated in the sources opened. No inventory figures are public; English Wikipedia says only that Russia bought \"a small number\" of the original APR-3.",
+      "sources": [
+        "missilery-apr3",
+        "wiki-apr3e",
+        "wiki-ru-apr3",
+        "tass-apr3m-2019",
+        "navweaps-ru-torp-postwwii",
+        "wiki-kamov-ka27"
+      ]
+    },
+    {
+      "id": "RU_TORP_UMGT1",
+      "country": "RU",
+      "category": "TORPEDO_LIGHT",
+      "designation": "UMGT-1 Orlan (400 mm universal small-size electric homing torpedo)",
+      "nato_name": null,
+      "display_name": "UMGT-1 lightweight torpedo",
+      "export_name": null,
+      "variants_note": "Western references usually call it the \"Type 40\" (40 cm) torpedo when describing the payload of the SS-N-14 / SS-N-15 / SS-N-16 missiles. The roster label also names an \"MPT-1UE\"; no page opened for this file describes a weapon of that name (NavWeaps has no MPT-1 entry), so no data are recorded for it and it is flagged as unverified. The modern 324 mm MTT of the Paket-NK system (see RU_TORP_PAKETNK) is the current-generation Russian lightweight.",
+      "launch_platforms": [
+        "air",
+        "missile_payload"
+      ],
+      "range_km": {
+        "value": 8,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-umgt1",
+          "wiki-ru-vodopad"
+        ]
+      },
+      "speed_kn": {
+        "value": 41,
+        "unit": "kn",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-umgt1",
+          "wiki-ru-vodopad"
+        ]
+      },
+      "max_depth_m": {
+        "value": 500,
+        "unit": "m",
+        "min": 500,
+        "max": 550,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-vodopad",
+          "wiki-ru-umgt1"
+        ],
+        "note": "NavWeaps and the Russian Vodopad article 500 m; the Russian UMGT-1 article gives a running band of 10/20-550 m."
+      },
+      "guidance": {
+        "mode": "active/passive acoustic",
+        "midcourse": "parachute-retarded water entry, then a programmed search pattern",
+        "terminal": "active/passive acoustic homing",
+        "seeker_range_km": {
+          "value": 1.5,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navweaps-ru-torp-postwwii"
+          ],
+          "note": "Homing range about 1,500 m (NavWeaps)."
+        },
+        "wire_guided": false,
+        "datalink": false,
+        "note": ""
+      },
+      "warhead_kg": {
+        "value": 60,
+        "unit": "kg",
+        "min": 60,
+        "max": 90,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-umgt1"
+        ],
+        "note": "Western pages on the SS-N-15/16 quote a \"90 kg HE Type 40 torpedo\"; the Russian-origin figure for UMGT-1 is 60 kg."
+      },
+      "warhead_type": "HE, proximity / contact fuzing",
+      "diameter_mm": {
+        "value": 400,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-umgt1",
+          "wiki-rpk6-rpk7"
+        ]
+      },
+      "launch_weight_kg": {
+        "value": 700,
+        "unit": "kg",
+        "min": 698,
+        "max": 700,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-umgt1"
+        ],
+        "note": "NavWeaps 698 kg; Russian Wikipedia 700 kg."
+      },
+      "length_m": {
+        "value": 3.8,
+        "unit": "m",
+        "min": 3.58,
+        "max": 3.8,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-umgt1"
+        ],
+        "note": "NavWeaps 3.8 m; Russian Wikipedia 3.58 m (probably without the air-drop tail pack)."
+      },
+      "propulsion": "DP-52 electric motor with a pump-jet, single-use seawater-activated silver-magnesium battery",
+      "ioc_year": {
+        "value": 1981,
+        "unit": "year",
+        "min": 1974,
+        "max": 1981,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-umgt1"
+        ],
+        "note": "NavWeaps 1981; Russian Wikipedia says in service since 1974 (possibly the start of trials/production). "
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_MPA_TU142",
+        "RU_MPA_IL38N",
+        "RU_HELO_KA27"
+      ],
+      "payload_of": [
+        "RU_ASW_RPK6",
+        "RU_ASW_RPK7",
+        "RU_ASW_RASTRUB"
+      ],
+      "notes": "The Soviet 400 mm lightweight ASW torpedo of the 1980s and still the baseline airborne and missile-delivered torpedo: dropped by Ka-27 helicopters (one torpedo - English Wikipedia lists \"UMGT-1 Orlan\" among the Ka-27 stores) and by Tu-142 / Il-38 patrol aircraft, and carried as the payload of the 85RU Rastrub-B (SS-N-14) and RPK-6 Vodopad missiles (NavWeaps; Russian Wikipedia also names Veter). Performance is modest: 41 kn gives no speed margin over a fast SSN, the battery gives about six minutes of run (8 km), and the homing head acquires at about 1.5 km, so the drop or missile delivery has to be accurate - which is exactly why the Russians fielded the APR rocket-torpedoes alongside it for fast, deep targets. At about 700 kg it is nearly twice the weight of the newer 324 mm MTT (about 385 kg), and a Ka-27 carries only one. The Russian Wikipedia entry marks it as still in service; replacement by newer lightweights is not documented in the sources opened. Specific aircraft types are taken from this database's platform entries and English Wikipedia (Ka-27); the Russian UMGT-1 article says only \"anti-submarine aircraft\".",
+      "sources": [
+        "navweaps-ru-torp-postwwii",
+        "wiki-ru-umgt1",
+        "wiki-ru-vodopad",
+        "wiki-kamov-ka27",
+        "wiki-rpk6-rpk7",
+        "wiki-sierra-class"
+      ]
+    },
+    {
+      "id": "RU_ASW_RPK6",
+      "country": "RU",
+      "category": "ASW_MISSILE",
+      "designation": "RPK-6M Vodopad (83R with torpedo, 84R with nuclear depth charge); Vodopad-PL submarine version, Vodopad-NK surface-ship version",
+      "nato_name": "SS-N-16 Stallion",
+      "display_name": "RPK-6 Vodopad (SS-N-16, 533 mm)",
+      "export_name": null,
+      "variants_note": "533 mm torpedo-tube-launched ASW rocket, developed from December 1969 by OKB-8 / Novator (L. V. Lyulyev) and adopted in 1981. 83R carries the 400 mm UMGT-1 torpedo; 84R carries a nuclear depth charge (up to 200 kt). The submarine fit is URPK-6 Vodopad-PL, the surface-ship fit Vodopad-NK (fired from fixed 533 mm tubes: the round is ejected into the water alongside, the motor lights underwater and the missile broaches and flies out). NATO applies SS-N-16 Stallion to both this 533 mm weapon and the 650 mm RPK-7 Veter (RU_ASW_RPK7); Western sources frequently mix up the two and the earlier SS-N-15.",
+      "launch_platforms": [
+        "submarine",
+        "surface"
+      ],
+      "range_km": {
+        "value": 50,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-ru-vodopad"
+        ],
+        "note": "Russian Wikipedia: \"up to 50 km\". Naval Technology credits the Neustrashimy's Vodopad-NK with 120 km; that is very likely the 650 mm Veter's 100-120 km figure misapplied to the 533 mm round and is not used for the envelope (changed after the 2026-12-08 audit; the earlier max of 120 km is dropped). No official or manufacturer figure was found; 50 km is the best-supported value."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure found in the sources opened."
+      },
+      "speed_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published in the sources opened (the larger Veter is described as supersonic; the earlier Vyuga as about Mach 0.9)."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "note": "Underwater launch from a torpedo tube, solid-rocket boost through the surface, ballistic flight on inertial guidance to the computed target position, payload separation and parachute descent of the torpedo, which then starts its own search."
+      },
+      "guidance": {
+        "midcourse": "inertial (no in-flight update)",
+        "terminal": "payload homing: UMGT-1 active/passive acoustic torpedo (83R); none for the nuclear depth charge (84R)",
+        "seeker_range_km": {
+          "value": 1.5,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navweaps-ru-torp-postwwii"
+          ],
+          "note": "UMGT-1 torpedo homing range about 1.5 km (NavWeaps)."
+        },
+        "datalink": false,
+        "note": "Accuracy depends entirely on the quality of the firing solution at launch and the time of flight; a target fix that is several minutes old at 40-50 km puts the torpedo outside its 1.5 km acquisition radius, which is why the nuclear option existed."
+      },
+      "payload": "UMGT-1 400 mm lightweight torpedo (83R) or nuclear depth charge of up to 200 kt (84R)",
+      "payload_id": "RU_TORP_UMGT1",
+      "warhead_kg": {
+        "value": 60,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-umgt1"
+        ],
+        "note": "Warhead of the UMGT-1 torpedo payload (83R)."
+      },
+      "warhead_type": "UMGT-1 torpedo (60 kg HE) or nuclear depth charge",
+      "nuclear_yield_kt": {
+        "value": 200,
+        "unit": "kt",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-ru-vodopad",
+          "navaltech-akula"
+        ],
+        "note": "84R: up to 200 kt (Russian Wikipedia; Naval Technology quotes 200 kt for the SS-N-15/16 family)."
+      },
+      "diameter_m": {
+        "value": 0.533,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-vodopad",
+          "wiki-rpk6-rpk7"
+        ]
+      },
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not stated in any source opened for this file."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not stated in any source opened for this file (it must fit a standard 533 mm tube, i.e. under about 8.2 m)."
+      },
+      "ioc_year": {
+        "value": 1981,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-vodopad",
+          "wiki-rpk6-rpk7"
+        ]
+      },
+      "status": "limited service",
+      "carried_by": [
+        "RU_SSGN_OSCAR",
+        "RU_SSN_AKULA",
+        "RU_SSN_SIERRA",
+        "RU_SSN_VICTOR3",
+        "RU_SSBN_BOREI",
+        "RU_SSBN_DELTA4",
+        "RU_CGN_KIROV",
+        "RU_FFG_NEUSTRASHIMY"
+      ],
+      "notes": "The Soviet answer to SUBROC / ASROC for third-generation submarines and the last generation of Soviet surface combatants: a stand-off ASW weapon fired from an ordinary torpedo tube so that a submarine could attack an enemy boat detected at convergence-zone-type ranges faster than any torpedo could get there. With the conventional 83R the whole engagement rests on dropping a 41 kn, 8 km UMGT-1 within about 1.5 km of the target at the end of the missile's flight - workable against a contact held in firm track by Skat-3 or a helicopter, marginal otherwise. The nuclear 84R removed the accuracy problem, but Russian non-strategic naval nuclear weapons have been kept ashore since the early 1990s (Russian Wikipedia: nuclear-armed weapons removed from ships under agreement with the US), so a peacetime war-load should be assumed conventional only. Surface fits per RussianShips.info: Pyotr Velikiy 10 single Vodopad-NK tubes (missiles or SET-65 torpedoes), Neustrashimy class 6 single tubes with Onega-11540 fire control, and Admiral Chabanenko (Project 11551, not in the roster) 2 x 4 tubes; submarine fits: Oscar II, Akula, Sierra I/II, Victor III, Borei and Delta IV all list \"URPK-6 Vodopad-PL (83R, 84R)\". \"limited service\" is a judgement: the weapon is 1981 vintage, no new production is reported, and its role on new ships and submarines has passed to the 91R / 91RT Kalibr-family ASW missile (RU_ASW_91R); how many serviceable rounds remain is not public. This database's Lada platform entry also lists Vodopad at low confidence; RussianShips.info does not list it for Project 677 and it is not included in carried_by here. Russian Wikipedia cites video of a Vodopad launch from Pyotr Velikiy.",
+      "sources": [
+        "wiki-ru-vodopad",
+        "wiki-rpk6-rpk7",
+        "navaltech-neustrashimy",
+        "navaltech-akula",
+        "navweaps-ru-torp-postwwii",
+        "wiki-ru-umgt1",
+        "wiki-ru-veter",
+        "wiki-udaloy-class",
+        "russianships-pr949",
+        "russianships-pr971",
+        "russianships-pr945",
+        "russianships-pr671rtm",
+        "russianships-pr955",
+        "russianships-pr667bdrm",
+        "russianships-project-1144",
+        "russianships-project-11540",
+        "russianships-project-1155"
+      ]
+    },
+    {
+      "id": "RU_ASW_RPK7",
+      "country": "RU",
+      "category": "ASW_MISSILE",
+      "designation": "RPK-7 Veter (86R / 88R), 650 mm tube-launched ASW missile",
+      "nato_name": "SS-N-16 Stallion",
+      "display_name": "RPK-7 Veter (SS-N-16, 650 mm)",
+      "export_name": null,
+      "variants_note": "Enlarged 650 mm companion to the 533 mm Vodopad, developed by Novator and adopted in 1984. Two rounds, 86R and 88R: one carries the 400 mm UMGT-1 torpedo and the other a nuclear depth charge, but the sources opened for this file do not agree on which is which (Russian Wikipedia calls 88R the \"base model\" and describes the system as nuclear-armed; the CNS/NTI Oscar II sheet calls the 650 mm missile \"Type 86R\"; English Wikipedia's Vyuga article assigns 86R to the nuclear charge). Russian Wikipedia also mentions a \"100RU\" follow-on with new electronics, flagged there as presumptive.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": 100,
+        "unit": "km",
+        "min": 100,
+        "max": 120,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-ru-veter",
+          "wiki-rpk6-rpk7",
+          "navaltech-akula",
+          "navalenc-akula",
+          "navaltech-neustrashimy"
+        ],
+        "note": "Up to 100 km (Russian and English Wikipedia; Naval Technology \"up to 100 km\"; Naval Encyclopedia \"approximately 100 km\"). A 120 km figure circulates for the SS-N-16 (Naval Technology uses it on its Neustrashimy page). No official or manufacturer figure was found."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure found in the sources opened."
+      },
+      "speed_mach": {
+        "value": null,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Russian Wikipedia says only \"supersonic\"; no number published."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "note": "Ejected from a 650 mm torpedo tube at depths down to about 100 m, two-mode solid rocket motor ignites underwater, missile broaches and flies a ballistic trajectory on inertial guidance; payload separates over the target area (torpedo by parachute, or depth charge sinking to a preset depth)."
+      },
+      "launch_depth_m": {
+        "value": 100,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-veter"
+        ],
+        "note": "Launch depth up to 100 m; target depth up to 400 m (Russian Wikipedia only)."
+      },
+      "guidance": {
+        "midcourse": "inertial (no in-flight update)",
+        "terminal": "payload homing: UMGT-1 active/passive acoustic torpedo; none for the nuclear depth charge",
+        "seeker_range_km": {
+          "value": 1.5,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navweaps-ru-torp-postwwii"
+          ],
+          "note": "UMGT-1 torpedo homing range about 1.5 km (NavWeaps)."
+        },
+        "datalink": false,
+        "note": "At 100 km the target position is necessarily supplied by another platform or by a long-range passive sonar bearing-cross; with a conventional torpedo payload the delivery error will normally exceed the torpedo acquisition radius. The weapon was designed around the nuclear payload."
+      },
+      "payload": "UMGT-1 400 mm lightweight torpedo or nuclear depth charge (up to 200 kt)",
+      "payload_id": "RU_TORP_UMGT1",
+      "warhead_kg": {
+        "value": 60,
+        "unit": "kg",
+        "min": 60,
+        "max": 90,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ru-torp-postwwii",
+          "wiki-ru-umgt1"
+        ],
+        "note": "Warhead of the UMGT-1 torpedo payload. Western pages quote a \"90 kg HE Type 40 torpedo\" for the SS-N-16."
+      },
+      "warhead_type": "UMGT-1 torpedo (60 kg HE) or nuclear depth charge",
+      "nuclear_yield_kt": {
+        "value": 200,
+        "unit": "kt",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "navaltech-akula",
+          "wiki-sierra-class"
+        ],
+        "note": "Naval Technology: 200 kt warhead option for the SS-N-16; English Wikipedia (Sierra class) the same."
+      },
+      "diameter_m": {
+        "value": 0.65,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-veter",
+          "wiki-rpk6-rpk7",
+          "navaltech-akula"
+        ]
+      },
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not reliably published. Russian Wikipedia prints \"5,500 kg\" in the warhead-mass field and itself flags the figure as needing verification."
+      },
+      "length_m": {
+        "value": 11,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-veter"
+        ],
+        "note": "Russian Wikipedia only."
+      },
+      "ioc_year": {
+        "value": 1984,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-veter",
+          "wiki-rpk6-rpk7",
+          "navalenc-akula"
+        ]
+      },
+      "status": "limited service",
+      "carried_by": [
+        "RU_SSGN_OSCAR",
+        "RU_SSN_AKULA",
+        "RU_SSN_VICTOR3",
+        "RU_SSN_SIERRA"
+      ],
+      "notes": "The longest-ranged ASW weapon the Soviet Navy fielded: twice the reach of Vodopad, usable only from the 650 mm tubes of third-generation boats - Akula (4 tubes, 12 x 650 mm weapons), Oscar II (2 tubes), Victor III (2 tubes) and Sierra I (RussianShips.info). It was built to let a submarine kill another submarine, or a surface group's ASW pickets, at ranges where only a nuclear charge compensates for stale targeting. With tactical nuclear weapons held ashore since the early 1990s its practical value in a conventional fight is small: a UMGT-1 delivered by an unguided ballistic rocket to a 100 km datum will rarely land within its 1.5 km acquisition radius unless a cooperating aircraft or ship is holding the contact. STATUS: no production since the Soviet era is reported; the 650 mm tube was dropped from all later designs (Sierra II, Yasen, Borei), and its other user, the 65-76 torpedo, was withdrawn after Kursk. \"limited service\" means a legacy weapon that may still be in the magazines of the few active Akulas and Oscar IIs; a simulation should treat a Veter load as a scenario option and, if it is given the nuclear payload, as a tactical-nuclear-release case. Naval Encyclopedia says up to twelve could be carried by an Akula (i.e. the whole 650 mm load). RU_SSN_SIERRA is included for the Project 945 (Sierra I) hulls only: RussianShips.info lists 4 x 650 mm tubes with \"URPK-7 Veter (86R, 88R)\" for Project 945 and states the 650 mm tubes are not on Project 945A (Sierra II).",
+      "sources": [
+        "wiki-ru-veter",
+        "wiki-rpk6-rpk7",
+        "navaltech-akula",
+        "navalenc-akula",
+        "navaltech-neustrashimy",
+        "nti-cns-949a-2011",
+        "wiki-rpk2-vyuga",
+        "wiki-sierra-class",
+        "wiki-akula-class",
+        "navweaps-ru-torp-postwwii",
+        "wiki-ru-umgt1",
+        "russianships-pr971",
+        "russianships-pr949",
+        "russianships-pr671rtm",
+        "russianships-pr945"
+      ]
+    },
+    {
+      "id": "RU_ASW_RPK2",
+      "country": "RU",
+      "category": "ASW_MISSILE",
+      "designation": "RPK-2 Vyuga (81R), 533 mm tube-launched nuclear ASW rocket",
+      "nato_name": "SS-N-15 Starfish",
+      "display_name": "RPK-2 Vyuga (SS-N-15 Starfish)",
+      "export_name": null,
+      "variants_note": "First-generation Soviet submarine-launched ASW rocket (the SUBROC analogue): developed 1960-69 by OKB-9 (F. F. Petrov) and OKB-8 (L. V. Lyulyev), 21 test launches of the 533 mm round 1965-67, state trials May-July 1968, adopted 4 August 1969. A 650 mm version was tested (four launches) but the 650 mm requirement was eventually met by the RPK-7 Veter. Russian-language sources describe the 81R as nuclear-only with no homing payload; the \"Type 40 torpedo\" alternative that Western references attach to the SS-N-15 belongs to its successor, the RPK-6 Vodopad (RU_ASW_RPK6), whose 83R/84R rounds use the same tubes. English Wikipedia also lists payload codes \"82R torpedo / 90R nuclear depth charge\", which conflict with Russian usage (90R is the RPK-8 rocket); they are not adopted here.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": 42,
+        "unit": "km",
+        "min": 35,
+        "max": 45,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-ru-vyuga",
+          "wiki-rpk2-vyuga",
+          "navaltech-akula",
+          "navalenc-akula"
+        ],
+        "note": "Russian Wikipedia: 10-42 km engagement envelope. English Wikipedia and Naval Encyclopedia: 35-45 km; Naval Technology: \"target range of 45 km\"."
+      },
+      "min_range_km": {
+        "value": 10,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-ru-vyuga"
+        ],
+        "note": "Russian Wikipedia only (lower limit of the 10-42 km envelope) - consistent with keeping the launching boat clear of its own nuclear burst."
+      },
+      "speed_mach": {
+        "value": 0.9,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-rpk2-vyuga",
+          "navalenc-akula"
+        ],
+        "note": "Mach 0.9 per English Wikipedia and Naval Encyclopedia (C-grade sources only)."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "note": "Fired from a 533 mm torpedo tube, solid-rocket motor ignites underwater, the missile leaves the water and flies a ballistic path on inertial guidance; the warhead re-enters the water and detonates at a preset depth."
+      },
+      "guidance": {
+        "midcourse": "inertial; no homing and no command update",
+        "terminal": "none - area effect of a nuclear depth charge compensates for delivery error",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No seeker."
+        },
+        "datalink": false,
+        "note": "Russian Wikipedia is explicit that the missile had neither homing nor external tele-control and relied on a large-radius nuclear warhead."
+      },
+      "payload": "nuclear depth charge (no conventional or torpedo payload in Russian-language sources)",
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Nuclear payload; no conventional warhead. The \"2,445 kg\" that English Wikipedia prints as warhead weight is the launch mass of the whole missile in Russian Wikipedia."
+      },
+      "warhead_type": "nuclear depth charge",
+      "nuclear_yield_kt": {
+        "value": 200,
+        "unit": "kt",
+        "min": 5,
+        "max": 200,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "navaltech-akula",
+          "wiki-rpk2-vyuga"
+        ],
+        "note": "Naval Technology and English Wikipedia: up to 200 kt; English Wikipedia's infobox also says \"5 kt or more\". Yield is not stated in Russian Wikipedia. Treat as an unverified Western estimate."
+      },
+      "diameter_m": {
+        "value": 0.533,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-vyuga",
+          "astronautix-81r",
+          "wiki-rpk2-vyuga"
+        ]
+      },
+      "launch_weight_kg": {
+        "value": 2445,
+        "unit": "kg",
+        "min": 1800,
+        "max": 2445,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-vyuga",
+          "astronautix-81r"
+        ],
+        "note": "Russian Wikipedia 2,445 kg; Encyclopedia Astronautica 1,800 kg. Unresolved."
+      },
+      "length_m": {
+        "value": 8.14,
+        "unit": "m",
+        "min": 6.49,
+        "max": 8.14,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-vyuga",
+          "astronautix-81r"
+        ],
+        "note": "Russian Wikipedia 8,140 mm; Encyclopedia Astronautica 6.49 m. Unresolved."
+      },
+      "ioc_year": {
+        "value": 1969,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-vyuga",
+          "wiki-rpk2-vyuga",
+          "astronautix-81r"
+        ]
+      },
+      "status": "limited service",
+      "carried_by": [
+        "RU_SSN_VICTOR3",
+        "RU_SSGN_OSCAR",
+        "RU_SSN_AKULA"
+      ],
+      "notes": "ROSTER NOTE: this is a nuclear-only weapon of 1969 vintage and should not be available in a conventional scenario. Both Wikipedias still mark it \"in service\" and RussianShips.info lists \"RPK-2 Vyuga (81R)\" in the Victor III weapon list, but its original carriers (Projects 705 Alfa, 671V/RT Victor I/II, 661 Papa) are long gone, Russian naval tactical nuclear weapons have been stored ashore since the early 1990s, and on the surviving third-generation boats the same tubes take the dual-payload RPK-6 Vodopad. \"limited service\" is therefore the most generous reading; \"retired in practice\" is equally defensible, and no source opened here documents a formal withdrawal date. Western references (Naval Technology on Akula, CNS/NTI on Oscar II, English Wikipedia on many classes) habitually label any 533 mm tube-launched Russian ASW missile \"SS-N-15 Starfish\" with a \"200 kt warhead or Type 40 torpedo\" - in most of those cases the weapon actually meant is Vodopad. For simulation: if a scenario authorises tactical nuclear release, model Vyuga as an unguided ballistic rocket delivering a nuclear depth charge to a 10-42 km datum, with lethality set by the burst rather than by delivery accuracy; otherwise give the carrying boats Vodopad (RU_ASW_RPK6) instead. carried_by: Victor III (RussianShips.info lists \"RPK-2 Vyuga (81R)\"; Russian Wikipedia lists 671RTM(K)), Akula (Russian Wikipedia lists Project 971 \"Shchuka-B\" among the equipped projects; added after the 2026-12-08 audit), and Oscar II (retained at low confidence: supported only by a CNS/NTI sheet using the generic \"SS-N-15\" label, which may mean Vodopad; Russian Wikipedia does not list Project 949 among Vyuga carriers).",
+      "sources": [
+        "wiki-ru-vyuga",
+        "wiki-rpk2-vyuga",
+        "astronautix-81r",
+        "navaltech-akula",
+        "navalenc-akula",
+        "nti-cns-949a-2011",
+        "wiki-ru-veter",
+        "wiki-akula-class",
+        "russianships-pr671rtm"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "navweaps-ru-torp-postwwii",
+      "title": "Russia / USSR Post-World War II Torpedoes",
+      "publisher": "NavWeaps",
+      "url": "http://www.navweaps.com/Weapons/WTRussian_post-WWII.php",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-type53-torpedo",
+      "title": "Type 53 torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_53_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-53-65",
+      "title": "53-65 (torpedo) [Russian-language article, reached via the 53-65К title]",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/53-65К",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-uset80",
+      "title": "УСЭТ-80 (USET-80)",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/УСЭТ-80",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "techinsider-fizik-2023",
+      "title": "Grozny weapon: how the elusive and deadly Russian Fizik torpedo works (in Russian)",
+      "publisher": "TechInsider (formerly Popular Mechanics Russia)",
+      "url": "https://www.techinsider.ru/weapon/377092-torpeda-fizik-skrytnaya-i-smertonosnaya/",
+      "published": "2023-06-23",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-ugst",
+      "title": "Физик (торпеда) - UGST universal deep-water homing torpedo",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/Физик_(торпеда)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-futlyar",
+      "title": "Futlyar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Futlyar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "dfnc-fizik2-2017",
+      "title": "New torpedo Fizik-2 accepted into service with the Russian fleet (in Russian; relays Izvestia of 12 July 2017)",
+      "publisher": "DFNC.ru",
+      "url": "https://dfnc.ru/c106-technika/novaya-torpeda-fizik-2-prinyata-na-vooruzhenie-rossijskogo-flota/",
+      "published": "2017-07-14",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "tass-futlyar-2016",
+      "title": "Russian Navy to receive advanced Futlyar torpedoes",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/883900",
+      "published": "2016-06-22",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-futlyar-2017",
+      "title": "Improved UGST / Fizik Torpedo 'Futlyar' to Enter Russian Navy Service in 2018",
+      "publisher": "Army Recognition / Navy Recognition (relaying TASS)",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2017/improved-ugst-fizik-torpedo-futlyar-to-enter-russian-navy-service-in-2018",
+      "published": "2017",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "spsnaval-underwater-strike-2014",
+      "title": "Underwater Strike (marketing feature on Rosoboronexport underwater weapons, SP's Naval Forces issue 06-2014)",
+      "publisher": "SP's Naval Forces",
+      "url": "http://www.spsnavalforces.com/story/?id=359",
+      "published": "2014-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "hisutton-pr885-severodvinsk",
+      "title": "Pr.885 Severodvinsk class (Yasen)",
+      "publisher": "Covert Shores / H I Sutton",
+      "url": "https://hisutton.com/Pr885_Severodvinsk_Class.html",
+      "published": "2018-10-13",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-type65-torpedo",
+      "title": "Type 65 torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_65_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-65-76",
+      "title": "Торпеда «Кит» (65-76 Kit torpedo)",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/65-76",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "ria-kit-2018",
+      "title": "Russian 'Kit' can sink an enemy aircraft carrier single-handed (in Russian; quotes Gidropribor's Gleb Tikhonov)",
+      "publisher": "RIA Novosti",
+      "url": "https://ria.ru/arms/20180325/1517217656.html",
+      "published": "2018-03-25",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-ru-test71",
+      "title": "ТЭСТ-71 (TEST-71)",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/ТЭСТ-71",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-va111-shkval",
+      "title": "VA-111 Shkval",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/VA-111_Shkval",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-shkval",
+      "title": "Шквал (скоростная подводная ракета)",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/Шквал_(скоростная_подводная_ракета)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "armyrec-khishchnik-2017",
+      "title": "Russia developing Khishchnik high-speed torpedo to replace VA-111 Shkval supercavitating torpedo",
+      "publisher": "Army Recognition / Navy Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2017/russia-developing-khishchnik-high-speed-torpedo-to-replace-va-111-shkval-supercavitating-torpedo",
+      "published": "2017-01-16",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-supercavitating-2017",
+      "title": "The allure of supercavitating torpedoes",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/features/featurethe-allure-of-supercavitating-torpedoes-5838643/",
+      "published": "2017-06-19",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "flot-shakhidzhanov-underwater-rockets",
+      "title": "Подводные ракеты (Underwater rockets), by E. S. Shakhidzhanov of GNPP Region",
+      "publisher": "Mil.Press FLOT (flot.com)",
+      "url": "http://flot.com/science/sor8.htm",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-ru-paketnk",
+      "title": "Пакет-НК (Paket-NK)",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/Пакет-НК",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-steregushchiy-class",
+      "title": "Steregushchiy-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steregushchiy-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-paketnk",
+      "title": "Paket-NK",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paket-NK",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "armyrec-paket-boiky-2015",
+      "title": "Live Paket-NK Torpedo Launched from Russian Navy Corvette Boiky During ASW Exercise",
+      "publisher": "Army Recognition / Navy Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2015/live-paket-nk-torpedo-launched-from-russian-navy-corvette-boiky-during-asw-exercise",
+      "published": "2015-07-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-paket-2019",
+      "title": "Russian surface vessels to receive Paket-NK anti-submarine weapons",
+      "publisher": "Army Recognition / Navy Recognition (relaying TASS)",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2019/russian-surface-vessels-to-receive-new-anti-submarine-weapons",
+      "published": "2019-06-17",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milpress-sub-antitorpedo-2015",
+      "title": "Russia to Equip Subs with Anti-Torpedoes",
+      "publisher": "Mil.Press Today (mil.today)",
+      "url": "http://mil.today/2015/Armament2/",
+      "published": "2015-11-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-apr3",
+      "title": "APR-3 \"Oryol-M\" anti-submarine missile (table for APR-2E / APR-3E / APR-3ME)",
+      "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+      "url": "https://en.missilery.info/missile/apr3",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-apr3e",
+      "title": "APR-3E torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/APR-3E_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-apr3",
+      "title": "АПР-3 (APR-3)",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/АПР-3",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "tass-apr3m-2019",
+      "title": "Russia launches serial production of anti-submarine warfare missile",
+      "publisher": "TASS",
+      "url": "https://tass.com/defense/1057909",
+      "published": "2019-05-13",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-ru-umgt1",
+      "title": "УМГТ-1 (UMGT-1)",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/УМГТ-1",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kamov-ka27",
+      "title": "Kamov Ka-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-27",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-vodopad",
+      "title": "Водопад (ракетный комплекс) - RPK-6M Vodopad",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/Водопад_(ракетный_комплекс)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-veter",
+      "title": "Ветер (ракетный комплекс) - RPK-7 Veter",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/Ветер_(ракетный_комплекс)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-rpk6-rpk7",
+      "title": "RPK-6 Vodopad/RPK-7 Veter",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RPK-6_Vodopad/RPK-7_Veter",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-rpk2-vyuga",
+      "title": "RPK-2 Vyuga",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RPK-2_Vyuga",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-vyuga",
+      "title": "Вьюга (ракетный комплекс) - RPK-2 Vyuga",
+      "publisher": "Wikipedia (ru)",
+      "url": "https://ru.wikipedia.org/wiki/Вьюга_(ракетный_комплекс)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "astronautix-81r",
+      "title": "81R",
+      "publisher": "Encyclopedia Astronautica",
+      "url": "http://www.astronautix.com/8/81r.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-akula",
+      "title": "Akula Class (Project 971 / 971U) nuclear-powered attack submarine",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/akula/",
+      "published": "2001-01-11",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-neustrashimy",
+      "title": "Neustrashimy Class frigate",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/neustrashimy/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navalenc-akula",
+      "title": "Akula class submarines (Project 971 Shchuka-B)",
+      "publisher": "Naval Encyclopedia",
+      "url": "https://naval-encyclopedia.com/cold-war/ussr/akula-class-submarine.php",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "nti-cns-949a-2011",
+      "title": "Project 949A Antey (Oscar II) data sheet",
+      "publisher": "James Martin Center for Nonproliferation Studies for the Nuclear Threat Initiative",
+      "url": "https://www.nti.org/media/pdfs/project_949A_antey_oscarII_1.pdf",
+      "published": "2011-06",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-akula-class",
+      "title": "Akula-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Akula-class_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sierra-class",
+      "title": "Sierra-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sierra-class_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-udaloy-class",
+      "title": "Udaloy-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Udaloy-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr971",
+      "title": "Project 971 Shchuka-B (Akula) attack submarines",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_971.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr949",
+      "title": "Project 949 / 949A (Oscar) cruise-missile submarines",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_949.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr671rtm",
+      "title": "Project 671RTM / 671RTMK (Victor III) attack submarines",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_671rtm.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr945",
+      "title": "Project 945 / 945A (Sierra) attack submarines",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_945.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr877",
+      "title": "Project 877 / 636 (Kilo) diesel-electric submarines",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_877.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr885",
+      "title": "Project 885 / 08851 (Yasen) cruise-missile submarines",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_885.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr955",
+      "title": "Project 955 / 955A (Borey) ballistic-missile submarines",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_955.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr667bdrm",
+      "title": "Project 667BDRM (Delta IV) ballistic-missile submarines",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_667bdrm.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-11540",
+      "title": "Project 11540 (Neustrashimy) frigates",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_11540.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-1144",
+      "title": "Project 1144 / 11442 (Kirov) nuclear cruisers",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_1144.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-1155",
+      "title": "Project 1155 / 11551 (Udaloy) large ASW ships",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_1155.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-956",
+      "title": "Project 956 (Sovremenny) destroyers",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_956.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-11356",
+      "title": "Project 11356 (Talwar / Admiral Grigorovich) frigates",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_11356.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-1124",
+      "title": "Project 1124 / 1124M (Grisha) small ASW ships",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_1124.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-1135",
+      "title": "Project 1135 (Krivak) frigates",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_1135.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-20380",
+      "title": "Project 20380 / 20385 (Steregushchiy / Gremyashchiy) corvettes",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_20380.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-project-22350",
+      "title": "Project 22350 (Admiral Gorshkov) frigates",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_22350.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "www1-velikie-luki-trials-2024",
+      "title": "Submarine Velikiye Luki with the support of ships and aircraft of the Baltic Fleet continues factory sea trials",
+      "publisher": "www1.ru (citing Admiralty Shipyards press service)",
+      "url": "https://www1.ru/en/news/2024/07/01/podvodnaia-lodka-velikie-luki-pri-podderzke-korablei-i-aviacii-baltiiskogo-flota-prodolzaet-zavodsk.html",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "militarnyi-improved-kilo-2026",
+      "title": "Improved Kilo-Class Submarines: an Export Project that Has Become a Mainstay of the Russian Navy",
+      "publisher": "Militarnyi",
+      "url": "https://militarnyi.com/en/articles/improved-kilo-class-submarines-an-export-project-that-has-become-a-mainstay-of-the-russian-navy/",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-pr677",
+      "title": "Project 677 (Lada) diesel-electric submarines",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_677.htm",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "C"
+    }
+  ]
+}

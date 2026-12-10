@@ -1,0 +1,991 @@
+{
+  "country": "RU",
+  "category": "visual",
+  "generated": "2026-12-08",
+  "entries": [
+    {
+      "platform_id": "RU_CV_KUZNETSOV",
+      "silhouette": "Very long, flat-topped carrier profile with a bow ski-jump rising at the forward end and a single tall, blocky island set amidships on the starboard side. Unlike US carriers the bow is not open: the ski-jump ramp fills the forward end of the deck. The hull is about 305 m overall with a flight deck beam of about 72 m. Modelled state (8 Dec 2026): non-operational, alongside the 35th Ship Repair Plant quay in Murmansk; no aircraft embarked.",
+      "hull": "Hull derived from the Kiev class but longer and wider (Wikipedia). The angled landing deck overhangs the port side (sponson shapes not described in sources opened - model from photographs). Ski-jump at the bow: 12 degrees per Naval Technology (Wikipedia gives 14 degrees but flags it as contradictory) - model 12.",
+      "superstructure": "Single starboard island amidships, sitting between the two starboard deck-edge aircraft elevators (one forward, one aft of the island). The boiler uptake is incorporated in the island block; the ship is notorious for a heavy black mazut smoke plume when steaming (Wikipedia).",
+      "masts_and_sensors": "Island carries the D/E-band air/surface acquisition radar (described as passive phased array), F-band surface search, G/H-band flight-control, I-band navigation radars and the K-band directors of the eight Kashtan mounts (Naval Technology, Wikipedia). Many references identify large fixed flat-panel faces on the island as the Mars-Passat array; sources disagree whether that system was ever operational, so model the panels as present but treat their function as uncertain.",
+      "weapons_layout": "Twelve P-700 Granit vertical launchers under flush hatches in the forward flight deck (caveat: Wikipedia reports they were \"reportedly removed\" in the late 2000s to enlarge the hangar, but says it was never clear they actually were; the flush hatch covers remain the visible feature either way), just aft of the ski-jump (Wikipedia gives both \"just aft of\" and \"just before\" the ramp). 24 Kinzhal (3K95) under-deck launchers, 8 Kashtan CIWS mounts and 6 AK-630 mounts around the deck edges; positions are not given in sources opened - place them in deck-edge sponsons and on island/hull corners after checking photographs. RBU-12000 ASW rocket launchers are also listed.",
+      "aviation_facilities": "Angled landing deck with arresting wires (count not published in sources opened); three fixed-wing launch positions feeding the ski-jump (Wikipedia caption); two starboard deck-edge elevators; flight deck area about 14,700 m2 (Naval Technology). Air wing when last active: Su-33 and MiG-29K fighters plus Ka-27 family helicopters - none aboard in the modelled state.",
+      "paint": {
+        "hull": "Medium-dark Russian navy grey overall, same as superstructure.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#4f5559",
+        "deck": "Flight deck in a dark sea grey (modeller guides suggest RAF Dark Sea Grey / FS 36118 for fixed-wing decks); non-aviation weather decks in dark brown.",
+        "boot_topping": "Flat black band at the waterline.",
+        "waterline_and_antifouling": "Hull red below the boot topping.",
+        "pennant_style": "White bow number 063 (Wikipedia). Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Flight deck centre-line, angled-deck and landing-spot markings; exact pattern not documented in sources opened - use photographs. Russian Navy St Andrew ensign at the stern when commissioned.",
+        "weathering": "Expect heavy weathering: the ship has not sailed since 2017, suffered a crane strike that holed the flight deck (October 2018 PD-50 dock sinking) and serious fires in December 2019 and December 2022 (Wikipedia). Patchy primer, rust runs and repair scaffolding are plausible in a laid-up state; check dated imagery. Rust streaking from hawse pipes, scuppers and deck edges is common in photographs of Russian ships (modeller testimony); heavier on older, long-laid-up hulls.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Bow ski-jump (12 deg) with flush Granit missile hatch covers just aft of it (tubes reportedly removed late 2000s - unconfirmed)",
+        "Single starboard island between two deck-edge elevators",
+        "Heavy black funnel smoke when underway",
+        "Large flat panel faces on the island"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "CN_CV_LIAONING",
+          "tell": "Liaoning (ex-Varyag, same design) has no Granit hatches - the launcher bay was removed to enlarge the hangar - and carries Type 1130 CIWS and HQ-10 launchers instead of Kashtan; PLA Navy markings and different island fit."
+        },
+        {
+          "platform_id": "CN_CV_SHANDONG",
+          "tell": "Shandong is slightly longer and wider with a visibly smaller island and a fixed 3-D phased array on it."
+        }
+      ],
+      "key_proportions": "Length-to-beam about 305:72 (approx 4.2:1) using Wikipedia overall figures; island sits roughly mid-length on the starboard edge. Ratios are estimates from published dimensions.",
+      "reference_pages": [
+        "wiki-kuznetsov-ship",
+        "navtech-kuznetsov",
+        "erickson-oni-ru-2022"
+      ],
+      "sources": [
+        "wiki-kuznetsov-ship",
+        "wiki-kuznetsov-class",
+        "navtech-kuznetsov",
+        "www1-kuznetsov-2026",
+        "finescale-paint-guide",
+        "finescale-soviet-colour",
+        "navalnews-ru-blacksea-paint"
+      ]
+    },
+    {
+      "platform_id": "RU_CGN_KIROV",
+      "silhouette": "Huge (about 252 m) cruiser with a long, raised and sharply pointed clipper forecastle that looks almost bare because the main missile battery is under the weather deck, a tall stepped central superstructure with massive fore and aft masts carrying large air-search antennas, and a long low quarterdeck ending in a rounded stern with a helicopter pad. Modelled ship: Pyotr Velikiy (099), laid up since autumn 2022; modernisation to Nakhimov standard cancelled October 2026 (Wikipedia).",
+      "hull": "Raised, sharp clipper bow with bulwarks; long straight midbody; lower stern deck ending in a rounded semi-transom (Naval Encyclopedia). Beam 28.5 m, length about 252 m (Wikipedia).",
+      "superstructure": "Tall stepped superstructure rising to a large bridge, with a second large block aft supporting the main mast; the quarterdeck is long and largely clear.",
+      "masts_and_sensors": "Foremast: Voskhod MR-800 Top Pair back-to-back 3-D search antenna plus Palm Frond navigation radars. Mainmast: Fregat MR-710 Top Plate. S-300F directors: on Pyotr Velikiy the forward Top Dome is replaced by a Tomb Stone passive phased array (S-300FM), with the aft Top Dome retained (Wikipedia class page). Also two Cross Sword (Kinzhal) directors, two Hot Flash/Hot Spot (Kortik) and a Kite Screech (AK-130) director (Wikipedia). Model the forward director as a Tomb Stone flat phased-array panel and the aft one as a large radome-covered Top Dome dish (earlier Kirov-class ships carried two Top Domes). Verify exact mounting on photographs.",
+      "weapons_layout": "Forecastle: bow RBU-12000 launcher; flush hatches for 12 S-300F rotary launchers (8 rounds each) and 20 under-deck Granit tubes angled at about 60 degrees; Kinzhal hatches: sources disagree on Pyotr Velikiy - the ship page gives 16 launchers (128 missiles), the class-page infobox gives 8 x 8 installed with space reserved for 128; model 8 to 16 launchers and confirm hatch count on overhead photographs. Six Kortik combined gun/missile mounts, four of them on the aft superstructure (Naval Encyclopedia). Single twin AK-130 turret aft. RBU-1000 ASW rocket launchers aft (class-page infobox 2 x 6 RBU-1000; the Pyotr Velikiy page lists 1 x RBU-1000) - exact positions not stated, check photographs. Ten 533 mm torpedo/ASW tubes (Wikipedia; positions not given). The exact fore-aft order of the S-300F, Granit and Kinzhal hatch fields is not stated in sources opened - take it from overhead photographs.",
+      "aviation_facilities": "Stern landing pad with a lift just forward of it to an under-deck hangar for 2-3 Ka-27 (sources say two or up to three).",
+      "paint": {
+        "hull": "Russian navy medium-dark grey overall.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#4b3d33",
+        "deck": "Dark brown/red-brown weather decks; helicopter pad grey.",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White 099 on the bow (Wikipedia; earlier 183). Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Helipad circle/markings aft; Northern Fleet flagship ensigns when active.",
+        "weathering": "Laid up since 2022: expect faded grey, rust streaks at the hawse pipes and deck edges. Rust streaking from hawse pipes, scuppers and deck edges is common in photographs of Russian ships (modeller testimony); heavier on older, long-laid-up hulls.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Size: by far the largest surface combatant apart from the carrier",
+        "Bare-looking forecastle covered in flush circular/square hatches",
+        "Twin heavy masts with Top Pair forward and Top Plate aft",
+        "Single twin 130 mm turret aft, stern helipad with lift"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "RU_CGN_KIROV_MOD",
+          "tell": "Admiral Nakhimov has rectangular UKSK hatch blocks in place of the Granit field, Pantsir-M mounts (three per side) and a single-barrel 130 mm A-192M instead of the twin AK-130."
+        },
+        {
+          "platform_id": "RU_CG_SLAVA",
+          "tell": "Slava is ~65 m shorter and shows 16 large exposed missile tubes flanking the superstructure; Kirov hides its anti-ship missiles under the forecastle."
+        }
+      ],
+      "key_proportions": "Length-to-beam approx 252:28.5 (about 8.8:1) from Wikipedia figures. Estimate.",
+      "reference_pages": [
+        "wiki-pyotr-velikiy",
+        "wiki-kirov-class",
+        "erickson-oni-ru-2022"
+      ],
+      "sources": [
+        "wiki-kirov-class",
+        "wiki-pyotr-velikiy",
+        "navenc-kirov",
+        "finescale-paint-guide",
+        "finescale-soviet-colour"
+      ]
+    },
+    {
+      "platform_id": "RU_CGN_KIROV_MOD",
+      "silhouette": "Same 251-252 m hull, forecastle profile, stepped superstructure and twin-mast silhouette as the Kirov class; the obvious differences are on deck - the old Granit and S-300F hatch fields replaced by VLS modules, a new single-barrel 130 mm gun, and Pantsir-M mounts along both sides. Ship: Admiral Nakhimov (080), on post-modernisation trials since August 2025, acceptance not confirmed as of December 2026.",
+      "hull": "Unchanged late-Soviet hull form (Army Recognition: hull, propulsion and dimensions follow the original design; not a low-observable design).",
+      "superstructure": "Original stepped superstructure retained; new radar and fire-control equipment fitted but not identified in sources opened.",
+      "masts_and_sensors": "\"At least some new radar systems\" (The War Zone); Fort-M air defence implies a Fort-M director. Specific radar types and positions are not public in sources opened - model from 2025-2026 trials photographs and flag as provisional.",
+      "weapons_layout": "Ten UKSK launch modules with 80 universal cells in the former Granit farm (Army Recognition); 96 Fort-M long-range SAM cells; six Pantsir-M combined gun/missile mounts, three on each side (The War Zone - eight were planned); AK-192M 130 mm single-barrel gun replacing the twin AK-130 (The War Zone). Paket-NK/Otvet ASW also reported.",
+      "aviation_facilities": "As Kirov: stern pad, lift and under-deck hangar.",
+      "paint": {
+        "hull": "Fresh Russian navy grey after the refit; a 2017 image showed the stripped hull in green and red primer (The War Zone).",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#4b3d33",
+        "deck": "Dark brown weather decks (class practice; not confirmed for the refit).",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White 080 on the bow. Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Helipad markings aft.",
+        "weathering": "Freshly refitted: clean paint, light weathering - the cleanest large Russian hull in 2025-2026 imagery.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Rectangular UKSK hatch groups where the Granit field was",
+        "Three Pantsir-M mounts per side",
+        "Single-barrel 130 mm A-192M gun",
+        "Clean new paint compared with Pyotr Velikiy"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "RU_CGN_KIROV",
+          "tell": "Pyotr Velikiy keeps the twin AK-130, the Granit hatch field and Kortik mounts, and in 2026 looks weathered and laid up."
+        }
+      ],
+      "key_proportions": "As Kirov (about 8.8:1 length-to-beam). Estimate.",
+      "reference_pages": [
+        "twz-nakhimov-2025",
+        "armyrec-nakhimov-2026"
+      ],
+      "sources": [
+        "twz-nakhimov-2025",
+        "armyrec-nakhimov-2026",
+        "wiki-kirov-class",
+        "finescale-paint-guide"
+      ]
+    },
+    {
+      "platform_id": "RU_CG_SLAVA",
+      "silhouette": "186 m cruiser with a long flared forecastle carrying a twin 130 mm turret, a tall pyramidal foremast and mainmast, and the class signature: sixteen huge P-1000 Vulkan launch tubes in paired ramps along both sides of the superstructure, fixed facing forward at a shallow elevation (sources disagree: Wikipedia's list of Russian Navy cruisers says about 15 degrees, a GlobalMilitary page seen only in a search snippet says 8 degrees; no authoritative figure found - estimate the angle from photographs, roughly 8-15 degrees). A separate aft island holds the hangar and the Top Dome director; the stern is a lower deck with the helipad. Ships: Marshal Ustinov (055, Northern Fleet) and Varyag (011, Pacific Fleet); Moskva (121) sunk April 2022.",
+      "hull": "Long forecastle with a strongly inclined stem and flared bow; near-flush hull broken aft to a lower ASW-equipped poop (Naval Encyclopedia). 186.4 m x 20.8 m (Wikipedia).",
+      "superstructure": "Three-island arrangement with tower-like pyramidal foremast and mainmast (Naval Encyclopedia); funnel uptakes spread through the midships block; crane behind the funnels for boats; separate aft island with the hangar.",
+      "masts_and_sensors": "Top Pair (MR-800) 3-D search, plus Top Steer (first two ships) or Top Plate (later ships), Top Dome director on top of the aft hangar island, Front Door (anti-ship missile guidance), Pop Group (Osa-M) (Wikipedia; Naval Encyclopedia).",
+      "weapons_layout": "Fore to aft: twin AK-130 on the forecastle; RBU-6000s; sixteen Vulkan tubes in four pairs per side amidships (8 per side); AK-630 mounts (6); S-300F eight 8-round rotary launchers under deck amidships/aft; two Osa-M pop-up launchers; ten 533 mm torpedo tubes in two quintuple mounts behind shutters near the stern (Wikipedia Varyag page).",
+      "aviation_facilities": "Hangar in the aft island for one Ka-27; helipad on the stern deck.",
+      "paint": {
+        "hull": "Russian navy grey.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#4b3d33",
+        "deck": "Dark brown weather decks.",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White 055 (Ustinov) / 011 (Varyag). Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Guards/fleet flagship pennants on Varyag; helipad markings.",
+        "weathering": "Rust streaking from hawse pipes, scuppers and deck edges is common in photographs of Russian ships (modeller testimony); heavier on older, long-laid-up hulls.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Sixteen exposed angled missile tubes flanking the superstructure - unmistakable",
+        "Twin 130 mm turret forward",
+        "Top Dome on the separate aft hangar island"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "RU_CGN_KIROV",
+          "tell": "Kirov is much larger with a bare hatch-covered forecastle and no exposed tube banks."
+        },
+        {
+          "platform_id": "RU_DDG_UDALOY",
+          "tell": "Udaloy has quad launchers only under the bridge wings, twin funnels and twin hangars, and no big tube banks."
+        }
+      ],
+      "key_proportions": "Length-to-beam approx 186.4:20.8 (about 9:1). Tube banks occupy roughly the middle third of the length (estimate from descriptions).",
+      "reference_pages": [
+        "wiki-slava-class",
+        "wiki-varyag-1983",
+        "erickson-oni-ru-2022"
+      ],
+      "sources": [
+        "wiki-slava-class",
+        "wiki-varyag-1983",
+        "navenc-slava",
+        "finescale-paint-guide",
+        "finescale-soviet-colour",
+        "wiki-ru-cruisers-list",
+        "globalmilitary-slava"
+      ]
+    },
+    {
+      "platform_id": "RU_DDG_SOVREMENNY",
+      "silhouette": "156.5 m destroyer with a long clipper bow and S-shaped sheer, twin 130 mm turrets at each end, a tall tower foremast with a large 3-D radar and a Band Stand dome, a single large funnel and a squat aft block with a telescopic hangar. Status: effectively gone from Russian service - Admiral Ushakov (474) decommissioned December 2025; Nastoychivy (610) listed as decommissioned (Wikipedia class page; no year given). Kept for historical/scenario use.",
+      "hull": "Long clipper bow, S-shaped sheer; bulged bow housing the Platina sonar (Naval Encyclopedia).",
+      "superstructure": "Forward island/bridge with tower foremast; amidships torpedo tubes on the weather deck; squat aft block with funnel and sliding (telescopic) hangar next to the mainmast (Naval Encyclopedia).",
+      "masts_and_sensors": "Foremast: Top Steer (MR-710), later Top Plate (MR-760) 3-D radar; Band Stand radome for Mineral target designation; Kite Screech for the 130 mm guns; six Front Dome illuminators for Shtil around the superstructure; Bass Tilt for CIWS (Wikipedia).",
+      "weapons_layout": "Fore to aft: twin AK-130 forward; single-arm Shtil (SA-N-7) launcher on a raised structure behind it; two quadruple Moskit (SS-N-22) launchers either side of the forward island angled about 15 degrees; two twin 533 mm torpedo tubes amidships; four AK-630 on the superstructure corners; telescopic hangar and small helipad; second Shtil launcher aft of the helipad; second twin AK-130 aft; RBU-1000s near the aft SAM (Naval Encyclopedia; Wikipedia).",
+      "aviation_facilities": "Small helipad with telescopic hangar for one Ka-27; helicopter not routinely embarked.",
+      "paint": {
+        "hull": "Russian navy grey.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#3f3229",
+        "deck": "Darker brown weather decks (modeller testimony for Sovremenny).",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White bow number (474, 610). Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Helipad markings.",
+        "weathering": "Rust streaking from hawse pipes, scuppers and deck edges is common in photographs of Russian ships (modeller testimony); heavier on older, long-laid-up hulls. Laid-up hulls show heavy rust.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Twin 130 mm turrets at both ends",
+        "Box Moskit quads alongside the forward island",
+        "Band Stand dome on the foremast",
+        "Single big funnel and telescopic hangar"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "CN_DDG_SOVREMENNY",
+          "tell": "PLA Navy 956EM ships have only one twin 130 mm (forward) and Kashtan or Type 1130/HQ-10 instead of AK-630s; PLAN hull numbers and markings."
+        },
+        {
+          "platform_id": "RU_DDG_UDALOY",
+          "tell": "Udaloy has single 100 mm guns, twin funnels, twin side-by-side hangars and launchers under the bridge wings."
+        }
+      ],
+      "key_proportions": "Length-to-beam approx 156.5:17.2 (about 9.1:1). Estimate.",
+      "reference_pages": [
+        "wiki-sovremenny-class",
+        "navenc-sovremenny"
+      ],
+      "sources": [
+        "wiki-sovremenny-class",
+        "navenc-sovremenny",
+        "finescale-soviet-colour",
+        "finescale-paint-guide"
+      ]
+    },
+    {
+      "platform_id": "RU_DDG_UDALOY",
+      "silhouette": "163 m ASW destroyer: high forecastle with two single 100 mm guns (the second semi-superfiring), quadruple missile launchers tucked under the bridge wings, two large funnels, a tall mainmast with Top Plate, and a broad aft superstructure with two side-by-side hangars over a stern helipad.",
+      "hull": "Large bow sonar fairing (about 5.1 m diameter, about 30 m long) in the prow for Horse Jaw sonar; VDS (Horse Tail) at the stern (Naval Encyclopedia). 163 x 19.3 m (Wikipedia).",
+      "superstructure": "Three superstructure islands in aluminium-magnesium alloy; two funnels with truncated exhausts (Naval Encyclopedia).",
+      "masts_and_sensors": "Fregat-MA Top Plate 3-D radar, Topaz-V Strut Pair, two Cross Sword (Kinzhal) and Hot Flash directors (Wikipedia).",
+      "weapons_layout": "Fore to aft: two single AK-100; two quad URK-5 Rastrub (SS-N-14) launchers under the bridge wings; two quadruple 533 mm torpedo tube mounts (2 x 4, Wikipedia); four AK-630 on the aft superstructure; two RBU-6000; 8 Kinzhal rotary launchers (64 rounds) either side of the aft mast and under the helipad (Naval Encyclopedia; Wikipedia).",
+      "aviation_facilities": "Two semi-recessed hangars side by side for two Ka-27; stern helipad.",
+      "paint": {
+        "hull": "Russian navy grey.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#5a3d2b",
+        "deck": "Brown weather decks with an orange tinge (modeller testimony for Udaloy).",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White bow number - e.g. 626 Vice-Admiral Kulakov, 619 Severomorsk, 605 Admiral Levchenko, 564 Admiral Tributs, 548 Admiral Panteleyev. Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Helipad markings; Guards ensign where awarded.",
+        "weathering": "Rust streaking from hawse pipes, scuppers and deck edges is common in photographs of Russian ships (modeller testimony); heavier on older, long-laid-up hulls.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Two single 100 mm guns forward",
+        "Quad launchers under the bridge wings",
+        "Two funnels",
+        "Twin hangars aft"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "RU_DDG_UDALOY_MOD",
+          "tell": "Marshal Shaposhnikov has one A-190 gun forward with VLS hatches where the second AK-100 was and Kh-35 quad launchers aft of the gun; no Rastrub boxes."
+        },
+        {
+          "platform_id": "RU_DDG_SOVREMENNY",
+          "tell": "Sovremenny has twin 130 mm turrets, one funnel, a telescopic single hangar and Moskit boxes."
+        }
+      ],
+      "key_proportions": "Length-to-beam approx 163:19.3 (about 8.4:1). Estimate.",
+      "reference_pages": [
+        "wiki-udaloy-class",
+        "navenc-udaloy",
+        "erickson-oni-ru-2022"
+      ],
+      "sources": [
+        "wiki-udaloy-class",
+        "navenc-udaloy",
+        "finescale-soviet-colour",
+        "finescale-paint-guide"
+      ]
+    },
+    {
+      "platform_id": "RU_DDG_UDALOY_MOD",
+      "silhouette": "Udaloy hull and superstructure (two funnels, twin hangars aft) but with a rebuilt foredeck: a single A-190 100 mm gun, under-deck 3S14 VLS where one AK-100 was, and Kh-35 (3M24) quad launchers visible aft of the new gun. Ship: Marshal Shaposhnikov (543), Pacific Fleet, reclassified as a frigate 2020.",
+      "hull": "Unchanged Udaloy hull with bow sonar fairing.",
+      "superstructure": "As Udaloy I; Rastrub boxes no longer listed in the armament.",
+      "masts_and_sensors": "Fregat-M and 5P-30N2 Fregat-N2 search radars, Bagira fire control (Wikipedia infobox, undated).",
+      "weapons_layout": "Fore to aft: A-190 100 mm; 16 UKSK cells (two 3S14) under deck in place of an AK-100; two 3S24 quadruple Kh-35/3M24 launchers aft of the gun; 64 Kinzhal cells retained; four AK-630; 2x4 533 mm tubes; two RBU-6000 (Wikipedia).",
+      "aviation_facilities": "Twin hangars, stern helipad (Ka-27).",
+      "paint": {
+        "hull": "Russian navy grey.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#4b3d33",
+        "deck": "Brown weather decks.",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White 543. Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Helipad markings.",
+        "weathering": "Relatively fresh after the 2016-2021 refit. Rust streaking from hawse pipes, scuppers and deck edges is common in photographs of Russian ships (modeller testimony); heavier on older, long-laid-up hulls.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Single A-190 100 mm gun forward in place of the original two AK-100s",
+        "VLS hatches and Kh-35 quads on the foredeck",
+        "No Rastrub boxes"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "RU_DDG_UDALOY",
+          "tell": "Unmodernised Udaloys have two AK-100s and the Rastrub boxes under the bridge wings."
+        }
+      ],
+      "key_proportions": "As Udaloy (about 8.4:1). Estimate.",
+      "reference_pages": [
+        "wiki-shaposhnikov"
+      ],
+      "sources": [
+        "wiki-shaposhnikov",
+        "wiki-udaloy-class",
+        "finescale-paint-guide"
+      ]
+    },
+    {
+      "platform_id": "RU_FFG_GORSHKOV",
+      "silhouette": "135 m flush-decked frigate with a three-island superstructure and a tall tower mast carrying the four-faced Poliment AESA and a Furke rotating radar; faceted reduced-RCS surfaces; single 130 mm gun forward and hangar aft.",
+      "hull": "Flush deck, reduced-RCS hull and superstructure shaping; 135 x 16 m (Army Recognition; Wikipedia).",
+      "superstructure": "Three-island arrangement with tower mast (Army Recognition).",
+      "masts_and_sensors": "Tower mast: 5P-20K Poliment four fixed faces, 5P-27 Furke-4, Monolit surface search, Puma fire control, Pal-N nav radars; two target illuminators on the aft superstructure serving as Palash CIWS directors (Wikipedia Admiral Gorshkov ship page); radar fit per Wikipedia class page and Army Recognition.",
+      "weapons_layout": "A-192M 130 mm forward; two 8-cell 3S14 UKSK (16; RussianShips gives counts only - 3x8 from yard No. 925 - and no placement source was found, so the hatch arrangement is unverified); four 8-cell Redut 3S97 (32); two Palash CIWS; two quad 324 mm Paket tubes; two 14.5 mm MTPU (RussianShips; Wikipedia). Hatch layout to be checked on photographs.",
+      "aviation_facilities": "Hangar and helipad for one Ka-27.",
+      "paint": {
+        "hull": "Russian navy grey.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#4b3d33",
+        "deck": "Dark brown/grey decks; helipad grey.",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White 454 (Gorshkov), 461 (Kasatonov), 456 (Golovko) per RussianShips. Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Helipad markings.",
+        "weathering": "New ships, light weathering.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Four square Poliment faces on a tall tower mast",
+        "130 mm single gun",
+        "Flush deck, faceted superstructure"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "RU_FFG_GRIGOROVICH",
+          "tell": "Grigorovich is smaller (124.8 m), has a 100 mm gun, a rotating Fregat-M2M on a conventional mast and no fixed array faces."
+        },
+        {
+          "platform_id": "RU_FSG_GREMYASHCHIY",
+          "tell": "Gremyashchiy is far smaller (106 m) with a Zaslon integrated mast and 100 mm gun."
+        }
+      ],
+      "key_proportions": "Length-to-beam approx 135:16 (about 8.4:1). Estimate.",
+      "reference_pages": [
+        "russianships-22350",
+        "wiki-gorshkov-class"
+      ],
+      "sources": [
+        "wiki-gorshkov-class",
+        "russianships-22350",
+        "armyrec-22350",
+        "finescale-paint-guide",
+        "wiki-gorshkov-ship"
+      ]
+    },
+    {
+      "platform_id": "RU_FFG_GRIGOROVICH",
+      "silhouette": "124.8 m Talwar-derived frigate with a stealth-styled hull and superstructure, single 100 mm gun on the bow deck, under-deck VLS on the foredeck (exact position not stated in sources opened), a tall mainmast with the Fregat-M2M rotating radar, and a flight deck and hangar aft.",
+      "hull": "Severnoye bureau reduced-signature design (Naval Technology); 124.8 x 15.2 m.",
+      "superstructure": "Talwar-type block superstructure.",
+      "masts_and_sensors": "Fregat-M2M air search, 3Ts-25 surface/target radar, Puma gun fire control, nav radars (RussianShips; Wikipedia).",
+      "weapons_layout": "A-190 100 mm on the bow deck; 8-cell 3S14 under-deck launcher; two 12-cell 3S90M Shtil-1 VLS; RBU-6000; two twin 533 mm tubes; two AK-630M (RussianShips; kchf.ru). Exact order of the VLS groups not stated in sources opened - check photographs.",
+      "aviation_facilities": "Hangar and flight deck for one Ka-27/Ka-31.",
+      "paint": {
+        "hull": "Russian navy grey; in 2023 Admiral Essen and Admiral Makarov were seen with black/very dark bows and sterns as anti-drone deception camouflage (H I Sutton), later reported removed on Essen.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#4b3d33",
+        "deck": "Dark brown/grey decks.",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White 494 (Grigorovich), 490 (Essen), 499 (Makarov) per RussianShips (assigned 10.2017 and 10.2018 respectively); H I Sutton's 2023 camouflage article still calls them 751 (Essen) and 799 (Makarov), their earlier numbers, so 2023-era imagery may show or be captioned with either; Black Sea ships have had numbers painted over. Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Helipad markings.",
+        "weathering": "Moderate; Black Sea ships reported damaged in 2026.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Talwar silhouette",
+        "100 mm gun",
+        "Optional dark-bow/stern deception camouflage"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "RU_FFG_GORSHKOV",
+          "tell": "Gorshkov is larger with Poliment fixed faces and a 130 mm gun."
+        },
+        {
+          "platform_id": "RU_FFG_KRIVAK",
+          "tell": "Krivak has a big quad box on the forecastle and no hangar."
+        }
+      ],
+      "key_proportions": "Length-to-beam approx 124.8:15.2 (about 8.2:1). Estimate.",
+      "reference_pages": [
+        "wiki-grigorovich-class",
+        "hisutton-ru-camo"
+      ],
+      "sources": [
+        "wiki-grigorovich-class",
+        "russianships-11356",
+        "navtech-11356",
+        "kchf-grigorovich",
+        "hisutton-ru-camo",
+        "navalnews-ru-blacksea-paint",
+        "finescale-paint-guide"
+      ]
+    },
+    {
+      "platform_id": "RU_FFG_NEUSTRASHIMY",
+      "silhouette": "129 m frigate with a forecastle break, single 100 mm gun forward, Kinzhal VLS in the bow behind it, a long continuous superstructure covering more than half the length with a single funnel, foremast and mainmast, and a hangar and helipad aft.",
+      "hull": "Bow sonar bulge; characteristic break in the forecastle; high freeboard (Naval Encyclopedia). 129 x 15.6 m (Wikipedia).",
+      "superstructure": "Continuous, more than half of upper-deck length; single funnel (Naval Encyclopedia).",
+      "masts_and_sensors": "Foremast: Pozitiv; mainmast: Fregat-M2/Fregat-MA (Top Plate); Cross Sword and Kite Screech directors (Naval Encyclopedia; Wikipedia).",
+      "weapons_layout": "AK-100 forward; Kinzhal 4x8 in the bow behind the gun; RBU-6000 on the forecastle; six 533 mm tubes in the superstructure; Uran site amidships with transverse launchers on Yaroslav Mudry only; two Kortik/Kashtan either side near the hangar (Naval Encyclopedia; Wikipedia).",
+      "aviation_facilities": "Hangar and helipad for one Ka-27.",
+      "paint": {
+        "hull": "Russian navy grey.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#4b3d33",
+        "deck": "Dark brown decks.",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White 772 (Neustrashimy), 777 (Yaroslav Mudry). Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Helipad markings.",
+        "weathering": "Rust streaking from hawse pipes, scuppers and deck edges is common in photographs of Russian ships (modeller testimony); heavier on older, long-laid-up hulls.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Forecastle break",
+        "Long continuous superstructure with one funnel",
+        "Kinzhal hatches in the bow"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "RU_DDG_UDALOY",
+          "tell": "Udaloy is larger with two funnels and twin hangars."
+        },
+        {
+          "platform_id": "RU_FFG_GRIGOROVICH",
+          "tell": "Grigorovich has stealth faceting and no forecastle break."
+        }
+      ],
+      "key_proportions": "Length-to-beam approx 129:15.6 (about 8.3:1). Estimate.",
+      "reference_pages": [
+        "wiki-neustrashimy-class",
+        "navenc-neustrashimy"
+      ],
+      "sources": [
+        "wiki-neustrashimy-class",
+        "navenc-neustrashimy",
+        "finescale-paint-guide"
+      ]
+    },
+    {
+      "platform_id": "RU_FFG_KRIVAK",
+      "silhouette": "123.5 m frigate with a massive quadruple missile box on the forecastle, central bridge with a lattice mast, blocky funnel and two gun mounts aft (superfiring). No hangar.",
+      "hull": "Bow sonar bulge; rounded transom stern with lower stern deck; 123.5 x 14.1 m (Wikipedia; Naval Encyclopedia).",
+      "superstructure": "Central bridge, blocky funnel, small aft mast (Naval Encyclopedia).",
+      "masts_and_sensors": "Lattice mast with MR-755 Half Plate; two Eye Bowl and two Pop Group directors (Wikipedia; Naval Encyclopedia).",
+      "weapons_layout": "Forecastle quad URK-5 box; two Osa-MA pop-up launchers; RBU-6000s aft of Osa; quad 533 mm tubes either beam aft of the bridge; aft guns: twin 76 mm (Krivak I, Ladny) or single 100 mm AK-100 (Krivak II, Pytlivy).",
+      "aviation_facilities": "None.",
+      "paint": {
+        "hull": "Russian navy grey.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#4b3d33",
+        "deck": "Dark brown decks.",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White 861 (Ladny), 868 (Pytlivy) - unverified: not stated on Wikipedia or kchf.ru ship pages opened; confirm from dated photographs. Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "None special.",
+        "weathering": "Old hulls, heavy weathering likely. Rust streaking from hawse pipes, scuppers and deck edges is common in photographs of Russian ships (modeller testimony); heavier on older, long-laid-up hulls.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Huge quad box on the forecastle",
+        "No hangar",
+        "Two gun mounts aft"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "RU_FFG_GRIGOROVICH",
+          "tell": "Grigorovich has a gun forward, hangar aft and stealth shaping."
+        }
+      ],
+      "key_proportions": "Length-to-beam approx 123.5:14.1 (about 8.8:1). Estimate.",
+      "reference_pages": [
+        "wiki-krivak-class",
+        "navenc-krivak"
+      ],
+      "sources": [
+        "wiki-krivak-class",
+        "navenc-krivak",
+        "finescale-paint-guide"
+      ]
+    },
+    {
+      "platform_id": "RU_FSG_STEREGUSHCHIY",
+      "silhouette": "About 104.5 m corvette with a composite stealth superstructure, 100 mm gun forward, Redut VLS on the bow, a main mast with separate radar shelves, and a hangar aft topped by an aft mast (aft mast on non-Zaslon ships is a photograph-based observation not stated in sources opened - verify). Later units (Aldar Tsydenzhapov onward) have an integrated Zaslon mast.",
+      "hull": "Steel hull, bulbous bow, radar-absorbent material on hull and superstructure (Naval Technology; Baird Maritime).",
+      "superstructure": "Composite superstructure; combined bridge/command centre.",
+      "masts_and_sensors": "Furke-2, Garpun-B/Monument, Puma; Zaslon mast on later ships (Wikipedia; RussianShips).",
+      "weapons_layout": "A-190 100 mm forward; 12-cell Redut on the bow (Kashtan/Kortik on lead ship); 2x4 Uran; two AK-630M; two quad Paket-NK tubes (Wikipedia; RussianShips).",
+      "aviation_facilities": "Hangar and helipad for one Ka-27.",
+      "paint": {
+        "hull": "Russian navy grey.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#4b3d33",
+        "deck": "Grey decks.",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White 550, 531, 532, 545, 333, 335, 339, 343 etc. Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Helipad markings.",
+        "weathering": "Rust streaking from hawse pipes, scuppers and deck edges is common in photographs of Russian ships (modeller testimony); heavier on older, long-laid-up hulls.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Small stealth corvette",
+        "Aft mast over hangar (non-Zaslon ships)"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "RU_FSG_GREMYASHCHIY",
+          "tell": "Gremyashchiy is longer with UKSK forward, Redut aft and no aft mast."
+        }
+      ],
+      "key_proportions": "Length-to-beam approx 104.5:13 (about 8:1). Estimate.",
+      "reference_pages": [
+        "wiki-steregushchiy-class",
+        "russianships-20380"
+      ],
+      "sources": [
+        "wiki-steregushchiy-class",
+        "russianships-20380",
+        "navtech-20380",
+        "baird-merkury",
+        "wiki-gremyashchiy-class",
+        "finescale-paint-guide"
+      ]
+    },
+    {
+      "platform_id": "RU_FSG_GREMYASHCHIY",
+      "silhouette": "106 m corvette with an integrated Zaslon mast, 100 mm gun forward, 8-cell UKSK forward, 16-cell Redut aft at the stern, and a hangar with no aft mast.",
+      "hull": "Steel hull, bulbous bow; 106 x 13 m.",
+      "superstructure": "Composite superstructure.",
+      "masts_and_sensors": "Single integrated mainmast with the Zaslon multifunction AESA (Wikipedia).",
+      "weapons_layout": "A-190 forward; 1x8 UKSK forward; 2x8 Redut aft; two AK-630M; two quad Paket-NK (Wikipedia; RussianShips).",
+      "aviation_facilities": "Hangar and helipad aft for one Ka-27.",
+      "paint": {
+        "hull": "Russian navy grey.",
+        "hull_hex_estimate": "#5e6467",
+        "deck_hex_estimate": "#4b3d33",
+        "deck": "Grey decks.",
+        "boot_topping": "Flat black.",
+        "waterline_and_antifouling": "Hull red.",
+        "pennant_style": "White 337. Large white bow numerals (three digits). The drop-shadow treatment often seen on Russian pennants was not confirmed in any source opened for this file - check reference photographs. Since 2022 Black Sea Fleet ships have had hull numbers painted over (Naval News) and numbers are periodically reassigned, so pennants are an unreliable identifier.",
+        "markings": "Helipad markings.",
+        "weathering": "Light.",
+        "note": "Hex values are eyeball estimates informed by hobby-modelling FS-595 references (FS 36173 hull, FS 30045 deck, FS 37038 boot top, FS 30075 antifouling) and published photographs; they are not official Russian paint specifications. Fleet-to-fleet and ship-to-ship tone varies (dark slate to misty blue-grey) per modeller testimony."
+      },
+      "distinguishing_features": [
+        "Zaslon integrated mast",
+        "No aft mast",
+        "Redut aft"
+      ],
+      "confusable_with": [
+        {
+          "platform_id": "RU_FSG_STEREGUSHCHIY",
+          "tell": "Steregushchiy has Redut on the bow, Uran launchers and (early ships) an aft mast."
+        }
+      ],
+      "key_proportions": "Length-to-beam approx 106:13 (about 8.2:1). Estimate.",
+      "reference_pages": [
+        "wiki-gremyashchiy-class",
+        "russianships-20380"
+      ],
+      "sources": [
+        "wiki-gremyashchiy-class",
+        "russianships-20380",
+        "finescale-paint-guide"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-kuznetsov-ship",
+      "title": "Russian aircraft carrier Admiral Kuznetsov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_aircraft_carrier_Admiral_Kuznetsov",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kuznetsov-class",
+      "title": "Kuznetsov-class aircraft carrier",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kuznetsov-class_aircraft_carrier",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navtech-kuznetsov",
+      "title": "Admiral Kuznetsov aircraft carrier",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/kuznetsov/",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "www1-kuznetsov-2026",
+      "title": "Aircraft Carrier \"Admiral Kuznetsov\" Stalled Motionless in Murmansk",
+      "publisher": "www1.ru",
+      "url": "https://www1.ru/en/news/2026/06/01/avianosec-admiral-kuznecov-zavis-bez-dvizeniia-v-murmanske.html",
+      "published": "2026-06-01",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kirov-class",
+      "title": "Kirov-class battlecruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kirov-class_battlecruiser",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-pyotr-velikiy",
+      "title": "Russian battlecruiser Pyotr Velikiy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_battlecruiser_Pyotr_Velikiy",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navenc-kirov",
+      "title": "Kirov class battlecruisers",
+      "publisher": "Naval Encyclopedia",
+      "url": "https://naval-encyclopedia.com/cold-war/ussr/kirov-class-battlecruisers.php",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-nakhimov-2025",
+      "title": "Russia’s Upgraded Nuclear Battlecruiser Back At Sea After Nearly Three Decades",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/sea/russias-upgraded-nuclear-battlecruiser-back-at-sea-after-nearly-three-decades",
+      "published": "2025-08",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-nakhimov-2026",
+      "title": "Admiral Nakhimov sea trials: Russian nuclear battlecruiser",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/news/navy-news/2026/admiral-nakhimov-sea-trials-russian-nuclear-battlecruiser",
+      "published": "2026",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-slava-class",
+      "title": "Slava-class cruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-varyag-1983",
+      "title": "Russian cruiser Varyag (1983)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_cruiser_Varyag_(1983)",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navenc-slava",
+      "title": "Slava class cruisers",
+      "publisher": "Naval Encyclopedia",
+      "url": "https://naval-encyclopedia.com/cold-war/ussr/slava-class-cruisers.php",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sovremenny-class",
+      "title": "Sovremenny-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sovremenny-class_destroyer",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navenc-sovremenny",
+      "title": "Sovremenny class destroyers",
+      "publisher": "Naval Encyclopedia",
+      "url": "https://naval-encyclopedia.com/cold-war/ussr/sovremenny-class-destroyers.php",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-udaloy-class",
+      "title": "Udaloy-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Udaloy-class_destroyer",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navenc-udaloy",
+      "title": "Udaloy class destroyers",
+      "publisher": "Naval Encyclopedia",
+      "url": "https://naval-encyclopedia.com/cold-war/ussr/udaloy-class-destroyers.php",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-shaposhnikov",
+      "title": "Russian frigate Marshal Shaposhnikov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_frigate_Marshal_Shaposhnikov",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-gorshkov-class",
+      "title": "Admiral Gorshkov-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Admiral_Gorshkov-class_frigate",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-22350",
+      "title": "Project 22350",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_22350.htm",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-22350",
+      "title": "Admiral Gorshkov class frigate Project 22350",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/military-products/navy/frigates/admiral-gorshkov-class-frigate-project-22350",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-grigorovich-class",
+      "title": "Admiral Grigorovich-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Admiral_Grigorovich-class_frigate",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-11356",
+      "title": "Project 11356",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_11356.htm",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-11356",
+      "title": "Project 11356 Admiral Grigorovich-class frigates",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/project-11356-admiral-grigorovich-class-frigates/",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "kchf-grigorovich",
+      "title": "The Project 11356 Admiral Grigorovich",
+      "publisher": "kchf.ru (Black Sea Fleet enthusiast site)",
+      "url": "https://www.kchf.ru/eng/ship/frigates/admiral_grigorovich.htm",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "hisutton-ru-camo",
+      "title": "Russian Navy Deceptive Camouflage",
+      "publisher": "H I Sutton / Covert Shores",
+      "url": "https://hisutton.com/Russian-Navy-Deceptive-Camouflage.html",
+      "published": "2023-07-19",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-ru-blacksea-paint",
+      "title": "Russian Navy Attempts To Disguise Its Most Powerful Warship In Black Sea",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/?p=46172",
+      "published": "2023",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-neustrashimy-class",
+      "title": "Neustrashimy-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Neustrashimy-class_frigate",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navenc-neustrashimy",
+      "title": "Project 11540 Yastreb (Neustrashimy class)",
+      "publisher": "Naval Encyclopedia",
+      "url": "https://naval-encyclopedia.com/cold-war/ussr/neustrashimy-class-frigate.php",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-krivak-class",
+      "title": "Krivak-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Krivak-class_frigate",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navenc-krivak",
+      "title": "Krivak class frigates",
+      "publisher": "Naval Encyclopedia",
+      "url": "https://naval-encyclopedia.com/cold-war/ussr/krivak-class-frigates.php",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-steregushchiy-class",
+      "title": "Steregushchiy-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steregushchiy-class_corvette",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-20380",
+      "title": "Project 20380 / 20385",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_20380.htm",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-20380",
+      "title": "Steregushchy Class Corvettes",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/steregushchy-class/",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "baird-merkury",
+      "title": "Vessel Review: Merkury – Russian Navy corvette optimised for littoral warfare",
+      "publisher": "Baird Maritime",
+      "url": "https://www.bairdmaritime.com/security/naval/naval-ships/vessel-review-merkury-russian-navy-corvette-optimised-for-littoral-warfare",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-gremyashchiy-class",
+      "title": "Gremyashchiy-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gremyashchiy-class_corvette",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "finescale-paint-guide",
+      "title": "Paint Guide for Modern Naval Vessel Models (forum thread)",
+      "publisher": "FineScale Modeler forum",
+      "url": "https://forum.finescale.com/t/paint-guide-for-modern-naval-vessel-models/238289",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "finescale-soviet-colour",
+      "title": "The color for Soviet Ships? (forum thread)",
+      "publisher": "FineScale Modeler forum",
+      "url": "https://forum.finescale.com/t/the-color-for-soviet-ships/245387",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "erickson-oni-ru-2022",
+      "title": "Office of Naval Intelligence details Russia’s Navy (links to ONI 2021 RFN Recognition & Identification Guide)",
+      "publisher": "Andrew S. Erickson",
+      "url": "https://www.andrewerickson.com/2022/03/office-of-naval-intelligence-details-russias-navy-unique-info-set/",
+      "published": "2022-03-05",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-gorshkov-ship",
+      "title": "Russian frigate Admiral Gorshkov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_frigate_Admiral_Gorshkov",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-cruisers-list",
+      "title": "List of Russian Navy cruisers",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Russian_Navy_cruisers",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "globalmilitary-slava",
+      "title": "Slava class cruiser (search-result snippet only; page returned HTTP 403)",
+      "publisher": "GlobalMilitary.net",
+      "url": "https://www.globalmilitary.net/ships/slava",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import { SIDE, DOMAIN, EMCON, ROE, IDENT, NM, KNOT, clamp, Rng } from './constants.js';
+import { weapon } from './weapons.db.js';
 
 /*
  * Signal traffic — the thing that turns a sandbox into a watch.
@@ -23,6 +24,8 @@ import { SIDE, DOMAIN, EMCON, ROE, IDENT, NM, KNOT, clamp, Rng } from './constan
  */
 
 let _sigN = 0;
+/** Start signal numbering again. Called when a world is built. */
+export function resetSignalIds() { _sigN = 0; }
 
 export class Signal {
   constructor(o) {
@@ -150,7 +153,16 @@ export class SignalSystem {
       this._judgeEmconWindow();
       st.emconWindow = null;
     }
-    if (st.coverConvoy && now > st.coverConvoy.until) st.coverConvoy = null;
+    if (st.coverConvoy && now > st.coverConvoy.until) {
+      // The picket comes back when the thirty minutes are up; she used to stay on the barrier.
+      for (const id of st.coverConvoy.unitIds || []) {
+        const u = w.units.find(x => x.id === id && x.alive);
+        if (!u || u.station) continue;
+        w.rejoinScreen?.(u);
+        w.comms.push({ t: now, from: u.name, priority: 'ROUTINE', text: 'Convoy is clear of the area. Rejoining the screen.' });
+      }
+      st.coverConvoy = null;
+    }
     if (st.intelBox && now > st.intelBox.until) {
       st.intelBox = null;
       this.push({
@@ -306,6 +318,10 @@ export class SignalSystem {
   push(o) {
     const w = this.world;
     const s = o instanceof Signal ? o : new Signal({ ...o, opened: w.time });
+    // A drill lets through only the signal kinds it names. The rest are made and dropped unseen,
+    // so whatever asked for one gets an answered signal back and carries on.
+    const allowed = w.scenario.drill?.signals;
+    if (allowed && !allowed.includes(s.kind)) { s.resolved = true; return s; }
     if (s.choices && s.deadline === null) s.deadline = w.time + (o.window || 240);
     // Tell the game a scored decision has opened, so it can give the player real
     // time to answer in — see the SIGNAL_OPENED handler in main.js.
@@ -347,14 +363,18 @@ export class SignalSystem {
         ? `No answer given: ${sig.subject || sig.from}.`
         : `${sig.subject || sig.from} — ordered "${c.label}".`);
     }
+    // Every reply is the task force's answer, so it comes from our own unit the signal is about, or
+    // else from the flag. It used to come from whoever raised the signal or whatever unit it named:
+    // a merchant answered for the task force, and CTF-40 replied "Wilco" to its own order.
+    const replyFrom = sig.unit && sig.unit.side === SIDE.BLUE ? sig.unit.name : 'TF-44 TAO';
     if (expired) {
       this.world.comms.push({
-        t: this.world.time, from: sig.unit ? sig.unit.name : sig.from, priority: 'ROUTINE',
+        t: this.world.time, from: replyFrom, priority: 'ROUTINE',
         text: c && c.onExpire ? c.onExpire : 'No answer from the flag. Proceeding on standing orders.',
       });
     } else if (c && c.reply) {
       this.world.comms.push({
-        t: this.world.time, from: sig.unit ? sig.unit.name : sig.from,
+        t: this.world.time, from: replyFrom,
         priority: 'ROUTINE', text: c.reply,
       });
     }
@@ -371,7 +391,7 @@ export class SignalSystem {
       this.demerit += 1;
       this.push({
         kind: 'EMCON_JUDGE', from: 'CTF-40', priority: 'PRIORITY',
-        text: 'Your radiators were up inside the quiet window. The collection pass is a write-off and the Volsk ESM operators had a free look at you.',
+        text: 'Your radiators were up inside the quiet window. The collection pass is a write-off and the opposing ESM operators had a free look at you.',
       });
     } else {
       this.credit += 1;
@@ -392,7 +412,7 @@ export class SignalSystem {
         };
         this.push({
           kind: 'INTEL_CUE', from: 'CTF-40 INTEL', priority: 'FLASH',
-          text: 'Cued datum on the plot. Emitter consistent with a Volna-class fire control set, thirty-four kilometre uncertainty, good for the next forty-five minutes.',
+          text: `Cued datum on the plot. Emitter consistent with a ${w.scenario.lex?.LEAD || 'hostile cruiser'} fire control set, thirty-four kilometre uncertainty, good for the next forty-five minutes.`,
           pin: { x: this.standing.intelBox.x, z: this.standing.intelBox.z },
         });
       }
@@ -406,16 +426,39 @@ export class SignalSystem {
 
 const blueCombatants = (w) => w.units.filter(u =>
   u.alive && u.side === SIDE.BLUE && !u.isAir && !u.isSub && !u.hvu && !u.cls.softHvu);
+// The escorts that can be sent away. Never the guide: the formation keeps station on her and her
+// waypoints are the force's course, so detaching her to shoulder a trawler took the landing force
+// off to the south-west with her and nobody put it back on track.
+const detachable = (w) => blueCombatants(w).filter(u => u !== w.blueGuide);
 
-function magFraction(u) {
+function magFraction(u, pick = () => true) {
   let worst = 1;
   for (const wd of u.cls.weapons || []) {
     const max = u.magsMax[wd.id] || 1;
-    if (max < 4) continue;
+    if (max < 4 || !pick(wd.id)) continue;
     worst = Math.min(worst, (u.mags[wd.id] || 0) / max);
   }
   return worst;
 }
+
+/**
+ * What a supply ship can hand over alongside: decoys, gun and close-in rounds, sonobuoys.
+ *
+ * NOT missiles. A replenishment used to refill every magazine in twenty minutes, vertical launch
+ * cells included, so a ship that had fired everything was whole again inside one raid cycle and
+ * magazine depth never mattered. The open record is that launch cells are reloaded in port, with
+ * a crane, and that reloading them under way remains experimental; the review of this game against
+ * others in the genre marked the refill as contrary to it. This is a game rule drawn from that
+ * record, not a figure from the database: missiles and torpedoes fired are gone for the sortie.
+ */
+const AT_SEA = new Set(['DECOY', 'GUN', 'CIWS', 'SONOBUOY']);
+export function reloadableAtSea(weaponId) {
+  const d = weapon(weaponId);
+  return !!d && AT_SEA.has(d.category);
+}
+/** The lowest of the stores a supply ship can refill, and the lowest of those it cannot. */
+const storesFraction = (u) => magFraction(u, reloadableAtSea);
+export const missileFraction = (u) => magFraction(u, id => !reloadableAtSea(id));
 
 /** The carrier, if she is still with us. */
 function flattop(w) {
@@ -436,6 +479,15 @@ export const GENERATORS = [
     check(sys, w, now) {
       const cv = flattop(w);
       if (!cv) return null;
+      // Only if nobody has set one. It used to arrive at minute nine describing "two fighters on
+      // alert and a cold deck" after the player had launched the alert pair and was arming ten.
+      // Once it has, the beat is spent: waiting instead let it fire three hours in, after every
+      // aircraft had landed, with the same "cold deck" text.
+      if (cv.deck && cv.deck.frames.some(f => f.state !== 'STOWED' && !(f.state === 'READY' && f.loadout === 'CAP'))) {
+        sys.fired.add('sched:AIRPLAN');
+        sys.cooldown.set('AIRPLAN', now + 1e9);
+        return null;
+      }
       return new Signal({
         kind: 'AIRPLAN', from: 'CTF-40', unit: cv, priority: 'PRIORITY', opened: now,
         subject: 'AIR PLAN FOR THE FORENOON WATCH',
@@ -540,21 +592,23 @@ export const GENERATORS = [
     check(sys, w, now) {
       const oiler = w.units.find(u => u.alive && u.side === SIDE.BLUE && u.cls.softHvu);
       if (!oiler) return null;
-      const cand = blueCombatants(w).find(u => magFraction(u) < 0.34 && !u._rasUntil);
+      // Asked for when the stores a supply ship CAN refill run low. Missiles are not among them.
+      const cand = detachable(w).find(u => storesFraction(u) < 0.34 && !u._rasUntil);
       if (!cand) return null;
+      const missiles = Math.round(missileFraction(cand) * 100);
       return new Signal({
         kind: 'RAS', from: cand.name, unit: cand, priority: 'PRIORITY', opened: now,
         // Thirty-three percent is a request. Eight percent is a problem.
-        urgency: 0.6 + 2.2 * (1 - magFraction(cand) / 0.34),
+        urgency: 0.6 + 2.2 * (1 - storesFraction(cand) / 0.34),
         subject: 'REQUEST TO DETACH FOR REPLENISHMENT',
-        text: `${cand.name} is down to ${Math.round(magFraction(cand) * 100)} percent on her heaviest magazine. Request permission to detach and go alongside ${oiler.name} for a vertical replenishment.`,
-        detail: 'Twenty minutes off the screen. She comes back with full cells; until then that is one less shooter and one less SAM engagement channel.',
+        text: `${cand.name} is down to ${Math.round(storesFraction(cand) * 100)} percent on decoys and ready-use stores. Request permission to detach and go alongside ${oiler.name} to take them on.`,
+        detail: `Twenty minutes off the screen. She comes back with decoys, gun rounds and sonobuoys. Her missiles are not replaced: launch cells are reloaded in port, not at sea, and her lowest missile magazine stays at ${missiles} percent. Until she is back that is one less shooter and one less engagement channel.`,
         window: 300,
         choices: [
           {
             key: 'APPROVE', label: 'APPROVE — DETACH FOR RAS',
-            hint: 'Full magazines in ~20 min. She is out of the screen until then.',
-            reply: 'Detaching to close the oiler. Twenty minutes.',
+            hint: 'Decoys, gun rounds and sonobuoys in ~20 min. No missiles. She is out of the screen until then.',
+            reply: 'Detaching to close the supply ship. Twenty minutes.',
             credit: 1,
             apply(world, sig) {
               const u = sig.unit, o = world.units.find(x => x.alive && x.cls.softHvu);
@@ -580,10 +634,13 @@ export const GENERATORS = [
     kind: 'PROSECUTE', cooldown: 24 * MIN,
     check(sys, w, now) {
       const table = w.picture(SIDE.BLUE);
-      const sub = table.list.find(t => !t.faded && t.domain === DOMAIN.SUBSURFACE
+      // Not our own boat. The plot carries friendly submarines too, and the escort used to ask for
+      // intentions on USS RAVENNA, classification "ambiguous", while the plot showed her as a friend.
+      const sub = table.list.find(t => !t.faded && t.domain === DOMAIN.SUBSURFACE && !t.own
+        && t.identity !== IDENT.FRIEND && t.identity !== IDENT.NEUTRAL
         && t.tq >= 2 && now - t.lastUpdate < 200);
       if (!sub) return null;
-      const holder = blueCombatants(w)
+      const holder = detachable(w)
         .map(u => ({ u, d: Math.hypot(u.x - sub.x, u.z - sub.z) }))
         .sort((a, b) => a.d - b.d)[0];
       if (!holder || holder.d > 60000) return null;
@@ -596,7 +653,8 @@ export const GENERATORS = [
         // away is a report, not an emergency.
         urgency: 2.6 * (1 - (now - sub.lastUpdate) / 260) * (1 - holder.d / 90000) + 0.4,
         subject: 'SUBSURFACE CONTACT — REQUEST INTENTIONS',
-        text: `${u.name} holds a subsurface contact, ${nm} miles, track quality ${sub.tq}. Classification is ambiguous. Request intentions.`,
+        text: `${u.name} holds a subsurface contact, ${nm} miles, track quality ${sub.tq}. ${sub.identity === IDENT.HOSTILE
+          ? 'You have designated it hostile.' : 'Classification is ambiguous.'} Request intentions.`,
         detail: 'A torpedo run from a boat you have not localised is the fastest way to lose a high value unit. Prosecuting costs you a hull off the screen and announces that you know he is there.',
         window: 220,
         pin: { x: sub.x, z: sub.z },
@@ -621,7 +679,10 @@ export const GENERATORS = [
             credit: 1,
             apply(world, sig) {
               const u = sig.unit; if (!u) return;
-              const h = world.launchAircraft(u, 'MH60R');
+              const base = u.deck?.frames.some(f => f.state === 'READY' && f.type === 'MH60R') ? u
+                : world.nearestReady(SIDE.BLUE, 'MH60R', sig.track.x, sig.track.z);
+              const h = base && world.launchReady(base, 'MH60R');
+              if (!h) world.comms.push({ t: world.time, from: 'TF-44 TAO', priority: 'PRIORITY', text: 'No helicopter armed on any deck. Holding custody until one is ready.' });
               if (h) { h.setDip?.(sig.track.x, sig.track.z); h.ordered.emcon = EMCON.RESTRICTED; }
             },
           },
@@ -680,8 +741,10 @@ export const GENERATORS = [
             apply(world, sig) {
               const n2 = sig.unit; if (!n2) return;
               n2._warned = true;
-              const esc = blueCombatants(world)[0];
-              if (esc) { esc.station = null; esc.orderWaypoint(n2.x, n2.z, { speed: esc.cls.maxSpeed * 0.7 }); }
+              const esc = detachable(world).sort((a, b) =>
+                Math.hypot(a.x - n2.x, a.z - n2.z) - Math.hypot(b.x - n2.x, b.z - n2.z))[0];
+              // Ten minutes off the screen, as the choice says, then back on station.
+              if (esc) { esc.station = null; esc.patrol = null; esc.orderWaypoint(n2.x, n2.z, { speed: esc.cls.maxSpeed * 0.7 }); esc._shoulderUntil = world.time + 10 * MIN; }
             },
           },
           {
@@ -717,7 +780,7 @@ export const GENERATORS = [
       return new Signal({
         kind: 'DISTRESS', from: 'MAYDAY RELAY', unit: n, priority: 'FLASH', opened: now,
         subject: 'MAYDAY — CIVILIAN VESSEL',
-        text: `Mayday relay on 2182. A civilian vessel ${what}, ${(Math.hypot(n.x - w.blueGuide.x, n.z - w.blueGuide.z) / NM).toFixed(0)} miles from us. We are the closest hull in the Kestrel Sea.`,
+        text: `Mayday relay on 2182. A civilian vessel ${what}, ${(Math.hypot(n.x - w.blueGuide.x, n.z - w.blueGuide.z) / NM).toFixed(0)} miles from us. We are the closest hull in the ${w.scenario.lex?.SEA || 'area'}.`,
         detail: 'You are under no operational obligation. You are under every other kind.',
         window: 300,
         pin: { x: n.x, z: n.z },
@@ -728,7 +791,7 @@ export const GENERATORS = [
             reply: 'Detaching to render assistance. We will have her alongside in the hour.',
             credit: 3,
             apply(world, sig) {
-              const esc = blueCombatants(world).sort((a, b) =>
+              const esc = detachable(world).sort((a, b) =>
                 Math.hypot(a.x - sig.unit.x, a.z - sig.unit.z) - Math.hypot(b.x - sig.unit.x, b.z - sig.unit.z))[0];
               if (!esc) return;
               esc.station = null; esc.patrol = null;
@@ -743,9 +806,14 @@ export const GENERATORS = [
             reply: 'Alert helo launching for the SAR.',
             credit: 2,
             apply(world, sig) {
-              const base = blueCombatants(world).find(u => (u.cls.aircraft || []).length);
-              const h = base && world.launchAircraft(base, 'MH60R');
-              if (h) h.setOrbit(sig.unit.x, sig.unit.z, 3000);
+              // The nearest deck with a helicopter ready, not the first ship in the list: the first
+              // could be a hundred miles further.
+              const base = world.nearestReady(SIDE.BLUE, 'MH60R', sig.unit.x, sig.unit.z);
+              const h = base && world.launchReady(base, 'MH60R');
+              if (!h) world.comms.push({ t: world.time, from: 'TF-44 TAO', priority: 'PRIORITY', text: 'No helicopter armed on any deck. Relaying the mayday instead.' });
+              // Half an hour on scene and then home. Without an end the helicopter orbited the
+              // vessel until bingo and was then too far from her deck to get back.
+              if (h) { h.setOrbit(sig.unit.x, sig.unit.z, 3000); h._sarHomeAt = world.time + 30 * MIN; }
             },
           },
           {
@@ -773,7 +841,7 @@ export const GENERATORS = [
         kind: 'EMCON_WINDOW', from: 'CTF-40', priority: 'FLASH', opened: now,
         subject: 'FRAGO 01 — EMISSION CONTROL WINDOW',
         text: 'A national asset is on task over your operating area for the next twenty minutes. All units EMCON ALPHA for the duration. If you light up you will burn the pass.',
-        detail: 'Comply and Intel will cue you a datum on the SAG. Radiate anyway and you get nothing, and the Volsk ESM operators get a bearing.',
+        detail: 'Comply and Intel will cue you a datum on the SAG. Radiate anyway and you get nothing, and the opposing ESM operators get a bearing.',
         window: 200,
         choices: [
           {
@@ -806,18 +874,31 @@ export const GENERATORS = [
   {
     kind: 'SHADOWER', cooldown: 18 * MIN,
     check(sys, w, now) {
+      // Raised from the player's own picture: an air contact they hold near the force that is in
+      // fact the opposing patrol aircraft. It used to be raised from the aircraft's true position
+      // whether or not anything held it, and the pin on the plot marked that true position.
       const g = w.blueGuide;
-      const bear = w.units.find(u => u.alive && u.side === SIDE.RED && u.isAir
-        && Math.hypot(u.x - g.x, u.z - g.z) < 130000);
-      if (!bear) return null;
-      const nm = (Math.hypot(bear.x - g.x, bear.z - g.z) / NM).toFixed(0);
+      const table = w.picture(SIDE.BLUE);
+      if (!table) return null;
+      const trk = table.list.find((t) => {
+        if (t.faded || t.domain !== DOMAIN.AIR || now - t.lastUpdate > 120) return false;
+        if (Math.hypot(t.x - g.x, t.z - g.z) >= 130000) return false;
+        const u = w.units.find(x => x.id === t.truthId);
+        return !!(u && u.alive && u.side === SIDE.RED && u.isAir);
+      });
+      if (!trk) return null;
+      const nm = (Math.hypot(trk.x - g.x, trk.z - g.z) / NM).toFixed(0);
+      const brg = String(Math.round(((Math.atan2(trk.x - g.x, trk.z - g.z) * 180 / Math.PI) + 360) % 360)).padStart(3, '0');
+      const who = trk.identity === IDENT.HOSTILE
+        ? `A ${w.scenario.lex.ADJ} ${w.scenario.lex.MPA}, track ${trk.id},`
+        : `Air contact ${trk.id}, not yet identified but flying like a ${w.scenario.lex.MPA},`;
       return new Signal({
-        kind: 'SHADOWER', from: 'TF-44 TAO', unit: bear, priority: 'FLASH', opened: now,
-        subject: 'HOSTILE MARITIME PATROL AIRCRAFT SHADOWING',
-        text: `A Volsk maritime patrol aircraft is holding station ${nm} miles off our starboard quarter. He is not here to look at the weather — he is a targeting cue for a cruiser we have not found yet.`,
+        kind: 'SHADOWER', from: 'TF-44 TAO', track: trk, priority: 'FLASH', opened: now,
+        subject: 'MARITIME PATROL AIRCRAFT SHADOWING',
+        text: `${who} is holding station ${nm} miles from the guide, bearing ${brg}. He is not here to look at the weather — he is a targeting cue for a cruiser we have not found yet.`,
         detail: 'Killing him means going active with fire control, which tells the SAG exactly where you are. Leaving him means the SAG shoots first.',
         window: 240,
-        pin: { x: bear.x, z: bear.z },
+        pin: { x: trk.x, z: trk.z },
         choices: [
           {
             key: 'ENGAGE', label: 'TAKE THE SHOT',
@@ -826,8 +907,8 @@ export const GENERATORS = [
             apply(world, sig) {
               const shooter = blueCombatants(world)
                 .filter(u => u.ammo('SM2') > 0)
-                .sort((a, b) => Math.hypot(a.x - sig.unit.x, a.z - sig.unit.z)
-                  - Math.hypot(b.x - sig.unit.x, b.z - sig.unit.z))[0];
+                .sort((a, b) => Math.hypot(a.x - sig.track.x, a.z - sig.track.z)
+                  - Math.hypot(b.x - sig.track.x, b.z - sig.track.z))[0];
               if (!shooter) return;
               shooter.ordered.emcon = EMCON.FULL;
               shooter.ordered.roe = ROE.FREE;
@@ -881,8 +962,8 @@ export const GENERATORS = [
             reply: 'Wilco. Detaching a picket to cover the convoy track.',
             credit: 2,
             apply(world, sig, sys2) {
-              sys2.standing.coverConvoy = { until: world.time + 30 * MIN, point: sig.pin };
-              const esc = blueCombatants(world).slice(-1)[0];
+              const esc = detachable(world).slice(-1)[0];
+              sys2.standing.coverConvoy = { until: world.time + 30 * MIN, point: sig.pin, unitIds: esc ? [esc.id] : [] };
               if (esc) { esc.station = null; esc.setBarrier?.(sig.pin.x - 30000, sig.pin.z, sig.pin.x + 30000, sig.pin.z, 9); }
             },
           },
@@ -903,7 +984,9 @@ export const GENERATORS = [
     kind: 'BINGO', cooldown: 16 * MIN,
     check(sys, w, now) {
       const a = w.units.find(u => u.alive && u.isAir && u.side === SIDE.BLUE
-        && u.maxFuel > 0 && u.fuel / u.maxFuel < 0.22 && !u._bingoAsked);
+        && u.maxFuel > 0 && u.fuel / u.maxFuel < 0.22 && !u._bingoAsked
+        // Already heading home: asking whether to stretch it is a question about a decision taken.
+        && !u.rtb);
       if (!a) return null;
       return new Signal({
         kind: 'BINGO', from: a.name, unit: a, priority: 'PRIORITY', opened: now,

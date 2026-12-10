@@ -1,7 +1,33 @@
 import { EMCON, ROE, IDENT, DOMAIN, SIDE, clamp, Rng, WEAPONS_QUALITY_TQ, NM } from './constants.js';
 import { weapon } from './weapons.db.js';
 
-const rng = new Rng(31337);
+
+/*
+ * WHAT A HULL SHOOTS IS READ OFF THE HULL.
+ *
+ * The opposing commander used to name his weapons — the cruiser's big missile,
+ * the escort's small one, the bomber's, the submarine's — which worked while
+ * there was exactly one opposing fleet and it was invented. A real order of
+ * battle does not come with those four names: a Type 055 carries YJ-18, a
+ * Gorshkov carries Oniks, Kalibr or Tsirkon out of the same cells, an H-6J
+ * hangs YJ-12 where a Backfire hangs Kh-32. So he now asks each unit what
+ * anti-ship weapons it has left and reasons from their range and weight.
+ */
+/** Anti-ship weapons a unit still has rounds for, longest reach first. */
+function asmsOf(u) {
+  return (u.cls.weapons || [])
+    .map(w => weapon(w.id))
+    .filter(w => w.category === 'ASM' && u.ammo(w.id) > 0)
+    .sort((a, b) => b.range - a.range);
+}
+/** A tube-launched torpedo, as opposed to one thrown by a rocket or an aircraft. */
+function torpedoOf(u) {
+  return (u.cls.weapons || [])
+    .map(w => weapon(w.id))
+    .find(w => w.category === 'TORPEDO' && !w.airDropped && !w.rocketThrown && u.ammo(w.id) > 0) || null;
+}
+/** A heavy round is one you ripple in eights; a light one goes in fours. */
+const isHeavy = (def) => (def.warhead || 0) >= 300 || def.range >= 350000;
 
 /*
  * The opposing commander.
@@ -102,7 +128,7 @@ export class RedCommander {
 
   say(text, now) {
     this.log.push({ t: now, text });
-    if (this.log.length > 40) this.log.shift();
+    if (this.log.length > 200) this.log.shift();
   }
 
   _runSearch(red, now, best) {
@@ -111,7 +137,8 @@ export class RedCommander {
       if (!u.patrol && !u.waypoints.length) {
         const box = this.world.scenario.redSearchBox;
         u.setSearchPattern(box.x, box.z, box.w, box.h, box.axis ?? 0, 62000);
-        u.setEmcon(EMCON.FULL);          // a scout that will not radiate is a tourist
+        // A scout that will not radiate is a tourist, as a rule. A drill may make him a listener.
+        u.setEmcon(EMCON[this.world.scenario.drill?.redScoutEmcon || 'FULL']);
         this.searchStarted = true;
       }
       // Once the SAG has a good track the scout closes to keep custody.
@@ -135,12 +162,15 @@ export class RedCommander {
     let policy = EMCON.PASSIVE;
     if (best && best.tq >= 2) policy = EMCON.FULL;
     if (this.world.blueStrikeDetected) policy = EMCON.FULL;
+    // A drill may hold his emissions fixed: a radar the player is meant to hear, or none at all.
+    const fixed = this.world.scenario.drill?.redEmcon;
+    if (fixed) policy = EMCON[fixed];
     if (policy !== this.emconPolicy) {
       this.emconPolicy = policy;
       this.say(policy === EMCON.FULL ? 'Hostile SAG has gone active — all radars radiating.' : 'Hostile SAG has gone quiet.', now);
     }
     for (const u of red) {
-      if (u.type === 'MPA' || u.type === 'BOMBER') continue;
+      if (u.isAir) continue;
       if (u.isSub) continue;
       u.setEmcon(policy);
       u.ordered.roe = ROE.FREE;
@@ -150,7 +180,7 @@ export class RedCommander {
   _runSAG(red, now, best) {
     const sag = red.filter(u => u.domain === DOMAIN.SURFACE);
     if (!sag.length) return;
-    const guide = sag.find(u => u.type === 'CG') || sag[0];
+    const guide = sag.find(u => u.type === 'CG' || u.type === 'CGN') || sag[0];
     // Escorts screen the cruiser.
     let i = 0;
     for (const u of sag) {
@@ -167,7 +197,12 @@ export class RedCommander {
     if (guide.station) guide.station = null;
     if (best && !best.faded) {
       const d = Math.hypot(best.x - guide.x, best.z - guide.z);
-      const standoff = 300000;
+      // Outside the enemy's reach if his own weapons allow it — which is a
+      // statement about what this particular group carries. A cruiser with a
+      // five-hundred-kilometre missile hangs back; a corvette group with a
+      // sea-skimmer of half that has to come in.
+      const reach = sag.reduce((m, u) => Math.max(m, asmsOf(u)[0]?.range || 0), 0);
+      const standoff = clamp(reach * 0.72, 60000, 300000);
       if (d > standoff) {
         guide.orderWaypoint(best.x, best.z, { speed: guide.cls.maxSpeed * 0.75 });
       } else if (d < standoff * 0.8) {
@@ -199,58 +234,77 @@ export class RedCommander {
       if (!prize) {
         if (!u.patrol && !u.waypoints.length) {
           const b = this.world.scenario.redSubBarrier;
-          u.setBarrier(b.ax, b.az, b.bx, b.bz, 4.0);
+          u.setBarrier(b.ax, b.az, b.bx, b.bz, b.speed || 4.0);
           u.depthOrdered = -140;
         }
         continue;
       }
       const d = Math.hypot(prize.x - u.x, prize.z - u.z);
-      if (d > 60000) {
+      const cruise = asmsOf(u)[0] || null;
+      const torp = torpedoOf(u);
+      // A cruise-missile boat does not close to torpedo range to use a weapon
+      // that reaches hundreds of kilometres: given a firing solution from
+      // somebody else's sensor she shoots from where she is. An attack boat
+      // with a handful of tube-launched missiles closes first, because her own
+      // sonar is the only picture she fully trusts.
+      const standoff = cruise
+        ? (u.type === 'SSGN' ? Math.min(cruise.range * 0.7, 220000) : Math.min(cruise.range * 0.7, 60000))
+        : 0;
+      const shootMissiles = () => {
+        if (!cruise || prize.tq < WEAPONS_QUALITY_TQ || now - (u._lastShot || -999) <= 300) return;
+        u._lastShot = now;
+        const n = Math.min(u.type === 'SSGN' ? 8 : 4, u.ammo(cruise.id));
+        const salvoId = `RED-SUB-${u.id}-${Math.round(now)}`;
+        const tot = now + d / Math.max(200, cruise.speed) + 30;
+        for (let k = 0; k < n; k++) this.world.ordnance.fire(u, cruise.id, prize, { salvoId, timeOnTop: tot });
+        this.say('Hostile submarine has launched cruise missiles.', now);
+        this.world.notifyRedStrike(u, n, cruise.id, now);
+      };
+      if (d > Math.max(60000, standoff)) {
         // Sprint and drift: run fast to close, then slow to listen. Loud, then deaf.
         u.orderWaypoint(prize.x, prize.z, { speed: (u._sprint = !u._sprint) ? u.cls.maxSpeed * 0.75 : 4.0 });
         u.depthOrdered = -160;
       } else if (d > 22000) {
         u.orderWaypoint(prize.x, prize.z, { speed: 5.5 });
         u.depthOrdered = -90;
-        if (prize.tq >= WEAPONS_QUALITY_TQ && u.ammo('KALIBR') > 0 && now - (u._lastShot || -999) > 300) {
-          u._lastShot = now;
-          const n = Math.min(4, u.ammo('KALIBR'));
-          for (let k = 0; k < n; k++) this.world.ordnance.fire(u, 'KALIBR', prize);
-          this.say('Hostile submarine has launched cruise missiles.', now);
-        }
+        if (d < standoff) shootMissiles();
       } else if (d < 22000) {
         u.orderWaypoint(prize.x, prize.z, { speed: 6.5 });
         u.depthOrdered = -70;
-        if (prize.tq >= 4 && u.ammo('TORP65') > 0 && now - (u._lastTorp || -999) > 240 && d < 18000) {
+        if (torp && prize.tq >= 4 && now - (u._lastTorp || -999) > 240 && d < Math.min(18000, torp.range * 0.6)) {
           u._lastTorp = now;
-          for (let k = 0; k < 2; k++) this.world.ordnance.fire(u, 'TORP65', prize);
+          for (let k = 0; k < 2; k++) this.world.ordnance.fire(u, torp.id, prize);
         }
       }
     }
   }
 
   _runBombers(red, now, best) {
-    const bombers = red.filter(u => u.type === 'BOMBER');
+    // Anything that flies and is there to deliver anti-ship missiles: a Backfire
+    // or H-6 regiment, or a squadron of Su-34s or JH-7s doing the same job closer in.
+    const bombers = red.filter(u => u.isAir && (u.type === 'BOMBER' || u.cls.strike));
     if (!bombers.length) return;
     for (const u of bombers) {
       if (u._committed) continue;
       if (!best || best.tq < 3) continue;
+      if (this.world.scenario.drill?.redHoldFire) continue;
       u._committed = true;
       u.ordered.roe = ROE.FREE;
       u.setEmcon(EMCON.PASSIVE);
-      u.orderWaypoint(best.x, best.z, { speed: u.cls.maxSpeed * 0.8, alt: 11000 });
+      u.orderWaypoint(best.x, best.z, { speed: u.cls.maxSpeed * 0.8, alt: Math.min(11000, u.cls.maxAlt || 11000) });
       this.say('Bomber regiment has been vectored on your task force.', now);
     }
     for (const u of bombers) {
-      if (!u._committed || u.ammo('KH32') <= 0) continue;
+      if (!u._committed) continue;
+      const def = asmsOf(u)[0];
+      if (!def) continue;
       const t = best;
       if (!t) continue;
       const d = Math.hypot(t.x - u.x, t.z - u.z);
-      const def = weapon('KH32');
       if (d < def.range * 0.86 && t.tq >= WEAPONS_QUALITY_TQ) {
-        const n = u.ammo('KH32');
-        for (let k = 0; k < n; k++) this.world.ordnance.fire(u, 'KH32', t, { timeOnTop: now + d / def.speed + 30 });
-        this.world.notifyRedStrike(u, n, 'KH32', now);
+        const n = u.ammo(def.id);
+        for (let k = 0; k < n; k++) this.world.ordnance.fire(u, def.id, t, { timeOnTop: now + d / def.speed + 30 });
+        this.world.notifyRedStrike(u, n, def.id, now);
         // Turn for home the moment the pylons are empty.
         const home = this.world.scenario.redAirbase;
         u.orderWaypoint(home.x, home.z, { speed: u.cls.maxSpeed * 0.7, alt: 10000 });
@@ -264,14 +318,14 @@ export class RedCommander {
 
   _runStrike(red, now, best, targets) {
     if (!best || best.tq < WEAPONS_QUALITY_TQ) return;
+    if (this.world.scenario.drill?.redHoldFire) return;      // a drill that is not about his strike
     // Wave interval. A surface action group does not empty every launcher it
     // owns into one salvo and then sit there: it fires a wave, waits for the
     // scout's damage assessment, re-acquires and fires again. Modelling one
     // enormous alpha strike also made the fight a single unwinnable coin-flip
     // for the defender instead of four engagements they could actually manage.
     if (now - this.lastStrike < 1500) return;
-    const shooters = red.filter(u => u.alive && u.domain === DOMAIN.SURFACE &&
-      (u.ammo('VULKAN') > 0 || u.ammo('URAN') > 0));
+    const shooters = red.filter(u => u.alive && u.domain === DOMAIN.SURFACE && asmsOf(u).length);
     if (!shooters.length) return;
 
     // Pick the prize: the high value unit if it is held, otherwise the biggest
@@ -283,28 +337,36 @@ export class RedCommander {
         return bv - av;
       })[0] || best;
 
-    let fired = 0;
-    const WAVE_MAX = 14;                       // rounds committed per wave
-    const arrival = now + Math.hypot(prize.x - shooters[0].x, prize.z - shooters[0].z) / weapon('VULKAN').speed + 90;
+    // Who can reach, and with what. Worked out before anything leaves a rail,
+    // because the arrival time every round is flown to has to be the SLOWEST
+    // weapon's — a subsonic sea-skimmer launched alongside a Mach 2.5 missile
+    // only arrives with it if the fast one is held back.
+    const plan = [];
     for (const u of shooters) {
-      if (fired >= WAVE_MAX) break;
       const d = Math.hypot(prize.x - u.x, prize.z - u.z);
-      for (const wid of ['VULKAN', 'URAN']) {
-        if (fired >= WAVE_MAX) break;
-        if (!u.hasWeapon(wid)) continue;
-        const def = weapon(wid);
-        if (d > def.range * 0.9) continue;
-        const salvo = Math.min(u.ammo(wid), wid === 'VULKAN' ? 8 : 4, WAVE_MAX - fired);
-        for (let k = 0; k < salvo; k++) {
-          this.world.ordnance.fire(u, wid, prize, { salvoId: `RED-${this.strikesLaunched}`, timeOnTop: arrival });
-          fired++;
-        }
+      for (const def of asmsOf(u)) if (d <= def.range * 0.9) plan.push({ u, def, d });
+    }
+    if (!plan.length) return;
+    const WAVE_MAX = 14;                       // rounds committed per wave
+    const arrival = now + plan.reduce((m, p) => Math.max(m, p.d / Math.max(200, p.def.speed)), 0) + 90;
+
+    let fired = 0, lead = null;
+    for (const p of plan) {
+      if (fired >= WAVE_MAX) break;
+      const salvo = Math.min(p.u.ammo(p.def.id), isHeavy(p.def) ? 8 : 4, WAVE_MAX - fired);
+      for (let k = 0; k < salvo; k++) {
+        const o = this.world.ordnance.fire(p.u, p.def.id, prize, { salvoId: `RED-${this.strikesLaunched}`, timeOnTop: arrival });
+        if (!o) break;
+        fired++;
+        if (!lead) lead = p;
       }
     }
     if (fired) {
       this.lastStrike = now;
       this.strikesLaunched++;
-      this.world.notifyRedStrike(shooters[0], fired, 'VULKAN', now);
+      // For the debrief: what he fired, at what, and how good his information was.
+      this.say(`Strike ${this.strikesLaunched}: ${fired} missiles fired at ${prize.truthRef?.name || 'a contact'}, held at track quality ${prize.tq}.`, now);
+      this.world.notifyRedStrike(lead.u, fired, lead.def.id, now);
     }
   }
 
@@ -340,12 +402,30 @@ export class BlueAutonomy {
     for (const u of this.world.units) {
       if (!u.alive || u.side !== SIDE.BLUE || !u.isAir) continue;
       this._flyMission(u, now);
-      const bingo = u.maxFuel * (u.cls.helo ? 0.30 : 0.20);
+      // Bingo is the fuel to get home plus a reserve, not a fixed share of the tank: a fixed
+      // thirty per cent sent a helicopter home from two hundred kilometres out with eighty minutes
+      // of fuel and a hundred and ten minutes of flying, and she went into the sea.
+      // Fuel is counted in seconds at cruise, so the trip home costs distance over cruise speed.
+      const home = this._homeFor(u);
+      const trip = home && u.cls.cruiseSpeed ? Math.hypot(home.x - u.x, home.z - u.z) / u.cls.cruiseSpeed : 0;
+      const bingo = Math.max(u.maxFuel * (u.cls.helo ? 0.30 : 0.20), trip * 1.15 + u.maxFuel * 0.08);
       if (u.fuel < bingo && !u.rtb) {
         this._sendHome(u, now, 'BINGO fuel. Returning to base. Time on station expired.');
+      } else if (u._sarHomeAt && now > u._sarHomeAt && !u.rtb) {
+        u._sarHomeAt = null;
+        this._sendHome(u, now, 'Rescue complete. Survivors aboard, returning to base.');
       }
       if (u.rtb) {
         const home = this._homeFor(u);
+        // A deck moves. Steer for where she is now, not where she was when we turned for home:
+        // after an hour's flight the old position can be thirty kilometres astern of her, and a
+        // helicopter used to hover there until the tank ran dry.
+        if (home && !home.isAir && home.speed > 0.5) {
+          const wp = u.waypoints[u.waypoints.length - 1];
+          if (!wp || Math.hypot(wp.x - home.x, wp.z - home.z) > 1000) {
+            u.orderWaypoint(home.x, home.z, { speed: u.cls.cruiseSpeed, alt: wp?.alt ?? u.cls.cruiseAlt });
+          }
+        }
         if (home && Math.hypot(home.x - u.x, home.z - u.z) < (u.cls.helo ? 1200 : 30000)) {
           u.alive = false; u.despawned = true; u.recovered = true;
           // Into the groove. The deck takes the airframe back, holds the
@@ -469,14 +549,67 @@ export class BlueAutonomy {
       });
     }
 
-    if (range < releaseAt) {
+    // A holding aircraft keeps a tenth in hand: the release range moves a little with every
+    // update to the track, and without the margin one tick outside it re-steered the aircraft at
+    // the target and the hold was never set again.
+    if (range < releaseAt * (u._holding ? 1.1 : 1)) {
+      /*
+       * The package releases together. Each aircraft used to fire the moment it reached its own
+       * release range, and a package comes off the deck thirty seconds apart, so ten Hornets
+       * delivered two missiles every half minute for five minutes and a Slava shot down all
+       * twenty. An aircraft in position now holds until the rest of the package tasked on this
+       * track is in position too, or for six minutes at most, and every round is given one time
+       * on top so the defence meets them at once.
+       */
+      const pkg = this.world.units.filter(x => x !== u && x.alive && x.side === u.side && x.isAir
+        && !x.rtb && x.strikeTrack === trk && asmsOf(x).length);
+      /*
+       * A package can mix weapons: LRASM Hornets release at a hundred and seventy miles, Harpoon
+       * Hornets at sixty. Waiting for everyone to reach release range, with a six-minute limit, sent
+       * the long-range rounds off alone. What matters is when the rounds arrive, so each member's
+       * earliest arrival is worked out (fly to its release range, then the weapon's flight), and an
+       * aircraft in position holds until a round fired now would arrive no sooner than the
+       * slowest member's. Fifteen minutes at most: past that, fuel says go.
+       */
+      const speedOf = (x) => Math.max(60, x.cls.cruiseSpeed || x.cls.maxSpeed || 200);
+      const arrivalOf = (x) => {
+        const def = asmsOf(x)[0];
+        const d = Math.hypot(trk.x - x.x, trk.z - x.z);
+        const rel = Math.min(d, x.releaseAt || d);
+        return (d - rel) / speedOf(x) + rel / Math.max(60, def.speed);
+      };
+      const mine = arrivalOf(u);
+      const latest = pkg.reduce((m, x) => Math.max(m, arrivalOf(x)), 0);
+      const waiting = pkg.filter(x => !(x.releaseAt && Math.hypot(trk.x - x.x, trk.z - x.z) < x.releaseAt));
+      if (u._holdSince == null) u._holdSince = now;
+      if (waiting.length && mine < latest - 30 && now - u._holdSince < 900) {
+        if (!u._holding || u.patrol?.type !== 'ORBIT') {
+          const first = !u._holding;
+          u._holding = true;
+          u.waypoints.length = 0;
+          u.setOrbit(u.x, u.z, 5000);
+          if (first && !pkg.some(x => x !== u && x._holding)) {
+            this.world.comms.push({ t: now, from: u.name, priority: 'ROUTINE',
+              text: `In position. Holding for the rest of the package: ${waiting.length} still to come.` });
+          }
+        }
+        return;
+      }
+      // One time on top per target, kept while it can still be met, so members that release
+      // minutes apart still arrive together.
+      const tots = this.world._packageTot || (this.world._packageTot = new Map());
+      let tot = tots.get(trk.id);
+      if (!tot || tot.at < now + mine) {
+        tot = { set: now, at: now + Math.max(mine, latest) + 20 };
+        tots.set(trk.id, tot);
+      }
       let fired = 0;
       const salvo = this.world.ordnance.nextSalvoId ? this.world.ordnance.nextSalvoId() : now;
       for (const w of u.cls.weapons.slice()) {
         const def = weapon(w.id);
         if (!def || def.category !== 'ASM') continue;
         while (u.ammo(w.id) > 0) {
-          const o = this.world.ordnance.fire(u, w.id, trk, { aim, salvoId: salvo });
+          const o = this.world.ordnance.fire(u, w.id, trk, { aim, salvoId: salvo, timeOnTop: tot.at });
           if (!o) break;
           fired++;
         }

@@ -1,0 +1,2473 @@
+{
+  "country": "US",
+  "category": "platforms.aircraft",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "US_UAV_MQ4C",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "UAV",
+      "class_name": "MQ-4C Triton",
+      "nato_name": null,
+      "display_name": "MQ-4C Triton high-altitude maritime surveillance UAS",
+      "variant_modelled": "MQ-4C Triton in the multi-intelligence configuration (radar + EO/IR + ESM/SIGINT + AIS) flown by VUP-19 since the 2023 IOC",
+      "role": "Unarmed, land-based high-altitude long-endurance (HALE) unmanned aircraft derived from the RQ-4 Global Hawk, used for persistent wide-area maritime ISR and targeting support. It augments the P-8A Poseidon: Triton finds, tracks and classifies surface contacts over very large ocean areas so that crewed patrol aircraft, ships and strike aircraft can be cued onto them.",
+      "status": {
+        "in_service": {
+          "value": 19,
+          "unit": "count",
+          "min": 18,
+          "max": 20,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "breakingdefense-mq4c-class-a-mishap-2026",
+            "breakingdefense-mq4c-ig-audit-2025"
+          ],
+          "note": "20 MQ-4Cs had been delivered to the Navy as of 2025 (FY2026 budget documents, per Breaking Defense); one was lost on 9 April 2026 and another was damaged in a December 2025 Class A maintenance mishap, so 19 is derived, not a declared figure. Deliveries after 2025 are not confirmed in the sources opened. Wikipedia's \"30 delivered\" is uncited and was not used. Only a fraction are forward-deployed at any time."
+        },
+        "building_or_planned": {
+          "value": 7,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "breakingdefense-mq4c-class-a-mishap-2026",
+            "breakingdefense-mq4c-ig-audit-2025",
+            "wiki-mq-4c-triton"
+          ],
+          "note": "Programme of record is 27 aircraft (cut from 68 + 2 prototypes in 2023: 12 deployable for three sites plus 15 for attrition, training and maintenance); 20 delivered by 2025 leaves about 7. The FY2027 budget proposal requested no additional MQ-4Cs."
+        },
+        "first_commissioned": 2023,
+        "fleets": "VUP-19 (NAS Jacksonville, Florida; a detachment at NAS Point Mugu was planned) is the operating squadron; VUP-11 planned for NAS Whidbey Island; VX-20 at NAS Patuxent River for test. Forward operating sites: Andersen AFB (Guam, 7th Fleet), NAS Sigonella (Italy, 6th Fleet) and 5th Fleet tasking over the Middle East.",
+        "note": "Early operational capability deployment of two aircraft to Guam began 26 January 2020. IOC was declared in August/September 2023 (Breaking Defense gives August 2023; Northrop Grumman announced it on 14 September 2023), before IOT&E had been completed - a September 2025 DoD Inspector General audit criticised this and said open deficiencies \"could prevent them from accomplishing missions\". Deployment sites were cut from five to three in 2023."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 14.5,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-mq-4c-triton",
+            "wiki-mq-4c-triton"
+          ]
+        },
+        "wingspan_m": {
+          "value": 39.9,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-mq-4c-triton",
+            "wiki-mq-4c-triton"
+          ]
+        },
+        "mtow_kg": {
+          "value": 14628,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-mq-4c-triton",
+            "wiki-mq-4c-triton"
+          ],
+          "note": "Naval Technology: gross take-off weight 14,628 kg; Wikipedia: gross weight 32,250 lb (14,630 kg)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 575,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-mq-4c-triton",
+            "wiki-mq-4c-triton"
+          ],
+          "note": "357 mph / 320 kn; Wikipedia design text says \"up to 330 knots\"."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public cruise-speed figure found in the sources opened."
+        },
+        "ceiling_m": {
+          "value": 17000,
+          "unit": "m",
+          "min": 15240,
+          "max": 18290,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-mq-4c-triton",
+            "navaltech-mq-4c-triton",
+            "northrop-triton"
+          ],
+          "note": "Wikipedia: service ceiling 56,000 ft; Naval Technology: maximum 60,000 ft; Northrop Grumman: operates \"above 50,000 ft\". The aircraft lost in April 2026 was cruising at 52,000 ft."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No on-station radius figure was found in the sources opened; the mission is described by endurance (24+ h) and range rather than radius."
+        },
+        "ferry_range_km": {
+          "value": 13700,
+          "unit": "km",
+          "min": 13700,
+          "max": 18430,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "northrop-triton",
+            "navaltech-mq-4c-triton",
+            "wiki-mq-4c-triton",
+            "aviationist-mq4c-crash-2026"
+          ],
+          "note": "Northrop Grumman: 7,400 nmi (13,700 km) range; Wikipedia and The Aviationist: 8,200 nmi (15,200 km); Naval Technology: 9,950 nmi maximum unrefuelled, 7,400 nmi operational."
+        },
+        "endurance_h": {
+          "value": 24,
+          "unit": "h",
+          "min": 24,
+          "max": 30,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "northrop-triton",
+            "navaltech-mq-4c-triton",
+            "breakingdefense-mq4c-class-a-mishap-2026",
+            "wiki-mq-4c-triton"
+          ],
+          "note": "Manufacturer and trade press: \"24-plus hours\"; Wikipedia: 30 hours / \"more than 30 hours\" at 55,000 ft."
+        },
+        "propulsion": "1 x Rolls-Royce AE 3007H turbofan (about 8,500 lbf)"
+      },
+      "basing": "land",
+      "crew": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-mq-4c-triton"
+        ],
+        "note": "Unmanned. Flown by a five-person ground crew in the mission control element: air vehicle operator, tactical coordinator, two mission payload operators and a SIGINT coordinator; a separate launch and recovery element handles take-off and landing."
+      },
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Unarmed; no weapon stations. Naval Technology gives payload as 1,452 kg internal and 1,089 kg external."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Analyst judgement, not a published figure: conventional non-low-observable airframe with a 39.9 m wing and large ventral radome. Its survivability concept is altitude and standoff (\"survivable standoff targeting\" per Northrop Grumman), not signature."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_ZPY3",
+          "count": 1,
+          "note": "AN/ZPY-3 Multi-Function Active Sensor, X-band AESA with 360-degree coverage in a ventral radome; maritime surface search, tracking and imaging."
+        },
+        {
+          "sensor_id": "US_EO_MTSB",
+          "count": 1,
+          "note": "Raytheon MTS-B multi-spectral EO/IR turret with auto-track, full-motion video and laser designator/rangefinder. Id coined - not in roster."
+        },
+        {
+          "sensor_id": "US_ESM_ZLQ1",
+          "count": 1,
+          "note": "AN/ZLQ-1 electronic support measures with specific emitter identification; low/high-band SIGINT receivers for a multi-INT capability were planned under Integrated Functional Capability 4 (the Navy spent US$83.1 million retrofitting two aircraft to the latest version). Id coined - not in roster."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "ISR",
+          "name": "Maritime ISR (unarmed)",
+          "role": "ISR",
+          "weapons": [],
+          "basis": "The aircraft carries no weapons; sensors only (stated by Naval Technology / Northrop Grumman).",
+          "sources": [
+            "navaltech-mq-4c-triton",
+            "northrop-triton"
+          ]
+        }
+      ],
+      "notes": "Employment: one Triton orbit is meant to give a fleet commander a persistent picture of an ocean area - the AN/ZPY-3 is credited with surveying about 2.7 million square miles (7 million km2) of sea in a 24-hour mission, or about 2,000 square miles in a single sweep (Wikipedia; The Aviationist). The aircraft detects on radar, classifies using radar imaging, ESM and its AIS receiver, and can descend to use the MTS-B turret for visual identification; it has wing anti-icing and a strengthened lower fuselage for that purpose. It carries Link 16 and communications-relay equipment, and Northrop Grumman's own September 2024 release (as carried by SatNews) claims that at Northern Edge 2023 the radar detected, tracked and imaged targets \"with weapon relevant accuracy\" at survivable range over a high sea state - a manufacturer claim, from a demonstration reported as using a flying test bed rather than an operational MQ-4C, with no independent assessment found - i.e. it is intended as an over-the-horizon targeting source for anti-ship missiles, not just a surveillance asset. Limitations for a wargame: it is unarmed, subsonic and non-stealthy, so it must stand off from area SAMs and fighters; the fleet is small (about 19-20 airframes against a programme of 27) and only three operating sites are supported; the 2025 DoD IG audit found the Navy declared IOC with uncorrected deficiencies. Losses: an MQ-4C operating from Sigonella was lost on 9 April 2026 after descending from 52,000 ft to 9,500 ft over the Persian Gulf, squawking a lost-link code and then a general emergency; the cause (mechanical failure or hostile action) was not established publicly. The June 2019 Iranian shoot-down often attributed to a Triton was the related RQ-4A BAMS-D demonstrator. Other operators: Australia (three delivered of four ordered, RAAF IOC September 2026); Denmark, Finland, Germany and Norway announced in July 2026 the purchase of up to five for a NATO ISR force.",
+      "sources": [
+        "wiki-mq-4c-triton",
+        "navaltech-mq-4c-triton",
+        "northrop-triton",
+        "breakingdefense-mq4c-class-a-mishap-2026",
+        "breakingdefense-mq4c-ig-audit-2025",
+        "aviationist-mq4c-crash-2026",
+        "satnews-triton-arctic-2024"
+      ]
+    },
+    {
+      "id": "US_UAV_MQ25",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "TANKER",
+      "class_name": "MQ-25A Stingray",
+      "nato_name": null,
+      "display_name": "MQ-25A Stingray carrier-based unmanned tanker",
+      "variant_modelled": "MQ-25A production-representative (EDM) configuration with Cobham aerial refuelling store; in flight test, not yet operational as of 2026-12-04",
+      "role": "Carrier-based unmanned aerial refuelling aircraft intended to take the tanking mission away from F/A-18E/F Super Hornets (tanking accounts for up to a third of Super Hornet sorties) and extend the reach of the carrier air wing. Secondary role is intelligence, surveillance and reconnaissance. It will be the US Navy's first operational carrier-based unmanned aircraft.",
+      "status": {
+        "in_service": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "aviationist-mq25-lrip-2026",
+            "navaltech-mq-25-stingray"
+          ],
+          "note": "Not operational. As of late 2026 the first production-representative MQ-25A (first flight 25 April 2026, second flight 10 June 2026) is in flight test, alongside the Boeing-owned T1 demonstrator (first flight 19 September 2019). IOC, once planned for 2024, was last reported as \"as late as FY2027\" and no IOC had been reported in the sources opened."
+        },
+        "building_or_planned": {
+          "value": 76,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "aviationist-mq25-lrip-2026",
+            "breakingdefense-mq25-strike-pitch-2024",
+            "wiki-mq-25-stingray"
+          ],
+          "note": "Planned programme total of 76 aircraft including the engineering development model (EDM) and system demonstration test article (SDTA) aircraft. 14 are under contract after the September 2026 LRIP Lot 1 award (3 aircraft, US$562 million; deliveries from 2029): 4 EDM, 5 SDTA and 2 ground test articles from the development contracts plus 3 Lot 1. Wikipedia also quotes an older figure of 72."
+        },
+        "first_commissioned": null,
+        "fleets": "VUQ-10 (fleet replacement squadron, NAS Patuxent River, moving to NAS Point Mugu); VUQ-11 established 1 April 2026 for NAS Point Mugu; VUQ-12 planned.",
+        "note": "Milestone C (start of low-rate production) was approved in May 2026. Lot 2 award planned for 2027. Flight test is expected to continue to the end of FY2029 (Wikipedia). Carrier control stations (Unmanned Air Warfare Center with MD-5 ground control station) are installed on USS George H.W. Bush (CVN 77, 2024) and USS Ronald Reagan (CVN 76, August 2026); in October 2026 an MQ-25A flying from MidAmerica St. Louis Airport was controlled from the MD-5 station aboard Ronald Reagan in the Pacific over a proliferated-LEO satellite link."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 15.5,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-mq-25-stingray",
+            "navaltech-mq-25-stingray"
+          ]
+        },
+        "wingspan_m": {
+          "value": 22.9,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-mq-25-stingray",
+            "navaltech-mq-25-stingray"
+          ],
+          "note": "75 ft spread; 31.3 ft (9.5 m) with wings folded."
+        },
+        "mtow_kg": {
+          "value": null,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Maximum take-off weight has not been published in the sources opened."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "ceiling_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "combat_radius_km": {
+          "value": 926,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-mq-25-stingray",
+            "aviationist-mq25-first-flight-delay-2025",
+            "wiki-mq-25-stingray"
+          ],
+          "note": "Tanking mission radius: the requirement is to deliver the fuel offload (see fuel_offload_kg) at 500 nmi (926 km) from the carrier. This is a requirement/planning figure, not a demonstrated one."
+        },
+        "ferry_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "propulsion": "1 x Rolls-Royce AE 3007N turbofan (thrust quoted as \"more than 8,000 lb\" by Naval Technology and \">10,000 lbf\" by Wikipedia)",
+        "fuel_offload_kg": {
+          "value": 6800,
+          "unit": "kg",
+          "min": 6350,
+          "max": 7260,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-mq-25-stingray",
+            "aviationist-mq25-first-flight-delay-2025",
+            "wiki-mq-25-stingray"
+          ],
+          "note": "Give-away fuel at 500 nmi: 15,000 lb (6,800 kg) is the commonly quoted Navy goal (\"to 4 to 6 airplanes\"); an August 2025 Navy report to Congress gave 14,000-16,000 lb; Wikipedia's spec box says at least 16,000 lb."
+        }
+      },
+      "basing": "carrier",
+      "embarked_on": [
+        "US_CVN_NIMITZ",
+        "US_CVN_FORD"
+      ],
+      "crew": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "boeing-mq-25-stingray"
+        ],
+        "note": "Unmanned; designed to taxi, take off, fly and land autonomously under supervision of air vehicle operators at the shipboard MD-5 ground control station."
+      },
+      "hardpoints": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-mq-25-stingray"
+        ],
+        "note": "Two under-wing stations (Wikipedia). In service one carries the Cobham aerial refuelling store. Boeing says the capacity to carry weapons or sensors is \"inherently still built in the airplane\" but not activated."
+      },
+      "signature": {
+        "rcs_class": "reduced",
+        "rcs_basis": "Analyst judgement, no published figure: the design grew out of the UCLASS carrier strike/ISR requirement (Wikipedia), which suggests some signature reduction in the airframe shape, but the Navy requirement was for a tanker rather than a penetrating low-observable aircraft and it flies with an external refuelling pod."
+      },
+      "sensors": [],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "TANKER",
+          "name": "Mission tanker with Cobham aerial refuelling store",
+          "role": "TANKER",
+          "weapons": [],
+          "basis": "Stated primary mission (Navy / Boeing). One Cobham ARS buddy-refuelling pod under the wing; receivers proven with the T1 demonstrator are F/A-18F, E-2D and F-35C (2021).",
+          "sources": [
+            "boeing-mq-25-stingray",
+            "navaltech-mq-25-stingray"
+          ]
+        },
+        {
+          "id": "ASUW_CONCEPT",
+          "name": "Stand-off anti-ship strike (manufacturer concept only)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_LRASM",
+              "count": 2
+            }
+          ],
+          "basis": "Boeing display model at Sea-Air-Space, April 2024, showed two LRASM and an electro-optical sensor ball. NAVAIR stated the primary mission \"today is aerial refueling\"; no strike or expanded ISR role is funded. Use only for hypothetical scenarios.",
+          "sources": [
+            "breakingdefense-mq25-strike-pitch-2024",
+            "wiki-mq-25-stingray"
+          ]
+        }
+      ],
+      "notes": "For a 2026 scenario the MQ-25A should be treated as not available to deployed air wings: Super Hornets with buddy stores still do carrier tanking. The programme has slipped repeatedly - first flight of the production-representative aircraft moved from 2025 to 25 April 2026, IOC from 2024 to \"as late as FY2027\", and GAO has warned about starting low-rate production before enough testing. The design goal is to give a Super Hornet strike package roughly 15,000 lb of fuel at 500 nmi, which Vice Adm. Mike Shoemaker said could extend the Super Hornet's unrefuelled combat radius of about 450 nmi to beyond 700 nmi (Wikipedia; a projection, not a demonstrated figure). Control is from the carrier's Unmanned Air Warfare Center (MD-5 ground control station); Boeing is also developing Link 16-based manned-unmanned teaming software (trialled October 2026 on surrogate aircraft) so that a crewed aircraft such as an F/A-18 can direct the tanker. No detachment size per carrier, speed, ceiling or weights have been published in the sources opened. Secondary ISR is planned but no sensor fit is public. The armed variant with two LRASM shown by Boeing is a concept only.",
+      "sources": [
+        "boeing-mq-25-stingray",
+        "navaltech-mq-25-stingray",
+        "wiki-mq-25-stingray",
+        "aviationist-mq25-first-flight-delay-2025",
+        "aviationist-mq25-lrip-2026",
+        "aviationist-mq25-reagan-2026",
+        "breakingdefense-mq25-strike-pitch-2024"
+      ]
+    },
+    {
+      "id": "US_UAV_MQ8C",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "UAV",
+      "class_name": "MQ-8C Fire Scout",
+      "nato_name": null,
+      "display_name": "MQ-8C Fire Scout unmanned helicopter",
+      "variant_modelled": "MQ-8C (Bell 407 airframe) with AN/ZPY-8 Osprey radar, as deployed on littoral combat ships 2021-2024; withdrawn from operational use",
+      "role": "Ship-based unmanned helicopter built on the Bell 407 airframe for over-the-horizon surveillance, surface search and targeting from littoral combat ships, and later tied to the LCS mine countermeasures mission package. Unarmed in service.",
+      "status": {
+        "in_service": {
+          "value": 0,
+          "unit": "count",
+          "min": 0,
+          "max": 10,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-mq-8c-fire-scout"
+          ],
+          "note": "Wikipedia (citing FlightGlobal, 29 May 2024) states the Navy would end operational employment of the MQ-8C at the end of FY2024 with \"sundown\" at the end of FY2026, i.e. by 30 September 2026. No primary source confirming completion of the sundown could be opened, so zero is an inference from the stated plan. Before that, only 10 of 38 airframes were kept operational (January 2023)."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "seapower-mq8c-ten-operational-2023",
+            "wiki-mq-8c-fire-scout"
+          ],
+          "note": "Production complete: 38 MQ-8Cs were procured; none on order."
+        },
+        "first_commissioned": 2019,
+        "fleets": "Operated by Helicopter Sea Combat Squadrons HSC-21 and HSC-23 (West Coast) alongside MH-60S; HSC-22 Det 5 made the first deployment. All airframes were moved to the West Coast in 2022.",
+        "note": "IOC June 2019. First operational deployments: USS Milwaukee (LCS-5, Freedom variant, 4th Fleet) from December 2021 and USS Jackson (Independence variant, 7th Fleet) in 2022. In January 2023 the Navy said it was sustaining 10 operational aircraft and holding the rest in Level 2 preservation, aligned to the Independence-class mine countermeasures mission package. The predecessor MQ-8B (30 procured) was retired by October 2022."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 10.6,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mq-8c-fire-scout"
+          ],
+          "note": "34 ft 8 in; Wikipedia, citing Northrop Grumman data."
+        },
+        "wingspan_m": {
+          "value": 11.2,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mq-8c-fire-scout"
+          ],
+          "note": "Main rotor diameter (36 ft 7 in), four-blade rotor; there is no fixed wing."
+        },
+        "mtow_kg": {
+          "value": 2721,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mq-8c-fire-scout"
+          ],
+          "note": "6,000 lb; Wikipedia, citing Northrop Grumman data."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 260,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mq-8c-fire-scout"
+          ],
+          "note": "140 kn."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not stated in the sources opened."
+        },
+        "ceiling_m": {
+          "value": 6100,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-mq-8c-fire-scout"
+          ],
+          "note": "20,000 ft."
+        },
+        "combat_radius_km": {
+          "value": 278,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "seapower-mq8c-ten-operational-2023",
+            "wiki-mq-8c-fire-scout"
+          ],
+          "note": "Navy programme office (via Seapower): operates \"out to 150 nautical miles\" from the host ship for \"more than eight hours\"."
+        },
+        "ferry_range_km": {
+          "value": 1852,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "twz-mq8c-lcs-eyes-2022"
+          ],
+          "note": "The War Zone: range \"over 1,000 nautical miles\". Single trade-press figure."
+        },
+        "endurance_h": {
+          "value": 10,
+          "unit": "h",
+          "min": 8,
+          "max": 15,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "twz-mq8c-lcs-eyes-2022",
+            "seapower-mq8c-ten-operational-2023",
+            "wiki-mq-8c-fire-scout"
+          ],
+          "note": "Seapower (Navy PEO): more than 8 h; The War Zone: over 10 h; Wikipedia: 12 h in the design text and 15 h maximum in the specification box."
+        },
+        "propulsion": "1 x Rolls-Royce 250-C47 turboshaft (Wikipedia lists the 250-C47B at 813 shp and notes the C47E was incorporated in 2013)"
+      },
+      "basing": "shipboard_helo",
+      "embarked_on": [
+        "US_LCS_INDEPENDENCE",
+        "US_LCS_FREEDOM"
+      ],
+      "crew": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "seapower-mq8c-ten-operational-2023",
+          "twz-mq8c-lcs-eyes-2022"
+        ],
+        "note": "Unmanned; operated by detachments from Helicopter Sea Combat squadrons embarked on the host ship."
+      },
+      "hardpoints": {
+        "value": 0,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-mq8c-lcs-eyes-2022",
+          "wiki-mq-8c-fire-scout"
+        ],
+        "note": "The MQ-8C carried no weapons in service. APKWS guided rockets (7-tube pods) were planned and then dropped; arming was technically possible but never funded."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Analyst judgement: light commercial-helicopter airframe (Bell 407) with no signature treatment; no public figure."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_ZPY8",
+          "count": 1,
+          "note": "Leonardo Osprey 30 AESA radar, designated AN/ZPY-8: about 50 kg, fixed panels distributed around the airframe for 360-degree coverage, no moving antenna. Selected May 2016 and retrofitted to deploying aircraft. No range figure found. Id coined - not in roster."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "ISR",
+          "name": "Surveillance and over-the-horizon targeting (unarmed)",
+          "role": "ISR",
+          "weapons": [],
+          "basis": "Baseline payload is the AESA radar and an EO/IR turret with laser designator; no weapons were carried (The War Zone; Seapower).",
+          "sources": [
+            "twz-mq8c-lcs-eyes-2022",
+            "seapower-mq8c-ten-operational-2023"
+          ]
+        }
+      ],
+      "notes": "ROSTER CORRECTION: the MQ-8C is no longer an active fleet system as of 2026-12-04 - operational employment was to end at the close of FY2024 and the type was to be sundowned by the end of FY2026, barely two years after its first real deployments. Include it only for scenarios set in 2021-2024 (LCS deployments) or as a stored/reactivated asset. When it was in use its value to an LCS was reach: more than double the on-station endurance and three times the payload of the MQ-8B, with an AESA surface-search radar letting an LCS build a surface picture and hand off targets well beyond the ship's horizon - relevant because LCS were being fitted with the Naval Strike Missile, whose range exceeds the ship's own sensors. It detected and tracked; other assets shot. A sonobuoy-dispensing ASW kit and a COBRA Block II mine-detection payload were studied or planned, but neither was confirmed as fielded in the sources opened. Weaknesses: unarmed, slow (about 140 kn), and only about ten airframes were kept operational. Wikipedia's specification box lists a \"capacity\" of 2,950 lb while its design text gives a payload of about 318 kg (701 lb); the discrepancy is unresolved and neither is recorded as a datum.",
+      "sources": [
+        "wiki-mq-8c-fire-scout",
+        "twz-mq8c-lcs-eyes-2022",
+        "northrop-fire-scout",
+        "seapower-mq8c-ten-operational-2023"
+      ]
+    },
+    {
+      "id": "US_COD_CMV22",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "TRANSPORT",
+      "class_name": "CMV-22B Osprey",
+      "nato_name": null,
+      "display_name": "CMV-22B Osprey carrier onboard delivery tiltrotor",
+      "variant_modelled": "CMV-22B (Navy COD variant of the MV-22B with extended-range fuel system, HF radio and public-address system)",
+      "role": "Carrier onboard delivery (COD): moves people, mail, high-priority parts and cargo between shore bases and the carrier strike group, replacing the C-2A Greyhound. Unlike the C-2 it lands vertically, so it can also deliver directly to other air-capable ships, and it can carry the F-35C's F135 engine power module. Secondary roles named by the Navy include search and rescue and support to Naval Special Warfare.",
+      "status": {
+        "in_service": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "The number delivered and in service as of December 2026 was not found in the sources opened. Deliveries began in February 2020 against a programme of 44 (39 ordered in the 2018 multi-year contract)."
+        },
+        "building_or_planned": {
+          "value": 44,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-cmv-22b",
+            "wiki-v-22-osprey"
+          ],
+          "note": "Total programme of record: 44 aircraft (reduced from 48). This is the programme total, not the number still to be delivered."
+        },
+        "first_commissioned": 2021,
+        "fleets": "Fleet Logistics Multi-Mission Wing: VRM-30 (first squadron), VRM-50 (training squadron, San Diego) and VRM-40 (Norfolk, Virginia); HX-21 for test.",
+        "note": "IOC 2021; first deployment summer 2021 aboard USS Carl Vinson. The whole V-22 fleet was grounded from 6 December 2023 to early March 2024 after the fatal CV-22B crash off Yakushima, Japan, and paused again in December 2024."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 17.48,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-v-22-osprey",
+            "wiki-v-22-osprey"
+          ],
+          "note": "Fuselage length 57.3 ft; about 19.2 m (63 ft) stowed with wing and rotors folded, which is the figure Naval Technology quotes for the CMV-22B."
+        },
+        "wingspan_m": {
+          "value": 25.78,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-v-22-osprey",
+            "wiki-v-22-osprey",
+            "navaltech-cmv-22b"
+          ],
+          "note": "Width with rotors turning (84.6 ft). Wing span alone is 13.97 m; each rotor is 11.6 m in diameter; folded width 5.6 m."
+        },
+        "mtow_kg": {
+          "value": 23859,
+          "unit": "kg",
+          "min": 23859,
+          "max": 27442,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "boeing-v-22-osprey",
+            "navaltech-cmv-22b",
+            "wiki-v-22-osprey"
+          ],
+          "note": "Vertical take-off maximum 52,600 lb (23,859 kg); short take-off 57,000 lb (25,855 kg); Wikipedia gives 60,500 lb (27,442 kg) for a self-deploy short take-off. Figures are V-22 family values; the CMV-22B carries more fuel than the MV-22B."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 509,
+          "unit": "km/h",
+          "min": 509,
+          "max": 565,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-v-22-osprey"
+          ],
+          "note": "275 kn at sea level (MV-22B figure; Wikipedia also gives 305 kn at 15,000 ft)."
+        },
+        "cruise_speed_kmh": {
+          "value": 498,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-cmv-22b"
+          ],
+          "note": "Naval Technology quotes a cruising speed of 269 kn for the CMV-22B."
+        },
+        "ceiling_m": {
+          "value": 7620,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-cmv-22b",
+            "wiki-v-22-osprey"
+          ],
+          "note": "25,000 ft."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published as a radius. The design mission is a one-way shore-to-ship leg: see ferry_range_km."
+        },
+        "ferry_range_km": {
+          "value": 2130,
+          "unit": "km",
+          "min": 2130,
+          "max": 2158,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-v-22-osprey",
+            "navaltech-cmv-22b"
+          ],
+          "note": "Unrefuelled range with the extended-range fuel system: 1,150 nmi (2,130 km), quoted with a 6,000 lb payload; Naval Technology also prints 1,165 nmi. This is the COD mission range rather than a maximum ferry range (the MV-22B self-deploy ferry range is given by Wikipedia as 2,230 nmi)."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "propulsion": "2 x Rolls-Royce AE 1107C (T406) turboshafts, 6,150 shp each, driving two three-bladed tilting proprotors",
+        "payload_kg": {
+          "value": 2720,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-cmv-22b"
+          ],
+          "note": "Up to 6,000 lb (2,720 kg) of cargo and/or personnel over the 1,150 nmi mission; up to 23 passengers. Short-range internal loads can be much heavier (V-22 family: up to 20,000 lb internal or 15,000 lb external, per Wikipedia)."
+        }
+      },
+      "basing": "carrier_and_land",
+      "embarked_on": [
+        "US_CVN_NIMITZ",
+        "US_CVN_FORD"
+      ],
+      "crew": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-cmv-22b",
+          "boeing-v-22-osprey"
+        ],
+        "note": "Naval Technology: pilot, co-pilot, crew chief and second aircrewman; Boeing lists two cockpit crew seats for the CMV."
+      },
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Unarmed logistics aircraft; no weapon stations are described for the CMV-22B in the sources opened."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Analyst judgement: large tiltrotor with two 11.6 m proprotors and no signature treatment; no public figure."
+      },
+      "sensors": [],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "COD",
+          "name": "Carrier onboard delivery",
+          "role": "TRANSPORT",
+          "weapons": [],
+          "basis": "Stated mission: up to 6,000 lb of cargo/personnel (up to 23 passengers) over 1,150 nmi; can carry an F135 engine power module to the carrier.",
+          "sources": [
+            "navaltech-cmv-22b",
+            "breakingdefense-cmv22b-first-delivery-2020"
+          ]
+        }
+      ],
+      "notes": "Wargame relevance is logistics, not combat: the CMV-22B is how a carrier at sea receives urgent parts (including F-35C engine modules, which the C-2A could not carry), people and mail, and because it lands vertically it can serve other ships in the group and austere shore sites. Its availability has been the weak point. After the November 2023 CV-22B crash (a proprotor gearbox failure traced to inclusions in the gear steel) the fleet was grounded for about three months, and it returned under an interim clearance requiring aircraft to stay within 30 minutes of a suitable landing area, with tighter limits on aircraft whose gearboxes had fewer than about 400 flight hours. For a Navy that flies over blue water this was severe: VRM-30 lost two deployments (USS Theodore Roosevelt and USS Abraham Lincoln), and the detachment on USS Carl Vinson could not fly on some days depending on the carrier's position in the western Pacific. Redesigned gearboxes using triple-melted steel were due to start delivering in January 2026, with the programme's stated goal an unrestricted fleet by the end of 2026; whether that was achieved is not confirmed in the sources opened, so a designer should treat long over-water COD legs in 2024-2026 as constrained. As of May 2025 the V-22 aerial-refuelling system would not be fielded: NAVAIR said the programme office had \"no requirement at this time for that effort\" (The Aviationist, 2 May 2025, reporting on the Marine MV-22B kit). Detachment size per carrier and the current fleet count were not found in the sources opened.",
+      "sources": [
+        "wiki-v-22-osprey",
+        "navaltech-cmv-22b",
+        "boeing-v-22-osprey",
+        "breakingdefense-v22-restrictions-2025",
+        "breakingdefense-cmv22-groundings-2025",
+        "breakingdefense-cmv22b-first-delivery-2020",
+        "aviationist-v22-restrictions-2025"
+      ]
+    },
+    {
+      "id": "US_BMR_B1B",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "BOMBER",
+      "class_name": "B-1B Lancer",
+      "nato_name": null,
+      "display_name": "B-1B Lancer (LRASM carrier)",
+      "variant_modelled": "B-1B with Integrated Battle Station upgrade (completed 2020), conventional-only, internal carriage of 24 AGM-158-family missiles",
+      "role": "Supersonic variable-geometry conventional heavy bomber with the largest internal payload in the USAF. For naval warfare it is the Air Force's established LRASM carrier: a single aircraft can launch a 24-missile stealthy anti-ship salvo from outside most ship-based air defences, and it can also lay Quickstrike sea mines. It lost its nuclear role after the Cold War.",
+      "status": {
+        "in_service": {
+          "value": 44,
+          "unit": "count",
+          "min": 44,
+          "max": 45,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-b1-boneyard-flagship-2026",
+            "asf-b1-fairford-buildup-2026",
+            "asf-almanac-b-1",
+            "wiki-b-1-lancer"
+          ],
+          "note": "Air & Space Forces Magazine (March and May 2026) gives 44 B-1s in the inventory, citing FY2027 budget documents; its almanac page and Wikipedia (as of 2025) give 45. 17 were retired in 2021 (four kept in reclaimable storage); two stored aircraft (\"Lancelot\" and 86-0115 \"Apocalypse II\", returned April 2026) have been regenerated to replace aircraft lost to a 2022 engine fire and a January 2024 landing crash at Ellsworth. Mission-capable numbers are far lower: the late-2024 mission-capable rate was 47 percent, \"suggesting around 20-22 jets are actually available\", and about a dozen aircraft at RAF Fairford in March 2026 was described as possibly more than half the mission-capable fleet."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-1",
+            "wiki-b-1-lancer"
+          ],
+          "note": "Out of production (100 B-1B built, delivered 1985-1988, plus four B-1A prototypes; Wikipedia). To be replaced by the B-21."
+        },
+        "first_commissioned": 1986,
+        "fleets": "Air Force Global Strike Command: 7th Bomb Wing, Dyess AFB, Texas; 28th Bomb Wing, Ellsworth AFB, South Dakota; test aircraft at Edwards AFB and Eglin AFB.",
+        "note": "Retirement has moved right: once planned for the early 2030s, the FY2027 budget documents show the Air Force plans to keep the B-1B through 2037, with US$342 million of modernisation planned for 2027-2031 (Air & Space Forces Magazine, April 2026; CRS IF12945, July 2026). Section 146 of the FY2026 NDAA extends to 2030 a prior prohibition on reductions to the B-1B fleet (CRS). Wikipedia says upgrades may keep it in service until about 2038."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 44.5,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-1",
+            "wiki-b-1-lancer"
+          ],
+          "note": "146 ft."
+        },
+        "wingspan_m": {
+          "value": 41.8,
+          "unit": "m",
+          "min": 24.1,
+          "max": 41.8,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-1",
+            "wiki-b-1-lancer"
+          ],
+          "note": "137 ft with wings forward; 79 ft (24.1 m) fully swept."
+        },
+        "mtow_kg": {
+          "value": 216364,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-1",
+            "wiki-b-1-lancer"
+          ],
+          "note": "477,000 lb."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1335,
+          "unit": "km/h",
+          "min": 1126,
+          "max": 1450,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-b-1-lancer",
+            "asf-almanac-b-1"
+          ],
+          "note": "Wikipedia: Mach 1.25 (1,335 km/h) at altitude and about 1,126 km/h (Mach 0.92) at low level. The Air & Space Forces almanac quotes the official \"900+ mph at sea level\" (about 1,450 km/h). Supersonic dash is clean-configuration performance."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No cruise-speed figure in the sources opened."
+        },
+        "ceiling_m": {
+          "value": 9144,
+          "unit": "m",
+          "min": 9144,
+          "max": 18000,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-1",
+            "wiki-b-1-lancer"
+          ],
+          "note": "Official figure is only \"more than 30,000 ft\" (9,144 m); Wikipedia lists a service ceiling of 60,000 ft (18,000 m). The value stored is the official floor."
+        },
+        "combat_radius_km": {
+          "value": 3800,
+          "unit": "km",
+          "min": 2770,
+          "max": 4700,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-b-1-lancer",
+            "asf-almanac-b-1"
+          ],
+          "note": "Derived, not a published radius. Wikipedia gives range 5,100 nmi (9,400 km) clean and 4,100 nmi (7,600 km) with a 37,000 lb weapon load; half the loaded range, rounded, is about 3,800 km with no reserve allowance. Wikipedia also lists a \"combat range\" of 2,993 nmi (5,543 km); this was formerly stored here as a radius, which overstated reach. If that figure is a round-trip mission range the radius would be about 2,770 km (min). The max (4,700 km) is half the 9,400 km clean range. Air-refuellable, so practical reach is set by tanker support."
+        },
+        "ferry_range_km": {
+          "value": 11998,
+          "unit": "km",
+          "min": 7600,
+          "max": 11998,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-1",
+            "wiki-b-1-lancer"
+          ],
+          "note": "Unrefuelled range \"approx. 7,455 miles\" (11,998 km) per the Air & Space Forces almanac; Wikipedia gives 5,100 nmi (9,400 km), or 4,100 nmi (7,600 km) with a 37,000 lb weapon load."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published; missions are routinely extended by air refuelling."
+        },
+        "propulsion": "4 x General Electric F101-GE-102 afterburning turbofans, 30,780 lbf each with afterburner"
+      },
+      "basing": "land",
+      "crew": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "asf-almanac-b-1",
+          "wiki-b-1-lancer"
+        ],
+        "note": "Aircraft commander, pilot, offensive systems officer and defensive systems officer."
+      },
+      "hardpoints": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "asf-b1-external-pylons-2025",
+          "twz-b1-external-jassm-2020",
+          "wiki-b-1-lancer"
+        ],
+        "note": "FIELD MEANING in this file: hardpoints = count of carriage positions as described in this note (not standardised across entries); a simulation must not treat it as a uniform pylon/station count. Value is the number of EXTERNAL hardpoints. Six external hardpoints (originally for nuclear ALCMs, deactivated under arms control; one reactivated for the Sniper pod) in addition to three internal weapons bays with a quoted 75,000 lb internal capacity. External weapon carriage is not operational: the Load Adaptable Modular (LAM) pylon is in test and the FY2026 budget funds an External Heavy-Stores Pylon programme."
+      },
+      "signature": {
+        "rcs_class": "reduced",
+        "rcs_basis": "Qualitative analyst judgement: Wikipedia notes the external weapon stations went largely unused because of radar cross-section, implying a managed but not low-observable signature; it is not a stealth aircraft. No published figure used."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_APQ164",
+          "count": 1,
+          "note": "AN/APQ-164 passive electronically scanned offensive radar with synthetic-aperture and terrain-following modes. Id coined - not in roster."
+        },
+        {
+          "sensor_id": "US_EO_SNIPER",
+          "count": 1,
+          "note": "AN/AAQ-33 Sniper Advanced Targeting Pod on an external station (optional). Id coined - not in roster."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "ASUW",
+          "name": "Anti-ship strike, internal LRASM",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_LRASM",
+              "count": 24
+            }
+          ],
+          "basis": "Stated capacity: 24 AGM-158A JASSM, JASSM-ER or LRASM internally (Air & Space Forces almanac; The War Zone). LRASM reached USAF early operational capability on the B-1B in December 2018. A full 24-LRASM sortie is a capacity figure - actual loads depend on missile inventory.",
+          "sources": [
+            "asf-almanac-b-1",
+            "twz-b1-external-jassm-2020",
+            "wiki-agm-158c-lrasm",
+            "asf-b52-lrasm-integration-2026"
+          ]
+        },
+        {
+          "id": "ASUW_EXT",
+          "name": "Anti-ship strike with external pylons (in development)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_LRASM",
+              "count": 36
+            }
+          ],
+          "basis": "Development goal, not fielded: reopening the six external stations would raise the JASSM/LRASM load from 24 to 36 (up to 12 external). Captive carry demonstrated November 2020; pylon programme funded in the FY2026 request.",
+          "sources": [
+            "asf-b1-external-pylons-2025",
+            "twz-b1-external-jassm-2020"
+          ]
+        },
+        {
+          "id": "LAND_STRIKE",
+          "name": "Stand-off land attack",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_LACM_JASSMER",
+              "count": 24
+            }
+          ],
+          "basis": "Stated capacity (Air & Space Forces almanac). JASSM was fired from B-1Bs against Syria in 2018.",
+          "sources": [
+            "asf-almanac-b-1",
+            "twz-b1-external-jassm-2020"
+          ]
+        },
+        {
+          "id": "MINING",
+          "name": "Aerial minelaying, Quickstrike",
+          "role": "MINING",
+          "weapons": [
+            {
+              "weapon_id": "US_MINE_QUICKSTRIKE",
+              "count": 84
+            }
+          ],
+          "basis": "Stated capacity: 84 Mk 62 (500 lb) Quickstrike mines, or 8 Mk 65 (2,000 lb) per the Air & Space Forces almanac (Wikipedia's load table shows 12 Mk 65).",
+          "sources": [
+            "asf-almanac-b-1",
+            "wiki-b-1-lancer"
+          ]
+        },
+        {
+          "id": "JDAM",
+          "name": "Direct attack, 2,000 lb JDAM",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_MAVERICK",
+              "count": 24
+            }
+          ],
+          "basis": "Stated capacity: 24 GBU-31 JDAM (or 15 GBU-38, or 84 Mk 82). The roster id US_ASM_MAVERICK is the database's reference entry for JDAM / laser-guided bombs; the B-1B does not carry Maverick.",
+          "sources": [
+            "asf-almanac-b-1"
+          ]
+        }
+      ],
+      "notes": "Doctrine and employment: the B-1B is the bomber the USAF has actually paired with LRASM (first LRASM air-launch test from a B-1B in 2013, early operational capability in December 2018; the almanac calls it the USAF's sole LRASM carrier). A four-ship could in principle put 96 LRASM on a surface action group - by capacity the largest anti-ship salvo generator recorded in this file - but real loads are limited by missile stocks (as of mid-2024 the Air Force planned to buy 115 LRASM the following year and about 550 by the end of the decade, at upwards of US$3 million each). The aircraft relies on off-board targeting (P-8A, MQ-4C, E-2D, satellites) to launch from outside the defended zone; its own APQ-164 radar and Sniper pod can find and identify ships but only at ranges that expose a non-stealthy bomber. Limitations: no stealth, no air-to-air weapons, conventional only, and chronically poor availability (in August 2019 only six B-1Bs were fully mission capable, with 15 in depot maintenance and 39 under repair and inspection, per Wikipedia; 47 percent mission-capable in late 2024, the lowest of the three bombers against 56 percent for the B-2 and 54 percent for the B-52). Defensive suite is the AN/ALQ-161 radar-warning and jamming system. Combat record: JASSM strikes on Syria in 2018; struck 85 targets in Iraq and Syria on 2 February 2024; took part in US strikes in Venezuela in January 2026 (Wikipedia); and from March 2026 flew sustained strikes on Iran from RAF Fairford during Operation Epic Fury (about a dozen B-1s plus B-52s at the base by mid-March, with crews photographed swapping cruise missiles for JDAMs as Iranian air defences weakened). It is being used as the hypersonic-weapon testbed (LAM pylon rated for a 5,000-7,500 lb store) and may carry HACM or ARRW externally in future.",
+      "sources": [
+        "asf-almanac-b-1",
+        "wiki-b-1-lancer",
+        "asf-b1-boneyard-flagship-2026",
+        "asf-b1-fairford-buildup-2026",
+        "asf-b1-external-pylons-2025",
+        "twz-b1-external-jassm-2020",
+        "wiki-agm-158c-lrasm",
+        "asf-b52-lrasm-integration-2026",
+        "asf-b2-quicksink-rimpac-2024",
+        "asf-b1-b2-through-2037-2026",
+        "crs-if12945-2026"
+      ]
+    },
+    {
+      "id": "US_BMR_B52H",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "BOMBER",
+      "class_name": "B-52H Stratofortress",
+      "nato_name": null,
+      "display_name": "B-52H Stratofortress (maritime strike / mining)",
+      "variant_modelled": "B-52H with CONECT and internal weapons bay upgrade (TF33 engines, AN/APQ-166 radar); B-52J re-engining and new radar not yet fielded",
+      "role": "Long-range subsonic heavy bomber and the USAF's main stand-off missile truck. In the maritime role it lays Quickstrike / Quickstrike-ER sea mines, conducts ocean surveillance, and is being given LRASM; it also carries JASSM/JASSM-ER, JDAM and (in the nuclear role) the AGM-86B ALCM.",
+      "status": {
+        "in_service": {
+          "value": 75,
+          "unit": "count",
+          "min": 75,
+          "max": 76,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "asf-world-bombers-2026",
+            "asf-almanac-b-52",
+            "wiki-b-52",
+            "aviationist-b52-edwards-crash-2026"
+          ],
+          "note": "Air & Space Forces Magazine (July 2026) says the Air Force \"now has 75 B-52s\" after B-52H 60-0061 crashed on take-off at Edwards AFB on 15 June 2026 during a radar-modernisation test sortie, killing all eight aboard. (The A&SF article's body gives 15 June but a photo caption says 29 June; The Aviationist's same-day report and wire coverage date the crash 15 June, so 15 June is used. The Aviationist gave the tail number 60-0061 as unconfirmed at the time.) The pre-crash inventory was 76 (almanac). It is unclear whether a stored aircraft will be regenerated."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-52"
+          ],
+          "note": "Out of production (102 B-52H delivered 1961-1962). All are to be converted to B-52J; no new airframes."
+        },
+        "first_commissioned": 1961,
+        "fleets": "Air Force Global Strike Command: 2nd Bomb Wing (Barksdale AFB, Louisiana) and 5th Bomb Wing (Minot AFB, North Dakota); Air Force Reserve 307th Bomb Wing (Barksdale); test at Edwards AFB.",
+        "note": "B-52J upgrade: Rolls-Royce F130 engines (CERP passed critical design review May 2026; first aircraft arrived at Boeing San Antonio for modification 30 November 2026) and the AN/APQ-188 AESA radar (RMP, delayed about three years by integration problems and cost growth). B-52J IOC is expected around 2032 with fleet-wide retrofit by about 2038. No F130s had been installed as of mid-2026."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 48.5,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-52",
+            "airforcetech-b-52",
+            "wiki-b-52"
+          ],
+          "note": "159.3 ft."
+        },
+        "wingspan_m": {
+          "value": 56.4,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-52",
+            "airforcetech-b-52",
+            "wiki-b-52"
+          ],
+          "note": "185 ft."
+        },
+        "mtow_kg": {
+          "value": 221350,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-52",
+            "airforcetech-b-52",
+            "wiki-b-52"
+          ],
+          "note": "488,000 lb (221,350 kg); Airforce Technology converts the same figure as 219,600 kg."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1046,
+          "unit": "km/h",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-52",
+            "wiki-b-52",
+            "airforcetech-b-52"
+          ],
+          "note": "650 mph (Mach 0.84)."
+        },
+        "cruise_speed_kmh": {
+          "value": 819,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-b-52"
+          ],
+          "note": "509 mph; Wikipedia only."
+        },
+        "ceiling_m": {
+          "value": 15240,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-52",
+            "airforcetech-b-52",
+            "wiki-b-52"
+          ],
+          "note": "50,000 ft."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No radius figure in the sources opened. Wikipedia labels the 8,800-mile unrefuelled range as \"combat range\"; in practice reach is set by air refuelling."
+        },
+        "ferry_range_km": {
+          "value": 14160,
+          "unit": "km",
+          "min": 14160,
+          "max": 16327,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-52",
+            "wiki-b-52"
+          ],
+          "note": "Unrefuelled range 8,800 miles (14,160 km) per the Air & Space Forces almanac; Wikipedia lists a ferry range of 10,145 miles (16,327 km)."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published; limited by crew endurance with air refuelling."
+        },
+        "propulsion": "8 x Pratt & Whitney TF33-P-3/103 turbofans, 17,000 lbf each (to be replaced by 8 x Rolls-Royce F130 in the B-52J)"
+      },
+      "basing": "land",
+      "crew": {
+        "value": 5,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "asf-almanac-b-52",
+          "wiki-b-52"
+        ],
+        "note": "Two pilots, navigator, radar navigator and electronic warfare officer (the radar navigator position goes away in the B-52J)."
+      },
+      "hardpoints": {
+        "value": 20,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "asf-almanac-b-52",
+          "asf-b52-lrasm-integration-2026"
+        ],
+        "note": "FIELD MEANING in this file: hardpoints = count of carriage positions as described in this note (not standardised across entries); a simulation must not treat it as a uniform pylon/station count. Counted as cruise-missile-class weapon positions: 12 external (underwing pylons) plus 8 internal on the rotary launcher. Total ordnance capacity about 70,000 lb. This is a missile-position count, not a pylon count: the 12 external rounds hang on the underwing pylons, the 8 internal ones on the rotary launcher."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "Analyst judgement: 56 m span, eight podded engines, slab-sided fuselage and no signature treatment; no published figure used. The aircraft is employed as a stand-off launcher for that reason."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_APQ166",
+          "count": 1,
+          "note": "AN/APQ-166 mechanically scanned strategic radar; being replaced by the AN/APQ-188 AESA under the Radar Modernization Program (not yet fielded). Id coined - not in roster."
+        },
+        {
+          "sensor_id": "US_EO_SNIPER",
+          "count": 1,
+          "note": "Sniper or Litening targeting pod on an underwing station; AN/ASQ-236 \"Dragon's Eye\" SAR pod also certified. Id coined - not in roster."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "LAND_STRIKE",
+          "name": "Stand-off land attack, JASSM family",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_LACM_JASSMER",
+              "count": 20
+            }
+          ],
+          "basis": "Stated capacity on upgraded aircraft: 12 AGM-158 JASSM externally plus 8 JASSM-ER internally (Air & Space Forces almanac; \"can already carry up to 20 JASSMs\"). B-52Hs were photographed carrying JASSM during the 2026 Iran war.",
+          "sources": [
+            "asf-almanac-b-52",
+            "asf-b52-lrasm-integration-2026",
+            "wiki-b-52"
+          ]
+        },
+        {
+          "id": "ASUW_PLANNED",
+          "name": "Anti-ship strike, LRASM (planned - not yet integrated)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_LRASM",
+              "count": 20
+            }
+          ],
+          "basis": "Planned: a 7 October 2026 NAVAIR notice announced the intent to contract Lockheed Martin for LRASM integration on the B-52; Air & Space Forces Magazine says the bomber \"may soon be able to carry up to 20\". No schedule or internal/external split published. Do not use for scenarios before integration is complete.",
+          "sources": [
+            "asf-b52-lrasm-integration-2026"
+          ]
+        },
+        {
+          "id": "MINING_ER",
+          "name": "Stand-off minelaying, Quickstrike-ER",
+          "role": "MINING",
+          "weapons": [
+            {
+              "weapon_id": "US_MINE_QUICKSTRIKE",
+              "count": 4
+            }
+          ],
+          "basis": "Observed: a B-52H carried four 2,000 lb-class Quickstrike-ER winged mines in a Valiant Shield 2018 test (The War Zone). The maximum load is not public; conventional Mk 62 Quickstrike mines are also listed in the B-52H armament by the Air & Space Forces almanac without a count.",
+          "sources": [
+            "twz-b52-quickstrike-er-2018",
+            "asf-almanac-b-52"
+          ]
+        }
+      ],
+      "notes": "Maritime employment: (1) Mining - the B-52 is certified for the Quickstrike family, and with JDAM-ER wing kits (Quickstrike-ER) it can lay a precise minefield from 40-50 miles away in a single pass instead of flying low and slow (classic Quickstrikes are released below about 500 ft and 300 kn) over a defended strait; the mines are for water of about 300 ft or less. B-52s also flew minelaying missions in BALTOPS 2018. (2) Ocean surveillance - two B-52s can monitor about 140,000 square miles of ocean in two hours (Wikipedia). (3) Anti-ship missiles - Harpoon was adapted to the B-52 (Wikipedia's Harpoon article lists the B-52H as a carrier, citing CSIS), but none of the sources opened confirms the B-52H still carries it or gives a load, so no Harpoon loadout is recorded; LRASM integration was only at the contract-intent stage in October 2026. The War Zone also notes a 2021 test in the same anti-ship JDAM line of work in which JDAMs were dropped from a B-52H. Limitations: very large radar signature, subsonic, so it must launch from outside the SAM and fighter envelope and depends on off-board targeting; its mechanically scanned APQ-166 radar is obsolescent and the AESA replacement has slipped about three years - and a B-52H flying a test sortie for that programme was lost in the 15 June 2026 crash (the first B-52 loss since 2016). Combat record: in continuous service since 1961; struck Islamic State targets in Syria in December 2024; in the 2026 Iran war (Operation Epic Fury) B-52s struck ballistic-missile sites and command posts with stand-off weapons from 3 March 2026 and later in the month began flying over Iranian territory. Mission-capable rate was 54 percent in 2024. Planned to serve beyond 2050 as the B-52J.",
+      "sources": [
+        "asf-almanac-b-52",
+        "wiki-b-52",
+        "airforcetech-b-52",
+        "asf-b1-fairford-buildup-2026",
+        "asf-world-bombers-2026",
+        "asf-b52-lrasm-integration-2026",
+        "twz-b52-quickstrike-er-2018",
+        "twz-quicksink-first-vessel-2022",
+        "wiki-harpoon",
+        "aviationist-b52-edwards-crash-2026"
+      ]
+    },
+    {
+      "id": "US_BMR_B2",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "BOMBER",
+      "class_name": "B-2A Spirit",
+      "nato_name": null,
+      "display_name": "B-2A Spirit (Quicksink / maritime strike)",
+      "variant_modelled": "B-2A Block 30 with AESA radar; maritime-strike demonstrations with Quicksink (2024-2025) and LRASM (2026)",
+      "role": "Low-observable flying-wing penetrating heavy bomber for nuclear and conventional strike. It is the only US aircraft that can deliver large numbers of short-range weapons against defended targets, which is why the Air Force has used it to demonstrate Quicksink ship-killing guided bombs and, in 2026, LRASM.",
+      "status": {
+        "in_service": {
+          "value": 19,
+          "unit": "count",
+          "min": 19,
+          "max": 20,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-b-2-spirit",
+            "asf-almanac-b-2"
+          ],
+          "note": "Wikipedia: 19 in the active inventory after the May 2024 decision not to repair AV-16 \"Spirit of Hawaii\" (damaged in a landing accident). The Air & Space Forces almanac still lists 20 of 21 built. Only a portion are mission-capable at any time; seven flew the June 2025 Iran strike."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-2"
+          ],
+          "note": "Out of production (21 built); to be replaced by the B-21 Raider."
+        },
+        "first_commissioned": 1997,
+        "fleets": "Air Force Global Strike Command 509th Bomb Wing (with an Air National Guard associate unit), Whiteman AFB, Missouri; test at Edwards AFB. Forward operating locations used include Andersen AFB, Guam.",
+        "note": "IOC April 1997. Fleet stood down for six months to May 2023 after landing accidents. Retirement is tied to B-21 fielding: \"around 2032\" per the almanac, with later reporting that both B-1 and B-2 will stay for roughly another decade."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 21,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-2",
+            "wiki-b-2-spirit"
+          ],
+          "note": "69 ft."
+        },
+        "wingspan_m": {
+          "value": 52.4,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-2",
+            "wiki-b-2-spirit"
+          ],
+          "note": "172 ft."
+        },
+        "mtow_kg": {
+          "value": 152600,
+          "unit": "kg",
+          "min": 152600,
+          "max": 170600,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-2",
+            "wiki-b-2-spirit"
+          ],
+          "note": "The Air & Space Forces almanac gives maximum take-off weight as 336,500 lb (152,600 kg); Wikipedia treats that as normal gross weight and lists a maximum of 376,000 lb (170,600 kg)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1010,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-b-2-spirit"
+          ],
+          "note": "Officially only \"high subsonic\"; Wikipedia gives 630 mph (about 1,010 km/h) at 40,000 ft."
+        },
+        "cruise_speed_kmh": {
+          "value": 900,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-b-2-spirit"
+          ],
+          "note": "560 mph at 40,000 ft; Wikipedia only."
+        },
+        "ceiling_m": {
+          "value": 15240,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-2",
+            "wiki-b-2-spirit"
+          ],
+          "note": "50,000 ft."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No radius figure in the sources opened. Missions are flown intercontinentally with air refuelling - the June 2025 Iran strike was a 37-hour round trip from Missouri."
+        },
+        "ferry_range_km": {
+          "value": 11100,
+          "unit": "km",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-b-2",
+            "wiki-b-2-spirit"
+          ],
+          "note": "Unrefuelled range 6,900 miles (about 11,100 km)."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published; limited by the two-person crew with air refuelling (a 37-hour mission was flown in June 2025)."
+        },
+        "propulsion": "4 x General Electric F118-GE-100 non-afterburning turbofans, 17,300 lbf each"
+      },
+      "basing": "land",
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "asf-almanac-b-2",
+          "wiki-b-2-spirit"
+        ],
+        "note": "Two pilots (pilot and mission commander)."
+      },
+      "hardpoints": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "asf-almanac-b-2",
+          "wiki-b-2-spirit"
+        ],
+        "note": "FIELD MEANING in this file: hardpoints = count of carriage positions as described in this note (not standardised across entries); a simulation must not treat it as a uniform pylon/station count. Value is the number of internal weapons BAYS, not stations. Two internal weapons bays, each fitted with either a rotary launcher (8 large stores) or bomb rack assemblies (40 x 500 lb-class). No external stations. Payload nearly 60,000 lb (official limit 40,000 lb per Wikipedia)."
+      },
+      "signature": {
+        "rcs_class": "very_low",
+        "rcs_basis": "Purpose-designed low-observable flying wing with buried engines, internal weapons only and radar-absorbent structure and coatings; ongoing low-observability upgrades (Air & Space Forces almanac). No numerical figure used."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_APQ181",
+          "count": 1,
+          "note": "AN/APQ-181 radar (designation per Wikipedia); the almanac notes an AESA radar on all Block 30 aircraft that can supply targeting data. Id coined - not in roster."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "QUICKSINK_2000",
+          "name": "Anti-ship, 2,000 lb Quicksink (GBU-31 based)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_QUICKSINK",
+              "count": 16
+            }
+          ],
+          "basis": "Capacity is the B-2's stated load of 16 GBU-31 JDAM; Quicksink is an AFRL seeker kit on that bomb. Employed by a B-2 against ex-USS Tarawa at RIMPAC 2024 (19 July 2024) and against a target vessel off Andoya, Norway, on 3 September 2025 (two GBU-31 seen). Sources describe Quicksink as experimental; operational stocks are not public.",
+          "sources": [
+            "asf-b2-quicksink-rimpac-2024",
+            "aviationist-b2-norway-quicksink-2025",
+            "asf-almanac-b-2"
+          ]
+        },
+        {
+          "id": "QUICKSINK_500",
+          "name": "Anti-ship, 500 lb Quicksink (GBU-38 based)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_QUICKSINK",
+              "count": 80
+            }
+          ],
+          "basis": "Capacity is the B-2's stated load of 80 GBU-38 JDAM. A 500 lb Quicksink variant was tested from a B-2 on the Eglin Gulf range (announced 4 June 2025; photos dated 22 April 2025). Test status only; 80 is a carriage capacity, not an observed Quicksink load.",
+          "sources": [
+            "aviationist-b2-quicksink-500lb-2025",
+            "aviationist-b2-norway-quicksink-2025",
+            "asf-almanac-b-2"
+          ]
+        },
+        {
+          "id": "ASUW_LRASM",
+          "name": "Stand-off anti-ship, LRASM",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_LRASM",
+              "count": 16
+            }
+          ],
+          "basis": "A B-2 fired an LRASM for the first time publicly on 27 June 2026, hitting the ex-USS Juneau in the Valiant Shield 26 SINKEX north of the Marianas. Count of 16 is the general figure for AGM-158-class stand-off weapons on the two rotary launchers (Wikipedia; almanac lists 16 JASSM) - an analyst assumption for LRASM, as no LRASM load figure has been published.",
+          "sources": [
+            "asf-b2-fires-lrasm-2026",
+            "wiki-b-2-spirit",
+            "asf-almanac-b-2"
+          ]
+        },
+        {
+          "id": "LAND_STRIKE",
+          "name": "Stand-off land attack, JASSM-ER",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_LACM_JASSMER",
+              "count": 16
+            }
+          ],
+          "basis": "Stated capacity: 16 AGM-158 JASSM (almanac); JASSM-ER test-launched from the B-2.",
+          "sources": [
+            "asf-almanac-b-2",
+            "wiki-b-2-spirit"
+          ]
+        },
+        {
+          "id": "MINING",
+          "name": "Aerial minelaying, Mk 62 Quickstrike",
+          "role": "MINING",
+          "weapons": [
+            {
+              "weapon_id": "US_MINE_QUICKSTRIKE",
+              "count": 80
+            }
+          ],
+          "basis": "Stated capacity: 80 Mk 62 (500 lb) sea mines on bomb rack assemblies (Air & Space Forces almanac).",
+          "sources": [
+            "asf-almanac-b-2"
+          ]
+        }
+      ],
+      "notes": "Why the B-2 matters at sea: Quicksink turns a cheap JDAM into a ship-killer by adding a nose seeker (a radar seeker with an imaging-infrared camera in a side fairing, per 2024 imagery; AFRL quoted a seeker cost of about US$200,000 falling toward US$50,000) so the bomb can find a moving ship and detonate beside the hull below the waterline for a torpedo-like kill. The weapon is unpowered, so the launch aircraft must come within roughly 15 miles (basic JDAM glide range) of the target - deep inside a warship's area-defence envelope. Only a stealth aircraft can plausibly do that against a defended group, and the B-2 can carry 16 of the 2,000 lb or 80 of the 500 lb weapons, enough to attack many ships or auxiliaries in one pass. Demonstrations: RIMPAC 2024 (ex-Tarawa; Third Fleet called it \"a low-cost, air-delivered method for defeating surface vessels\"), the 500 lb variant at Eglin in spring 2025, and Norway in September 2025, where a Norwegian P-8A located and tracked the target and relayed data to the B-2 while four Norwegian F-35As escorted - a useful template for the kill chain (off-board maritime patrol cueing, stealth bomber delivery). In June 2026 a B-2 also fired LRASM, giving it a stand-off option. Caveats for a designer: Quicksink is still described as an experimental AFRL effort and no inventory is public; the bomb is susceptible to naval close-in defences; the fleet is only 19 aircraft at one main base, with a 56 percent mission-capable rate in 2024. Other weapons: 16 B61/B83 nuclear bombs, 2 GBU-57 Massive Ordnance Penetrators, 16 JSOW. Combat record: Kosovo 1999 onward; Yemen (16 October 2024); Operation Midnight Hammer (22 June 2025: six aircraft dropped 12 GBU-57 on Fordow, a seventh dropped two on Natanz); strikes on Iran from 1 March 2026.",
+      "sources": [
+        "asf-almanac-b-2",
+        "wiki-b-2-spirit",
+        "asf-b1-fairford-buildup-2026",
+        "asf-b2-quicksink-rimpac-2024",
+        "asf-b2-fires-lrasm-2026",
+        "aviationist-b2-quicksink-500lb-2025",
+        "aviationist-b2-norway-quicksink-2025",
+        "twz-quicksink-first-vessel-2022",
+        "asf-world-bombers-2026"
+      ]
+    },
+    {
+      "id": "US_FTR_F15E",
+      "country": "US",
+      "kind": "aircraft",
+      "type": "STRIKE",
+      "class_name": "F-15E Strike Eagle / F-15EX Eagle II",
+      "nato_name": null,
+      "display_name": "F-15E Strike Eagle / F-15EX Eagle II (LRASM / Quicksink integration)",
+      "variant_modelled": "F-15E Strike Eagle with AN/APG-82(V)1 AESA radar and EPAWSS; F-15EX Eagle II differences are given in the notes and in status.in_service_f15ex",
+      "role": "Two-seat, long-range, all-weather strike fighter (F-15E) and its new-build successor (F-15EX), able to carry very heavy external loads including the largest stand-off missiles. For naval warfare it is the USAF's land-based tactical maritime-strike option: the F-15E was the Quicksink development aircraft, and LRASM integration on both the F-15E and F-15EX was contracted from 2025.",
+      "status": {
+        "in_service": {
+          "value": 214,
+          "unit": "count",
+          "min": 214,
+          "max": 218,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "asf-almanac-f-15e",
+            "wiki-f-15e"
+          ],
+          "note": "F-15E only. The Air & Space Forces almanac lists an inventory of 218 (236 produced). Wikipedia records four combat losses in the 2026 Iran war (three shot down in a friendly-fire incident on 1-2 March 2026 and one shot down by Iran on 3 April 2026), giving about 214; the figure is derived, not declared. The Air Force has sought to retire more than half the fleet (keeping about 99 late-model F100-PW-229 aircraft) but Congress has blocked this so far."
+        },
+        "in_service_f15ex": {
+          "value": 22,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-f-15ex"
+          ],
+          "note": "F-15EX delivered to the USAF: Wikipedia's operators list gives \"22 delivered out of 268 planned\", but a note on the same page gives 17 F-15EX built; neither count is dated, so 17-22 is recorded as the range and the higher (apparently newer) figure used. Units: test at Eglin AFB and the Oregon ANG 142nd Wing at Portland (first aircraft June 2024); none had reached Kadena by late October 2026.",
+          "min": 17,
+          "max": 22
+        },
+        "building_or_planned": {
+          "value": 267,
+          "unit": "count",
+          "min": 129,
+          "max": 268,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-f-15ex",
+            "asf-fighter-fleet-mix-2035",
+            "asf-f15ex-kadena-delay-2026"
+          ],
+          "note": "F-15EX planned buy has changed repeatedly: 144 originally, 80 (May 2022), 104 (FY2024), 98 (FY2025 request, per Air & Space Forces), 129 (FY2026 budget proposal, per Wikipedia). Wikipedia says that \"as of March 2026\" the USAF increased its planned fleet to 267 total; its operators list says 268 planned. The FY2027 request asks for 24 more. Value is the newest stated total; min/max span the FY2026 figure and the operators-list figure. Treat the total as unsettled."
+        },
+        "first_commissioned": 1989,
+        "fleets": "F-15E: Seymour Johnson AFB (North Carolina), Mountain Home AFB (Idaho), RAF Lakenheath (UK), plus Eglin and Nellis; rotational deployments to Kadena and the Middle East. F-15EX: Eglin AFB (test), Portland ANGB (142nd Wing); 36 planned for Kadena AB (18th Wing) from FY2027; the 4th Fighter Wing at Seymour Johnson was announced in July 2026 as converting to the F-15EX (Wikipedia).",
+        "note": "F-15E IOC September 1989. F-15EX IOC declared July 2024; full-rate production approved June 2024. Kadena deliveries, once due March-June 2026, were delayed by the August-November 2025 strike at Boeing St. Louis; the first Kadena-bound aircraft left the factory on 28 August 2026 for integration work at Portland."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 19.45,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-f-15e",
+            "wiki-f-15e"
+          ],
+          "note": "63.8 ft."
+        },
+        "wingspan_m": {
+          "value": 13.05,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-f-15e",
+            "wiki-f-15e"
+          ],
+          "note": "42.8 ft."
+        },
+        "mtow_kg": {
+          "value": 36741,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-f-15e",
+            "asf-almanac-f-15ex",
+            "wiki-f-15e"
+          ],
+          "note": "81,000 lb; same figure quoted for the F-15EX."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2655,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-f-15e",
+            "wiki-f-15ex"
+          ],
+          "note": "Mach 2.5 at high altitude (Wikipedia converts this to 1,650 mph, about 2,655 km/h). This is a clean-airframe figure; with conformal tanks and external stores the practical maximum is far lower."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No cruise-speed figure in the sources opened."
+        },
+        "ceiling_m": {
+          "value": 15240,
+          "unit": "m",
+          "min": 15240,
+          "max": 18288,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-f-15e",
+            "wiki-f-15e",
+            "asf-almanac-f-15ex"
+          ],
+          "note": "Air & Space Forces almanac: 50,000 ft for the F-15E and 60,000 ft for the F-15EX; Wikipedia gives 60,000 ft for both."
+        },
+        "combat_radius_km": {
+          "value": 1272,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-f-15e",
+            "wiki-f-15ex"
+          ],
+          "note": "Wikipedia lists a \"combat range\" of 687 nmi (1,272 km) for an air-interdiction mission; commonly read as a radius but the source does not say so explicitly, and it will be shorter with heavy stand-off missiles."
+        },
+        "ferry_range_km": {
+          "value": 4445,
+          "unit": "km",
+          "min": 3889,
+          "max": 4445,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "asf-almanac-f-15e",
+            "wiki-f-15e"
+          ],
+          "note": "2,762 miles (4,445 km) with conformal tanks and three external tanks per the Air & Space Forces almanac; Wikipedia gives 2,100 nmi (3,889 km) for the same configuration."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not published."
+        },
+        "propulsion": "F-15E: 2 x Pratt & Whitney F100-PW-220 (23,450 lbf) or F100-PW-229 (29,000 lbf); F-15EX: 2 x General Electric F110-GE-129 (29,500 lbf)"
+      },
+      "basing": "land",
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "asf-almanac-f-15e",
+          "wiki-f-15e"
+        ],
+        "note": "Pilot and weapon systems officer. The F-15EX can be flown by one or two crew."
+      },
+      "hardpoints": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "FIELD MEANING in this file: hardpoints = count of carriage positions as described in this note (not standardised across entries); a simulation must not treat it as a uniform pylon/station count. Left null because no single total station count for the F-15E was found: Wikipedia's specification lists \"4 wing pylons, fuselage pylons, bomb racks on CFTs\" (23,000 lb of external fuel and ordnance), and its design section says the conformal tanks carry six weapons hardpoints. For the F-15EX Wikipedia gives \"up to 25\" (3+2 under each wing, 3 on each CFT, 9 on fuselage) and the almanac gives a 29,500 lb payload \"including two additional weapon stations\"."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Analyst judgement: non-stealth twin-tail airframe that carries all fuel tanks, pods and weapons externally; no published figure used."
+      },
+      "sensors": [
+        {
+          "sensor_id": "US_RADAR_APG82",
+          "count": 1,
+          "note": "Raytheon AN/APG-82(V)1 AESA radar (replacing the AN/APG-70 across the F-15E fleet; standard on the F-15EX). Id coined - not in roster."
+        },
+        {
+          "sensor_id": "US_EO_SNIPER",
+          "count": 1,
+          "note": "Sniper (AN/AAQ-33), LANTIRN or Litening targeting pod. The F-15EX also carries the Legion Pod with IRST21. Id coined - not in roster."
+        }
+      ],
+      "armament": [],
+      "loadouts": [
+        {
+          "id": "QUICKSINK",
+          "name": "Anti-ship, Quicksink 2,000 lb guided bomb",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_QUICKSINK",
+              "count": 1
+            }
+          ],
+          "basis": "Observed in test: on 28 April 2022 an F-15E of the 85th Test and Evaluation Squadron dropped a single modified GBU-31 that broke a full-scale target vessel in half in the Gulf of Mexico; three F-15Es took part in the August 2021 test. An operational load-out has not been published - the aircraft can carry several 2,000 lb bombs, so the count of 1 is the tested release, not a capacity.",
+          "sources": [
+            "twz-quicksink-first-vessel-2022",
+            "asf-b2-quicksink-rimpac-2024",
+            "aviationist-b2-quicksink-500lb-2025"
+          ]
+        },
+        {
+          "id": "ASUW_LRASM",
+          "name": "Stand-off anti-ship, LRASM (integration in progress)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_ASM_LRASM",
+              "count": 5
+            }
+          ],
+          "basis": "Analyst assumption. NAVAIR announced in January 2025 its intent to contract Lockheed Martin for integration and test of the AGM-158C-1 on the F-15E/EX; no completion date or fielding has been reported in the sources opened. The count of 5 is the maximum JASSM load demonstrated on an F-15E (Project Strike Rodeo, May 2021) - LRASM shares the JASSM form factor; before that test the fighter limit was two, and the F-15EX has flown with three.",
+          "sources": [
+            "aviationist-f15-lrasm-2025",
+            "twz-f15e-five-jassm-2021",
+            "wiki-agm-158c-lrasm"
+          ]
+        },
+        {
+          "id": "LAND_STRIKE",
+          "name": "Stand-off land attack, JASSM-ER",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "US_LACM_JASSMER",
+              "count": 5
+            }
+          ],
+          "basis": "Five AGM-158 loaded on an F-15E in the May 2021 Project Strike Rodeo test (using the rear conformal-tank stations); two was the previous fighter maximum. An F-15E launched a JASSM-ER in January 2021.",
+          "sources": [
+            "twz-f15e-five-jassm-2021"
+          ]
+        },
+        {
+          "id": "AIR_TO_AIR",
+          "name": "Air-to-air / self-escort",
+          "role": "AAW",
+          "weapons": [
+            {
+              "weapon_id": "US_AAM_AIM120",
+              "count": 4
+            },
+            {
+              "weapon_id": "US_AAM_AIM9X",
+              "count": 4
+            }
+          ],
+          "basis": "Stated by the Air & Space Forces almanac for the F-15E: four AIM-9 and four AIM-120, or eight AIM-120, plus the internal 20 mm M61A1 with 500 rounds. The F-15EX can carry up to 12 air-to-air missiles and is listed for the AIM-260.",
+          "sources": [
+            "asf-almanac-f-15e",
+            "asf-almanac-f-15ex",
+            "wiki-f-15ex"
+          ]
+        }
+      ],
+      "notes": "ROSTER NOTE: this entry covers two related aircraft. Neither is a fielded LRASM shooter as far as the sources opened show - LRASM integration was contracted in 2025 and is in progress - and Quicksink remains an AFRL demonstration weapon, so both maritime load-outs are forward-looking. What is real today: the F-15E was the launch aircraft for Quicksink development (2021 and April 2022 tests) and an 85th TES F-15E took part in the June 2026 Valiant Shield SINKEX in which ex-USS Juneau was sunk; the type can carry five JASSM-class missiles, more than any other fighter, which is the basis for expecting a five-LRASM load. The concept (Project Strike Rodeo) is for fighters to supplement bombers as stand-off missile carriers. Other anti-surface weapons listed for the F-15E by Wikipedia include AGM-84H/K SLAM-ER, AGM-154 JSOW, AGM-65 Maverick and (with a citation-needed tag) AGM-84 Harpoon, with the Joint Strike Missile \"to be integrated\"; in USAF service the routine anti-ship capability is JDAM/laser-guided bombs against lightly defended vessels. F-15EX differences: F110-GE-129 engines, 29,500 lb payload with two additional weapon stations, up to 12 AAMs, EPAWSS (AN/ALQ-250) electronic warfare suite, Legion Pod IRST, one or two crew. The 36 F-15EX for Kadena (Okinawa) are the aircraft most relevant to a Western Pacific scenario, but they had not arrived by late October 2026, and Kadena was being covered by rotational F-22, F-35A, F-16 and F-15C/E squadrons. Vulnerabilities: non-stealthy, so against a modern surface group it must launch from stand-off range with off-board targeting; four F-15Es were lost in the 2026 Iran war (three to friendly fire, one to Iranian air defences). Combat record also includes shooting down more than 70 Iranian one-way attack drones on 13 April 2024.",
+      "sources": [
+        "asf-almanac-f-15e",
+        "asf-almanac-f-15ex",
+        "wiki-f-15e",
+        "wiki-f-15ex",
+        "twz-quicksink-first-vessel-2022",
+        "twz-f15e-five-jassm-2021",
+        "aviationist-f15-lrasm-2025",
+        "asf-b2-fires-lrasm-2026",
+        "asf-f15ex-kadena-delay-2026",
+        "asf-kadena-rotation-2026",
+        "asf-fighter-fleet-mix-2035",
+        "asf-world-bombers-2026",
+        "wiki-agm-158c-lrasm"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-mq-4c-triton",
+      "title": "Northrop Grumman MQ-4C Triton",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_MQ-4C_Triton",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-mq-4c-triton",
+      "title": "MQ-4C Triton Broad Area Maritime Surveillance (BAMS) UAS",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/mq-4c-triton-bams-uas-us/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "northrop-triton",
+      "title": "Triton",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/aircraft/triton",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "breakingdefense-mq4c-class-a-mishap-2026",
+      "title": "Navy MQ-4C Triton suffers Class A mishap",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/04/navy-mq-4c-triton-suffers-class-a-mishap/",
+      "published": "2026-04-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-mq4c-ig-audit-2025",
+      "title": "MQ-4C Triton green-lit for initial operations despite 'open deficiencies': Pentagon watchdog",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2025/09/navy-green-lit-mq-4c-triton-for-initial-operations-despite-open-deficiencies-pentagon-watchdog-says/",
+      "published": "2025-09",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-mq4c-crash-2026",
+      "title": "U.S. Navy Confirms MQ-4C Triton Crash",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2026/04/15/u-s-navy-confirms-mq-4c-triton-crash/",
+      "published": "2026-04-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-mq-25-stingray",
+      "title": "Boeing MQ-25 Stingray",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_MQ-25_Stingray",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "boeing-mq-25-stingray",
+      "title": "MQ-25 Stingray",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/autonomous-and-unmanned-systems/mq-25-stingray",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "navaltech-mq-25-stingray",
+      "title": "MQ-25 Stingray Unmanned Aerial Refuelling Aircraft",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/mq-25-stingray-unmanned-aerial-refuelling-aircraft/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-mq25-first-flight-delay-2025",
+      "title": "Boeing's MQ-25 First Flight Delayed to 2026",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/12/10/boeings-mq-25-first-flight-delayed-to-2026/",
+      "published": "2025-12-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-mq25-lrip-2026",
+      "title": "Boeing Awarded LRIP Contract for MQ-25 Stingray",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2026/09/15/boeing-awarded-lrip-contract-for-mq-25-stingray/",
+      "published": "2026-09-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-mq25-reagan-2026",
+      "title": "MQ-25A Stingray Remotely Controlled from USS Ronald Reagan",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2026/10/19/mq-25-stingray-controlled-from-uss-reagan/",
+      "published": "2026-10-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-mq25-strike-pitch-2024",
+      "title": "Boeing pitches new surveillance, strike missions for MQ-25 tanker drone",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2024/04/boeing-pitches-new-surveillance-strike-missions-for-mq-25-tanker-drone/",
+      "published": "2024-04-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-mq-8c-fire-scout",
+      "title": "Northrop Grumman MQ-8C Fire Scout",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_MQ-8C_Fire_Scout",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-mq8c-lcs-eyes-2022",
+      "title": "MQ-8C Fire Scout Is The Long-Range Eyes For Beleaguered Littoral Combat Ships",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/44025/the-mq-8c-fire-scout-is-the-long-range-eyes-for-beleaguered-littoral-combat-ships",
+      "published": "2022-01-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "northrop-fire-scout",
+      "title": "Fire Scout",
+      "publisher": "Northrop Grumman",
+      "url": "https://www.northropgrumman.com/what-we-do/aircraft/fire-scout",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "seapower-mq8c-ten-operational-2023",
+      "title": "Navy Is Sustaining 10 Operational MQ-8C Fire Scout UAVs; Rest in Storage",
+      "publisher": "Seapower Magazine (Navy League)",
+      "url": "https://seapowermagazine.org/navy-is-sustaining-10-operational-mq-8c-fire-scout-uavs-rest-in-storage/",
+      "published": "2023-01-31",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-v-22-osprey",
+      "title": "Bell Boeing V-22 Osprey",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-cmv-22b",
+      "title": "CMV-22B Osprey",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/cmv-22b-osprey/",
+      "published": "2020-07-08",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "boeing-v-22-osprey",
+      "title": "V-22 Osprey",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/defense/military-rotorcraft/v-22-osprey",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "breakingdefense-v22-restrictions-2025",
+      "title": "V-22 will fly with restrictions until 2026",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2025/04/v-22-will-fly-with-restrictions-until-2026/",
+      "published": "2025-04-30",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-cmv22-groundings-2025",
+      "title": "'Considerable' effects: How the Osprey groundings hit one Navy wing",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2025/01/considerable-effects-how-the-osprey-groundings-hit-one-navy-squadron/",
+      "published": "2025-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-cmv22b-first-delivery-2020",
+      "title": "Navy Gets First Bell-Boeing CMV-22B: What It Means",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2020/02/navy-gets-first-bell-boeing-cmv-22b-what-it-means/",
+      "published": "2020-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-almanac-b-1",
+      "title": "B-1B Lancer (weapons and platforms)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/b-1/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-almanac-b-52",
+      "title": "B-52H Stratofortress (weapons and platforms)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/b-52/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-almanac-b-2",
+      "title": "B-2A Spirit (weapons and platforms)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/b-2/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-almanac-f-15e",
+      "title": "F-15E Strike Eagle (weapons and platforms)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/f-15e/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-almanac-f-15ex",
+      "title": "F-15EX Eagle II (weapons and platforms)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/f-15ex/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-b-1-lancer",
+      "title": "Rockwell B-1 Lancer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rockwell_B-1_Lancer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-b-52",
+      "title": "Boeing B-52 Stratofortress",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-b-2-spirit",
+      "title": "Northrop B-2 Spirit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_B-2_Spirit",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-f-15e",
+      "title": "McDonnell Douglas F-15E Strike Eagle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15E_Strike_Eagle",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-f-15ex",
+      "title": "Boeing F-15EX Eagle II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_F-15EX_Eagle_II",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-agm-158c-lrasm",
+      "title": "AGM-158C LRASM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AGM-158C_LRASM",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-harpoon",
+      "title": "Harpoon (missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harpoon_(missile)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "airforcetech-b-52",
+      "title": "B-52H Stratofortress Long-Range Multirole Bomber",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/b52/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-b52-lrasm-integration-2026",
+      "title": "Long-Range Anti-Ship Missile Will Integrate onto B-52",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/b-52-lrasm-integration-anti-ship-missiles/",
+      "published": "2026-10-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-b2-fires-lrasm-2026",
+      "title": "B-2 Fires Ship-Killing Cruise Missile, Air Force Reveals for First Time",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/b-2-fires-ship-killing-cruise-missile-lrasm/",
+      "published": "2026-06-30",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-b1-external-pylons-2025",
+      "title": "Air Force Funds New External Pylons for B-1, Eyeing Loadout Gains and Hypersonic Testing",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-new-external-pylons-b-1-loadout-hypersonic-testing/",
+      "published": "2025-07-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-b1-boneyard-flagship-2026",
+      "title": "From Boneyard to Flagship: B-1 Pulled from Retirement Returns to Service at Dyess",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/b-1-boneyard-flagship-7th-bomb-wing/",
+      "published": "2026-05-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-b1-fairford-buildup-2026",
+      "title": "B-1 Bomber Buildup at UK Base Hits Unprecedented Levels",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/b-1-bombers-iran-british-base/",
+      "published": "2026-03-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-b2-quicksink-rimpac-2024",
+      "title": "B-2 Test Launches New Low-Cost Anti-Ship Weapon at Warship in the Pacific",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/b-2-low-cost-anti-ship-weapon-quicksink/",
+      "published": "2024-07-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-world-bombers-2026",
+      "title": "WORLD: Bombers",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/world-bombers/",
+      "published": "2026-07-24",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-f15ex-kadena-delay-2026",
+      "title": "Air Force Delays F-15EX Deliveries to Kadena, Continues Rotational Deployments",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-delays-f-15ex-deliveries-kadena/",
+      "published": "2026-02-18",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-kadena-rotation-2026",
+      "title": "F-22s, F-15s Rotate in at Kadena to Bolster Pacific Airpower",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/f-22s-f-15s-rotate-in-at-kadena-to-bolster-pacific-airpower/",
+      "published": "2026-10-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-fighter-fleet-mix-2035",
+      "title": "Air Force's Top Planner Lays Out Vision for Fighter Fleet Mix by 2035",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-planner-vision-fighter-fleet-mix-2035/",
+      "published": "2026-10-20",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-quicksink-first-vessel-2022",
+      "title": "The Air Force's New Ship-Killing Smart Bomb Has Sunk Its First Vessel",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/the-air-forces-new-ship-killing-smart-bomb-has-sunk-its-first-vessel",
+      "published": "2022-04-30",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-b52-quickstrike-er-2018",
+      "title": "B-52 Tested 2,000lb Quickstrike-ER Winged Standoff Naval Mines During Valiant Shield",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/23705/b-52-tested-2000lb-quickstrike-er-winged-standoff-naval-mines-during-valiant-shield",
+      "published": "2018-09-20",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-b1-external-jassm-2020",
+      "title": "This Is Our First Look At A B-1 Bomber Carrying A Stealthy Cruise Missile Externally",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/37828/this-is-our-first-look-at-a-b-1-bomber-carrying-a-stealthy-cruise-missile-externally",
+      "published": "2020-11-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-f15e-five-jassm-2021",
+      "title": "Five JASSM Stealth Missiles Have Been Loaded On An F-15E Strike Eagle For The First Time",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/40559/five-jassm-stealth-missiles-have-been-loaded-on-an-f-15e-strike-eagle-for-the-first-time",
+      "published": "2021-05-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-f15-lrasm-2025",
+      "title": "F-15E and F-15EX Set to Be Armed with AGM-158C LRASM",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/01/09/f-15e-f-15ex-to-be-armed-agm-158c-lrasm/",
+      "published": "2025-01-09",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-b2-quicksink-500lb-2025",
+      "title": "USAF Tests 500 lb QUICKSINK Bomb in B-2 Stealth Bomber's Maritime Strike Test",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/06/08/b-2-500-lb-quicksink/",
+      "published": "2025-06-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-b2-norway-quicksink-2025",
+      "title": "USAF B-2 Spirit Teams Up with Norwegian F-35s and P-8 for QUICKSINK Strike",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/09/10/usaf-b-2-spirit-norway-quicksink/",
+      "published": "2025-09-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-b1-b2-through-2037-2026",
+      "title": "Air Force Plans to Keep B-1s Through 2037, Fly B-2s Longer",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-plans-to-fly-b-1s-b-2s-through-2037/",
+      "published": "2026-04-24",
+      "type": "trade_press",
+      "reliability": "B",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "crs-if12945-2026",
+      "title": "U.S. Strategic Bombers (IF12945)",
+      "publisher": "Congressional Research Service (via EveryCRSReport)",
+      "url": "https://www.everycrsreport.com/files/2026-07-31_IF12945_78f0ba94debfcffe247bb575e33d8760ea21fa37.html",
+      "published": "2026-07-31",
+      "type": "government",
+      "reliability": "A",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "satnews-triton-arctic-2024",
+      "title": "Northrop Grumman demos MQ-4C Triton navigation systems over the Arctic Ocean",
+      "publisher": "SatNews (repeating Northrop Grumman release)",
+      "url": "https://satnews.com/2024/09/22/northrop-grumman-demos-mq-4c-triton-navigation-systems-over-the-arctic-ocean/",
+      "published": "2024-09-22",
+      "type": "trade_press",
+      "reliability": "C",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "aviationist-v22-restrictions-2025",
+      "title": "V-22 Osprey Flights to be Restricted Until 2026, Won’t Get Tanker Capability",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/05/02/v-22-flights-restricted-until-2026/",
+      "published": "2025-05-02",
+      "type": "trade_press",
+      "reliability": "B",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "aviationist-b52-edwards-crash-2026",
+      "title": "Breaking: B-52 Stratofortress Bomber Crashed at Edwards AFB",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2026/06/15/b-52-crashed-at-edwards-afb/",
+      "published": "2026-06-15",
+      "type": "trade_press",
+      "reliability": "B",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

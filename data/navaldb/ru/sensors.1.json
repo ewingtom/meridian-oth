@@ -1,0 +1,2602 @@
+{
+  "country": "RU",
+  "category": "sensors",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_RADAR_MR800",
+      "country": "RU",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "MR-800 Flag radar complex (MR-600 Voskhod 3D antenna + MR-500 Kliver 2D antenna, back-to-back on one pedestal)",
+      "nato_name": "Top Pair (Top Sail + Big Net)",
+      "display_name": "MR-800 Flag (Top Pair) long-range 3D air search radar",
+      "technology": "mechanical rotation in azimuth; two antennas back-to-back on one stabilised pedestal - MR-600 Voskhod (Top Sail) 3D face with electronic scanning in elevation, MR-500 Kliver (Big Net) 2D long-range face",
+      "band": "decimetric wavelength (as stated in the export-catalogue data; band letters are not given by any source opened)",
+      "role": "Long-range three-coordinate air and surface surveillance and primary target designation for the S-300F Fort area-defence system on Project 1144 and Project 1164 cruisers",
+      "instrumented_range_km": {
+        "value": 500,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-mr800"
+        ],
+        "note": "Catalogue \"surveillance zone\" range as reproduced by a secondary site; this is the instrumented coverage, not a detection range against any stated target. Only a C-grade source could be opened."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-size aircraft",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No source opened states a detection range against a defined target for MR-800. Do not reuse the 500 km instrumented figure as a detection range."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published in any source opened."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Search radar only - it does not guide weapons; engagement channels belong to the 3R41 Volna fire-control radar."
+      },
+      "elevation_coverage_deg": {
+        "value": 55,
+        "unit": "deg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-mr800"
+        ]
+      },
+      "rotation_rpm": {
+        "value": 12,
+        "unit": "rpm",
+        "min": 3,
+        "max": 12,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-mr800"
+        ],
+        "note": "Catalogue gives a selectable 3-12 rpm; value carries the fastest setting."
+      },
+      "system_mass_t": {
+        "value": 43.5,
+        "unit": "t",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-mr800"
+        ],
+        "note": "Total mass of the complex."
+      },
+      "fitted_to": [
+        "RU_CGN_KIROV",
+        "RU_CG_SLAVA"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "RU_CGN_KIROV",
+          "count": 1,
+          "note": "Foremast of Pyotr Velikiy (Project 11442). The ship has been laid up at Severodvinsk since autumn 2022 and its modernisation was reported cancelled in November 2026."
+        },
+        {
+          "platform_id": "RU_CG_SLAVA",
+          "count": 1,
+          "note": "Varyag retains the original MR-800 Flag. Marshal Ustinov had the MR-600 Voskhod replaced by MR-650 Podberezovik-ET2 in 2014. Moskva (which also carried it) sank on 14 April 2022."
+        }
+      ],
+      "notes": "ROSTER NAME CHECK: \"Voskhod\" is one half of the system, not a synonym. MR-800 Flag is the complex; per Russian Wikipedia (citing Friedman, Naval Institute Guide to World Naval Weapons Systems) it pairs the MR-600 Voskhod 3D radar (NATO Top Sail) with the MR-500 Kliver 2D radar (NATO Big Net) back-to-back, hence Top Pair. RussianShips.info instead describes \"MR-800 Flag\" as the ship-level radar complex made up of MR-600 Voskhod plus the separate Fregat radar on the after mast - the two descriptions conflict and the Friedman-derived one is used here. English Wikipedia labels it \"Voskhod MR-800 (Top Pair)\". Employment: this is the cruiser's long-range volume search set and the main cueing source for Fort; Fregat on the mainmast is the secondary/back-up 3D set. It is a 1970s-generation high-power rotating radar with a very heavy (43.5 t) antenna system, and it is carried only by the Kirov and Slava hulls. Being a single long-range emitter it is a conspicuous ESM beacon, and like any mast radar it is horizon-limited against sea-skimmers; no source opened gives a low-altitude detection figure. By December 2026 the only hull certainly still operating MR-800 is Varyag (Pacific Fleet): Moskva was lost in 2022, Marshal Ustinov and the modernised Admiral Nakhimov carry Podberezovik instead, and Pyotr Velikiy is laid up. Treat it as a legacy system in the sim. All quantitative figures here come from export-catalogue data reproduced on a secondary site (Rosoboronexport's own pages could not be opened - TLS certificate failure), so confidence is held at low.",
+      "sources": [
+        "rusarmy-mr800",
+        "wiki-ru-mr800-flag",
+        "russianships-1144",
+        "russianships-1164",
+        "wiki-en-kirov",
+        "wiki-en-slava",
+        "navaltech-slava",
+        "wiki-en-pyotr-velikiy"
+      ]
+    },
+    {
+      "id": "RU_RADAR_MR710",
+      "country": "RU",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "MR-700 Fregat / MR-710 Fregat-M (MR-710M-1 Fregat-M1) / MR-750, MR-760 Fregat-MA and Fregat-M2 / Fregat-M2M; export Fregat-MAE series and Fregat-M2EM",
+      "nato_name": "Top Steer (Fregat-M, MR-710 antenna) / Top Plate (Fregat-MA and M2, MR-750/760 antennas)",
+      "display_name": "Fregat-M / Fregat-MA 3D air search radar family (Top Steer / Top Plate)",
+      "technology": "mechanical rotation in azimuth with frequency-scanned pencil beam in elevation; planar array antennas (described in Russian sources as phased arrays) on a gyro-/electromechanically stabilised or electronically stabilised antenna post depending on version; later versions (Fregat-MA, M2, M2EM, MAE-5) have two radar channels with two main arrays mounted back-to-back, doubling the data rate",
+      "band": "S-band (NATO E-band; 12-15 cm wavelength). The small-ship Fregat-MAE-4K variant works in NATO H-band (C-band).",
+      "role": "General-purpose three-coordinate air/surface search and target designation radar of nearly every Soviet-built major combatant; primary cueing source for Uragan/Shtil and Kinzhal, secondary set on the cruisers",
+      "instrumented_range_km": {
+        "value": 300,
+        "unit": "km",
+        "min": 150,
+        "max": 300,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-fregat-m2em",
+          "rusarmy-fregat-mae",
+          "wiki-ru-fregat",
+          "wiki-en-talwar"
+        ],
+        "note": "Early Fregat / Fregat-MAE: 145-150 km instrumented. Fregat-MA, M2, M2EM, MAE-1/-2/-5: 300 km. Catalogue figures seen only via secondary (C-grade) sites, hence low confidence despite the sources agreeing."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-size aircraft (RCS not stated in the catalogue data)",
+          "range_km": {
+            "value": 230,
+            "unit": "km",
+            "min": 125,
+            "max": 230,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rusarmy-fregat-m2em",
+              "wiki-en-sovremenny",
+              "rusarmy-fregat-mae"
+            ],
+            "note": "Fregat-M2EM / MAE-5 (two-channel, back-to-back): 230 km. Fregat-MAE-2: 200 km. Single-channel Fregat-MAE / MAE-1 and the early Fregat-M: 125-130 km. Use ~130 km for old Top Steer ships and ~230 km for Top Plate ships."
+          }
+        },
+        {
+          "target": "anti-ship missile (RCS and altitude not stated)",
+          "range_km": {
+            "value": 50,
+            "unit": "km",
+            "min": 27,
+            "max": 50,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rusarmy-fregat-m2em",
+              "wiki-en-sovremenny",
+              "rusarmy-fregat-mae",
+              "wiki-ru-fregat"
+            ],
+            "note": "Fregat-M2EM / MAE-5: 50 km; MAE-2: 43 km; MAE / MAE-1 and early Fregat: 27-37 km. These are free-space figures for a missile above the horizon; against a sea-skimmer the radar horizon governs."
+          }
+        },
+        {
+          "target": "surface ship",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Catalogue states only \"line-of-sight (radio horizon) range\"."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 40,
+        "unit": "count",
+        "min": 20,
+        "max": 40,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-en-sovremenny",
+          "rusarmy-fregat-m2em"
+        ],
+        "note": "English Wikipedia (Sovremenny class) says 40 targets tracked. The catalogue data for Fregat-M2EM says \"more than 20\" in automatic mode with the standard operator stations, expandable by an order of magnitude with additional networked workstations, and at least 4 in semi-automatic mode."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Search and target-designation radar; it does not guide missiles."
+      },
+      "max_altitude_km": {
+        "value": 30,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-fregat-m2em",
+          "rusarmy-fregat-mae",
+          "wiki-ru-fregat"
+        ]
+      },
+      "elevation_coverage_deg": {
+        "value": 55,
+        "unit": "deg",
+        "min": 30,
+        "max": 70,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-fregat-m2em",
+          "rusarmy-fregat-mae"
+        ],
+        "note": "M2EM / MAE-5: 55 deg. MAE: 45 (55) deg; MAE-1: 30 deg; MAE-2: 45 deg. Russian Wikipedia (citing Friedman) gives 70 deg for Fregat-MA."
+      },
+      "min_range_km": {
+        "value": 2,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-fregat-m2em",
+          "rusarmy-fregat-mae",
+          "wiki-ru-fregat"
+        ]
+      },
+      "rotation_rpm": {
+        "value": 12,
+        "unit": "rpm",
+        "min": 6,
+        "max": 15,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-fregat-m2em",
+          "rusarmy-fregat-mae",
+          "wiki-ru-fregat-ma"
+        ],
+        "note": "M2EM / MAE-5: 12 or 6 rpm (and two back-to-back faces, so an effective 2.5 s refresh at 12 rpm). Single-face MAE variants: 15 rpm (4 s scan)."
+      },
+      "fitted_to": [
+        "RU_CV_KUZNETSOV",
+        "RU_CGN_KIROV",
+        "RU_CGN_KIROV_MOD",
+        "RU_CG_SLAVA",
+        "RU_DDG_SOVREMENNY",
+        "RU_DDG_UDALOY",
+        "RU_DDG_UDALOY_MOD",
+        "RU_FFG_GRIGOROVICH",
+        "RU_FFG_NEUSTRASHIMY"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "RU_CV_KUZNETSOV",
+          "note": "MR-750 Fregat-MA (Top Plate), alongside the Mars-Passat radar complex."
+        },
+        {
+          "platform_id": "RU_CGN_KIROV",
+          "note": "Pyotr Velikiy: MR-750 Fregat-MA on the mainmast as the secondary 3D set behind MR-800 Flag."
+        },
+        {
+          "platform_id": "RU_CGN_KIROV_MOD",
+          "note": "RussianShips.info lists a Fregat (given as \"MR-710 Fregat-M\") plus two 5P-30N2 Fregat-N2 sets for the Project 11442M refit; exact variant unconfirmed."
+        },
+        {
+          "platform_id": "RU_CG_SLAVA",
+          "note": "MR-710 Fregat-M (Top Steer) as built; Varyag MR-750 Fregat-MA (Top Plate); Marshal Ustinov received Fregat-M2 in 2015."
+        },
+        {
+          "platform_id": "RU_DDG_SOVREMENNY",
+          "note": "Early hulls MR-710 Fregat-M / M1 (Top Steer), later hulls Fregat-M2 / MR-750 (Top Plate). Status: no Russian Project 956 destroyer remains in active service - English Wikipedia lists the Russian Navy as \"(retired)\" with Admiral Ushakov decommissioned in 2025; the remaining active units are Chinese (PLAN). The RU_DDG_SOVREMENNY fit is kept for historical/scenario use."
+        },
+        {
+          "platform_id": "RU_DDG_UDALOY",
+          "note": "MR-760 Fregat-MA (Top Plate); the first two hulls had Topaz instead."
+        },
+        {
+          "platform_id": "RU_DDG_UDALOY_MOD",
+          "note": "Marshal Shaposhnikov refit: RussianShips.info lists the MR-760 replaced by \"MR-710 Fregat-M\" plus a new 5P-30N2 Fregat-N2."
+        },
+        {
+          "platform_id": "RU_FFG_GRIGOROVICH",
+          "note": "Fregat-M2M; cueing radar for Shtil-1."
+        },
+        {
+          "platform_id": "RU_FFG_NEUSTRASHIMY",
+          "note": "MR-750 Fregat-M2; the Russian Wikipedia fit table gives MR-755 Fregat-MA for the second ship (Project 11540.2)."
+        }
+      ],
+      "notes": "One roster id covers a 50-year radar family; model at least two tiers. (1) Top Steer generation - Fregat / Fregat-M, MR-710 antenna: one 3D frequency-scanned array, ~150 km instrumented, ~125-130 km versus a fighter, ~27-30 km versus a missile, 15 rpm. (2) Top Plate generation - Fregat-MA / M2 / M2M (MR-750/760 antennas; export M2EM, MAE-5): two channels in separated parts of the band with two identical arrays back-to-back, 300 km instrumented, 230 km versus a fighter, 50 km versus a missile, 12 rpm. NATO-name mapping is inconsistent across Western references (Wikipedia's NATO list gives Top Plate = MR-710; the Slava and Sovremenny articles give Top Steer = MR-700/MR-710 and Top Plate = MR-710 Fregat-MA or MR-760) - the mapping above follows the Russian antenna designations in the Russian Wikipedia fit table. Design points: the unstabilised light antenna with electronic beam stabilisation was the selling point (antenna post only 1-2.5 t, so it fits frigates); frequency scanning in elevation means the elevation angle is tied to transmit frequency, which makes the set comparatively easy to classify and, in principle, to jam selectively in elevation (analyst inference, not a sourced claim). Doctrine: on Sovremenny, Udaloy, Neustrashimy and Grigorovich this is the ONLY volume air-search radar and the sole cueing source for the SAM system (Uragan/Shtil has no search radar of its own), so losing or jamming Fregat blinds the ship's area defence apart from optical sights. Readiness time from cold is 5 minutes. China's Type 382 (two back-to-back planar arrays) has been identified by Jane's as the Fregat / Top Plate or possibly a reverse-engineered version, though the relationship is described as unclear. The platform file also fits this id to the Grisha class; that could not be verified in the sources opened and it is not listed in fitted_to here. All figures are export-catalogue values seen via secondary sites; Rosoboronexport pages could not be opened.",
+      "sources": [
+        "rusarmy-fregat-mae",
+        "rusarmy-fregat-m2em",
+        "rusarmy-fregat-mae4k",
+        "wiki-ru-fregat",
+        "wiki-ru-fregat-ma",
+        "wiki-en-sovremenny",
+        "wiki-en-talwar",
+        "wiki-en-slava",
+        "wiki-en-udaloy",
+        "wiki-en-grigorovich",
+        "wiki-en-nato-names",
+        "wiki-en-type382",
+        "navaltech-talwar",
+        "navaltech-udaloy",
+        "navaltech-slava",
+        "russianships-1144",
+        "russianships-1164",
+        "russianships-956",
+        "russianships-1155",
+        "russianships-11356",
+        "russianships-11540",
+        "russianships-11435"
+      ]
+    },
+    {
+      "id": "RU_RADAR_PODBEREZOVIK",
+      "country": "RU",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "MR-650 Podberezovik (export Podberezovik-E / -ET1 / -ET2)",
+      "nato_name": "Flat Screen",
+      "display_name": "MR-650 Podberezovik-ET long-range 3D air search radar (Flat Screen)",
+      "technology": "flat slotted-waveguide planar array, mechanical rotation in azimuth, frequency-scanned beam in elevation (pulse-to-pulse frequency change, 20 elevation beam positions, roll compensation done electronically); linear-FM pulse compression; solid-state transmitter in the ET versions",
+      "band": "given as \"C\" in the catalogue data (lettering convention not stated; a decimetric long-range band, lower in frequency than Fregat)",
+      "role": "Long-range three-coordinate air and surface surveillance for large ships; the modern replacement for the MR-600 Voskhod half of MR-800 Flag",
+      "instrumented_range_km": {
+        "value": 500,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-podberezovik"
+        ],
+        "note": "Catalogue coverage-zone range, same for all three variants. Seen only via a secondary (C-grade) site."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-size aircraft (RCS not stated)",
+          "range_km": {
+            "value": 240,
+            "unit": "km",
+            "min": 240,
+            "max": 400,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rusarmy-podberezovik"
+            ],
+            "note": "Catalogue table gives 400 / 300 / 240 km for three variant columns, read here as Podberezovik-E / ET1 / ET2 in that order (the source page mislabels its column headers, so the mapping is an assumption). Value is for ET2, the variant RussianShips.info says is fitted to Marshal Ustinov. If the mapping is wrong the in-service figure is 300 km."
+          }
+        },
+        {
+          "target": "anti-ship missile (RCS and altitude not stated)",
+          "range_km": {
+            "value": 45,
+            "unit": "km",
+            "min": 45,
+            "max": 70,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rusarmy-podberezovik"
+            ],
+            "note": "Catalogue: 70 / 55 / 45 km for the three variant columns (assumed E / ET1 / ET2). Free-space figure; horizon-limited against sea-skimmers."
+          }
+        },
+        {
+          "target": "surface ship",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Catalogue states only line-of-sight range."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not stated in the catalogue data opened."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Search radar; does not guide weapons."
+      },
+      "max_altitude_km": {
+        "value": 40,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-podberezovik"
+        ]
+      },
+      "elevation_coverage_deg": {
+        "value": 30,
+        "unit": "deg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-podberezovik"
+        ]
+      },
+      "min_range_km": {
+        "value": 5,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-podberezovik"
+        ]
+      },
+      "rotation_rpm": {
+        "value": 12,
+        "unit": "rpm",
+        "min": 6,
+        "max": 12,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-podberezovik"
+        ],
+        "note": "Two speeds: 12 and 6 rpm."
+      },
+      "fitted_to": [
+        "RU_CG_SLAVA",
+        "RU_CGN_KIROV_MOD"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "RU_CG_SLAVA",
+          "count": 1,
+          "note": "Marshal Ustinov only: MR-650 Podberezovik-ET2 replaced the MR-600 Voskhod in 2014. Varyag keeps MR-800 Flag."
+        },
+        {
+          "platform_id": "RU_CGN_KIROV_MOD",
+          "count": 1,
+          "note": "Listed by RussianShips.info for the Project 11442M Admiral Nakhimov refit (air/surface search). Not independently confirmed in the sources opened."
+        }
+      ],
+      "notes": "Podberezovik is the solid-state successor to Voskhod for big-ship long-range search: a single flat planar array instead of the two large back-to-back Top Pair antennas, with a far lighter antenna post (2.9-4.7 t against 43.5 t for the whole MR-800 complex). Inside about 150 km it uses two beams about 8 degrees apart in elevation to speed up the scan. Readiness from cold is 2 minutes for the solid-state ET versions (6 minutes for the tube-driven E). The ET versions trade transmitter power for a larger vertical aperture, which is why the quoted fighter range drops from 400 km (E) to 240-300 km (ET). It interfaces with the Poyma-E track-processing system. Limitations for the sim: 30 degree elevation coverage leaves a large overhead cone that must be covered by other sensors (Fregat, Poliment); it is a search set only. The NATO name \"Flat Screen\" comes from the roster and Western usage and was not confirmed by any source opened in this task. Variant-to-column mapping of the performance table is uncertain (see range notes). In-service fit as of 2026-12: Marshal Ustinov (Northern Fleet) and, per fit lists, Admiral Nakhimov, which was on final sea trials in mid-2026.",
+      "sources": [
+        "rusarmy-podberezovik",
+        "russianships-1164",
+        "russianships-1144",
+        "wiki-en-nakhimov"
+      ]
+    },
+    {
+      "id": "RU_RADAR_POLIMENT",
+      "country": "RU",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "5P-20K Poliment",
+      "nato_name": null,
+      "display_name": "5P-20K Poliment four-face phased-array fire-control radar",
+      "technology": "AESA (described as a four-faced active phased array); four fixed faces on the integrated mast giving 360 degree coverage without rotation",
+      "band": "not stated in any source opened (X-band is the usual assumption in open literature; treat as unverified)",
+      "role": "Search, tracking and missile-guidance (uplink) radar of the 3K96 Poliment-Redut air-defence system on Project 22350 frigates",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure for the radar itself. The only ranges published are for the missiles: TASS quotes 150 km for the long-range Redut missile \"according to open sources\"."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-size aircraft",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "simultaneous_engagements": {
+        "value": 16,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-ru-redut",
+          "izvestia-zaslon-2020",
+          "wiki-en-s350"
+        ],
+        "note": "Russian Wikipedia: maximum 16 targets engaged at once, 4 per array face. Izvestia (2020) likewise credits Redut with engaging 16 targets. The land S-350 that shares the missiles is credited with 16 aerodynamic targets and 32 missiles in flight. Press-reported, not an official specification. Because the limit is per face, a raid concentrated in one 90 degree sector may be limited to 4 simultaneous engagements."
+      },
+      "engagements_per_face": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-ru-redut"
+        ],
+        "note": "Per array face; single secondary source."
+      },
+      "fitted_to": [
+        "RU_FFG_GORSHKOV",
+        "RU_CGN_KIROV_MOD"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "RU_FFG_GORSHKOV",
+          "count": 4,
+          "note": "Four fixed array faces. Three ships in commission (Admiral Gorshkov 2018, Admiral Kasatonov 2020, Admiral Golovko 2023), more building."
+        },
+        {
+          "platform_id": "RU_CGN_KIROV_MOD",
+          "note": "RussianShips.info lists \"5P-20K Poliment (SAM control)\" for the Project 11442M refit, but Russian sources describe the refitted ship's area SAM as Fort-M (96 missiles) plus Pantsir-M. Whether Poliment is actually installed is unconfirmed - see uncertainty note."
+        }
+      ],
+      "notes": "Poliment is the radar half of Poliment-Redut. The 9M96-family Redut missiles use inertial guidance with radio-command updates and active radar homing in the terminal phase, so Poliment provides tracking and mid-course uplink rather than continuous illumination - there are no separate illuminators and the channel limit is a tracking/uplink limit, not an illuminator count. That is the key modelling difference from Shtil (one illuminator per target) and Fort (one trainable director). Volume search and cueing on Project 22350 come from the rotating 5P-27 Furke-4. Development history matters for reliability modelling: the system was the pacing item for the whole class - Deputy Defence Minister Borisov said in late 2017 that the lead ship's delayed handover \"is caused by the Poliment-Redut antiaircraft complex\" and blamed the developer Almaz-Antey; the lead ship was laid down in 2006 and only commissioned on 28 July 2018, and the Navy C-in-C announced completion of state trials only in February 2019, with formal acceptance planned for the first half of 2019. A Redut firing by Admiral Gorshkov in the Baltic was reported in November 2022; there is no public combat record. Project 20380 corvettes carry Redut launchers WITHOUT Poliment (the early ships rely on Furke-2 and Monument-A, later ones on Zaslon); Russian sources say the early radar fit could not supply target data for medium- and long-range Redut shots. No radar performance figures (range, band, track capacity) have been published in any source opened; all are left null rather than guessed.",
+      "sources": [
+        "wiki-ru-redut",
+        "wiki-en-gorshkov-class",
+        "wiki-en-gorshkov-ship",
+        "wiki-ru-22350",
+        "tass-poliment-redut-2019",
+        "armyrec-poliment-delay-2017",
+        "armyrec-poliment-s350-2017",
+        "izvestia-zaslon-2020",
+        "wiki-en-s350",
+        "russianships-22350",
+        "russianships-1144",
+        "wiki-ru-nakhimov",
+        "wiki-ru-zaslon"
+      ]
+    },
+    {
+      "id": "RU_RADAR_FURKE",
+      "country": "RU",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "5P-27 Furke (5P-27M Furke-2 on Project 20380; Furke-4 on Project 22350; export Furke-E variants 1-3)",
+      "nato_name": null,
+      "display_name": "5P-27 Furke / Furke-2 / Furke-4 3D air and surface search radar",
+      "technology": "rotating planar phased array: passive array on transmit (klystron transmitter, single beam), active on receive with digital beam-forming of three independent beams stacked in elevation; mechanical rotation in azimuth, electronic scan and stabilisation in elevation; pulse-Doppler processing. A navalised derivative of the Pantsir-S1 1RS1-1E acquisition radar.",
+      "band": "S-band (NATO E/F band); the brochure also describes UHF-labelled small variants",
+      "role": "Masthead 3D air/surface search and target designation radar for corvettes and frigates; cueing source for Redut on early Project 20380 and for Poliment on Project 22350",
+      "instrumented_range_km": {
+        "value": 150,
+        "unit": "km",
+        "min": 60,
+        "max": 200,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "radartutorial-furke",
+          "wiki-en-furke",
+          "wiki-ru-furke"
+        ],
+        "note": "Depends on variant: 60 km (Furke-E variants 1 and 3), 150 km (variant 2, the large S-band version); Radartutorial also lists a 200 km version (four versions are known). In combat (high-elevation) mode variant 2 is instrumented to 100 km. Which variant corresponds to the domestic Furke-2 and Furke-4 is not stated; the large variant is assumed."
+      },
+      "range_vs_targets": [
+        {
+          "target": "aircraft, RCS 1 m2, surveillance (low-elevation \"standby\") mode",
+          "range_km": {
+            "value": 120,
+            "unit": "km",
+            "min": 52,
+            "max": 120,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-en-furke",
+              "wiki-ru-furke"
+            ],
+            "note": "Furke-E variant 2 brochure figure; variants 1 and 3 give 52-60 km. Brochure data via Wikipedia only."
+          }
+        },
+        {
+          "target": "aircraft, RCS 1 m2, combat (full-elevation) mode",
+          "range_km": {
+            "value": 72,
+            "unit": "km",
+            "min": 30,
+            "max": 72,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-en-furke",
+              "wiki-ru-furke"
+            ],
+            "note": "Furke-E variant 2; variant 1 gives 30 km, variant 3 52 km."
+          }
+        },
+        {
+          "target": "anti-ship missile, RCS 0.02 m2 at 5 m altitude, antenna at 21 m",
+          "range_km": {
+            "value": 12,
+            "unit": "km",
+            "min": 10,
+            "max": 14,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-en-furke",
+              "wiki-ru-furke"
+            ],
+            "note": "Brochure: 10 km (variant 1), 12-14 km (variant 2), 12 km (variant 3). This is essentially the radar horizon for a 21 m antenna and a 5 m target."
+          }
+        },
+        {
+          "target": "surface ship",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Brochure gives 0.95-1.4 x radio horizon depending on propagation."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 200,
+        "unit": "count",
+        "min": 50,
+        "max": 200,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-en-furke",
+          "wiki-ru-furke"
+        ],
+        "note": "Furke-E variant 2: 200; variant 1: 100; variant 3: 50."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Search and target-designation radar; no guidance channels."
+      },
+      "max_altitude_km": {
+        "value": 20,
+        "unit": "km",
+        "min": 15,
+        "max": 20,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-en-furke",
+          "wiki-ru-furke"
+        ],
+        "note": "15 km for variant 1, 20 km for variant 2."
+      },
+      "elevation_coverage_deg": {
+        "value": 80,
+        "unit": "deg",
+        "min": 30,
+        "max": 80,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-en-furke",
+          "wiki-ru-furke"
+        ],
+        "note": "Combat mode: 60 deg (variant 1), 80 deg (variant 2), 30 deg (variant 3). Surveillance mode covers only the lowest 4-15 deg."
+      },
+      "rotation_rpm": {
+        "value": 30,
+        "unit": "rpm",
+        "min": 6,
+        "max": 30,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "radartutorial-furke",
+          "wiki-en-furke",
+          "wiki-ru-furke"
+        ],
+        "note": "Radartutorial and English Wikipedia: 30 rpm (2 s scan). Russian Wikipedia: selectable 6-30 rpm."
+      },
+      "range_resolution_m": {
+        "value": 150,
+        "unit": "m",
+        "min": 150,
+        "max": 200,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "radartutorial-furke",
+          "wiki-ru-furke"
+        ],
+        "note": "150-200 m; range accuracy 50 m."
+      },
+      "mtbf_h": {
+        "value": 850,
+        "unit": "h",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "radartutorial-furke",
+          "wiki-en-furke"
+        ],
+        "note": "Radartutorial labels this figure MTBCF (mean time between critical failures), 850 h; English Wikipedia gives it as MTBF. Recorded under mtbf_h but it is the critical-failure interval."
+      },
+      "fitted_to": [
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FFG_GORSHKOV"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "RU_FSG_STEREGUSHCHIY",
+          "count": 1,
+          "note": "5P-27M Furke-2 under a masthead radome on the first six ships (Steregushchiy, Soobrazitelny, Boikiy, Stoikiy, Sovershenny, Gromkiy). Replaced by the Zaslon integrated mast from Aldar Tsydenzhapov onward."
+        },
+        {
+          "platform_id": "RU_FFG_GORSHKOV",
+          "count": 1,
+          "note": "5P-27 Furke-4, the ship's main rotating search radar, working with the fixed Poliment faces."
+        }
+      ],
+      "notes": "Furke is a light (0.9-2.5 t) fast-rotating masthead set built around the Pantsir acquisition radar, so it gives a quick 2-second refresh and decent low-altitude coverage but modest range: about 120 km on a 1 m2 aircraft in its low-elevation surveillance mode and only about 72 km once it is scanning the full elevation sector. That short reach is the heart of the Project 20380 air-defence problem - Russian reporting on the decision to move to the Zaslon mast states that the original Furke-2 / Monument fit could not supply target data to the Redut system for firing at medium and long ranges, i.e. the corvette's 9M96 missiles out-ranged what its sensors could support. On Project 22350 it works as the volume-search cueing set for Poliment and the limitation matters less. Two operating modes should be modelled: \"standby\" (long range, low elevation only: 4-15 deg) and \"combat\" (shorter range, up to 60-80 deg). Clutter suppression is quoted at 50-55 dB. Brochure variants: v1 (60 km, 100 tracks, 1.1 t), v2 (150 km, 200 tracks, 2.45 t), v3 (60 km, 50 tracks, 0.86 t); which one each domestic sub-type corresponds to is not public. Export versions of the corvette are offered with Furke-E, Pozitiv-ME1 or Thales SMILE. Radartutorial describes a klystron transmitter, Russian Wikipedia transistor amplifiers - the sources differ on the transmitter. Band is given as E (Radartutorial), E/F (Naval Technology) and S (Russian Wikipedia) - all the same region of the spectrum.",
+      "sources": [
+        "radartutorial-furke",
+        "wiki-en-furke",
+        "wiki-ru-furke",
+        "navaltech-steregushchy",
+        "wiki-en-steregushchiy",
+        "wiki-en-gorshkov-class",
+        "wiki-ru-zaslon",
+        "russianships-20380",
+        "russianships-22350",
+        "izvestia-20380-mod-2021"
+      ]
+    },
+    {
+      "id": "RU_RADAR_ZASLON",
+      "country": "RU",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "MF RLK Zaslon (multifunctional radar complex; export MF RLK \"Zaslon\")",
+      "nato_name": null,
+      "display_name": "MF RLK Zaslon integrated-mast multifunction radar complex",
+      "technology": "AESA: X-band radar with fixed AESA panels on the mast faces plus an S-band rotating AESA, combined with passive radio-monitoring (ESM) receivers and active jamming under a single control system",
+      "band": "X and S (active radar); passive receivers cover L, S, C, X and Ku/K",
+      "role": "Integrated mast for Project 20385 and late Project 20380 corvettes: volume search, tracking, target designation for Redut, gun fire control, passive detection and electronic attack in one system",
+      "instrumented_range_km": {
+        "value": 200,
+        "unit": "km",
+        "min": 200,
+        "max": 300,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-zaslon",
+          "izvestia-zaslon-2020"
+        ],
+        "note": "Russian Wikipedia (manufacturer-style table): active surveillance zone up to 200 km, altitude up to 30 km; its infobox gives \"up to 300 km\" maximum, which is the passive surface-detection figure. Izvestia quotes sources saying ordinary targets are detected at \"300 km or more\". Value is the active-mode instrumented range."
+      },
+      "range_vs_targets": [
+        {
+          "target": "air target, RCS >= 1 m2 (active mode)",
+          "range_km": {
+            "value": 75,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-zaslon",
+              "izvestia-zaslon-2020"
+            ],
+            "note": "Russian Wikipedia: up to 75 km against a 1 m2 air target. Izvestia: \"stealth\" aircraft detected at about 75 km. Manufacturer-derived claim, not independently verified."
+          }
+        },
+        {
+          "target": "emitting surface target (passive mode)",
+          "range_km": {
+            "value": 300,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-zaslon"
+            ],
+            "note": "Passive detection of radiating surface targets \"up to 300 km\" over a 180 degree sector; depends on the target emitting and on ducting. Not an active radar range. Source: Russian Wikipedia only. Izvestia (2020) also gives \"not less than 300 km\" for less-stealthy targets but does not mention a passive mode, so it is not cited for this passive datum."
+          }
+        },
+        {
+          "target": "emitting air target (passive mode)",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Stated only as 10-20 percent greater than the range at which the target's own radar could detect the ship."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 200,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-zaslon"
+        ],
+        "note": "Active mode: up to 200 tracks. Passive: more than 100 air targets and up to 50 surface targets. Single C-grade source reproducing manufacturer data."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. No source opened states how many Redut engagements the Zaslon mast can support."
+      },
+      "max_altitude_km": {
+        "value": 30,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-zaslon"
+        ]
+      },
+      "elevation_coverage_deg": {
+        "value": 60,
+        "unit": "deg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-zaslon"
+        ],
+        "note": "Active mode; passive air detection covers up to 40 deg."
+      },
+      "fitted_to": [
+        "RU_FSG_GREMYASHCHIY",
+        "RU_FSG_STEREGUSHCHIY"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "RU_FSG_GREMYASHCHIY",
+          "count": 1,
+          "note": "First installation: lead Project 20385 corvette Gremyashchiy (commissioned December 2020, Pacific Fleet). Provornyy and four more building."
+        },
+        {
+          "platform_id": "RU_FSG_STEREGUSHCHIY",
+          "count": 1,
+          "note": "From the seventh Project 20380 hull, Geroy Rossiyskoy Federatsii Aldar Tsydenzhapov (2020), onward - per Wikipedia also Merkuriy (ex-Retivy, commissioned 2023) and later hulls such as Rezkiy (2023). The first six ships keep Furke-2 + Monument-A; a retrofit programme was announced in October 2021 but no completed retrofit is confirmed in the sources opened. LOSS: English Wikipedia records Merkury as struck by Ukrainian drones in port at Benghazi, Libya on 22 November 2026 and sunk."
+        }
+      ],
+      "notes": "Zaslon replaces three separate fits of the early corvettes (Furke-2 search radar, Monument-A targeting radar and part of the EW suite) with one enclosed mast. Russian reporting gives the reason bluntly: the earlier radars could not provide target data to the Redut SAM for medium- and long-range firing. Modelling points: (1) the fixed X-band panels give continuous, non-rotating coverage for tracking and fire control, while the rotating S-band array does volume search; (2) the manufacturer-derived active detection figure against a 1 m2 air target is only about 75 km - short for a ship carrying 9M96 missiles, so the corvette still benefits from off-board cueing for long shots; (3) the headline 300 km figure is PASSIVE detection of emitting surface targets (and over-the-horizon surface detection in favourable ducting), not active air search - Izvestia's sources and a former Navy chief of staff present it as over-the-horizon surface detection that lets the corvette find and strike surface targets without external targeting; (4) a built-in X/Ku-band jamming mode covers 360 degrees against air targets. Active mode handles up to 200 tracks. No engagement-channel figure is public. It is also listed for Project 20386. The contract for a further batch of about ten Project 20380 corvettes (Army-2020) specified Zaslon for all of them. Manufacturer is JSC Zaslon, St Petersburg (the company's own product page returned no technical content when opened; Rosoboronexport's page could not be opened). There is no public record of performance in trials or combat; treat all figures as vendor claims.",
+      "sources": [
+        "wiki-ru-zaslon",
+        "izvestia-zaslon-2020",
+        "izvestia-20380-mod-2021",
+        "wiki-en-steregushchiy",
+        "wiki-en-gremyashchiy",
+        "russianships-20380"
+      ]
+    },
+    {
+      "id": "RU_RADAR_POZITIV",
+      "country": "RU",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "MR-352 Pozitiv; 5P-26 Pozitiv-M / Pozitiv-M1.2; export Pozitiv-E (2D), Pozitiv-ME1 and Pozitiv-ME1.2 (3D)",
+      "nato_name": "Cross Dome",
+      "display_name": "MR-352 Pozitiv / 5P-26 Pozitiv-M air and surface search radar (Cross Dome)",
+      "technology": "original MR-352 / Pozitiv-E is a two-coordinate set; the later 5P-26 Pozitiv-M / ME1 / ME1.2 are described as three-coordinate (active) phased-array radars. Top-level performance fields describe the 3D Pozitiv-ME1/ME1.2 export analogue of the Pozitiv-M (fitted on Buyan-M and Karakurt); the 2D MR-352 figures are in variant_mr352_2d.",
+      "band": "X (stated for the export Pozitiv-E; assumed for the rest of the family)",
+      "role": "Air/surface search, threat evaluation and target designation for the missile and gun systems of small combatants (corvettes, small missile ships, landing ships)",
+      "instrumented_range_km": {
+        "value": 80,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "radartutorial-pozitiv-me1",
+          "roe-pozitiv-me1-2"
+        ],
+        "note": "Pozitiv-ME1 (export 3D phased-array derivative): instrumented range 43 nm / 80 km per Radartutorial. A search-engine summary of the Rosoboronexport Pozitiv-ME1.2 page also gave a range zone up to 80 km, altitude up to 20 km and up to 40 tracked targets, but the ROE page itself would not open (TLS error), so it is not independently confirmed. Applied to the domestic 5P-26M Pozitiv-M as an analogue (estimate). The old 2D MR-352 figure was 128 km - see variant_mr352_2d."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-size aircraft",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No detection range against a defined target was found in the sources opened (Rosoboronexport Pozitiv-ME1 pages could not be opened)."
+          }
+        },
+        {
+          "target": "anti-ship missile",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not found in sources opened."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 40,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "radartutorial-pozitiv-me1",
+          "roe-pozitiv-me1-2"
+        ],
+        "note": "Pozitiv-ME1: automatically tracks up to 40 targets (Radartutorial); ROE ME1.2 figure of 40 seen only in a search summary. Applied to Pozitiv-M as an analogue. Old 2D Pozitiv-E: 8 (see variant_mr352_2d)."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Search / target-designation radar; no guidance channels."
+      },
+      "elevation_coverage_deg": {
+        "value": null,
+        "unit": "deg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No figure found for the 3D Pozitiv-M / ME1 series. The 2D MR-352 figure (40 deg) is in variant_mr352_2d."
+      },
+      "system_mass_t": {
+        "value": null,
+        "unit": "t",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable figure for the Pozitiv-M / ME1 series. MR-352 2D: 3.5 t (see variant_mr352_2d)."
+      },
+      "fitted_to": [
+        "RU_FSG_BUYANM",
+        "RU_FSG_KARAKURT",
+        "RU_LST_ROPUCHA",
+        "RU_LST_GREN"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "RU_FSG_BUYANM",
+          "count": 1,
+          "note": "5P-26 Pozitiv(-M) air/surface search radar on all Project 21631 ships."
+        },
+        {
+          "platform_id": "RU_FSG_KARAKURT",
+          "count": 1,
+          "note": "RussianShips.info lists Pozitiv-ME1.2 for hulls 251 and 252 only (the first two, which lack Pantsir-M); English Wikipedia lists \"Pozitiv-M 1.2 3D radar\" for the class and also describes an integrated mast with four phased-array panels."
+        },
+        {
+          "platform_id": "RU_LST_ROPUCHA",
+          "count": 1,
+          "note": "Project 775/III only: MR-352 Pozitiv-E per RussianShips.info; Project 775 and 775/II carry MR-302 Rubka instead. Use variant_mr352_2d figures."
+        },
+        {
+          "platform_id": "RU_LST_GREN",
+          "count": 1,
+          "note": "MR-352 Pozitiv air/surface search radar per RussianShips.info (Project 11711). Variant (2D or M-series) not stated; variant_mr352_2d figures assumed."
+        }
+      ],
+      "notes": "A small-ship search radar family rather than one radar. The Soviet-era MR-352 Pozitiv (NATO Cross Dome) is a 2D X-band set with a 128 km instrumented range and 40 degree elevation coverage, tracking up to 8 targets in its export Pozitiv-E form, intended to feed target designation to point-defence missile and gun systems. The current 5P-26 Pozitiv-M / export Pozitiv-ME1 and ME1.2 are 3D phased-array sets of the same lineage fitted to Buyan-M and early Karakurt ships and exported (Gepard 3.9 frigates carry Pozitiv-ME1 / ME1.2; later Project 11356 hulls carry Pozitiv-M1.2). For the sim: X-band on a low mast means good small-target and sea-skimmer resolution but short horizon and limited high-altitude volume search; on Buyan-M and Karakurt it is the only air-search sensor, so these ships have minimal air-warning time and no area-defence capability. Platform files in this database also attach this id to the Neustrashimy, Ropucha and Ivan Gren classes. RussianShips.info confirms MR-352 Pozitiv on Ivan Gren and MR-352 Pozitiv-E on Project 775/III Ropucha (earlier Ropuchas carry MR-302 Rubka), so those two are now listed. The Neustrashimy fit could not be confirmed - English Wikipedia lists Top Plate, 2 Palm Frond, Cross Sword and Kite Screech, and RussianShips.info lists Fregat-M2 and Vaygach - so it is not listed. GAP: the manufacturer performance table for Pozitiv-ME1 / ME1.2 (detection ranges, track capacity) could not be retrieved - Rosoboronexport and Typhoon JSC sites would not open - so the top-level fields carry Pozitiv-ME1 export-analogue figures from Radartutorial (80 km, 40 tracks, low confidence, estimate) and the old 2D MR-352 figures are kept separately in variant_mr352_2d. A VPK.name report (2018) says two Karakurts were to receive a further Pozitiv-MK set (300 km, 40 objects); not adopted here pending a better source.",
+      "sources": [
+        "rusarmy-mr352",
+        "rusarmy-pozitiv-e",
+        "wiki-en-nato-names",
+        "wiki-en-buyan",
+        "wiki-en-karakurt",
+        "wiki-en-gepard",
+        "russianships-21631",
+        "russianships-22800",
+        "russianships-11356",
+        "russianships-1164",
+        "wiki-en-neustrashimy",
+        "wiki-en-steregushchiy",
+        "radartutorial-pozitiv-me1",
+        "roe-pozitiv-me1-2",
+        "russianships-11711",
+        "russianships-775"
+      ],
+      "variant_mr352_2d": {
+        "note": "Figures for the Soviet-era 2D MR-352 Pozitiv / export Pozitiv-E, moved here from the top-level fields on 2026-12-08 because the Buyan-M and Karakurt fit is the later 3D 5P-26M Pozitiv-M (ME1.2). These apply to the Project 775/III Ropucha and (per RussianShips.info) Ivan Gren fits.",
+        "instrumented_range_km": {
+          "value": 128,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "rusarmy-mr352",
+            "rusarmy-pozitiv-e"
+          ],
+          "note": "Coverage-zone range given for both MR-352 and export Pozitiv-E in catalogue data reproduced on a secondary site. Figures for the later 3D Pozitiv-ME1 / ME1.2 (5P-26) could not be obtained from any source that would open; do not assume they are the same."
+        },
+        "simultaneous_tracks": {
+          "value": 8,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "rusarmy-pozitiv-e"
+          ],
+          "note": "Export Pozitiv-E (2D): up to 8 targets tracked simultaneously. Applies to the old 2D set only; the 3D ME1-series figure was not found."
+        },
+        "elevation_coverage_deg": {
+          "value": 40,
+          "unit": "deg",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "rusarmy-mr352",
+            "rusarmy-pozitiv-e"
+          ]
+        },
+        "system_mass_t": {
+          "value": 3.5,
+          "unit": "t",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "rusarmy-mr352",
+            "rusarmy-pozitiv-e"
+          ],
+          "note": "MR-352: 3.5 t. Pozitiv-E: 0.8 t antenna post plus 3.1 t below-deck equipment."
+        }
+      }
+    },
+    {
+      "id": "RU_RADAR_3R41",
+      "country": "RU",
+      "category": "RADAR_FIRE_CONTROL",
+      "designation": "3R41 Volna fire-control system antenna post (S-300F Fort)",
+      "nato_name": "Top Dome",
+      "display_name": "3R41 Volna (Top Dome) S-300F fire-control radar",
+      "technology": "PESA: phased array under a dome about 4 m in diameter on a trainable pedestal - the post is trained mechanically in azimuth toward the threat and the beam is steered electronically in elevation and within the working sector; described as a centre-fed reflective (mirror) array rather than individually fed elements; monopulse tracking with pulse-burst and continuous-wave waveforms; electronic beam stabilisation against ship motion",
+      "band": "X (NATO I/J)",
+      "role": "Multifunction tracking, missile-command and target-illumination radar for the S-300F Fort (SA-N-6) area-defence system; can also search autonomously inside an assigned sector",
+      "instrumented_range_km": {
+        "value": 100,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-en-s300",
+          "wiki-ru-3r41"
+        ],
+        "note": "Both Wikipedias give 100 km (Russian article cites Friedman). The S-300F control system of the period limited engagements to 75 km (5V55RM) and about 90-93 km (48N6) even though the 48N6 missile can fly 150 km - i.e. the radar/control loop, not the missile, set the range limit."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-size aircraft",
+          "range_km": {
+            "value": 75,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-ru-3r41"
+            ],
+            "note": "Russian Wikipedia: 75 km against fighters. Consistent with the 75 km maximum engagement range of the 5V55RM system."
+          }
+        },
+        {
+          "target": "low-altitude target (25 m and below) - engagement range, not detection",
+          "range_km": {
+            "value": 25,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rusarmy-zrk-rif"
+            ],
+            "note": "Export Rif catalogue: maximum engagement range 25 km at 25 m altitude and below, 90 km at 2 km altitude and above."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 6,
+        "unit": "count",
+        "min": 6,
+        "max": 12,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort",
+          "rusarmy-zrk-rif",
+          "wiki-ru-s300f"
+        ],
+        "note": "Text of the Fort article and the Rif catalogue: tracks 6 targets and guides 12 missiles. The same article's specification table reads \"up to 12 tracked, up to 6 engaged\"."
+      },
+      "simultaneous_engagements": {
+        "value": 6,
+        "unit": "count",
+        "min": 3,
+        "max": 6,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort",
+          "rusarmy-zrk-rif",
+          "wiki-ru-s300f",
+          "wiki-ru-3r41"
+        ],
+        "note": "Per antenna post: 6 targets with up to 12 missiles (2 per target), all inside the array's working sector. Russian Wikipedia's 3R41 article, citing Friedman, gives a more conservative 3 targets in time-sharing with 2 missiles each. Use 6 as the declared figure and 3 as the pessimistic bound."
+      },
+      "simultaneous_missiles_guided": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-fort",
+          "rusarmy-zrk-rif",
+          "wiki-ru-s300f"
+        ]
+      },
+      "engagement_sector_deg": {
+        "value": 60,
+        "unit": "deg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "missilery-fort"
+        ],
+        "note": "Azimuth width of the electronic search/engagement sector; the whole post trains through 360 degrees to point the sector at the raid."
+      },
+      "antenna_post_mass_t": {
+        "value": 30,
+        "unit": "t",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-s300f"
+        ],
+        "note": "Rotating part of the antenna post \"up to 30 t\"; the Rif catalogue gives 35 t for the whole fire-control system."
+      },
+      "fitted_to": [
+        "RU_CGN_KIROV",
+        "RU_CG_SLAVA"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "RU_CGN_KIROV",
+          "count": 1,
+          "note": "Project 1144/11442 as built carried two (fore and aft), each serving 6 of the 12 drum launchers. On Pyotr Velikiy the forward post was replaced by the Fort-M (Tomb Stone) antenna, leaving one 3R41 aft controlling the 48-missile aft S-300F battery."
+        },
+        {
+          "platform_id": "RU_CG_SLAVA",
+          "count": 1,
+          "note": "A single post serves all eight drum launchers (64 missiles)."
+        }
+      ],
+      "notes": "Top Dome is the single most important constraint on Soviet-era cruiser area defence. Guidance is radio-command in mid-course with semi-active homing through the missile's direction-finder in the terminal phase (\"tracking via missile\" for the 48N6E), so every engagement needs this radar from launch to intercept: no Top Dome, no Fort. Channel logic for the sim: one post = up to 6 targets / 12 missiles, but only within one roughly 60 degree sector at a time; the post must be slewed mechanically to engage a different axis. A Slava therefore has ONE director for 64 missiles and cannot engage raids arriving from two widely separated bearings simultaneously, and its arcs are partly masked by the ship's own structure (layout inference, not quantified in any source; the single-director fact is sourced). A Kirov as built had two posts and so two sectors. Launch interval is 3 seconds. The radar can search its sector autonomously but normally takes target designation from the ship's 3D search radars (MR-800 Flag, Fregat). Engagement envelope with 5V55RM: 5-75 km, 25 m to 25 km altitude; with 48N6 about 5-90/93 km under this control system. Combat record: the Slava-class cruiser Moskva, relying on this single-director arrangement, was sunk on 14 April 2022 (Ukraine attributes it to Neptune anti-ship missiles; Russia to an ammunition fire) - there is no public evidence that Fort engaged. First tested on the large ASW ship Azov in the late 1970s. As of 2026-12 the radar survives on Marshal Ustinov and Varyag and on the laid-up Pyotr Velikiy.",
+      "sources": [
+        "wiki-ru-3r41",
+        "wiki-ru-s300f",
+        "wiki-en-s300",
+        "missilery-fort",
+        "rusarmy-zrk-rif",
+        "russianships-1144",
+        "russianships-1164",
+        "wiki-en-kirov",
+        "wiki-en-slava",
+        "navaltech-slava",
+        "wiki-en-pyotr-velikiy"
+      ]
+    },
+    {
+      "id": "RU_RADAR_30N6",
+      "country": "RU",
+      "category": "RADAR_FIRE_CONTROL",
+      "designation": "S-300FM Fort-M antenna post (navalised 30N6E-series engagement radar; export Rif-M)",
+      "nato_name": "Tomb Stone Mod",
+      "display_name": "30N6E-series (Tomb Stone Mod) S-300FM Fort-M fire-control radar",
+      "technology": "PESA: space-fed transmissive phased array with phase shifters (similar in concept to the Patriot MPQ-53), narrow pencil beam and very low sidelobes; missile command uplink is sent through the main array",
+      "band": "X (NATO I/J; Wikipedia lists H-J for the 30N6E1)",
+      "role": "Engagement radar of the S-300FM Fort-M (SA-N-20) system: target tracking and track-via-missile guidance of 48N6E2 missiles, with an autonomous sector-search capability",
+      "instrumented_range_km": {
+        "value": 200,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-en-s300"
+        ],
+        "note": "Wikipedia radar table for the land-based 30N6E(1)/30N6E2. No figure specific to the naval antenna post was found; treat as indicative."
+      },
+      "range_vs_targets": [
+        {
+          "target": "aircraft, RCS as low as 0.02 m2",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Air Power Australia reports the manufacturer claim that the 30N6E1 can engage targets down to 0.02 m2 RCS \"at an unspecified range\"; no range is published."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-en-s300",
+          "wiki-ru-s300f"
+        ],
+        "note": "Wikipedia lists 6 tracked / 6 engaged for the 30N6E-series; the Russian S-300F article gives up to 6 targets for the Fort family."
+      },
+      "simultaneous_engagements": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-en-s300",
+          "apa-engagement-radars",
+          "apa-grumble-gargoyle",
+          "wiki-ru-s300f"
+        ],
+        "note": "Six targets with two missiles each (12 missiles). Air Power Australia attributes the six-target / two-missiles-per-target capability to the 5N63S Flap Lid B, from which the 30N6E Tomb Stone family descends; Wikipedia lists 6/6 for the 30N6E(1) and E2. Not confirmed specifically for the shipboard post."
+      },
+      "simultaneous_missiles_guided": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "apa-engagement-radars",
+          "wiki-ru-s300f"
+        ],
+        "note": "Two per target on six targets."
+      },
+      "engagement_sector_deg": {
+        "value": 90,
+        "unit": "deg",
+        "min": 60,
+        "max": 90,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "apa-engagement-radars",
+          "apa-grumble-gargoyle"
+        ],
+        "note": "Land-based family: early Flap Lid covered a 60 degree sector, Flap Lid B and later extended electronic steering to 90 degrees; the cabin/mount is slewed to face the threat. Naval mount figure not published."
+      },
+      "fitted_to": [
+        "RU_CGN_KIROV",
+        "RU_CGN_KIROV_MOD"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "RU_CGN_KIROV",
+          "count": 1,
+          "note": "Pyotr Velikiy only: forward S-300FM Fort-M battery with a new antenna post and 46 48N6E2 missiles; the aft battery remains S-300F with a 3R41. Ship laid up since autumn 2022; modernisation reported cancelled November 2026."
+        },
+        {
+          "platform_id": "RU_CGN_KIROV_MOD",
+          "note": "Admiral Nakhimov is reported (Sevmash statements, Russian Wikipedia) to carry Fort-M with 96 missiles after refit, which implies Fort-M antenna posts; the number and exact type of fire-control radars actually installed is not confirmed in any source opened."
+        }
+      ],
+      "notes": "ROSTER NAME CHECK: \"30N6E\" is the land S-300PMU1/PMU2 engagement radar; the shipboard Fort-M uses a navalised antenna post of that family, which Western sources call \"Tomb Stone\" (Wikipedia: \"Tomb Stone Mod\"). Russian sources seen simply call it a \"new antenna post\" - no Russian naval index was found. What changes versus Top Dome for the sim: (1) track-via-missile guidance with the 48N6E2 extends the engagement range from the roughly 90 km control limit of Fort to 150 km (48N6E) or 200 km (48N6E2), with target speeds up to about Mach 8.5 and a claimed capability against short-range ballistic missiles - Pyotr Velikiy has been described as the only Russian ship able to defend against ballistic missiles; (2) channel count is still about 6 targets / 12 missiles per post within one sector, so the same one-axis-at-a-time limitation applies; (3) it is still a single trainable director per battery. The larger 48N6E2 reduced the forward magazine from 48 to 46 rounds. Export: two Rif-M sets (with this radar) were sold to China in 2002 for the two Type 051C destroyers. Status as of 2026-12: the only Russian operational fit is effectively gone - Pyotr Velikiy is laid up with its refit cancelled - while Admiral Nakhimov left the yard after refit and began final sea trials on 1 June 2026; whether Nakhimov carries this radar, a newer derivative, or Poliment faces for its 96 SAM cells is the main open question for this entry and should be re-checked against trials photographs. All performance values are for the land-based radar family and are estimates when applied to the ship.",
+      "sources": [
+        "wiki-en-s300",
+        "wiki-ru-s300f",
+        "apa-engagement-radars",
+        "apa-grumble-gargoyle",
+        "wiki-en-kirov",
+        "wiki-en-pyotr-velikiy",
+        "wiki-en-nakhimov",
+        "wiki-ru-nakhimov",
+        "russianships-1144"
+      ]
+    },
+    {
+      "id": "RU_RADAR_MR90",
+      "country": "RU",
+      "category": "RADAR_FIRE_CONTROL",
+      "designation": "3R90 Orekh fire-control system with OP-3 illuminator posts (commonly cited as MR-90 Orekh); 3R91 on later Project 956; 3R91E1 for Shtil-1",
+      "nato_name": "Front Dome",
+      "display_name": "MR-90 Orekh (Front Dome) Uragan / Shtil target illuminator",
+      "technology": "mechanically trained radar illuminator (\"radio searchlight\") under a small radome, providing illumination for semi-active radar homing missiles; no search function; TV-optical sights can be fitted as additional jam-resistant channels",
+      "band": "H/I (per English Wikipedia, Buk article, for the 3R90 Front Dome); low confidence",
+      "role": "Target tracking/illumination channel for the M-22 Uragan (SA-N-7), Shtil and Shtil-1 medium-range SAM systems - one illuminator per target being engaged",
+      "instrumented_range_km": {
+        "value": 30,
+        "unit": "km",
+        "min": 30,
+        "max": 70,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-en-buk"
+        ],
+        "note": "English Wikipedia: 3R90 Front Dome maximum range 30 km; the export \"E\" version 50-70 km. Compare the missile envelopes: Uragan 25 km, Shtil-1 VLS up to 50 km."
+      },
+      "range_vs_targets": [
+        {
+          "target": "aircraft above 1,000 m - engagement range of the system, not radar detection",
+          "range_km": {
+            "value": 25,
+            "unit": "km",
+            "min": 25,
+            "max": 50,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navaltech-sovremenny",
+              "rusarmy-zrk-shtil",
+              "missilery-uragan"
+            ],
+            "note": "Uragan/Shtil with 9M38-series missiles: 3.5-25 km above 1,000 m, 3.5-18 km below 1,000 m. Shtil-1 with 9M317ME in VLS reaches 50 km (32 km from the rail launcher)."
+          }
+        },
+        {
+          "target": "anti-ship missile - engagement range",
+          "range_km": {
+            "value": 12,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navaltech-sovremenny",
+              "rusarmy-zrk-shtil",
+              "missilery-uragan"
+            ],
+            "note": "3.5-12 km against incoming anti-ship missiles."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "The illuminator itself tracks one target. At system level the Uragan computer tracks up to 12 targets from Fregat data."
+      },
+      "simultaneous_engagements": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "missilery-uragan",
+          "navaltech-sovremenny",
+          "rusarmy-zrk-shtil",
+          "wiki-en-sovremenny"
+        ],
+        "note": "PER ILLUMINATOR - inferred: the number of targets a ship can engage equals its number of illuminators. Sources: Project 956 has 6 Front Domes and \"in practice\" engages 6 targets (12 tracked); the export catalogue offers configurations for 2, 4, 6, 8, 10 or 12 targets, i.e. scaling with the number of illuminators ordered. Up to 3 missiles can be directed at each target."
+      },
+      "missiles_per_target": {
+        "value": 3,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-sovremenny",
+          "rusarmy-zrk-shtil",
+          "wiki-en-buk"
+        ],
+        "note": "One, two or three missiles per target, chosen automatically."
+      },
+      "system_reaction_time_s": {
+        "value": 16,
+        "unit": "s",
+        "min": 5,
+        "max": 19,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-zrk-shtil",
+          "missilery-uragan"
+        ],
+        "note": "Uragan/Shtil rail-launcher system from standby: 16-19 s from detection to launch. Shtil-1 VLS: 5-10 s (rail version 10-19 s) per English Wikipedia."
+      },
+      "fitted_to": [
+        "RU_DDG_SOVREMENNY",
+        "RU_FFG_GRIGOROVICH"
+      ],
+      "per_ship_channels": [
+        {
+          "platform_id": "RU_DDG_SOVREMENNY",
+          "illuminators": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-en-sovremenny"
+            ],
+            "note": "Six Front Dome posts for two single-arm launchers with 48 missiles."
+          },
+          "targets_engaged": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-uragan"
+            ],
+            "note": "Practical figure: 12 targets tracked, 6 engaged. The theoretical maximum quoted for the system is 24 tracked / 19 engaged with the maximum number of illuminators and optical sights."
+          }
+        },
+        {
+          "platform_id": "RU_FFG_GRIGOROVICH",
+          "illuminators": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-en-talwar",
+              "wiki-en-grigorovich"
+            ],
+            "note": "English Wikipedia gives four MR-90 Orekh for the Talwar class (same Project 11356 design); the Grigorovich article lists \"MR-90 Orekh SAM FCS\" without a count. Four assumed by analogy."
+          },
+          "targets_engaged": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-en-talwar",
+              "rusarmy-zrk-shtil"
+            ],
+            "note": "Inferred from four illuminators."
+          }
+        }
+      ],
+      "notes": "This is the classic one-illuminator-per-target SARH arrangement, and it is the binding limit on Sovremenny and Grigorovich air defence. Uragan/Shtil has NO radar of its own for search: it takes three-coordinate target data from the ship's Fregat radar, the fire-control computer tracks up to 12 targets, and each engagement then ties up one illuminator until intercept. The 9M38/9M317 missiles home semi-actively with proportional navigation, so the illuminator must stay on the target for the whole flight. Saturation arithmetic for the sim: Sovremenny - 6 channels; the Russian source states the illuminators are sited on the superstructure so that all can be used at once on any bearing; firing rate is limited to one missile per 3-12 s by the two single-arm launchers and reaction time from standby is 16-19 s. Grigorovich (Shtil-1) - four illuminators but a 24-cell VLS with roughly 2 s launch interval, 5-10 s reaction and 50 km reach; the illuminator count, not the launcher, is now the constraint. Published two-missile kill probabilities for Uragan are 0.81-0.96 against aircraft and 0.43-0.86 against anti-ship missiles (manufacturer-era claims). TV-optical sights (number chosen by the customer) give a jam-resistant fair-weather backup channel. Naming: the roster's \"MR-90 Orekh\" is the usual Western label; Russian fit lists give the fire-control system as 3R90 Orekh (3R91 on later Project 956 hulls; 3R91E1 for Shtil-1) and the illuminator post itself as OP-3. English Wikipedia's Buk article describes the 3R90 Front Dome as an H/I-band tracking and engagement radar (single C-grade source). Combat note: Grigorovich-class ships Admiral Essen and Admiral Makarov were reported struck in Novorossiysk by Ukrainian attacks during 2026; Admiral Grigorovich remained active. Only a handful of Project 956 destroyers are not yet listed as decommissioned. Status: no Russian Project 956 destroyer remains in active service - English Wikipedia lists the Russian Navy as \"(retired)\" with Admiral Ushakov decommissioned in 2025; the remaining active units are Chinese (PLAN). The RU_DDG_SOVREMENNY fit is kept for historical/scenario use.",
+      "sources": [
+        "missilery-uragan",
+        "rusarmy-zrk-shtil",
+        "navaltech-sovremenny",
+        "wiki-en-buk",
+        "wiki-en-sovremenny",
+        "wiki-en-talwar",
+        "wiki-en-grigorovich",
+        "wiki-en-nato-names",
+        "russianships-956",
+        "russianships-11356"
+      ]
+    },
+    {
+      "id": "RU_RADAR_MR360",
+      "country": "RU",
+      "category": "RADAR_FIRE_CONTROL",
+      "designation": "3R95 radar on the K-12-1 antenna post (Kinzhal / Klinok fire control); widely cited in Western lists as \"MR-360 Podkat\"",
+      "nato_name": "Cross Sword",
+      "display_name": "3R95 / K-12-1 (Cross Sword) Kinzhal fire-control radar",
+      "technology": "combined antenna post: a circular phased array about 2.5 m in diameter with electronic beam steering (horn-fed, presumed reflective array) for target tracking and missile command guidance, topped by two back-to-back mechanically rotating parabolic antennas forming the system's own 2D acquisition radar with IFF, plus a TV-optical tracker - all on one trainable base",
+      "band": "K-band (Ku/X) engagement array; own acquisition radar in a lower band (English Wikipedia: G-band acquisition, K-band engagement)",
+      "role": "Self-contained detection, tracking and radio-command guidance post for the 3K95 Kinzhal (SA-N-9) point-defence SAM; can also direct 30 mm AK-630 mounts",
+      "instrumented_range_km": {
+        "value": 45,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-zrk-klinok",
+          "wiki-ru-kinzhal",
+          "wiki-en-tor"
+        ],
+        "note": "Autonomous detection range of the post's own acquisition radar against a target at 3.5 km altitude. Catalogue figure, seen via secondary sites."
+      },
+      "range_vs_targets": [
+        {
+          "target": "air target at 3.5 km altitude (own acquisition radar)",
+          "range_km": {
+            "value": 45,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "rusarmy-zrk-klinok",
+              "wiki-ru-kinzhal",
+              "wiki-en-tor"
+            ]
+          }
+        },
+        {
+          "target": "air target - engagement range of the Kinzhal system, not detection",
+          "range_km": {
+            "value": 12,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "rusarmy-zrk-klinok",
+              "navaltech-udaloy",
+              "wiki-ru-kinzhal"
+            ],
+            "note": "Missile engagement zone 1.5-12 km, altitude 10-6,000 m, target speed up to 700 m/s; guns extend the inner boundary to 200 m."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 8,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-zrk-klinok"
+        ],
+        "note": "The post's own 2D acquisition radar handles up to 8 targets at once."
+      },
+      "simultaneous_engagements": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-zrk-klinok",
+          "wiki-ru-kinzhal",
+          "wiki-ru-3r95",
+          "wiki-en-tor"
+        ],
+        "note": "Per antenna post: up to 4 targets engaged simultaneously with up to 8 missiles (2 per target), all within the 60 x 60 degree sector the array is pointed at. Four secondary sources agree but none is better than C-grade."
+      },
+      "simultaneous_missiles_guided": {
+        "value": 8,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-zrk-klinok",
+          "wiki-ru-kinzhal",
+          "wiki-ru-3r95",
+          "wiki-en-tor"
+        ]
+      },
+      "engagement_sector_deg": {
+        "value": 60,
+        "unit": "deg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-zrk-klinok",
+          "wiki-ru-kinzhal",
+          "wiki-en-tor"
+        ],
+        "note": "60 x 60 degrees (azimuth x elevation) electronic sector; the post trains mechanically to place the sector on the threat axis."
+      },
+      "system_reaction_time_s": {
+        "value": 8,
+        "unit": "s",
+        "min": 8,
+        "max": 24,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-zrk-klinok",
+          "wiki-ru-kinzhal"
+        ],
+        "note": "8 s against a low-flying target with the acquisition radar already running; 8-24 s depending on acquisition-radar mode. Readiness 15 s from standby, up to 3 minutes from cold."
+      },
+      "crew": {
+        "value": 13,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-zrk-klinok",
+          "wiki-ru-kinzhal",
+          "wiki-en-tor"
+        ]
+      },
+      "system_mass_t": {
+        "value": 41,
+        "unit": "t",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "rusarmy-zrk-klinok",
+          "wiki-ru-kinzhal"
+        ],
+        "note": "Complex without missiles."
+      },
+      "fitted_to": [
+        "RU_CV_KUZNETSOV",
+        "RU_CGN_KIROV",
+        "RU_DDG_UDALOY",
+        "RU_DDG_UDALOY_MOD",
+        "RU_FFG_NEUSTRASHIMY"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "RU_CV_KUZNETSOV",
+          "count": 4,
+          "note": "Four K-12-1 posts for 24 eight-round launchers (192 missiles)."
+        },
+        {
+          "platform_id": "RU_CGN_KIROV",
+          "count": 2,
+          "note": "Pyotr Velikiy; English Wikipedia lists two Cross Sword for Kinzhal-equipped units."
+        },
+        {
+          "platform_id": "RU_DDG_UDALOY",
+          "count": 2,
+          "note": "Two posts (fore and aft) for eight launchers / 64 missiles; ships completed with only four launchers have one post."
+        },
+        {
+          "platform_id": "RU_DDG_UDALOY_MOD",
+          "note": "Marshal Shaposhnikov refit: RussianShips.info lists the 3R95 replaced by the upgraded 3R95MR; number of posts retained not stated."
+        },
+        {
+          "platform_id": "RU_FFG_NEUSTRASHIMY",
+          "count": 1,
+          "note": "One K-12-1 for four launchers / 32 missiles."
+        }
+      ],
+      "notes": "ROSTER NAME CHECK: the roster calls this \"MR-360 Podkat (Cross Sword)\". Russian sources opened give the Kinzhal fire-control radar as 3R95 on the K-12-1 antenna post, and give \"Podkat\" as MR-350, a SEPARATE two-coordinate low-altitude search radar (33.7 km against targets up to 100 m altitude; two back-to-back parabolic antennas) carried by Udaloy, Udaloy II, Kuznetsov and Pyotr Velikiy. English Wikipedia's ship infoboxes use \"MR-360 Podkat/Cross Sword\", which appears to conflate the two. The platform files reference both RU_RADAR_MR360 and RU_RADAR_MR350, which is consistent with the Russian usage provided this id is read as the 3R95 Kinzhal director. Modelling: Kinzhal is the naval Tor and each post is an autonomous fire unit - own search radar (45 km), IFF, tracker and command link - so it does not depend on the ship's main search radar and reacts in about 8 s. Channel logic: 4 targets / 8 missiles per post but only inside a 60 x 60 degree sector, with mechanical training between sectors; a two-post ship (Udaloy) can therefore cover two axes with 4 targets each, a one-post ship (Neustrashimy) one axis. Guidance is radio command (no seeker on the 9M330 missile), so the radar must track both target and missile all the way to intercept. The post can also control 30 mm gun mounts against leakers, extending the inner boundary to 200 m. Launch interval is 2-3 s from eight-round rotary modules. Some Project 1155 ships were completed with only four launchers and a single post. No public combat record.",
+      "sources": [
+        "rusarmy-zrk-klinok",
+        "wiki-ru-kinzhal",
+        "wiki-ru-3r95",
+        "wiki-ru-podkat",
+        "wiki-en-tor",
+        "wiki-en-udaloy",
+        "wiki-en-kirov",
+        "wiki-en-neustrashimy",
+        "navaltech-udaloy",
+        "russianships-1155",
+        "russianships-11435",
+        "russianships-11540",
+        "russianships-1144"
+      ]
+    },
+    {
+      "id": "RU_RADAR_MONOLIT",
+      "country": "RU",
+      "category": "RADAR_OTH_TARGETING",
+      "designation": "KRS-27 Mineral / KRS-27M Mineral-M (export Mineral-ME: ME1 active, ME2 passive, ME3 data exchange); 34K1 Monolit shipborne successor; Monolit-B coastal version",
+      "nato_name": "Band Stand",
+      "display_name": "Mineral-M / Monolit (Band Stand) active-passive over-the-horizon targeting radar complex",
+      "technology": "three subsystems under one large radome: an active surface-search/targeting radar, a passive radar (ELINT direction-finding receiver) and a ship-to-ship information-exchange and control station; over-the-horizon performance comes from exploiting super-refraction in the marine evaporation duct, not from the hardware alone",
+      "band": "active radar: lower X-band, 8-10 GHz (NATO I, 3-3.75 cm); passive receiver: about 1-12 GHz (NATO D, E/F, G and I bands); data-exchange station: I band",
+      "role": "Surface surveillance and over-the-horizon target designation for the ship's anti-ship missiles (e.g. Moskit on Project 956 and Tarantul III), with cooperative targeting between ships over a line-of-sight data link",
+      "instrumented_range_km": {
+        "value": 250,
+        "unit": "km",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "jhuapl-dahm-radar-2020",
+          "wiki-ru-mineral-m",
+          "wiki-en-type366"
+        ],
+        "note": "Mineral-M / Mineral-ME figure: advertised active detection range of 250 km (JHU APL, citing the Rosoboronexport data sheet; Russian Wikipedia specifies the target as a destroyer-class ship - the APL paper names no target class). Achievable only when a surface/evaporation duct is present; with standard propagation the active channel is limited to roughly the radar horizon (a few tens of km for a mast-mounted antenna). APPLIES TO MINERAL-M ONLY: the older Band Stand sets on Tarantul III and Nanuchka (Titanit / early 34K1 Monolit) are credited with about 120 km active - see range_vs_targets and fit_notes; do not apply 250 km to those platforms."
+      },
+      "range_vs_targets": [
+        {
+          "target": "destroyer-class surface ship, active channel, with ducting",
+          "range_km": {
+            "value": 250,
+            "unit": "km",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "jhuapl-dahm-radar-2020",
+              "wiki-ru-mineral-m",
+              "wiki-en-type366"
+            ],
+            "note": "Advertised maximum for Mineral-M/ME. Target class (destroyer) is from Russian Wikipedia; JHU APL gives the 250 km figure without naming a target. See instrumented-range note on propagation dependence."
+          }
+        },
+        {
+          "target": "radar-emitting surface target, passive channel",
+          "range_km": {
+            "value": 450,
+            "unit": "km",
+            "min": 80,
+            "max": 450,
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "jhuapl-dahm-radar-2020",
+              "wiki-ru-mineral-m",
+              "wiki-en-type366"
+            ],
+            "note": "Advertised passive detection range; the Rosoboronexport-derived table gives 80-450 km depending on the band of the target emitter. Passive detection yields bearing only from one ship; a fix needs two cooperating ships or own-ship manoeuvre."
+          }
+        },
+        {
+          "target": "surface ship, active channel - older Band Stand set on Tarantul III (Titanit / 34K1 Monolit), with ducting",
+          "range_km": {
+            "value": 120,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-en-tarantul"
+            ],
+            "note": "English Wikipedia (Tarantul-class): the Tarantul III Band Stand system has \"a 120 km active and 500 km passive range\" and can track 15 targets. Single C-grade source; use for RU_PCG_TARANTUL and, by analogy (estimate), RU_FSG_NANUCHKA instead of the Mineral-M 250 km."
+          }
+        },
+        {
+          "target": "radar-emitting surface target, passive channel - older Band Stand set on Tarantul III",
+          "range_km": {
+            "value": 500,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-en-tarantul"
+            ],
+            "note": "English Wikipedia (Tarantul-class): 500 km passive. Higher than the Mineral-ME 450 km advertised maximum, which suggests a loosely sourced figure; low confidence."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 30,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-mineral-m"
+        ],
+        "note": "Active channel: 30 tracks. Passive channel: 50 targets in detection mode, 10 in targeting mode. Data-exchange station: up to 200 targets shared among up to 9 cooperating ships. Rosoboronexport Mineral-ME figures as reproduced by Russian Wikipedia (the Rosoboronexport page itself could not be opened). Older Band Stand set on Tarantul III: 15 targets tracked (English Wikipedia, Tarantul-class) - use 15, not 30, for RU_PCG_TARANTUL and RU_FSG_NANUCHKA.",
+        "min": 15,
+        "max": 30
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Targeting radar; it issues target designation and does not guide missiles in flight."
+      },
+      "datalink_range_km": {
+        "value": 35,
+        "unit": "km",
+        "min": 30,
+        "max": 35,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "jhuapl-dahm-radar-2020",
+          "wiki-ru-mineral-m"
+        ],
+        "note": "Ship-to-ship information exchange is limited to the surface horizon: about 35 km (JHU APL), 30-35 km (Rosoboronexport-derived)."
+      },
+      "cooperating_ships": {
+        "value": 9,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-mineral-m"
+        ]
+      },
+      "fitted_to": [
+        "RU_DDG_SOVREMENNY",
+        "RU_FFG_GORSHKOV",
+        "RU_FSG_KARAKURT",
+        "RU_FSG_NANUCHKA",
+        "RU_PCG_TARANTUL"
+      ],
+      "fit_notes": [
+        {
+          "platform_id": "RU_DDG_SOVREMENNY",
+          "count": 1,
+          "note": "KRS-27 Mineral (Band Stand), for Moskit targeting. Status: no Russian Project 956 destroyer remains in active service - English Wikipedia lists the Russian Navy as \"(retired)\" with Admiral Ushakov decommissioned in 2025; the remaining active units are Chinese (PLAN). The RU_DDG_SOVREMENNY fit is kept for historical/scenario use."
+        },
+        {
+          "platform_id": "RU_FFG_GORSHKOV",
+          "count": 1,
+          "note": "34K1 Monolit per Wikipedia (English and Russian); RussianShips.info lists a \"5P-20K Monument\" radar complex instead - sources conflict on the designation."
+        },
+        {
+          "platform_id": "RU_FSG_KARAKURT",
+          "count": 1,
+          "note": "KRS-27M Mineral-M."
+        },
+        {
+          "platform_id": "RU_FSG_NANUCHKA",
+          "count": 1,
+          "note": "Band Stand radome houses the older Titanit complex on Project 1234/12341 as built; 34K1 Monolit on later Project 12341 refits and Project 12347. PERFORMANCE: no figure found for the Nanuchka set; use the Tarantul III Band Stand figures (about 120 km active, 15 tracks) as an estimate, not the Mineral-M 250 km / 30 tracks."
+        },
+        {
+          "platform_id": "RU_PCG_TARANTUL",
+          "count": 1,
+          "note": "Band Stand on Tarantul III (Project 12411, Moskit-armed) only; earlier Termit-armed variants use Garpun (Plank Shave). PERFORMANCE: this older set is credited with about 120 km active / 500 km passive and 15 tracked targets (English Wikipedia), not the Mineral-M 250 km / 30 tracks."
+        }
+      ],
+      "notes": "ROSTER NAME CHECK: \"Monolit-B\" is, per JHU APL, the COASTAL version (used with shore missile batteries); the shipborne systems are Mineral / Mineral-M (KRS-27, KRS-27M) and the 34K1 Monolit. All share the Band Stand radome and the same active + passive + data-link concept, so one entry is reasonable, but note the pre-Mineral Titanit complex on Nanuchkas also sits under a Band Stand radome and is less capable. The Project 20380/20385 corvettes use a different targeting complex, Monument-A (5P-20K-A), and the modernised Admiral Nakhimov is listed with Monument, not Monolit - the platform file's Monolit fit on the Nakhimov could not be confirmed. HOW TO MODEL: (1) Passive first - the normal doctrine is to stay silent and use the passive channel to detect and classify emitting ships out to 80-450 km depending on emitter band and propagation; this gives bearing lines, and two or more ships sharing data over the Mineral link (up to 9 ships, about 30-35 km apart at most, 200 shared tracks) triangulate a fix good enough for a missile launch. (2) Active channel - advertised 250 km against a destroyer, but ONLY through an evaporation/surface duct; JHU APL explains that the antenna is sited within the duct height and the wave is trapped and bent along the surface. Evaporation ducts are generally stronger and more persistent over warm seas than cold ones (general radio-propagation knowledge, not a figure from the cited sources), so a sim should make active OTH detection a probabilistic, weather-dependent event and default to horizon range otherwise. (3) Active OTH use reveals the ship to ESM at even greater range than it detects. The active channel tracks 30 targets. China bought Mineral-ME with its Sovremenny destroyers and developed it into the Type 366 fitted across the PLAN surface fleet. English Wikipedia's Tarantul article calls Band Stand \"L-band\"; the JHU APL description (lower X-band active, 1-12 GHz passive), based on the Rosoboronexport data sheet, is preferred. Manufacturer: Agat concern, series production at the Typhoon plant, Kaluga. VARIANT WARNING (judge 2026-12-08): the headline figures (250 km active, 30 tracks) are Mineral-M/ME. Platforms fitted with the older Band Stand (Tarantul III, Nanuchka) must use the separate ~120 km active / 15-track datums in range_vs_targets. Which set Gorshkov's \"34K1 Monolit\" is remains unconfirmed (see fit note). The roster has a single id for the family, so the split is recorded as per-variant datums rather than a separate entry. Status: no Russian Project 956 destroyer remains in active service - English Wikipedia lists the Russian Navy as \"(retired)\" with Admiral Ushakov decommissioned in 2025; the remaining active units are Chinese (PLAN). The RU_DDG_SOVREMENNY fit is kept for historical/scenario use.",
+      "sources": [
+        "jhuapl-dahm-radar-2020",
+        "wiki-ru-mineral-m",
+        "wiki-en-type366",
+        "wiki-en-sovremenny",
+        "wiki-en-gorshkov-class",
+        "wiki-ru-22350",
+        "wiki-en-karakurt",
+        "wiki-en-tarantul",
+        "wiki-en-nanuchka",
+        "wiki-en-gepard",
+        "russianships-956",
+        "russianships-22350",
+        "russianships-22800",
+        "russianships-1234",
+        "russianships-20380",
+        "russianships-1144"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rusarmy-mr800",
+      "title": "Корабельная РЛС обнаружения воздушных и надводных целей МР-800",
+      "publisher": "RusArmy.com",
+      "url": "http://www.rusarmy.com/pvo/pvo_vmf/rls_mr-800.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "rusarmy-podberezovik",
+      "title": "Радиолокационные станции \"Подберезовик-Э\", \"Подберезовик-ЭТ1\", \"Подберезовик-ЭТ2\"",
+      "publisher": "RusArmy.com",
+      "url": "http://www.rusarmy.com/pvo/pvo_vmf/rls_podberezovik.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "rusarmy-fregat-mae",
+      "title": "Радиолокационные станции \"Фрегат-МАЭ\", \"Фрегат-МАЭ-1\", \"Фрегат-МАЭ-2\"",
+      "publisher": "RusArmy.com",
+      "url": "http://www.rusarmy.com/pvo/pvo_vmf/rls_fregat-mae_mae-1_mae-2.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "rusarmy-fregat-m2em",
+      "title": "РЛС воздушных и надводных целей \"Фрегат-М2ЭМ\" и \"Фрегат-МАЭ-5\"",
+      "publisher": "RusArmy.com",
+      "url": "http://www.rusarmy.com/pvo/pvo_vmf/rls_fregat-m2em_mae-5.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "rusarmy-fregat-mae4k",
+      "title": "РЛС обнаружения и целеуказания \"Фрегат-МАЭ-4К\"",
+      "publisher": "RusArmy.com",
+      "url": "http://www.rusarmy.com/pvo/pvo_vmf/rls_fregat-mae-4k.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "rusarmy-mr352",
+      "title": "Корабельная РЛС воздушных и надводных целей МР-352",
+      "publisher": "RusArmy.com",
+      "url": "http://www.rusarmy.com/pvo/pvo_vmf/rls_mr-352.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "rusarmy-pozitiv-e",
+      "title": "Двухкоординатная корабельная РЛС \"Позитив-Э\"",
+      "publisher": "RusArmy.com",
+      "url": "http://www.rusarmy.com/pvo/pvo_vmf/rls_pozitiv-e.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "rusarmy-zrk-rif",
+      "title": "Корабельный ЗРК коллективной обороны \"Риф\"",
+      "publisher": "RusArmy.com",
+      "url": "http://www.rusarmy.com/pvo/pvo_vmf/zrk_rif.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "rusarmy-zrk-klinok",
+      "title": "Комплекс самообороны кораблей \"Клинок\"",
+      "publisher": "RusArmy.com",
+      "url": "http://www.rusarmy.com/pvo/pvo_vmf/zrk_klinok.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "rusarmy-zrk-shtil",
+      "title": "Многоканальный ЗРК средней дальности \"Штиль\"",
+      "publisher": "RusArmy.com",
+      "url": "http://www.rusarmy.com/pvo/pvo_vmf/zrk_shtil.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-1144",
+      "title": "Project 1144 / 11442 Heavy Nuclear-powered Missile Cruiser",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_1144.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-1164",
+      "title": "Project 1164 Missile Cruiser",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_1164.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-956",
+      "title": "Project 956 Destroyer",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_956.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-22350",
+      "title": "Project 22350 Frigate",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_22350.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-20380",
+      "title": "Project 20380 / 20385 Corvette",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_20380.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-1155",
+      "title": "Project 1155 / 11551 Large Anti-Submarine Ship",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_1155.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-11356",
+      "title": "Project 11356 Frigate",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_11356.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-1234",
+      "title": "Project 1234 Small Missile Ship",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_1234.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-22800",
+      "title": "Project 22800 Small Missile Ship",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_22800.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-21631",
+      "title": "Project 21631 Small Missile Ship",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_21631.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-11540",
+      "title": "Project 11540 Patrol Ship",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_11540.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-11435",
+      "title": "Project 11435 Heavy Aircraft-Carrying Cruiser",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_11435.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-mr800-flag",
+      "title": "МР-800 Флаг (радиолокационный комплекс)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/МР-800_Флаг_(радиолокационный_комплекс)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-fregat",
+      "title": "Фрегат (радиолокационная станция)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Фрегат_(радиолокационная_станция)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-fregat-ma",
+      "title": "Фрегат-МА (радиолокационная станция)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Фрегат-МА_(радиолокационная_станция)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-zaslon",
+      "title": "Заслон (корабельный радиолокационный комплекс)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Заслон_(корабельный_радиолокационный_комплекс)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-furke",
+      "title": "Фуркэ (радиолокационная станция)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Фуркэ_(радиолокационная_станция)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-furke",
+      "title": "Furke (radar)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Furke_(radar)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-3r41",
+      "title": "3Р41",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/3Р41",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-3r95",
+      "title": "3Р95 (радиолокационная станция)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/3Р95_(радиолокационная_станция)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-podkat",
+      "title": "Подкат (радиолокационная станция)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Подкат_(радиолокационная_станция)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-mineral-m",
+      "title": "Минерал-М",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Минерал-М",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-s300f",
+      "title": "С-300Ф",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/С-300Ф",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-kinzhal",
+      "title": "Кинжал (зенитный ракетный комплекс)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Кинжал_(зенитный_ракетный_комплекс)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-redut",
+      "title": "Редут (зенитный ракетный комплекс)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Редут_(зенитный_ракетный_комплекс)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-22350",
+      "title": "Фрегаты проекта 22350",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Фрегаты_проекта_22350",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-nakhimov",
+      "title": "Адмирал Нахимов (атомный крейсер)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Адмирал_Нахимов_(атомный_крейсер)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-s300",
+      "title": "S-300 missile system",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/S-300_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-tor",
+      "title": "Tor missile system",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tor_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-buk",
+      "title": "Buk missile system",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buk_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-kirov",
+      "title": "Kirov-class battlecruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kirov-class_battlecruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-pyotr-velikiy",
+      "title": "Russian battlecruiser Pyotr Velikiy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_battlecruiser_Pyotr_Velikiy",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-nakhimov",
+      "title": "Russian battlecruiser Admiral Nakhimov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_battlecruiser_Admiral_Nakhimov",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-slava",
+      "title": "Slava-class cruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-sovremenny",
+      "title": "Sovremenny-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sovremenny-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-udaloy",
+      "title": "Udaloy-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Udaloy-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-neustrashimy",
+      "title": "Neustrashimy-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Neustrashimy-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-gorshkov-class",
+      "title": "Admiral Gorshkov-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Admiral_Gorshkov-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-gorshkov-ship",
+      "title": "Russian frigate Admiral Gorshkov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_frigate_Admiral_Gorshkov",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-steregushchiy",
+      "title": "Steregushchiy-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Steregushchiy-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-gremyashchiy",
+      "title": "Gremyashchiy-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gremyashchiy-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-grigorovich",
+      "title": "Admiral Grigorovich-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Admiral_Grigorovich-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-talwar",
+      "title": "Talwar-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Talwar-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-karakurt",
+      "title": "Karakurt-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Karakurt-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-buyan",
+      "title": "Buyan-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buyan-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-gepard",
+      "title": "Gepard-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gepard-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-tarantul",
+      "title": "Tarantul-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tarantul-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-nanuchka",
+      "title": "Nanuchka-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nanuchka-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-type382",
+      "title": "Type 382 radar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_382_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-type366",
+      "title": "Type 366 radar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_366_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-nato-names",
+      "title": "List of NATO reporting names for equipment",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_NATO_reporting_names_for_equipment",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-en-s350",
+      "title": "S-350 missile system",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/S-350_missile_system",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "jhuapl-dahm-radar-2020",
+      "title": "Air and Surface Radar (South China Sea Military Capability Series), NSAD-R-20-047",
+      "publisher": "Johns Hopkins University Applied Physics Laboratory (J. Michael Dahm)",
+      "url": "https://www.jhuapl.edu/Content/documents/AirandSurfaceRadar_v3.pdf",
+      "published": "2020-07",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "radartutorial-furke",
+      "title": "5P27 \"Furke\"",
+      "publisher": "Radartutorial.eu",
+      "url": "https://www.radartutorial.eu/19.kartei/07.naval/karte057.en.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-steregushchy",
+      "title": "Project 20380 Steregushchy Class Corvettes",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/steregushchy-class/",
+      "published": "2013-02-19",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-sovremenny",
+      "title": "Sovremenny Class Destroyer (Project 956)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/sovremenny/",
+      "published": "2000-03-26",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-udaloy",
+      "title": "Udaloy Class Anti-Submarine Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/udaloy/",
+      "published": "2010-03-17",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-slava",
+      "title": "Slava Class Guided Missile Cruiser",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/slavaclassguidedmiss/",
+      "published": "2010-06-13",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-talwar",
+      "title": "Talwar Class Guided Missile Frigate",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/talwarclassfrigate/",
+      "published": "2012-12-12",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "izvestia-zaslon-2020",
+      "title": "Заслонить море: в России построят серию кораблей с уникальным радаром",
+      "publisher": "Izvestia",
+      "url": "https://iz.ru/1056546/roman-kretcul-aleksei-ramm/zaslonit-more-v-rossii-postroiat-seriiu-korablei-s-unikalnym-radarom",
+      "published": "2020-09-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "izvestia-20380-mod-2021",
+      "title": "Минобороны модернизирует корветы проекта 20380",
+      "publisher": "Izvestia",
+      "url": "https://iz.ru/1231526/2021-10-06/minoborony-moderniziruet-korvety-proekta-20380",
+      "published": "2021-10-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "tass-poliment-redut-2019",
+      "title": "Russia wraps up state trials of advanced shipborne air defense missile system",
+      "publisher": "TASS",
+      "url": "http://tass.com/defense/1044066",
+      "published": "2019-02-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-poliment-delay-2017",
+      "title": "Poliment-Redut Issues Delay Delivery of 1st Project 22350 Gorshkov-class Frigate to Russian Navy",
+      "publisher": "Navy Recognition / Army Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2017/poliment-redut-issues-delay-delivery-of-1st-project-22350-gorshkov-class-frigate-to-russian-navy",
+      "published": "2017-12-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-poliment-s350-2017",
+      "title": "Russia's Poliment-Redut Naval Air Defense System to Receive S-350 Compatible Missiles",
+      "publisher": "Navy Recognition / Army Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2017/russia-s-poliment-redut-naval-air-defense-system-to-receive-s-350-compatible-missiles",
+      "published": "2017-04-26",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "apa-engagement-radars",
+      "title": "Engagement and Fire Control Radars (S-band, X-band, Ku/K/Ka-band), Technical Report APA-TR-2009-0102",
+      "publisher": "Air Power Australia (Carlo Kopp)",
+      "url": "https://www.ausairpower.net/APA-Engagement-Fire-Control.html",
+      "published": "2009-01",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "apa-grumble-gargoyle",
+      "title": "Almaz S-300P/PT/PS/PMU/PMU1/PMU2 / Almaz-Antey S-400 Triumf / SA-10/20/21 Grumble / Gargoyle, Technical Report APA-TR-2006-1201",
+      "publisher": "Air Power Australia (Carlo Kopp)",
+      "url": "https://www.ausairpower.net/APA-Grumble-Gargoyle.html",
+      "published": "2006-12",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-fort",
+      "title": "Зенитный комплекс С-300Ф (Форт)",
+      "publisher": "Ракетная техника (missilery.info)",
+      "url": "https://missilery.info/missile/fort",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-uragan",
+      "title": "Зенитный ракетный комплекс М-22 Ураган",
+      "publisher": "Ракетная техника (missilery.info)",
+      "url": "https://missilery.info/missile/uragan",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "radartutorial-pozitiv-me1",
+      "title": "MR-352-ME1 \"Pozitiv-ME1\"",
+      "publisher": "Radartutorial.eu",
+      "url": "https://www.radartutorial.eu/19.kartei/07.naval2/karte073.en.html",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "roe-pozitiv-me1-2",
+      "title": "Pozitiv-ME1.2",
+      "publisher": "Rosoboronexport",
+      "url": "https://roe.ru/eng/catalog/naval-systems/shipborne-electronic-systems/pozitiv-ME1-2",
+      "accessed": "2026-12-08",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "russianships-11711",
+      "title": "Project 11711 (Ivan Gren)",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_11711.htm",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-775",
+      "title": "Project 775 (Ropucha)",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_775.htm",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "C"
+    }
+  ]
+}

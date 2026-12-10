@@ -1,0 +1,311 @@
+{
+  "country": "CN",
+  "category": "weapons.asw",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_DECOY_ACOUSTIC",
+      "country": "CN",
+      "category": "DECOY",
+      "designation": "PLAN shipboard torpedo countermeasures (generic entry): underwater acoustic countermeasure system listed as 'Type 562' on the Type 054A; towed torpedo decoys streamed from stern ports; rocket-thrown rounds from Type 726-series launchers; 324 mm anti-torpedo torpedo launcher reported on Fujian",
+      "nato_name": null,
+      "display_name": "PLAN towed and expendable acoustic decoys",
+      "export_name": null,
+      "variants_note": "This is a bucket entry, not a single system. Open sources establish four separate things, none of them in detail. (1) A shipboard 'Type 562 underwater acoustic countermeasure system' (562型水声对抗系统) is listed for the Type 054A frigate by Chinese Wikipedia and Seaforces.org only; neither gives a reference, a description or any performance figure, and no A- or B-grade source opened repeats the designation. (2) Towed decoys: English Wikipedia, citing a March 2025 USNI Proceedings article, says the Type 054B's stern has ports for deploying towed sonars and decoys. No designation, tow length, emission band or number of bodies is published. (3) Expendable rounds: The War Zone reports that the 24-cell Type 726-series launchers on the Type 055 and Type 054B can load, besides chaff, flares and active RF decoys, anti-submarine rockets with small depth charges, the latter intended against submarines, incoming torpedoes and combat divers. That is a close-in hard-kill/barrage round fired from the roster's CN_DECOY_726 launcher, not an acoustic decoy; whether a rocket-thrown acoustic jammer or noisemaker round exists for these launchers is not stated in any source opened. (4) Hard-kill: a six-tube 324 mm anti-torpedo launcher is reported on the carrier Fujian (MP-IDSA; English Wikipedia calls it an anti-torpedo torpedo, ATT, citing the South China Morning Post of 3 July 2026). It has no roster id; the id CN_ATT_324 is coined here for cross-reference only. Submarine-launched countermeasures (ejected noisemakers, bubble generators, self-propelled decoys) are assumed to exist on PLAN boats but nothing opened for this entry documents them, so 'submarine' is deliberately not listed in launch_platforms and no submarine is in carried_by (judge pass 2026-12-08); any submarine decoy in the game is a flagged assumption.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "type": "towed acoustic decoy and expendable acoustic countermeasures (soft-kill torpedo defence); plus, on Fujian only so far as reported, a hard-kill 324 mm anti-torpedo torpedo launcher",
+      "effective_against": "Acoustic-homing torpedoes (passive and active homing), by presenting a false or masking acoustic target. As a class, acoustic decoys and jammers work only against the acoustic tracking of a torpedo; a wake-homing torpedo follows the ship's wake rather than its acoustic signature, which is why other navies developed hard-kill anti-torpedo torpedoes for that threat (Wikipedia, Torpedo defence). No source opened gives any effectiveness claim, test result or combat record for a Chinese system.",
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure. Tow length of the towed decoy, throw distance of any expendable acoustic round and the engagement range of the Fujian anti-torpedo launcher are all unpublished in the sources opened."
+      },
+      "towed_decoys_per_ship": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure. The only sourced statement is that the Type 054B stern has ports for towed sonars and decoys (plural, number not given)."
+      },
+      "expendable_rounds_per_ship": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure. Load-out of the Type 726-series launchers between chaff, IR, active RF decoy and anti-submarine/anti-torpedo rounds is not public; any mix used in a simulation is an assumption."
+      },
+      "decoy_rocket_launcher_cells": {
+        "value": 24,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-type055-detailed-look",
+          "twz-054b-2025",
+          "wiki-type-054a",
+          "zhwiki-type054a",
+          "navaltech-type052d"
+        ],
+        "note": "CROSS-REFERENCE ONLY - NOT ACOUSTIC-DECOY CAPACITY. Cells per Type 726-series box launcher on the Type 055 (four launchers) and Type 054B (two launchers), per The War Zone. These are the CN_DECOY_726 launchers, which carry the authoritative launcher data; the figure is repeated here only because TWZ says they can also fire anti-submarine rockets with small depth charges (a hard-kill round, not a decoy) for use against submarines, torpedoes and divers. The cells are shared with chaff, IR and RF decoy rounds, so a simulation must not read them as acoustic-decoy or anti-torpedo round count, and must not count them twice alongside CN_DECOY_726. Older ships: for the Type 054A the cell count is disputed - English Wikipedia and Seaforces give 2 x 18-tube Type 726-4, while Chinese Wikipedia gives 2 x 24-cell H/RJZ-726-4A ('24联装H/RJZ-726-4A型干扰发射装置×2'); resolution belongs to CN_DECOY_726. The Type 052D has four 18-tube decoy launchers per Naval Technology."
+      },
+      "anti_torpedo_launcher_tubes": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "idsa-fujian-issue-brief-2025",
+          "wiki-fujian"
+        ],
+        "note": "Fujian (CV-18) only. MP-IDSA lists a '6-cell 324mm anti-torpedo launcher'; English Wikipedia lists a 'six-tube 324 mm anti-torpedo torpedo (ATT)' citing the South China Morning Post, 3 July 2026 (the SCMP page itself could not be opened). Both trace to PRC media imagery and commentary rather than an official statement, so 'anti-torpedo' is an analyst identification of the launcher's purpose, not an official one; the SCMP headline as relayed frames it as a question about whether Fujian would be the first carrier so armed, so operational status is unproven. Number of launchers, reloads, and the weapon's designation, range, speed and seeker are not published."
+      },
+      "anti_torpedo_launcher_calibre_mm": {
+        "value": 324,
+        "unit": "mm",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "idsa-fujian-issue-brief-2025",
+          "wiki-fujian"
+        ],
+        "note": "Fujian only; same basis and caveats as the tube count. 324 mm is also the PLAN lightweight torpedo calibre, so the launcher could in principle take lightweight ASW torpedoes, but no source opened says so."
+      },
+      "ships_fitted": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure. See fit_evidence for the three classes with any published evidence."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure."
+      },
+      "guidance": {
+        "midcourse": "n/a (decoy)",
+        "terminal": "n/a (decoy); emission characteristics not public",
+        "datalink": false,
+        "note": "Cueing chain is not described in open sources. A torpedo-warning function is documented for a Chinese sonar only in the submarine case: Naval Technology says the Song-class (Type 039) sonar array also performs torpedo approach warning. For surface ships, treating the hull sonar and the towed arrays (CN_SONAR_SJD9, CN_SONAR_MGK335, CN_SONAR_SJG206, CN_SONAR_SJG311) as the torpedo-warning sensors is a modelling assumption, not a sourced fact."
+      },
+      "status": "operational",
+      "carried_by": [
+        "CN_FFG_054A",
+        "CN_FFG_054B",
+        "CN_CV_FUJIAN"
+      ],
+      "fit_evidence": [
+        {
+          "platform_id": "CN_FFG_054A",
+          "evidence": "Chinese Wikipedia infobox and Seaforces.org both list a 'Type 562 underwater acoustic countermeasure system'. Unreferenced on both pages; English Wikipedia, which lists the ship's EW fit in detail, does not mention it. The 054A entry in carried_by is therefore unconfirmed. A web search on 2026-12-08 turned up only forum and hobbyist mentions of a towed torpedo decoy on the 054A (port-side stern opening) and of an 'H/SJK-562' designation; none could be opened as a citable page, so nothing was added.",
+          "confidence": "low",
+          "sources": [
+            "zhwiki-type054a",
+            "seaforces-type-054a",
+            "wiki-type-054a"
+          ]
+        },
+        {
+          "platform_id": "CN_FFG_054B",
+          "evidence": "English Wikipedia (citing USNI Proceedings, March 2025): stern has ports for deploying towed sonars and decoys. The War Zone: two 24-cell Type 726 launchers aft that can load anti-submarine rockets with small depth charges.",
+          "confidence": "low",
+          "sources": [
+            "wiki-type-054b",
+            "twz-054b-2025"
+          ]
+        },
+        {
+          "platform_id": "CN_CG_055",
+          "evidence": "No towed or expendable acoustic decoy is listed by The War Zone, Naval Technology or Wikipedia. The War Zone says the four 24-cell Type 726-series launchers can fire anti-submarine rockets with small depth charges intended against submarines, incoming torpedoes and combat divers. Not included in carried_by because that capability belongs to CN_DECOY_726.",
+          "confidence": "low",
+          "sources": [
+            "twz-type055-detailed-look",
+            "navaltech-type055"
+          ]
+        },
+        {
+          "platform_id": "CN_DDG_052D",
+          "evidence": "Negative finding: Naval Technology lists only four 18-tube decoy launchers and jammers; neither it nor the English and Chinese Wikipedia pages opened lists any torpedo decoy. A fit is plausible for a ship with towed-array and variable-depth sonar handling gear at the stern but is not sourced.",
+          "confidence": "low",
+          "sources": [
+            "navaltech-type052d"
+          ]
+        },
+        {
+          "platform_id": "CN_CV_FUJIAN",
+          "evidence": "Six-tube 324 mm anti-torpedo (hard-kill) launcher and a 12-cell anti-swimmer grenade launcher per MP-IDSA; six-tube 324 mm anti-torpedo torpedo per English Wikipedia citing SCMP. This is a hard-kill weapon mapped to this id by the platform file for want of a roster entry.",
+          "confidence": "medium",
+          "sources": [
+            "idsa-fujian-issue-brief-2025",
+            "wiki-fujian"
+          ]
+        }
+      ],
+      "related": {
+        "compatible": [
+          "CN_DECOY_726",
+          "CN_ATT_324"
+        ],
+        "note": "CN_DECOY_726 is the roster id for the Type 726-series launchers that throw the rocket rounds. CN_ATT_324 is coined here for the Fujian 324 mm anti-torpedo torpedo, which the roster does not name; no file defines it yet."
+      },
+      "notes": "WHAT IS KNOWN. Very little. Chinese torpedo countermeasures are among the least documented parts of the PLAN fit: the standard public references (Naval Technology project pages for the Type 052D and Type 055, the English and/or Chinese Wikipedia class pages opened for the Type 052C, 052D, 055, 056, 075, 039, 039A, 093 and the Kilo, and the freely readable Janes and War Zone coverage of the Type 054B) list chaff/IR launchers and electronic warfare suites and say nothing about towed or expendable acoustic decoys. The only designation found is 'Type 562 underwater acoustic countermeasure system' on the Type 054A, from two C-grade listings with no reference behind them. Treat the designation as unconfirmed.\n\nWHAT THE EVIDENCE SUPPORTS. (a) Modern PLAN escorts have stern ports that serve towed decoys as well as towed sonars (stated for the Type 054B). (b) The Type 726-series launchers are a multi-purpose barrage system: on the Type 055 and Type 054B they are reported able to fire anti-submarine rockets with small depth charges whose stated purposes include engaging incoming torpedoes - a last-ditch hard-kill barrage in the Soviet RBU tradition rather than a decoy. (c) Fujian is reported to carry a six-tube 324 mm anti-torpedo torpedo launcher plus a 12-cell anti-swimmer grenade launcher; press coverage in July 2026 asked whether she would be the first carrier with such a system, which implies it was not yet a fleet-wide fit and its operational status is unproven. (d) Chinese submarines have torpedo-approach warning in their sonar suites (Song class, per Naval Technology); their own decoy outfit is undocumented. For the PLAN's Russian-built Kilos, the Russian MG-74 Korund-2 self-propelled decoy is documented by Wikipedia only for Russian nuclear boats (Akula external tubes, Delta IV 533 mm tubes); no source opened confirms it was supplied to China.\n\nMODELLING GUIDANCE (assumptions, not sourced figures). Give every post-2005 PLAN major combatant a generic towed acoustic decoy with unknown but conventional performance, and say in the game data that this is an assumption by analogy with other navies' towed decoys; do not assign it a sourced seduction probability, because none exists. Acoustic decoys should affect acoustic-homing torpedoes only; wake-homing weapons should ignore them. Model the Type 726 anti-submarine/anti-torpedo rocket as a short-range barrage sharing cells with chaff and IR rounds (load-out not public). Model the Fujian anti-torpedo torpedo as a separate hard-kill layer of unknown maturity, present on Fujian only unless later sources extend it. Submarine countermeasures should be a generic ejected decoy/noisemaker capability with no class-specific differences, flagged as assumed.\n\nLIMITATIONS OF THIS ENTRY. Web search was unavailable when this entry was researched (budget exhausted), so it rests on directly opened pages only. The South China Morning Post article on the Fujian anti-torpedo system and both USNI Proceedings articles (Type 055, March 2023; Type 054B, March 2025) refused the fetch, so their content is recorded only as relayed by Wikipedia. A follow-up pass with search access should look for: CCTV/PLA Daily footage of decoy drills, CSSC/CSOC export brochures for surface-ship and submarine acoustic countermeasure suites, Janes and Naval News show reports from Zhuhai and NAVDEX/IDEX on Chinese anti-torpedo torpedoes, and CMSI translations of Chinese torpedo-defence literature.",
+      "sources": [
+        "zhwiki-type054a",
+        "seaforces-type-054a",
+        "wiki-type-054a",
+        "wiki-type-054b",
+        "twz-type055-detailed-look",
+        "twz-054b-2025",
+        "idsa-fujian-issue-brief-2025",
+        "wiki-fujian",
+        "wiki-torpedo-defence",
+        "wiki-sonar-decoy",
+        "navaltech-song",
+        "navaltech-type055",
+        "navaltech-type052d"
+      ],
+      "carried_by_note": "CN_FFG_054A is included on C-grade evidence only (Chinese Wikipedia and Seaforces list a 'Type 562' acoustic countermeasure system with no reference; the two listings probably mirror each other) - treat that fit as unconfirmed. CN_FFG_054B rests on a Wikipedia statement relayed from USNI Proceedings (stern decoy ports). CN_CV_FUJIAN is the hard-kill 324 mm anti-torpedo launcher, reported but not proven operational. 'operational' status describes the bucket as a whole (towed decoys on modern escorts), not any individually confirmed system."
+    }
+  ],
+  "sources": [
+    {
+      "id": "zhwiki-type054a",
+      "title": "054A型导弹护卫舰 (Type 054A frigate)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/054A型护卫舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Infobox lists '562型水声对抗系统' with no reference."
+    },
+    {
+      "id": "seaforces-type-054a",
+      "title": "Type 054A Jiangkai II class Guided Missile Frigate",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Frigates/Type-054A-Jiangkai-II-class.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C",
+      "note": "Lists 'Type 562 underwater acoustic countermeasure system'; appears to mirror Wikipedia listings."
+    },
+    {
+      "id": "wiki-type-054a",
+      "title": "Type 054A frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_054A_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type-054b",
+      "title": "Type 054B frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Type_054B_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "States the stern has ports for deploying towed sonars and decoys, citing 'China's Jiangkai III-Class Frigate Takes the Stage', USNI Proceedings, March 2025 (not opened directly: HTTP 403)."
+    },
+    {
+      "id": "twz-type055-detailed-look",
+      "title": "Our Most Detailed Look Yet At China's Type 055 Super Destroyer",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/our-most-detailed-look-yet-at-chinas-type-055-super-destroyer",
+      "published": "2022-08-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-054b-2025",
+      "title": "Chinese Navy Commissions First Type 054B Frigate",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/news-features/chinese-navy-commissions-first-type-054b-frigate",
+      "published": "2025-01-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "idsa-fujian-issue-brief-2025",
+      "title": "China's Fujian Aircraft Carrier: A Technological Leap in Shipbuilding (Issue Brief)",
+      "publisher": "Manohar Parrikar Institute for Defence Studies and Analyses (MP-IDSA)",
+      "url": "https://idsa.in/publisher/issuebrief/chinas-fujian-aircraft-carrier-a-technological-leap-in-shipbuilding",
+      "published": "2025-12-17",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B",
+      "note": "Figures are drawn mainly from PRC state and commercial media; treated as claims."
+    },
+    {
+      "id": "wiki-fujian",
+      "title": "Chinese aircraft carrier Fujian",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Fujian",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Infobox: six-tube 324 mm anti-torpedo torpedo (ATT), citing Liu Zhen, South China Morning Post, 3 July 2026 (not opened directly: HTTP 403)."
+    },
+    {
+      "id": "wiki-torpedo-defence",
+      "title": "Torpedo defence",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Torpedo_defence",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "General taxonomy of soft-kill decoys/jammers and hard-kill anti-torpedo torpedoes; contains nothing on China."
+    },
+    {
+      "id": "wiki-sonar-decoy",
+      "title": "Sonar decoy",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Sonar_decoy",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C",
+      "note": "Lists towed, expendable and self-propelled decoy types and the Soviet/Russian MG-44, MG-74, MG-104 and MG-114; lists no Chinese decoy."
+    },
+    {
+      "id": "navaltech-song",
+      "title": "Type 039 / Song Class attack submarine (project page)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/song/",
+      "published": "2010-04-15",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type055",
+      "title": "Type 055 Class Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/type-055-class-destroyers/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type052d",
+      "title": "Luyang-III Class / Type 052D Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/luyang-052d-destroyers/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    }
+  ]
+}

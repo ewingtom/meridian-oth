@@ -13,18 +13,21 @@
  * page changes with it.
  */
 
+import { PRINCIPLES, principle } from './principles.js';
 import { PLATFORMS } from '../sim/platforms.db.js';
 import { WEAPONS } from '../sim/weapons.db.js';
 import { LOADOUTS } from '../sim/airwing.db.js';
 import { radarHorizon } from '../sim/constants.js';
+import { EXISTING_REFS } from '../sim/navaldb.gen.js';
 
 // Mirrors of the two constants Sensors.js keeps private. Referenced, not guessed.
 const REF_RCS_SURFACE = 10000, REF_RCS_AIR = 5;
 
-const RED = new Set(['CG_SLAVA', 'DDG_UDALOY', 'FFG_STEREGUSHCHY', 'SSGN_AKULA', 'MPA_BEAR', 'BOMBER_BACKFIRE']);
-const NEUTRAL = new Set(['MERCHANT', 'TRAWLER']);
-
-const sideOf = (id) => RED.has(id) ? 'RED' : NEUTRAL.has(id) ? 'NEUTRAL' : 'BLUE';
+// Every platform carries its own side and nation now, so nothing here keeps a
+// list of which classes belong to whom.
+const NATION_NAME = { US: 'United States', RU: 'Russia', CN: 'China' };
+const sideOf = (id) => PLATFORMS[id]?.side || 'BLUE';
+const flagOf = (x) => NATION_NAME[x?.nation] || (x?.side === 'NEUTRAL' ? 'Civilian' : '');
 
 // The two targets every sensor line is measured against. A warship-sized
 // contact and a sea-skimming missile: the whole tactical problem in two rows.
@@ -38,11 +41,42 @@ const rng = (m) => `${nm(m)}  ·  ${km(m)}`;
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 const TABS = [
+  { id: 'HOW', label: 'How it works' },
   { id: 'SURFACE', label: 'Surface' },
   { id: 'SUB', label: 'Submarines' },
   { id: 'AIR', label: 'Aircraft' },
   { id: 'WEAPON', label: 'Weapons' },
+  { id: 'SENSOR', label: 'Sensors' },
 ];
+const NATIONS = [
+  { id: 'ALL', label: 'All' }, { id: 'US', label: 'United States' },
+  { id: 'RU', label: 'Russia' }, { id: 'CN', label: 'China' },
+];
+
+/*
+ * THE OPEN-SOURCE REFERENCE.
+ *
+ * data/navaldb/ holds what is publicly known about every class, weapon and
+ * sensor of the three navies — each figure with its source, a confidence, and
+ * the range where sources disagree. The build step packs all of it into one
+ * file, and this page shows it: under the game's own numbers for anything that
+ * is in play, and as a page of its own for everything that is not. It is a few
+ * megabytes, so it is fetched the first time the manual is opened and not before.
+ */
+let REF = null, refPromise = null;
+function loadRef() {
+  if (!refPromise) {
+    refPromise = import('../sim/navaldb.ref.json')
+      .then((m) => { REF = m.default || m; })
+      .catch(() => { REF = { entries: {}, sources: [] }; });
+  }
+  return refPromise;
+}
+const refKey = (id) => `ref:${id}`;
+const isHowKey = (id) => typeof id === 'string' && id.startsWith('how:');
+const isRefKey = (id) => typeof id === 'string' && id.startsWith('ref:');
+const KIND_TAB = { surface: 'SURFACE', submarine: 'SUB', aircraft: 'AIR' };
+const CAT_WORDS = (c) => String(c || '').replace(/_/g, ' ').toLowerCase();
 
 export class Encyclopedia {
   constructor() {
@@ -51,8 +85,27 @@ export class Encyclopedia {
     this.listEl = document.getElementById('enc-list');
     this.detailEl = document.getElementById('enc-detail');
     this.tab = 'SURFACE';
+    this.nation = 'ALL';
     this.sel = null;
     this._built = false;
+  }
+
+  /** The database entry behind a game id, a database id, or a reference-page key. */
+  _ref(id) {
+    if (!REF || !id) return null;
+    if (isRefKey(id)) return REF.entries[id.slice(4)] || null;
+    const p = PLATFORMS[id] || WEAPONS[id];
+    const dbId = p?.ref || EXISTING_REFS[id] || id;
+    return REF.entries[dbId] || null;
+  }
+
+  /** Where a link to a database id should land: the game's page if it has one. */
+  _resolve(id) {
+    if (PLATFORMS[id] || WEAPONS[id]) return id;
+    const e = REF?.entries[id];
+    if (!e) return null;
+    if (e.game && (PLATFORMS[e.game] || WEAPONS[e.game])) return e.game;
+    return refKey(id);
   }
 
   /** Prepares the page. The caller drives the screen transition. */
@@ -63,9 +116,16 @@ export class Encyclopedia {
       if (t) { this.tab = t; this.sel = entryId; }
     }
     this._render();
+    if (!REF) loadRef().then(() => this._render());
   }
 
   _tabOf(id) {
+    if (isHowKey(id)) return principle(id.slice(4)) ? 'HOW' : null;
+    if (isRefKey(id)) {
+      const e = this._ref(id);
+      if (!e) return null;
+      return e.b === 'W' ? 'WEAPON' : e.b === 'S' ? 'SENSOR' : (KIND_TAB[e.kind] || 'SURFACE');
+    }
     if (WEAPONS[id]) return 'WEAPON';
     const p = PLATFORMS[id];
     if (!p) return null;
@@ -74,52 +134,199 @@ export class Encyclopedia {
 
   _buildTabs() {
     this.tabsEl.innerHTML = TABS
-      .map((t) => `<button class="ghost" data-tab="${t.id}">${t.label}</button>`).join('');
-    this.tabsEl.querySelectorAll('button').forEach((b) => {
+      .map((t) => `<button class="ghost" data-tab="${t.id}">${t.label}</button>`).join('')
+      + '<span class="enc-gap"></span>'
+      + NATIONS.map((n) => `<button class="ghost nat" data-nat="${n.id}">${n.label}</button>`).join('');
+    this.tabsEl.querySelectorAll('button[data-tab]').forEach((b) => {
       b.onclick = () => { this.tab = b.dataset.tab; this.sel = null; this._render(); };
+    });
+    this.tabsEl.querySelectorAll('button[data-nat]').forEach((b) => {
+      b.onclick = () => { this.nation = b.dataset.nat; this.sel = null; this._render(); };
     });
   }
 
-  /** Entries in the current tab, in a deliberate order: ours, theirs, then civil. */
+  /**
+   * Entries in the current tab: what is in play first (ours, theirs, civil),
+   * then everything else the database knows about, marked as reference only.
+   */
   _entries() {
+    const nat = this.nation;
+    const keep = (n) => nat === 'ALL' || n === nat;
+    const natRank = { US: 0, RU: 1, CN: 2 };
+    const out = [];
+    const refs = REF ? Object.entries(REF.entries) : [];
+
+    if (this.tab === 'HOW') {
+      return PRINCIPLES.map(p => ({ id: `how:${p.topic}`, name: p.title, sub: p.sub, inPlay: true }));
+    }
+    if (this.tab === 'SENSOR') {
+      for (const [id, e] of refs) {
+        if (e.b !== 'S' || !keep(e.cc)) continue;
+        out.push({ id: refKey(id), name: e.name, sub: `${CAT_WORDS(e.cat)} · ${NATION_NAME[e.cc] || e.cc}`, nation: e.cc, cat: e.cat || '', inPlay: false });
+      }
+      return out.sort((a, b) => (natRank[a.nation] - natRank[b.nation]) || a.cat.localeCompare(b.cat) || a.name.localeCompare(b.name));
+    }
+
     if (this.tab === 'WEAPON') {
       const order = ['ASM', 'SAM', 'TORPEDO', 'CIWS', 'GUN', 'DECOY', 'SONOBUOY'];
-      return Object.values(WEAPONS)
-        .sort((a, b) => (order.indexOf(a.category) - order.indexOf(b.category))
-          || (a.side === b.side ? 0 : a.side === 'BLUE' ? -1 : 1))
-        .map((w) => ({ id: w.id, name: w.name, sub: `${w.category} · ${w.side}`, side: w.side }));
+      for (const w of Object.values(WEAPONS)) {
+        if (!keep(w.nation)) continue;
+        out.push({ id: w.id, name: w.name, sub: `${w.category} · ${NATION_NAME[w.nation] || w.side}`, nation: w.nation, ord: order.indexOf(w.category), inPlay: true, range: w.range || 0 });
+      }
+      for (const [id, e] of refs) {
+        if (e.b !== 'W' || e.game || !keep(e.cc)) continue;
+        out.push({ id: refKey(id), name: e.name, sub: `${CAT_WORDS(e.cat)} · ${NATION_NAME[e.cc] || e.cc} · reference`, nation: e.cc, ord: 99, inPlay: false, range: 0 });
+      }
+      return out.sort((a, b) => (a.inPlay === b.inPlay ? 0 : a.inPlay ? -1 : 1) || (a.ord - b.ord)
+        || (natRank[a.nation] - natRank[b.nation]) || (b.range - a.range) || a.name.localeCompare(b.name));
     }
+
     const want = this.tab === 'AIR' ? 'AIR' : this.tab === 'SUB' ? 'SUBSURFACE' : 'SURFACE';
     const rank = { BLUE: 0, RED: 1, NEUTRAL: 2 };
-    return Object.values(PLATFORMS)
-      .filter((p) => p.domain === want)
-      .map((p) => ({ id: p.id, name: p.display, sub: `${p.type} · ${sideOf(p.id)}`, side: sideOf(p.id) }))
-      .sort((a, b) => rank[a.side] - rank[b.side]);
+    for (const p of Object.values(PLATFORMS)) {
+      if (p.domain !== want) continue;
+      if (!(keep(p.nation) || (nat === 'ALL' && !p.nation))) continue;
+      out.push({ id: p.id, name: p.display, sub: `${p.type} · ${flagOf(p) || sideOf(p.id)}`, nation: p.nation, side: sideOf(p.id), inPlay: true, size: p.displacement || p.length || 0 });
+    }
+    for (const [id, e] of refs) {
+      if (e.b !== 'P' || e.game || KIND_TAB[e.kind] !== this.tab || !keep(e.cc)) continue;
+      out.push({ id: refKey(id), name: e.name, sub: `${e.type || ''} · ${NATION_NAME[e.cc] || e.cc} · reference`, nation: e.cc, side: 'REF', inPlay: false, size: 0 });
+    }
+    return out.sort((a, b) => (a.inPlay === b.inPlay ? 0 : a.inPlay ? -1 : 1)
+      || ((rank[a.side] ?? 3) - (rank[b.side] ?? 3)) || ((natRank[a.nation] ?? 3) - (natRank[b.nation] ?? 3))
+      || (b.size - a.size) || a.name.localeCompare(b.name));
   }
 
   _render() {
-    this.tabsEl.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.tab === this.tab));
+    this.tabsEl.querySelectorAll('button[data-tab]').forEach((b) => b.classList.toggle('on', b.dataset.tab === this.tab));
+    this.tabsEl.querySelectorAll('button[data-nat]').forEach((b) => b.classList.toggle('on', b.dataset.nat === this.nation));
     const list = this._entries();
     if (!this.sel || !list.some((e) => e.id === this.sel)) this.sel = list[0]?.id ?? null;
 
-    this.listEl.innerHTML = list.map((e) => `
-      <button class="enc-item${e.id === this.sel ? ' on' : ''}" data-id="${e.id}">
+    let lastPlay = null;
+    this.listEl.innerHTML = list.map((e) => {
+      const head = (lastPlay !== null && lastPlay !== e.inPlay && !e.inPlay) ? '<div class="enc-div">Reference only — not in play</div>' : '';
+      lastPlay = e.inPlay;
+      return `${head}<button class="enc-item${e.id === this.sel ? ' on' : ''}${e.inPlay ? '' : ' ref'}" data-id="${esc(e.id)}">
         <div class="n">${esc(e.name)}</div><div class="t">${esc(e.sub)}</div>
-      </button>`).join('');
+      </button>`;
+    }).join('') || `<div class="enc-div">${REF ? 'Nothing here for this navy.' : 'Loading the reference…'}</div>`;
     this.listEl.querySelectorAll('.enc-item').forEach((b) => {
       b.onclick = () => { this.sel = b.dataset.id; this._render(); };
     });
 
-    this.detailEl.innerHTML = WEAPONS[this.sel] ? this._weaponBody(WEAPONS[this.sel])
-      : PLATFORMS[this.sel] ? this._platformBody(PLATFORMS[this.sel]) : '';
+    this.tabsEl.classList.toggle('how', this.tab === 'HOW');
+    this.detailEl.innerHTML = isHowKey(this.sel) ? this._howBody(principle(this.sel.slice(4)))
+      : isRefKey(this.sel) ? this._refBody(this.sel)
+      : WEAPONS[this.sel] ? this._weaponBody(WEAPONS[this.sel])
+        : PLATFORMS[this.sel] ? this._platformBody(PLATFORMS[this.sel]) : '';
     this.detailEl.scrollTop = 0;
-    // Every weapon named on a platform page is a link into the weapons tab.
+    // Every weapon, sensor and class named on a page is a link to its own.
     this.detailEl.querySelectorAll('[data-jump]').forEach((a) => {
       a.onclick = () => {
-        const t = this._tabOf(a.dataset.jump);
-        if (t) { this.tab = t; this.sel = a.dataset.jump; this._render(); }
+        const to = this._resolve(a.dataset.jump);
+        const t = to && this._tabOf(to);
+        if (!t) return;
+        // Following a link out of one navy's list should not land on an empty one.
+        const n = PLATFORMS[to]?.nation || WEAPONS[to]?.nation || this._ref(to)?.cc;
+        if (this.nation !== 'ALL' && n && n !== this.nation) this.nation = 'ALL';
+        this.tab = t; this.sel = to; this._render();
+        const on = this.listEl.querySelector('.enc-item.on');
+        if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest' });
       };
     });
+  }
+
+  /** A "How it works" page: the idea, the numbers the game uses, and where the rule is. */
+  _howBody(p) {
+    if (!p) return '';
+    return `<div class="enc-how"><h2>${esc(p.title)}</h2><div class="pr-sub">${esc(p.sub)}</div>${p.body()}
+      <p class="pr-rule">The rule in the game: ${esc(p.rule)}.</p></div>`;
+  }
+
+  // ── the open-source record ──────────────────────────────────────────────
+  /** A link to another entry, if the manual has a page for it. */
+  _link(id, label) {
+    const ok = PLATFORMS[id] || WEAPONS[id] || REF?.entries[id];
+    return ok ? `<span class="lb" data-jump="${esc(id)}" style="cursor:pointer;text-decoration:underline dotted">${esc(label)}</span>`
+      : `<span>${esc(label)}</span>`;
+  }
+
+  /**
+   * The sourced figures for one entry: every datum with how sure the database
+   * is of it, the spread where sources disagree, and the numbered sources.
+   */
+  _refSection(e, { title = 'Open-source record' } = {}) {
+    if (!e) return REF ? '' : '<div class="enc-sec">Open-source record</div><div class="enc-line">Loading…</div>';
+    const local = new Map();
+    const cite = (idxs) => (idxs || []).map((i) => {
+      if (!local.has(i)) local.set(i, local.size + 1);
+      return `<sup>${local.get(i)}</sup>`;
+    }).join('');
+    const rows = (e.rows || []).map((r) => `
+      <div class="enc-ref">
+        <div class="k">${esc(r.k)}</div>
+        <div class="v">${esc(r.v)}${cite(r.s)}</div>
+        <div class="c"><span class="conf ${r.c}">${esc(r.c)}</span>${r.e ? '<span class="conf est">estimate</span>' : ''}</div>
+        ${r.n ? `<div class="n">${esc(r.n)}</div>` : ''}
+      </div>`).join('');
+    (e.s || []).forEach((i) => { if (!local.has(i)) local.set(i, local.size + 1); });
+
+    const list = (label, items) => items && items.length
+      ? `<div class="enc-sec">${label}</div>${items.join('')}` : '';
+    const arm = list('Armament as recorded', (e.arm || []).filter((a) => a.id).map((a) => `<div class="enc-line">${this._link(a.id, a.n)}
+        ${a.r ? `<span style="float:right">${esc(a.r)}</span>` : ''}
+        ${a.l || a.note ? `<div class="sub">${esc([a.l, a.note].filter(Boolean).join(' — '))}</div>` : ''}</div>`));
+    const sens = list('Sensor fit as recorded', (e.sens || []).filter((a) => a.id).map((a) => `<div class="enc-line">${this._link(a.id, a.n)}
+        ${a.note ? `<div class="sub">${esc(a.note)}</div>` : ''}</div>`));
+    const vls = e.vls ? `<div class="enc-sec">Vertical launcher</div><div class="enc-line">${esc(e.vls.type || '')}
+        <div class="sub">${esc([e.vls.split, e.vls.note].filter(Boolean).join(' — '))}</div>
+        ${e.vls.compat?.length ? `<div class="sub" style="margin-top:3px">Takes: ${e.vls.compat.map((c) => this._link(c.id, c.n)).join('  ·  ')}</div>` : ''}</div>` : '';
+    const loads = list('Published load-outs', (e.loads || []).map((l) => `<div class="enc-line"><span class="lb">${esc(l.n || '')}</span>
+        <div class="sub">${esc(l.w || '')}</div>${l.basis ? `<div class="sub">${esc(l.basis)}</div>` : ''}</div>`));
+    const carried = list('Carried by', (e.carried || []).map((c) => `<div class="enc-line">${this._link(c.id, c.n)}</div>`));
+    const fitted = list('Fitted to', (e.fitted || []).map((c) => `<div class="enc-line">${this._link(c.id, c.n)}</div>`));
+    const sig = e.sig ? `<div class="enc-sec">Signature (qualitative)</div>
+      ${e.sig.rcs_class ? `<div class="enc-line"><span class="lb">Radar: ${esc(CAT_WORDS(e.sig.rcs_class))}</span><div class="sub">${esc(e.sig.rcs_basis || '')}</div></div>` : ''}
+      ${e.sig.acoustic_class ? `<div class="enc-line"><span class="lb">Acoustic: ${esc(CAT_WORDS(e.sig.acoustic_class))}</span><div class="sub">${esc(e.sig.acoustic_basis || '')}</div></div>` : ''}` : '';
+    const vis = e.vis ? `<div class="enc-sec">Recognition</div>
+      ${e.vis.sil ? `<div class="enc-line">${esc(e.vis.sil)}</div>` : ''}
+      ${(e.vis.feat || []).map((f) => `<div class="enc-line"><div class="sub">▸ ${esc(f)}</div></div>`).join('')}
+      ${e.vis.paint ? `<div class="enc-line"><div class="sub">Paint: ${esc(e.vis.paint)}</div></div>` : ''}` : '';
+    const notes = [e.notes, e.variants].filter(Boolean).map((t) => `<div class="enc-line enc-note">${esc(t)}</div>`).join('');
+
+    const srcs = [...local.entries()].sort((a, b) => a[1] - b[1]).map(([i, n]) => {
+      const sdef = REF.sources[i];
+      if (!sdef) return '';
+      const href = /^https?:\/\//.test(sdef.u || '') ? sdef.u : null;
+      return `<div class="enc-src"><span class="num">${n}</span>
+        <span>${href ? `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(sdef.t)}</a>` : esc(sdef.t)}
+        <span class="pub"> — ${esc(sdef.p || '')}${sdef.d ? `, ${esc(sdef.d)}` : ''} · reliability ${esc(sdef.r || '?')}</span></span></div>`;
+    }).join('');
+
+    return `
+      ${vis}
+      ${rows ? `<div class="enc-sec">${title}</div>
+        <div class="enc-refnote">Published figures, each with how far it can be trusted. Where sources disagree the spread is shown in brackets. "Estimate" marks an analyst's figure rather than a stated one.</div>${rows}` : ''}
+      ${sig}${arm}${vls}${sens}${loads}${carried}${fitted}
+      ${notes ? `<div class="enc-sec">Notes</div>${notes}` : ''}
+      ${srcs ? `<div class="enc-sec">Sources</div>${srcs}` : ''}`;
+  }
+
+  /** A page for something the database knows about that is not in play. */
+  _refBody(key) {
+    const e = this._ref(key);
+    if (!e) return '';
+    const what = e.b === 'S' ? CAT_WORDS(e.cat) : e.b === 'W' ? CAT_WORDS(e.cat) : (e.type || e.kind || '');
+    const sub = [e.des, e.nato ? `NATO: ${e.nato}` : null].filter(Boolean).join(' · ');
+    const tail = [e.guidance ? `Guidance: ${e.guidance}` : null, e.profile ? `Flight profile: ${CAT_WORDS(e.profile)}` : null,
+      e.status ? `Status: ${e.status}` : null].filter(Boolean);
+    return `
+      <h3>${esc(e.name)}</h3>
+      <div class="cls">${esc(what)} · ${esc(NATION_NAME[e.cc] || e.cc)} · reference only${sub ? ` · ${esc(sub)}` : ''}</div>
+      ${e.role ? `<div class="role">${esc(e.role)}</div>` : ''}
+      ${tail.map((t) => `<div class="enc-line">${esc(t)}</div>`).join('')}
+      ${this._refSection(e)}`;
   }
 
   // ── platform page ───────────────────────────────────────────────────────
@@ -149,7 +356,7 @@ export class Encyclopedia {
       return `<div class="enc-line">
         <span class="lb" data-jump="${w.id}" style="cursor:pointer;text-decoration:underline dotted">${esc(d?.name || w.id)}</span>
         <span style="float:right">×${w.count}</span>
-        <div class="sub">${esc(w.launcher || '')}${d ? ` — ${esc(d.category)}, ${rng(d.range || 0)}` : ''}</div>
+        <div class="sub">${esc(w.launcher || '')}${d ? ` — ${esc(d.category)}${d.range > 0 ? `, ${rng(d.range)}` : ''}` : ''}</div>
       </div>`;
     }).join('');
 
@@ -171,13 +378,21 @@ export class Encyclopedia {
 
     return `
       <h3>${esc(p.display)}</h3>
-      <div class="cls">${esc(p.type)} · ${sideOf(p.id)}${p.hvu ? ' · HIGH VALUE UNIT' : ''}</div>
+      <div class="cls">${esc(p.type)} · ${esc(flagOf(p) || sideOf(p.id))}${p.nato ? ` · NATO: ${esc(p.nato)}` : ''}${p.hvu ? ' · HIGH VALUE UNIT' : ''}</div>
       <div class="role">${esc(p.role || '')}</div>
       <div class="enc-sec">Characteristics</div><div class="enc-grid">${chars}</div>
       ${sensors ? `<div class="enc-sec">Sensors</div>${sensors}` : ''}
       ${weapons ? `<div class="enc-sec">Armament</div>${weapons}` : ''}
       ${air ? `<div class="enc-sec">Air detachment</div>${air}` : ''}
-      ${loadouts ? `<div class="enc-sec">Loadouts</div>${loadouts}` : ''}`;
+      ${loadouts ? `<div class="enc-sec">Loadouts</div>${loadouts}` : ''}
+      ${this._gameNote(p)}
+      ${this._refSection(this._ref(p.id))}`;
+  }
+
+  /** Says plainly which numbers above are the game's and which are the world's. */
+  _gameNote(x) {
+    if (!this._ref(x.id) && REF) return '';
+    return `<div class="enc-refnote" style="margin-top:16px">The figures above are what the simulation uses. Dimensions, speeds, ranges, warheads and magazine counts are taken from the open-source record below; hull points, kill probabilities, radar cross-section and sonar reach are the game's own abstractions, computed from those figures by stated rules.</div>`;
   }
 
   /**
@@ -258,11 +473,13 @@ export class Encyclopedia {
 
     return `
       <h3>${esc(w.name)}</h3>
-      <div class="cls">${esc(w.category)} · ${esc(w.side)}</div>
+      <div class="cls">${esc(w.category)} · ${esc(flagOf(w) || w.side)}${w.nato ? ` · NATO: ${esc(w.nato)}` : ''}</div>
       <div class="role">${esc(w.blurb || '')}</div>
       <div class="enc-sec">Performance</div><div class="enc-grid">${chars}</div>
       ${traits ? `<div class="enc-sec">Characteristics</div>${traits}` : ''}
-      ${this._carriedBy(w.id)}`;
+      ${this._carriedBy(w.id)}
+      ${this._gameNote(w)}
+      ${this._refSection(this._ref(w.id))}`;
   }
 
   /** Who actually shoots it — the fastest way to understand what a weapon is for. */

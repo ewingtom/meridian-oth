@@ -1,0 +1,3095 @@
+{
+  "country": "CN",
+  "category": "platforms.aircraft",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_FTR_J15",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "Shenyang J-15 Feisha (Flying Shark)",
+      "nato_name": "Flanker-X2",
+      "display_name": "J-15 Flanker-X2 carrier fighter (baseline STOBAR variant)",
+      "variant_modelled": "Baseline single-seat J-15 (production batches 01-04, 2013-2022): STOBAR only, Type 1493-family pulse-Doppler radar, AL-31F engines, PL-12 / PL-8 air-to-air missiles. The two-seat J-15S trainer is covered in the notes. The catapult-capable J-15T and the J-15D electronic-attack variants are the separate entry CN_FTR_J15T.",
+      "role": "Heavy twin-engine carrier fighter derived from the Su-33 airframe with J-11B avionics, built for the ski-jump carriers Liaoning and Shandong. It provides fleet air defence and, with YJ-83K anti-ship missiles, KD-88 stand-off missiles and YJ-91 anti-radiation missiles, a limited maritime-strike capability. It was the only PLAN carrier fixed-wing combat aircraft from 2013 until the J-15T arrived in 2024; by late 2026 it is reported to have been displaced from the carrier decks by the J-15T and relegated largely to shore-based and training use.",
+      "status": {
+        "in_service": {
+          "value": 60,
+          "unit": "count",
+          "min": 60,
+          "max": 66,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-planaf",
+            "raes-rupprecht-red-dragon-flankers-2023",
+            "twz-j15t-unveiled-2024"
+          ],
+          "note": "IISS Military Balance 2026 (as reproduced on Wikipedia) lists about 60 baseline J-15 with PLAN Aviation. Rupprecht (RAeS, Oct 2023): slightly over 60 single-seaters built by early 2023 (about 65 J-15 plus about a dozen J-15S overall). TWZ (Nov 2024): 66 original J-15s completed in four production batches, plus at least 15 two-seat J-15S. Airframes lost in the 2016 and 2025 crashes are not netted out."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "raes-rupprecht-red-dragon-flankers-2023",
+            "twz-j15t-unveiled-2024"
+          ],
+          "note": "Baseline production ran in four batches and ended around mid-2022; all later production is the J-15T / J-15D family."
+        },
+        "first_commissioned": 2013,
+        "fleets": "PLAN Aviation carrier fighter units (shore bases include Lingshui, Hainan); Naval Aviation University. Embarked on Liaoning (CV-16) and Shandong (CV-17) until reported replacement by J-15T.",
+        "note": "First flight 31 August 2009; first arrested landings and ski-jump take-offs on Liaoning in November 2012; first unit handed to the PLAN carrier fighter group in late 2013. The Chinese Military Aviation blog (C-rated, Oct 2026) reports that all carrier-stationed baseline J-15s were replaced by J-15Ts from 2026 and that the remaining J-15s serve with the Naval Aviation University; this is not confirmed by an A/B source, so the baseline J-15 should still be treated as available for STOBAR carrier use, with declining likelihood."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 22.28,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15",
+            "cma-fighters-ii"
+          ],
+          "note": "Wikipedia and the Chinese Military Aviation blog both give 22.28 m; both are C-rated and the figure is not manufacturer-declared. Other Flanker-family references give about 21.9 m for the same basic airframe, so treat as approximate."
+        },
+        "wingspan_m": {
+          "value": 14.7,
+          "unit": "m",
+          "min": 14.7,
+          "max": 15,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15",
+            "cma-fighters-ii"
+          ],
+          "note": "Wikipedia 14.70 m spread (7.4 m folded); Chinese Military Aviation blog rounds to 15 m. 14.7 m is the standard Su-27-family span."
+        },
+        "wingspan_folded_m": {
+          "value": 7.4,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 17500,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "twz-j15-crashes-2018",
+            "wiki-shenyang-j15"
+          ],
+          "note": "TWZ gives 38,600 lb (about 17,500 kg) and calls the J-15 one of the heaviest carrier fighters ever; Wikipedia gives 17,500 kg."
+        },
+        "mtow_kg": {
+          "value": 33000,
+          "unit": "kg",
+          "min": 32500,
+          "max": 33000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15",
+            "cma-fighters-ii"
+          ],
+          "note": "Structural maximum take-off weight: Wikipedia 33,000 kg, Chinese Military Aviation blog 32.5 t. This is NOT achievable from a ski-jump; see stobar_max_launch_weight_kg."
+        },
+        "stobar_max_launch_weight_kg": {
+          "value": 28100,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "csis-chinapower-carrier"
+          ],
+          "note": "CSIS ChinaPower: analysts estimate the maximum take-off weight for a J-15 launching from Liaoning's ski-jump at about 62,000 lb (about 28,100 kg), versus 100,000 lb from a US catapult carrier. With a 17,500 kg empty weight this leaves roughly 10.6 t for fuel plus stores, against 9,800 kg of internal fuel alone (Wikipedia figure): full fuel and a heavy weapon load cannot be carried together from the ski-jump."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2300,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15",
+            "cma-fighters-ii"
+          ],
+          "note": "Wikipedia: about 2,300 km/h at altitude. Chinese Military Aviation blog: Mach 2.4. Clean airframe figures inherited from the Su-27/Su-33 family; not attainable with external stores."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "ceiling_m": {
+          "value": 18000,
+          "unit": "m",
+          "min": 18000,
+          "max": 20000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15",
+            "cma-fighters-ii"
+          ],
+          "note": "Wikipedia 18,000 m; Chinese Military Aviation blog 20,000 m."
+        },
+        "combat_radius_km": {
+          "value": 1270,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15"
+          ],
+          "note": "Wikipedia lists a 1,270 km \"combat range\" without load or profile; it is best read as a nominal radius with full internal fuel. From a ski-jump with anti-ship weapons the practical radius is substantially less (CSIS: ski-jump launch \"sharply reduces\" payload and limits range and endurance; no figure published). Buddy tanking with a UPAZ-1A pod partly offsets this."
+        },
+        "ferry_range_km": {
+          "value": 3500,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15",
+            "cma-fighters-ii"
+          ],
+          "note": "Maximum range on internal fuel as given by Wikipedia and the Chinese Military Aviation blog."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "2 x Saturn AL-31F-series afterburning turbofans (about 122.6 kN class each) on batches 01-04; a production J-15 with WS-10 engines was first seen in November 2022. Internal fuel about 9,800 kg (Wikipedia)."
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "raes-rupprecht-red-dragon-flankers-2023",
+          "twz-j15t-unveiled-2024"
+        ],
+        "note": "Single-seat; the J-15S is a tandem two-seater."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Unshaped Su-27/Su-33-derived airframe with canards, twin tails, exposed engine faces and all stores carried externally. CSIS notes it lacks the stealth of fifth-generation fighters. Qualitative judgement; no measured RCS is public."
+      },
+      "basing": "carrier_and_land",
+      "embarked_on": [
+        "CN_CV_LIAONING",
+        "CN_CV_SHANDONG"
+      ],
+      "hardpoints": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-shenyang-j15"
+        ],
+        "note": "Wikipedia: twelve external hardpoints with a total capacity of 6,500 kg. Only a fraction can be used from a ski-jump at useful fuel states."
+      },
+      "max_external_load_kg": {
+        "value": 6500,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-shenyang-j15"
+        ]
+      },
+      "gun": "1 x 30 mm GSh-30-1 cannon, 150 rounds (Wikipedia).",
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_J15",
+          "count": 1,
+          "note": "Fire-control radar based on the J-11B's Type 1493 pulse-Doppler set with added air-to-sea modes (Rupprecht; Chinese Military Aviation blog). Mechanically scanned, not AESA."
+        }
+      ],
+      "other_sensors": "Indigenous IRST / laser rangefinder ahead of the windscreen; external ECM pod optional (Chinese Military Aviation blog).",
+      "armament": [
+        {
+          "weapon_id": "CN_AAM_PL12",
+          "launcher": "underwing / fuselage pylons",
+          "note": "Primary BVR missile of the baseline J-15 (active radar)."
+        },
+        {
+          "weapon_id": "CN_AAM_PL8",
+          "launcher": "wingtip and outer-wing rails",
+          "note": "Short-range IR missile of the baseline J-15."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ83",
+          "launcher": "underwing pylons",
+          "note": "YJ-83K air-launched anti-ship missile."
+        },
+        {
+          "weapon_id": "CN_ASM_KD88",
+          "launcher": "underwing pylons",
+          "note": "KD-88 / KD-88A stand-off missile; needs a datalink pod."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ91",
+          "launcher": "underwing pylons",
+          "note": "YJ-91 anti-radiation missile."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "CAP",
+          "name": "Fleet air defence (ski-jump launch, as seen)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL12",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL8",
+              "count": 2
+            }
+          ],
+          "basis": "Observed in PLAN video of Liaoning flight operations (TWZ, July 2017): each J-15 carried a pair of PL-12 and a pair of PL-8. Heavier air-to-air loads are physically possible but are traded against fuel on a ski-jump launch.",
+          "sources": [
+            "twz-j15-loaded-liaoning-2017"
+          ]
+        },
+        {
+          "id": "ASUW",
+          "name": "Anti-ship strike (ski-jump launch)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ83",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL12",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL8",
+              "count": 2
+            }
+          ],
+          "basis": "Observed in PLA imagery: some J-15s in the 2017 Liaoning video carried YJ-83K under the wings alongside the PL-12/PL-8 pairs (TWZ). Defence Security Asia notes STOBAR J-15s were typically seen with one or two anti-ship missiles. Two YJ-83K is therefore the modelled STOBAR load; the missile count per sortie is an inference from imagery, not a declared figure.",
+          "sources": [
+            "twz-j15-loaded-liaoning-2017",
+            "dsa-j15t-fujian-yj83k-2026"
+          ]
+        },
+        {
+          "id": "SEAD",
+          "name": "Anti-radiation",
+          "role": "SEAD",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ91",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL8",
+              "count": 2
+            }
+          ],
+          "basis": "YJ-91 carriage on PLAN J-15s is reported from imagery (Janes report cited by Wikipedia; Chinese Military Aviation blog). The count of two is an analyst assumption.",
+          "sources": [
+            "wiki-shenyang-j15",
+            "cma-fighters-ii"
+          ]
+        },
+        {
+          "id": "STANDOFF",
+          "name": "Stand-off land / ship attack",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_KD88",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL8",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "KD-88 datalink pod"
+          ],
+          "basis": "KD-88 carriage reported from imagery (Janes report cited by Wikipedia; Chinese Military Aviation blog). Count is an analyst assumption.",
+          "sources": [
+            "wiki-shenyang-j15",
+            "cma-fighters-ii"
+          ]
+        },
+        {
+          "id": "TANKER",
+          "name": "Buddy tanker",
+          "role": "TANKER",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL8",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "UPAZ-1A buddy refuelling pod on the centreline"
+          ],
+          "basis": "Stated: Russian-pattern UPAZ-1A pod under the centreline, revealed 2014; a dedicated J-15 tanker fit has been photographed (Wikipedia; Chinese Military Aviation blog). Self-defence missiles are an assumption.",
+          "sources": [
+            "wiki-shenyang-j15",
+            "cma-fighters-ii"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT. The J-15 is the fighter component of the Liaoning and Shandong air wings. CRS: Liaoning reportedly accommodates 30 or more aircraft including 24 fighters, Shandong about 40 aircraft including 36 fighters; TWZ (2024) describes both carriers typically going to sea with up to 24 J-15s plus about two Z-18F ASW, two Z-18J AEW and two Z-9 helicopters. There is no fixed-wing AEW or dedicated tanker on a STOBAR deck, so the J-15 depends on Z-18J helicopter AEW, ship radars and land-based KJ-500s for the air picture and on buddy tanking (UPAZ-1A pod; night buddy refuelling first reported July 2020, refuelling from a YY-20A tanker in August 2023) for reach. KEY LIMITATION. Ski-jump launch: CSIS estimates a maximum launch weight of about 28.1 t from Liaoning, far below the 33 t structural maximum; CRS notes observers criticise the J-15's range/payload when launched from a ski ramp. A sim should force a fuel-versus-weapons trade for STOBAR launches (e.g. full internal fuel with only an air-to-air load, or two anti-ship missiles with reduced fuel) and should not allow the 6.5 t maximum external load from Liaoning or Shandong. The aircraft is also very heavy for a carrier fighter (17.5 t empty). SENSORS AND WEAPONS. The baseline radar is a mechanically scanned pulse-Doppler set of the J-11B Type 1493 family (the Chinese Military Aviation blog credits the J-11B radar with search beyond 150 km, tracking 6-8 targets and engaging 4; unverified), so the baseline J-15 is limited to PL-12 and PL-8 and is out-ranged by PL-15-armed J-15T, J-16 and J-20 as well as by AIM-120D/AIM-260 shooters; PL-15 and PL-10 belong to the J-15T. Anti-ship capability is the subsonic YJ-83K only; no source opened for this file shows the supersonic YJ-12 on the J-15, and the YJ-15 belongs to the J-15T. RELIABILITY AND SAFETY. Two crashes in April 2016 (one pilot killed, one seriously injured) were attributed by Chinese sources quoted by TWZ to an unstable flight-control system and grounded the fleet for about three months; sources claimed at least four crashes in total by 2018. An engine fire after a bird strike occurred in 2017 and a J-15 crashed on Hainan on 15 March 2025 (pilot ejected). RECENT OPERATIONS. Liaoning and Shandong operated together in the South China Sea in October 2024 and in the Philippine Sea in June 2025 (an estimated 550 take-offs and landings counted by 17 June, per reporting cited on Wikipedia); DoD notes Shandong's 2023 deployments broke PLA sortie records. On 6 December 2025 Japan stated that J-15s from Liaoning twice directed fire-control radar at Japanese aircraft over international waters near Okinawa; China disputed the account. TWO-SEATER. The J-15S (first flight November 2012, limited service from July 2022, at least a dozen built) is used mainly as a trainer and is the basis of the J-15D electronic-attack aircraft.",
+      "sources": [
+        "dod-cmpr-2024",
+        "crs-rl33153",
+        "csis-chinapower-carrier",
+        "raes-rupprecht-red-dragon-flankers-2023",
+        "twz-j15-crashes-2018",
+        "twz-j15-loaded-liaoning-2017",
+        "twz-j15t-unveiled-2024",
+        "twz-liaoning-j35-mockup-2024",
+        "aljazeera-j15-radar-lock-2025",
+        "dsa-j15t-fujian-yj83k-2026",
+        "cma-fighters-ii",
+        "wiki-shenyang-j15",
+        "wiki-planaf",
+        "wiki-cv-liaoning"
+      ]
+    },
+    {
+      "id": "CN_FTR_J15T",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "Shenyang J-15T (CATOBAR / STOBAR multirole fighter) and J-15DH / J-15DT (electronic attack)",
+      "nato_name": "Flanker-X2 (J-15 family; no separate name for the J-15T seen in the sources opened)",
+      "display_name": "J-15T catapult-capable carrier fighter and J-15D electronic-attack variant",
+      "variant_modelled": "J-15T single-seat production standard (in service from October 2024): catapult launch bar and strengthened nose gear, AESA radar, PL-15 / PL-10, usable from both the EMALS carrier Fujian and the ski-jump carriers. The two-seat J-15DH (STOBAR) and J-15DT (CATOBAR) electronic-attack aircraft are described in ew_variant and in the EW_ESCORT loadout. Western sources called the J-15T \"J-15B\" before the official unveiling in November 2024.",
+      "role": "The current-production PLAN carrier fighter: a 4.5-generation multirole Flanker derivative that carries the air-defence, anti-ship and strike load of the Fujian air wing alongside the stealthy J-35, and has re-equipped the Liaoning and Shandong wings. Catapult launch from Fujian removes the ski-jump weight ceiling, allowing a heavy anti-ship load (four YJ-83K seen; the supersonic YJ-15 seen from February 2026) with useful fuel. The J-15D series is the carrier wing's stand-off / escort jammer, the PLAN counterpart of the EA-18G.",
+      "status": {
+        "in_service": {
+          "value": 89,
+          "unit": "count",
+          "min": 50,
+          "max": 89,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "cma-fighters-ii",
+            "wiki-planaf",
+            "twz-j15t-unveiled-2024",
+            "twz-j35-set-for-service-2025"
+          ],
+          "note": "Rapidly growing and poorly documented. TWZ counted at least 14 operational J-15Ts in November 2024 and \"nearly two dozen\" by July 2025. IISS Military Balance 2026 (as reproduced on Wikipedia) lists 50+ J-15T. The Chinese Military Aviation blog (Dec 2026) reports \"at least 89 J-15Ts have been delivered by late 2026\" (page re-read 2026-12-08; earlier reading was 81) with a fourth batch in build. Value is the most recent figure (C-rated source); 50 is the firm floor. Excludes J-15D-series aircraft."
+        },
+        "ew_variant_in_service": {
+          "value": 6,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-planaf"
+          ],
+          "note": "J-15D-series (J-15DH and J-15DT) electronic-attack aircraft per IISS Military Balance 2026 as reproduced on Wikipedia. The Chinese Military Aviation blog identifies two J-15DH (codes 93, 94) with the STOBAR carriers from October 2024 and at least three J-15DT (codes 22-24) in PLAN service from August 2025, seen aboard Fujian in November 2025."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "In series production at Shenyang (fourth batch reported under construction July 2025); no public order total."
+        },
+        "first_commissioned": 2024,
+        "fleets": "PLAN Aviation carrier air wings: Fujian (CV-18, catapult), Liaoning (CV-16) and Shandong (CV-17) (ski-jump).",
+        "note": "Prototype first flight July 2016; reported in production from February 2021; J-15T and J-15D seen operating from Liaoning and Shandong in October 2024 and officially unveiled at Airshow China in November 2024. Footage of J-15T catapult launches and arrested recoveries on Fujian was released on 22 September 2025; Fujian commissioned on 5 November 2025. The DoD 2024 report (data to early 2024) still described the catapult-capable J-15 and the J-15D as \"in development\"."
+      },
+      "ew_variant": {
+        "designations": "J-15DH (STOBAR, based on the two-seat J-15S) and J-15DT (CATOBAR, redesigned radome, first seen August 2025). Officially \"J-15D\" (Janes, Nov 2024).",
+        "crew": 2,
+        "fit": "Wingtip tactical jamming receiver / ESM pods; two underwing and two ventral jamming pods of different configurations (probably different bands, giving low-, mid- and high-band coverage per Janes); conformal and blade antennas; IRST and 30 mm cannon removed. TWZ notes the pods draw power from the aircraft rather than ram-air turbines, which may limit output or the number that can radiate at once.",
+        "weapons": "Self-defence AAMs; anti-radiation missiles (YJ-91) expected by analogy with the land-based J-16D but not confirmed in imagery.",
+        "sources": [
+          "janes-j15d-airshow-china-2024",
+          "twz-j15dt-2025",
+          "twz-j15-two-new-versions-2024",
+          "cma-fighters-ii",
+          "rusi-bronk-air-power-threats-2026"
+        ]
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 22.28,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15",
+            "cma-fighters-ii"
+          ],
+          "note": "J-15 family figure (C-rated sources); no J-15T-specific dimension has been published. The J-15T has a re-profiled, canted radome without the pitot boom, so the true length may differ slightly."
+        },
+        "wingspan_m": {
+          "value": 14.7,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15"
+          ],
+          "note": "J-15 family figure; 7.4 m folded."
+        },
+        "mtow_kg": {
+          "value": 33000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15"
+          ],
+          "note": "Baseline J-15 structural figure (Wikipedia; C-rated). No J-15T-specific maximum catapult launch weight is public; the strengthened airframe and gear may allow more. From Liaoning and Shandong the same ski-jump ceiling as the baseline J-15 applies (about 28.1 t per CSIS, see CN_FTR_J15)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2300,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15"
+          ],
+          "note": "J-15 family figure, clean; not J-15T-specific."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "ceiling_m": {
+          "value": 18000,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15"
+          ],
+          "note": "J-15 family figure."
+        },
+        "combat_radius_km": {
+          "value": 1270,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15"
+          ],
+          "note": "J-15 family nominal figure from Wikipedia (load and profile unstated). Catapult launch from Fujian lets the J-15T approach this with a weapon load, which the ski-jump J-15 cannot; no J-15T-specific radius is published."
+        },
+        "ferry_range_km": {
+          "value": 3500,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j15"
+          ],
+          "note": "J-15 family figure."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "Sources conflict. TWZ (Nov 2024) reports the J-15T uses domestically produced WS-10 turbofans in place of the AL-31F. The Chinese Military Aviation blog (Dec 2026) says most J-15Ts fly with AL-31F-series engines and that only the newest (fourth) batch has the WS-10H. Either way thrust is roughly 123-135 kN per engine (Wikipedia)."
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "twz-j15t-unveiled-2024",
+          "aviationist-j15t-unveiled-2024"
+        ],
+        "note": "J-15T single-seat; J-15DH / J-15DT two-seat."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Same unshaped Flanker-family airframe as the baseline J-15 with external stores; no signature-reduction measures reported beyond the new radome. Qualitative judgement."
+      },
+      "basing": "carrier_and_land",
+      "embarked_on": [
+        "CN_CV_FUJIAN",
+        "CN_CV_LIAONING",
+        "CN_CV_SHANDONG"
+      ],
+      "hardpoints": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-shenyang-j15"
+        ],
+        "note": "J-15 family figure from Wikipedia (twelve stations, 6,500 kg). Wingtip rails changed to the PL-10 launcher (Chinese Military Aviation blog)."
+      },
+      "gun": "1 x 30 mm GSh-30-1 (J-15T); removed on the J-15D series.",
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_J15",
+          "count": 1,
+          "note": "J-15T has a new AESA radar under the pitot-less grey radome, reportedly derived from the abandoned J-11D's set (TWZ; Rupprecht); the Chinese Military Aviation blog attributes it to the 607 Institute. No type number or performance figure is public. (The roster sensor entry covers both the baseline Type 1493 and this AESA.)"
+        }
+      ],
+      "other_sensors": "IRST ahead of the windscreen (J-15T); missile-approach warning sensors in the tail sting; wide-angle holographic HUD; dorsal SATCOM / datalink antenna (Chinese Military Aviation blog).",
+      "armament": [
+        {
+          "weapon_id": "CN_AAM_PL15",
+          "launcher": "underwing / fuselage pylons",
+          "note": "Primary BVR missile; PL-15 compatibility stated at the 2024 unveiling."
+        },
+        {
+          "weapon_id": "CN_AAM_PL10",
+          "launcher": "wingtip rails",
+          "note": "Replaces PL-8."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ83",
+          "launcher": "underwing pylons",
+          "note": "YJ-83K; four seen on a J-15T operating from Fujian (imagery released July 2026)."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ15",
+          "launcher": "underwing / fuselage pylons",
+          "note": "New supersonic anti-ship missile first seen on a J-15-family aircraft in February 2026."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ91",
+          "launcher": "underwing pylons",
+          "note": "Anti-radiation missile (J-15 family integration; expected on J-15D)."
+        },
+        {
+          "weapon_id": "CN_ASM_KD88",
+          "launcher": "underwing pylons",
+          "note": "Stand-off missile (J-15 family integration)."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "CAP",
+          "name": "Fleet air defence",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 4
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "basis": "Missile types stated at the official unveiling (TWZ, The Aviationist). The 4 + 2 count is an analyst assumption; the airframe can physically carry more.",
+          "sources": [
+            "twz-j15t-unveiled-2024",
+            "aviationist-j15t-unveiled-2024"
+          ]
+        },
+        {
+          "id": "ASUW_HEAVY",
+          "name": "Heavy anti-ship strike (catapult launch from Fujian)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ83",
+              "count": 4
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "basis": "Four YJ-83K observed in imagery of a J-15T flying from Fujian released in early July 2026 (reported by Defence Security Asia and cited on Wikipedia). The PL-10 pair is an assumption. Catapult launch only; from a ski-jump use the two-missile load of CN_FTR_J15.",
+          "sources": [
+            "dsa-j15t-fujian-yj83k-2026",
+            "wiki-shenyang-j15"
+          ]
+        },
+        {
+          "id": "ASUW_SUPERSONIC",
+          "name": "Supersonic anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ15",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "basis": "YJ-15 carriage on a J-15-family aircraft was first seen in February 2026 (USNI News report cited on Wikipedia; Chinese Military Aviation blog). The count is an analyst assumption: Defence Security Asia says analysts assess up to four might be carried, unconfirmed.",
+          "sources": [
+            "wiki-shenyang-j15",
+            "cma-fighters-ii",
+            "dsa-j15t-fujian-yj83k-2026"
+          ]
+        },
+        {
+          "id": "EW_ESCORT",
+          "name": "J-15DH / J-15DT escort or stand-off jamming",
+          "role": "EW",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "2 x underwing jamming pods",
+            "2 x ventral jamming pods",
+            "wingtip tactical jamming receiver pods (fixed)"
+          ],
+          "basis": "Four jamming pods plus wingtip receiver pods displayed at Airshow China 2024 (Janes); a J-15DT was photographed with at least three pods in August 2025 (TWZ). Self-defence missiles and any anti-radiation missile load are assumptions.",
+          "sources": [
+            "janes-j15d-airshow-china-2024",
+            "twz-j15dt-2025"
+          ]
+        },
+        {
+          "id": "TANKER",
+          "name": "Buddy tanker",
+          "role": "TANKER",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "Indigenous buddy refuelling pod on the centreline"
+          ],
+          "basis": "The Chinese Military Aviation blog reports the J-15T carries an indigenous buddy pod under the fuselage. Self-defence missiles are an assumption.",
+          "sources": [
+            "cma-fighters-ii"
+          ]
+        }
+      ],
+      "notes": "WHAT CHANGED FROM THE J-15. Catapult launch bar on a strengthened twin-wheel nose gear, reinforced structure, AESA radar in a pitot-less canted radome, new wide-angle holographic HUD, PL-15 and PL-10 in place of PL-12 and PL-8, missile-approach warning sensors, and (per TWZ) WS-10 engines; TWZ compares it to the F/A-18E. The radar and avionics derive from the cancelled land-based J-11D. EMPLOYMENT. On Fujian (three electromagnetic catapults; DoD says up to 40 fixed-wing aircraft) the J-15T flies with the J-35, J-15DT and KJ-600 fixed-wing AEW, which gives the wing an organic long-range air picture, datalinked targeting and jamming for the first time; the 22 September 2025 footage showed a J-15D-series aircraft leading J-15Ts and a J-35. On Liaoning and Shandong the J-15T is still bound by the ski-jump launch-weight ceiling (see CN_FTR_J15), so model ASUW_HEAVY and long-range strike only for Fujian launches. Ten of the twelve J-15s in the October 2024 dual-carrier flypast were already the new variant. ANTI-SHIP ROLE. The J-15T is the PLAN's heavy maritime-strike carrier aircraft: four subsonic YJ-83K per aircraft from a catapult, or the new supersonic YJ-15 (range and speed are covered in the weapon entry). The J-35 complements it as the stealthy counter-air and targeting platform. ELECTRONIC ATTACK. RUSI rates the J-15DT/DH as a rare and very potent enabler: internal receivers plus two to four external pods, a role otherwise fielded at sea only by the US Navy EA-18G. Numbers are still small (single figures), so a sim should make jamming support scarce. UNCERTAINTIES. Engine fit by batch is disputed; no J-15T-specific weights, radius or radar performance are public; fleet size is changing month to month. Fujian was reported by Chinese state media (April 2026) as expected to reach full operational readiness by the end of 2026.",
+      "sources": [
+        "dod-cmpr-2024",
+        "rusi-bronk-air-power-threats-2026",
+        "raes-rupprecht-red-dragon-flankers-2023",
+        "janes-j15d-airshow-china-2024",
+        "twz-j15t-unveiled-2024",
+        "twz-j15-two-new-versions-2024",
+        "twz-j15dt-2025",
+        "twz-fujian-leap-2025",
+        "twz-j35-set-for-service-2025",
+        "aviationist-j15t-unveiled-2024",
+        "aviationist-fujian-flight-ops-2025",
+        "breakingdefense-fujian-catapult-2025",
+        "dsa-j15t-fujian-yj83k-2026",
+        "cma-fighters-ii",
+        "wiki-shenyang-j15",
+        "wiki-planaf",
+        "wiki-cv-fujian"
+      ]
+    },
+    {
+      "id": "CN_FTR_J35",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "Shenyang J-35 (naval; reported name Blue Shark)",
+      "nato_name": null,
+      "display_name": "J-35 carrier-based stealth fighter",
+      "variant_modelled": "Naval J-35 (PLAN): folding wings of larger area than the land-based version, twin-wheel nose gear with catapult launch bar, arrester hook. The PLAAF's land-based J-35A (single nose wheel, smaller wing, no launch bar) and the export J-35AE are mentioned in the notes only.",
+      "role": "Twin-engine, medium-weight fifth-generation carrier fighter developed from the FC-31 demonstrator. It is the stealthy counter-air and forward-sensor element of the Fujian air wing, intended to operate with J-15T strike aircraft, J-15DT jammers and KJ-600 AEW; it carries its air-to-air missiles internally and can add external stores, including the YJ-15 anti-ship missile, when stealth is not required.",
+      "status": {
+        "in_service": {
+          "value": 30,
+          "unit": "count",
+          "min": 4,
+          "max": 30,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "cma-fighters-stealth",
+            "wiki-planaf",
+            "twz-j35-set-for-service-2025"
+          ],
+          "note": "Very uncertain. IISS Military Balance 2026 (as reproduced on Wikipedia) lists only 4+ naval J-35. TWZ (July 2025) saw construction numbers 0011 and 0012, implying low-rate initial production. The Chinese Military Aviation blog (Dec 2026) reports at least 30 J-35s produced by mid-2026. Wikipedia counts 57+ built of all variants (including PLAAF J-35A) as of October 2025. The value is aircraft reported produced, not aircraft confirmed combat-ready."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "In production at Shenyang; RUSI (Jan 2026) judges the J-35 family almost certainly to be in low-rate initial production, with output expected to rise rapidly. No public order total."
+        },
+        "first_commissioned": 2025,
+        "fleets": "PLAN Aviation; embarked on Fujian (CV-18). Deck-handling mock-up trials on Liaoning in February 2024; possible future use from the ski-jump carriers.",
+        "note": "First flight of the naval prototype 29 October 2021. Service entry publicly announced 3 September 2025 (China Daily, per Wikipedia), when the type flew in the Beijing parade; catapult launch and arrested recovery on Fujian shown 22 September 2025 - described by TWZ as the first stealth aircraft launched by an electromagnetic catapult. Fujian commissioned 5 November 2025. The DoD 2024 report still described the J-35 as in the development and prototype phase."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 17.3,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j35",
+            "cma-fighters-stealth"
+          ],
+          "note": "Wikipedia gives 17.3 m for the J-35; the Chinese Military Aviation blog attributes the same figure to the FC-31 demonstrator and gives none for the J-35 itself. No official dimension has been published."
+        },
+        "wingspan_m": {
+          "value": 11.5,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j35",
+            "cma-fighters-stealth"
+          ],
+          "note": "Same caveat as length: an FC-31-derived figure. TWZ notes the naval J-35 has a visibly larger wing than the J-35A, so the carrier variant's span may exceed 11.5 m."
+        },
+        "mtow_kg": {
+          "value": 30000,
+          "unit": "kg",
+          "min": 28000,
+          "max": 32000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j35",
+            "cma-fighters-stealth"
+          ],
+          "note": "Wikipedia about 28,000 kg (may reflect the FC-31 / land lineage). The Chinese Military Aviation blog says the carrier J-35's MTOW is \">30t\" and that the J-35A is lighter (MTOW <30 t). Value set at 30,000 kg as the blog's floor for the naval version; 32,000 kg upper bound is an estimate, since the blog gives no ceiling. No official figure."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1910,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j35",
+            "cma-fighters-stealth"
+          ],
+          "note": "Converted from the Mach 1.8 quoted by Wikipedia (J-35) and the Chinese Military Aviation blog (FC-31), assuming high altitude (about 1,062 km/h per Mach). See max_speed_mach."
+        },
+        "max_speed_mach": {
+          "value": 1.8,
+          "unit": "mach",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j35",
+            "cma-fighters-stealth"
+          ],
+          "note": "FC-31 brochure-derived figure repeated for the J-35."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure; no credible claim of supercruise."
+        },
+        "ceiling_m": {
+          "value": 16000,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j35",
+            "cma-fighters-stealth"
+          ],
+          "note": "FC-31-derived figure."
+        },
+        "combat_radius_km": {
+          "value": 1250,
+          "unit": "km",
+          "min": 1250,
+          "max": 1900,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j35",
+            "cma-fighters-stealth"
+          ],
+          "note": "About 1,250 km on internal fuel (Wikipedia; FC-31 figure per the Chinese Military Aviation blog); Wikipedia adds about 1,900 km with air refuelling. Profile and load unstated."
+        },
+        "ferry_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "2 x afterburning turbofans. Early naval aircraft reportedly use the WS-21 (an improved WS-13, roughly 9.5 t / 87-93 kN class); the WS-19 (roughly 11 t / 116 kN class) is the intended definitive engine and is reported on the PLAAF J-35A (TWZ; Chinese Military Aviation blog; Wikipedia). Internal fuel about 7,200 kg (Wikipedia)."
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "twz-naval-stealth-fighter-flown-2021",
+          "twz-j35-set-for-service-2025"
+        ]
+      },
+      "signature": {
+        "rcs_class": "low",
+        "rcs_basis": "Purpose-designed low-observable airframe broadly in the F-35 idiom (twin canted tails, internal weapons bay, chin-mounted EOTS), which TWZ describes as sleeker and more slender than the F-35. The quality of Chinese signature control, especially from the rear and with in-service coatings at sea, is not publicly known, so \"low\" rather than \"very_low\". Peacetime aircraft fly with a bolt-on Luneburg lens reflector (TWZ). External stores negate the reduction."
+      },
+      "basing": "carrier_and_land",
+      "embarked_on": [
+        "CN_CV_FUJIAN"
+      ],
+      "hardpoints": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-shenyang-j35",
+          "cma-fighters-stealth"
+        ],
+        "note": "Six external wing stations (Wikipedia; Chinese Military Aviation blog) in addition to the internal bay, which holds six missiles. Wikipedia quotes about 2,000 kg internal and 6,000 kg external capacity; treat as brochure-level estimates."
+      },
+      "internal_bay_missiles": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "twz-pl15e-folding-2024",
+          "wiki-shenyang-j35"
+        ],
+        "note": "TWZ: indications are that the bay is sized for six medium-range missiles, very likely the folding-fin PL-15E. Wikipedia cites an SCMP report (8 Sep 2025) that the designers said on CCTV the J-35 can carry up to six missiles internally. The inside of the bay has not been shown."
+      },
+      "gun": "No internal gun reported (Chinese Military Aviation blog).",
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_J35",
+          "count": 1,
+          "note": "AESA radar; type not officially identified (Wikipedia names the KLJ-7A; unconfirmed). RUSI expects avionics and weapons technology shared with the J-20A/S."
+        }
+      ],
+      "other_sensors": "Chin-mounted electro-optical targeting system analogous to the F-35 EOTS; distributed-aperture IR sensors; conformal datalink and SATCOM antennas (TWZ; Chinese Military Aviation blog).",
+      "armament": [
+        {
+          "weapon_id": "CN_AAM_PL15",
+          "launcher": "internal bay (folding-fin PL-15E-type) and external pylons",
+          "note": "Primary weapon."
+        },
+        {
+          "weapon_id": "CN_AAM_PL10",
+          "launcher": "external rails",
+          "note": "Listed among J-35 stores by the Chinese Military Aviation blog; internal carriage not confirmed."
+        },
+        {
+          "weapon_id": "CN_AAM_PL16",
+          "launcher": "internal bay",
+          "note": "Compact folding-fin BVR missile; RUSI says it may already be in use on the J-20 and J-35 on the basis of a leaked image."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ15",
+          "launcher": "external pylons",
+          "note": "Listed among J-35 external stores by the Chinese Military Aviation blog; unconfirmed elsewhere."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "STEALTH_CAP",
+          "name": "Low-observable counter-air (internal only)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 6
+            }
+          ],
+          "basis": "Stated by the designers (six missiles internally, per SCMP report cited on Wikipedia) and consistent with TWZ's assessment of a bay sized for six folding-fin PL-15E. Which missile and whether any short-range missile is carried internally is not confirmed.",
+          "sources": [
+            "twz-pl15e-folding-2024",
+            "wiki-shenyang-j35"
+          ]
+        },
+        {
+          "id": "CAP_EXTERNAL",
+          "name": "Non-stealth air defence (internal plus external)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 10
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "basis": "Analyst assumption: six internal plus four PL-15 and two PL-10 on the six external stations reported by Wikipedia and the Chinese Military Aviation blog. Not observed.",
+          "sources": [
+            "wiki-shenyang-j35",
+            "cma-fighters-stealth"
+          ]
+        },
+        {
+          "id": "ASUW",
+          "name": "Anti-ship strike (external, non-stealth)",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ15",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 4
+            }
+          ],
+          "basis": "The Chinese Military Aviation blog lists the YJ-15 among the J-35's external stores; count and the mixed internal air-to-air load are analyst assumptions. Low confidence.",
+          "sources": [
+            "cma-fighters-stealth"
+          ]
+        }
+      ],
+      "notes": "STATUS AS OF DECEMBER 2026. The J-35 is newly in service and few in number; Fujian itself was commissioned only in November 2025 and was expected to reach full operational readiness around the end of 2026. Treat J-35 availability in a 2026 scenario as a handful to perhaps two dozen aircraft with an immature unit. DESIGN. Developed from the FC-31 second prototype with folding wings, catapult launch bar, twin nose wheels, hook and a reshaped canopy; twin engines, unlike the F-35. TWZ notes that because the weapons are internal the J-35 should suffer less than the J-15 from ski-jump payload limits, and a mock-up was trialled on Liaoning in February 2024, so later use from Liaoning and Shandong is plausible but unconfirmed. EMPLOYMENT. Expected to be the wing's first-day counter-air and penetrating sensor platform, passing tracks by datalink to J-15Ts carrying the heavy anti-ship weapons and to ships, with KJ-600 control and J-15DT jamming. Internal load is six BVR missiles (PL-15E-type or the newer PL-16); there is no evidence of an internal anti-ship weapon, so anti-ship strike means external YJ-15 and loss of stealth. LIMITATIONS. Engines are a known weak point: early aircraft fly with the lower-thrust WS-21 pending the WS-19, which limits performance and probably hot-day catapult margins; radar, EW and sensor-fusion performance are unpublished; the PLAN has no experience sustaining low-observable coatings at sea. All dimensions and performance figures in this entry are FC-31-derived estimates. The PLAAF's J-35A entered service ahead of the naval version; Pakistan is the reported export customer for the J-35AE.",
+      "sources": [
+        "dod-cmpr-2024",
+        "rusi-bronk-air-power-threats-2026",
+        "twz-naval-stealth-fighter-flown-2021",
+        "twz-j35a-breaks-cover-2024",
+        "twz-j35-set-for-service-2025",
+        "twz-fujian-leap-2025",
+        "twz-pl15e-folding-2024",
+        "twz-liaoning-j35-mockup-2024",
+        "aviationist-fujian-flight-ops-2025",
+        "breakingdefense-fujian-catapult-2025",
+        "cma-fighters-stealth",
+        "wiki-shenyang-j35",
+        "wiki-planaf",
+        "wiki-cv-fujian"
+      ]
+    },
+    {
+      "id": "CN_FTR_J20",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "Chengdu J-20 Weilong (Mighty Dragon)",
+      "nato_name": "Fagin",
+      "display_name": "J-20 Mighty Dragon stealth fighter",
+      "variant_modelled": "J-20 single-seat production standard with WS-10C engines (the bulk of the fleet). The J-20A (raised spine, WS-15 engines, in PLAAF service from 2025) and the two-seat J-20S (in service from 2025) are described in the notes.",
+      "role": "Large, long-range, land-based fifth-generation air-superiority fighter of the PLA Air Force. It is not a naval aircraft, but it is central to any maritime scenario inside the First Island Chain: it sweeps ahead of bomber and strike packages, escorts H-6K missile carriers, and uses long-range PL-15 / PL-17-class missiles against the tankers, AEW&C and maritime-patrol aircraft on which a carrier strike group and land-based airpower depend.",
+      "status": {
+        "in_service": {
+          "value": 500,
+          "unit": "count",
+          "min": 300,
+          "max": 500,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-chengdu-j20",
+            "rusi-bronk-air-power-threats-2026",
+            "defensenews-zhuhai-2022-j20-j16",
+            "cma-fighters-stealth"
+          ],
+          "note": "Fast-growing fleet; every figure is an estimate from serial and construction numbers. Defense News (Nov 2022): at least 200 in service, about 208 built. RUSI (Jan 2026): about 300 in service by mid-2025 across at least 13 regiments, with J-20A/S production reportedly about 120 a year by late 2025 and about 1,000 projected by 2030. Wikipedia (citing Rupprecht): around 500 produced and delivered by mid-2026. Value is the latest estimate (C-rated source, but consistent with the RUSI trajectory); 300 is the well-supported mid-2025 floor."
+        },
+        "building_or_planned": {
+          "value": 1000,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "rusi-bronk-air-power-threats-2026"
+          ],
+          "note": "RUSI projection of about 1,000 J-20/A/S in PLAAF service by 2030; a projection, not an order figure."
+        },
+        "first_commissioned": 2017,
+        "fleets": "PLA Air Force only, in all five Theater Commands; brigades facing the East China Sea / Taiwan include Wuhu (9th Brigade) and Quzhou. No PLAN units.",
+        "note": "Commissioned September 2017 (CSIS); first combat brigade at Wuhu from 2018-19. DoD 2024: \"operationally fielded\". J-20A and J-20S debuted in PLAAF service at the 3 September 2025 parade. Wikipedia records a 2019 report that the J-20 had been preferred over the FC-31 as the PLAN's future fighter; in the event the carrier role went to the J-35."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 21.2,
+          "unit": "m",
+          "min": 20.3,
+          "max": 21.2,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-chengdu-j20",
+            "csis-chinapower-j20"
+          ],
+          "note": "Wikipedia gives 21.2 m. CSIS ChinaPower, measuring from satellite imagery, gives 20.3-20.5 m and notes early reports of about 23 m were overestimates. No official figure. Value kept at the Wikipedia figure, with the CSIS imagery measurement as the lower bound; for ship-deck or hangar fit purposes treat as 20.3-21.2 m."
+        },
+        "wingspan_m": {
+          "value": 13.01,
+          "unit": "m",
+          "min": 12.88,
+          "max": 13.5,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-chengdu-j20",
+            "cma-fighters-stealth",
+            "csis-chinapower-j20"
+          ],
+          "note": "Wikipedia / Chinese Military Aviation blog 13.01 m; CSIS ChinaPower 12.88-13.5 m."
+        },
+        "mtow_kg": {
+          "value": 37000,
+          "unit": "kg",
+          "min": 34000,
+          "max": 37000,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-chengdu-j20",
+            "csis-chinapower-j20",
+            "aft-chengdu-j20"
+          ],
+          "note": "CSIS ChinaPower estimates 34,000-37,000 kg; Wikipedia 37,000 kg; Airforce Technology (2011, development-era) 35,000 kg."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2130,
+          "unit": "km/h",
+          "min": 2100,
+          "max": 2130,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-chengdu-j20",
+            "aft-chengdu-j20",
+            "cma-fighters-stealth"
+          ],
+          "note": "Wikipedia: Mach 2.0 / 2,130 km/h at altitude. Airforce Technology: 2,100 km/h. Chinese Military Aviation blog: above Mach 2. Sources differ on whether the WS-10C permits sustained supercruise; DoD expects true supercruise with the WS-15."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "ceiling_m": {
+          "value": 20000,
+          "unit": "m",
+          "min": 18000,
+          "max": 20000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-chengdu-j20",
+            "aft-chengdu-j20"
+          ],
+          "note": "Wikipedia 20,000 m; Airforce Technology 18,000 m."
+        },
+        "combat_radius_km": {
+          "value": 1350,
+          "unit": "km",
+          "min": 600,
+          "max": 2000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-chengdu-j20",
+            "csis-chinapower-j20",
+            "jamestown-j20-initial-assessment-2011"
+          ],
+          "note": "Disputed; no official figure. Wikipedia's infobox gives a 2,000 km \"combat range\" with no profile stated. CSIS ChinaPower gives only a total range band of 1,200-2,700 km (implying a radius of very roughly 600-1,350 km) and says just that the combat radius is \"likely to extend well-beyond the Chinese mainland\". A 2011 Jamestown pre-flight assessment projected a subsonic radius of 1,000-1,500 nmi (about 1,850-2,780 km) from size and fuel fraction, which looks optimistic. Value is the top of the CSIS-implied band, a conservative choice for a stealth configuration on internal fuel (about 12,000 kg); 2,000 km is kept as the upper bound. The type is air-refuellable. Changed from 2,000 after the 2026-12-08 judge pass."
+        },
+        "ferry_range_km": {
+          "value": 5500,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-chengdu-j20"
+          ],
+          "note": "With two external tanks (Wikipedia). The Chinese Military Aviation blog notes four large drop tanks can be carried."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "2 x Shenyang WS-10C afterburning turbofans (about 142-147 kN each) on most aircraft; early aircraft used AL-31F-series engines. J-20A is entering service with the WS-15 (about 160-180 kN class)."
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-chengdu-j20",
+          "aft-chengdu-j20"
+        ],
+        "note": "Wikipedia specifications: \"one (pilot)\". J-20S has two seats."
+      },
+      "signature": {
+        "rcs_class": "low",
+        "rcs_basis": "Purpose-designed low-observable airframe with internal weapons bays. CSIS and the RAND work it cites emphasise forward-aspect stealth; all-aspect and rear-aspect signature is not publicly known (WS-10C aircraft have sawtooth nozzle petals, per Defense News), hence \"low\" rather than \"very_low\". No measured RCS is public. External tanks or missiles negate the reduction."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-chengdu-j20",
+          "cma-fighters-stealth"
+        ],
+        "note": "Four external underwing stations, used mainly for drop tanks or dual-rail missile launchers, in addition to three internal bays (one main ventral bay and two lateral bays). Airforce Technology's 2011 figure of eight hardpoints predates production."
+      },
+      "internal_bay_missiles": {
+        "value": 6,
+        "unit": "count",
+        "min": 6,
+        "max": 8,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-j20-full-load-zhuhai-2018",
+          "twz-pl15e-folding-2024",
+          "rusi-bronk-air-power-threats-2026"
+        ],
+        "note": "Shown at Zhuhai 2018: four PL-15 in the main bay plus one PL-10 in each lateral bay (six missiles). With the folding-fin PL-15E / PL-16 the main bay is expected to hold six BVR missiles (TWZ expectation; RUSI states six PL-16 can be carried internally), i.e. eight missiles in all."
+      },
+      "gun": "None fitted.",
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_J20",
+          "count": 1,
+          "note": "Large AESA; Janes (as cited on Wikipedia) believes it is the Type 1475 (KLJ-5). The Chinese Military Aviation blog attributes it to the 14th Institute. Module counts and power quoted in the press are analyst estimates."
+        }
+      ],
+      "other_sensors": "Chin-mounted electro-optical targeting system (EOTS-86 per Wikipedia), electro-optical distributed-aperture system, IRST, low-probability-of-intercept datalink antennas.",
+      "armament": [
+        {
+          "weapon_id": "CN_AAM_PL15",
+          "launcher": "main internal bay (4; 6 with folding-fin variant) or external dual rails",
+          "note": "Primary weapon."
+        },
+        {
+          "weapon_id": "CN_AAM_PL10",
+          "launcher": "lateral bays, one each",
+          "note": "The launch rail can be swung outside the closed bay door before combat."
+        },
+        {
+          "weapon_id": "CN_AAM_PL16",
+          "launcher": "main internal bay",
+          "note": "Folding-fin BVR missile; six internally per RUSI."
+        },
+        {
+          "weapon_id": "CN_AAM_PL17",
+          "launcher": "external only",
+          "note": "Wikipedia lists external PL-17 carriage; the missile is too long for the bay (TWZ). Not a routine load."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "STEALTH_CAP",
+          "name": "Low-observable counter-air (as displayed)",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 4
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "basis": "Observed: full internal load displayed in flight at Airshow China 2018 (TWZ).",
+          "sources": [
+            "twz-j20-full-load-zhuhai-2018"
+          ]
+        },
+        {
+          "id": "STEALTH_CAP_6",
+          "name": "Low-observable counter-air with folding-fin missiles",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL16",
+              "count": 6
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "basis": "RUSI (Jan 2026) states six PL-16 can be carried internally and that the missile may already be in use; TWZ expected six folding-fin PL-15E. DoD notes the PLAAF is working to increase the J-20's internal missile load. Service status of this load is not confirmed.",
+          "sources": [
+            "rusi-bronk-air-power-threats-2026",
+            "twz-pl15e-folding-2024",
+            "dod-cmpr-2024"
+          ]
+        },
+        {
+          "id": "PATROL_EXTERNAL",
+          "name": "Non-stealth patrol with external missiles",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 12
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "basis": "Wikipedia and the Chinese Military Aviation blog report up to eight PL-15 on four dual-rail underwing launchers in addition to the internal load; described as a peacetime patrol fit that sacrifices stealth. Not a typical combat load.",
+          "sources": [
+            "wiki-chengdu-j20",
+            "cma-fighters-stealth"
+          ]
+        }
+      ],
+      "notes": "WHY IT IS IN A NAVAL DATABASE. The J-20 has no anti-ship weapon and no PLAN units, but it shapes the air environment over a maritime fight. CSIS (citing RAND) notes its forward stealth and range could put US Navy surface assets at risk indirectly and that, with long-range missiles, it could target ISR and tanker aircraft; it has been photographed escorting H-6K bombers and state media reported J-20 units assigned to East China Sea and Taiwan Strait patrols from 2021. An F-35 / J-20 encounter over the East China Sea was acknowledged by the US Pacific Air Forces commander in March 2022. EMPLOYMENT. Model it as a long-range sweep / escort fighter operating from mainland bases, cued by KJ-500 AEW&C and ground-based sensors, firing PL-15s (TWZ: generally assessed about 200 km / 124 miles maximum; RUSI: out-ranges US and European equivalents and gets to the target first) at fighters and high-value aircraft. Internal load is modest - four BVR plus two short-range missiles on most aircraft, six plus two with the PL-16 - and there is no gun, so persistence in a fight is limited. The PL-17 very-long-range missile (DoD: believed able to strike targets 400 km away) does not fit internally and is primarily a J-16 weapon. Small precision bombs can be carried internally for strike but an anti-ship role is not credible. VARIANTS. J-20A: raised spine with more fuel and avionics, WS-15 engines giving true supercruise (DoD), entering service from 2025. J-20S: two-seat variant, speculated to act as an airborne battle manager or EW platform controlling uncrewed aircraft such as the GJ-11 (Wikipedia; Chinese Military Aviation blog). LIMITATIONS AND UNKNOWNS. Rear-aspect signature, radar low-probability-of-intercept performance and sensor fusion are unknown publicly; most of the fleet still flies with the interim WS-10C; all dimensions, weights and performance figures are estimates.",
+      "sources": [
+        "dod-cmpr-2024",
+        "rusi-bronk-air-power-threats-2026",
+        "csis-chinapower-j20",
+        "defensenews-zhuhai-2022-j20-j16",
+        "twz-j20-full-load-zhuhai-2018",
+        "twz-pl15e-folding-2024",
+        "twz-j16-shadowy-missile-2016",
+        "aft-chengdu-j20",
+        "cma-fighters-stealth",
+        "wiki-chengdu-j20"
+      ]
+    },
+    {
+      "id": "CN_FTR_J16",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "STRIKE",
+      "class_name": "Shenyang J-16",
+      "nato_name": "Flanker-N",
+      "display_name": "J-16 multirole strike fighter (PLAAF, including maritime strike)",
+      "variant_modelled": "J-16 two-seat multirole strike fighter, current production standard (AESA radar, WS-10B engines, PL-15 / PL-10 / PL-17, YJ-83K). The J-16D electronic-attack variant is described in the notes and in the EW_ESCORT loadout.",
+      "role": "Heavy, two-seat, land-based multirole fighter combining the J-11BS airframe with an AESA radar, WS-10 engines, a refuelling probe and Su-30MKK-style strike features. It is the PLAAF's principal long-range strike fighter and missile truck: it carries the largest Chinese air-to-air missiles (including the very-long-range PL-17), precision land-attack weapons and the YJ-83K anti-ship missile, and it is the aircraft most often sent across the Taiwan Strait median line and against foreign patrol aircraft in the South China Sea. With the 2023 transfer of PLAN shore-based strike units to the PLAAF it is the JH-7A's successor in the land-based maritime-strike role.",
+      "status": {
+        "in_service": {
+          "value": 450,
+          "unit": "count",
+          "min": 350,
+          "max": 500,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "rusi-bronk-air-power-threats-2026",
+            "wiki-shenyang-j16",
+            "dod-cmpr-2024",
+            "raes-rupprecht-red-dragon-flankers-2023"
+          ],
+          "note": "DoD 2024 report: over 225 in service in 2023. Rupprecht (RAeS): about 300 built in 11 batches (about 270 J-16 and 30 J-16D delivered by early 2023). RUSI (Jan 2026): about 350 in 2024, roughly 450 expected by end-2025 at about 100 a year, about 900 projected by 2030. IISS Military Balance 2026 as reproduced on Wikipedia: 450 (430 J-16, 20 J-16D); Wikipedia's own 2026 infobox estimate is 470-500."
+        },
+        "building_or_planned": {
+          "value": 900,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "rusi-bronk-air-power-threats-2026"
+          ],
+          "note": "RUSI projection of about 900 in service by 2030; not an order figure."
+        },
+        "first_commissioned": 2015,
+        "fleets": "PLA Air Force, all Theater Commands (e.g. 172nd Air Brigade). No confirmed PLAN Aviation J-16 units in the sources consulted.",
+        "note": "First flight late 2011; service entry 2015; officially revealed at the 2017 parade. The roster describes the entry as including PLANAF use: none of the sources opened for this file confirms an operational PLAN J-16 unit (the Chinese Military Aviation blog reports only a J-16D prototype evaluated by the PLAN in January 2022), so the type is modelled as a PLAAF aircraft tasked with maritime strike."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 21.9,
+          "unit": "m",
+          "min": 21.9,
+          "max": 22,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j16",
+            "militaryfactory-j16"
+          ],
+          "note": "Wikipedia 21.9 m (attributed there to DIA China Military Power 2019 and Rupprecht); MilitaryFactory 22.0 m. Both fetched sources are C-rated."
+        },
+        "wingspan_m": {
+          "value": 14.7,
+          "unit": "m",
+          "min": 14.7,
+          "max": 15,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j16",
+            "militaryfactory-j16"
+          ],
+          "note": "Wikipedia 14.7 m; MilitaryFactory 15.0 m in its data panel and 14.7 m (48.2 ft) in its text."
+        },
+        "empty_weight_kg": {
+          "value": 17700,
+          "unit": "kg",
+          "min": 17700,
+          "max": 18700,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j16",
+            "militaryfactory-j16"
+          ],
+          "note": "Wikipedia gives 18,700 kg and notes other sources give 17,700 kg; MilitaryFactory 17,700 kg."
+        },
+        "mtow_kg": {
+          "value": 35000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j16",
+            "militaryfactory-j16"
+          ]
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2120,
+          "unit": "km/h",
+          "min": 2120,
+          "max": 2450,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j16",
+            "militaryfactory-j16"
+          ],
+          "note": "Wikipedia: Mach 2 / 2,120 km/h at altitude (clean). MilitaryFactory prints 2,450 km/h, which is inconsistent with its own \"about Mach 2\"."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "ceiling_m": {
+          "value": 17300,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j16",
+            "militaryfactory-j16"
+          ]
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable combat-radius figure was found in the sources opened. Only total range is published (about 3,000 km internal, about 4,000 km maximum); the aircraft has a refuelling probe (Rupprecht)."
+        },
+        "range_km": {
+          "value": 3000,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j16",
+            "militaryfactory-j16"
+          ],
+          "note": "Range on internal fuel."
+        },
+        "ferry_range_km": {
+          "value": 4000,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j16",
+            "cma-attack-aircraft"
+          ],
+          "note": "Wikipedia ferry range 4,000 km; the Chinese Military Aviation blog quotes an expected range of 4,000 km."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "2 x Shenyang WS-10B afterburning turbofans, about 135-142 kN each: Wikipedia about 135 kN; Rupprecht (RAeS) says the latest WS-10B Series 3 reaches about 32,000 lbf (142 kN)."
+      },
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "raes-rupprecht-red-dragon-flankers-2023",
+          "twz-j16d-pods-2021"
+        ],
+        "note": "Pilot and weapon systems officer."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Conventional Flanker airframe with external stores. Wikipedia states J-16 units have received radar-absorbent paint, but nothing consulted substantiates a material reduction against a loaded aircraft. Qualitative judgement."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 12,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-shenyang-j16",
+          "militaryfactory-j16"
+        ],
+        "note": "Twelve external stations per Wikipedia and MilitaryFactory."
+      },
+      "max_external_load_kg": {
+        "value": 8000,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cma-attack-aircraft"
+        ],
+        "note": "The Chinese Military Aviation blog quotes a weapon load of 8 t. Wikipedia's payload field is garbled (no unit). Su-30MKK-class airframe."
+      },
+      "gun": "1 x 30 mm GSh-30-1 (removed on the J-16D).",
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_J16",
+          "count": 1,
+          "note": "AESA fire-control radar with air-to-air, air-to-ground and air-to-sea modes (Rupprecht; Chinese Military Aviation blog). Type designation and performance not public."
+        }
+      ],
+      "other_sensors": "IRST ahead of the windscreen; helmet-mounted sight; targeting pods (YINGS-III / K/JDC03A class) and KL700A ECM pod as external stores.",
+      "armament": [
+        {
+          "weapon_id": "CN_AAM_PL15",
+          "launcher": "underwing / fuselage pylons",
+          "note": "Primary BVR missile."
+        },
+        {
+          "weapon_id": "CN_AAM_PL10",
+          "launcher": "wingtip / outer rails"
+        },
+        {
+          "weapon_id": "CN_AAM_PL12",
+          "launcher": "underwing / fuselage pylons",
+          "note": "Older BVR missile, still compatible."
+        },
+        {
+          "weapon_id": "CN_AAM_PL17",
+          "launcher": "inner wing pylons, external only",
+          "note": "Very-long-range AAM; DoD: J-16 \"will be capable of carrying\" it and it likely reached IOC in 2023; RUSI: carried externally by the J-16."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ83",
+          "launcher": "underwing pylons",
+          "note": "YJ-83K / KA / KB anti-ship missile; PLAAF J-16 photographed with it (Janes report cited on Wikipedia)."
+        },
+        {
+          "weapon_id": "CN_ASM_KD88",
+          "launcher": "underwing pylons",
+          "note": "KD-88 / KD-88A stand-off missile."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ91",
+          "launcher": "underwing pylons",
+          "note": "Anti-radiation missile (also the J-16D's expected weapon)."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "CAP",
+          "name": "Air superiority / escort",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 6
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "basis": "Missile types confirmed by Rupprecht and the Chinese Military Aviation blog; the count is an analyst assumption for a twelve-station Flanker.",
+          "sources": [
+            "raes-rupprecht-red-dragon-flankers-2023",
+            "cma-attack-aircraft"
+          ]
+        },
+        {
+          "id": "HVAA_HUNTER",
+          "name": "Very-long-range counter-ISR / counter-tanker",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL17",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 4
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "basis": "PL-17 carriage on the J-16 is stated by DoD (2024) and RUSI (2026) and was first photographed in 2016 (TWZ: one missile visible under the wing, over 18 ft long). The mix and count are analyst assumptions.",
+          "sources": [
+            "dod-cmpr-2024",
+            "rusi-bronk-air-power-threats-2026",
+            "twz-j16-shadowy-missile-2016"
+          ]
+        },
+        {
+          "id": "ASUW",
+          "name": "Maritime strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ83",
+              "count": 4
+            },
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "basis": "YJ-83K integration is confirmed by imagery (Janes report cited on Wikipedia; Chinese Military Aviation blog). Four missiles is an analyst assumption based on the airframe's 8 t load and the four-missile load seen on the related J-15T; no J-16 image count was verified for this file. Wikipedia also lists the supersonic YJ-12 for the J-16, which no other source consulted confirms, so it is not modelled.",
+          "sources": [
+            "wiki-shenyang-j16",
+            "cma-attack-aircraft"
+          ]
+        },
+        {
+          "id": "STANDOFF",
+          "name": "Stand-off precision strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_KD88",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "KD-88 datalink pod",
+            "targeting pod"
+          ],
+          "basis": "KD-88A listed among J-16 weapons (Wikipedia; Chinese Military Aviation blog). Count is an analyst assumption.",
+          "sources": [
+            "wiki-shenyang-j16",
+            "cma-attack-aircraft"
+          ]
+        },
+        {
+          "id": "EW_ESCORT",
+          "name": "J-16D electronic attack",
+          "role": "EW",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_ASM_YJ91",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "RKZ930-series jamming pods under wings, intakes and centreline",
+            "wingtip ESM / ELINT pods (fixed)"
+          ],
+          "basis": "J-16D shown with at least three types of jamming pod at Zhuhai 2021 (TWZ); gun and IRST removed, self-defence by PL-10 / PL-15 (Rupprecht). Anti-radiation missile carriage is expected but Rupprecht notes it is unconfirmed.",
+          "sources": [
+            "twz-j16d-pods-2021",
+            "raes-rupprecht-red-dragon-flankers-2023"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT. The J-16 is the workhorse of PLA air operations around Taiwan and the South China Sea: 38 of the record 56 aircraft that entered Taiwan's ADIZ on 4 October 2021 were J-16s, flying with H-6 bombers, KJ-500 AEW&C and KQ-200 ASW aircraft. In a maritime scenario it has three jobs: (1) escort and sweep for H-6 missile carriers with PL-15; (2) long-range shots with the PL-17 (DoD: believed able to hit targets 400 km away) at tankers, E-2/E-3/E-7 and P-8s - the missile is carried only externally and RUSI notes the J-16 is its current carrier; (3) anti-ship and land strike with YJ-83K, KD-88 and guided bombs, and suppression of ship and shore radars with YJ-91, supported by J-16D jammers. Since PLAN Aviation transferred its JH-7 and H-6J units to the PLAAF in 2023 (DoD), the PLAAF J-16 is the main land-based tactical maritime-strike aircraft; DoD says the transferred units remain available for maritime strike. RADAR AND WEAPONS. AESA radar and two-crew cockpit make it a capable long-range shooter and datalink node; RUSI notes Chinese AESA radars are now standard on all fighters in production and that the PL-15 out-ranges Western equivalents. Its anti-ship missile is the subsonic YJ-83K; supersonic YJ-12 carriage is claimed by Wikipedia but unconfirmed here. INCIDENTS. On 26 May 2022 a J-16 released flares and chaff in front of an RAAF P-8A over the South China Sea, chaff being ingested by an engine; on 26 May 2023 a J-16 cut across the nose of a USAF RC-135. J-16D. Electronic-attack variant (first flight December 2015, in service from 2021, about 20-30 built): wingtip ESM pods, internal receivers, RKZ930-series jamming pods under the wings, intakes and centreline, no gun or IRST. LIMITATIONS. Large radar signature; no published combat radius; total-fleet numbers and all performance figures are estimates.",
+      "sources": [
+        "dod-cmpr-2024",
+        "rusi-bronk-air-power-threats-2026",
+        "raes-rupprecht-red-dragon-flankers-2023",
+        "defensenews-zhuhai-2022-j20-j16",
+        "twz-j16-shadowy-missile-2016",
+        "twz-j16d-pods-2021",
+        "twz-taiwan-adiz-56-2021",
+        "cma-attack-aircraft",
+        "militaryfactory-j16",
+        "wiki-shenyang-j16"
+      ]
+    },
+    {
+      "id": "CN_FTR_J11BH",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "Shenyang J-11BH / J-11BSH (naval J-11B / J-11BS)",
+      "nato_name": "Flanker-L (J-11B family; Wikipedia gives Flanker-B+ / Flanker-L)",
+      "display_name": "J-11BH / J-11BSH land-based naval air-superiority fighter",
+      "variant_modelled": "J-11BH single-seat (and J-11BSH two-seat) of PLAN Aviation: Chinese-built Su-27 derivative with Type 1493 pulse-Doppler radar, WS-10A engines, PL-12 and PL-8. Aircraft upgraded to J-11BHG standard (grey radome, reported AESA, PL-15 / PL-10) are covered by the CAP_BHG loadout.",
+      "role": "Land-based single-seat air-superiority fighter flown by PLAN Aviation since 2010 for shore-based air defence and fighter cover, notably over the South China Sea (naval J-11BHG have deployed to Woody Island in the Paracels). It is a pure air-to-air aircraft with no guided anti-ship or land-attack weapons. After the 2023 reorganisation, in which most PLAN shore-based fighters went to the PLA Air Force, a single J-11B/BS brigade is the only land-based fighter unit the PLAN is reported to have kept.",
+      "status": {
+        "in_service": {
+          "value": 50,
+          "unit": "count",
+          "min": 50,
+          "max": 72,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-planaf",
+            "wiki-shenyang-j11"
+          ],
+          "note": "PLAN Aviation only. IISS Military Balance 2026 as reproduced on Wikipedia: 50 J-11B/BS, the one fighter brigade the PLAN retained after 2023. Before the transfer the PLAN held about 72 (40 J-11BH and 32 J-11BSH in 2018, per Wikipedia citing IISS). Family totals for context: about 150-160 J-11B/BH and about 90 J-11BS built for both services (Rupprecht), most now PLAAF."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "raes-rupprecht-red-dragon-flankers-2023"
+          ],
+          "note": "J-11B production ran in seven batches between 2009 and 2017 and has ended; the fleet is being upgraded to BG / BHG standard rather than expanded."
+        },
+        "first_commissioned": 2010,
+        "fleets": "PLAN Aviation, one retained J-11B/BS brigade; the basing of the retained unit is not confirmed in the sources opened (naval J-11BH flew from Hainan in the 2014 P-8 incident and upgraded J-11BHG have deployed to Woody Island). Other former naval J-11BH/BSH now serve with PLAAF brigades.",
+        "note": "J-11B first flew 2004 and entered PLAAF service 2007; the naval J-11BH was delivered from 2010. DoD 2024: in 2023 the PLA transferred the majority of PLAN land-based fighter and bomber aircraft to the PLAAF, including about 300 fighter jets. PRC media in 2023 showed J-11 fighters operating from Woody Island (DoD). Which airframes remain navy-owned is not publicly documented in detail."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 21.9,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j11"
+          ],
+          "note": "Wikipedia specification for the J-11 / J-11A (licence-built Su-27SK); the J-11B shares the airframe."
+        },
+        "wingspan_m": {
+          "value": 14.7,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j11"
+          ]
+        },
+        "mtow_kg": {
+          "value": 33000,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j11"
+          ],
+          "note": "Su-27SK-derived figure from Wikipedia. The J-11B is reported about 700 kg lighter empty through use of composites (Chinese Military Aviation blog)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 2500,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j11"
+          ],
+          "note": "Mach 2.35 at altitude, clean (Su-27SK-derived figure)."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "ceiling_m": {
+          "value": 18500,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j11"
+          ],
+          "note": "Without external stores."
+        },
+        "combat_radius_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No combat-radius figure was found in the sources opened; only a 3,530 km maximum range is published. No source opened credits the J-11B with an in-flight refuelling probe (Rupprecht lists the probe as a Su-30MKK-derived feature added on the J-16), so assume its radius cannot be extended by tanking."
+        },
+        "ferry_range_km": {
+          "value": 3530,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-shenyang-j11"
+          ],
+          "note": "Maximum range on internal fuel (9,400 kg)."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "2 x Shenyang WS-10A Taihang afterburning turbofans, about 132 kN each (later batches); the first batch flew with Saturn AL-31F because of early WS-10 reliability problems, reported resolved around 2009 (Rupprecht)."
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "raes-rupprecht-red-dragon-flankers-2023",
+          "wiki-shenyang-j11"
+        ],
+        "note": "J-11BSH has two seats."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Conventional Su-27-derived airframe with external stores. Qualitative judgement."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 10,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-shenyang-j11"
+        ],
+        "note": "Two under the fuselage, two under the intake ducts, four under the wings and two wingtip rails (Wikipedia)."
+      },
+      "gun": "1 x 30 mm GSh-30-1, 150 rounds.",
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_J15",
+          "count": 1,
+          "note": "Type 1493 pulse-Doppler multimode radar - the J-11B is the original platform for the radar family the roster lists under the J-15 (Rupprecht; Wikipedia). The Chinese Military Aviation blog credits it, unverified, with search beyond 150 km, tracking 6-8 targets and engaging 4. Upgraded J-11BG / BHG aircraft (grey radome, from about 2019) reportedly carry an AESA derived from the J-16's; Janes treated the AESA fit as speculation and it is not officially confirmed."
+        }
+      ],
+      "other_sensors": "Chinese IRST / laser rangefinder ahead of the windscreen; UV missile-approach warning sensors beside the tail sting; internal ECM replacing the Su-27's wingtip pods; KL700B-class ECM pod optional (Chinese Military Aviation blog).",
+      "armament": [
+        {
+          "weapon_id": "CN_AAM_PL12",
+          "launcher": "fuselage, intake and inner-wing pylons",
+          "note": "Active-radar BVR missile; standard J-11B weapon (Rupprecht)."
+        },
+        {
+          "weapon_id": "CN_AAM_PL8",
+          "launcher": "outer-wing and wingtip rails",
+          "note": "PL-8B short-range IR missile (Rupprecht)."
+        },
+        {
+          "weapon_id": "CN_AAM_PL15",
+          "launcher": "fuselage and wing pylons",
+          "note": "Only on upgraded J-11BG / BHG aircraft (reported)."
+        },
+        {
+          "weapon_id": "CN_AAM_PL10",
+          "launcher": "outer-wing and wingtip rails",
+          "note": "Seen on naval J-11BHG from March 2022 (Chinese Military Aviation blog)."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "CAP",
+          "name": "Air defence, baseline J-11BH",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL12",
+              "count": 4
+            },
+            {
+              "weapon_id": "CN_AAM_PL8",
+              "count": 2
+            }
+          ],
+          "basis": "Missile types stated by Rupprecht (RAeS). The 4 + 2 count is an analyst assumption; ten stations allow up to six BVR and four short-range missiles.",
+          "sources": [
+            "raes-rupprecht-red-dragon-flankers-2023",
+            "wiki-shenyang-j11"
+          ]
+        },
+        {
+          "id": "CAP_BHG",
+          "name": "Air defence, upgraded J-11BHG",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 4
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "basis": "Rupprecht: aircraft upgraded from about 2019 reportedly have an AESA radar supporting PL-10 and PL-15; the Chinese Military Aviation blog reports naval J-11BHG carrying PL-10 from March 2022 and deployed to Woody Island. Count is an analyst assumption; the share of the naval fleet upgraded is unknown.",
+          "sources": [
+            "raes-rupprecht-red-dragon-flankers-2023",
+            "cma-fighters-ii"
+          ]
+        }
+      ],
+      "notes": "ROLE IN A NAVAL SCENARIO. The J-11BH is the PLAN's own shore-based fighter cover in the South China Sea: alert and interception from Hainan, forward detachments on Woody Island (DoD notes J-11s operating there in 2023; the Chinese Military Aviation blog reports upgraded naval J-11BHG there), interception of foreign patrol aircraft and escort of naval special-mission aircraft. It carries no anti-ship or precision land-attack weapons - only air-to-air missiles, the gun and unguided rockets and bombs - so it should never be tasked with strike. CAPABILITY. The baseline aircraft is a 4th-generation fighter with a mechanically scanned pulse-Doppler radar and PL-12 / PL-8: adequate against legacy fighters and patrol aircraft, out-ranged by AIM-120D, AIM-260 and by the PLA's own PL-15 shooters. The BG / BHG upgrade (grey radome, reported AESA, PL-15 and PL-10, new ECM) closes much of that gap; assume a mixed fleet. No refuelling probe is reported, so reach is limited to internal fuel - large for a fighter (9,400 kg) but with no tanker extension. INCIDENT RECORD. On 19 August 2014 a PLAN J-11BH from Hainan intercepted a US Navy P-8A about 135 miles east of Hainan, closing to within about 6 m (20 ft) of its wingtip and rolling over it; the Pentagon protested the manoeuvres as unsafe and unprofessional. ORGANISATION. The 2023 reform moved at least three naval fighter brigades, two bomber regiments, three radar and three air-defence brigades to the PLAAF (CASI study by Rod Lee, as summarised on Wikipedia); DoD puts the fighters transferred at about 300 and describes the aim as refocusing the PLAN on carrier aviation. The retained J-11B/BS brigade is therefore an exception, and its long-term future in navy hands is uncertain. ROSTER NOTE. The roster names this entry \"J-11BH / BSH\"; in 2026 most ex-naval J-11BH/BSH are PLAAF aircraft, and this entry counts only those still listed with PLAN Aviation.",
+      "sources": [
+        "dod-cmpr-2024",
+        "raes-rupprecht-red-dragon-flankers-2023",
+        "cma-fighters-ii",
+        "wiki-shenyang-j11",
+        "wiki-planaf"
+      ]
+    },
+    {
+      "id": "CN_FTR_J10",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "FIGHTER",
+      "class_name": "Chengdu J-10C Menglong (Vigorous Dragon)",
+      "nato_name": "Firebird",
+      "display_name": "J-10C Vigorous Dragon multirole fighter",
+      "variant_modelled": "J-10C (PLAAF): AESA radar, WS-10B engine on aircraft built from about 2019 (AL-31FN Series 3 on early batches), PL-15 on dual-rail launchers and PL-10. Export J-10CE figures from AVIC display data are used for dimensions and range. Earlier J-10A/B/S and the former naval J-10AH/SH are mentioned in the notes.",
+      "role": "Single-engine, medium-weight 4.5-generation multirole fighter and the most numerous indigenous fighter in PLA Air Force service. In a maritime scenario it provides land-based air defence and escort inside the First Island Chain with PL-15, and has a secondary strike and anti-ship capability with YJ-83K, KD-88 and YJ-91. It is not a carrier aircraft and the PLAN operates no J-10C.",
+      "status": {
+        "in_service": {
+          "value": 300,
+          "unit": "count",
+          "min": 220,
+          "max": 300,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "rusi-bronk-air-power-threats-2026",
+            "wiki-chengdu-j10"
+          ],
+          "note": "J-10C only, PLAAF. RUSI (Jan 2026): over 300 J-10C likely in PLAAF service as of 2025, alongside about 250 older J-10A/B. IISS Military Balance 2024 as reproduced on Wikipedia: 220 J-10C (plus 236 J-10A, 55 J-10B, 77 J-10S) as of 2023."
+        },
+        "building_or_planned": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Production continues at Chengdu for the PLAAF and for export (Pakistan, Uzbekistan); no public total. TWZ / Bronk expect PLAAF investment to shift towards the J-35A and next-generation types."
+        },
+        "first_commissioned": 2018,
+        "fleets": "PLA Air Force, all Theater Commands. No PLAN Aviation J-10C; the navy's J-10AH / J-10SH were land-based and moved to the PLAAF in the 2023 transfer.",
+        "note": "J-10C first flight December 2013; first deliveries reported 2016; Airforce Technology gives induction (combat-ready status) as April 2018. Export J-10CE: Pakistan from March 2022, Uzbekistan from 2025-26."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 16.9,
+          "unit": "m",
+          "min": 16.9,
+          "max": 17.1,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "hk01-j10ce-dubai-2019",
+            "wiki-chengdu-j10",
+            "cma-fighters-ii"
+          ],
+          "note": "AVIC exhibition data for the J-10CE at the 2019 Dubai Airshow, as reported by HK01: 16.9 m. The Chinese Military Aviation blog estimates 17.1 m for the family. Older references (Airforce Technology, Aerospaceweb) give 14.57 m, an early J-10A-era figure now regarded as too short."
+        },
+        "wingspan_m": {
+          "value": 9.8,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "hk01-j10ce-dubai-2019",
+            "wiki-chengdu-j10",
+            "cma-fighters-ii"
+          ],
+          "note": "AVIC J-10CE display data 9.8 m; older references give 8.78 m."
+        },
+        "mtow_kg": {
+          "value": 19277,
+          "unit": "kg",
+          "min": 18500,
+          "max": 19277,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "aft-j10",
+            "aerospaceweb-j10",
+            "cma-fighters-ii"
+          ],
+          "note": "No J-10C-specific figure was found (the AVIC display data reported by HK01 omits it). Airforce Technology gives 19,277 kg for the J-10; Aerospaceweb 18,500 kg; the Chinese Military Aviation blog estimates 18,600 kg. Normal take-off weight about 14,000 kg (Wikipedia)."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1910,
+          "unit": "km/h",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "hk01-j10ce-dubai-2019",
+            "wiki-chengdu-j10"
+          ],
+          "note": "Converted from the Mach 1.8 maximum in AVIC's J-10CE display data (about 1,062 km/h per Mach at altitude). The same data board lists 1,350 km/h, probably a low-level or indicated-airspeed limit. Older J-10A references quote Mach 1.85-2.0."
+        },
+        "max_speed_mach": {
+          "value": 1.8,
+          "unit": "mach",
+          "min": 1.8,
+          "max": 2,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "hk01-j10ce-dubai-2019",
+            "wiki-chengdu-j10"
+          ],
+          "note": "Manufacturer display figure for the J-10CE."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "ceiling_m": {
+          "value": 18000,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "aft-j10",
+            "aerospaceweb-j10",
+            "cma-fighters-ii"
+          ],
+          "note": "J-10 family figure; not in the J-10CE display data."
+        },
+        "combat_radius_km": {
+          "value": 1240,
+          "unit": "km",
+          "min": 550,
+          "max": 1240,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "hk01-j10ce-dubai-2019",
+            "wiki-chengdu-j10",
+            "aft-j10",
+            "aerospaceweb-j10",
+            "cma-fighters-ii"
+          ],
+          "note": "AVIC J-10CE display data: 1,240 km (2,600 km with air refuelling) - a best-case figure, presumably with three drop tanks and a light air-to-air load. Airforce Technology and Aerospaceweb give 550-555 km for the J-10A (older engine, unspecified profile); the Chinese Military Aviation blog estimates 1,100 km. Use the low end for a loaded strike profile."
+        },
+        "ferry_range_km": {
+          "value": 2950,
+          "unit": "km",
+          "min": 1850,
+          "max": 3200,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "hk01-j10ce-dubai-2019",
+            "wiki-chengdu-j10",
+            "aft-j10",
+            "cma-fighters-ii"
+          ],
+          "note": "AVIC J-10CE display data 2,950 km. Airforce Technology 1,850 km (J-10A); Chinese Military Aviation blog 3,200 km."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "1 x Shenyang WS-10B afterburning turbofan (about 135-144 kN with afterburner) on aircraft built from about 2019; early J-10C batches used the Saturn AL-31FN Series 3. Internal fuel about 4,500 kg; up to three drop tanks (two 1,600 L, one 800 L)."
+      },
+      "crew": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "aft-j10",
+          "twz-j10c-myth-reality-2025"
+        ]
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Small single-engine canard-delta; Wikipedia notes the diverterless supersonic inlet introduced on the J-10B and claims of reduced radar visibility for the J-10C, but canards, the ventral intake and all-external stores mean it is not a low-observable design. Much smaller than a Flanker - Bronk (via TWZ) compares its size and carrying capacity to an F-16C/D Block 50. Qualitative judgement."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 11,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aft-j10",
+          "aerospaceweb-j10",
+          "wiki-chengdu-j10",
+          "cma-fighters-ii"
+        ],
+        "note": "Eleven external stations: three under each wing and five under the fuselage (one centreline, tandem pairs on the fuselage sides). Dual-rail launchers on the inner wing stations allow four BVR missiles."
+      },
+      "max_external_load_kg": {
+        "value": 5600,
+        "unit": "kg",
+        "min": 4500,
+        "max": 6600,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-chengdu-j10",
+          "aft-j10",
+          "cma-fighters-ii"
+        ],
+        "note": "Wikipedia 5,600 kg of external fuel and ordnance; Airforce Technology 4,500 kg (J-10A); Chinese Military Aviation blog 6,600 kg."
+      },
+      "gun": "1 x 23 mm twin-barrel cannon (GSh-23 type).",
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_J10C",
+          "count": 1,
+          "note": "AESA fire-control radar, replacing the J-10B's passive array (TWZ). Wikipedia names it the KLJ-7A; the Chinese Military Aviation blog gives \"KLJ10 (?)\". Bronk rates it reasonably capable but notes the small nose constrains the radar and that its LPI and electronic-attack performance are unknown. Not in the roster - id coined for this file."
+        }
+      ],
+      "other_sensors": "IR missile-approach warning sensors (from 2017 builds); helmet-mounted display; datalink and SATCOM (RUSI); external targeting pod (K/JDC01A / K/JDC03A class) and KL-700A ECM pod as stores. Wikipedia credits the J-10B (and by extension the J-10C) with an electro-optical targeting sensor (IRST and laser rangefinder).",
+      "armament": [
+        {
+          "weapon_id": "CN_AAM_PL15",
+          "launcher": "dual-rail launchers on inner wing stations",
+          "note": "Up to four."
+        },
+        {
+          "weapon_id": "CN_AAM_PL10",
+          "launcher": "outer wing stations"
+        },
+        {
+          "weapon_id": "CN_AAM_PL12",
+          "launcher": "wing stations",
+          "note": "Older BVR missile, still compatible."
+        },
+        {
+          "weapon_id": "CN_AAM_PL8",
+          "launcher": "outer wing stations",
+          "note": "Listed by Wikipedia; superseded by PL-10."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ83",
+          "launcher": "wing stations",
+          "note": "YJ-83K anti-ship missile listed for the J-10C by the Chinese Military Aviation blog and Wikipedia."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ91",
+          "launcher": "wing stations",
+          "note": "Anti-radiation missile (TWZ; Chinese Military Aviation blog)."
+        },
+        {
+          "weapon_id": "CN_ASM_KD88",
+          "launcher": "wing stations",
+          "note": "KD-88 / KD-88A stand-off missile (Chinese Military Aviation blog; Wikipedia)."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "CAP",
+          "name": "Air defence / escort",
+          "role": "CAP",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL15",
+              "count": 4
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "up to 3 drop tanks"
+          ],
+          "basis": "Observed / stated: up to four PL-15 on dual rails plus PL-10 (Chinese Military Aviation blog; TWZ notes the twin-rail pylon); Pakistan's first J-10CE batch was delivered carrying two PL-10E and four PL-15E per aircraft.",
+          "sources": [
+            "cma-fighters-ii",
+            "twz-j10c-myth-reality-2025"
+          ]
+        },
+        {
+          "id": "ASUW",
+          "name": "Anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ83",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "centreline drop tank"
+          ],
+          "basis": "YJ-83K is listed among J-10C weapons (Chinese Military Aviation blog; Wikipedia); two missiles is an analyst assumption for a medium fighter. This is a secondary role - dedicated maritime strike falls to the J-16, JH-7A and H-6.",
+          "sources": [
+            "cma-fighters-ii",
+            "wiki-chengdu-j10"
+          ]
+        },
+        {
+          "id": "SEAD",
+          "name": "Anti-radiation",
+          "role": "SEAD",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ91",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "KL-700A ECM pod"
+          ],
+          "basis": "YJ-91 and ECM pod listed for the J-10 family by TWZ and the Chinese Military Aviation blog; count is an analyst assumption.",
+          "sources": [
+            "twz-j10c-myth-reality-2025",
+            "cma-fighters-ii"
+          ]
+        },
+        {
+          "id": "STRIKE_PGM",
+          "name": "Precision strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_AAM_PL10",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "2 x LS-500J 500 kg-class laser-guided bombs",
+            "targeting pod",
+            "drop tanks"
+          ],
+          "basis": "TWZ: the J-10 family's air-to-ground options include a pair of LS-500J precision-guided bombs with a targeting pod.",
+          "sources": [
+            "twz-j10c-myth-reality-2025"
+          ]
+        }
+      ],
+      "notes": "CAPABILITY. Bronk (RUSI, quoted by TWZ) regards the J-10C as the definitive, mature J-10 variant: AESA radar, datalinks and SATCOM, helmet sight, PL-10 and PL-15, with size, load and agility comparable to a modernised F-16C/D Block 50. Its strength is the radar-and-missile combination: the PL-15 (generally assessed about 200 km maximum range; AESA seeker, two-way datalink) out-ranges AIM-120C/D-class weapons. Its weaknesses are a small radar aperture, a single engine, limited internal fuel (about 4.5 t) and a modest weapon load, so it is a short-to-medium-range fighter best used under AEW&C and ground control near the mainland. COMBAT RECORD. First combat use of the type and of the PL-15 was by Pakistan's J-10CE on 7 May 2025 against India; Pakistan claimed five Indian aircraft including three Rafales, at least one Rafale loss is corroborated by French and US officials as reported by TWZ, and PL-15E wreckage was recovered in India. The sample is small and the outcome depended on networking, tactics and rules of engagement as much as the aircraft. MARITIME RELEVANCE. J-10s fly air-defence, escort and interception missions over the near seas: DoD records that in early May 2024 a PLA J-10 fired flares in the path of an Australian Seahawk helicopter over the Yellow Sea, and that a Y-20U tanker refuelled seven J-10s on a long-distance deployment in January 2024. Anti-ship capability is secondary: two YJ-83K-class missiles at most in practice. Wikipedia reports (citing a January 2026 article that could not be opened for this file) that integration of an air-launched YJ-21-type ballistic anti-ship missile on the J-10C may be under way, and the Chinese Military Aviation blog lists a YJ-21E for the export J-10CE; treat this as unconfirmed and do not model it as a standard load. Pakistan's J-10CE carries the CM-400AKG and C-802A for maritime attack. NAVAL VARIANTS. The PLAN's J-10AH / J-10SH were land-based J-10A/S; they left navy service in the 2023 transfer of shore-based fighters to the PLAAF. ENGINE. DoD 2024 notes the J-10 has switched to domestically produced WS-10 engines, though some Russian AL-31F remain in use.",
+      "sources": [
+        "dod-cmpr-2024",
+        "rusi-bronk-air-power-threats-2026",
+        "twz-j10c-myth-reality-2025",
+        "twz-pl15e-folding-2024",
+        "hk01-j10ce-dubai-2019",
+        "aft-j10",
+        "aerospaceweb-j10",
+        "cma-fighters-ii",
+        "wiki-chengdu-j10"
+      ]
+    },
+    {
+      "id": "CN_STK_JH7A",
+      "country": "CN",
+      "kind": "aircraft",
+      "type": "STRIKE",
+      "class_name": "Xi'an JH-7A Feibao (Flying Leopard)",
+      "nato_name": "Flounder",
+      "display_name": "JH-7A Flounder maritime strike aircraft",
+      "variant_modelled": "JH-7A (production 2004 to about 2016-17): JL-10A pulse-Doppler radar, WS-9 Qinling engines, YJ-83K / YJ-91 / KD-88. Includes ex-PLAN aircraft transferred to the PLAAF in 2023 and the upgraded JH-7A2 (JH-7AII) with newer stand-off weapons. The original JH-7 (Type 232H radar, YJ-8K) is retired; the JH-7B (intended for the YJ-12) was cancelled after two prototypes.",
+      "role": "Two-seat, twin-engine, land-based fighter-bomber designed around the anti-ship mission: a low-level missile carrier that takes up to four subsonic sea-skimming anti-ship missiles to the edge of a surface group's defences. It was the backbone of PLAN shore-based tactical strike from the mid-1990s until 2023, when all naval JH-7s were transferred to the PLA Air Force, where the type continues in maritime-strike, SEAD and precision-strike roles while being progressively replaced by the J-16.",
+      "status": {
+        "in_service": {
+          "value": 200,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-xian-jh7"
+          ],
+          "note": "Wikipedia: about 200 JH-7A in service as of 2025, all now with the PLAAF (its underlying citation is a low-quality website that could not be opened). About 270 JH-7 of all versions were built to 2017-18 (Wikipedia); MilitaryFactory gives 240. No A/B-rated current count was found; the DoD Taiwan-balance table groups the type within about 500 PLA bombers / attack aircraft."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "cma-attack-aircraft",
+            "wiki-xian-jh7"
+          ],
+          "note": "Production is believed to have ended in 2016-17; the type is expected to be replaced by the J-16."
+        },
+        "first_commissioned": 2004,
+        "fleets": "PLA Air Force (including the units formerly of PLAN Aviation). PLAN Aviation: none since 2023.",
+        "note": "Original JH-7 entered PLAN service in 1994; JH-7A reached PLAN Aviation in early 2004 and the PLAAF in late 2004. DoD 2024: the PLAN transferred all its H-6J bombers and JH-7 maritime strike aircraft to the PLAAF, where they remain available for maritime strike missions. Imagery from February 2023 showed naval JH-7As with their navy titles removed, and ex-PLAN aircraft received PLAAF serials from 2024 (Chinese Military Aviation blog). The roster's implied naval ownership is therefore out of date: this is now a PLAAF aircraft with a maritime-strike tasking."
+      },
+      "dimensions": {
+        "length_m": {
+          "value": 22.32,
+          "unit": "m",
+          "min": 22.3,
+          "max": 22.32,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-xian-jh7",
+            "militaryfactory-jh7"
+          ],
+          "note": "Wikipedia 22.32 m; MilitaryFactory 22.30 m. Both C-rated; the Wikipedia specification traces to a 1998 CATIC brochure and is flagged there as needing better citation."
+        },
+        "wingspan_m": {
+          "value": 12.8,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-xian-jh7",
+            "militaryfactory-jh7"
+          ]
+        },
+        "empty_weight_kg": {
+          "value": 14500,
+          "unit": "kg",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-xian-jh7",
+            "militaryfactory-jh7"
+          ]
+        },
+        "mtow_kg": {
+          "value": 28475,
+          "unit": "kg",
+          "min": 28475,
+          "max": 28500,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-xian-jh7",
+            "militaryfactory-jh7"
+          ],
+          "note": "Wikipedia 28,475 kg; MilitaryFactory 28,500 kg."
+        }
+      },
+      "performance": {
+        "max_speed_kmh": {
+          "value": 1808,
+          "unit": "km/h",
+          "min": 1800,
+          "max": 1808,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-xian-jh7",
+            "militaryfactory-jh7"
+          ],
+          "note": "Wikipedia: 1,808 km/h (Mach 1.52) at altitude, clean. MilitaryFactory: 1,800 km/h. With four anti-ship missiles and tanks the aircraft is subsonic."
+        },
+        "cruise_speed_kmh": {
+          "value": null,
+          "unit": "km/h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "ceiling_m": {
+          "value": 16000,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-xian-jh7",
+            "militaryfactory-jh7"
+          ]
+        },
+        "combat_radius_km": {
+          "value": 900,
+          "unit": "km",
+          "min": 900,
+          "max": 1760,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-xian-jh7",
+            "militaryfactory-jh7"
+          ],
+          "note": "Wikipedia: about 900 km unrefuelled and about 1,760 km with one in-flight refuelling, both marked as estimates; MilitaryFactory's text gives 1,100 miles (about 1,770 km), matching the refuelled figure. Load and profile are unstated; a lo-lo-hi anti-ship profile with four missiles will be at or below the 900 km figure."
+        },
+        "ferry_range_km": {
+          "value": 3700,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "militaryfactory-jh7"
+          ],
+          "note": "MilitaryFactory \"operational range\" 3,700 km, read here as ferry range with external tanks."
+        },
+        "endurance_h": {
+          "value": null,
+          "unit": "h",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "propulsion": "2 x Xi'an WS-9 Qinling turbofans (licence-built Rolls-Royce Spey Mk 202), about 54.3 kN dry and 91.3 kN with afterburner each. The original JH-7 relied on imported surplus Spey engines, a long-standing constraint on the programme (Air Power Australia)."
+      },
+      "crew": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "cma-attack-aircraft",
+          "wiki-xian-jh7"
+        ],
+        "note": "Pilot and weapon systems officer in tandem."
+      },
+      "signature": {
+        "rcs_class": "large",
+        "rcs_basis": "Large late-1970s-concept airframe (Kopp describes it as a Chinese analogue of the Tornado IDS without the swing wing) with external stores and no reported signature treatment. Qualitative judgement."
+      },
+      "basing": "land",
+      "hardpoints": {
+        "value": 9,
+        "unit": "count",
+        "min": 9,
+        "max": 11,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "cma-attack-aircraft",
+          "wiki-xian-jh7",
+          "militaryfactory-jh7"
+        ],
+        "note": "Wikipedia (\"9 in total (6x under-wing, 2x wing-tip, 1x under-fuselage)\") and MilitaryFactory give nine weapon stations. The Chinese Military Aviation blog lists eleven, adding two stations under the engine intakes that carry pods (targeting / EW), not missiles. Value is the nine weapon stations; max 11 includes the intake pod stations."
+      },
+      "max_external_load_kg": {
+        "value": 9000,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-xian-jh7",
+          "militaryfactory-jh7"
+        ],
+        "note": "Wikipedia 9,000 kg; MilitaryFactory up to 20,000 lb (about 9,070 kg). Brochure-level maximum, not a combat load."
+      },
+      "gun": "1 x 23 mm GSh-23L twin-barrel cannon, 300 rounds.",
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_JL10A",
+          "count": 1,
+          "note": "JL-10A (JL-10A/AG) multi-mode pulse-Doppler radar in a new fire-control system (the JH-7A also has a terrain-following flight-control mode), replacing the original JH-7's Type 232H \"Eagle Eye\". Mechanically scanned; no reliable detection-range figure was found in the sources opened. Not in the roster - id coined for this file."
+        }
+      ],
+      "other_sensors": "External pods: KD-88 datalink pod under an engine intake; K/JDC01 or K/JDC03A laser designator; KL700A / KG600 self-protection jammer (from 2014) and newer KZ-900-class pods; naval aircraft could carry two large ECM pods or two ELINT receiver pods (Chinese Military Aviation blog).",
+      "armament": [
+        {
+          "weapon_id": "CN_ASM_YJ83",
+          "launcher": "inner and mid wing pylons",
+          "note": "YJ-83K / YJ-83KB; up to four. Primary anti-ship weapon."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ91",
+          "launcher": "wing pylons",
+          "note": "Anti-radiation (and anti-ship radar-homing) missile."
+        },
+        {
+          "weapon_id": "CN_ASM_KD88",
+          "launcher": "wing pylons",
+          "note": "KD-88 / KD-88A TV / imaging-IR stand-off missile; needs the datalink pod."
+        },
+        {
+          "weapon_id": "CN_AAM_PL8",
+          "launcher": "wingtip rails",
+          "note": "Self-defence only; Wikipedia also lists PL-5 / PL-9."
+        }
+      ],
+      "loadouts": [
+        {
+          "id": "ASUW",
+          "name": "Anti-ship strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ83",
+              "count": 4
+            },
+            {
+              "weapon_id": "CN_AAM_PL8",
+              "count": 2
+            }
+          ],
+          "basis": "Four anti-ship missiles is the type's stated design load: Kopp (Air Power Australia) gives a typical payload of four YJ-8K for the JH-7, and Wikipedia says PLAN aircraft could carry four. Naval JH-7As were photographed on patrol with YJ-83K / YJ-83KB (Chinese Military Aviation blog). A two-missile load with a centreline tank is the likely choice at longer range (analyst assumption).",
+          "sources": [
+            "apa-kopp-pla-legacy-fighters",
+            "wiki-xian-jh7",
+            "cma-attack-aircraft"
+          ]
+        },
+        {
+          "id": "SEAD",
+          "name": "Anti-radiation / escort jamming",
+          "role": "SEAD",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_YJ91",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL8",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "ECM pod(s) under the intakes"
+          ],
+          "basis": "YJ-91 and ECM / ELINT pod carriage stated by the Chinese Military Aviation blog and Wikipedia; count is an analyst assumption.",
+          "sources": [
+            "cma-attack-aircraft",
+            "wiki-xian-jh7"
+          ]
+        },
+        {
+          "id": "STANDOFF",
+          "name": "Stand-off precision strike",
+          "role": "STRIKE",
+          "weapons": [
+            {
+              "weapon_id": "CN_ASM_KD88",
+              "count": 2
+            },
+            {
+              "weapon_id": "CN_AAM_PL8",
+              "count": 2
+            }
+          ],
+          "stores": [
+            "KD-88 datalink pod",
+            "centreline drop tank"
+          ],
+          "basis": "KD-88 with datalink pod stated by the Chinese Military Aviation blog; the JH-7A2 adds the KF-98A dispenser, KF-088C cruise missile and YJ1000 penetrating bomb (from November 2022). Count is an analyst assumption.",
+          "sources": [
+            "cma-attack-aircraft"
+          ]
+        },
+        {
+          "id": "MINELAY",
+          "name": "Aerial minelaying",
+          "role": "MINE",
+          "weapons": [],
+          "stores": [
+            "250 kg-class aerial mines"
+          ],
+          "basis": "The Chinese Military Aviation blog states naval JH-7As could carry a 250 kg aerial mine; number per sortie not given.",
+          "sources": [
+            "cma-attack-aircraft"
+          ]
+        }
+      ],
+      "notes": "EMPLOYMENT. Classic regimental-scale maritime strike: formations fly out at medium altitude, descend below the radar horizon and launch YJ-83K sea-skimmers from around the missile's maximum range, ideally from several bearings and with targeting from other assets (KQ-200 / KJ-500 aircraft, satellites, surface ships), since the aircraft must otherwise climb above the radar horizon to find a target with its own radar (inference from geometry, not a sourced statement). YJ-91-armed aircraft and pod-carrying jammers support the attack. The JH-7A's value in a sim is volume - four subsonic missiles per aircraft - rather than survivability. LIMITATIONS. No supersonic anti-ship missile (the YJ-12-carrying JH-7B was cancelled); mechanically scanned radar; no beyond-visual-range air-to-air missile in practice (wingtip PL-8 / PL-5 for self-defence only), so it needs fighter escort; large signature and modest thrust (Spey-derived engines) leave it subsonic and unmanoeuvrable when loaded; unrefuelled radius of the order of 900 km. Kopp judged that the Su-30MK2 maritime strike fighter outperforms it in all cardinal parameters, and the Flanker-derived J-16 is now replacing it. SAFETY RECORD. A run of crashes, including an air-show crash in Shaanxi (October 2011), losses in 2014 and 2016, and two in 2019 (Hainan in March, both crew killed; Shandong in May). ORGANISATION. Entirely PLAAF-operated since the 2023 transfer; DoD states the transferred aircraft remain available for maritime strike, and ex-naval airframes are being repainted with PLAAF serials. UPGRADES. JH-7A2 (also written JH-7AII), seen from 2019 and shown at Zhuhai 2021, adds newer stand-off land-attack weapons and larger ECM pods; an improved dual-mode-seeker YJ-83K variant was reported on the type in 2021. CONFIDENCE. All dimensions and performance figures rest on C-rated sources ultimately derived from 1990s CATIC brochures; no official or A-rated figures were found.",
+      "sources": [
+        "dod-cmpr-2024",
+        "apa-kopp-pla-legacy-fighters",
+        "cma-attack-aircraft",
+        "militaryfactory-jh7",
+        "wiki-xian-jh7"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "dod-cmpr-2024",
+      "title": "Military and Security Developments Involving the People's Republic of China 2024 (Annual Report to Congress)",
+      "publisher": "US Department of Defense (full-text copy hosted by andrewerickson.com; the media.defense.gov original returned HTTP 403 to the fetch tool)",
+      "url": "https://www.andrewerickson.com/wp-content/uploads/2024/12/DoD_China-Report_2024.pdf",
+      "published": "2024-12-18",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-rl33153",
+      "title": "China Naval Modernization: Implications for U.S. Navy Capabilities - Background and Issues for Congress (RL33153, version updated 24 April 2025)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/RL33153.html",
+      "published": "2025-04-24",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "rusi-bronk-air-power-threats-2026",
+      "title": "The Evolution of Russian and Chinese Air Power Threats (Justin Bronk)",
+      "publisher": "Royal United Services Institute (RUSI)",
+      "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/evolution-russian-and-chinese-air-power-threats",
+      "published": "2026-01-08",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-chinapower-j20",
+      "title": "Does China's J-20 Rival Other Stealth Fighters?",
+      "publisher": "CSIS ChinaPower Project",
+      "url": "https://chinapower.csis.org/china-chengdu-j-20/",
+      "published": "2020-08-26",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-chinapower-carrier",
+      "title": "How Does China's First Aircraft Carrier Stack Up?",
+      "publisher": "CSIS ChinaPower Project",
+      "url": "https://chinapower.csis.org/aircraft-carrier/",
+      "published": "2020-08-26",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "raes-rupprecht-red-dragon-flankers-2023",
+      "title": "Red Dragon Flankers (Andreas Rupprecht)",
+      "publisher": "Royal Aeronautical Society",
+      "url": "https://www.aerosociety.com/news/red-dragon-flankers/",
+      "published": "2023-10-20",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-j15d-airshow-china-2024",
+      "title": "Airshow China 2024: China unveils operationalised J-15D electronic warfare aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/defence/airshow-china-2024-china-unveils-operationalised-j-15d-electronic-warfare-aircraft",
+      "published": "2024-11-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j15-two-new-versions-2024",
+      "title": "Two New Versions Of China's J-15 Carrier Fighter Now Appear To Be Operational",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/sea/two-new-versions-of-chinas-j-15-carrier-fighter-now-appear-to-be-operational",
+      "published": "2024-10-31",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j15t-unveiled-2024",
+      "title": "China's J-15T Enhanced Carrier-Based Flanker Officially Unveiled",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/chinas-j-15t-enhanced-carrier-based-flanker-officially-unveiled",
+      "published": "2024-11-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j15dt-2025",
+      "title": "Our Best Look At China's New J-15DT Carrier-Based Electronic Warfare Jet",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/our-best-look-at-chinas-new-j-15dt-carrier-based-electronic-warfare-jet",
+      "published": "2025-08-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j15-crashes-2018",
+      "title": "China Looks To Replace Its J-15 Carrier Fighter Jets Amid Reports Of Crashes",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/21975/china-looks-to-replace-its-j-15-carrier-fighter-jets-amid-reports-of-crashes",
+      "published": "2018-07-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j15-loaded-liaoning-2017",
+      "title": "New Flight Ops Video From China's Carrier Features Loaded Up J-15 Fighters",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/12096/new-flight-ops-video-from-chinas-carrier-features-loaded-up-j-15-fighters",
+      "published": "2017-07-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-liaoning-j35-mockup-2024",
+      "title": "Chinese Aircraft Carrier Heads To Sea With Mockup J-35 Stealth Fighter",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/sea/chinese-aircraft-carrier-heads-to-sea-with-mockup-j-35-stealth-fighter",
+      "published": "2024-02-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-fujian-leap-2025",
+      "title": "China's Aircraft Carrier Capability Just Made A Stunning Leap Forward",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/sea/chinas-aircraft-carrier-capability-just-made-a-stunning-leap-forward",
+      "published": "2025-09-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j35-set-for-service-2025",
+      "title": "China's J-35 Naval Stealth Fighter Looks Set For Service",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/chinas-j-35-naval-stealth-fighter-looks-set-for-service",
+      "published": "2025-07-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j35a-breaks-cover-2024",
+      "title": "China's J-35A Stealth Fighter Officially Breaks Cover",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/chinas-j-35a-stealth-fighter-officially-breaks-cover",
+      "published": "2024-11-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-naval-stealth-fighter-flown-2021",
+      "title": "China's Carrier-Capable Naval Stealth Fighter Has Flown",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/42920/chinas-carrier-capable-stealth-fighter-has-flown",
+      "published": "2021-10-29",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-pl15e-folding-2024",
+      "title": "New Version Of Chinese PL-15 Air-To-Air Missile Tailored For Stealth Fighters Revealed",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/new-version-of-chinese-pl-15-air-to-air-missile-tailored-for-stealth-fighters-revealed",
+      "published": "2024-11-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j20-full-load-zhuhai-2018",
+      "title": "China's J-20 Stealth Fighter Stuns By Brandishing Full Load Of Missiles At Zhuhai Air Show",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/24841/chinas-j-20-stealth-fighter-stuns-by-brandishing-full-load-of-missiles-at-zhuhai-air-show",
+      "published": "2018-11-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j16-shadowy-missile-2016",
+      "title": "Shadowy New Missile Appears Under the Wing of Chinese J-16 Fighter",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/6108/shadowy-new-missile-appears-under-the-wing-of-chinese-j-16-fighter",
+      "published": "2016-11-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j16d-pods-2021",
+      "title": "China's J-16D Electronic Attack Jet Seen Sporting Jamming Pods For The First Time",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/42511/chinas-j-16d-electronic-attack-jet-seen-sporting-jamming-pods-for-the-first-time",
+      "published": "2021-09-24",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-taiwan-adiz-56-2021",
+      "title": "A Record-Setting 56 Chinese Warplanes Flew Into Taiwan's Air Defense Zone Today",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/42620/a-record-setting-56-chinese-warplanes-flew-into-taiwans-air-defense-zone-today",
+      "published": "2021-10-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-j10c-myth-reality-2025",
+      "title": "China's J-10C Fighter: Separating Myth From Reality",
+      "publisher": "The War Zone (TWZ)",
+      "url": "https://www.twz.com/air/chinas-j-10c-fighter-separating-myth-from-reality",
+      "published": "2025-05-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-j15t-unveiled-2024",
+      "title": "A Breakdown of the PLA Navy's Catapult-Launched J-15T Unveiled ahead of Zhuhai Air Show",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2024/11/08/pla-navy-catapult-launched-j-15t-unveiled/",
+      "published": "2024-11-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-fujian-flight-ops-2025",
+      "title": "J-35, J-15 and KJ-600 Shown Operating Off PLA Navy's Fujian Carrier",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/09/22/j-35-j-15-kj-600-fujian-flight-ops/",
+      "published": "2025-09-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-fujian-catapult-2025",
+      "title": "China shows catapult launches of carrierborne aircraft for the first time",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2025/09/china-shows-catapult-launches-of-carrierborne-aircraft-for-the-first-time/",
+      "published": "2025-09-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "defensenews-zhuhai-2022-j20-j16",
+      "title": "Zhuhai Airshow display reveals info on China's J-20, J-16 inventory",
+      "publisher": "Defense News",
+      "url": "https://www.defensenews.com/air/2022/11/08/display-at-zhuhai-airshow-reveals-info-on-chinas-j-20-j-16-inventory/",
+      "published": "2022-11-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aljazeera-j15-radar-lock-2025",
+      "title": "Japan accuses Chinese jets of directing fire-control radar at its aircraft",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2025/12/7/japan-accuses-chinese-jets-of-directing-fire-control-radar-at-its-aircraft",
+      "published": "2025-12-07",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "aft-chengdu-j20",
+      "title": "Chengdu J-20 Multirole Stealth Fighter Aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/chengdu-j20/",
+      "published": "2011-04-20",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "aft-j10",
+      "title": "J-10 (Jian 10) Vigorous Dragon Multirole Tactical Fighter",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/j-10/",
+      "published": "2020-10-13",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "hk01-j10ce-dubai-2019",
+      "title": "J-10C debuts at the Dubai Airshow (Chinese-language report quoting the AVIC exhibition data board for the J-10CE)",
+      "publisher": "HK01",
+      "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/400191/%E5%B0%8D%E5%A4%96%E8%BB%8D%E5%94%AE-%E4%B8%AD%E5%9C%8B%E4%B8%89%E4%BB%A3%E6%A9%9F%E9%80%B2%E8%BB%8D%E5%9C%8B%E9%9A%9B%E5%B8%82%E5%A0%B4-%E6%AE%B2-10c%E9%A6%96%E4%BA%AE%E7%9B%B8%E6%9D%9C%E6%8B%9C%E8%88%AA%E5%B1%95",
+      "published": "2019-11-19",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "aerospaceweb-j10",
+      "title": "Chengdu J-10 (F-10) Vanguard / Vigorous Dragon",
+      "publisher": "Aerospaceweb.org",
+      "url": "http://www.aerospaceweb.org/aircraft/fighter/j10/",
+      "published": "2011-03-11",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "apa-kopp-pla-legacy-fighters",
+      "title": "PLA-AF and PLA-N Legacy Fighters (Technical Report APA-TR-2007-0104, Carlo Kopp)",
+      "publisher": "Air Power Australia",
+      "url": "http://www.ausairpower.net/APA-PLA-Fighters.html",
+      "published": "2012-04-01",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "cma-fighters-ii",
+      "title": "Chinese Military Aviation - Fighters II (J-10 family, J-11B/BS/BG, J-15, J-15DH/DT, J-15T sections; sections last updated Feb-Dec 2026)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "https://chinese-military-aviation.blogspot.com/p/fighters-ii.html",
+      "published": "2026-12-01",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "cma-fighters-stealth",
+      "title": "Chinese Military Aviation - front page (J-20, J-20A, J-20S, J-35/FC-31 sections; J-35 section last updated 4 Dec 2026)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "https://chinese-military-aviation.blogspot.com/",
+      "published": "2026-12-04",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "cma-attack-aircraft",
+      "title": "Chinese Military Aviation - Attack Aircraft (JH-7A/A2, H-6 family, Su-30MKK, J-16, J-16D sections; last updated Nov 2026)",
+      "publisher": "Chinese Military Aviation (Huitong) blog",
+      "url": "https://chinese-military-aviation.blogspot.com/p/attack-aircraft.html",
+      "published": "2026-11-26",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "dsa-j15t-fujian-yj83k-2026",
+      "title": "China's Fujian Supercarrier Unleashes J-15T Heavy Anti-Ship Strike Capability",
+      "publisher": "Defence Security Asia",
+      "url": "https://defencesecurityasia.com/en/china-fujian-supercarrier-j15t-heavy-anti-ship-strike-capability-indo-pacific",
+      "published": "2026-07-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "C"
+    },
+    {
+      "id": "militaryfactory-j16",
+      "title": "Shenyang (AVIC) J-16",
+      "publisher": "MilitaryFactory.com",
+      "url": "https://www.militaryfactory.com/aircraft/detail.php?aircraft_id=1157",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "militaryfactory-jh7",
+      "title": "Xian JH-7 (Flounder) / FBC-1 (Flying Leopard)",
+      "publisher": "MilitaryFactory.com",
+      "url": "https://www.militaryfactory.com/aircraft/detail.php?aircraft_id=1176",
+      "published": "2023-10-03",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-shenyang-j15",
+      "title": "Shenyang J-15",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-15",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-shenyang-j35",
+      "title": "Shenyang J-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-35",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-chengdu-j20",
+      "title": "Chengdu J-20",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-shenyang-j16",
+      "title": "Shenyang J-16",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-16",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-shenyang-j11",
+      "title": "Shenyang J-11",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-11",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-chengdu-j10",
+      "title": "Chengdu J-10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-xian-jh7",
+      "title": "Xi'an JH-7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xi%27an_JH-7",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-planaf",
+      "title": "People's Liberation Army Naval Air Force (inventory table reproduces IISS Military Balance 2026, p. 254)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Liberation_Army_Naval_Air_Force",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-cv-fujian",
+      "title": "Chinese aircraft carrier Fujian",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Fujian",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-cv-liaoning",
+      "title": "Chinese aircraft carrier Liaoning",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Liaoning",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "jamestown-j20-initial-assessment-2011",
+      "title": "An Initial Assessment of China's J-20 Stealth Fighter",
+      "publisher": "Jamestown Foundation (China Brief)",
+      "url": "https://jamestown.org/program/an-initial-assessment-of-chinas-j-20-stealth-fighter",
+      "accessed": "2026-12-08",
+      "type": "think_tank",
+      "reliability": "C"
+    }
+  ]
+}

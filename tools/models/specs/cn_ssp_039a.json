@@ -1,0 +1,28 @@
+{
+ "name": "CN_SSP_039A",
+ "also": ["CN_SSP_039C", "CN_SSK_039"],
+ "class": "Type 039A/B (Yuan) air-independent attack submarine",
+ "basis": "Dimensions from the database entry (77.6 m x 8.4 m, draught 6.7 m). Modelled as the main-production Type 039B (hulls 334-347), per the repo visual entry and Wikipedia/seaforces: a short, fat teardrop double hull with a blunt rounded bow and a long tapering stern cone; a raised casing that rises in a low hump directly aft of the sail and fades into the deck by about mid-length (the class's recognition feature); a tall sail with its leading edge about 30% of length from the bow, a near-vertical leading edge, a rounded-off top and fairwater planes at about mid-height; the 039B sensor bulge high on the sail front (no root fillets: those are on the upgraded 039B only); three flank-array panels low on each side (not fitted to the four early 039A hulls 330-333); cruciform tail with upper and lower rudders and a single seven-bladed propeller. No VLS: all weapons go through the six bow tubes.",
+ "kind": "submarine",
+ "sub": {
+  "L": 77.6,
+  "D": 8.4,
+  "W": 8.4,
+  "freeboard": 1.7,
+  "profile": [[0.0, 0.03], [0.04, 0.2], [0.1, 0.44], [0.18, 0.7], [0.27, 0.9], [0.35, 0.985], [0.42, 1.0], [0.86, 1.0], [0.92, 0.96], [0.955, 0.89], [0.977, 0.78], [0.99, 0.62], [0.997, 0.42], [1.0, 0.1]],
+  "casing": [0.14, 0.95, 1.6, 0.6],
+  "sail": {"t": [0.565, 0.70], "h": 5.4, "w": 2.6, "rake_f": 0.5, "rake_a": 1.8, "nose": 0.3, "tail": 0.35, "taper": 0.75, "masts": [[0.66, 2.4], [0.52, 3.0], [0.4, 2.0], [0.28, 1.4]], "planes": [0.7, 7.4, 1.8, 0.58]},
+  "tail": {"t": 0.06, "span": 8.6, "chord": 3.6, "upper": 4.2, "lower": 3.6},
+  "prop": {"r": 1.9, "blades": 7}
+ },
+ "fittings": [
+  {"type": "box", "t": 0.5025, "lift": 0, "l": 9.7, "w": 3.0, "w_top": 1.6, "h": 1.75, "rake_a": 7.0, "rake_f": 0, "mat": "SubHull"},
+  {"type": "box", "t": 0.6395, "z": 7.68, "l": 6.4, "w": 1.9, "w_top": 1.0, "h": 0.45, "rake_f": 1.0, "rake_a": 1.0, "mat": "SubHull"},
+  {"type": "box", "t": 0.692, "z": 5.3, "l": 1.6, "w": 1.6, "w_top": 1.1, "h": 1.4, "rake_f": 0.6, "mat": "SubHull"},
+  {"type": "box", "t": 0.62, "y": 3.76, "mirror": true, "z": -4.45, "roll": 17, "l": 7.0, "w": 0.12, "h": 1.6, "mat": "SubRubber"},
+  {"type": "box", "t": 0.48, "y": 3.76, "mirror": true, "z": -4.45, "roll": 17, "l": 7.0, "w": 0.12, "h": 1.6, "mat": "SubRubber"},
+  {"type": "box", "t": 0.34, "y": 3.62, "mirror": true, "z": -4.35, "roll": 17, "l": 7.0, "w": 0.12, "h": 1.5, "mat": "SubRubber"},
+  {"type": "cyl", "t": 0.82, "lift": 0.6, "p0": [0, 0, 0], "p1": [0, 0, 0.06], "r": 0.6, "mat": "DarkMetal"},
+  {"type": "cyl", "t": 0.4, "lift": 0.6, "p0": [0, 0, 0], "p1": [0, 0, 0.06], "r": 0.6, "mat": "DarkMetal"}
+ ]
+}

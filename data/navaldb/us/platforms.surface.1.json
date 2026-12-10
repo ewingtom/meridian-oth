@@ -1,0 +1,4199 @@
+{
+ "country": "US",
+ "category": "platforms.surface",
+ "generated": "2026-12-08",
+ "entries": [
+  {
+   "id": "US_CVN_FORD",
+   "country": "US",
+   "kind": "surface",
+   "type": "CVN",
+   "class_name": "Gerald R. Ford",
+   "nato_name": null,
+   "display_name": "Gerald R. Ford-class aircraft carrier (CVN-78)",
+   "variant_modelled": "USS Gerald R. Ford (CVN-78) as deployed 2025-26: Dual Band Radar, EMALS/AAG, Carrier Air Wing 8",
+   "role": "Nuclear-powered CATOBAR fleet carrier and the centre of a carrier strike group: embarks a ~70-75 aircraft air wing for strike, fleet air defence, airborne early warning, electronic attack and ASW helicopter operations. Successor to the Nimitz class on the same basic hull form, redesigned for higher sortie generation, far more electrical power and a smaller crew.",
+   "status": {
+    "in_service": {
+     "value": 1,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "crs-rs20643",
+      "wiki-ford-class"
+     ],
+     "note": "Only CVN-78 is in commission as of 2026-12-04."
+    },
+    "building_or_planned": {
+     "value": 3,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "crs-rs20643",
+      "navaltech-ford-class",
+      "wiki-cvn79",
+      "wiki-ford-class"
+     ],
+     "note": "CVN-79 John F. Kennedy (builder's trials Jan-Feb 2026, acceptance trials later in 2026, delivery scheduled March 2027; Wikipedia also gives 2027). CVN-80 Enterprise: delivery July 2030 per the FY2026 budget (CRS RS20643, Dec 2025; GAO cites May 2030), but Wikipedia, citing USNI News of 8 May 2026, now estimates 2031. CVN-81 Doris Miller: February 2032 per CRS, but Wikipedia now estimates 2034 after a USNI-reported two-year delay (8 May 2026); laid down 5 Dec 2026 per Wikipedia. Treat CVN-80 delivery as 2030-2031 and CVN-81 as 2032-2034, with the later dates the more recent. CVN-82 William J. Clinton and CVN-83 George W. Bush are named/planned beyond these three (Naval Technology gives 2040 and 2043)."
+    },
+    "first_commissioned": 2017,
+    "fleets": "Atlantic Fleet; CVN-78 homeported at Naval Station Norfolk, flagship of Carrier Strike Group 12",
+    "note": "CVN-78 returned to Norfolk on 16 May 2026 after a 326-day deployment and, per Wikipedia's ship article, then entered an extended maintenance period to repair fire damage and plumbing faults. Treat the ship as in maintenance / working up at the database date unless a scenario says otherwise."
+   },
+   "hull_names": [
+    {
+     "name": "Gerald R. Ford",
+     "pennant": "CVN-78",
+     "status": "in commission (2017)"
+    },
+    {
+     "name": "John F. Kennedy",
+     "pennant": "CVN-79",
+     "status": "on trials; delivery scheduled March 2027 (not yet in commission)"
+    },
+    {
+     "name": "Enterprise",
+     "pennant": "CVN-80",
+     "status": "building"
+    },
+    {
+     "name": "Doris Miller",
+     "pennant": "CVN-81",
+     "status": "on order"
+    }
+   ],
+   "dimensions": {
+    "length_m": {
+     "value": 337,
+     "unit": "m",
+     "min": 333,
+     "max": 337,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "wiki-uss-ford",
+      "seaforces-ford",
+      "navaltech-ford-class"
+     ],
+     "note": "Overall length: 1,106 ft (337 m) per Wikipedia ship article and Seaforces; Naval Technology and the 1,092 ft flight-deck figure give 333 m. The hull form is the Nimitz hull."
+    },
+    "beam_m": {
+     "value": 40.8,
+     "unit": "m",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navaltech-ford-class",
+      "wiki-ford-class"
+     ],
+     "note": "Waterline beam (134 ft). Flight-deck width is stored separately."
+    },
+    "flight_deck_width_m": {
+     "value": 78,
+     "unit": "m",
+     "min": 77,
+     "max": 78,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navaltech-ford-class",
+      "wiki-ford-class",
+      "seaforces-ford"
+     ],
+     "note": "256 ft (78 m) extreme width; Wikipedia's aviation-facilities line gives a 1,092 ft x 252 ft (333 x 77 m) flight deck."
+    },
+    "draft_m": {
+     "value": 12,
+     "unit": "m",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "wiki-ford-class",
+      "seaforces-ford"
+     ],
+     "note": "39 ft; only secondary aggregators state it."
+    },
+    "displacement_full_t": {
+     "value": 101600,
+     "unit": "t",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navaltech-ford-class",
+      "wiki-ford-class",
+      "seaforces-ford"
+     ],
+     "note": "All sources say 'about 100,000 tons' full load; Wikipedia specifies long tons. 100,000 LT = about 101,600 metric tonnes, used as the value; min 100,000 kept in case a source means metric tonnes. No more precise official figure was found.",
+     "min": 100000,
+     "max": 101600
+    },
+    "mast_height_m": {
+     "value": 64,
+     "unit": "m",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [
+      "wiki-ford-class"
+     ],
+     "note": "Derived, not published: Wikipedia gives overall height 250 ft (76 m, keel to masthead) and draft 12 m; the difference (~64 m) is the approximate masthead height above the waterline."
+    }
+   },
+   "performance": {
+    "max_speed_kn": {
+     "value": 30,
+     "unit": "kn",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "navaltech-ford-class",
+      "wiki-ford-class",
+      "seaforces-ford"
+     ],
+     "note": "Officially 'in excess of 30 knots'; the true maximum is not public."
+    },
+    "cruise_speed_kn": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No public figure; nuclear plant allows sustained high-speed transit.",
+     "unit": "kn"
+    },
+    "range_nm": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Effectively unlimited (nuclear); endurance limited by aviation fuel, ordnance and stores.",
+     "unit": "nm"
+    },
+    "propulsion": "2 x Bechtel A1B pressurised-water reactors, steam turbines, 4 shafts. Wikipedia: A1B plant gives at least 25% more thermal power than the Nimitz A4W pair and roughly triples the electrical generating share; about half the electrical capacity is unused by current systems (margin for directed-energy weapons)."
+   },
+   "crew": {
+    "value": 4540,
+    "unit": "count",
+    "min": 4297,
+    "max": 4540,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-uss-ford",
+     "seaforces-ford",
+     "wiki-ford-class"
+    ],
+    "note": "Ship plus air wing: 4,539 (Wikipedia ship article) / 4,540 (Seaforces); the class article gives 508 officers + 3,789 enlisted (4,297) and a ship's company of about 2,600. The Navy Fact File (search excerpt) says the class operates with 'almost 600 fewer' crew than a Nimitz; CRS says 'several hundred fewer'."
+   },
+   "signature": {
+    "rcs_class": "very_large",
+    "rcs_basis": "Analyst judgement: 100,000-ton flat-deck hull with a large parked air wing. The island is smaller and set further aft than on a Nimitz and the Dual Band Radar uses fixed flush arrays instead of rotating antennas (Wikipedia), which trims but does not change the class of signature. No public RCS figure exists.",
+    "acoustic_class": "noisy",
+    "acoustic_basis": "Analyst judgement, not sourced: four-shaft steam-turbine ship normally operating at high speed for flight operations. No public radiated-noise data."
+   },
+   "sensors": [
+    {
+     "sensor_id": "US_RADAR_SPY3",
+     "count": 1,
+     "note": "Dual Band Radar: AN/SPY-3 X-band multifunction radar plus AN/SPY-4 S-band volume search radar, fixed array faces on the island (Wikipedia describes a single six-faced radar). CVN-78 ONLY. The DBR cost about US$500M per set and was dropped after the lead ship."
+    },
+    {
+     "sensor_id": "US_ESM_SLQ32",
+     "count": 1,
+     "note": "AN/SLQ-32(V)6 (SEWIP Block 2) per Wikipedia."
+    }
+   ],
+   "sensors_other_hulls_note": "CVN-79 John F. Kennedy and later replace the Dual Band Radar with AN/SPY-6(V)3 EASR (roster id US_RADAR_SPY6V2) plus AN/SPQ-9B (US_RADAR_SPQ9B); Wikipedia's CVN-79 article also lists an AN/SPY-3 X-band radar retained on that ship. Use those ids when CVN-79 enters service (delivery March 2027).",
+   "armament": [
+    {
+     "weapon_id": "US_SAM_ESSM",
+     "launcher": "2 x Mk 29 8-cell trainable launchers",
+     "rounds": {
+      "value": 16,
+      "unit": "count",
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "wiki-ford-class",
+       "seaforces-ford",
+       "navaltech-ford-class"
+      ],
+      "note": "2 x 8 ready rounds; Seaforces mentions reloads carried, quantity not public."
+     }
+    },
+    {
+     "weapon_id": "US_SAM_RAM",
+     "launcher": "2 x Mk 49 21-cell launchers",
+     "rounds": {
+      "value": 42,
+      "unit": "count",
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "wiki-ford-class",
+       "seaforces-ford",
+       "navaltech-ford-class"
+      ],
+      "note": "2 x 21 ready rounds."
+     }
+    },
+    {
+     "weapon_id": "US_CIWS_PHALANX",
+     "launcher": "Mk 15 Phalanx mounts",
+     "mounts": {
+      "value": 3,
+      "unit": "count",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "wiki-ford-class",
+       "seaforces-ford"
+      ],
+      "note": "Three mounts per Wikipedia and Seaforces; Naval Technology does not mention Phalanx."
+     }
+    },
+    {
+     "weapon_id": "US_GUN_MK38",
+     "launcher": "Mk 38 25 mm mounts",
+     "mounts": {
+      "value": 4,
+      "unit": "count",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "wiki-ford-class"
+      ],
+      "note": "Plus 4 x .50-cal M2."
+     }
+    },
+    {
+     "weapon_id": "US_ECM_SLQ32",
+     "launcher": "AN/SLQ-32(V)6",
+     "note": "Electronic support / soft-kill cueing integrated through SSDS."
+    },
+    {
+     "weapon_id": "US_DECOY_NIXIE",
+     "launcher": "AN/SLQ-25C Nixie towed torpedo decoy",
+     "note": "Per Wikipedia."
+    }
+   ],
+   "aviation": {
+    "hangar": "Two hangar bays (reduced from three on Nimitz) served by three deck-edge aircraft elevators (reduced from four)",
+    "catapults": {
+     "value": 4,
+     "unit": "count",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navaltech-ford-class",
+      "seaforces-ford"
+     ],
+     "note": "Four EMALS electromagnetic catapults (two bow, two waist)."
+    },
+    "aircraft_elevators": {
+     "value": 3,
+     "unit": "count",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navaltech-ford-class",
+      "seaforces-ford"
+     ]
+    },
+    "recovery": "Advanced Arresting Gear (AAG), turbo-electric/electromagnetic energy absorption. Number of wires not confirmed in the sources opened.",
+    "aircraft_capacity": {
+     "value": 75,
+     "unit": "count",
+     "min": 75,
+     "max": 90,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "wiki-ford-class",
+      "seaforces-ford",
+      "navaltech-ford-class"
+     ],
+     "note": "'75+' (Wikipedia, Seaforces); design accommodates 'up to 90' (Naval Technology)."
+    },
+    "sorties_per_day_sustained": {
+     "value": 160,
+     "unit": "count",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [
+      "navaltech-ford-class",
+      "wiki-ford-class",
+      "seaforces-ford"
+     ],
+     "note": "160/day for 30+ days is the design goal (Naval Technology, Wikipedia, Seaforces), not a demonstrated rate. DOT&E's director called the forecast assumptions unrealistic and said Nimitz-like rates of 120/day would be acceptable (Wikipedia, citing the FY2013 DOT&E report); weapons-elevator throughput has not reached design-reference-mission rates (CRS quoting DOT&E). Range 120-160; use the low end for a realistic scenario.",
+     "min": 120,
+     "max": 160
+    },
+    "sorties_per_day_surge": {
+     "value": 270,
+     "unit": "count",
+     "min": 220,
+     "max": 270,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [
+      "wiki-ford-class",
+      "seaforces-ford",
+      "navaltech-ford-class"
+     ],
+     "note": "Design goal: 270/day surge (Wikipedia, Seaforces); Naval Technology says 220. Never demonstrated in public testing."
+    },
+    "aircraft": [
+     {
+      "platform_id": "US_FTR_FA18E",
+      "count": 44,
+      "note": "Four VFA squadrons of 10-12 F/A-18E/F"
+     },
+     {
+      "platform_id": "US_EW_EA18G",
+      "count": 7
+     },
+     {
+      "platform_id": "US_AEW_E2D",
+      "count": 5
+     },
+     {
+      "platform_id": "US_HELO_MH60S",
+      "count": 5
+     },
+     {
+      "platform_id": "US_HELO_MH60R",
+      "count": 5,
+      "note": "HSM squadron has 11; about six are detached to the strike group's escorts"
+     },
+     {
+      "platform_id": "US_COD_CMV22",
+      "count": 3
+     }
+    ],
+    "note": "Air wing is the generic current carrier air wing from Wikipedia's 'Carrier air wing' article (74-78 aircraft including the helicopters detached to escorts); squadron-level counts for Carrier Air Wing 8 on CVN-78 are an analyst assumption. This entry assumes an all-Super Hornet strike-fighter complement on CVN-78: the F-35C capability modification is documented for CVN-79 (2020 contract change) and not confirmed for CVN-78 in the sources opened. MQ-25 is not yet in any air wing per the sources read."
+   },
+   "fire_control": {
+    "area_sam_channels": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No area SAM. Self-defence only: ESSM and RAM controlled by SSDS using the Dual Band Radar; the number of simultaneous ESSM engagements is not public.",
+     "unit": "count"
+    },
+    "note": "Ship Self-Defense System (SSDS) fuses the DBR, SLQ-32 and IFF and assigns ESSM, RAM, Phalanx and decoys. A carrier relies on its escorts (Aegis destroyers/cruisers) and air wing for area defence."
+   },
+   "notes": "DOCTRINE: operates as the core of a carrier strike group with typically several Aegis destroyers (formerly one cruiser as air-defence commander); offensive power is the air wing, own weapons are last-ditch self-defence only. RELIABILITY: the new launch/recovery/ordnance systems remain the class's weak point. An early-2021 DoD report credited EMALS with 181 launches between operational mission failures against a 4,166 requirement (Wikipedia); CRS (Dec 2025), citing DOT&E, says EMALS and AAG reliability has not meaningfully improved, the ship still depends on off-ship technical support, and reliability of the two systems is 'the greatest risk' to demonstrating operational effectiveness; advanced weapons elevator throughput is below design rates (11,369 elevator runs / 8,725 launches and recoveries logged on one deployment). The Navy is weighing retrofit of a fourth AAG engine omitted to save cost. Chronic sewage-system clogging requires periodic acid flushes. An August 2026 White House memo reportedly called for deleting EMALS from future ships starting with CVN-81 (Wikipedia). SURVIVABILITY: passed full-ship shock trials June-August 2021 (about 18 t TNT charges). On 12 March 2026 a fire starting in a laundry dryer vent took many hours to contain, injured two, displaced 600+ crew; flight operations resumed two days later, and CNN later reported the fire-suppression system failed to activate. COMBAT RECORD (per Wikipedia): eastern Mediterranean presence after 7 Oct 2023; June 2025-May 2026 deployment (326 days, second-longest carrier deployment on record) including Caribbean/Venezuela operations from Nov 2025 and strike sorties against Iran in Operation Epic Fury from late Feb 2026 in the eastern Mediterranean. FORCE STRUCTURE: US law (10 USC 8062(b)) requires 11 operational carriers; CVN-79 delivery has slipped to March 2027 (AAG certification and weapons-elevator work), which is why Nimitz was extended.",
+   "sources": [
+    "crs-rs20643",
+    "navaltech-ford-class",
+    "wiki-ford-class",
+    "wiki-uss-ford",
+    "wiki-cvn79",
+    "seaforces-ford",
+    "wiki-carrier-air-wing",
+    "navy-ff-cvn"
+   ]
+  },
+  {
+   "id": "US_CVN_NIMITZ",
+   "country": "US",
+   "kind": "surface",
+   "type": "CVN",
+   "class_name": "Nimitz",
+   "nato_name": null,
+   "display_name": "Nimitz-class aircraft carrier (CVN-68)",
+   "variant_modelled": "Mid/late-production ship after RCOH or modernisation (e.g. CVN-71 to CVN-77): SPS-48E/SPS-49/SPQ-9B, 2 x ESSM, 2 x RAM, Phalanx; air wing with one F-35C squadron",
+   "role": "Nuclear-powered CATOBAR fleet carrier; the numerical backbone of the US carrier force. Embarks a carrier air wing of roughly 65-75 aircraft for strike, fleet air defence, AEW, electronic attack and ASW helicopter operations, and serves as the strike-group command ship.",
+   "status": {
+    "in_service": {
+     "value": 10,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "crs-rs20643",
+      "wiki-nimitz-class",
+      "breakingdefense-nimitz-2027"
+     ],
+     "note": "Ten hulls (CVN-68 to CVN-77) in commission at 2026-12-04. Deployable strength is lower: Nimitz (CVN-68) is in its end-of-life off-load period, John C. Stennis (CVN-74) and Harry S. Truman (CVN-75) are in refuelling and complex overhaul. Roughly seven hulls are in the operational cycle."
+    },
+    "building_or_planned": {
+     "value": 0,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "crs-rs20643"
+     ],
+     "note": "Class complete; being replaced one-for-one by the Ford class."
+    },
+    "first_commissioned": 1975,
+    "fleets": "Pacific Fleet (San Diego, Bremerton, forward-deployed Yokosuka) and Atlantic Fleet (Norfolk)",
+    "note": "USS Nimitz (CVN-68): decommissioning moved from May 2026 to March 2027 to hold the force at the statutory 11 carriers until CVN-79 delivers; she made her last deployment March-December 2025, shifted homeport to Norfolk (arrived 9 July 2026) and, per a USNI News excerpt, is not certified for national tasking. USS Harry S. Truman arrived at Newport News on 30 Sept 2026 for RCOH (to about 2031). USS John C. Stennis is listed by Wikipedia as in RCOH since 2021. In November 2026 USNI's fleet tracker showed George H.W. Bush in the 5th Fleet area and George Washington moving from 5th Fleet back to 7th Fleet."
+   },
+   "hull_names": [
+    {
+     "name": "Nimitz",
+     "pennant": "CVN-68",
+     "commissioned": 1975,
+     "homeport": "Norfolk (since July 2026)",
+     "status": "terminal off-load; decommissions March 2027"
+    },
+    {
+     "name": "Dwight D. Eisenhower",
+     "pennant": "CVN-69",
+     "commissioned": 1977,
+     "homeport": "Norfolk"
+    },
+    {
+     "name": "Carl Vinson",
+     "pennant": "CVN-70",
+     "commissioned": 1982,
+     "homeport": "San Diego"
+    },
+    {
+     "name": "Theodore Roosevelt",
+     "pennant": "CVN-71",
+     "commissioned": 1986,
+     "homeport": "San Diego"
+    },
+    {
+     "name": "Abraham Lincoln",
+     "pennant": "CVN-72",
+     "commissioned": 1989,
+     "homeport": "San Diego"
+    },
+    {
+     "name": "George Washington",
+     "pennant": "CVN-73",
+     "commissioned": 1992,
+     "homeport": "Yokosuka, Japan"
+    },
+    {
+     "name": "John C. Stennis",
+     "pennant": "CVN-74",
+     "commissioned": 1995,
+     "homeport": "Norfolk",
+     "status": "RCOH at Newport News since 2021"
+    },
+    {
+     "name": "Harry S. Truman",
+     "pennant": "CVN-75",
+     "commissioned": 1998,
+     "homeport": "Norfolk",
+     "status": "RCOH at Newport News from 30 Sept 2026"
+    },
+    {
+     "name": "Ronald Reagan",
+     "pennant": "CVN-76",
+     "commissioned": 2003,
+     "homeport": "Bremerton"
+    },
+    {
+     "name": "George H. W. Bush",
+     "pennant": "CVN-77",
+     "commissioned": 2009,
+     "homeport": "Norfolk"
+    }
+   ],
+   "dimensions": {
+    "length_m": {
+     "value": 332.8,
+     "unit": "m",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "fas-cvn68",
+      "navaltech-nimitz",
+      "wiki-nimitz-class",
+      "seaforces-nimitz"
+     ],
+     "note": "1,092 ft overall; waterline length 317 m (1,040 ft)."
+    },
+    "beam_m": {
+     "value": 40.8,
+     "unit": "m",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "fas-cvn68",
+      "navaltech-nimitz",
+      "wiki-nimitz-class"
+     ],
+     "note": "Waterline beam, 134 ft."
+    },
+    "flight_deck_width_m": {
+     "value": 76.8,
+     "unit": "m",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "fas-cvn68",
+      "navaltech-nimitz",
+      "wiki-nimitz-class"
+     ],
+     "note": "252 ft; Naval Technology rounds to 77 m."
+    },
+    "draft_m": {
+     "value": 11.3,
+     "unit": "m",
+     "min": 11.3,
+     "max": 12.5,
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "wiki-nimitz-class",
+      "seaforces-nimitz"
+     ],
+     "note": "37 ft maximum navigational draft; 41 ft (12.5 m) draft limit."
+    },
+    "displacement_full_t": {
+     "value": 101600,
+     "unit": "t",
+     "min": 98550,
+     "max": 106280,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-cvn68",
+      "wiki-nimitz-class",
+      "navaltech-nimitz",
+      "seaforces-nimitz"
+     ],
+     "note": "Converted to metric tonnes (1 long ton = 1.016 t). Varies by ship and source: about 97,000 long tons = 98,550 t (FAS, early ships); 100,000-104,600 long tons = 101,600-106,280 t (Wikipedia); 102,000 t for CVN-72 to 76 (Naval Technology). Value is the common 'about 100,000 tons' figure in long tons, converted."
+    },
+    "mast_height_m": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No reliable published masthead-height-above-waterline figure found in the sources opened.",
+     "unit": "m"
+    }
+   },
+   "performance": {
+    "max_speed_kn": {
+     "value": 30,
+     "unit": "kn",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "fas-cvn68",
+      "navaltech-nimitz",
+      "wiki-nimitz-class"
+     ],
+     "note": "Officially '30+ knots'; true maximum not public."
+    },
+    "cruise_speed_kn": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No public figure.",
+     "unit": "kn"
+    },
+    "range_nm": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Effectively unlimited (nuclear); FAS notes about 90 days of provisions and ~3 million US gallons of aviation/escort fuel.",
+     "unit": "nm"
+    },
+    "propulsion": "2 x Westinghouse A4W pressurised-water reactors, 4 steam turbines, 4 shafts, 260,000 shp (about 194 MW)"
+   },
+   "crew": {
+    "value": 5680,
+    "unit": "count",
+    "min": 5000,
+    "max": 6050,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "fas-cvn68",
+     "navaltech-nimitz",
+     "wiki-nimitz-class",
+     "seaforces-nimitz"
+    ],
+    "note": "Ship's company 3,200 (FAS) / 3,184 (Naval Technology) / 3,532 (Wikipedia infobox) plus air wing 2,480 (FAS, Wikipedia) to 2,800 (Naval Technology) and ~70 flag staff. Wikipedia's text gives 5,000-5,200 total with a modern air wing."
+   },
+   "signature": {
+    "rcs_class": "very_large",
+    "rcs_basis": "Analyst judgement: 100,000-ton flat-deck hull, large island with numerous rotating antennas, parked air wing. No signature reduction measures of note; no public RCS figure.",
+    "acoustic_class": "noisy",
+    "acoustic_basis": "Analyst judgement, not sourced: four-shaft steam plant routinely run at high speed for flight operations."
+   },
+   "sensors": [
+    {
+     "sensor_id": "US_RADAR_SPS48",
+     "count": 1,
+     "note": "AN/SPS-48E 3-D air search (E/F band)"
+    },
+    {
+     "sensor_id": "US_RADAR_SPS49",
+     "count": 1,
+     "note": "AN/SPS-49(V)5 2-D long-range air search"
+    },
+    {
+     "sensor_id": "US_RADAR_SPQ9B",
+     "count": 1,
+     "note": "AN/SPQ-9B horizon search / target acquisition; procured for all ten hulls after cancellation of AN/SPS-74 (Naval Technology)"
+    },
+    {
+     "sensor_id": "US_RADAR_SPS67",
+     "count": 1,
+     "note": "AN/SPS-67(V) surface search (Naval Technology)"
+    },
+    {
+     "sensor_id": "US_ESM_SLQ32",
+     "count": 1,
+     "note": "AN/SLQ-32(V)4 / SLQ-32A(V)4 on carriers per FAS and Wikipedia (the roster entry describes the (V)6 receive side)"
+    }
+   ],
+   "armament": [
+    {
+     "weapon_id": "US_SAM_ESSM",
+     "launcher": "Mk 29 8-cell trainable launchers (Mk 57 NATO Sea Sparrow system), RIM-162 ESSM replacing RIM-7P",
+     "rounds": {
+      "value": 16,
+      "unit": "count",
+      "min": 16,
+      "max": 24,
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "wiki-nimitz-class",
+       "navaltech-nimitz",
+       "wiki-uss-truman",
+       "seaforces-nimitz"
+      ],
+      "note": "2 launchers on ships fitted with RAM (one Sea Sparrow launcher and one Phalanx were landed to fit RAM); 3 launchers (24 rounds) on unmodified ships. Ronald Reagan was built without Sea Sparrow launchers per Wikipedia."
+     }
+    },
+    {
+     "weapon_id": "US_SAM_RAM",
+     "launcher": "2 x Mk 49 21-cell launchers",
+     "rounds": {
+      "value": 42,
+      "unit": "count",
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "wiki-nimitz-class",
+       "navaltech-nimitz",
+       "wiki-uss-truman"
+      ],
+      "note": "Fitted progressively (Stennis first, 2005) and to others during RCOH."
+     }
+    },
+    {
+     "weapon_id": "US_CIWS_PHALANX",
+     "launcher": "Mk 15 Phalanx mounts",
+     "mounts": {
+      "value": 3,
+      "unit": "count",
+      "min": 2,
+      "max": 4,
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "wiki-nimitz-class",
+       "navaltech-nimitz",
+       "fas-cvn68",
+       "wiki-uss-nimitz",
+       "wiki-uss-truman"
+      ],
+      "note": "Varies by hull: class infobox 3-4, Nimitz 2, Truman 3; Ronald Reagan built without Phalanx (RAM instead)."
+     }
+    },
+    {
+     "weapon_id": "US_GUN_MK38",
+     "launcher": "Mk 38 25 mm mounts",
+     "mounts": {
+      "value": 4,
+      "unit": "count",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "wiki-uss-nimitz"
+      ],
+      "note": "Four on USS Nimitz plus .50-cal mounts; count for other hulls not confirmed."
+     }
+    },
+    {
+     "weapon_id": "US_DECOY_SRBOC",
+     "launcher": "4 x Mk 36 SRBOC six-barrel launchers",
+     "note": "Naval Technology"
+    },
+    {
+     "weapon_id": "US_DECOY_NIXIE",
+     "launcher": "AN/SLQ-25A Nixie towed torpedo decoy",
+     "note": ""
+    },
+    {
+     "weapon_id": "US_ECM_SLQ32",
+     "launcher": "AN/SLQ-32(V)4",
+     "note": ""
+    }
+   ],
+   "aviation": {
+    "hangar": "Single hangar deck divided into three fire bays; four deck-edge aircraft elevators",
+    "catapults": {
+     "value": 4,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "fas-cvn68",
+      "navaltech-nimitz",
+      "wiki-nimitz-class"
+     ],
+     "note": "Four steam catapults."
+    },
+    "aircraft_elevators": {
+     "value": 4,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "fas-cvn68",
+      "navaltech-nimitz",
+      "wiki-nimitz-class"
+     ]
+    },
+    "recovery": "Four arresting wires (three on Ronald Reagan and George H. W. Bush)",
+    "aircraft_capacity": {
+     "value": 85,
+     "unit": "count",
+     "min": 64,
+     "max": 90,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-cvn68",
+      "wiki-nimitz-class",
+      "navaltech-nimitz",
+      "seaforces-nimitz"
+     ],
+     "note": "Design capacity 85 (FAS) / 85-90 (Wikipedia) / up to 82 (Naval Technology); Seaforces gives a typical embarked load of 64 and the current air wing is 74-78 aircraft including helicopters detached to escorts."
+    },
+    "sorties_per_day_sustained": {
+     "value": 120,
+     "unit": "count",
+     "min": 120,
+     "max": 140,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [
+      "wiki-ford-class",
+      "navaltech-ford-class"
+     ],
+     "note": "120/day sustained (DOT&E comparison figure quoted by Wikipedia); Naval Technology's Ford page quotes 140/day for the Nimitz class."
+    },
+    "sorties_per_day_surge": {
+     "value": 240,
+     "unit": "count",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [
+      "wiki-ford-class"
+     ],
+     "note": "Surge figure quoted by Wikipedia from DOT&E comparison with the Ford class."
+    },
+    "aircraft": [
+     {
+      "platform_id": "US_FTR_FA18E",
+      "count": 34,
+      "note": "Three VFA squadrons of 10-12 F/A-18E/F (four squadrons, ~44, in wings without F-35C)"
+     },
+     {
+      "platform_id": "US_FTR_F35C",
+      "count": 10,
+      "note": "One squadron in F-35C-equipped wings; may grow to 14"
+     },
+     {
+      "platform_id": "US_EW_EA18G",
+      "count": 7
+     },
+     {
+      "platform_id": "US_AEW_E2D",
+      "count": 5
+     },
+     {
+      "platform_id": "US_HELO_MH60S",
+      "count": 5
+     },
+     {
+      "platform_id": "US_HELO_MH60R",
+      "count": 5,
+      "note": "HSM squadron has 11; about six detached to escorts"
+     },
+     {
+      "platform_id": "US_COD_CMV22",
+      "count": 3
+     }
+    ],
+    "note": "Composition is the generic current air wing from Wikipedia's 'Carrier air wing' article; exact squadron sizes per ship and deployment vary and the per-type counts here are an analyst assumption within the quoted ranges. MQ-25 (US_UAV_MQ25) is not yet embarked operationally per the sources read."
+   },
+   "fire_control": {
+    "area_sam_channels": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No area SAM; self-defence only.",
+     "unit": "count"
+    },
+    "essm_illuminators": {
+     "value": 4,
+     "unit": "count",
+     "min": 3,
+     "max": 4,
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "wiki-nimitz-class",
+      "fas-cvn68",
+      "navaltech-nimitz",
+      "seaforces-nimitz"
+     ],
+     "note": "Wikipedia and Seaforces list 4 x Mk 91 guidance systems / 4 x Mk 95 radars; FAS and Naval Technology list 3 x Mk 91. One CW illuminator channel per director for semi-active Sea Sparrow/ESSM Block 1."
+    },
+    "note": "Self-defence weapons are tied together by SSDS Mk 2 (fitted to Nimitz, Reagan and Stennis per Naval Technology; others ACDS when that page was written). Area defence comes from escorts and the air wing."
+   },
+   "notes": "DOCTRINE: centre of a carrier strike group; offensive capability is entirely the air wing. Sustained sortie rate about 120/day, surging to about 240. PROTECTION: Wikipedia cites 2.5 in (64 mm) Kevlar over vital spaces; side-protection details are not public. COMBAT RECORD (recent): Truman's Sept 2024-June 2025 deployment flew strikes on the Houthis from 21 Dec 2024 and a 27-aircraft strike on ISIS-Somalia on 1 Feb 2025; the ship was attacked repeatedly by Houthi ballistic missiles, cruise missiles and drones in 2025 (no hits are reported), and lost an F/A-18F to friendly fire from USS Gettysburg (22 Dec 2024), an F/A-18E overboard during an evasive turn (28 Apr 2025) and another to an arresting-gear failure (6 May 2025), and collided with the merchant ship Besiktas-M off Port Said (12 Feb 2025). These incidents are useful calibration for carrier vulnerability to saturation harassment and crew fatigue rather than to hits. AVAILABILITY: with one ship retiring and two in RCOH, plan on about seven Nimitz hulls plus Ford in the deployment cycle; roughly a third deployed at any time is an analyst rule of thumb, not a sourced figure. Each RCOH takes four to five-plus years.",
+   "sources": [
+    "crs-rs20643",
+    "fas-cvn68",
+    "navaltech-nimitz",
+    "wiki-nimitz-class",
+    "wiki-uss-nimitz",
+    "wiki-uss-truman",
+    "seaforces-nimitz",
+    "wiki-carrier-air-wing",
+    "breakingdefense-nimitz-2027",
+    "usni-nimitz-extension-2026",
+    "usni-fleet-tracker-2026-11-09",
+    "usni-fleet-tracker-2026-11-23",
+    "wiki-ford-class",
+    "navaltech-ford-class"
+   ]
+  },
+  {
+   "id": "US_LHA_AMERICA",
+   "country": "US",
+   "kind": "surface",
+   "type": "LHA",
+   "class_name": "America",
+   "nato_name": null,
+   "display_name": "America-class amphibious assault ship (LHA-6)",
+   "variant_modelled": "Flight 0 (LHA-6 America, LHA-7 Tripoli): aviation-centric, no well deck",
+   "role": "Big-deck amphibious assault ship and flagship of an amphibious ready group, carrying the aviation combat element of a Marine Expeditionary Unit (F-35B, MV-22B, CH-53, AH-1Z/UH-1Y). The two Flight 0 ships have no well deck and trade it for a larger hangar, more aviation fuel, parts and ordnance, so they can also operate as a light 'Lightning carrier' with about 20 F-35B.",
+   "status": {
+    "in_service": {
+     "value": 2,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "crs-r43543",
+      "wiki-america-class",
+      "navaltech-america"
+     ],
+     "note": "LHA-6 America and LHA-7 Tripoli. CRS counts 9 LHA/LHD big decks at the start of FY2026 (7 Wasp + 2 America)."
+    },
+    "building_or_planned": {
+     "value": 3,
+     "unit": "count",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "crs-r43543",
+      "wiki-america-class",
+      "wiki-lha8"
+     ],
+     "note": "Flight I ships with a well deck: LHA-8 Bougainville (launched 2023, fitting out, delivery slipped to about July 2027), LHA-9 Fallujah (building, about 2031), LHA-10 Helmand Province (contract modification announced Sept 2024)."
+    },
+    "first_commissioned": 2014,
+    "fleets": "Pacific Fleet: America at San Diego; Tripoli forward-deployed at Sasebo, Japan (replaced America there in 2025)",
+    "note": "Tripoli arrived in the CENTCOM area on 28 March 2026 with the 31st MEU and about 20 F-35B for Operation Epic Fury (Wikipedia)."
+   },
+   "hull_names": [
+    {
+     "name": "America",
+     "pennant": "LHA-6",
+     "commissioned": 2014,
+     "homeport": "San Diego",
+     "flight": "0"
+    },
+    {
+     "name": "Tripoli",
+     "pennant": "LHA-7",
+     "commissioned": 2020,
+     "homeport": "Sasebo, Japan",
+     "flight": "0"
+    },
+    {
+     "name": "Bougainville",
+     "pennant": "LHA-8",
+     "status": "fitting out; delivery about July 2027",
+     "flight": "I"
+    },
+    {
+     "name": "Fallujah",
+     "pennant": "LHA-9",
+     "status": "building",
+     "flight": "I"
+    },
+    {
+     "name": "Helmand Province",
+     "pennant": "LHA-10",
+     "status": "authorised",
+     "flight": "I"
+    }
+   ],
+   "dimensions": {
+    "length_m": {
+     "value": 257.2,
+     "unit": "m",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navaltech-america",
+      "wiki-america-class",
+      "seaforces-america"
+     ],
+     "note": "844 ft."
+    },
+    "beam_m": {
+     "value": 32.3,
+     "unit": "m",
+     "min": 32,
+     "max": 32.3,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navaltech-america",
+      "wiki-america-class"
+     ],
+     "note": "106 ft; 32.3 m (Naval Technology), 32 m (Wikipedia)."
+    },
+    "draft_m": {
+     "value": 7.9,
+     "unit": "m",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "wiki-lha7",
+      "seaforces-america"
+     ],
+     "note": "26 ft; only secondary aggregators state it."
+    },
+    "displacement_full_t": {
+     "value": 45693,
+     "unit": "t",
+     "min": 44971,
+     "max": 45693,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "wiki-america-class",
+      "navaltech-america",
+      "seaforces-america"
+     ],
+     "note": "44,971 long tons full load = 45,693 metric tons (Wikipedia, Seaforces). Naval Technology prints '44,971 t', i.e. the same long-ton figure."
+    },
+    "mast_height_m": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No reliable published figure found.",
+     "unit": "m"
+    }
+   },
+   "performance": {
+    "max_speed_kn": {
+     "value": 22,
+     "unit": "kn",
+     "min": 20,
+     "max": 22,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navaltech-america",
+      "wiki-lha7",
+      "wiki-america-class"
+     ],
+     "note": "Officially 'more than 20 knots'; 22+ kn per Naval Technology's propulsion text and Wikipedia ship articles."
+    },
+    "cruise_speed_kn": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No public figure; the 5,000 hp auxiliary propulsion motors are used for low-speed, fuel-efficient transit.",
+     "unit": "kn"
+    },
+    "range_nm": {
+     "value": 9500,
+     "unit": "nm",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "navaltech-america"
+     ],
+     "note": "Naval Technology gives '9,500 miles' with no speed stated; treat as approximate (the Wasp class is quoted at 9,500 nm at 18 kn)."
+    },
+    "propulsion": "Hybrid: 2 x GE LM2500+ gas turbines (about 35,000 shp each, 70,000 shp total) on 2 shafts, plus 2 x 5,000 hp auxiliary propulsion motors fed from the ship's electrical system"
+   },
+   "crew": {
+    "value": 1059,
+    "unit": "count",
+    "min": 1059,
+    "max": 1204,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-america-class",
+     "seaforces-america",
+     "navaltech-america",
+     "wiki-lha7"
+    ],
+    "note": "65 officers + 994 enlisted (Wikipedia class article, Seaforces); 1,204 (102 + 1,102) per Naval Technology and Wikipedia's Tripoli article. Excludes the landing force."
+   },
+   "troops": {
+    "value": 1687,
+    "unit": "count",
+    "min": 1687,
+    "max": 1871,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-america-class",
+     "seaforces-america",
+     "navaltech-america"
+    ],
+    "note": "1,687 Marines plus 184 surge (1,871 total, the figure Naval Technology quotes)."
+   },
+   "signature": {
+    "rcs_class": "very_large",
+    "rcs_basis": "Analyst judgement: 45,000-ton flat-deck ship with slab sides and a conventional island; no signature-reduction claims in the sources.",
+    "acoustic_class": "average",
+    "acoustic_basis": "Analyst judgement, not sourced: gas-turbine / electric auxiliary drive is quieter than the Wasp steam plant at low speed; no public data."
+   },
+   "sensors": [
+    {
+     "sensor_id": "US_RADAR_SPS48",
+     "count": 1,
+     "note": "AN/SPS-48E/G 3-D air search on LHA-6 and LHA-7 (Wikipedia gives 48G in the class article and 48E for Tripoli)"
+    },
+    {
+     "sensor_id": "US_RADAR_SPS49",
+     "count": 1,
+     "note": "AN/SPS-49 2-D air search (class article)"
+    },
+    {
+     "sensor_id": "US_RADAR_SPQ9B",
+     "count": 1,
+     "note": "AN/SPQ-9B horizon search / fire control"
+    },
+    {
+     "sensor_id": "US_ESM_SLQ32",
+     "count": 1,
+     "note": "AN/SLQ-32B(V)2"
+    },
+    {
+     "sensor_id": "US_DATALINK_CEC",
+     "count": 1,
+     "note": "AN/USG-2 Cooperative Engagement Capability; SSDS Mk 2 combat system"
+    }
+   ],
+   "sensors_other_hulls_note": "LHA-8 Bougainville and later replace SPS-48/SPS-49 with AN/SPY-6(V)2 EASR (roster id US_RADAR_SPY6V2) and have a smaller island.",
+   "armament": [
+    {
+     "weapon_id": "US_SAM_ESSM",
+     "launcher": "2 x Mk 29 8-cell trainable launchers",
+     "rounds": {
+      "value": 16,
+      "unit": "count",
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "navaltech-america",
+       "wiki-america-class",
+       "seaforces-america"
+      ],
+      "note": "2 x 8 ready rounds."
+     }
+    },
+    {
+     "weapon_id": "US_SAM_RAM",
+     "launcher": "2 x Mk 49 21-cell launchers",
+     "rounds": {
+      "value": 42,
+      "unit": "count",
+      "confidence": "medium",
+      "estimate": true,
+      "sources": [
+       "navaltech-america",
+       "wiki-america-class",
+       "seaforces-america"
+      ],
+      "note": "Two launchers are confirmed by all three sources; the 21-rounds-per-launcher figure is the standard Mk 49 capacity quoted for the carriers, applied here."
+     }
+    },
+    {
+     "weapon_id": "US_CIWS_PHALANX",
+     "launcher": "Mk 15 Phalanx mounts",
+     "mounts": {
+      "value": 2,
+      "unit": "count",
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "navaltech-america",
+       "wiki-america-class",
+       "seaforces-america"
+      ]
+     }
+    },
+    {
+     "weapon_id": "US_GUN_MK38",
+     "launcher": "Mk 38 Mod 2 25 mm mounts",
+     "mounts": {
+      "value": 3,
+      "unit": "count",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "wiki-america-class",
+       "seaforces-america"
+      ],
+      "note": "Plus seven twin .50-cal mounts (all sources). The LHA-7/LHA-8 infoboxes omit the Mk 38."
+     }
+    },
+    {
+     "weapon_id": "US_DECOY_NULKA",
+     "launcher": "2 x Mk 53 Nulka launchers",
+     "note": ""
+    },
+    {
+     "weapon_id": "US_ECM_SLQ32",
+     "launcher": "AN/SLQ-32B(V)2",
+     "note": ""
+    }
+   ],
+   "aviation": {
+    "hangar": "Enlarged hangar with two high-bay maintenance areas (in the space a well deck would occupy), increased aviation fuel and stores. No well deck and no landing craft on Flight 0.",
+    "well_deck": "None on LHA-6/7. Flight I (LHA-8 onward) restores a well deck (Wikipedia's LHA-8 infobox: 4 LCAC or 1 LCU; treat as unconfirmed) at the cost of hangar and medical space.",
+    "aircraft": [
+     {
+      "platform_id": "US_TILT_MV22B",
+      "count": 12
+     },
+     {
+      "platform_id": "US_FTR_F35B",
+      "count": 6
+     },
+     {
+      "platform_id": "US_HELO_CH53K",
+      "count": 4,
+      "note": "CH-53E until replaced by CH-53K"
+     },
+     {
+      "platform_id": "US_HELO_AH1Z",
+      "count": 4
+     },
+     {
+      "platform_id": "US_HELO_UH1Y",
+      "count": 3
+     },
+     {
+      "platform_id": "US_HELO_MH60S",
+      "count": 2
+     }
+    ],
+    "alternate_loadouts": [
+     {
+      "name": "Lightning carrier",
+      "aircraft": [
+       {
+        "platform_id": "US_FTR_F35B",
+        "count": 20
+       },
+       {
+        "platform_id": "US_HELO_MH60S",
+        "count": 2
+       }
+      ],
+      "basis": "Tripoli embarked 20 F-35B in a 2022 concept test and deployed to CENTCOM in March 2026 with about 20 F-35B plus MV-22B and MH-60S (Wikipedia); Wikipedia's class article gives a capacity of about 20-25 jets. Helicopter count is an analyst assumption."
+     }
+    ],
+    "note": "Standard mix is the 'expected' MEU aviation combat element given by Naval Technology and Wikipedia (12 MV-22B, 6 F-35B, 4 CH-53K, 7 AH-1Z/UH-1Y, 2 MH-60S); actual mixes vary by deployment. STOVL/rotary only: no catapults, arresting gear or ski-jump. Sources still list AV-8B, which is leaving service."
+   },
+   "fire_control": {
+    "area_sam_channels": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No area SAM; ESSM/RAM/Phalanx self-defence under SSDS Mk 2 with CEC.",
+     "unit": "count"
+    },
+    "note": "SSDS fuses the radars, SLQ-32 and IFF to engage sea-skimming subsonic and supersonic ASCMs with ESSM, RAM, Phalanx and decoys (Naval Technology). Relies on escorts for area defence."
+   },
+   "notes": "DOCTRINE: flagship of a three-ship amphibious ready group (with an LPD and an LSD/LPD) carrying a ~2,200-Marine MEU; alternatively a light carrier with ~20 F-35B for sea control or to supplement a CVN. Flight 0 ships cannot launch landing craft, so surface assault must come from the ARG's other ships. LIMITATIONS (analyst observations): no catapults, so no fixed-wing AEW or tanker aircraft; sortie generation far below a CVN's; DOT&E has recommended study of aviation space and supplemental crewing for F-35B-heavy air wings and notes no operational-test data yet for the Flight I design (CRS). LHA-6/7 had to be retrofitted to sustain daily F-35B operations; LHA-8 is the first built with the redesigned, stronger main deck (Wikipedia). COMBAT RECORD: on 19 April 2026, during the US blockade of Iran, Tripoli and the destroyer USS Spruance disabled the Iranian-flagged MV Touska, which embarked Marines then boarded (Wikipedia). AVAILABILITY: the amphibious force as a whole has had poor readiness (CRS cites 41-50% in 2025 against an 80% goal), though the two America-class ships are the newest big decks.",
+   "sources": [
+    "crs-r43543",
+    "navaltech-america",
+    "wiki-america-class",
+    "wiki-lha7",
+    "wiki-lha8",
+    "seaforces-america",
+    "gao-25-106728"
+   ]
+  },
+  {
+   "id": "US_LHD_WASP",
+   "country": "US",
+   "kind": "surface",
+   "type": "LHD",
+   "class_name": "Wasp",
+   "nato_name": null,
+   "display_name": "Wasp-class amphibious assault ship (LHD-1)",
+   "variant_modelled": "LHD-1 to LHD-7 steam ships as modernised for F-35B / MV-22B (LHD-8 Makin Island differs in propulsion)",
+   "role": "Big-deck amphibious assault ship with a well deck: lands a Marine Expeditionary Unit by helicopter/tiltrotor and by landing craft (3 LCAC), provides STOVL close air support (F-35B/AV-8B), a 600-bed hospital and ARG command facilities. Can be re-roled as a light sea-control carrier with about 20 STOVL jets.",
+   "status": {
+    "in_service": {
+     "value": 7,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "crs-r43543",
+      "wiki-wasp-class"
+     ],
+     "note": "LHD-1 to 5, 7 and 8. Bonhomme Richard (LHD-6) was gutted by fire at San Diego on 12 July 2020 and decommissioned in April 2021. CRS counts 9 LHA/LHD big decks at the start of FY2026 (7 Wasp + 2 America)."
+    },
+    "building_or_planned": {
+     "value": 0,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "crs-r43543"
+     ],
+     "note": "Class complete; being replaced by America-class Flight I ships."
+    },
+    "first_commissioned": 1989,
+    "fleets": "Atlantic Fleet (Norfolk: Wasp, Kearsarge, Bataan, Iwo Jima) and Pacific Fleet (San Diego: Essex, Boxer, Makin Island)",
+    "note": "Material condition is the class's main problem: GAO found half the amphibious fleet in poor condition as of March 2024 and not on track to reach expected service life, with ships unavailable for years at a time; CRS cites 2025 amphibious readiness of 41-50%. A USNI fleet-tracker excerpt places USS Boxer in the Indian Ocean in mid-November 2026."
+   },
+   "hull_names": [
+    {
+     "name": "Wasp",
+     "pennant": "LHD-1",
+     "commissioned": 1989,
+     "homeport": "Norfolk"
+    },
+    {
+     "name": "Essex",
+     "pennant": "LHD-2",
+     "commissioned": 1992,
+     "homeport": "San Diego"
+    },
+    {
+     "name": "Kearsarge",
+     "pennant": "LHD-3",
+     "commissioned": 1993,
+     "homeport": "Norfolk"
+    },
+    {
+     "name": "Boxer",
+     "pennant": "LHD-4",
+     "commissioned": 1995,
+     "homeport": "San Diego"
+    },
+    {
+     "name": "Bataan",
+     "pennant": "LHD-5",
+     "commissioned": 1997,
+     "homeport": "Norfolk"
+    },
+    {
+     "name": "Iwo Jima",
+     "pennant": "LHD-7",
+     "commissioned": 2001,
+     "homeport": "Norfolk"
+    },
+    {
+     "name": "Makin Island",
+     "pennant": "LHD-8",
+     "commissioned": 2009,
+     "homeport": "San Diego",
+     "note": "gas turbine / electric hybrid propulsion"
+    }
+   ],
+   "dimensions": {
+    "length_m": {
+     "value": 257,
+     "unit": "m",
+     "min": 253.2,
+     "max": 260.7,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-lhd1",
+      "wiki-wasp-class",
+      "navaltech-wasp",
+      "seaforces-wasp"
+     ],
+     "note": "843-844 ft (257 m) overall per FAS and Wikipedia infobox; FAS/Wikipedia text also print 253.2 m (831 ft); Naval Technology gives 260.7 m."
+    },
+    "beam_m": {
+     "value": 32,
+     "unit": "m",
+     "min": 31.8,
+     "max": 32.3,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-lhd1",
+      "wiki-wasp-class",
+      "navaltech-wasp"
+     ],
+     "note": "104-106 ft at the waterline (31.8 m Wikipedia, 32.3 m Naval Technology/FAS 106 ft). About 61 m (200 ft) across with deck-edge elevators extended (FAS); flight deck 819 x 112 ft per Naval Technology."
+    },
+    "draft_m": {
+     "value": 8.1,
+     "unit": "m",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-lhd1",
+      "wiki-wasp-class"
+     ],
+     "note": "27 ft full load; about 36 ft at the stern when ballasted down for well-deck operations (FAS)."
+    },
+    "displacement_full_t": {
+     "value": 41150,
+     "unit": "t",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-lhd1",
+      "wiki-wasp-class",
+      "seaforces-wasp"
+     ],
+     "note": "About 40,500 long tons full load = 41,150 metric tons."
+    },
+    "mast_height_m": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No reliable published figure found.",
+     "unit": "m"
+    }
+   },
+   "performance": {
+    "max_speed_kn": {
+     "value": 22,
+     "unit": "kn",
+     "min": 20,
+     "max": 22,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "wiki-wasp-class",
+      "seaforces-wasp",
+      "fas-lhd1",
+      "navaltech-wasp"
+     ],
+     "note": "22 kn (Wikipedia, Seaforces); officially '20+ knots' (FAS); Naval Technology gives 20 kn."
+    },
+    "cruise_speed_kn": {
+     "value": 18,
+     "unit": "kn",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "wiki-wasp-class",
+      "seaforces-wasp"
+     ],
+     "note": "Speed at which the 9,500 nm range is quoted."
+    },
+    "range_nm": {
+     "value": 9500,
+     "unit": "nm",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "wiki-wasp-class",
+      "seaforces-wasp"
+     ],
+     "note": "9,500 nm at 18 kn; only secondary aggregators state it."
+    },
+    "propulsion": "LHD-1 to 7: 2 boilers (600 psi), 2 geared steam turbines, 2 shafts, 70,000 shp. LHD-8 Makin Island: 2 x GE LM2500+ gas turbines (about 35,000 shp each) with diesel-generator-fed electric auxiliary propulsion motors (the hybrid plant later used in the America class)."
+   },
+   "crew": {
+    "value": 1070,
+    "unit": "count",
+    "min": 1070,
+    "max": 1208,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-wasp-class",
+     "seaforces-wasp",
+     "fas-lhd1"
+    ],
+    "note": "66 officers + 1,004 enlisted (Wikipedia/Seaforces); FAS gives 104 officers + 1,004 enlisted; Wikipedia text gives 1,208. Excludes the landing force."
+   },
+   "troops": {
+    "value": 1687,
+    "unit": "count",
+    "min": 1687,
+    "max": 2000,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-wasp-class",
+     "seaforces-wasp",
+     "fas-lhd1",
+     "navaltech-wasp"
+    ],
+    "note": "1,687 plus 184 surge (Wikipedia); FAS gives a Marine detachment of 1,894; Naval Technology says about 2,000."
+   },
+   "signature": {
+    "rcs_class": "very_large",
+    "rcs_basis": "Analyst judgement: 41,000-ton slab-sided flat-deck ship with a large conventional island and lattice masts; no signature reduction.",
+    "acoustic_class": "noisy",
+    "acoustic_basis": "Analyst judgement, not sourced: 600-psi steam plant on LHD-1 to 7; Makin Island's gas turbine / electric plant should be somewhat quieter at low speed."
+   },
+   "sensors": [
+    {
+     "sensor_id": "US_RADAR_SPS48",
+     "count": 1,
+     "note": "AN/SPS-48E 3-D air search"
+    },
+    {
+     "sensor_id": "US_RADAR_SPS49",
+     "count": 1,
+     "note": "AN/SPS-49(V)9 (Naval Technology) / (V)7 (FAS) 2-D air search"
+    },
+    {
+     "sensor_id": "US_RADAR_SPS67",
+     "count": 1,
+     "note": "AN/SPS-67 surface search"
+    },
+    {
+     "sensor_id": "US_ESM_SLQ32",
+     "count": 1,
+     "note": "AN/SLQ-32(V)3 per FAS; current variant by hull not confirmed"
+    }
+   ],
+   "sensors_note": "Also Mk 23 Target Acquisition System (tracks up to 54 targets per Naval Technology), SPN-35/SPN-43 air traffic control radars. Later upgrades (e.g. SPQ-9B, CEC, SSDS Mk 2) are widely reported but were not confirmed hull-by-hull in the sources opened for this entry, so they are not listed.",
+   "armament": [
+    {
+     "weapon_id": "US_SAM_ESSM",
+     "launcher": "2 x Mk 29 8-cell trainable launchers (NATO Sea Sparrow system, Mk 91 fire control)",
+     "rounds": {
+      "value": 16,
+      "unit": "count",
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "dvids-essex-essm-2022",
+       "fas-lhd1",
+       "navaltech-wasp",
+       "wiki-wasp-class",
+       "seaforces-wasp"
+      ],
+      "note": "2 x 8 ready rounds in the two Mk 29 launchers (count supported by all sources). Missile type is mixed: FAS, Naval Technology, Wikipedia and Seaforces describe RIM-7 Sea Sparrow, and Kearsarge fired a RIM-7P in a 2018 exercise (per Navy news as excerpted in search results), but a Navy/DVIDS photo of 22 Feb 2022 shows a RIM-162D (ESSM Block 1) being unloaded from the NATO Sea Sparrow launcher on USS Essex (LHD 2). ESSM Block 1 is therefore carried on at least some LHDs; the hull-by-hull mix is not public. Model ESSM Block 1 (semi-active, Mk 91 illumination) or RIM-7P if strict."
+     }
+    },
+    {
+     "weapon_id": "US_SAM_RAM",
+     "launcher": "2 x Mk 49 21-cell launchers",
+     "rounds": {
+      "value": 42,
+      "unit": "count",
+      "confidence": "medium",
+      "estimate": true,
+      "sources": [
+       "navaltech-wasp",
+       "wiki-wasp-class",
+       "seaforces-wasp"
+      ],
+      "note": "Two launchers confirmed; 21 rounds per launcher is the standard Mk 49 capacity, applied here."
+     }
+    },
+    {
+     "weapon_id": "US_CIWS_PHALANX",
+     "launcher": "Mk 15 Phalanx mounts (3 on LHD-1 to 4, 2 on LHD-5 to 8)",
+     "mounts": {
+      "value": 3,
+      "unit": "count",
+      "min": 2,
+      "max": 3,
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "wiki-wasp-class",
+       "seaforces-wasp",
+       "navaltech-wasp",
+       "fas-lhd1"
+      ],
+      "note": "3 on LHD-1 to 4 (Wasp, Essex, Kearsarge, Boxer: FAS, Wikipedia), which are four of the six ships in the variant modelled (LHD-1 to 7); 2 on LHD-5 to 8 (Bataan, Iwo Jima, Makin Island). Naval Technology gives two. Use 2 for LHD-5 and later."
+     }
+    },
+    {
+     "weapon_id": "US_GUN_MK38",
+     "launcher": "Mk 38 25 mm mounts (4 on LHD-1 to 4, 3 on LHD-5 to 8)",
+     "mounts": {
+      "value": 4,
+      "unit": "count",
+      "min": 3,
+      "max": 4,
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "wiki-wasp-class",
+       "seaforces-wasp",
+       "navaltech-wasp"
+      ],
+      "note": "4 on LHD-1 to 4, 3 on LHD-5 to 8 (Wikipedia); value is for the LHD-1 to 4 ships, the majority of the variant modelled. Plus four .50-cal."
+     }
+    },
+    {
+     "weapon_id": "US_DECOY_SRBOC",
+     "launcher": "4-6 x Mk 36 SRBOC launchers",
+     "note": "Naval Technology gives six"
+    },
+    {
+     "weapon_id": "US_DECOY_NIXIE",
+     "launcher": "AN/SLQ-25 Nixie towed torpedo decoy",
+     "note": ""
+    },
+    {
+     "weapon_id": "US_ECM_SLQ32",
+     "launcher": "AN/SLQ-32(V)3",
+     "note": ""
+    }
+   ],
+   "aviation": {
+    "hangar": "Hangar deck with two deck-edge aircraft elevators (75,000 lb each); nine helicopter landing spots",
+    "well_deck": "267 x 50 ft (81 x 15 m) well deck: 3 LCAC, or 2 LCU, or 12 LCM; up to 61 AAV-size vehicles (40 in the well, 21 on the vehicle deck). Ballasts more than 15,000 t of seawater.",
+    "landing_craft_lcac": {
+     "value": 3,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "fas-lhd1",
+      "navaltech-wasp",
+      "wiki-wasp-class"
+     ]
+    },
+    "aircraft": [
+     {
+      "platform_id": "US_TILT_MV22B",
+      "count": 12
+     },
+     {
+      "platform_id": "US_FTR_F35B",
+      "count": 6,
+      "note": "or AV-8B on ships/squadrons not yet converted"
+     },
+     {
+      "platform_id": "US_HELO_CH53K",
+      "count": 4,
+      "note": "sources list CH-53E; CH-53K replacing it"
+     },
+     {
+      "platform_id": "US_HELO_AH1Z",
+      "count": 4
+     },
+     {
+      "platform_id": "US_HELO_UH1Y",
+      "count": 3
+     }
+    ],
+    "alternate_loadouts": [
+     {
+      "name": "Sea control / Lightning carrier",
+      "aircraft": [
+       {
+        "platform_id": "US_FTR_F35B",
+        "count": 20
+       },
+       {
+        "platform_id": "US_HELO_MH60R",
+        "count": 6
+       }
+      ],
+      "basis": "Wikipedia/FAS: sea-control configuration of 20 AV-8B or F-35B plus 6 ASW helicopters; some ships have operated up to 24 Harriers. ASW helicopter type is an analyst substitution (sources name SH-60F/HH-60H)."
+     },
+     {
+      "name": "Assault",
+      "aircraft": [
+       {
+        "platform_id": "US_TILT_MV22B",
+        "count": 22
+       }
+      ],
+      "basis": "Wikipedia: 22+ MV-22B in the assault configuration."
+     }
+    ],
+    "note": "Standard MEU mix per Wikipedia (6 AV-8B/F-35B, 4 AH-1, 12 MV-22B, 4 CH-53E, 3-4 UH-1Y). STOVL/rotary only. Typical vehicle load per Naval Technology: 5 M1 tanks, 25 LAVs, 8 M198 guns, 68 HMMWVs and support vehicles (a dated load list)."
+   },
+   "fire_control": {
+    "area_sam_channels": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No area SAM; point defence only (Sea Sparrow / ESSM Block 1 via Mk 91 directors, RAM, Phalanx). Director count not stated in the sources opened.",
+     "unit": "count"
+    },
+    "note": "Self-defence is weaker than on the America class: two Mk 29 launchers with RIM-7P and/or ESSM Block 1 (ESSM seen on USS Essex in 2022), RAM and Phalanx; relies on escorts for area defence."
+   },
+   "notes": "DOCTRINE: centrepiece of a three-ship amphibious ready group embarking a MEU (~2,000 Marines); combines vertical assault, surface assault through the well deck, STOVL air support and a 600-bed, six-operating-room hospital. Aviation fuel about 450,000 US gal (FAS). LIMITATIONS: seven steam-plant ships built 1989-2001 with chronic propulsion and maintenance problems - GAO (Dec 2024) found half the amphibious fleet in poor condition, some ships unavailable for years, and service-life extensions costing up to US$1 billion per ship; statutory floor is 31 amphibious ships including at least 10 LHA/LHD, and only 9 big decks existed at the start of FY2026. Expecting one-third or fewer of the class to be deployable at a time is an analyst rule of thumb consistent with the readiness figures above. VULNERABILITY: Bonhomme Richard was lost to a pier-side fire at San Diego in July 2020, a data point for damage-control fragility in maintenance status. Self-defence is short-range only; no sonar, no ASW weapons of its own.",
+   "sources": [
+    "crs-r43543",
+    "gao-25-106728",
+    "fas-lhd1",
+    "navaltech-wasp",
+    "wiki-wasp-class",
+    "seaforces-wasp",
+    "usni-fleet-tracker-2026-11-16",
+    "dvids-essex-essm-2022"
+   ]
+  },
+  {
+   "id": "US_CG_TICONDEROGA",
+   "country": "US",
+   "kind": "surface",
+   "type": "CG",
+   "class_name": "Ticonderoga",
+   "nato_name": null,
+   "display_name": "Ticonderoga-class guided-missile cruiser (CG-47, VLS ships)",
+   "variant_modelled": "Surviving VLS ships (CG-59 onward, SPY-1B); modernised trio CG-64/65/71 with SPQ-9B, SQQ-89A(V)15 and Mk 45 Mod 4",
+   "role": "Aegis guided-missile cruiser with 122 VLS cells: traditionally the air and missile defence command-and-control ship of a carrier strike group, plus Tomahawk land attack, ASW (hull sonar, towed array, two MH-60R) and anti-surface capability. The class is in its final years.",
+   "status": {
+    "in_service": {
+     "value": 5,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "stripes-tico-decom-2026",
+      "stripes-robert-smalls-2026",
+      "wiki-ticonderoga-class"
+     ],
+     "note": "After Lake Erie (25 Sept 2026) and Shiloh (30 Sept 2026) decommissioned, five remain: Princeton (CG-59), Robert Smalls (CG-62), Gettysburg (CG-64), Chosin (CG-65), Cape St. George (CG-71)."
+    },
+    "building_or_planned": {
+     "value": 0,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "stripes-tico-decom-2026"
+     ],
+     "note": "None; the Navy intends Flight III Burkes, then DDG(X), to take over the air-defence-commander role."
+    },
+    "first_commissioned": 1983,
+    "fleets": "Pacific Fleet (San Diego: Princeton, Robert Smalls, Chosin, Cape St. George) and Atlantic Fleet (Norfolk: Gettysburg)",
+    "note": "Robert Smalls left Yokosuka for San Diego at the start of October 2026 and is scheduled to decommission during FY2027; Princeton's date was not confirmed in the sources opened (Wikipedia listed it as proposed for inactivation). The three ships that completed cruiser modernisation - Gettysburg, Chosin, Cape St. George - are extended to FY2029; the Navy says the whole class will be gone by 2029. 27 were built (CG-47 to 73); the first five had Mk 26 twin-arm launchers rather than VLS and are no longer in service."
+   },
+   "hull_names": [
+    {
+     "name": "Princeton",
+     "pennant": "CG-59",
+     "commissioned": 1989,
+     "homeport": "San Diego"
+    },
+    {
+     "name": "Robert Smalls (ex-Chancellorsville)",
+     "pennant": "CG-62",
+     "commissioned": 1989,
+     "homeport": "San Diego (from Oct 2026)",
+     "status": "to decommission FY2027"
+    },
+    {
+     "name": "Gettysburg",
+     "pennant": "CG-64",
+     "commissioned": 1991,
+     "homeport": "Norfolk",
+     "status": "modernised; extended to FY2029"
+    },
+    {
+     "name": "Chosin",
+     "pennant": "CG-65",
+     "commissioned": 1991,
+     "homeport": "San Diego",
+     "status": "modernised; extended to FY2029"
+    },
+    {
+     "name": "Cape St. George",
+     "pennant": "CG-71",
+     "commissioned": 1993,
+     "homeport": "San Diego",
+     "status": "modernised; extended to FY2029"
+    }
+   ],
+   "dimensions": {
+    "length_m": {
+     "value": 173,
+     "unit": "m",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-cg47",
+      "wiki-ticonderoga-class",
+      "seaforces-ticonderoga"
+     ],
+     "note": "567 ft overall (529 ft waterline per FAS)."
+    },
+    "beam_m": {
+     "value": 16.8,
+     "unit": "m",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-cg47",
+      "wiki-ticonderoga-class",
+      "seaforces-ticonderoga"
+     ],
+     "note": "55 ft."
+    },
+    "draft_m": {
+     "value": 10.2,
+     "unit": "m",
+     "min": 10.1,
+     "max": 10.2,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "wiki-ticonderoga-class",
+      "seaforces-ticonderoga",
+      "fas-cg47"
+     ],
+     "note": "34 ft (Wikipedia, Seaforces); FAS gives 33 ft maximum navigational draft (to the sonar dome)."
+    },
+    "displacement_full_t": {
+     "value": 9800,
+     "unit": "t",
+     "min": 9750,
+     "max": 10120,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "wiki-ticonderoga-class",
+      "seaforces-ticonderoga",
+      "fas-cg47"
+     ],
+     "note": "About 9,600 long tons (9,800 t) full load per Wikipedia and the FAS narrative; the FAS specification table gives 9,957 tons full / 7,103 light."
+    },
+    "mast_height_m": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No reliable published figure found.",
+     "unit": "m"
+    }
+   },
+   "performance": {
+    "max_speed_kn": {
+     "value": 32.5,
+     "unit": "kn",
+     "min": 30,
+     "max": 32.5,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "wiki-ticonderoga-class",
+      "seaforces-ticonderoga",
+      "fas-cg47",
+      "navaltech-ticonderoga"
+     ],
+     "note": "32.5 kn (Wikipedia, Seaforces); officially '30+ knots' (FAS, Naval Technology). Aged hulls may not reach the upper figure."
+    },
+    "cruise_speed_kn": {
+     "value": 20,
+     "unit": "kn",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navaltech-ticonderoga",
+      "wiki-ticonderoga-class"
+     ],
+     "note": "Economical speed at which range is quoted."
+    },
+    "range_nm": {
+     "value": 6000,
+     "unit": "nm",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navaltech-ticonderoga",
+      "wiki-ticonderoga-class",
+      "seaforces-ticonderoga"
+     ],
+     "note": "6,000 nm at 20 kn; 3,300 nm at 30 kn (Wikipedia, Seaforces)."
+    },
+    "propulsion": "COGAG: 4 x GE LM2500 gas turbines, 80,000 shp, 2 shafts with controllable-reversible-pitch propellers"
+   },
+   "crew": {
+    "value": 330,
+    "unit": "count",
+    "min": 330,
+    "max": 364,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navaltech-ticonderoga",
+     "wiki-ticonderoga-class",
+     "seaforces-ticonderoga",
+     "fas-cg47"
+    ],
+    "note": "330 (30 officers + 300 enlisted); FAS gives 24 officers + 340 enlisted (364)."
+   },
+   "signature": {
+    "rcs_class": "large",
+    "rcs_basis": "Analyst judgement: 1970s Spruance-derived hull with a tall, vertical-sided aluminium superstructure and no shaping; larger return than a Burke despite similar displacement. No public RCS figure.",
+    "acoustic_class": "quiet",
+    "acoustic_basis": "Analyst judgement, not sourced in this file: gas-turbine ship on the Spruance ASW hull form designed for low radiated noise; no public data."
+   },
+   "sensors": [
+    {
+     "sensor_id": "US_RADAR_SPY1B",
+     "count": 1,
+     "note": "AN/SPY-1B (four fixed faces) on CG-59 onward per FAS - i.e. all five surviving ships; earlier VLS ships had SPY-1A"
+    },
+    {
+     "sensor_id": "US_RADAR_SPG62",
+     "count": 4,
+     "note": "Four AN/SPG-62 illuminators (Mk 99 fire control)"
+    },
+    {
+     "sensor_id": "US_RADAR_SPS49",
+     "count": 1,
+     "note": "AN/SPS-49(V)8 2-D air search; removed on some ships (Wikipedia)"
+    },
+    {
+     "sensor_id": "US_RADAR_SPQ9B",
+     "count": 1,
+     "note": "AN/SPQ-9B on modernised ships (TWZ); SPQ-9A on unmodernised ships"
+    },
+    {
+     "sensor_id": "US_RADAR_SPS67",
+     "count": 1,
+     "note": "AN/SPS-73 surface search / navigation per Wikipedia and Seaforces (AN/SPS-55 in older references such as FAS). The roster id US_RADAR_SPS67 is defined as 'AN/SPS-67(V) / AN/SPS-73', so it covers this radar."
+    },
+    {
+     "sensor_id": "US_SONAR_SQS53",
+     "count": 1,
+     "note": "AN/SQS-53B/C/D bow sonar, SQQ-89 suite (SQQ-89A(V)15 on modernised ships)"
+    },
+    {
+     "sensor_id": "US_SONAR_TB37",
+     "count": 1,
+     "note": "Multi-function towed array with SQQ-89A(V)15 on modernised ships; AN/SQR-19 TACTAS (coined id US_SONAR_SQR19) on others"
+    },
+    {
+     "sensor_id": "US_ESM_SLQ32",
+     "count": 1,
+     "note": "AN/SLQ-32(V)3 / A(V)3 with active jamming per FAS; later SEWIP status by hull not confirmed"
+    },
+    {
+     "sensor_id": "US_DATALINK_CEC",
+     "count": 1,
+     "note": "Modernisation added SM-6 / NIFC-CA capability (Wikipedia), which implies CEC"
+    }
+   ],
+   "armament": [
+    {
+     "weapon_id": "US_SAM_SM2",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 122 cells; load-out not public.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_SAM_SM6",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 122 cells; modernised ships only (SM-6/NIFC-CA added in modernisation).",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_SAM_ESSM",
+     "launcher": "Mk 41 VLS, quad-packed",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 122 cells, four per cell.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_LACM_TLAM",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 122 cells.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_MST",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 122 cells. Maritime Strike Tomahawk (RGM-109 Block Va). The sources found name only Arleigh Burke destroyers (EOC Q4 FY2025) and submarines (FY2026) as MST platforms; the cruisers fire Tomahawk from the same Mk 41 strike-length cells, but no source confirms MST fielding on the five remaining cruisers. Treat as possible, not confirmed.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_SM6",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 122 cells. SM-6 in its anti-surface mode: same round as the US_SAM_SM6 entry, counted from the same cells. CSIS Missile Threat: the anti-ship mode was announced in Feb 2016 after DDG-53 sank a target ship with SM-6 in Jan 2016; its 64 kg warhead (vs more than 200 kg for Harpoon) may not sink larger warships. Needs an Aegis ship that can already fire SM-6.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASW_VLA",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 122 cells.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_HARPOON",
+     "launcher": "2 x Mk 141 quad canister launchers on the fantail",
+     "rounds": {
+      "value": 8,
+      "unit": "count",
+      "confidence": "high",
+      "estimate": false,
+      "sources": [
+       "fas-cg47",
+       "navaltech-ticonderoga",
+       "wiki-ticonderoga-class"
+      ]
+     }
+    },
+    {
+     "weapon_id": "US_GUN_MK45",
+     "launcher": "2 x Mk 45 5-inch (fore and aft)",
+     "mounts": {
+      "value": 2,
+      "unit": "count",
+      "confidence": "high",
+      "estimate": false,
+      "sources": [
+       "fas-cg47",
+       "navaltech-ticonderoga",
+       "wiki-ticonderoga-class"
+      ],
+      "note": "5-inch/54 as built; Wikipedia lists 5-inch/62 Mk 45 Mod 4 on CG-52 to 73 after modernisation - treat the three modernised ships as Mod 4."
+     }
+    },
+    {
+     "weapon_id": "US_CIWS_PHALANX",
+     "launcher": "2 x Mk 15 Phalanx Block 1B",
+     "mounts": {
+      "value": 2,
+      "unit": "count",
+      "confidence": "high",
+      "estimate": false,
+      "sources": [
+       "fas-cg47",
+       "navaltech-ticonderoga",
+       "wiki-ticonderoga-class"
+      ]
+     }
+    },
+    {
+     "weapon_id": "US_GUN_MK38",
+     "launcher": "2 x Mk 38 25 mm",
+     "mounts": {
+      "value": 2,
+      "unit": "count",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "wiki-ticonderoga-class",
+       "seaforces-ticonderoga"
+      ]
+     }
+    },
+    {
+     "weapon_id": "US_TORP_MK54",
+     "launcher": "2 x Mk 32 Mod 14 triple 324 mm tubes",
+     "rounds": {
+      "value": 6,
+      "unit": "count",
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "fas-cg47",
+       "seaforces-ticonderoga"
+      ],
+      "note": "Six tubes loaded; Mk 46 / Mk 50 / Mk 54 lightweight torpedoes. Magazine reloads not public."
+     }
+    },
+    {
+     "weapon_id": "US_DECOY_SRBOC",
+     "launcher": "Mk 36 SRBOC (6-8 launchers)",
+     "note": ""
+    },
+    {
+     "weapon_id": "US_DECOY_NULKA",
+     "launcher": "Mk 53 Nulka",
+     "note": "Naval Technology: 'being fitted'"
+    },
+    {
+     "weapon_id": "US_DECOY_NIXIE",
+     "launcher": "AN/SLQ-25 Nixie towed torpedo decoy",
+     "note": ""
+    },
+    {
+     "weapon_id": "US_ECM_SLQ32",
+     "launcher": "AN/SLQ-32(V)3",
+     "note": ""
+    }
+   ],
+   "vls": {
+    "cells": {
+     "value": 122,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "twz-tico-extension-2024",
+      "wiki-mk41",
+      "wiki-ticonderoga-class",
+      "seaforces-ticonderoga"
+     ],
+     "note": "Two 61-cell Mk 41 launchers; each includes a strikedown module with a collapsible reloading crane in place of some cells (Wikipedia, Mk 41). TWZ (reliability B) states 122 and every other source agrees except FAS, whose '127 cells' is taken to be an error."
+    },
+    "type": "Mk 41 Vertical Launching System, strike-length",
+    "split": "61 forward, 61 aft",
+    "compatible": [
+     "US_SAM_SM2",
+     "US_SAM_SM6",
+     "US_SAM_SM3",
+     "US_SAM_ESSM",
+     "US_LACM_TLAM",
+     "US_ASW_VLA",
+     "US_ASM_MST",
+     "US_ASM_SM6"
+    ],
+    "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption. Seaforces quotes an older 'standard' load of 80 SM-2, 16 VL-ASROC and 26 Tomahawk (unsourced, low confidence). SM-3 is listed in Wikipedia's weapon mix, but the cruisers known for the BMD role (Lake Erie, Shiloh, Port Royal) have all retired and CRS does not identify any remaining cruiser as BMD-capable - do not assume SM-3 on the five survivors. The strikedown cranes cannot handle Tomahawk-size canisters and at-sea VLS reload is not routine; USS Chosin trialled the TRAM at-sea reloading rig in October 2024. Anti-ship options from the cells: SM-6 in anti-surface mode (CSIS); Maritime Strike Tomahawk is confirmed for destroyers but not for cruisers in the sources found. The Harpoon canisters remain the cruisers' dedicated anti-ship weapon."
+   },
+   "aviation": {
+    "hangar": 2,
+    "aircraft": [
+     {
+      "platform_id": "US_HELO_MH60R",
+      "count": 2
+     }
+    ],
+    "note": "Flight deck and hangar for two MH-60R (Seaforces also lists MH-60S)."
+   },
+   "fire_control": {
+    "area_sam_channels": {
+     "value": 4,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "fas-cg47",
+      "navaltech-ticonderoga"
+     ],
+     "note": "Four SPG-62 continuous-wave illuminators = four simultaneous terminal illuminations for semi-active SM-2 / ESSM Block 1. Aegis time-shares illuminators and uses SPY-1 mid-course command guidance, so more missiles than this can be in flight at once; active-seeker SM-6 (and ESSM Block 2) do not need an illuminator at all."
+    },
+    "note": "Aegis Weapon System with SPY-1B; four illuminators (one more than a Burke) and the ships' design as air and missile defence command-and-control platforms (TWZ) are why the class kept the air-defence-commander role."
+   },
+   "notes": "DOCTRINE: air and missile defence commander ('Whiskey') for a carrier strike group and the largest VLS magazine in the surface fleet (122 cells vs 90/96 on Burkes). LIMITATIONS: 33-37-year-old hulls with structural cracking (the class has an aluminium superstructure) and worn systems; the cruiser modernisation programme cost about US$3.7 billion from 2015, and GAO (Dec 2024, via Stars and Stripes) concluded it 'failed to meet its objectives' - of 11 ships intended, only three will deploy modernised and four were divested mid-overhaul, wasting US$1.84 billion. Expect low availability and reliability casualties in any scenario. COMBAT RECORD: on 22 December 2024 USS Gettysburg, escorting the Truman strike group in the Red Sea, shot down a friendly F/A-18F and fired on a second, which evaded by about 100 ft (Wikipedia) - a real-world fratricide data point for IFF/engagement-doctrine modelling. Earlier: Lake Erie's February 2008 shoot-down of a failed US satellite; Shiloh's Tomahawk strikes on Iraq in 1996 and 2003. RETIREMENT: seven ships at 1 Oct 2025, five at 1 Oct 2026, class gone by 2029.",
+   "sources": [
+    "stripes-tico-decom-2026",
+    "stripes-robert-smalls-2026",
+    "twz-tico-extension-2024",
+    "fas-cg47",
+    "navaltech-ticonderoga",
+    "wiki-ticonderoga-class",
+    "wiki-uss-princeton",
+    "seaforces-ticonderoga",
+    "wiki-mk41",
+    "crs-rl33745",
+    "defensenews-inactivation-2026",
+    "wiki-tomahawk-missile",
+    "armyrec-mst-spruance-2026",
+    "defenceindustryeu-mst-2025",
+    "csis-mt-sm6"
+   ]
+  },
+  {
+   "id": "US_DDG_BURKE_I",
+   "country": "US",
+   "kind": "surface",
+   "type": "DDG",
+   "class_name": "Arleigh Burke Flight I / II",
+   "nato_name": null,
+   "display_name": "Arleigh Burke-class destroyer, Flight I / II (DDG-51 to DDG-78)",
+   "variant_modelled": "Flight I/II after mid-life modernisation: 90-cell Mk 41, SPY-1D, no hangar, Harpoon canisters, two Phalanx (aft mount replaced by SeaRAM on five ships); BMD-capable",
+   "role": "Aegis multi-mission destroyer with emphasis on area air defence and, for most of this group, ballistic missile defence (SM-3/SM-6). Also Tomahawk land attack, ASW with hull sonar and towed array, and the only US destroyers still carrying canister anti-ship missiles (Harpoon; NSM on Fitzgerald). No hangar: can land, refuel and rearm an MH-60R but does not embark one.",
+   "status": {
+    "in_service": {
+     "value": 28,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "crs-rl32109",
+      "wiki-burke-list"
+     ],
+     "note": "21 Flight I (DDG-51 to 71) and 7 Flight II (DDG-72 to 78); all in commission at 2026-12-04. No ship of the class has been retired."
+    },
+    "building_or_planned": {
+     "value": 0,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "crs-rl32109"
+     ],
+     "note": "Production moved to Flight IIA in FY1994."
+    },
+    "first_commissioned": 1991,
+    "fleets": "Atlantic and Pacific Fleets; forward-deployed at Rota (Spain) and Yokosuka (Japan)",
+    "note": "Design service life 35 years (first retirements would fall in the late 2020s); CRS reports some ships certified to 40 years, and TWZ reported in Nov 2024 that 12 of the oldest Flight I ships were extended into the 2030s. The Navy Fact File (updated 7 July 2026, search excerpt) says 74 DDG-51s of all flights had been delivered; CRS counted 75-76 in service at 1 Oct 2025."
+   },
+   "hull_names": [
+    {
+     "name": "Arleigh Burke",
+     "pennant": "DDG-51",
+     "commissioned": 1991,
+     "homeport": "Rota, Spain",
+     "flight": "I"
+    },
+    {
+     "name": "Barry",
+     "pennant": "DDG-52",
+     "commissioned": 1992,
+     "homeport": "Everett",
+     "flight": "I"
+    },
+    {
+     "name": "John Paul Jones",
+     "pennant": "DDG-53",
+     "commissioned": 1993,
+     "homeport": "Everett",
+     "flight": "I"
+    },
+    {
+     "name": "Curtis Wilbur",
+     "pennant": "DDG-54",
+     "commissioned": 1994,
+     "homeport": "San Diego",
+     "flight": "I"
+    },
+    {
+     "name": "Stout",
+     "pennant": "DDG-55",
+     "commissioned": 1994,
+     "homeport": "Norfolk",
+     "flight": "I"
+    },
+    {
+     "name": "John S. McCain",
+     "pennant": "DDG-56",
+     "commissioned": 1994,
+     "homeport": "Everett",
+     "flight": "I"
+    },
+    {
+     "name": "Mitscher",
+     "pennant": "DDG-57",
+     "commissioned": 1994,
+     "homeport": "Norfolk",
+     "flight": "I"
+    },
+    {
+     "name": "Laboon",
+     "pennant": "DDG-58",
+     "commissioned": 1995,
+     "homeport": "Norfolk",
+     "flight": "I"
+    },
+    {
+     "name": "Russell",
+     "pennant": "DDG-59",
+     "commissioned": 1995,
+     "homeport": "San Diego",
+     "flight": "I"
+    },
+    {
+     "name": "Paul Hamilton",
+     "pennant": "DDG-60",
+     "commissioned": 1995,
+     "homeport": "San Diego",
+     "flight": "I"
+    },
+    {
+     "name": "Ramage",
+     "pennant": "DDG-61",
+     "commissioned": 1995,
+     "homeport": "Mayport",
+     "flight": "I"
+    },
+    {
+     "name": "Fitzgerald",
+     "pennant": "DDG-62",
+     "commissioned": 1995,
+     "homeport": "San Diego",
+     "flight": "I"
+    },
+    {
+     "name": "Stethem",
+     "pennant": "DDG-63",
+     "commissioned": 1995,
+     "homeport": "San Diego",
+     "flight": "I"
+    },
+    {
+     "name": "Carney",
+     "pennant": "DDG-64",
+     "commissioned": 1996,
+     "homeport": "Mayport",
+     "flight": "I"
+    },
+    {
+     "name": "Benfold",
+     "pennant": "DDG-65",
+     "commissioned": 1996,
+     "homeport": "Yokosuka, Japan",
+     "flight": "I"
+    },
+    {
+     "name": "Gonzalez",
+     "pennant": "DDG-66",
+     "commissioned": 1996,
+     "homeport": "Norfolk",
+     "flight": "I"
+    },
+    {
+     "name": "Cole",
+     "pennant": "DDG-67",
+     "commissioned": 1996,
+     "homeport": "Norfolk",
+     "flight": "I"
+    },
+    {
+     "name": "The Sullivans",
+     "pennant": "DDG-68",
+     "commissioned": 1997,
+     "homeport": "Mayport",
+     "flight": "I"
+    },
+    {
+     "name": "Milius",
+     "pennant": "DDG-69",
+     "commissioned": 1996,
+     "homeport": "Yokosuka, Japan",
+     "flight": "I"
+    },
+    {
+     "name": "Hopper",
+     "pennant": "DDG-70",
+     "commissioned": 1997,
+     "homeport": "Pearl Harbor",
+     "flight": "I"
+    },
+    {
+     "name": "Ross",
+     "pennant": "DDG-71",
+     "commissioned": 1997,
+     "homeport": "Norfolk",
+     "flight": "I"
+    },
+    {
+     "name": "Mahan",
+     "pennant": "DDG-72",
+     "commissioned": 1998,
+     "homeport": "Norfolk",
+     "flight": "II"
+    },
+    {
+     "name": "Decatur",
+     "pennant": "DDG-73",
+     "commissioned": 1998,
+     "homeport": "San Diego",
+     "flight": "II"
+    },
+    {
+     "name": "McFaul",
+     "pennant": "DDG-74",
+     "commissioned": 1998,
+     "homeport": "Norfolk",
+     "flight": "II"
+    },
+    {
+     "name": "Donald Cook",
+     "pennant": "DDG-75",
+     "commissioned": 1998,
+     "homeport": "Mayport",
+     "flight": "II"
+    },
+    {
+     "name": "Higgins",
+     "pennant": "DDG-76",
+     "commissioned": 1999,
+     "homeport": "Yokosuka, Japan",
+     "flight": "II"
+    },
+    {
+     "name": "O'Kane",
+     "pennant": "DDG-77",
+     "commissioned": 1999,
+     "homeport": "San Diego",
+     "flight": "II"
+    },
+    {
+     "name": "Porter",
+     "pennant": "DDG-78",
+     "commissioned": 1999,
+     "homeport": "Norfolk",
+     "flight": "II"
+    }
+   ],
+   "dimensions": {
+    "length_m": {
+     "value": 153.9,
+     "unit": "m",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "navy-ff-ddg51",
+      "fas-ddg51",
+      "wiki-burke-class"
+     ],
+     "note": "505 ft (153.92 m) overall per the Navy Fact File; 466 ft waterline."
+    },
+    "beam_m": {
+     "value": 20.1,
+     "unit": "m",
+     "min": 18,
+     "max": 20.1,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-ddg51",
+      "wiki-burke-class",
+      "navaltech-burke",
+      "destroyerhistory-burke-flighti"
+     ],
+     "note": "66 ft (20.1 m) maximum; 59 ft (18 m) at the waterline."
+    },
+    "draft_m": {
+     "value": 9.4,
+     "unit": "m",
+     "min": 9.3,
+     "max": 9.4,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-ddg51",
+      "wiki-burke-class",
+      "seaforces-burke"
+     ],
+     "note": "31 ft navigational draft (to the sonar dome); Seaforces 30.5 ft. Naval Technology prints 36 ft, which looks erroneous."
+    },
+    "displacement_full_t": {
+     "value": 8430,
+     "unit": "t",
+     "min": 8360,
+     "max": 8775,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-ddg51",
+      "destroyerhistory-burke-flighti",
+      "wiki-burke-class",
+      "seaforces-burke"
+     ],
+     "note": "Flight I: 8,300 long tons full load (FAS, Destroyer History, Wikipedia) = about 8,430 t; Seaforces 8,230 LT. Flight II: 8,400 LT (Wikipedia) to 8,637 LT / 8,775 t (Seaforces). Light ship about 6,600 LT."
+    },
+    "mast_height_m": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No reliable masthead-height-above-waterline figure found (Naval Technology quotes an overall 'height' of 153 ft / 46.6 m without defining the datum).",
+     "unit": "m"
+    }
+   },
+   "performance": {
+    "max_speed_kn": {
+     "value": 31,
+     "unit": "kn",
+     "min": 30,
+     "max": 31,
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "fas-ddg51",
+      "navaltech-burke",
+      "wiki-burke-class"
+     ],
+     "note": "Officially 'in excess of 30 knots'; 31 kn design speed (FAS), 'over 31' (Naval Technology, Wikipedia)."
+    },
+    "cruise_speed_kn": {
+     "value": 20,
+     "unit": "kn",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-ddg51",
+      "wiki-burke-class"
+     ],
+     "note": "Speed at which range is quoted."
+    },
+    "range_nm": {
+     "value": 4400,
+     "unit": "nm",
+     "min": 4400,
+     "max": 4890,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-ddg51",
+      "wiki-burke-class",
+      "destroyerhistory-burke-flighti"
+     ],
+     "note": "4,400 nm at 20 kn (FAS, Wikipedia); Destroyer History gives 4,890 nm at 20 kn."
+    },
+    "propulsion": "COGAG: 4 x GE LM2500-30 gas turbines, 2 shafts with five-bladed controllable-reversible-pitch propellers, 100,000 shp (NAVSEA, FAS; Wikipedia quotes 105,000 bhp)"
+   },
+   "crew": {
+    "value": 303,
+    "unit": "count",
+    "min": 303,
+    "max": 323,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-burke-class",
+     "seaforces-burke",
+     "fas-ddg51",
+     "navsea-ddg51-factsheet"
+    ],
+    "note": "303 (Wikipedia, Seaforces); 23 officers + 300 enlisted = 323 (FAS); NAVSEA fact sheet gives about 314 for the class."
+   },
+   "signature": {
+    "rcs_class": "reduced",
+    "rcs_basis": "Analyst judgement: all-steel superstructure with inclined surfaces, but carries exposed Harpoon canisters, Phalanx mounts and boats; not a low-observable design. No public RCS figure.",
+    "acoustic_class": "quiet",
+    "acoustic_basis": "Analyst judgement, not sourced in this file: gas-turbine ASW-capable hull; no public radiated-noise data."
+   },
+   "sensors": [
+    {
+     "sensor_id": "US_RADAR_SPY1D",
+     "count": 1,
+     "note": "AN/SPY-1D, four fixed faces on the forward superstructure"
+    },
+    {
+     "sensor_id": "US_RADAR_SPG62",
+     "count": 3,
+     "note": "Three AN/SPG-62 illuminators"
+    },
+    {
+     "sensor_id": "US_RADAR_SPS67",
+     "count": 1,
+     "note": "AN/SPS-67(V)3 surface search; AN/SPS-64(V)9 / SPS-73 navigation"
+    },
+    {
+     "sensor_id": "US_SONAR_SQS53",
+     "count": 1,
+     "note": "AN/SQS-53C bow sonar, SQQ-89 suite"
+    },
+    {
+     "sensor_id": "US_SONAR_SQR19",
+     "count": 1,
+     "note": "AN/SQR-19 TACTAS towed array (coined id; not in roster). MFTA (US_SONAR_TB37) is being backfitted to some ships."
+    },
+    {
+     "sensor_id": "US_ESM_SLQ32",
+     "count": 1,
+     "note": "AN/SLQ-32(V)2 as built on early Flight I (passive only); (V)3 with jamming from DDG-68 and Flight II; (V)6 (SEWIP Block 2) on upgraded ships (Naval Technology)"
+    }
+   ],
+   "armament": [
+    {
+     "weapon_id": "US_SAM_SM2",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 90 cells; load-out not public.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_SAM_SM3",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 90 cells; BMD-capable ships.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_SAM_SM6",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 90 cells; ships with the Aegis Baseline 9 upgrade (DDG-51, 52, 53, 57, 61, 65, 69 per Wikipedia).",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_SAM_ESSM",
+     "launcher": "Mk 41 VLS, quad-packed",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 90 cells, four per cell.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_LACM_TLAM",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 90 cells.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_MST",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 90 cells. Maritime Strike Tomahawk (RGM-109 Block Va, anti-ship). Defence Industry Europe (Jun 2025) and Wikipedia report the Navy planned MST on Arleigh Burke destroyers by the end of September 2025; Army Recognition (Mar 2026, unattributed) says Early Operational Capability with the surface fleet came in Q4 FY2025 with IOC planned for FY2027, and Janes/Army Recognition assess that USS Spruance fired MST on 28 Feb 2026 (assessed from imagery, not officially confirmed). Shares the Mk 41 cells with TLAM; how many MST any ship carries is not public.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_SM6",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 90 cells. SM-6 in its anti-surface mode: same round as the US_SAM_SM6 entry, counted from the same cells. CSIS Missile Threat: the anti-ship mode was announced in Feb 2016 after DDG-53 sank a target ship with SM-6 in Jan 2016; its 64 kg warhead (vs more than 200 kg for Harpoon) may not sink larger warships. Needs an Aegis ship that can already fire SM-6.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASW_VLA",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 90 cells.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_HARPOON",
+     "launcher": "2 x Mk 141 quad canister launchers",
+     "rounds": {
+      "value": 8,
+      "unit": "count",
+      "min": 4,
+      "max": 8,
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "fas-ddg51",
+       "navaltech-burke",
+       "wiki-burke-class",
+       "seaforces-burke"
+      ],
+      "note": "Two quad launchers, 'four or eight' missiles carried (Wikipedia)."
+     }
+    },
+    {
+     "weapon_id": "US_ASM_NSM",
+     "launcher": "Canister launchers replacing Harpoon (USS Fitzgerald, DDG-62, only)",
+     "rounds": {
+      "value": 8,
+      "unit": "count",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "wiki-burke-class"
+      ],
+      "note": "Wikipedia: Fitzgerald carries eight NSM with Harpoon launchers removed; first NSM firing by a destroyer at RIMPAC 2024."
+     }
+    },
+    {
+     "weapon_id": "US_GUN_MK45",
+     "launcher": "1 x Mk 45 Mod 1/2 5-inch/54",
+     "mounts": {
+      "value": 1,
+      "unit": "count",
+      "confidence": "high",
+      "estimate": false,
+      "sources": [
+       "fas-ddg51",
+       "navaltech-burke",
+       "wiki-burke-class"
+      ],
+      "note": "5-inch/54 on all Flight I/II (the roster weapon entry describes the later 5-inch/62 Mod 4: use the shorter 54-calibre ballistics). About 680 rounds stowed (Wikipedia)."
+     }
+    },
+    {
+     "weapon_id": "US_CIWS_PHALANX",
+     "launcher": "Mk 15 Phalanx, forward and aft",
+     "mounts": {
+      "value": 2,
+      "unit": "count",
+      "min": 1,
+      "max": 2,
+      "confidence": "high",
+      "estimate": false,
+      "sources": [
+       "fas-ddg51",
+       "navaltech-burke",
+       "wiki-burke-class"
+      ],
+      "note": "Two mounts as built; on DDG-51, 64, 71, 75 and 78 the aft mount is replaced by SeaRAM, leaving one Phalanx."
+     }
+    },
+    {
+     "weapon_id": "US_SAM_RAM",
+     "launcher": "SeaRAM (Mk 15 Mod 31) in place of the aft Phalanx - DDG-51, 64, 71, 75, 78 only",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Launcher capacity not stated in the sources opened for this file; see the US_SAM_RAM weapon entry.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_GUN_MK38",
+     "launcher": "2 x Mk 38 25 mm",
+     "mounts": {
+      "value": 2,
+      "unit": "count",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "wiki-burke-class"
+      ],
+      "note": "Plus four .50-cal M2."
+     }
+    },
+    {
+     "weapon_id": "US_TORP_MK54",
+     "launcher": "2 x Mk 32 Mod 14 triple 324 mm tubes",
+     "rounds": {
+      "value": 6,
+      "unit": "count",
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "fas-ddg51",
+       "navaltech-burke",
+       "seaforces-burke"
+      ],
+      "note": "Six tubes loaded; Mk 46 / Mk 50 / Mk 54. Wikipedia notes a magazine for nine torpedoes and 150 sonobuoys by the flight deck for rearming visiting helicopters."
+     }
+    },
+    {
+     "weapon_id": "US_DECOY_SRBOC",
+     "launcher": "Mk 36 SRBOC",
+     "note": ""
+    },
+    {
+     "weapon_id": "US_DECOY_NULKA",
+     "launcher": "Mk 53 Nulka",
+     "note": ""
+    },
+    {
+     "weapon_id": "US_DECOY_NIXIE",
+     "launcher": "AN/SLQ-25 Nixie towed torpedo decoy",
+     "note": ""
+    },
+    {
+     "weapon_id": "US_ECM_SLQ32",
+     "launcher": "AN/SLQ-32(V)3 / (V)6",
+     "note": "Active jamming only on (V)3/(V)6-fitted ships."
+    }
+   ],
+   "vls": {
+    "cells": {
+     "value": 90,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "twz-tico-extension-2024",
+      "fas-ddg51",
+      "wiki-burke-class"
+     ],
+     "note": "29 forward + 61 aft; each launcher includes a strikedown module with a collapsible reloading crane in place of some cells (deleted in Flight IIA, which gained six cells)."
+    },
+    "type": "Mk 41 Vertical Launching System, strike-length",
+    "split": "29 forward, 61 aft",
+    "compatible": [
+     "US_SAM_SM2",
+     "US_SAM_SM3",
+     "US_SAM_SM6",
+     "US_SAM_ESSM",
+     "US_LACM_TLAM",
+     "US_ASW_VLA",
+     "US_ASM_MST",
+     "US_ASM_SM6"
+    ],
+    "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption. Naval Technology's '56 Tomahawk' is a maximum-strike illustration, not a normal load. BMD-tasked ships must give up strike or air-defence cells for SM-3 (analyst observation). The strikedown cranes could not handle Tomahawk-weight canisters (Wikipedia, Mk 41); reloading is done in port. Anti-ship rounds from the cells: Maritime Strike Tomahawk (EOC on Burke destroyers in Q4 FY2025, IOC planned FY2027) and SM-6 in anti-surface mode (Baseline 9 ships only, as for SM-6 generally)."
+   },
+   "aviation": {
+    "hangar": 0,
+    "aircraft": [],
+    "note": "Flight deck only, with LAMPS III data link electronics, refuelling and (per Wikipedia) a small torpedo/sonobuoy magazine; no hangar and no embarked helicopter."
+   },
+   "fire_control": {
+    "area_sam_channels": {
+     "value": 3,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "navaltech-burke",
+      "wiki-burke-class"
+     ],
+     "note": "Three SPG-62 illuminators = three simultaneous terminal illuminations for semi-active SM-2 / ESSM Block 1. Illuminators are time-shared with SPY-1D mid-course command guidance, so more missiles can be in flight; SM-6 and ESSM Block 2 active seekers need no illuminator."
+    },
+    "note": "Aegis Weapon System. Seven Flight I ships (DDG-51, 52, 53, 57, 61, 65, 69) received the full Baseline 9 upgrade allowing simultaneous air defence and BMD and SM-6; the other Flight I/II ships got a cheaper hull/mechanical-focused modernisation and retain older BMD 3.6.1-family software (Wikipedia). CRS RL33745 (Jan 2026) notes Baseline 9 is what allows simultaneous BMD and air-defence operations, implying the older baselines are limited in doing both at once."
+   },
+   "notes": "DOCTRINE: escorts for carrier and amphibious groups and independent BMD pickets (Rota and Yokosuka squadrons). CRS: MDA expects 63 BMD-capable Aegis ships by end FY2026 against a 54-ship requirement; Wikipedia: 51 BMD-capable destroyers by Jan 2023. COMBAT RECORD: first combat SM-3 use on 13-14 April 2024, when Arleigh Burke and Carney fired four to seven SM-3 at Iranian ballistic missiles; on 1 Oct 2024 Bulkeley (IIA) and Cole fired about 12 SM-3/SM-6. Carney in the Red Sea from Oct 2023 shot down cruise missiles and drones (at least 3 cruise missiles and 8 drones on 19 Oct 2023) and anti-ship ballistic missiles. CRS records the Navy expending 'scores' of interceptors against the Houthis in 2023-25 and SM-3 use 'at an alarming rate' (Adm. Kilby, June 2025) - magazine depth and no at-sea reload are the binding constraints. DAMAGE HISTORY: Cole survived a 200-300 kg shaped-charge boat bomb at Aden on 12 Oct 2000 (17 killed, returned to service 2001); Fitzgerald (7 killed) and John S. McCain (10 killed) survived merchant-ship collisions in 2017 with long repairs. SURVIVABILITY FEATURES: all-steel superstructure, double-spaced plating and about 130 t of Kevlar over vital spaces, collective NBC protection, EMP hardening. LIMITATIONS vs Flight IIA: no hangar, 90 not 96 cells, 5-inch/54 gun, older SPY-1D and mostly older Aegis baselines; but retains a towed array and canister anti-ship missiles.",
+   "sources": [
+    "crs-rl32109",
+    "crs-rl33745",
+    "navy-ff-ddg51",
+    "navsea-ddg51-factsheet",
+    "fas-ddg51",
+    "navaltech-burke",
+    "wiki-burke-class",
+    "wiki-burke-list",
+    "seaforces-burke",
+    "destroyerhistory-burke-flighti",
+    "twz-tico-extension-2024",
+    "wiki-mk41",
+    "wiki-tomahawk-missile",
+    "armyrec-mst-spruance-2026",
+    "defenceindustryeu-mst-2025",
+    "csis-mt-sm6"
+   ]
+  },
+  {
+   "id": "US_DDG_BURKE_IIA",
+   "country": "US",
+   "kind": "surface",
+   "type": "DDG",
+   "class_name": "Arleigh Burke Flight IIA",
+   "nato_name": null,
+   "display_name": "Arleigh Burke-class destroyer, Flight IIA (DDG-79 to DDG-124, DDG-127)",
+   "variant_modelled": "Flight IIA mid-production (DDG-91 onward): SPY-1D(V), 96-cell Mk 41, 5-inch/62 Mk 45 Mod 4, one aft Phalanx, twin hangars with two MH-60R, no Harpoon",
+   "role": "The standard US surface combatant: Aegis multi-mission destroyer with 96 VLS cells for area air defence (SM-2/SM-6/ESSM), ballistic missile defence (SM-3/SM-6), Tomahawk strike and ASW, adding twin hangars for two MH-60R helicopters that Flights I/II lack. Gave up canister anti-ship missiles, so anti-ship capability rests on SM-6, Tomahawk variants, the 5-inch gun and helicopter-launched Hellfire.",
+   "status": {
+    "in_service": {
+     "value": 46,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "wiki-burke-list",
+      "crs-rl32109"
+     ],
+     "note": "DDG-79 to DDG-124 in commission (DDG-124 Harvey C. Barnum Jr. commissioned 11 April 2026). CRS: Flight IIA totals 47 ships (DDG-79 to 124 plus DDG-127), procured FY1994-FY2016. Sub-groups: 34 baseline IIA (DDG-79 to 112), 3 'Restart' (113-115), 10 'Technology Insertion' (116-124, 127)."
+    },
+    "building_or_planned": {
+     "value": 1,
+     "unit": "count",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "wiki-burke-list"
+     ],
+     "note": "DDG-127 Patrick Gallagher: delivered, commissioning expected 2027. All later hulls are Flight III."
+    },
+    "first_commissioned": 2000,
+    "fleets": "Atlantic and Pacific Fleets; forward-deployed at Yokosuka (Japan) and Rota (Spain)",
+    "note": "Estimated service life 40 years (CRS). About 20 Flight IIA ships are slated for DDG MOD 2.0 (SPY-6(V)4 radar, Aegis Baseline 10, SLQ-32(V)7 SEWIP Block 3, added cooling); the four 'Smart Start' ships DDG-91, 93, 95 and 97 receive SLQ-32(V)7 first (DDG-91 Pinckney in 2023) and the radar later."
+   },
+   "hull_names": [
+    {
+     "name": "Oscar Austin",
+     "pennant": "DDG-79",
+     "commissioned": 2000,
+     "homeport": "Rota, Spain",
+     "flight": "IIA"
+    },
+    {
+     "name": "Roosevelt",
+     "pennant": "DDG-80",
+     "commissioned": 2000,
+     "homeport": "Rota, Spain",
+     "flight": "IIA"
+    },
+    {
+     "name": "Winston S. Churchill",
+     "pennant": "DDG-81",
+     "commissioned": 2001,
+     "homeport": "Mayport",
+     "flight": "IIA"
+    },
+    {
+     "name": "Lassen",
+     "pennant": "DDG-82",
+     "commissioned": 2001,
+     "homeport": "Mayport",
+     "flight": "IIA"
+    },
+    {
+     "name": "Howard",
+     "pennant": "DDG-83",
+     "commissioned": 2001,
+     "homeport": "Yokosuka, Japan",
+     "flight": "IIA"
+    },
+    {
+     "name": "Bulkeley",
+     "pennant": "DDG-84",
+     "commissioned": 2001,
+     "homeport": "Rota, Spain",
+     "flight": "IIA"
+    },
+    {
+     "name": "McCampbell",
+     "pennant": "DDG-85",
+     "commissioned": 2002,
+     "homeport": "Yokosuka, Japan",
+     "flight": "IIA"
+    },
+    {
+     "name": "Shoup",
+     "pennant": "DDG-86",
+     "commissioned": 2002,
+     "homeport": "Yokosuka, Japan",
+     "flight": "IIA"
+    },
+    {
+     "name": "Mason",
+     "pennant": "DDG-87",
+     "commissioned": 2003,
+     "homeport": "Mayport",
+     "flight": "IIA"
+    },
+    {
+     "name": "Preble",
+     "pennant": "DDG-88",
+     "commissioned": 2002,
+     "homeport": "Yokosuka, Japan",
+     "flight": "IIA"
+    },
+    {
+     "name": "Mustin",
+     "pennant": "DDG-89",
+     "commissioned": 2003,
+     "homeport": "Yokosuka, Japan",
+     "flight": "IIA"
+    },
+    {
+     "name": "Chafee",
+     "pennant": "DDG-90",
+     "commissioned": 2003,
+     "homeport": "San Diego",
+     "flight": "IIA"
+    },
+    {
+     "name": "Pinckney",
+     "pennant": "DDG-91",
+     "commissioned": 2004,
+     "homeport": "San Diego",
+     "flight": "IIA"
+    },
+    {
+     "name": "Momsen",
+     "pennant": "DDG-92",
+     "commissioned": 2004,
+     "homeport": "San Diego",
+     "flight": "IIA"
+    },
+    {
+     "name": "Chung-Hoon",
+     "pennant": "DDG-93",
+     "commissioned": 2004,
+     "homeport": "Pearl Harbor",
+     "flight": "IIA"
+    },
+    {
+     "name": "Nitze",
+     "pennant": "DDG-94",
+     "commissioned": 2005,
+     "homeport": "Norfolk",
+     "flight": "IIA"
+    },
+    {
+     "name": "James E. Williams",
+     "pennant": "DDG-95",
+     "commissioned": 2004,
+     "homeport": "Norfolk",
+     "flight": "IIA"
+    },
+    {
+     "name": "Bainbridge",
+     "pennant": "DDG-96",
+     "commissioned": 2005,
+     "homeport": "Norfolk",
+     "flight": "IIA"
+    },
+    {
+     "name": "Halsey",
+     "pennant": "DDG-97",
+     "commissioned": 2005,
+     "homeport": "San Diego",
+     "flight": "IIA"
+    },
+    {
+     "name": "Forrest Sherman",
+     "pennant": "DDG-98",
+     "commissioned": 2006,
+     "homeport": "Norfolk",
+     "flight": "IIA"
+    },
+    {
+     "name": "Farragut",
+     "pennant": "DDG-99",
+     "commissioned": 2006,
+     "homeport": "Mayport",
+     "flight": "IIA"
+    },
+    {
+     "name": "Kidd",
+     "pennant": "DDG-100",
+     "commissioned": 2007,
+     "homeport": "Everett",
+     "flight": "IIA"
+    },
+    {
+     "name": "Gridley",
+     "pennant": "DDG-101",
+     "commissioned": 2007,
+     "homeport": "Everett",
+     "flight": "IIA"
+    },
+    {
+     "name": "Sampson",
+     "pennant": "DDG-102",
+     "commissioned": 2007,
+     "homeport": "Everett",
+     "flight": "IIA"
+    },
+    {
+     "name": "Truxtun",
+     "pennant": "DDG-103",
+     "commissioned": 2009,
+     "homeport": "Norfolk",
+     "flight": "IIA"
+    },
+    {
+     "name": "Sterett",
+     "pennant": "DDG-104",
+     "commissioned": 2008,
+     "homeport": "San Diego",
+     "flight": "IIA"
+    },
+    {
+     "name": "Dewey",
+     "pennant": "DDG-105",
+     "commissioned": 2010,
+     "homeport": "Yokosuka, Japan",
+     "flight": "IIA"
+    },
+    {
+     "name": "Stockdale",
+     "pennant": "DDG-106",
+     "commissioned": 2009,
+     "homeport": "San Diego",
+     "flight": "IIA"
+    },
+    {
+     "name": "Gravely",
+     "pennant": "DDG-107",
+     "commissioned": 2010,
+     "homeport": "Norfolk",
+     "flight": "IIA"
+    },
+    {
+     "name": "Wayne E. Meyer",
+     "pennant": "DDG-108",
+     "commissioned": 2009,
+     "homeport": "Pearl Harbor",
+     "flight": "IIA"
+    },
+    {
+     "name": "Jason Dunham",
+     "pennant": "DDG-109",
+     "commissioned": 2010,
+     "homeport": "Mayport",
+     "flight": "IIA"
+    },
+    {
+     "name": "William P. Lawrence",
+     "pennant": "DDG-110",
+     "commissioned": 2011,
+     "homeport": "Pearl Harbor",
+     "flight": "IIA"
+    },
+    {
+     "name": "Spruance",
+     "pennant": "DDG-111",
+     "commissioned": 2011,
+     "homeport": "San Diego",
+     "flight": "IIA"
+    },
+    {
+     "name": "Michael Murphy",
+     "pennant": "DDG-112",
+     "commissioned": 2012,
+     "homeport": "Pearl Harbor",
+     "flight": "IIA"
+    },
+    {
+     "name": "John Finn",
+     "pennant": "DDG-113",
+     "commissioned": 2017,
+     "homeport": "Yokosuka, Japan",
+     "flight": "IIA Restart"
+    },
+    {
+     "name": "Ralph Johnson",
+     "pennant": "DDG-114",
+     "commissioned": 2018,
+     "homeport": "Yokosuka, Japan",
+     "flight": "IIA Restart"
+    },
+    {
+     "name": "Rafael Peralta",
+     "pennant": "DDG-115",
+     "commissioned": 2017,
+     "homeport": "Yokosuka, Japan",
+     "flight": "IIA Restart"
+    },
+    {
+     "name": "Thomas Hudner",
+     "pennant": "DDG-116",
+     "commissioned": 2018,
+     "homeport": "Mayport",
+     "flight": "IIA Technology Insertion"
+    },
+    {
+     "name": "Paul Ignatius",
+     "pennant": "DDG-117",
+     "commissioned": 2019,
+     "homeport": "Rota, Spain",
+     "flight": "IIA Technology Insertion"
+    },
+    {
+     "name": "Daniel Inouye",
+     "pennant": "DDG-118",
+     "commissioned": 2021,
+     "homeport": "Pearl Harbor",
+     "flight": "IIA Technology Insertion"
+    },
+    {
+     "name": "Delbert D. Black",
+     "pennant": "DDG-119",
+     "commissioned": 2020,
+     "homeport": "Mayport",
+     "flight": "IIA Technology Insertion"
+    },
+    {
+     "name": "Carl M. Levin",
+     "pennant": "DDG-120",
+     "commissioned": 2023,
+     "homeport": "Pearl Harbor",
+     "flight": "IIA Technology Insertion"
+    },
+    {
+     "name": "Frank E. Petersen Jr.",
+     "pennant": "DDG-121",
+     "commissioned": 2022,
+     "homeport": "Pearl Harbor",
+     "flight": "IIA Technology Insertion"
+    },
+    {
+     "name": "John Basilone",
+     "pennant": "DDG-122",
+     "commissioned": 2024,
+     "homeport": "Rota, Spain",
+     "flight": "IIA Technology Insertion"
+    },
+    {
+     "name": "Lenah Sutcliffe Higbee",
+     "pennant": "DDG-123",
+     "commissioned": 2023,
+     "homeport": "San Diego",
+     "flight": "IIA Technology Insertion"
+    },
+    {
+     "name": "Harvey C. Barnum Jr.",
+     "pennant": "DDG-124",
+     "commissioned": 2026,
+     "homeport": "Norfolk",
+     "flight": "IIA Technology Insertion"
+    },
+    {
+     "name": "Patrick Gallagher",
+     "pennant": "DDG-127",
+     "status": "delivered; commissioning expected 2027",
+     "homeport": "Norfolk (planned)",
+     "flight": "IIA Technology Insertion"
+    }
+   ],
+   "dimensions": {
+    "length_m": {
+     "value": 155.3,
+     "unit": "m",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "navy-ff-ddg51",
+      "fas-ddg51",
+      "wiki-burke-class"
+     ],
+     "note": "509.5 ft (155.29 m) per the Navy Fact File; FAS gives 509.5-513 ft."
+    },
+    "beam_m": {
+     "value": 20.1,
+     "unit": "m",
+     "min": 18,
+     "max": 20.1,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-ddg51",
+      "wiki-burke-class"
+     ],
+     "note": "66 ft maximum; 59 ft at the waterline."
+    },
+    "draft_m": {
+     "value": 9.4,
+     "unit": "m",
+     "min": 9.3,
+     "max": 9.4,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-ddg51",
+      "wiki-burke-class",
+      "seaforces-burke"
+     ],
+     "note": "31 ft navigational draft; Seaforces 30.5 ft."
+    },
+    "displacement_full_t": {
+     "value": 9650,
+     "unit": "t",
+     "min": 9340,
+     "max": 9860,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "wiki-burke-class",
+      "seaforces-burke",
+      "fas-ddg51",
+      "crs-rl32109"
+     ],
+     "note": "9,500 long tons (about 9,650 t) full load per Wikipedia and Seaforces; FAS (early IIA) 9,192-9,217 LT; CRS says Aegis cruisers and destroyers displace 'up to about 9,700 tons'. Later Technology Insertion ships are at the heavy end."
+    },
+    "mast_height_m": {
+     "value": null,
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No reliable masthead-height-above-waterline figure found.",
+     "unit": "m"
+    }
+   },
+   "performance": {
+    "max_speed_kn": {
+     "value": 31,
+     "unit": "kn",
+     "min": 30,
+     "max": 31,
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "fas-ddg51",
+      "navaltech-burke",
+      "wiki-burke-class"
+     ],
+     "note": "Officially 'in excess of 30 knots'; figures are class-wide and Flight IIA is about 1,200 t heavier on the same 100,000 shp, so 30 kn is the safer planning figure."
+    },
+    "cruise_speed_kn": {
+     "value": 20,
+     "unit": "kn",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-ddg51",
+      "wiki-burke-class"
+     ],
+     "note": "Speed at which range is quoted."
+    },
+    "range_nm": {
+     "value": 4400,
+     "unit": "nm",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "fas-ddg51",
+      "wiki-burke-class"
+     ],
+     "note": "4,400 nm at 20 kn - a class-wide figure; no Flight IIA-specific figure found."
+    },
+    "propulsion": "COGAG: 4 x GE LM2500-30 gas turbines, 2 shafts with controllable-reversible-pitch propellers, 100,000 shp; stern flap added for fuel efficiency. 3 x 3,000 kW AG9140 ship-service gas turbine generators."
+   },
+   "crew": {
+    "value": 323,
+    "unit": "count",
+    "min": 314,
+    "max": 380,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-burke-class",
+     "seaforces-burke",
+     "fas-ddg51",
+     "navsea-ddg51-factsheet"
+    ],
+    "note": "23 officers + 300 enlisted (Wikipedia, Seaforces); NAVSEA fact sheet about 314; FAS 32 officers + 348 enlisted including an 18-person helicopter detachment."
+   },
+   "signature": {
+    "rcs_class": "reduced",
+    "rcs_basis": "Analyst judgement: steel superstructure with inclined surfaces; from DDG-89 the funnels are shrouded by the superstructure and from DDG-86 the hangars are composite (Wikipedia); no Harpoon canisters. Not a low-observable design; no public RCS figure.",
+    "acoustic_class": "quiet",
+    "acoustic_basis": "Analyst judgement, not sourced in this file: gas-turbine ASW-capable hull; no public radiated-noise data."
+   },
+   "sensors": [
+    {
+     "sensor_id": "US_RADAR_SPY1D",
+     "count": 1,
+     "note": "AN/SPY-1D on DDG-79 to 90, AN/SPY-1D(V) from DDG-91; four fixed faces, aft pair raised one deck (8 ft) to see over the hangars"
+    },
+    {
+     "sensor_id": "US_RADAR_SPG62",
+     "count": 3,
+     "note": "Three AN/SPG-62 illuminators"
+    },
+    {
+     "sensor_id": "US_RADAR_SPS67",
+     "count": 1,
+     "note": "AN/SPS-67(V)3 or (V)5 surface search on DDG-79 to 118"
+    },
+    {
+     "sensor_id": "US_RADAR_SPQ9B",
+     "count": 1,
+     "note": "AN/SPQ-9B replaces SPS-67 from DDG-119 onward ONLY (Technology Insertion ships)"
+    },
+    {
+     "sensor_id": "US_SONAR_SQS53",
+     "count": 1,
+     "note": "AN/SQS-53C bow sonar, SQQ-89(V)15 suite; Kingfisher mine-detection system added in Flight IIA"
+    },
+    {
+     "sensor_id": "US_SONAR_TB37",
+     "count": 1,
+     "note": "TB-37/U MFTA on DDG-113 onward and backfits. Most earlier Flight IIA ships were built with NO towed array (TACTAS deleted as a cost measure)"
+    },
+    {
+     "sensor_id": "US_ESM_SLQ32",
+     "count": 1,
+     "note": "AN/SLQ-32(V)2 (passive) or (V)3 as built; (V)6 SEWIP Block 2 upgrades; (V)7 SEWIP Block 3 on DDG-91 from 2023 and the other DDG MOD 1.5 ships"
+    },
+    {
+     "sensor_id": "US_DATALINK_CEC",
+     "count": 1,
+     "note": "Cooperative Engagement Capability introduced with Flight IIA (Wikipedia)"
+    }
+   ],
+   "armament": [
+    {
+     "weapon_id": "US_SAM_SM2",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 96 cells; load-out not public.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_SAM_SM6",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 96 cells.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_SAM_SM3",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 96 cells; BMD-capable ships.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_SAM_ESSM",
+     "launcher": "Mk 41 VLS, quad-packed",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 96 cells, four per cell.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_LACM_TLAM",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 96 cells.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_MST",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 96 cells. Maritime Strike Tomahawk (RGM-109 Block Va, anti-ship). Defence Industry Europe (Jun 2025) and Wikipedia report the Navy planned MST on Arleigh Burke destroyers by the end of September 2025; Army Recognition (Mar 2026, unattributed) says Early Operational Capability with the surface fleet came in Q4 FY2025 with IOC planned for FY2027, and Janes/Army Recognition assess that USS Spruance fired MST on 28 Feb 2026 (assessed from imagery, not officially confirmed). Shares the Mk 41 cells with TLAM; how many MST any ship carries is not public.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASM_SM6",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 96 cells. SM-6 in its anti-surface mode: same round as the US_SAM_SM6 entry, counted from the same cells. CSIS Missile Threat: the anti-ship mode was announced in Feb 2016 after DDG-53 sank a target ship with SM-6 in Jan 2016; its 64 kg warhead (vs more than 200 kg for Harpoon) may not sink larger warships. Needs an Aegis ship that can already fire SM-6.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_ASW_VLA",
+     "launcher": "Mk 41 VLS",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Shares the 96 cells.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_GUN_MK45",
+     "launcher": "1 x Mk 45 5-inch: Mod 1/2 5-inch/54 on DDG-79 and 80, Mod 4 5-inch/62 from DDG-81",
+     "mounts": {
+      "value": 1,
+      "unit": "count",
+      "confidence": "high",
+      "estimate": false,
+      "sources": [
+       "fas-ddg51",
+       "navaltech-burke",
+       "wiki-burke-class"
+      ],
+      "note": "About 680 rounds stowed (Wikipedia, class-wide)."
+     }
+    },
+    {
+     "weapon_id": "US_CIWS_PHALANX",
+     "launcher": "Mk 15 Phalanx Block 1B",
+     "mounts": {
+      "value": 1,
+      "unit": "count",
+      "min": 1,
+      "max": 2,
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "wiki-burke-class",
+       "seaforces-burke"
+      ],
+      "note": "Two (fore and aft) on DDG-79 to 84; one aft mount on DDG-85 onward (ships built without were retrofitted). On DDG-80, 84 and 117 the aft position carries SeaRAM instead."
+     }
+    },
+    {
+     "weapon_id": "US_SAM_RAM",
+     "launcher": "SeaRAM (Mk 15 Mod 31) in place of the aft Phalanx - DDG-80, 84, 117 only (Rota-based ships)",
+     "rounds": {
+      "value": null,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Launcher capacity not stated in the sources opened for this file; see the US_SAM_RAM weapon entry.",
+      "unit": "count"
+     }
+    },
+    {
+     "weapon_id": "US_GUN_MK38",
+     "launcher": "2 x Mk 38 25 mm",
+     "mounts": {
+      "value": 2,
+      "unit": "count",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "wiki-burke-class"
+      ],
+      "note": "Plus four .50-cal M2."
+     }
+    },
+    {
+     "weapon_id": "US_TORP_MK54",
+     "launcher": "2 x Mk 32 triple 324 mm tubes",
+     "rounds": {
+      "value": 6,
+      "unit": "count",
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "fas-ddg51",
+       "seaforces-burke"
+      ],
+      "note": "Six tubes loaded; Mk 46 / Mk 50 / Mk 54."
+     }
+    },
+    {
+     "weapon_id": "US_LASER_HELIOS",
+     "launcher": "HELIOS on USS Preble (DDG-88); ODIN dazzler on DDG-97, 100, 101, 104, 105, 106, 111, 113",
+     "note": "Individual ships only; per Wikipedia as of 2026."
+    },
+    {
+     "weapon_id": "US_DECOY_SRBOC",
+     "launcher": "Mk 36 SRBOC",
+     "note": ""
+    },
+    {
+     "weapon_id": "US_DECOY_NULKA",
+     "launcher": "Mk 53 Nulka",
+     "note": ""
+    },
+    {
+     "weapon_id": "US_DECOY_NIXIE",
+     "launcher": "AN/SLQ-25 Nixie towed torpedo decoy",
+     "note": ""
+    },
+    {
+     "weapon_id": "US_ECM_SLQ32",
+     "launcher": "AN/SLQ-32(V)3 / (V)6 / (V)7",
+     "note": "Ships with only (V)2 have no active jammer."
+    }
+   ],
+   "vls": {
+    "cells": {
+     "value": 96,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "twz-tico-extension-2024",
+      "fas-ddg51",
+      "wiki-burke-class"
+     ],
+     "note": "32 forward + 64 aft; the six extra cells replace the strikedown cranes of Flights I/II."
+    },
+    "type": "Mk 41 Vertical Launching System, strike-length",
+    "split": "32 forward, 64 aft",
+    "compatible": [
+     "US_SAM_SM2",
+     "US_SAM_SM6",
+     "US_SAM_SM3",
+     "US_SAM_ESSM",
+     "US_LACM_TLAM",
+     "US_ASW_VLA",
+     "US_ASM_MST",
+     "US_ASM_SM6"
+    ],
+    "typical_loadout_note": "Loadout mix is not public; any mix quoted is an analyst assumption. No Harpoon canisters: Harpoon launchers and TACTAS were deleted as a cost/weight measure. Anti-ship rounds therefore come from the cells: Maritime Strike Tomahawk (EOC on Burke destroyers in Q4 FY2025, IOC planned FY2027; Army Recognition, Defence Industry Europe, Wikipedia) and SM-6 in anti-surface mode (CSIS Missile Threat). The Mk 41 is listed by Wikipedia as compatible with LRASM and PAC-3 MSE, but neither is confirmed as a fleet load on this class in the sources opened. No at-sea VLS reload capability in routine service."
+   },
+   "aviation": {
+    "hangar": 2,
+    "aircraft": [
+     {
+      "platform_id": "US_HELO_MH60R",
+      "count": 2
+     }
+    ],
+    "note": "Two hangars outboard of the aft VLS for two MH-60R (SURFLANT excerpt: 'two LAMPS Mk III MH-60 B/R helicopters' with Hellfire and Mk 46/Mk 50 torpedoes); many deployments embark one or two. Hangars composite from DDG-86."
+   },
+   "fire_control": {
+    "area_sam_channels": {
+     "value": 3,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "navaltech-burke",
+      "wiki-burke-class"
+     ],
+     "note": "Three SPG-62 illuminators = three simultaneous terminal illuminations for semi-active SM-2 / ESSM Block 1; time-shared under Aegis so more missiles can be in flight. SM-6 and ESSM Block 2 (active seekers) are not illuminator-limited."
+    },
+    "note": "Aegis Baseline 6.1 (early ships, FAS) / 7.1 with SPY-1D(V) (Naval Technology) as built, later modernised; Baseline 9 is the standard that 'allows a ship to do both air defense and BMD simultaneously' (CRS RL33745, Jan 2026). CEC supports cooperative / engage-on-remote engagements (see US_DATALINK_CEC). DDG MOD 2.0 ships will get SPY-6(V)4 (24 radar module assemblies per face vs 37 on Flight III's SPY-6(V)1) and Baseline 10."
+   },
+   "notes": "DOCTRINE: general-purpose escort and independent operator; with CEC, SM-6 and two MH-60R it is the baseline unit for carrier-group air defence and ASW screening. COMBAT RECORD: USS Mason fired ESSM against Houthi anti-ship missiles in Oct 2016; in the Red Sea Thomas Hudner shot down drones (Nov 2023) and Gravely destroyed two anti-ship ballistic missiles (30 Dec 2023) and, on 30 Jan 2024, a cruise missile with Phalanx inside one mile - evidence that leakers reach the inner layer. Bulkeley fired SM-3/SM-6 against Iranian ballistic missiles on 1 Oct 2024. In the 2026 Iran war (per Wikipedia) Frank E. Petersen Jr. and Michael Murphy conducted mine-clearance operations in the Strait of Hormuz on 11 April and Spruance disabled and seized MV Touska on 19 April; no US destroyer damage is reported. COUNTER-UAS: Coyote interceptor launchers (two 4-cell) have been fitted to a few ships since Aug 2025 (Wikipedia passages name DDG-81 and DDG-96, or DDG-96 and DDG-103; DDG-120 has an 8-cell launcher). LIMITATIONS: three illuminators; 31-ft sonar-dome draft; most hulls before DDG-113 have no towed array (hull sonar plus helicopters only); no dedicated anti-ship missile canisters (anti-ship fire comes from Mk 41 cells: Maritime Strike Tomahawk and SM-6 in anti-surface mode); magazine cannot be reloaded at sea. DDGs 91-96 were built with a remote-minehunting bay (AN/WLD-1), a programme cancelled in 2016. SURVIVABILITY: as Flight I plus five blast-resistant bulkheads.",
+   "sources": [
+    "crs-rl32109",
+    "crs-rl33745",
+    "navy-ff-ddg51",
+    "navsea-ddg51-factsheet",
+    "surflant-ddg-info",
+    "fas-ddg51",
+    "navaltech-burke",
+    "wiki-burke-class",
+    "wiki-burke-list",
+    "seaforces-burke",
+    "twz-tico-extension-2024",
+    "wiki-mk41",
+    "wiki-lha7",
+    "wiki-tomahawk-missile",
+    "armyrec-mst-spruance-2026",
+    "defenceindustryeu-mst-2025",
+    "csis-mt-sm6"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "navy-ff-cvn",
+   "title": "Aircraft Carriers - CVN (Navy Fact File)",
+   "publisher": "US Navy",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169795/aircraft-carriers-cvn/",
+   "published": "2025-02-27",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A",
+   "note": "navy.mil / usni.org returned HTTP 403 to the fetch tool during this task; only the search-result excerpt of this page was read, and only the facts quoted in that excerpt are attributed to it."
+  },
+  {
+   "id": "navy-ff-ddg51",
+   "title": "Destroyers (DDG 51) (Navy Fact File)",
+   "publisher": "US Navy",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169871/destroyers-ddg-51/",
+   "published": "2026-07-07",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A",
+   "note": "navy.mil / usni.org returned HTTP 403 to the fetch tool during this task; only the search-result excerpt of this page was read, and only the facts quoted in that excerpt are attributed to it."
+  },
+  {
+   "id": "navsea-ddg51-factsheet",
+   "title": "DDG 51 Fact Sheet",
+   "publisher": "Naval Sea Systems Command, PEO Ships",
+   "url": "https://www.navsea.navy.mil/Home/Team-Ships/PEO-Ships/DDG-51/Fact-Sheet",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A",
+   "note": "navy.mil / usni.org returned HTTP 403 to the fetch tool during this task; only the search-result excerpt of this page was read, and only the facts quoted in that excerpt are attributed to it."
+  },
+  {
+   "id": "surflant-ddg-info",
+   "title": "Destroyer Ship Class (DDG) Info Page",
+   "publisher": "Commander, Naval Surface Force Atlantic",
+   "url": "https://www.surflant.usff.navy.mil/Organization/Operational-Forces/Destroyers/Destroyer-Ship-Class-DDG-Info-Page/",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A",
+   "note": "navy.mil / usni.org returned HTTP 403 to the fetch tool during this task; only the search-result excerpt of this page was read, and only the facts quoted in that excerpt are attributed to it."
+  },
+  {
+   "id": "crs-rs20643",
+   "title": "Navy Ford (CVN-78) Class Aircraft Carrier Program: Background and Issues for Congress (RS20643)",
+   "publisher": "Congressional Research Service (mirror: EveryCRSReport.com)",
+   "url": "https://www.everycrsreport.com/reports/RS20643.html",
+   "published": "2025-12-04",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "crs-rl32109",
+   "title": "Navy DDG-51 and DDG-1000 Destroyer Programs: Background and Issues for Congress (RL32109)",
+   "publisher": "Congressional Research Service (mirror: EveryCRSReport.com)",
+   "url": "https://www.everycrsreport.com/reports/RL32109.html",
+   "published": "2025-12-05",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "crs-r43543",
+   "title": "Navy LPD-17 Flight II and LHA Amphibious Ship Programs: Background and Issues for Congress (R43543)",
+   "publisher": "Congressional Research Service (mirror: EveryCRSReport.com)",
+   "url": "https://www.everycrsreport.com/reports/R43543.html",
+   "published": "2026-01-12",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "crs-rl33745",
+   "title": "Navy Aegis Ballistic Missile Defense (BMD) Program: Background and Issues for Congress (RL33745)",
+   "publisher": "Congressional Research Service (mirror: EveryCRSReport.com)",
+   "url": "https://www.everycrsreport.com/reports/RL33745.html",
+   "published": "2026-01-20",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "gao-25-106728",
+   "title": "Amphibious Warfare Fleet: Navy Needs to Complete Key Efforts to Better Ensure Ships Are Available for Marines (GAO-25-106728)",
+   "publisher": "US Government Accountability Office",
+   "url": "https://www.gao.gov/products/gao-25-106728",
+   "published": "2024-12-03",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "navaltech-ford-class",
+   "title": "Gerald R Ford Class (CVN 78/79) - US Navy CVN 21 Future Carrier Programme",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/gerald-r-ford-class/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-nimitz",
+   "title": "Nimitz Class Aircraft Carrier",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/nimitz/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-ticonderoga",
+   "title": "Ticonderoga Class Aegis Guided Missile Cruisers",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/ticonderoga/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-wasp",
+   "title": "Wasp Class Amphibious Assault Ship",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/wasp/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-burke",
+   "title": "Arleigh Burke Class (Aegis) Destroyer",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/burke/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-america",
+   "title": "America Class Amphibious Assault Ship",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/americaclassamphibio/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "fas-ddg51",
+   "title": "DDG-51 Arleigh Burke-class",
+   "publisher": "Federation of American Scientists (Military Analysis Network)",
+   "url": "https://man.fas.org/dod-101/sys/ship/ddg-51.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "fas-cg47",
+   "title": "CG-47 Ticonderoga-class",
+   "publisher": "Federation of American Scientists (Military Analysis Network)",
+   "url": "https://man.fas.org/dod-101/sys/ship/cg-47.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "fas-cvn68",
+   "title": "CVN-68 Nimitz-class",
+   "publisher": "Federation of American Scientists (Military Analysis Network)",
+   "url": "https://man.fas.org/dod-101/sys/ship/cvn-68.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "fas-lhd1",
+   "title": "LHD-1 Wasp class",
+   "publisher": "Federation of American Scientists (Military Analysis Network)",
+   "url": "https://man.fas.org/dod-101/sys/ship/lhd-1.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "seaforces-ford",
+   "title": "Gerald R. Ford class Aircraft Carrier",
+   "publisher": "Seaforces.org",
+   "url": "https://www.seaforces.org/usnships/cvn/Gerald-R-Ford-class.htm",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "seaforces-nimitz",
+   "title": "Nimitz class Aircraft Carrier",
+   "publisher": "Seaforces.org",
+   "url": "https://www.seaforces.org/usnships/cvn/Nimitz-class.htm",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "seaforces-america",
+   "title": "America class Amphibious Assault Ship",
+   "publisher": "Seaforces.org",
+   "url": "https://www.seaforces.org/usnships/lha/America-class.htm",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "seaforces-wasp",
+   "title": "Wasp class Amphibious Assault Ship",
+   "publisher": "Seaforces.org",
+   "url": "https://www.seaforces.org/usnships/lhd/Wasp-class.htm",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "seaforces-ticonderoga",
+   "title": "Ticonderoga class Guided Missile Cruiser",
+   "publisher": "Seaforces.org",
+   "url": "https://www.seaforces.org/usnships/cg/Ticonderoga-class.htm",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "seaforces-burke",
+   "title": "Arleigh Burke class Guided Missile Destroyer",
+   "publisher": "Seaforces.org",
+   "url": "https://www.seaforces.org/usnships/ddg/Arleigh-Burke-class.htm",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "destroyerhistory-burke-flighti",
+   "title": "Arleigh Burke class, Flight I",
+   "publisher": "Destroyer History Foundation",
+   "url": "https://destroyerhistory.org/arleighburkeclass/flighti/",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ford-class",
+   "title": "Gerald R. Ford-class aircraft carrier",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gerald_R._Ford-class_aircraft_carrier",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-uss-ford",
+   "title": "USS Gerald R. Ford",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Gerald_R._Ford",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-cvn79",
+   "title": "USS John F. Kennedy (CVN-79)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_John_F._Kennedy_(CVN-79)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-nimitz-class",
+   "title": "Nimitz-class aircraft carrier",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-uss-nimitz",
+   "title": "USS Nimitz",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Nimitz",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-uss-truman",
+   "title": "USS Harry S. Truman",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Harry_S._Truman",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-carrier-air-wing",
+   "title": "Carrier air wing",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carrier_air_wing",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-america-class",
+   "title": "America-class amphibious assault ship",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/America-class_amphibious_assault_ship",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-lha7",
+   "title": "USS Tripoli (LHA-7)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Tripoli_(LHA-7)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-lha8",
+   "title": "USS Bougainville (LHA-8)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Bougainville_(LHA-8)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-wasp-class",
+   "title": "Wasp-class amphibious assault ship",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wasp-class_amphibious_assault_ship",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ticonderoga-class",
+   "title": "Ticonderoga-class cruiser",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-uss-princeton",
+   "title": "USS Princeton (CG-59)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Princeton_(CG-59)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-burke-class",
+   "title": "Arleigh Burke-class destroyer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-burke-list",
+   "title": "List of Arleigh Burke-class destroyers",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_Arleigh_Burke-class_destroyers",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-mk41",
+   "title": "Mark 41 vertical launching system",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mark_41_vertical_launching_system",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "twz-tico-extension-2024",
+   "title": "Full Retirement Of Ticonderoga Cruisers On Hold, Trio To Remain In Service Into 2029",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/sea/full-retirement-of-ticonderoga-cruisers-on-hold-trio-to-remain-in-service-into-2029",
+   "published": "2024-11-05",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "stripes-tico-decom-2026",
+   "title": "Navy decommissions 2 of its last Ticonderoga-class guided-missile cruisers",
+   "publisher": "Stars and Stripes",
+   "url": "https://www.stripes.com/branches/navy/2026-10-01/ticonderoga-guided-missile-cruisers-23030609.html",
+   "published": "2026-10-02",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "stripes-robert-smalls-2026",
+   "title": "Last Japan-based cruiser departs Yokosuka as Navy phases out Ticonderoga class",
+   "publisher": "Stars and Stripes",
+   "url": "https://www.stripes.com/theaters/asia_pacific/2026-10-05/uss-robert-smalls-cruiser-yokosuka-japan-23059177.html",
+   "published": "2026-10-05",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "breakingdefense-nimitz-2027",
+   "title": "Aircraft carrier Nimitz gets service life extension, won't be decommissioned until 2027",
+   "publisher": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/03/aircraft-carrier-nimitz-gets-service-life-extension-wont-be-decommissioned-until-2027/",
+   "published": "2026-03-14",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "defensenews-inactivation-2026",
+   "title": "Navy releases list of ships it plans to inactivate this year",
+   "publisher": "Defense News",
+   "url": "https://www.defensenews.com/news/your-navy/2026/04/29/navy-releases-list-of-ships-it-plans-to-inactivate-this-year/",
+   "published": "2026-04-29",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "usni-nimitz-extension-2026",
+   "title": "Navy Extends USS Nimitz Service Life to 2027, in Line with Carrier John F. Kennedy's Delivery",
+   "publisher": "USNI News",
+   "url": "https://news.usni.org/2026/03/14/navy-extends-uss-nimitz-service-life-to-2027-in-line-with-carrier-john-f-kennedys-delivery",
+   "published": "2026-03-14",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B",
+   "note": "navy.mil / usni.org returned HTTP 403 to the fetch tool during this task; only the search-result excerpt of this page was read, and only the facts quoted in that excerpt are attributed to it."
+  },
+  {
+   "id": "usni-fleet-tracker-2026-11-09",
+   "title": "USNI News Fleet and Marine Tracker: Nov. 9, 2026",
+   "publisher": "USNI News",
+   "url": "https://news.usni.org/2026/11/09/usni-news-fleet-and-marine-tracker-nov-9-2026",
+   "published": "2026-11-09",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B",
+   "note": "navy.mil / usni.org returned HTTP 403 to the fetch tool during this task; only the search-result excerpt of this page was read, and only the facts quoted in that excerpt are attributed to it."
+  },
+  {
+   "id": "usni-fleet-tracker-2026-11-16",
+   "title": "USNI News Fleet and Marine Tracker: Nov. 16, 2026",
+   "publisher": "USNI News",
+   "url": "https://news.usni.org/2026/11/16/usni-news-fleet-and-marine-tracker-nov-16-2026",
+   "published": "2026-11-16",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B",
+   "note": "navy.mil / usni.org returned HTTP 403 to the fetch tool during this task; only the search-result excerpt of this page was read, and only the facts quoted in that excerpt are attributed to it."
+  },
+  {
+   "id": "usni-fleet-tracker-2026-11-23",
+   "title": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
+   "publisher": "USNI News",
+   "url": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
+   "published": "2026-11-23",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B",
+   "note": "navy.mil / usni.org returned HTTP 403 to the fetch tool during this task; only the search-result excerpt of this page was read, and only the facts quoted in that excerpt are attributed to it."
+  },
+  {
+   "id": "wiki-tomahawk-missile",
+   "title": "Tomahawk (missile)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tomahawk_(missile)",
+   "accessed": "2026-12-08",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "armyrec-mst-spruance-2026",
+   "title": "US Navy's USS Spruance destroyer fires new Maritime Strike Tomahawk missile in Epic Fury operation",
+   "publisher": "Army Recognition",
+   "url": "https://armyrecognition.com/news/navy-news/2026/us-navys-uss-spruance-destroyer-fires-new-maritime-strike-tomahawk-missile-in-epic-fury-operation",
+   "published": "2026-03-02",
+   "accessed": "2026-12-08",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "defenceindustryeu-mst-2025",
+   "title": "U.S. Navy deploys advanced Maritime Strike Tomahawk to boost anti-ship capabilities",
+   "publisher": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-navy-deploys-advanced-maritime-strike-tomahawk-to-boost-anti-ship-capabilities/",
+   "published": "2025-06-13",
+   "accessed": "2026-12-08",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "csis-mt-sm6",
+   "title": "Standard Missile-6 (SM-6)",
+   "publisher": "CSIS Missile Threat",
+   "url": "https://missilethreat.csis.org/defsys/sm-6/",
+   "published": "2026-01-28",
+   "accessed": "2026-12-08",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "dvids-essex-essm-2022",
+   "title": "USS Essex Underway Operations (photo 7063413)",
+   "publisher": "DVIDS / US Navy",
+   "url": "https://www.dvidshub.net/image/7063413/uss-essex-underway-operations",
+   "published": "2022-02-23",
+   "accessed": "2026-12-08",
+   "type": "government",
+   "reliability": "A",
+   "note": "Photo caption: a Fire Controlman on USS Essex (LHD 2) prepares to unload a RIM-162D-class missile from a NATO Sea Sparrow Surface Missile System launcher, 22 Feb 2022."
+  }
+ ]
+}

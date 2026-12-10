@@ -1,8 +1,9 @@
 import { clamp, angDiff, wrapAngle, DOMAIN, SIDE, IDENT, Rng } from './constants.js';
 import { weapon } from './weapons.db.js';
 
-const rng = new Rng(4242);
 let _oid = 1;
+/** Start weapon numbering again. Called when a world is built, so the same sortie numbers alike. */
+export function resetOrdnanceIds() { _oid = 1; }
 
 /*
  * In-flight ordnance.
@@ -44,7 +45,8 @@ export class Ordnance {
     this.seekerActivateRange = opts.seekerActivateRange ?? (this.def.seekerRange || 20000);
     this.seekerActive = false;
     this.acquired = false;
-    this.passiveSeeker = this.weaponId === 'NSM';
+    // A seeker that never radiates gives the target's ESM nothing to hear.
+    this.passiveSeeker = !!this.def.passive || this.weaponId === 'NSM';
     this.midcourseUpdates = 0;
     this.lastMidcourse = 0;
     this.phase = 'BOOST';
@@ -87,6 +89,9 @@ export class Ordnance {
 export class OrdnanceSystem {
   constructor(world) {
     this.world = world;
+    // Its own stream, drawn from the sortie seed. This was one generator with a fixed seed
+    // shared by every world in the page, so every sortie rolled the same combat dice.
+    this.rng = world.stream('ordnance');
     this.events = [];
   }
 
@@ -266,6 +271,21 @@ export class OrdnanceSystem {
     if (skimmer && dToAim < Math.max(80000, o.seekerActivateRange * 1.4) && o.phase !== 'BOOST') {
       o.alt += clamp((def.terminalAlt ?? 6) - o.alt, -70 * dt, 40 * dt);
     }
+    // A diver comes down on a line from its cruise height to the target, starting about one and a
+    // half cruise heights out. It used to start down only when its seeker locked, at no more than
+    // 420 m/s, so a Kh-32 locking 35 km out at Mach 5 arrived at 31 km altitude and was counted a
+    // hit. It never crossed an SM-2, ESSM or RAM envelope on the way: once the SM-6s were gone it
+    // could not be touched, and in IRON RAIN twelve of them sank three escorts with 128 ESSM unfired.
+    if (!skimmer && o.phase !== 'BOOST') {
+      const ta = def.terminalAlt ?? 400;
+      const top = Math.max(ta, def.cruiseAlt || o.alt);
+      const diveStart = Math.max(20000, top * 1.5);
+      const dTgt = o.acquired && o.truth ? Math.hypot(o.truth.x - o.x, o.truth.z - o.z) : dToAim;
+      if (dTgt < diveStart) {
+        const want = ta + (top - ta) * (dTgt / diveStart);
+        if (o.alt > want) o.alt = Math.max(want, o.alt - 3000 * dt);
+      }
+    }
 
     // Steering
     let tx = o.aim.x, tz = o.aim.z;
@@ -309,7 +329,8 @@ export class OrdnanceSystem {
     // Impact
     if (o.acquired && o.truth) {
       const r = Math.hypot(o.truth.x - o.x, o.truth.z - o.z);
-      if (r < Math.max(35, o.speed * dt * 1.2)) return this._impact(o, o.truth, now);
+      // Down at the target's height, too: a round passing overhead has not hit it.
+      if (r < Math.max(35, o.speed * dt * 1.2) && o.alt < Math.max(1500, (def.terminalAlt ?? 6) * 3)) return this._impact(o, o.truth, now);
       if (!o.truth.alive) { o.acquired = false; o.truth = null; o.phase = 'SEARCH'; }
     }
     if (o.decoyed) {
@@ -382,7 +403,7 @@ export class OrdnanceSystem {
     const w = def.warhead || 200;
     const disp = Math.max(800, target.cls.displacement || 6000);
     const scale = clamp(Math.sqrt(w / 250) * Math.pow(6000 / disp, 0.35), 0.3, 2.2);
-    const dmg = (target.maxHp * 0.42) * scale * (0.7 + rng.next() * 0.6);
+    const dmg = (target.maxHp * 0.42) * scale * (0.7 + this.rng.next() * 0.6);
     const killed = target.applyDamage(dmg, 'BLAST');
     this.events.push({ kind: 'HIT', ord: o, target, t: now, damage: dmg, killed, x: o.x, z: o.z });
     return true;
@@ -455,11 +476,11 @@ export class OrdnanceSystem {
       if ((t.def?.terminalSpeed || 0) > 700) pk *= 0.80;
       if (t.def?.stealth !== undefined) pk *= clamp(t.def.stealth * 0.8 + 0.34, 0.44, 1.0);
       o.kill('INTERCEPT');
-      if (rng.next() < pk) {
+      if (this.rng.next() < pk) {
         // A SAM's target may be an in-flight round (which is killed outright) or
         // an aircraft (which takes damage and may survive a near miss).
         if (typeof t.kill === 'function') t.kill('SHOT DOWN');
-        else if (typeof t.applyDamage === 'function') t.applyDamage(t.maxHp * (0.6 + rng.next() * 0.7), 'BLAST');
+        else if (typeof t.applyDamage === 'function') t.applyDamage(t.maxHp * (0.6 + this.rng.next() * 0.7), 'BLAST');
         this.events.push({ kind: 'INTERCEPT', ord: o, target: t, t: now, x: t.x, z: t.z, alt: t.alt, success: true });
       } else {
         this.events.push({ kind: 'INTERCEPT', ord: o, target: t, t: now, x: t.x, z: t.z, alt: t.alt, success: false });
@@ -511,7 +532,7 @@ export class OrdnanceSystem {
         // it stays far more lethal than a missile of the same warhead weight.
         const disp = Math.max(800, o.truth.cls.displacement || 6000);
         const tScale = clamp(Math.sqrt((def.warhead || 250) / 200) * Math.pow(9000 / disp, 0.28), 0.5, 2.4);
-        const dmg = (o.truth.maxHp * 0.60) * tScale * (0.8 + rng.next() * 0.5);
+        const dmg = (o.truth.maxHp * 0.60) * tScale * (0.8 + this.rng.next() * 0.5);
         const killed = o.truth.applyDamage(dmg, 'TORPEDO');
         this.events.push({ kind: 'HIT', ord: o, target: o.truth, t: now, damage: dmg, killed, torpedo: true, x: o.x, z: o.z });
         return;

@@ -1,14 +1,15 @@
+import { newLedger, noteLaunch, noteForecast, noteDefenceKill, noteFirstContact, sweep as sweepLedger, salvoResult } from './Ledger.js';
 import { SIDE, EMCON, ROE, DOMAIN, IDENT, clamp, NM, KNOT, Rng, WEAPONS_QUALITY_TQ, tqFromSigma } from './constants.js';
-import { Unit } from './Unit.js';
-import { TrackTable } from './Tracks.js';
+import { Unit, resetUnitIds } from './Unit.js';
+import { TrackTable, resetTrackIds } from './Tracks.js';
 import { SensorSystem } from './Sensors.js';
-import { OrdnanceSystem } from './Ordnance.js';
+import { OrdnanceSystem, resetOrdnanceIds } from './Ordnance.js';
 import { DefenseSystem } from './Defense.js';
 import { RedCommander, BlueAutonomy } from './AI.js';
 import { weapon } from './weapons.db.js';
-import { FlightDeck } from './FlightDeck.js';
+import { FlightDeck, FRAME, loadout } from './FlightDeck.js';
 import { Sonobuoy } from './Sonobuoy.js';
-import { SignalSystem } from './Signals.js';
+import { SignalSystem, reloadableAtSea, missileFraction, resetSignalIds } from './Signals.js';
 import { WeatherSystem } from './Weather.js';
 
 /**
@@ -16,9 +17,42 @@ import { WeatherSystem } from './Weather.js';
  * everything that is merely BELIEVED. Keeping those two apart is what makes fog
  * of war a mechanic instead of a UI filter.
  */
+/**
+ * The simulation's one step size, in seconds of game time.
+ *
+ * The world used to be advanced by whatever the last frame took, cut into pieces of at most half
+ * a second, so the same sortie came out differently on a fast machine and a slow one, and at 4x
+ * and at 64x. A review against other games in the genre listed this first among the things that
+ * made "the same fight again" impossible. Every step is now exactly this long, whatever the frame
+ * rate and whatever the time compression; compression only changes how many are run per frame.
+ *
+ * A thirtieth of a second is the largest step that still looks continuous at 1x without the view
+ * having to interpolate, and at 64x costs about five milliseconds a frame (measured).
+ */
+export const SIM_STEP = 1 / 30;
+
+/** Fixed steps between runs of the mission's tests: half a second of game time. */
+const MISSION_EVERY = 15;
+
+const clockMs = () => (typeof performance !== 'undefined' ? performance.now() : Date.now());
+
+/** Mix a stream name into a seed, so each system draws from its own repeatable sequence. */
+function mixSeed(seed, name) {
+  let h = (seed >>> 0) ^ 0x9e3779b9;
+  for (let i = 0; i < name.length; i++) { h ^= name.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
+  h ^= h >>> 15; h = Math.imul(h, 0x2c1b3c6d) >>> 0; h ^= h >>> 12;
+  return (h >>> 0) || 1;
+}
+
 export class World {
   constructor(scenario) {
     this.scenario = scenario;
+    // Numbering starts again with each world, so the same sortie gives the same track, weapon
+    // and signal numbers. The counters were shared by every world built in the page.
+    resetUnitIds(); resetTrackIds(); resetOrdnanceIds(); resetSignalIds();
+    this.seed = (scenario.seed || 20260825) >>> 0;
+    this.tick = 0;            // fixed steps taken
+    this._owed = 0;           // game time asked for and not yet simulated
     this.time = 0;
     this.units = [];
     this.weapons = [];
@@ -68,6 +102,8 @@ export class World {
        * two-hour action produces thousands of events and about eight moments.
        */
       moments: [],
+      // Round by round, salvo by salvo, first contact by first contact: see Ledger.js.
+      ledger: newLedger(),
     };
     this.listeners = [];
     this.paused = false;
@@ -97,7 +133,10 @@ export class World {
 
   picture(side) { return this.tables[side]; }
 
-  add(unit) { this.units.push(unit); return unit; }
+  add(unit) { unit.rng = this._damageRng || (this._damageRng = this.stream('damage')); this.units.push(unit); return unit; }
+
+  /** A random stream of its own for one system, derived from the sortie seed. */
+  stream(name) { return new Rng(mixSeed(this.seed, name)); }
 
   spawn(opts) {
     const u = this.add(new Unit(opts));
@@ -140,16 +179,29 @@ export class World {
    * factor. Kinematics are subdivided so a 64x step never lets a Mach 4 missile
    * teleport through a ship.
    */
-  step(dtReal, scale) {
+  step(dtReal, scale, budgetMs = 0) {
     if (this.paused) return;
-    const total = dtReal * scale;
-    const maxStep = 0.5;
-    let remaining = Math.min(total, 8);   // never simulate more than 8 s per frame
-    let guard = 0;
-    while (remaining > 0.0001 && guard++ < 40) {
-      const dt = Math.min(maxStep, remaining);
-      remaining -= dt;
-      this._substep(dt);
+    // Game time is owed, then paid off in whole steps of SIM_STEP. What is left over (less than
+    // one step) carries to the next call, so nothing is lost and nothing is rounded.
+    // Never owe more than 8 s at once: a tab that stalls does not fast-forward when it wakes.
+    // The mission's tests run once before the first step, always, so that whether they have
+    // been run at time zero does not depend on how long the first frame happened to be.
+    if (this.tick === 0 && this.mission) this.mission.step();
+    this._owed = Math.min(this._owed + dtReal * scale, 8 + SIM_STEP);
+    const t0 = budgetMs ? clockMs() : 0;
+    let n = 0;
+    while (this._owed >= SIM_STEP) {
+      this._owed -= SIM_STEP;
+      this._substep(SIM_STEP);
+      this.tick++;
+      // The mission's objective and outcome tests, twice a game second, on the same fixed beat.
+      if (this.tick % MISSION_EVERY === 0) {
+        this._watchRaid();
+        if (this.mission) this.mission.tick();
+      }
+      // A frame that cannot afford every step it owes runs fewer and forgets the rest: the game
+      // slows a little at the highest compression on a slow machine, and the result is the same.
+      if (budgetMs && (++n & 7) === 0 && clockMs() - t0 > budgetMs) { this._owed = Math.min(this._owed, SIM_STEP); break; }
     }
   }
 
@@ -276,10 +328,13 @@ export class World {
     for (const e of this.sensors.drain()) this._onSensorEvent(e, now);
     for (const e of this.ordnance.drain()) this._onOrdnanceEvent(e, now);
     for (const e of this.defense.drain()) this._onDefenseEvent(e, now);
+    // After the events, so each finished round already carries what stopped it or what it hit.
+    this._closeSalvos(now);
   }
 
   _onSensorEvent(e, now) {
     const t = e.track;
+    if (e.kind === 'NEW_CONTACT') noteFirstContact(this, e, now);   // both sides, for the debrief
     if (e.unit && e.unit.side !== SIDE.BLUE) return;   // the player only hears his own net
     if (e.kind === 'NEW_CONTACT') {
       if (t.identity === IDENT.FRIEND) return;
@@ -303,6 +358,7 @@ export class World {
   _onOrdnanceEvent(e, now) {
     const o = e.ord;
     if (e.kind === 'LAUNCH') {
+      noteLaunch(this, o, e.shooter, now);
       if (o.category === 'ASM') {
         if (o.side === SIDE.BLUE) this.stats.asmFired++;
         else this.stats.redAsmFired++;
@@ -321,6 +377,10 @@ export class World {
       // about a mechanic (seekers taking the biggest return) that is doing
       // exactly what it should.
       tgt._lastHitBy = o.side;
+      // And which weapon, from whom: the debrief's account of a loss names its cause.
+      tgt._lastHitWith = o.def.name;
+      tgt._lastHitFrom = o.shooter ? o.shooter.name : null;
+      o._victim = tgt.side === SIDE.NEUTRAL ? `neutral ${tgt.name}` : tgt.name;
       if (o.category === 'ASM' && o.side === SIDE.BLUE) this.stats.asmHit++;
       this.emit({ type: 'HIT', ord: o, target: tgt, x: e.x, z: e.z, killed: e.killed, torpedo: e.torpedo });
       const isBlue = tgt.side === SIDE.BLUE;
@@ -356,6 +416,16 @@ export class World {
     } else if (e.kind === 'INTERCEPT') {
       this.emit({ type: 'INTERCEPT', ord: o, target: e.target, success: e.success, x: e.x, z: e.z, alt: e.alt });
       if (e.success && o.side === SIDE.BLUE) this.stats.samHit++;
+      if (e.success) {
+        noteDefenceKill(this, o);
+        if (e.target) e.target._stoppedBy = `${o.def.name} from ${o.shooter ? o.shooter.name : 'unknown'}`;
+        // An aircraft brought down by a missile raises no HIT, so its cause is noted here.
+        if (e.target && typeof e.target.applyDamage === 'function') {
+          e.target._lastHitBy = o.side;
+          e.target._lastHitWith = o.def.name;
+          e.target._lastHitFrom = o.shooter ? o.shooter.name : null;
+        }
+      }
     } else if (e.kind === 'DECOYED') {
       this.emit({ type: 'DECOYED', ord: o });
     }
@@ -369,6 +439,7 @@ export class World {
         this.comms.push({ t: now, from: e.unit.name, priority: 'FLASH', text: `Engaging inbound — birds away.` });
       }
     } else if (e.kind === 'CIWS_KILL') {
+      if (e.ord) e.ord._stoppedBy = `close-in guns of ${e.unit.name}`;
       this.emit({ type: 'CIWS_KILL', ord: e.ord, x: e.x, z: e.z, alt: e.alt, unit: e.unit });
     } else if (e.kind === 'CIWS_FIRE') {
       this.emit({ type: 'CIWS_FIRE', unit: e.unit, ord: e.ord });
@@ -379,7 +450,12 @@ export class World {
       }
     } else if (e.kind === 'ASW_LAUNCH') {
       this.emit({ type: 'LAUNCH', ord: e.ord, unit: e.unit });
-      this.comms.push({ t: now, from: e.unit.name, priority: 'PRIORITY', text: `ASROC away on ${e.track.id}.` });
+      // Named for what went: every launch used to be "ASROC away", a helicopter's dropped
+      // torpedo included, and an enemy escort's launches were read out on our own circuit.
+      if (e.unit.side === SIDE.BLUE) {
+        const what = e.ord.def?.rocketThrown ? 'ASROC away' : e.unit.isAir ? 'Torpedo dropped' : 'Torpedo away';
+        this.comms.push({ t: now, from: e.unit.name, priority: 'PRIORITY', text: `${what} on ${e.track.id}.` });
+      }
     }
   }
 
@@ -424,7 +500,10 @@ export class World {
       if (u.despawned) continue;
       const list = u.side === SIDE.BLUE ? this.stats.blueLosses
         : u.side === SIDE.RED ? this.stats.redLosses : this.stats.neutralLosses;
-      list.push({ id: u.id, name: u.name, cls: u.cls.display, t: now, by: u._lastHitBy || 'UNKNOWN' });
+      list.push({
+        id: u.id, name: u.name, cls: u.cls.display, t: now, by: u._lastHitBy || 'UNKNOWN',
+        weapon: u._lastHitWith || null, from: u._lastHitFrom || null,
+      });
       this._dropTracksOn(u, now);
       this.emit({ type: 'SUNK', unit: u });
       if (u.side === SIDE.BLUE) {
@@ -437,14 +516,120 @@ export class World {
           t: now, from: 'TF-44 OPS', priority: 'FLASH',
           text: ours
             ? `NEUTRAL VESSEL ${u.name} DESTROYED BY OUR ORDNANCE. Log the position. There will be an inquiry.`
-            : `${u.name} has been sunk by a Volsk anti-ship missile. She was a merchant on a declared route. Their seekers are taking the biggest return in the basket and they do not appear to care.`,
+            : `${u.name} has been sunk by a ${this.scenario.lex.ADJ} anti-ship missile. She was a merchant on a declared route. Their seekers are taking the biggest return in the basket and they do not appear to care.`,
         });
       }
     }
   }
 
+  /**
+   * Close the books on weapons that have finished, and say how each of our salvos ended.
+   *
+   * One line when the last round of a salvo is gone. The net used to carry a line per round
+   * ("round expended"), so the result of a twelve-round salvo was twelve lines spread over
+   * several minutes that nobody added up. What is reported is what the firing ship would know:
+   * impacts, rounds that searched and found nothing, and rounds that stopped answering. Which
+   * defence stopped them is in the debrief, where the other side's account is available.
+   */
+  _closeSalvos(now) {
+    for (const id of sweepLedger(this, now)) {
+      const s = this.stats.ledger.salvos[id];
+      if (!s || s.side !== SIDE.BLUE) continue;
+      const r = salvoResult(this, id);
+      const lost = r.shotDown + r.guns + r.decoyed + r.spent;
+      const parts = [`${r.hit} ${r.hit === 1 ? 'impact' : 'impacts'}`];
+      if (r.noAcq) parts.push(`${r.noAcq} searched and found nothing`);
+      if (lost) parts.push(`${lost} lost in flight`);
+      this.comms.push({
+        t: now, from: 'TF-44 WEAPONS', priority: r.hit ? 'PRIORITY' : 'ROUTINE',
+        text: `Salvo complete: ${r.n} × ${r.mixed ? 'mixed weapons' : s.w} on ${s.tgt || 'the aim point'} — ${parts.join(', ')}.`
+          + (s.forecast ? ` Forecast was ${s.forecast.hits.toFixed(1)}.` : ''),
+        trackId: s.tgt || undefined,
+      });
+      this.emit({ type: 'SALVO_DONE', salvoId: id, result: r, salvo: s });
+    }
+  }
+
+  /** The forecast the firing panel showed, kept beside the salvo it was shown for. */
+  noteForecast(salvoId, forecast) { noteForecast(this, salvoId, forecast); }
+
   notifyRedStrike(shooter, count, wid, now) {
+    // Kept for the record of the sortie. The player's raid warning no longer comes from here:
+    // it comes from _watchRaid, when their own picture holds something inbound.
     this.emit({ type: 'RED_STRIKE', shooter, count, wid });
+  }
+
+  /**
+   * Hostile missiles and torpedoes that a side's picture holds at this moment.
+   *
+   * The same test the plot uses to decide whether to draw a hostile round (TacticalOverlay
+   * _drawOrdnance), so the warning, the phase and the plot can never disagree about a raid.
+   */
+  heldInbound(side = SIDE.BLUE) {
+    const out = { missiles: 0, torpedoes: 0 };
+    const table = this.picture(side);
+    if (!table) return out;
+    const now = this.time;
+    for (const o of this.weapons) {
+      if (!o.alive || o.side === side) continue;
+      if (o.category !== 'ASM' && o.category !== 'TORPEDO') continue;
+      const t = table.find(o.id);
+      if (!t || t.faded || now - t.lastUpdate >= 25) continue;
+      if (o.category === 'ASM') out.missiles++; else out.torpedoes++;
+    }
+    return out;
+  }
+
+  /**
+   * For each inbound missile or torpedo a side's picture holds: how long until it reaches the
+   * nearest ship of that side, worked from the track's own position and speed (not the round's
+   * true ones). Returns a Map from the weapon's id to { eta, target, rough }; `rough` is set
+   * when the track has no speed yet and a typical one was assumed.
+   */
+  heldInboundEta(side = SIDE.BLUE) {
+    const out = new Map();
+    const table = this.picture(side);
+    if (!table) return out;
+    const now = this.time;
+    const ships = this.units.filter(u => u.alive && u.side === side && !u.isAir);
+    if (!ships.length) return out;
+    for (const o of this.weapons) {
+      if (!o.alive || o.side === side) continue;
+      if (o.category !== 'ASM' && o.category !== 'TORPEDO') continue;
+      const t = table.find(o.id);
+      if (!t || t.faded || now - t.lastUpdate >= 25) continue;
+      let best = null, bestD = Infinity;
+      for (const u of ships) {
+        const d = Math.hypot(u.x - t.x, u.z - t.z);
+        if (d < bestD) { bestD = d; best = u; }
+      }
+      const rough = !(t.speedEst > 5);
+      const speed = rough ? (o.category === 'TORPEDO' ? 25 : 270) : t.speedEst;
+      out.set(o.id, { eta: bestD / speed, target: best, rough, trackId: t.id });
+    }
+    return out;
+  }
+
+  /**
+   * The raid warning, raised by the player's own picture.
+   *
+   * It used to be raised by the opposing commander's launch order, with the exact count, at the
+   * moment of firing and at any range, while the plot (which only draws what is held) stayed
+   * empty. Now the warning is raised when the picture first holds something inbound, says how
+   * many it holds, and says so again when that number has grown a good deal. A force that is
+   * not looking gets no warning until something of its own detects the raid.
+   */
+  _watchRaid() {
+    const r = this.raid || (this.raid = { held: 0, told: 0, lastHeldAt: -1e9 });
+    const n = this.heldInbound(SIDE.BLUE).missiles;
+    r.held = n;
+    if (n > 0) {
+      r.lastHeldAt = this.time;
+      if (r.told === 0) { r.told = n; this.emit({ type: 'RAID_HELD', count: n, first: true }); }
+      else if (n >= r.told + 4 && n >= r.told * 1.5) { r.told = n; this.emit({ type: 'RAID_HELD', count: n, first: false }); }
+    } else if (r.told && this.time - r.lastHeldAt > 60) {
+      r.told = 0;                       // nothing held for a minute: the next one is a new raid
+    }
   }
 
   // ─────────────────────────── player command API ───────────────────────────
@@ -466,7 +651,10 @@ export class World {
     // shared arrival time in; only fall back to this ship's own flight time when
     // nobody has coordinated it.
     const arrival = opts.timeOnTop || (now + tot + 45);
-    const salvoId = `BLUE-${Math.floor(now)}`;
+    // Unique per call: two salvos ordered in the same second, at different targets, used to share an
+    // id and were reported as one ("32 x NSM on T027" for sixteen at each of two ships).
+    this._salvoSeq = (this._salvoSeq || 0) + 1;
+    const salvoId = `BLUE-${Math.floor(now)}-${this._salvoSeq}`;
     for (const s of shooters) {
       if (!s.alive) continue;
       const d = Math.hypot(track.x - s.x, track.z - s.z);
@@ -488,7 +676,7 @@ export class World {
       });
       this.blueStrikeDetected = true;
     }
-    return { fired, reason: fired ? null : 'out of range or magazine empty' };
+    return { fired, salvoId: fired ? salvoId : null, reason: fired ? null : 'out of range or magazine empty' };
   }
 
   /**
@@ -542,15 +730,41 @@ export class World {
       }
       if (u._rasUntil && now > u._rasUntil) {
         u._rasUntil = null;
-        for (const k in u.magsMax) u.mags[k] = u.magsMax[k];
+        // Only what can be passed across alongside, and only if the supply ship is still there
+        // to pass it. See reloadableAtSea: missiles and torpedoes fired are gone for the sortie.
+        const supply = this.units.find(x => x.alive && x.side === SIDE.BLUE && x.cls.softHvu);
+        const alongside = supply && Math.hypot(supply.x - u.x, supply.z - u.z) < 6000;
+        if (alongside) {
+          for (const k in u.magsMax) if (reloadableAtSea(k)) u.mags[k] = u.magsMax[k];
+          if (u.cls.endurance) u.fuel = u.cls.endurance;
+        }
         this.rejoinScreen?.(u);
-        this.comms.push({ t: now, from: u.name, priority: 'ROUTINE', text: 'Replenishment complete, cells full. Rejoining the screen.' });
+        this.comms.push({
+          t: now, from: u.name, priority: 'ROUTINE',
+          text: alongside
+            ? 'Replenishment complete: decoys, gun rounds and sonobuoys topped up. No missiles taken on; cells are reloaded in port. Rejoining the screen.'
+            : supply ? `Could not get alongside ${supply.name} in the time. Nothing taken on. Rejoining the screen.`
+              : 'The supply ship is gone. Nothing taken on. Rejoining the screen.',
+        });
+      }
+      // Said once per ship, the first time a missile magazine runs low: there is no more coming.
+      if (!u._magWarned && !u.isAir && !u.isSub && u.cls.weapons && missileFraction(u) < 0.34) {
+        u._magWarned = true;
+        this.comms.push({
+          t: now, from: u.name, priority: 'PRIORITY',
+          text: `Down to ${Math.round(missileFraction(u) * 100)} percent on our lowest missile magazine. They cannot be reloaded at sea: what is left is what we have for the rest of this operation.`,
+        });
       }
       if (u._prosecuting && now > u._prosecuting) {
         u._prosecuting = null;
         u.ordered.emcon = EMCON.PASSIVE;
         this.rejoinScreen?.(u);
         this.comms.push({ t: now, from: u.name, priority: 'ROUTINE', text: 'Datum is cold. Breaking off and rejoining the screen.' });
+      }
+      if (u._shoulderUntil && now > u._shoulderUntil) {
+        u._shoulderUntil = null;
+        this.rejoinScreen?.(u);
+        this.comms.push({ t: now, from: u.name, priority: 'ROUTINE', text: 'He has altered clear. Rejoining the screen.' });
       }
       if (u._sarUntil && now > u._sarUntil) {
         u._sarUntil = null;
@@ -602,6 +816,32 @@ export class World {
    * airframe's own class carries no weapons, so this is where a Super Hornet
    * finds out whether it is an interceptor or an anti-ship strike.
    */
+  /**
+   * Put an aircraft that is armed and on deck in the air now, for an order that cannot wait in
+   * the catapult queue (a signal answered with "launch the helo"). It goes through the deck, so
+   * the frame is marked airborne and its weapons have already come out of the magazine. Signals
+   * used to call launchAircraft directly, which made a helicopter out of nothing, armed it for
+   * free, and left the ready one on the pad besides; losing it cost the ship nothing.
+   * Returns null if nothing is ready.
+   */
+  launchReady(parent, type) {
+    const d = parent?.deck;
+    const f = d?.frames.find(x => x.state === FRAME.READY && x.type === type);
+    if (!f) return null;
+    const u = this.launchAircraft(parent, type, loadout(f.type, f.loadout));
+    if (!u) return null;
+    f.state = FRAME.AIRBORNE; f.unit = u; u.deckFrame = f;
+    this.emit({ type: 'CATSHOT', unit: parent, aircraft: u, t: this.time });
+    return u;
+  }
+
+  /** Nearest ship to (x, z) with that type armed and on deck. */
+  nearestReady(side, type, x, z) {
+    return this.units.filter(u => u.alive && u.side === side && !u.isAir && u.deck
+        && u.deck.frames.some(f => f.state === FRAME.READY && f.type === type))
+      .sort((a, b) => Math.hypot(a.x - x, a.z - z) - Math.hypot(b.x - x, b.z - z))[0] || null;
+  }
+
   launchAircraft(parent, type, ld = null) {
     const slot = (parent.cls.aircraft || []).find(a => a.type === type);
     if (!slot) return null;

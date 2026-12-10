@@ -1,0 +1,503 @@
+{
+  "country": "CN",
+  "category": "platforms.surface",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_MM_TRAWLER",
+      "country": "CN",
+      "kind": "surface",
+      "type": "MM",
+      "class_name": "Qiong Sansha Yu purpose-built militia fishing vessel (ONI FT-16 / FT-17 / FT-18 WAG) and Spratly Backbone Fishing Vessel (SBFV)",
+      "nato_name": null,
+      "display_name": "Maritime militia trawler (Sansha City professional fleet / Spratly backbone fleet)",
+      "variant_modelled": "Sansha City Fisheries Development Co. 'Qiong Sansha Yu' professional militia vessel, about 59 m, steel hull, mast-mounted water cannon (ONI FT-16/FT-17 WAG). The larger but less capable Spratly Backbone Fishing Vessel (commercial steel trawler, 35-65 m) is described in the notes and uses the same entry.",
+      "role": "Not a warship and not a class in the naval sense: a generic entry for the large steel-hulled 'fishing' vessels of China's maritime militia (the People's Armed Forces Maritime Militia, PAFMM; called the China Maritime Militia, CMM, in recent DoD reports) that operate in the South China Sea. Two populations exist. (1) Professional militia fishing vessels: about 84 purpose-built hulls registered to Sansha City and run by the state-owned Sansha City Fisheries Development Co., with salaried, largely ex-military crews, reinforced hulls, rub rails and mast-mounted water cannon, used alongside the China Coast Guard for blocking, shouldering, ramming and water-cannon work at contested features. (2) Spratly Backbone Fishing Vessels: several hundred privately owned commercial trawlers, mostly from Guangdong, paid large daily subsidies to sit in the Spratlys about 280 days a year, providing mass presence, obstruction and reporting but normally told to avoid serious incidents. Their job is presence, obstruction, surveillance reporting and deniable coercion below the threshold of armed attack; in war they are tasked with reconnaissance and support to the PLA. Type code 'MM' (maritime militia) is a deliberate extension of the hull type codes in SCHEMA.md section 3, which has no code for armed non-naval auxiliaries (cn/platforms.surface.3.json uses the non-listed code 'WPS' the same way for coast guard cutters); it should be added to the schema list.",
+      "status": {
+        "in_service": {
+          "value": 84,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "dod-cmpr-2023-via-erickson",
+            "amti-hainan-militia-update-2024",
+            "cimsec-kennedy-erickson-sansha-2016",
+            "csis-amti-pulling-back-curtain-2021"
+          ],
+          "note": "Counts ONLY the purpose-built Sansha City professional fleet (the variant modelled). DoD CMPR 2023 (pp. 81-82, as quoted on andrewerickson.com): 'at least 84 purpose-built vessels'. AMTI (Dec 2024) lists the 84 hulls registered to Sansha; every Sansha-registered vessel for which AIS data was available was rated high confidence, while a few (for example 00102) have no AIS record and are only presumed to exist because their hull numbers fall within a known series. Hainan allocated 84 hulls in 2015; CSIS cites a Chinese online post that 64 were operating by 2018. The much larger subsidised backbone fleet is counted separately below."
+        },
+        "building_or_planned": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure for further purpose-built militia hulls beyond the 84-vessel Sansha programme."
+        },
+        "backbone_fleet_vessels": {
+          "value": 235,
+          "unit": "count",
+          "min": 185,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "dod-cmpr-2023-via-erickson",
+            "cimsec-martinson-no-ordinary-boats-2021"
+          ],
+          "note": "Size of the Spratly Backbone Fishing Vessel fleet (separate from the 84 professional hulls). '235 or more large steel hulls, many over 50 m and 500 tons, based in Guangdong, Guangxi and Hainan' is carried on andrewerickson.com as an annotation attributed to DoD reporting; I could not open the DoD PDF itself (HTTP 403), so treat as low confidence. Lower bound: Guangdong's 2021 Spratly licence quota alone listed 185 backbone boats (Martinson, CMSI). No authoritative total exists."
+        },
+        "hainan_militia_vessels_identified": {
+          "value": 152,
+          "unit": "count",
+          "min": 105,
+          "max": 152,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "amti-hainan-militia-update-2024"
+          ],
+          "note": "AMTI (Dec 2024) AIS-based list of known and suspected Hainan-based militia vessels: 105 high confidence (including all 84 Sansha-registered hulls) plus 47 likely. Up from 69 in AMTI's 2021 list. Covers Hainan only, not the Guangdong backbone fleet."
+        },
+        "deployed_daily_average_spratlys": {
+          "value": 241,
+          "unit": "count",
+          "min": 195,
+          "max": 241,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "amti-militia-2025",
+            "amti-militia-2024",
+            "amti-militia-2023"
+          ],
+          "note": "Average number of militia vessels present per day at the reefs AMTI monitors by satellite imagery: 195 in 2023 (9 features), 232 in 2024 (11 features), 241 in 2025 (12 features, the highest AMTI has measured). Counts only hulls 45-65 m long, about four imagery looks per feature per month, linearly interpolated; ships in transit or elsewhere are not counted, so it is a floor. Earlier CSIS work put 'roughly 300' in the Spratlys on any given day (2018-2021) and a peak of about 400 deployed plus in port in July 2022. Note: min/max here span three successive yearly values (with different numbers of monitored features), not a disagreement between sources; use the 2025 figure as current."
+        },
+        "first_commissioned": 2015,
+        "fleets": "Not PLAN-subordinated. Professional fleet: Sansha City Fisheries Development Co. (state-owned, founded February 2015), nominally based at Woody Island in the Paracels, operating from Hainan ports Sanya Yazhou, Wenchang Qinglan and Danzhou Baimajiang; other Hainan militia hulls from Tanmen (Qionghai). Backbone fleet: mainly Guangdong ports (AMTI names Yangjiang, Maoming Bohe, Taishan Shadi; also Zhanjiang and Jiangmen). CSIS counts 10 home ports across Guangdong and Hainan. Forward anchorages: Mischief, Subi, Fiery Cross, Whitsun, Hughes and Gaven reefs. Falls within the Southern Theater Command area.",
+        "note": "About 10-12 Sansha hulls in service in 2015 (CIMSEC: first 10 delivered in 2015; CSIS/C4ADS: 12 operating by 2015, and the company was founded 10 February 2015), the bulk in 2016-2018 (builders: Chongqing Chuandong, Huangpu Wenchong, Xijiang, and Taizhou 7816 Plant). The backbone fleet has been built with state subsidies since about 2014. Militia is a reserve mobilisation force, not a commissioned service: 'in service' here means identified as operating."
+      },
+      "hull_names": [
+        {
+          "name": "Qiong Sansha Yu 00001",
+          "pennant": "00001"
+        },
+        {
+          "name": "Qiong Sansha Yu 00111",
+          "pennant": "00111"
+        },
+        {
+          "name": "Qiong Sansha Yu 00113",
+          "pennant": "00113"
+        },
+        {
+          "name": "Qiong Sansha Yu 00122",
+          "pennant": "00122"
+        },
+        {
+          "name": "Qiong Sansha Yu 00209",
+          "pennant": "00209"
+        },
+        {
+          "name": "Qiong Sansha Yu 00210",
+          "pennant": "00210",
+          "note": "RFA special report photo caption writes it 'Qiongsanshayu 000210' (extra zero), visiting Zhanjiang Haisheng shipyard in mid-2020."
+        },
+        {
+          "name": "Qiong Sansha Yu 00212",
+          "pennant": "00212",
+          "note": "Written '00212' by RFA (Spratlys, April 2021); CMSI and CSIS/C4ADS write it 'Qiongsanshayu 000212' (the shipyard-document vessel with the weapons room)."
+        },
+        {
+          "name": "Qiong Sansha Yu 00310",
+          "pennant": "00310",
+          "note": "Named in RFA's 'China's Maritime Militia' special report (00310: July 2016 joint exercise; 00317 and 00402: Scarborough Shoal, April 2021; 00401: Spratlys, April 2021)."
+        },
+        {
+          "name": "Qiong Sansha Yu 00317",
+          "pennant": "00317",
+          "note": "Named in RFA's 'China's Maritime Militia' special report (00310: July 2016 joint exercise; 00317 and 00402: Scarborough Shoal, April 2021; 00401: Spratlys, April 2021)."
+        },
+        {
+          "name": "Qiong Sansha Yu 00401",
+          "pennant": "00401",
+          "note": "Named in RFA's 'China's Maritime Militia' special report (00310: July 2016 joint exercise; 00317 and 00402: Scarborough Shoal, April 2021; 00401: Spratlys, April 2021)."
+        },
+        {
+          "name": "Qiong Sansha Yu 00402",
+          "pennant": "00402",
+          "note": "Named in RFA's 'China's Maritime Militia' special report (00310: July 2016 joint exercise; 00317 and 00402: Scarborough Shoal, April 2021; 00401: Spratlys, April 2021)."
+        },
+        {
+          "name": "Yue Mao Bin Yu 42881 (backbone fleet example, Guangdong)",
+          "pennant": "42881"
+        },
+        {
+          "name": "Yue Mao Bin Yu 42212 (backbone fleet; sank F/B Gem-Ver, June 2019)",
+          "pennant": "42212"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 59,
+          "unit": "m",
+          "min": 55,
+          "max": 60,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "cmsi-cmr1-third-sea-force-2017",
+            "rfa-unmasking-maritime-militia-2021",
+            "oni-recguide-2018-militia-via-erickson"
+          ],
+          "note": "Sansha professional hulls. CMSI: largest vessels about 59 m; a 2018 environmental impact assessment cited by RFA gives Qiong Sansha Yu 00209 as 58.5 m; ONI's 2018 recognition guide lists the FT-16 (00000-00100 series) and FT-17 (00200 series) at 60 m and the FT-18 (00300 series) at 55-59 m. Backbone fleet vessels vary far more: regulation minimum 35 m, most 45-65 m (AMTI), with a typical large example at 63.6 m."
+        },
+        "beam_m": {
+          "value": 9.2,
+          "unit": "m",
+          "min": 9,
+          "max": 9.2,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "rfa-unmasking-maritime-militia-2021",
+            "cmsi-cmr1-third-sea-force-2017"
+          ],
+          "note": "9.2 m for Qiong Sansha Yu 00209 per the 2018 environmental impact assessment cited by RFA; CMSI gives about 9 m."
+        },
+        "draft_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published figure. CMSI's displacement estimate assumed a draft of no more than 3 m; that is an assumption, not a measurement. Kennedy and Erickson note the militia boats draw less water than Sansha's larger law-enforcement ships, which matters for working inside reef lagoons."
+        },
+        "displacement_full_t": {
+          "value": 750,
+          "unit": "t",
+          "min": 600,
+          "max": 1000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "cmsi-cmr1-third-sea-force-2017",
+            "csis-amti-pulling-back-curtain-2021"
+          ],
+          "note": "CMSI (Kennedy and Erickson, 2017) estimate about 750 t for the largest Sansha hulls and about 600 t for the smaller type, derived from AIS dimensions, an assumed draft and a block coefficient. CSIS (2021) cites Chinese sources describing the Sansha vessels as 'at least 1,000 tons' each, which may be a tonnage rather than a displacement figure. For the wider Spratly fleet, a 2018 CSIS/Vulcan study found vessels averaging over 50 m and about 550 tons; a 48 m backbone trawler is reported at 577 tons; backbone-fleet regulation minimum is 200 tons."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure found for either the Sansha hulls or backbone trawlers. Chinese official guidance is reported to prioritise larger steel hulls with 'higher speeds' able to withstand collisions, but no number is published. Do not assume warship speeds: these are trawler hull forms."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        },
+        "range_nm": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No published figure. Demonstrated practice: transit about 800 miles from Hainan/Guangdong to the Spratlys, then remain on station for weeks to months at anchor, resupplied from China's reef bases (Mischief, Subi, Fiery Cross); backbone vessels must log about 280 days a year in designated waters."
+        },
+        "engine_power_kw": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "cimsec-martinson-no-ordinary-boats-2021",
+            "csis-amti-pulling-back-curtain-2021"
+          ],
+          "note": "Null for the modelled variant: engine power of the Sansha professional vessels is not public. Backbone-fleet reference only (NOT the Sansha hulls): five 63.6 m Yuedianyu/Yue Mao Bin Yu 4288x trawlers built 2017 each have a 1,244 kW main engine, 'typical of the backbone fleet' (Martinson); the top Spratly fuel-subsidy band requires at least 55 m length and at least 1,200 kW (CSIS). Use about 1,200-1,250 kW only when modelling a backbone trawler."
+        },
+        "propulsion": "Diesel. Type and shaft arrangement of the Sansha hulls not published; large backbone trawlers have a main engine of about 1,200-1,250 kW."
+      },
+      "crew": {
+        "value": 20,
+        "unit": "count",
+        "min": 6,
+        "max": 22,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "rfa-unmasking-maritime-militia-2021",
+          "csis-amti-pulling-back-curtain-2021"
+        ],
+        "note": "Sansha professional vessel: 20-person crew for Qiong Sansha Yu 00209 (2018 environmental impact assessment via RFA); CSIS derives 22 per vessel from a 2015 recruitment plan (88 personnel for four hulls). Tanmen militia vessels: about 11. Backbone vessels are typically 'understaffed' for real fishing: CSIS notes vessels over 50 m with fewer than 10 crew (for example six), against about 15 for a genuine 58 m fishing vessel."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Qualitative judgement, not a sourced measurement: a 45-65 m conventional steel trawler hull with no signature shaping and cluttered masts, gantries and deck gear. Vessels habitually raft together at anchor in groups of tens to 200+, which produces a very large composite return and makes individual hulls hard to separate.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "Qualitative judgement: commercial diesel fishing-vessel machinery with no quieting measures. No public acoustic data. Most of the time on station is spent at anchor."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_NAV_CIVIL",
+          "count": 1,
+          "note": "Commercial marine navigation radar. Assumed from vessel type (sources say only that militia boats carry navigation and communication equipment); no public source names the radar fit. No military search or fire-control radar is reported. Id coined here (SCHEMA section 7 pattern) and not yet defined in roster.json or any sensors/weapons file: placeholder until a matching entry is added."
+        },
+        {
+          "sensor_id": "CN_DATALINK_BEIDOU_FISHERY",
+          "count": 1,
+          "note": "Beidou satellite terminal (position reporting plus two-way short text messages, about 120 Chinese characters per message), with HF/VHF radios and satellite phones fitted under state subsidy programmes and tied into provincial fisheries command systems that the provincial military commands can access. This is the militia's reporting link: crews pass sighting reports up the People's Armed Forces Department chain to the PLAN and coast guard. At least one Sansha hull (00209) trialled a Ku-band 'emergency satellite command and communications' system, and Sansha Fisheries bought a CNY 63.7 million 'SX command system' from a CASC institute in 2017. Id coined here (SCHEMA section 7 pattern) and not yet defined in roster.json or any sensors/weapons file: placeholder until a matching entry is added."
+        },
+        {
+          "sensor_id": "CN_AIS_CLASS_B",
+          "count": 1,
+          "note": "Class B AIS transponder: visible ship-to-ship and to shore receivers nearby but poorly tracked by satellite AIS. AMTI finds most militia vessels cannot be reliably tracked on AIS when deployed; some erase or hide hull names. Id coined here (SCHEMA section 7 pattern) and not yet defined in roster.json or any sensors/weapons file: placeholder until a matching entry is added."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_WATER_CANNON",
+          "launcher": "mast-mounted high-pressure water cannon",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not applicable (seawater). Number of monitors per hull is not published."
+          },
+          "note": "Professional (Sansha and some Guangdong company) vessels only. DoD: 'mast-mounted water cannons'. CSIS/C4ADS (2021, citing a Vietnamese press article) reports officials of Vietnam Fisheries Resources Surveillance saying the nine Yue Tai Yu vessels of Taishan Fancheng Fisheries conduct water cannon exercises weekly, calling them 'shock ships'; second-hand, unconfirmed by imagery. Ordinary backbone trawlers are not reported to carry them. Id coined here (SCHEMA section 7 pattern) and not yet defined in roster.json or any sensors/weapons file: placeholder until a matching entry is added."
+        },
+        {
+          "weapon_id": "CN_HULL_RAMMING",
+          "launcher": "reinforced steel hull with external collision-absorbing rub rails",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not applicable."
+          },
+          "note": "The principal 'weapon'. DoD describes the Sansha hulls as having 'reinforced steel hulls for ramming'; CMSI notes rub strakes added aft of the bow to absorb collision damage. Used for blocking, shouldering and ramming smaller wooden or fibreglass boats. Id coined here (SCHEMA section 7 pattern) and not yet defined in roster.json or any sensors/weapons file: placeholder until a matching entry is added."
+        },
+        {
+          "weapon_id": "CN_GUN_SMALL_ARMS",
+          "launcher": "hand-carried; stowed in a 'weapons and equipment room' and 'ammunition store' on the main deck",
+          "rounds": {
+            "value": null,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No public figure for type or quantity."
+          },
+          "note": "Latent only. Shipyard documents for a Xijiang-built Sansha vessel describe a weapons room and ammunition store, and Chinese imagery shows crates labelled 'light weapons' being loaded; the militia is officially unarmed in peacetime and no use of firearms by militia trawlers has been documented. Types are not published. No fixed gun mounts are reported. Id coined here (SCHEMA section 7 pattern) and not yet defined in roster.json or any sensors/weapons file: placeholder until a matching entry is added."
+        }
+      ],
+      "aviation": {
+        "hangar": 0,
+        "aircraft": [],
+        "note": "None."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "csis-amti-pulling-back-curtain-2021",
+            "cimsec-kennedy-erickson-sansha-2016"
+          ],
+          "note": "No missiles, guns or fire-control systems of any kind are reported; described armament is limited to water cannon, hull and stowed light weapons."
+        },
+        "note": "No air-defence, anti-surface missile or ASW capability. The vessel is a sensor node and an obstacle, not a shooter."
+      },
+      "notes": "WHAT IT IS. China's 'third sea force' after the PLAN and the coast guard. Two tiers. (a) Professional militia fishing vessels (MMFV): the 84-hull Sansha fleet (hull names 'Qiong Sansha Yu' + five digits; ONI types FT-16, FT-17, FT-18) plus smaller Hainan units (Tanmen, Sanya, Danzhou). Purpose-built 2015-2018 at about CNY 21 million each, state-owned, crews salaried rather than paid by catch (2015 adverts: about CNY 90,000 a year for crew and 170,000 for captains), veterans preferred, organised into squadrons/companies with their own People's Armed Forces Department, trained by the PLAN and coast guard, and they patrol even during fishing moratoria. (b) Spratly Backbone Fishing Vessels (SBFV): privately owned commercial steel trawlers, mostly Guangdong-registered, at least 35 m and 200 tons by regulation and mostly 45-65 m, paid to be present. The top subsidy band (at least 55 m and 1,200 kW) paid CNY 24,175 per day for about 280 days a year in 'specially designated waters', which exceeds operating cost, so owners profit without fishing; many sail with skeleton crews.\n\nCOMMAND AND CONTROL. Organised, trained and commanded through local PLA structures: provincial Military Districts, Military Sub-districts and county People's Armed Forces Departments (the Sansha militia under the Sansha Garrison on Woody Island). Mobilisation requires a PLA approval process; operational command can be delegated to the PLAN or the coast guard, and per DoD the Southern Theater Command can assume command of all coast guard and militia ships inside the nine-dash line. In an incident they normally form the outer or forward ring with coast guard cutters behind and PLAN ships innermost or standing off (at the HYSY-981 rig in 2014 the force formed concentric rings with the PLAN closest to the rig and the militia farthest out, in contact with the Vietnamese).\n\nHOW IT IS USED. (1) Mass presence: rafting up at anchor in tens to 200+ at a single reef (Whitsun Reef about 200 in early 2021; Mischief Reef peaks of 200 in late October 2024 and above 200 in 2025; 95 around Philippine-held Thitu in December 2018) to assert control and physically deny anchorage and fishing grounds. Since 2024 most sit inside the lagoons of China's own bases (Mischief and Whitsun together hold nearly half the count) rather than pretending to fish. (2) Blocking and escort: professional hulls work with coast guard cutters to screen and block Philippine resupply runs at Second Thomas Shoal and operate at Scarborough and Sabina shoals. (3) Harassment of survey and surveillance ships: cutting across bows, stopping dead ahead, dropping debris, trying to snag towed arrays (USNS Impeccable, March 2009; USNS Bowditch 2002). (4) Reconnaissance and reporting via Beidou messaging: a persistent, cheap picket line. (5) Wartime: reconnaissance, 'combat support' and assistance to the PLA written into crew contracts; some open sources (Wikipedia-level only) also mention mine-laying and anti-aircraft weapons training for certain militia units, which should be treated as unconfirmed for these hulls.\n\nRULES OF BEHAVIOUR. Chinese officials told backbone-vessel owners to assert sovereignty but avoid major foreign incidents; ramming and confronting warships is primarily entrusted to the professional vessels. Violence to date is dangerous manoeuvring, shouldering, ramming and water cannon; no gunfire recorded. Notable: a Vietnamese fishing boat rammed and sunk during the 2014 oil-rig standoff; Yue Mao Bin Yu 42212 rammed and sank the anchored Philippine F/B Gem-Ver at Reed Bank in June 2019 and left the crew in the water.\n\nPATTERN OF LIFE. Lowest numbers January to mid-February (Lunar New Year, vessels return to port), rising in spring, surges in June and late November. Daily average at monitored reefs: 195 (2023), 232 (2024), 241 (2025).\n\nLIMITATIONS FOR A SIMULATION. No armour, no air or missile defence, no military sensors, slow trawler hull (speed not published), and the crews of backbone vessels are civilians with limited training and mixed motivation. Their effect comes from numbers, deniability and the legal and political cost of sinking a 'fishing boat', plus cluttering the surface picture: a radar operator sees dozens to hundreds of 45-65 m steel contacts around every Chinese-held reef. Detection of them by AIS from space is unreliable (Class B sets). Modelling suggestion: treat as unarmed surveillance pickets and obstacles with a short-range visual/navigation-radar horizon and a low-rate satellite text link to PLA command; give professional hulls water cannon and ramming.",
+      "sources": [
+        "csis-amti-pulling-back-curtain-2021",
+        "amti-pulling-back-curtain-summary-2021",
+        "cmsi-cmr1-third-sea-force-2017",
+        "cimsec-kennedy-erickson-sansha-2016",
+        "dod-cmpr-2023-via-erickson",
+        "oni-recguide-2018-militia-via-erickson",
+        "rfa-unmasking-maritime-militia-2021",
+        "cimsec-martinson-no-ordinary-boats-2021",
+        "amti-ebb-and-flow-2022",
+        "amti-militia-2023",
+        "amti-militia-2024",
+        "amti-militia-2025",
+        "amti-hainan-militia-update-2024",
+        "wiki-maritime-militia-china",
+        "rfa-maritime-militia-special-report",
+        "csis-poling-maritime-militia-2021-csis-pdf"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "csis-amti-pulling-back-curtain-2021",
+      "title": "Pulling Back the Curtain on China's Maritime Militia (full report, PDF) - Poling, Mallory, Pretat and the Center for Advanced Defense Studies",
+      "publisher": "CSIS Asia Maritime Transparency Initiative / C4ADS",
+      "url": "https://c4ads.org/wp-content/uploads/2021/11/PullingBacktheCurtain-Report.pdf",
+      "published": "2021-11-18",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "amti-pulling-back-curtain-summary-2021",
+      "title": "Pulling Back the Curtain on China's Maritime Militia (summary page)",
+      "publisher": "CSIS Asia Maritime Transparency Initiative",
+      "url": "https://amti.csis.org/pulling-back-the-curtain-on-chinas-maritime-militia/",
+      "published": "2021-11-18",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "cmsi-cmr1-third-sea-force-2017",
+      "title": "CMSI China Maritime Report No. 1: China's Third Sea Force, The People's Armed Forces Maritime Militia: Tethered to the PLA (Kennedy and Erickson) - author's page with report text and summary",
+      "publisher": "US Naval War College China Maritime Studies Institute (as posted on andrewerickson.com; the Naval War College PDF returned HTTP 403)",
+      "url": "https://www.andrewerickson.com/2017/03/cmsi-china-maritime-report-1-chinas-third-sea-force-the-peoples-armed-forces-maritime-militia-tethered-to-the-pla/",
+      "published": "2017-03-24",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "cimsec-kennedy-erickson-sansha-2016",
+      "title": "Riding a New Wave of Professionalization and Militarization: Sansha City's Maritime Militia (Kennedy and Erickson)",
+      "publisher": "Center for International Maritime Security (CIMSEC)",
+      "url": "https://cimsec.org/?p=27689",
+      "published": "2016-09-01",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "dod-cmpr-2023-via-erickson",
+      "title": "Andrew S. Erickson compilation page (18 December 2024) reproducing DoD China Military Power Report passages on the China Maritime Militia (CMPR 2023 pp. 77-82, 122)",
+      "publisher": "andrewerickson.com, quoting US Department of Defense annual China Military Power Report (the DoD PDFs returned HTTP 403)",
+      "url": "https://www.andrewerickson.com/?p=30145",
+      "published": "2024-12-18",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "oni-recguide-2018-militia-via-erickson",
+      "title": "ONI's New 2018 China Recognition and Identification Guide Shows 3 Different Types of Maritime Militia Vessels",
+      "publisher": "andrewerickson.com, reproducing the US Office of Naval Intelligence 2018 PLAN, Coast Guard and Government Maritime Forces recognition guide",
+      "url": "https://www.andrewerickson.com/2018/07/onis-new-2018-china-recognition-identification-guide-shows-3-different-types-of-maritime-militia-vessels/",
+      "published": "2018-07-16",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "B"
+    },
+    {
+      "id": "rfa-unmasking-maritime-militia-2021",
+      "title": "Unmasking China's Maritime Militia",
+      "publisher": "Radio Free Asia",
+      "url": "https://www.rfa.org/english/news/china/maritime-militia-05182021094638.html",
+      "published": "2021-05-18",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "cimsec-martinson-no-ordinary-boats-2021",
+      "title": "No Ordinary Boats: Identifying China's Maritime Militia (Ryan D. Martinson, CMSI; first published by CIMSEC)",
+      "publisher": "The Maritime Executive (republishing CIMSEC)",
+      "url": "https://maritime-executive.com/editorials/no-ordinary-boats-identifying-china-s-maritime-militia",
+      "published": "2021-05-18",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "amti-ebb-and-flow-2022",
+      "title": "The Ebb and Flow of Beijing's South China Sea Militia",
+      "publisher": "CSIS Asia Maritime Transparency Initiative",
+      "url": "https://amti.csis.org/the-ebb-and-flow-of-beijings-south-china-sea-militia/",
+      "published": "2022-11-09",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "amti-militia-2023",
+      "title": "Wherever They May Roam: China's Militia in 2023",
+      "publisher": "CSIS Asia Maritime Transparency Initiative",
+      "url": "https://amti.csis.org/wherever-they-may-roam-chinas-militia-in-2023/",
+      "published": "2024-02-28",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "amti-militia-2024",
+      "title": "Dropping the Act: China's Militia in 2024",
+      "publisher": "CSIS Asia Maritime Transparency Initiative",
+      "url": "https://amti.csis.org/dropping-the-act-chinas-militia-in-2024/",
+      "published": "2025-02-27",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "amti-militia-2025",
+      "title": "All Together Now: China's Militia in 2025",
+      "publisher": "CSIS Asia Maritime Transparency Initiative",
+      "url": "https://amti.csis.org/all-together-now-chinas-militia-in-2025/",
+      "published": "2026-02-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "amti-hainan-militia-update-2024",
+      "title": "Behind the Curtain: An Update on Hainan's Maritime Militia",
+      "publisher": "CSIS Asia Maritime Transparency Initiative",
+      "url": "https://amti.csis.org/behind-the-curtain-an-update-on-hainans-maritime-militia/",
+      "published": "2024-12-12",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "wiki-maritime-militia-china",
+      "title": "Maritime Militia (China)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Maritime_Militia_(China)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "rfa-maritime-militia-special-report",
+      "title": "China's Maritime Militia (special report)",
+      "publisher": "Radio Free Asia",
+      "url": "https://www.rfa.org/english/news/special/maritime-militia/",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "B"
+    },
+    {
+      "id": "csis-poling-maritime-militia-2021-csis-pdf",
+      "title": "Pulling Back the Curtain on China's Maritime Militia (CSIS-hosted PDF of the same report)",
+      "publisher": "CSIS",
+      "url": "https://csis-website-prod.s3.amazonaws.com/s3fs-public/publication/211118_Poling_Maritime_Militia.pdf",
+      "published": "2021-11-18",
+      "accessed": "2026-12-08",
+      "type": "think_tank",
+      "reliability": "A"
+    }
+  ]
+}

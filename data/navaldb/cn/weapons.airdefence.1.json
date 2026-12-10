@@ -1,0 +1,2845 @@
+{
+ "country": "CN",
+ "category": "weapons.airdefence",
+ "generated": "2026-12-04",
+ "entries": [
+  {
+   "id": "CN_SAM_HHQ9",
+   "country": "CN",
+   "category": "SAM_LONG",
+   "designation": "HHQ-9 / HHQ-9A (Hai Hongqi-9; naval HQ-9)",
+   "nato_name": null,
+   "display_name": "HHQ-9 long-range naval SAM (Type 052C)",
+   "export_name": "FD-2000 (land-based export HQ-9; no naval export sale known)",
+   "variant_modelled": "First-generation HHQ-9 / HHQ-9A as carried by the six Type 052C (Luyang II) destroyers in their dedicated six-round cold-launch revolver launchers, controlled by the Type 346 radar.",
+   "variants_note": "HHQ-9 is the shipborne version of the land-based HQ-9 (US designation CSA-9), an S-300-influenced long-range SAM. The land HQ-9A is reported by Janes (via Wikipedia) to have been tested in 1999 and fielded in 2001; an 'HHQ-9A' naval equivalent is widely named in secondary literature but none of the sources opened for this file describes how it differs from the baseline, so the two are treated as one entry. The extended-range HHQ-9B fired from the universal VLS of the Type 052D and Type 055 is a separate entry (CN_SAM_HHQ9B). A slimmer HHQ-9C was displayed on 3 September 2025 (see CN_SAM_HHQ9B notes).",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 100,
+    "unit": "km",
+    "min": 100,
+    "max": 200,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "dod-cmpr-2024",
+     "afcea-bussert-2007",
+     "usni-proceedings-052d-2020",
+     "wiki-type052c",
+     "wiki-hq9"
+    ],
+    "note": "DoD CMPR 2024 (p. 88) credits the HHQ-9 with 100 km; Bussert (AFCEA SIGNAL, 2007) gives about 100 km for the Type 052C's missile; Wertheim (USNI Proceedings, 2020) says estimates start at 55 nm (about 100 km) for early variants. Jane's Fighting Ships 2009-10, as relayed by Wikipedia's Type 052C article, gives a slant range of 110 nm (200 km), and the land-based HQ-9 is usually put at 120-125 km (McCabe 2020 and Janes via Wikipedia). All are estimates of maximum range against a high-altitude, non-manoeuvring aircraft; reach against sea-skimming missiles is limited by the radar horizon."
+   },
+   "min_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure for the HHQ-9 minimum range in the sources opened. The Type 052C has no medium- or short-range missile under the HHQ-9, so the inner zone is covered only by two Type 730 CIWS."
+   },
+   "max_altitude_m": {
+    "value": 30000,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "zhwiki-hq9"
+    ],
+    "note": "Chinese Wikipedia infobox figure for the land-based HQ-9 (30 km); weakly sourced and not specific to the naval round."
+   },
+   "min_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure."
+   },
+   "speed_mach": {
+    "value": 4.2,
+    "unit": "mach",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-hq9",
+     "zhwiki-hq9"
+    ],
+    "note": "Wikipedia (citing a 2001 Defence International article and McCabe 2020, 'Mach 4+') and Chinese Wikipedia both give Mach 4.2 for the baseline HQ-9. No independent measurement exists."
+   },
+   "guidance": {
+    "midcourse": "inertial with radio command uplink from the Type 346 radar",
+    "terminal": "DISPUTED: track-via-missile / semi-active radar homing (Dahm 2021 and McCabe 2020 as relayed by Wikipedia; Wikipedia's Type 051C/052C articles) versus active radar homing (GlobalSecurity, Army Technology via Wikipedia, Chinese Wikipedia). Air Power Australia notes that sources disagree and calls the active-seeker claim possibly speculative.",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No public figure."
+    },
+    "datalink": true,
+    "note": "For modelling, the conservative reading is that the first-generation HHQ-9 on the Type 052C needs the ship's Type 346 array to track the target and support the missile through to intercept (TVM/SARH), so the ship cannot engage targets below its own radar horizon and the number of simultaneous engagements is bounded by the radar's time-sharing, not by dedicated mechanical illuminators (the Type 052C carries none for HHQ-9). No simultaneous-engagement figure for the Type 346 was found in the sources opened."
+   },
+   "fire_control_radar": "CN_RADAR_346",
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navaltech-type052c",
+     "wiki-type052c"
+    ],
+    "note": "One missile per launch tube; eight six-round revolver modules give 48 missiles per Type 052C."
+   },
+   "warhead_kg": {
+    "value": 180,
+    "unit": "kg",
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "wiki-hq9",
+     "zhwiki-hq9",
+     "globalsecurity-hq-9"
+    ],
+    "note": "180 kg per Wikipedia (citing Defence International 2001) and Chinese Wikipedia; GlobalSecurity says 'heavier than 180 kg'."
+   },
+   "warhead_type": "pre-fragmented high-explosive with radio proximity fuze",
+   "launch_weight_kg": {
+    "value": 2000,
+    "unit": "kg",
+    "min": 1300,
+    "max": 2000,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-hq9",
+     "globalsecurity-hq-9",
+     "zhwiki-hq9"
+    ],
+    "note": "'Nearly two tons' (Wikipedia citing Defence International 2001; GlobalSecurity 'about 2 tons'). Chinese Wikipedia's infobox gives 1,300 kg. The discrepancy is unresolved; both describe the land-based round."
+   },
+   "length_m": {
+    "value": 6.8,
+    "unit": "m",
+    "min": 6.5,
+    "max": 6.8,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-hq9",
+     "zhwiki-hq9"
+    ],
+    "note": "6.8 m per Wikipedia (Defence International 2001); 6.5 m per Chinese Wikipedia. GlobalSecurity's overview quotes a length 'greater than 9 meters', apparently for an early two-stage configuration; not used."
+   },
+   "diameter_m": {
+    "value": 0.7,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-hq9",
+     "globalsecurity-hq-9"
+    ],
+    "note": "0.7 m (first stage) per Wikipedia (Defence International 2001, which describes a 700 mm first stage and 560 mm second stage) and GlobalSecurity. Treat as approximate."
+   },
+   "ioc_year": {
+    "value": 2009,
+    "unit": "year",
+    "max": 2009,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-hq9"
+    ],
+    "note": "Upper bound, not a declared IOC: Wikipedia, citing the 2009 ONI report, says the HHQ-9 was deployed by the PLAN by 2009 with the Type 052C as first carrier. The first Type 052C hulls entered service earlier in the 2000s, so the missile was probably at sea some years before 2009."
+   },
+   "status": "operational",
+   "carried_by": [
+    "CN_DDG_052C"
+   ],
+   "launcher": "Eight six-round cold-launch revolver (rotary) vertical launchers per Type 052C - 48 missiles, all HHQ-9; the launcher is specific to this class and fires nothing else.",
+   "notes": "ROLE: the PLAN's first indigenous area-defence missile; with the Type 346 'Dragon Eye' phased array it made the Type 052C the first Chinese surface combatant with real fleet air defence (Wertheim). Six ships (Wikipedia; Naval Technology's older page still says two), 48 rounds each (Naval Technology; Wikipedia). EMPLOYMENT: long-range layer for carrier and amphibious groups alongside newer Type 052D/055; the Type 052C has no medium-range SAM and no HHQ-10, so anything that leaks inside the HHQ-9 minimum range meets only two Type 730 guns. LAUNCHER LIMITS: the revolver modules are cold-launch and HHQ-9-only; the design was abandoned for the canister-based universal VLS on the Type 052D, which Wikipedia (citing CMSI) describes as the first Chinese combatant with a universal VLS. The per-module firing interval is not published. RANGE CAUTION: US official figures (100 km) are well below some reference-book figures (200 km); use 100 km for the Type 052C unless modelling a retrofit with HHQ-9B, for which no evidence was found in the sources opened. GUIDANCE CAUTION: whether the round has an active seeker is genuinely disputed - see guidance.note. BALLISTIC MISSILE DEFENCE: DoD (CMPR 2024, p. 87) judges the HQ-9 family to have 'a limited capability for point defense against tactical ballistic missiles'. COMBAT RECORD: none at sea. Land-based export HQ-9s are in Pakistani service, and Wikipedia flags reports of HQ-9 use in Iran in 2026 as possibly disinformation; none of that is used here.",
+   "sources": [
+    "dod-cmpr-2024",
+    "afcea-bussert-2007",
+    "usni-proceedings-052d-2020",
+    "navaltech-type052c",
+    "wiki-type052c",
+    "wiki-hq9",
+    "zhwiki-hq9",
+    "globalsecurity-hq-9",
+    "ausairpower-hq9-radars",
+    "wiki-type052d"
+   ]
+  },
+  {
+   "id": "CN_SAM_HHQ9B",
+   "country": "CN",
+   "category": "SAM_LONG",
+   "designation": "HHQ-9B (extended-range naval HQ-9B); HHQ-9C shown 2025",
+   "nato_name": null,
+   "display_name": "HHQ-9B extended-range naval SAM (Type 052D / Type 055)",
+   "export_name": "FD-2000B (land-based export HQ-9B)",
+   "variant_modelled": "HHQ-9B as fired from the GJB 5860-2006 universal VLS of the Type 052D / 052DL destroyers and Type 055 cruisers, under Type 346A / 346B radar control.",
+   "variants_note": "HHQ-9B is the range-extended version operational on the Type 052D and Type 055 (Naval News, September 2025). The land HQ-9B is described (Dahm 2021 via Wikipedia) as adding a passive infrared seeker; Chinese Wikipedia says it has a shorter guidance section, a longer motor and higher-energy propellant. HHQ-9C: a new naval round paraded on 3 September 2025 with a more slender body on a larger booster and forward attitude-control thrusters in place of forward control surfaces; observers compare it with PAC-3 CRI/MSE for high-altitude endo-atmospheric defence including against ballistic missiles. Its warhead type (hit-to-kill or fragmentation), performance and service status are undisclosed, and the suggestion that it could be dual-packed in a universal VLS cell is speculative (Naval News). HHQ-9C is NOT modelled here.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 150,
+    "unit": "km",
+    "min": 150,
+    "max": 260,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "dod-cmpr-2024",
+     "usni-proceedings-052d-2020",
+     "usni-proceedings-055-2023",
+     "wiki-hq9",
+     "globalsecurity-hq-9"
+    ],
+    "note": "Value follows the US official figure: DoD CMPR 2024 (p. 88) says PLAN ships carry the HHQ-9 (100 km) VLS SAM, 'the latest version of which has an extended range of up to 150 km'. This matches the HHQ-9 entry, where the DoD figure was also chosen. Wertheim (USNI Proceedings) is higher: 108 nm (200 km) for the HHQ-9B on the Type 052D (2020) and 'in excess of 100 nm' on the Type 055 (2023). The land-based HQ-9B is credited with 260 km (Dahm 2021 via Wikipedia) and the export FD-2000B with 250 km; GlobalSecurity says variants reach 'potentially up to 230 kilometers'. The span 150-260 km covers the official and trade-press figures; 200 km is a reasonable alternative if following Wertheim. Chinese Wikipedia's infobox figure of 400 km is unsupported and ignored. All are maximum ranges against high-altitude aircraft."
+   },
+   "min_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure."
+   },
+   "max_altitude_m": {
+    "value": 50000,
+    "unit": "m",
+    "min": 30000,
+    "max": 50000,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-hq9"
+    ],
+    "note": "Wikipedia gives a 'flight ceiling' of 50 km for the land HQ-9B, citing a 2017 AIN report. Single secondary source; treat as a brochure-type claim. The baseline HQ-9 is put at 30 km by Chinese Wikipedia."
+   },
+   "min_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure."
+   },
+   "speed_mach": {
+    "value": 6,
+    "unit": "mach",
+    "min": 4.2,
+    "max": 6,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "zhwiki-hq9",
+     "wiki-hq9"
+    ],
+    "note": "Chinese Wikipedia gives Mach 6 for the HQ-9B (and cites a 2018 Sina article giving Mach 5 for the naval missile) against Mach 4.2 for the baseline HQ-9. Unverified Chinese-media figures."
+   },
+   "guidance": {
+    "midcourse": "inertial with radio command uplink from the Type 346A/346B radar",
+    "terminal": "DISPUTED: semi-active / track-via-missile radar homing with an added passive infrared seeker (Dahm 2021 as relayed by Wikipedia) versus active radar homing (GlobalSecurity; Chinese Wikipedia; Army Technology via Wikipedia).",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No public figure."
+    },
+    "datalink": true,
+    "salvo_cooperation": "Not published. DoD CMPR 2024 notes PRC research interest in ultra-long-range SAMs using off-board (space-based) ISR for in-flight updates, which is a research direction rather than an HHQ-9B capability.",
+    "note": "Modelling choice: an HHQ-9B with a dual-mode (radar plus IR) terminal seeker is less dependent on continuous shipboard illumination than the first-generation round, but no source opened confirms an autonomous active radar seeker or engagement on remote track data. The conservative assumption is that the firing ship, or at least a ship with a Type 346A/B track on the target, must support the engagement."
+   },
+   "fire_control_radar": "CN_RADAR_346A",
+   "fire_control_radar_note": "Type 346A on the Type 052D / 052DL; Type 346B (CN_RADAR_346B) on the Type 055.",
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navalnews-parade-2025",
+     "wiki-type055"
+    ],
+    "note": "One HHQ-9B per universal VLS cell. Naval News treats even the slimmer HHQ-9C as at most a speculative candidate for dual-packing."
+   },
+   "warhead_kg": {
+    "value": 180,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-hq9",
+     "zhwiki-hq9"
+    ],
+    "note": "Baseline HQ-9 warhead figure; no HHQ-9B-specific figure is published."
+   },
+   "warhead_type": "pre-fragmented high-explosive with radio proximity fuze (baseline HQ-9 description)",
+   "launch_weight_kg": {
+    "value": null,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No HHQ-9B-specific figure. The baseline HQ-9 is put at 1,300-2,000 kg (see CN_SAM_HHQ9)."
+   },
+   "length_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No HHQ-9B-specific figure. The baseline HQ-9 is 6.5-6.8 m; the universal VLS cell is 850 mm wide."
+   },
+   "diameter_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No HHQ-9B-specific figure."
+   },
+   "ioc_year": {
+    "value": 2014,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "usni-proceedings-052d-2020",
+     "navalnews-parade-2025"
+    ],
+    "note": "Year the first Type 052D entered service (Wertheim); Naval News states the HHQ-9B is the operational round of the Type 052D and Type 055. Whether the very first Type 052Ds deployed with the B round from 2014 is an assumption."
+   },
+   "status": "operational",
+   "carried_by": [
+    "CN_DDG_052D",
+    "CN_DDG_052DL",
+    "CN_CG_055"
+   ],
+   "launcher": "GJB 5860-2006 universal VLS (64 cells on Type 052D / 052DL, 112 on Type 055), shared with YJ-18, anti-submarine missiles and other weapons. The universal VLS supports both hot and cold launch (The War Zone; Wikipedia).",
+   "notes": "ROLE: the PLAN's standard long-range area-defence missile and the main reason the Type 052D and Type 055 are treated as Aegis-type escorts. LOAD-OUT: the split of the 64 / 112 universal cells between HHQ-9B, YJ-18, land-attack and anti-submarine missiles is not public; any mix is an analyst assumption. LAYERING: the destroyers and cruisers back HHQ-9B only with a 24-round HHQ-10 launcher and one 30 mm CIWS - there is no confirmed medium-range missile in the universal VLS. The War Zone and Naval Technology list HQ-16 (and the export DK-10A) as compatible with the universal VLS and Wikipedia's Type 055 infobox lists HHQ-16/16B, but no source opened shows a medium SAM actually embarked; Popular Science (2017) claimed a cell could quad-pack DK-10-size missiles, also unconfirmed. RANGE CAUTION: 150 km (DoD) to 200 km (USNI) to 260 km (land HQ-9B) - see range note; sea-skimmers are radar-horizon limited regardless. BALLISTIC MISSILE DEFENCE: DoD credits the HQ-9 family only with limited point defence against tactical ballistic missiles; the 2025 HHQ-9C appears aimed at closing that gap but is not known to be in service. COMBAT RECORD: none at sea.",
+   "sources": [
+    "usni-proceedings-052d-2020",
+    "usni-proceedings-055-2023",
+    "dod-cmpr-2024",
+    "navalnews-parade-2025",
+    "wiki-hq9",
+    "zhwiki-hq9",
+    "globalsecurity-hq-9",
+    "twz-type055-detailed-look",
+    "navaltech-type052d",
+    "navaltech-type055",
+    "wiki-type055",
+    "wiki-type052d",
+    "popsci-type055-launch-2017",
+    "wiki-parade-2025"
+   ]
+  },
+  {
+   "id": "CN_SAM_HHQ16",
+   "country": "CN",
+   "category": "SAM_MEDIUM",
+   "designation": "HHQ-16 / HHQ-16B / HHQ-16C (Hai Hongqi-16)",
+   "nato_name": null,
+   "display_name": "HHQ-16 medium-range naval SAM",
+   "export_name": "LY-80N (naval); LY-80 / LY-70 (land)",
+   "variant_modelled": "Baseline HHQ-16 as carried in the 32-cell H/AKJ-16 hot-launch VLS of the Type 054A frigate, with MR-90 Front Dome-type illuminators; HHQ-16B and HHQ-16C figures are given under 'variants'.",
+   "variants_note": "HHQ-16 is the naval member of the HQ-16 family, developed with Russian (Almaz-Antey) assistance from Buk-M1/M2 technology; a Japanese reference relayed by Wikipedia calls the naval missile a domestically produced variant of the 9M317ME. HQ-16B is a range-extended version (over 70 km per the US Army's Chinese Tactics manual as relayed by Wikipedia; up to 75 km per Missilery.info). HQ-16C, paraded on 3 September 2025, is a further modification of the B with larger control surfaces and possibly a new motor, and is 'operational on Type 054A frigates and presumably also the newer 054B' (Naval News); Chinese Wikipedia credits it with about 80 km, unsourced. The roster title also lists 'HHQ-16F': Chinese Wikipedia mentions an HQ-16F with an active phased-array fire-control radar and range 'exceeding the basic HQ-9' but tags the passage as needing citation, and the export HQ-16FE (land, shown at Zhuhai 2022) is credited with 160 km and dual semi-active/active terminal homing. No source opened confirms an HHQ-16F at sea.",
+   "variants": [
+    {
+     "name": "HHQ-16 (baseline)",
+     "range_km": {
+      "value": 40,
+      "unit": "km",
+      "confidence": "high",
+      "estimate": true,
+      "sources": [
+       "dod-cmpr-2024",
+       "missilery-hq16",
+       "globalsecurity-hq-16",
+       "wiki-hq16"
+      ],
+      "note": "40 km per DoD CMPR 2024, Missilery.info (3.5-40 km against fighter-size targets), GlobalSecurity and the US Army manual relayed by Wikipedia."
+     }
+    },
+    {
+     "name": "HHQ-16B",
+     "range_km": {
+      "value": 70,
+      "unit": "km",
+      "min": 70,
+      "max": 75,
+      "confidence": "medium",
+      "estimate": true,
+      "sources": [
+       "wiki-hq16",
+       "missilery-hq16",
+       "zhwiki-hq16",
+       "armyrec-taizhou-2026"
+      ],
+      "note": "Over 70 km (US Army ATP 7-100.3 via Wikipedia); up to 75 km (Missilery.info); about 70 km (Chinese Wikipedia); Army Recognition quotes 40-70 km 'depending on variant' for the missiles in the refitted Sovremenny."
+     }
+    },
+    {
+     "name": "HHQ-16C",
+     "range_km": {
+      "value": 80,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": true,
+      "sources": [
+       "zhwiki-hq16"
+      ],
+      "note": "About 80 km per Chinese Wikipedia, unsourced. Naval News confirms the variant exists and is operational but gives no figure."
+     }
+    }
+   ],
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 40,
+    "unit": "km",
+    "min": 40,
+    "max": 80,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "dod-cmpr-2024",
+     "missilery-hq16",
+     "globalsecurity-hq-16",
+     "usni-proceedings-054a-2020",
+     "wiki-hq16",
+     "zhwiki-hq16",
+     "armyrec-taizhou-2026"
+    ],
+    "note": "Baseline HHQ-16: 40 km (DoD CMPR 2024 p. 88; Missilery.info; GlobalSecurity; US Army via Wikipedia). Later HHQ-16B rounds reach 70-75 km and the HHQ-16C perhaps 80 km (see 'variants'). Wertheim (USNI Proceedings, 2020) quotes 'up to 40 nautical miles' (74 km) for the Type 054A's missile, which matches the B round rather than the baseline. Which hulls carry which round is not public. Against a 300 m/s cruise missile at 50 m altitude Missilery.info gives only 3.5-12 km."
+   },
+   "min_range_km": {
+    "value": 3.5,
+    "unit": "km",
+    "min": 1.5,
+    "max": 3.5,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "missilery-hq16",
+     "zhwiki-hq16"
+    ],
+    "note": "3.5 km per Missilery.info; Chinese Wikipedia's infobox gives 1.5 km."
+   },
+   "max_altitude_m": {
+    "value": 18000,
+    "unit": "m",
+    "min": 18000,
+    "max": 20000,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "missilery-hq16",
+     "zhwiki-hq16",
+     "globalsecurity-hq-16"
+    ],
+    "note": "15-18,000 m against fighter-type targets (Missilery.info; Chinese Wikipedia). GlobalSecurity quotes an early design envelope of 100-20,000 m."
+   },
+   "min_altitude_m": {
+    "value": 15,
+    "unit": "m",
+    "min": 10,
+    "max": 15,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "missilery-hq16",
+     "zhwiki-hq16",
+     "globalsecurity-hq-16"
+    ],
+    "note": "15 m (Missilery.info; Chinese Wikipedia). GlobalSecurity says the naval variant can intercept sea-skimming missiles flying less than 10 m above the surface."
+   },
+   "speed_mach": {
+    "value": 3,
+    "unit": "mach",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "zhwiki-hq16",
+     "missilery-hq16"
+    ],
+    "note": "Mach 3 maximum per Chinese Wikipedia. Missilery.info gives an average flight speed of 750 m/s (about Mach 2.2) at maximum range."
+   },
+   "guidance": {
+    "midcourse": "inertial with radio command corrections",
+    "terminal": "semi-active radar homing (SARH) - needs a shipboard continuous-wave illuminator on the target through the terminal phase",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No public figure."
+    },
+    "datalink": true,
+    "note": "SARH is stated by the US Army's Chinese Tactics manual (via Wikipedia), Missilery.info and Chinese Wikipedia. Chinese Wikipedia describes the HQ-16B as 'dual-mode' and the export HQ-16FE as semi-active/active dual-mode, both unsourced; whether naval B/C rounds have an active mode is not established. ILLUMINATOR LIMIT: the Type 054A carries four MR-90 Front Dome-type illuminators (Wikipedia), so the conservative model is at most four targets under terminal illumination at once, with arcs set by illuminator placement. For the land system Missilery.info describes a guidance radar that tracks four targets and guides up to eight missiles."
+   },
+   "fire_control_radar": "CN_RADAR_MR90",
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navalnews-parade-2025"
+    ],
+    "note": "Naval News: unlike ESSM, the HQ-16 cannot be quad-packed and needs one cell per missile. Single source; Wikipedia (Type 054A, Type 054B), Missilery.info and Army Recognition (2026) give cell counts for the H/AKJ-16 launcher but do not state how many HQ-16 rounds a cell holds, so confidence is medium."
+   },
+   "warhead_kg": {
+    "value": 65,
+    "unit": "kg",
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "missilery-hq16",
+     "zhwiki-hq16"
+    ],
+    "note": "Missilery.info's HQ-16 page gives a 65 kg warhead for the HQ-16 itself. Chinese Wikipedia's infobox lists both 70 kg and '170 KG'; 70 kg matches the Buk-family 9M317 warhead and is taken as the intended zh-wiki figure. Value follows the HQ-16-specific Missilery figure; range spans both. Fragmentation warhead with contact and radio proximity fuzes (Missilery.info).",
+    "min": 65,
+    "max": 70
+   },
+   "warhead_type": "high-explosive fragmentation, contact and radio proximity fuzes",
+   "launch_weight_kg": {
+    "value": 615,
+    "unit": "kg",
+    "min": 615,
+    "max": 650,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "missilery-hq16",
+     "zhwiki-hq16"
+    ],
+    "note": "615 kg (Missilery.info); 650 kg (Chinese Wikipedia)."
+   },
+   "length_m": {
+    "value": 5.01,
+    "unit": "m",
+    "min": 5.01,
+    "max": 5.2,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "missilery-hq16",
+     "zhwiki-hq16"
+    ],
+    "note": "5.01 m (Missilery.info); 5.2 m (Chinese Wikipedia)."
+   },
+   "diameter_m": {
+    "value": 0.34,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "missilery-hq16",
+     "zhwiki-hq16"
+    ],
+    "note": "0.34 m body diameter in both sources."
+   },
+   "ioc_year": {
+    "value": 2008,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "usni-proceedings-054a-2020",
+     "wiki-hq16",
+     "zhwiki-hq16"
+    ],
+    "note": "Entered service with the first Type 054A frigates, commissioned January 2008 (Wertheim; Wikipedia; Chinese Wikipedia dates naval service to 3 January 2008)."
+   },
+   "status": "operational",
+   "carried_by": [
+    "CN_FFG_054A",
+    "CN_FFG_054B",
+    "CN_DDG_052B",
+    "CN_DDG_SOVREMENNY",
+    "CN_DDG_051B"
+   ],
+   "launcher": "H/AKJ-16 hot-launch VLS shared with the Yu-8 anti-submarine missile: 32 cells on the Type 054A; 32 cells on the first two Type 054B and 48 from the third ship (Wikipedia, citing SCMP August 2025); 32 cells on the refitted Type 052B, Type 051B and Project 956E; 48 (32 forward + 16 aft) on the refitted Project 956EM (Army Recognition 2026).",
+   "notes": "ROLE: the PLAN's standard medium-range SAM, 'the operational analogue of ESSM' (Naval News), arming the 40-plus Type 054A frigates, the Type 054B, and - by retrofit - the Type 051B, Type 052B and all four Sovremenny-class destroyers, where it replaced Russian Shtil arm launchers. It is also in Pakistani service on the Type 054A/P as LY-80N. LOAD-OUT: the 32 cells are shared with Yu-8 anti-submarine missiles; the SAM/ASW split is not public. KEY LIMITS FOR A SIMULATION: (1) semi-active homing, so each engagement ties up one of (on a Type 054A) four illuminators until intercept; (2) one missile per cell - no quad-packing - so a 32-cell frigate has at most 32 medium SAMs and usually fewer; (3) 40 km baseline range gives local, not area, defence; the B/C rounds push this to roughly 70-80 km; (4) against low, fast sea-skimmers the usable envelope is far shorter (3.5-12 km against a 300 m/s target at 50 m per Missilery.info; single-shot kill probability quoted at 0.85 against fighters and 0.60 against cruise missiles - manufacturer-type claims). VARIANT ALLOCATION: unknown by hull; a reasonable assumption is baseline rounds on early Type 054A and B/C rounds on later hulls, the Type 054B and the refitted destroyers, but this is an assumption. UNIVERSAL VLS: several sources list HQ-16 as compatible with the Type 052D/055 universal VLS; not confirmed as embarked. TYPE 054B: fire control for HHQ-16 on the Type 054B (rotating dual-face AESA plus illuminators) is not described in the sources opened; CN_RADAR_MR90 is the Type 054A arrangement. COMBAT RECORD: none at sea; Pakistani land-based HQ-16 (LY-80) batteries were deployed in the May 2025 India-Pakistan conflict (Wikipedia, citing Small Wars Journal), with no reliable performance data.",
+   "sources": [
+    "dod-cmpr-2024",
+    "usni-proceedings-054a-2020",
+    "navalnews-parade-2025",
+    "missilery-hq16",
+    "globalsecurity-hq-16",
+    "wiki-hq16",
+    "zhwiki-hq16",
+    "armyrec-taizhou-2026",
+    "armyrec-956e-2016",
+    "wiki-type-054a",
+    "wiki-type-054b",
+    "wiki-type-052b",
+    "wiki-sovremenny",
+    "wiki-type-051b",
+    "wiki-buk",
+    "twz-type055-detailed-look",
+    "navaltech-type052d",
+    "seaforces-type-054a",
+    "twz-type054b-2023",
+    "missilery-shtil1"
+   ]
+  },
+  {
+   "id": "CN_SAM_HHQ10",
+   "country": "CN",
+   "category": "SAM_SHORT",
+   "designation": "HHQ-10 (Hai Hongqi-10) / HQ-10 / HQ-10A",
+   "nato_name": null,
+   "display_name": "HHQ-10 (FL-3000N) point-defence missile",
+   "export_name": "FL-3000N",
+   "variant_modelled": "HHQ-10 in PLAN service, fired from trainable 24-, 18- or 8-round launchers; figures are the published FL-3000N export figures.",
+   "variants_note": "HHQ-10 / HQ-10 is the PLAN's RAM-class fire-and-forget point-defence missile; FL-3000N is the export name, first shown at Zhuhai in 2008. Launchers are trainable box mounts with 8, 15, 18 or 24 tubes (Wikipedia; Missilery.info lists 8, 15 and 24; Naval News identifies 18-cell launchers). An 'HQ-10A' was named in the naval air-defence formation at the 3 September 2025 parade (Wikipedia), and Army Recognition (2026) calls the 24-round launcher on the refitted destroyer Taizhou 'HQ-10A' with a 10 km interception range; how the A round differs is not public (Naval News: the parade mock-ups 'did not reveal new information'). A Type 730C mount combining the seven-barrel gun with six FL-3000N was shown for export in 2017 (Wikipedia).",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 9,
+    "unit": "km",
+    "min": 6,
+    "max": 10,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-fl3000n",
+     "globalsecurity-hq-10",
+     "wiki-hq10",
+     "usni-proceedings-052d-2020",
+     "zhwiki-hq10",
+     "armyrec-taizhou-2026"
+    ],
+    "note": "Export-brochure envelope of 9 km and 6 km, but sources disagree on which target class gets which: Wikipedia gives 9 km against subsonic and 6 km against supersonic targets; Missilery.info and GlobalSecurity give 6 km against subsonic and 9 km against supersonic targets (GlobalSecurity itself calls that 'unusual'). Wertheim (USNI Proceedings) gives a maximum of 5 nm (9.3 km). Chinese Wikipedia quotes 9-10 km in its infobox and 10-12 km in text; Army Recognition gives 10 km for 'HQ-10A'. Use 9 km as the outer limit and about 6 km as the practical limit against a fast sea-skimmer."
+   },
+   "min_range_km": {
+    "value": 0.5,
+    "unit": "km",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-fl3000n",
+     "globalsecurity-hq-10",
+     "wiki-hq10"
+    ],
+    "note": "500 m in all three sources (FL-3000N brochure figure)."
+   },
+   "max_altitude_m": {
+    "value": 6000,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-hq10"
+    ],
+    "note": "Wikipedia infobox (1.5 m to 6 km), uncited."
+   },
+   "min_altitude_m": {
+    "value": 1.5,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-hq10",
+     "rediff-hq10-2014"
+    ],
+    "note": "1.5 m: Wikipedia; the 2014 CCTV-derived report says the system is aimed at missiles flying 1.5-10 m above the sea."
+   },
+   "speed_mach": {
+    "value": 2.5,
+    "unit": "mach",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-fl3000n",
+     "globalsecurity-hq-10"
+    ],
+    "note": "Maximum Mach 2.5 with 20 g manoeuvre capability (Missilery.info, repeated by GlobalSecurity) - export-brochure figures. Chinese Wikipedia says the speed is unpublished."
+   },
+   "guidance": {
+    "midcourse": "none - fire-and-forget; pre-launch cueing from the ship's combat system",
+    "terminal": "dual-mode passive RF (two nose-mounted interferometer antennas homing on the incoming missile's own radar seeker) plus imaging infrared; IR-only mode available",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No public figure."
+    },
+    "datalink": false,
+    "note": "No illuminator or dedicated fire-control radar is needed, so the number of simultaneous engagements is set by launcher slew and the 3-second launch interval, not by guidance channels (Missilery.info: reaction time about 10 s, launch interval 3 s, one control system can direct two launchers). Passive RF homing is useless against a target that is not radiating (IIR or passively guided anti-ship missiles, or active seekers switched on late), in which case the engagement depends on the infrared seeker alone. Wikipedia's suggestion that the nose antennas might be semi-active is flagged there as original research."
+   },
+   "fire_control_radar": null,
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "missilery-fl3000n",
+     "wiki-hq10"
+    ],
+    "note": "One missile per launcher tube; not a VLS weapon."
+   },
+   "warhead_kg": {
+    "value": 3,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "missilery-fl3000n",
+     "wiki-hq10"
+    ],
+    "note": "3 kg high-explosive fragmentation (Missilery.info 'weight of combat unit'; Wikipedia infobox, uncited) with an infrared proximity fuze (Wikipedia). Very small - comparable sources for the RIM-116 give a much heavier warhead - so treat with caution."
+   },
+   "warhead_type": "high-explosive fragmentation, infrared proximity fuze",
+   "launch_weight_kg": {
+    "value": null,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Wikipedia's infobox gives 20 kg, uncited, which is implausibly light for a 2 m x 0.12 m missile; no reliable figure found."
+   },
+   "length_m": {
+    "value": 2,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-fl3000n",
+     "globalsecurity-hq-10",
+     "wiki-hq10"
+    ],
+    "note": "About 2 m in all three sources."
+   },
+   "diameter_m": {
+    "value": 0.12,
+    "unit": "m",
+    "min": 0.12,
+    "max": 0.127,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-fl3000n",
+     "globalsecurity-hq-10",
+     "wiki-hq10"
+    ],
+    "note": "0.12 m (Missilery.info; GlobalSecurity); Wikipedia's infobox gives 127 mm."
+   },
+   "ioc_year": {
+    "value": 2011,
+    "unit": "year",
+    "min": 2011,
+    "max": 2013,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "rediff-hq10-2014",
+     "wiki-hq10"
+    ],
+    "note": "The 2014 report and Wikipedia's text say the system was adopted on Liaoning and the Type 056 corvette in 2011; Wikipedia's infobox says in service from 2013. First shown on Chinese state television in September 2014."
+   },
+   "status": "operational",
+   "carried_by": [
+    "CN_CV_LIAONING",
+    "CN_CV_SHANDONG",
+    "CN_CV_FUJIAN",
+    "CN_CG_055",
+    "CN_DDG_052D",
+    "CN_DDG_052DL",
+    "CN_DDG_SOVREMENNY",
+    "CN_FFG_054B",
+    "CN_FSG_056A",
+    "CN_LHD_075",
+    "CN_LHD_076",
+    "CN_FFG_054",
+    "CN_FFG_053H3"
+   ],
+   "launcher": "Trainable box launchers: 24-round on Type 052D / 052DL and Type 055 (hangar roof), the refitted Sovremenny class and (three launchers) the Type 076; two launchers on the Type 075; one on the hangar of the Type 054B (round count not stated in the sources opened); 8-round on the Type 056A corvette. 18-round launchers were shown at the 2025 parade (Naval News); launcher counts on the carriers are not given in the sources opened. The two Type 054 frigates (24-round) and the refitted Type 053H3 frigates (8-round) received HQ-10 in place of HQ-7. An optional below-deck reloader exists in the export description; small ships reload by hand.",
+   "notes": "ROLE: inner-layer hard-kill defence against anti-ship missiles, the Chinese counterpart of RIM-116 RAM in concept, launcher and guidance (Naval News; GlobalSecurity). The most widely fitted missile in the PLAN, from corvettes to carriers. On the aircraft carriers and the Type 075/076 amphibious ships it is the only surface-to-air missile listed in the sources opened - these ships have no area or local-area SAM of their own - and the Type 056A corvette carries the small 8-round launcher. Notably absent from the Type 054A frigate and the Type 052C destroyer in the sources opened. COVERAGE: on destroyers and cruisers the single launcher sits on the hangar roof and covers the after arcs, with the 30 mm CIWS forward of the bridge covering the bow - each arc has one hard-kill system, not two. MAGAZINE: ready rounds only (8 / 18 / 24 per launcher) should be assumed in an engagement; reload at sea under attack is not credible. STRENGTHS: fire-and-forget, about 10 s reaction, 3 s between launches, no fire-control channel limit, can engage targets at 1.5 m altitude. WEAKNESSES: short reach (the 6 km figure against supersonic targets leaves a single shot opportunity against a Mach 2-3 sea-skimmer), small warhead, passive RF mode defeated by non-emitting seekers, and the published performance is export-brochure data with no combat record. Type 051C: one report (SCMP, October 2026) says the destroyer Shenyang emerged from refit with domestic air-defence systems replacing its Russian fit; other files in this database record HQ-10 launchers there, but that detail was not readable in the source opened for this file.",
+   "sources": [
+    "missilery-fl3000n",
+    "globalsecurity-hq-10",
+    "wiki-hq10",
+    "zhwiki-hq10",
+    "usni-proceedings-052d-2020",
+    "usni-proceedings-055-2023",
+    "navalnews-parade-2025",
+    "rediff-hq10-2014",
+    "armyrec-taizhou-2026",
+    "twz-type055-detailed-look",
+    "twz-type054b-2023",
+    "wiki-type075",
+    "wiki-type076",
+    "wiki-fujian",
+    "wiki-sovremenny",
+    "wiki-type-054",
+    "wiki-type-053h3",
+    "wiki-type730",
+    "wiki-parade-2025",
+    "seaforces-type052d",
+    "scmp-051c-refit-2026"
+   ]
+  },
+  {
+   "id": "CN_SAM_HHQ7",
+   "country": "CN",
+   "category": "SAM_SHORT",
+   "designation": "HHQ-7 (Hai Hongqi-7; naval HQ-7 'Sino-Crotale')",
+   "nato_name": "CSA-4 (land HQ-7, per Air Power Australia); a distinct naval reporting name was not confirmed in the sources opened",
+   "display_name": "HHQ-7 short-range naval SAM",
+   "export_name": "FM-90N (FM-80 / FM-90 land)",
+   "variant_modelled": "HHQ-7 as fitted to legacy PLAN escorts: an eight-round trainable launcher with below-deck reloads and Type 345 command-guidance director. Envelope figures are the published HQ-7 / FM-90 figures.",
+   "variants_note": "Reverse-engineered from the French R-440 Crotale (RAND, via Wikipedia); in Chinese service from the early 1980s (land). FM-80 is the original export standard and FM-90 (HQ-7B) the improved one with a faster missile and longer reach; FM-90N is the export naval system (Bangladesh, Pakistan F-22P). Air Power Australia notes that naval rounds use an X-band pulse-Doppler proximity fuze. The roster title 'HHQ-7 (FM-90N)' conflates the PLAN designation with the export one.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 12,
+    "unit": "km",
+    "min": 7,
+    "max": 15,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ausairpower-hq7",
+     "missilery-hq7",
+     "wiki-hq7"
+    ],
+    "note": "Depends on variant and target speed. HQ-7 / FM-80: over 10 km (Air Power Australia), 8.6-12 km engagement zone (Missilery.info). FM-90: 12 km against aircraft, 15 km against helicopters, 11 km against a 300 m/s cruise missile and only 7 km against a 600 m/s anti-ship missile (Air Power Australia, from CPMIEC data). The US Army's Chinese Tactics manual (via Wikipedia) gives 8 km slant range against fast targets and 15 km against slow ones. Value is the aircraft figure; use about 7-8 km against anti-ship missiles."
+   },
+   "min_range_km": {
+    "value": 0.7,
+    "unit": "km",
+    "min": 0.5,
+    "max": 0.7,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ausairpower-hq7"
+    ],
+    "note": "0.5 km (HQ-7) to 0.7 km (FM-90) per Air Power Australia."
+   },
+   "max_altitude_m": {
+    "value": 6000,
+    "unit": "m",
+    "min": 5000,
+    "max": 6000,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ausairpower-hq7",
+     "missilery-hq7"
+    ],
+    "note": "FM-90: 6,000 m (3,000 m against anti-ship missiles); HQ-7 / FM-80: 5,000-5,500 m."
+   },
+   "min_altitude_m": {
+    "value": 15,
+    "unit": "m",
+    "min": 15,
+    "max": 30,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ausairpower-hq7",
+     "missilery-hq7"
+    ],
+    "note": "15 m (Air Power Australia for HQ-7; Missilery.info for FM-90) to 30 m (Air Power Australia for FM-90; Missilery.info for FM-80). A 15-30 m floor makes true sea-skimmers a marginal target."
+   },
+   "speed_mach": {
+    "value": 2.3,
+    "unit": "mach",
+    "min": 2.3,
+    "max": 2.7,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-hq7",
+     "ausairpower-hq7"
+    ],
+    "note": "Mach 2.3 for HQ-7 / FM-80 and Mach 2.6 for FM-90 (Missilery.info); Air Power Australia gives 750 m/s and 930 m/s maximum respectively."
+   },
+   "guidance": {
+    "midcourse": "radio command to line of sight throughout flight",
+    "terminal": "command (CLOS) - the director tracks target and missile by radar, with TV / infrared optical tracking as backup and for ECCM; no seeker in the missile",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Not applicable - command guided, no seeker."
+    },
+    "datalink": true,
+    "note": "A single director gives one target channel per launcher: the ship can engage one target at a time (with one or two missiles) and must hold the director on it until intercept. Air Power Australia quotes 6.5 s reaction time for HQ-7 and 6.5-10.5 s for FM-90, and brochure single-shot kill probabilities of 0.8-0.85 (0.96 claimed for a two-missile salvo per Missilery.info) - manufacturer claims. Engagement radar tracking range about 17-18 km."
+   },
+   "fire_control_radar": "CN_RADAR_345",
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "missilery-hq7",
+     "wiki-type-054"
+    ],
+    "note": "Eight rounds on the trainable launcher; not a VLS weapon."
+   },
+   "magazine": {
+    "value": 24,
+    "unit": "count",
+    "min": 24,
+    "max": 32,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "missilery-hq7",
+     "wiki-type-054",
+     "wiki-type-052"
+    ],
+    "note": "Eight ready rounds plus reloads. Missilery.info gives 24 missiles in total for the naval system and Wikipedia gives 8 + 16 in an automatic reloader for the Type 054; Jane's Fighting Ships (via Wikipedia) credits the Type 052 destroyer with 32 missiles in total."
+   },
+   "warhead_kg": {
+    "value": 15,
+    "unit": "kg",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ausairpower-hq7",
+     "missilery-hq7"
+    ],
+    "note": "15 kg directional fragmentation warhead, about 8 m lethal radius (Air Power Australia)."
+   },
+   "warhead_type": "high-explosive directional fragmentation, proximity and contact fuzes",
+   "launch_weight_kg": {
+    "value": 84.5,
+    "unit": "kg",
+    "min": 84,
+    "max": 84.5,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-hq7",
+     "ausairpower-hq7",
+     "wiki-hq7"
+    ],
+    "note": "84.5 kg (Missilery.info; Wikipedia infobox); 84 kg (Air Power Australia)."
+   },
+   "length_m": {
+    "value": 3,
+    "unit": "m",
+    "min": 2.89,
+    "max": 3,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-hq7",
+     "wiki-hq7",
+     "ausairpower-hq7"
+    ],
+    "note": "3.0 m (Missilery.info; Wikipedia); 2.89 m (Air Power Australia)."
+   },
+   "diameter_m": {
+    "value": 0.156,
+    "unit": "m",
+    "min": 0.15,
+    "max": 0.156,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-hq7",
+     "wiki-hq7",
+     "ausairpower-hq7"
+    ],
+    "note": "0.156 m (Missilery.info; Wikipedia); 0.15 m (Air Power Australia)."
+   },
+   "ioc_year": {
+    "value": 1994,
+    "unit": "year",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-type-052",
+     "missilery-hq7"
+    ],
+    "note": "Proxy for PLAN shipboard service: commissioning year of the Type 052 destroyer Harbin (July 1994), which Missilery.info lists among the first HHQ-7 ships. The land HQ-7 dates from the early 1980s (US Army via Wikipedia). Earlier trial installations are not covered by the sources opened."
+   },
+   "status": "limited service",
+   "carried_by": [
+    "CN_DDG_052"
+   ],
+   "launcher": "Eight-round trainable box launcher with a below-deck reloading system.",
+   "notes": "STATUS (corrects the roster): by December 2026 the HHQ-7 is a residual system, absent from every platform in this database's roster. It was removed from the Type 051B Shenzhen (replaced by a 32-cell HHQ-16 VLS in the 2014-2016 refit), from the two Type 054 frigates (replaced by a 24-round HQ-10 launcher before 2020) and, per Wikipedia, from PLAN Type 053H3 Jiangwei II frigates in a mid-life upgrade seen from 2015 (HQ-10 in its place; that passage is tagged 'citation needed'). The Type 052 destroyer Harbin (112) was decommissioned on 28 August 2026; her sister Qingdao (113) is the only confirmed remaining HHQ-7 ship, with any un-refitted Type 053H3 a possible second. FM-90N remains in service abroad (Bangladesh, Pakistan). CAPABILITY: a 1970s-concept command-guided point-defence missile - single target channel, 15-30 m altitude floor, 7-8 km reach against anti-ship missiles, reload from a below-deck magazine. Adequate against aircraft, helicopters and subsonic missiles in small numbers; saturated by two or more simultaneous sea-skimmers. Its replacement by fire-and-forget HHQ-10 is the reason for the refits. COMBAT RECORD: none known for the Chinese naval system.",
+   "sources": [
+    "ausairpower-hq7",
+    "missilery-hq7",
+    "wiki-hq7",
+    "wiki-type-054",
+    "wiki-type-053h3",
+    "wiki-type-051b",
+    "wiki-type-052",
+    "globalsecurity-hq-10"
+   ]
+  },
+  {
+   "id": "CN_SAM_RIF",
+   "country": "CN",
+   "category": "SAM_LONG",
+   "designation": "S-300FM Fort-M / Rif-M (export) with 48N6E-series missiles",
+   "nato_name": "SA-N-20 Gargoyle",
+   "display_name": "S-300FM Rif-M long-range SAM (Type 051C)",
+   "export_name": "Rif-M",
+   "variant_modelled": "Rif-M as delivered for the two Type 051C (Luzhou) destroyers: 48 48N6E-series missiles in six eight-round revolver launchers, one 30N6E1 (Tomb Stone) engagement radar per ship.",
+   "variants_note": "S-300FM is the naval S-300PMU-1 derivative using the 48N6 missile and track-via-missile guidance; Rif-M is its export name. In Russian service it is fitted only to the cruiser Pyotr Velikiy (Wikipedia). Wikipedia says China bought two systems in 2002 for the Type 051C (tagged 'citation needed'); Bussert (AFCEA, 2007) says two S-300F 'Rif' sets were contracted from NPO Altair in 2002 - the Rif / Rif-M naming is inconsistent across sources, but the Tomb Stone radar and 150 km envelope identify the FM standard. Whether China also received the longer-ranged 48N6E2 round is not established in the sources opened.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 150,
+    "unit": "km",
+    "min": 150,
+    "max": 195,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navtech-type-051c",
+     "wiki-type-051c",
+     "wiki-s300",
+     "csis-mt-s300",
+     "afcea-bussert-2007"
+    ],
+    "note": "5-150 km against aircraft (Naval Technology; Wikipedia S-300FM section); 150 km for the 48N6 missile (CSIS); Bussert describes an air-defence umbrella of about 150 km. If 48N6E2 rounds were supplied the limit would rise to the 195 km Wikipedia gives for the land S-300PMU-2, which is the basis of the max; that is not confirmed for China. Russian export-catalogue-type figure rather than an estimate, but against a large high-altitude target."
+   },
+   "min_range_km": {
+    "value": 5,
+    "unit": "km",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navtech-type-051c",
+     "wiki-s300"
+    ],
+    "note": "5 km (Naval Technology; Wikipedia)."
+   },
+   "max_altitude_m": {
+    "value": 27000,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-type-051c",
+     "wiki-s300"
+    ],
+    "note": "10 m to 27 km (Wikipedia, both articles)."
+   },
+   "min_altitude_m": {
+    "value": 10,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-type-051c",
+     "wiki-s300"
+    ],
+    "note": "10 m (Wikipedia). Engagement of sea-skimmers is in practice limited by the single radar's horizon and arc."
+   },
+   "speed_mach": {
+    "value": 6,
+    "unit": "mach",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-s300"
+    ],
+    "note": "Wikipedia: missile speed about Mach 6 (48N6 maximum velocity 1,900 m/s); able to engage targets up to Mach 8.5 (2,800 m/s). CSIS gives the 48N6 a maximum target speed of 10,000 km/h."
+   },
+   "guidance": {
+    "midcourse": "radio command from the 30N6E1 radar",
+    "terminal": "track-via-missile (TVM / SAGG) - the missile's passive receiver relays target returns to the ship, which computes the intercept; the 30N6E1 must illuminate and track the target throughout",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Not applicable in the usual sense - semi-active TVM receiver, no autonomous seeker."
+    },
+    "datalink": true,
+    "note": "One Tomb Stone radar per ship can guide 12 missiles against 6 targets at once (Naval Technology; Wikipedia). All six channels lie within the single array's sector, so a Type 051C can only engage in the direction the radar is facing; Wikipedia notes (unsourced) a blind arc forward because the radar sits on the after deckhouse. Loss of or damage to the one radar removes the ship's entire area-defence capability."
+   },
+   "fire_control_radar": "CN_RADAR_30N6",
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navtech-type-051c",
+     "wiki-type-051c"
+    ],
+    "note": "48 ready-to-launch missiles in six eight-round revolver launchers (two under the foredeck, four in the after deckhouse)."
+   },
+   "warhead_kg": {
+    "value": 143,
+    "unit": "kg",
+    "min": 143,
+    "max": 150,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "csis-mt-s300",
+     "wiki-s300"
+    ],
+    "note": "143 kg high-explosive fragmentation (CSIS; Wikipedia missile table); Wikipedia's S-300FM section and its 48N6P-01 row give 150 kg."
+   },
+   "warhead_type": "high-explosive fragmentation, proximity and impact fuzes",
+   "launch_weight_kg": {
+    "value": 1800,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-s300"
+    ],
+    "note": "1,799-1,800 kg for the 48N6 (Wikipedia missile table)."
+   },
+   "length_m": {
+    "value": 7.5,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "csis-mt-s300",
+     "wiki-s300"
+    ],
+    "note": "7.50 m (CSIS; Wikipedia)."
+   },
+   "diameter_m": {
+    "value": 0.519,
+    "unit": "m",
+    "min": 0.51,
+    "max": 0.519,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-s300",
+     "csis-mt-s300"
+    ],
+    "note": "519 mm (Wikipedia); 0.51 m (CSIS)."
+   },
+   "ioc_year": {
+    "value": 2006,
+    "unit": "year",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-type-051c"
+    ],
+    "note": "Commissioning of the first Type 051C, Shenyang (1 January 2006 per Wikipedia; other references give late 2006); Shijiazhuang followed in January 2007."
+   },
+   "status": "limited service",
+   "carried_by": [
+    "CN_DDG_051C"
+   ],
+   "launcher": "Six eight-round below-deck revolver-type vertical launchers per Type 051C; single-purpose - fires only 48N6-series rounds.",
+   "notes": "ROLE: stop-gap area defence bought from Russia while the HHQ-9 / Type 346 combination matured; it gave the PLAN its longest-ranged naval SAM of the 2000s. Bussert (2007) judged the Type 051C's air defence less advanced than the Type 052C's but said it filled the need for large fleet air-defence ships. Only two ships (Shenyang 115, Shijiazhuang 116), Northern Theater Navy. STATUS AT DECEMBER 2026: Shijiazhuang was shown in combat training by the PRC defence ministry in April 2025 (cited by Wikipedia). SCMP reported on 21 October 2026 that Shenyang had been seen on sea trials after a refit in which, on the evidence of witness photographs, her 'Russian-made hardware' was 'replaced by domestic air defence systems'; only the opening of that article could be read for this file, so the exact replacement fit is not recorded here. On that evidence the Rif-M is probably down to one ship and should be treated as a system in the course of withdrawal. LIMITATIONS FOR A SIMULATION: one engagement radar (single arc, 6 targets / 12 missiles, single point of failure); TVM guidance, so no engagement beyond that radar's horizon; no medium- or short-range missile beneath it (two Type 730 guns only); dependence on Russian missiles and spares; revolver launchers whose salvo interval is not published in the sources opened. The 48N6 has some capability against short-range ballistic missiles (Wikipedia). COMBAT RECORD: none in Chinese service.",
+   "sources": [
+    "navtech-type-051c",
+    "wiki-type-051c",
+    "wiki-s300",
+    "csis-mt-s300",
+    "afcea-bussert-2007",
+    "scmp-051c-refit-2026"
+   ]
+  },
+  {
+   "id": "CN_SAM_SHTIL",
+   "country": "CN",
+   "category": "SAM_MEDIUM",
+   "designation": "M-22 Uragan / Shtil (9M38M1) and Shtil-1 (9M317E) with single-arm launchers",
+   "nato_name": "SA-N-7 Gadfly (9M38M1) / SA-N-12 Grizzly (9M317)",
+   "display_name": "Shtil / Shtil-1 medium-range SAM (Project 956, Type 052B)",
+   "export_name": "Shtil (Uragan export); Shtil-1",
+   "variant_modelled": "Shtil-1 with the 9M317E missile on single-arm launchers, as originally fitted to the two Type 052B destroyers and the two Project 956EM ships; the two Project 956E ships were delivered with the earlier Shtil / 9M38M1. HISTORICAL FIT - removed from PLAN ships by refit (see status and notes).",
+   "variants_note": "Naval Buk family. Project 956E Hangzhou and Fuzhou (commissioned 1999-2000) carried the Shtil (export Uragan) with 9M38M1 missiles, range 25 km. From the ninth Soviet/Russian hull onward the same launcher also fires the 9M317 (SA-N-12), and Army Recognition describes the system removed from the 956EM Taizhou as 'SA-N-12 / Shtil'; Wikipedia says the first Shtil-1 systems went to India's Talwar class and China's Type 052B. Shtil-1 with the single-arm launcher is credited with about 32 km; the vertical-launch 9M317ME version (50 km) is not reported on any Chinese ship in the sources opened - China fielded the HHQ-16 in its own H/AKJ-16 VLS instead.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 32,
+    "unit": "km",
+    "min": 25,
+    "max": 50,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-shtil1",
+     "wiki-buk",
+     "missilery-uragan",
+     "navtech-sovremenny"
+    ],
+    "note": "Shtil-1 / 9M317E from the single-arm launcher: 32 km against aircraft above 1,000 m, 15-18 km below 1,000 m and 8-12 km against anti-ship missiles (Missilery.info; Wikipedia gives about 32 km for the single-rail system). The earlier 9M38M1 on Project 956E: 25 km above 1,000 m, 18 km below 1,000 m, 12 km against anti-ship missiles (Naval Technology; Missilery.info). Missilery.info credits the 9M317E round itself with 3-50 km kinematic range, which is the max. Russian export-catalogue figures."
+   },
+   "min_range_km": {
+    "value": 3.5,
+    "unit": "km",
+    "min": 3,
+    "max": 3.5,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-buk",
+     "missilery-shtil1"
+    ],
+    "note": "About 3.5 km for the 9M38 (Wikipedia); 3 km for the 9M317E (Missilery.info)."
+   },
+   "max_altitude_m": {
+    "value": 15000,
+    "unit": "m",
+    "min": 15000,
+    "max": 25000,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-shtil1",
+     "missilery-uragan",
+     "wiki-buk"
+    ],
+    "note": "System envelope 15,000 m for both Uragan and Shtil-1 (Missilery.info). The 9M317E round is credited with up to 25 km (Missilery.info) and Wikipedia gives 18,000 m for the 9M38."
+   },
+   "min_altitude_m": {
+    "value": 10,
+    "unit": "m",
+    "min": 5,
+    "max": 15,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-uragan",
+     "missilery-shtil1"
+    ],
+    "note": "10 m (Uragan); Shtil-1: 15 m against aircraft and 5 m against anti-ship missiles (Missilery.info)."
+   },
+   "speed_mach": {
+    "value": 3.6,
+    "unit": "mach",
+    "min": 3,
+    "max": 4,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-shtil1",
+     "missilery-uragan",
+     "wiki-buk"
+    ],
+    "note": "Converted from Missilery.info's 1,230 m/s maximum for the 9M317E (about Mach 3.6); the 9M38M1 reaches 1,200 m/s (average 1,000 m/s). Wikipedia tabulates Mach 3 for the 9M38 and Mach 4 for the 9M317. Maximum target speed 830 m/s."
+   },
+   "guidance": {
+    "midcourse": "inertial autopilot with radio-correction uplink",
+    "terminal": "semi-active radar homing (SARH), proportional navigation - needs a Front Dome (MR-90 Orekh) illuminator on the target until intercept",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No public figure."
+    },
+    "datalink": true,
+    "note": "Illuminator-limited: each engagement occupies one illuminator. Missilery.info gives 2-12 simultaneous targets for Shtil-1 depending on ship fit and, for Uragan, a practical 12 targets tracked / 6 fired on; Wikipedia gives up to three missiles per target. The number of illuminators on the Chinese ships is not stated in the sources opened. Target acquisition comes from the ship's 3D search radar (Fregat / Top Plate family); there is no dedicated acquisition radar."
+   },
+   "fire_control_radar": "CN_RADAR_MR90",
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "missilery-uragan",
+     "wiki-buk"
+    ],
+    "note": "Not a VLS weapon: single-arm MS-196 launcher over a 24-round drum magazine; two launchers, 48 missiles per ship (Project 956E/EM and Type 052B)."
+   },
+   "magazine": {
+    "value": 48,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navtech-sovremenny",
+     "wiki-type-052b",
+     "wiki-sovremenny",
+     "missilery-uragan"
+    ],
+    "note": "Two single-arm launchers with 24 rounds each."
+   },
+   "launch_interval_s": {
+    "value": 12,
+    "unit": "s",
+    "min": 3,
+    "max": 15,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "armyrec-taizhou-2026",
+     "navtech-sovremenny",
+     "missilery-uragan",
+     "missilery-shtil1",
+     "wiki-buk"
+    ],
+    "note": "Per single-arm launcher. Army Recognition (2026, on the PLAN Sovremennys) says the arm launchers needed 10-15 s between launches, about 4-6 missiles per minute. Naval Technology (Sovremenny) and Missilery.info's Uragan page give one missile every 3-12 s depending on mission and system modification; Missilery's Shtil-1 page contrasts 1-2 s from the vertical launcher with 12 s for the inclined single-arm launcher; Wikipedia gives about a 12 s loading cycle. Value 12 s is the figure common to all; range spans the faster quoted rate and the slower Army Recognition figure."
+   },
+   "warhead_kg": {
+    "value": 70,
+    "unit": "kg",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-shtil1",
+     "missilery-uragan",
+     "wiki-buk"
+    ],
+    "note": "70 kg fragmentation for both the 9M38M1 and the 9M317E."
+   },
+   "warhead_type": "high-explosive fragmentation, radar proximity and contact fuzes",
+   "launch_weight_kg": {
+    "value": 715,
+    "unit": "kg",
+    "min": 685,
+    "max": 720,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-shtil1",
+     "missilery-uragan",
+     "wiki-buk"
+    ],
+    "note": "715 kg for the 9M317E (Missilery.info; Wikipedia 710-720 kg); 685-690 kg for the 9M38M1."
+   },
+   "length_m": {
+    "value": 5.55,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-shtil1",
+     "missilery-uragan",
+     "wiki-buk"
+    ],
+    "note": "5.55 m (9M317E; 9M38 5.5-5.55 m)."
+   },
+   "diameter_m": {
+    "value": 0.4,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-shtil1",
+     "missilery-uragan",
+     "wiki-buk"
+    ],
+    "note": "0.40 m body, 0.86 m fin span."
+   },
+   "ioc_year": {
+    "value": 1999,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-sovremenny"
+    ],
+    "note": "PLAN service began with the Project 956E Hangzhou, commissioned 25 December 1999; Shtil-1 followed on the Type 052B in 2004."
+   },
+   "status": "retired",
+   "carried_by": [
+    "CN_DDG_SOVREMENNY",
+    "CN_DDG_052B"
+   ],
+   "carried_by_note": "Historical fit only. As of December 2026 all six ships are reported refitted with the Chinese H/AKJ-16 VLS and HHQ-16 (see CN_SAM_HHQ16).",
+   "launcher": "Two MS-196 single-arm trainable launchers (one forward, one aft), each over a 24-round below-deck drum magazine.",
+   "notes": "STATUS (corrects the roster): the Shtil family has been progressively removed from the PLAN and should be treated as out of service at the reference date. Naval News (September 2025) lists the HQ-16 in the H/AKJ-16 VLS as present on the modernised Type 051B, Type 052B and Sovremenny-class ships; Wikipedia's Type 052B article says the HQ-16 VLS was installed during modernisation; the Project 956E pair were having their 3S90 launchers replaced by VLS when photographed in refit by April 2016 (Navy Recognition) and now carry a 32-cell VLS; and the Project 956EM Taizhou was shown on 24 April 2026 with all Russian weapons replaced (48-cell VLS, HQ-10, two H/PJ-11), with Army Recognition describing all four ships as upgraded and active. No source opened shows a PLAN ship still carrying arm launchers in 2026, but per-hull refit completion dates (especially for Ningbo and the second Type 052B) are not individually confirmed, hence 'retired' rather than a dated withdrawal. USE IN A SIMULATION: use Shtil for Project 956E scenarios before about 2015-16; for the Type 052B and Project 956EM use Shtil-1 for scenarios in the 2000s and 2010s and HHQ-16 for 2026 (the Type 052B refits were complete by September 2025 at the latest and Taizhou's by April 2026); exact changeover years per hull are not established in the sources opened. CAPABILITY WHEN FITTED: a local-area SARH system - 25-32 km against aircraft but only 8-12 km against sea-skimmers, one round on the rail at a time per launcher with a 3-12 s cycle, 48 rounds per ship, illuminator-limited. Two-missile salvo kill probabilities quoted by Missilery.info for Uragan are 0.81-0.96 against aircraft and 0.43-0.86 against anti-ship missiles (designer figures). WHY IT MATTERS: the HHQ-16 is its direct Chinese descendant, developed with Almaz-Antey from Buk-M1/M2 technology (Wikipedia).",
+   "sources": [
+    "missilery-shtil1",
+    "missilery-uragan",
+    "wiki-buk",
+    "navtech-sovremenny",
+    "wiki-sovremenny",
+    "wiki-type-052b",
+    "armyrec-956e-2016",
+    "armyrec-taizhou-2026",
+    "navalnews-parade-2025"
+   ]
+  },
+  {
+   "id": "CN_SAM_HQ19",
+   "country": "CN",
+   "category": "SAM_LONG",
+   "designation": "HQ-19 (land-based BMD interceptor); HQ-26 (reported naval mid-course interceptor, in development)",
+   "nato_name": "CH-AB-02 (HQ-19, DoD usage; also written CH-AB-2, earlier CH-AB-X-02)",
+   "display_name": "HQ-19 / HQ-26 ballistic missile defence interceptors",
+   "export_name": null,
+   "variant_modelled": "HQ-19 land-based hit-to-kill interceptor on an 8x8 six-round TEL (PLA Air Force). No shipborne BMD interceptor is confirmed in PLAN service; the naval HQ-26 is recorded as a development programme only.",
+   "variants_note": "HQ-19: THAAD-class high-altitude terminal / late-mid-course interceptor against medium- and intermediate-range ballistic missiles, attributed to CASIC's Second Academy and described by the Atlantic Council as derived from the HQ-9; first publicly shown at Airshow China, Zhuhai, November 2024 and paraded on 3 September 2025 alongside the larger HQ-29. HQ-26: 'a naval midcourse interceptor reportedly being developed by the PLA Navy', designed against IRBMs and expected on Type 055 destroyers; not deployed (Atlantic Council, 2024). The War Zone (August 2025) describes HQ-26 as unconfirmed, with past reports suggesting SM-3-like exo-atmospheric capability. HQ-29: very large mid-course interceptor on a six-axle TEL, first shown in 2025, land-based, PLA Air Force, no naval variant mentioned. 'HHQ-19' and 'HHQ-26' (roster wording) do not appear as designations in any source opened: DoD (2021, via Wikipedia) named the Type 055 as the future launch platform for 'naval mid-course interceptors such as HQ-19', and DoD 2024 says only that the Type 055 'has been identified as a platform for mid-course intercept capabilities'.",
+   "launch_platforms": [
+    "land"
+   ],
+   "range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure for interceptor reach. The widely quoted '3,000 km' (Airshow China 2024 placard, relayed by TurDef and Interesting Engineering) is, as GlobalSecurity notes, almost certainly the range class of the TARGET missile: DoD CMPR 2024 says the HQ-19 'has undergone tests to verify its capability against 3,000 km-class ballistic missiles'. Wikipedia's infobox figure of '1,000+ km' is not supported by a primary source."
+   },
+   "target_class_range_km": {
+    "value": 3000,
+    "unit": "km",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "dod-cmpr-2024",
+     "atlanticcouncil-mezey-2024",
+     "globalsecurity-hq-19",
+     "ie-hq19-2024"
+    ],
+    "note": "Range class of the ballistic missiles the HQ-19 is tested against (DoD CMPR 2024, p. 87; Atlantic Council: ballistic missiles with ranges up to 3,000 km). This is a target descriptor, not the interceptor's own range."
+   },
+   "min_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure."
+   },
+   "max_altitude_m": {
+    "value": 200000,
+    "unit": "m",
+    "min": 200000,
+    "max": 500000,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "ie-hq19-2024",
+     "wiki-hq19"
+    ],
+    "note": "Chinese-media-derived claim that the HQ-19 has intercepted targets above 200 km altitude (Interesting Engineering; Wikipedia's history section). Wikipedia's infobox gives 200-500 km with no citation. If the system is truly THAAD-like (GlobalSecurity; Atlantic Council) the practical intercept altitude would be lower; treat as unverified."
+   },
+   "min_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure."
+   },
+   "speed_mach": {
+    "value": null,
+    "unit": "mach",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No credible figure. Chinese-media-derived reports (Interesting Engineering; Wikipedia) quote 'up to 10,000 m/s' and 60 g manoeuvre, which would be roughly Mach 29 and is not plausible for an interceptor of this size; not used."
+   },
+   "guidance": {
+    "midcourse": "inertial with radar command updates from the battery's phased-array radar (reported as Type 610A, with a claimed 4,000 km detection range - Chinese-media figure)",
+    "terminal": "infrared-homing kinetic kill vehicle (hit-to-kill), side-mounted seeker window",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No public figure."
+    },
+    "datalink": true,
+    "note": "Exo-atmospheric / high-endo-atmospheric kinetic interceptor (DoD: the PRC is developing 'exo-atmospheric and endo-atmospheric kinetic-energy interceptors'). Two-stage solid motor, cold-launched at a steep angle from a six-round 8x8 TEL (Interesting Engineering). DoD CMPR 2025 adds that the system shown in 2024 has 'potential mid-course and hypersonic glide vehicle interception capabilities'."
+   },
+   "fire_control_radar": null,
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not a shipboard weapon. Whether any naval derivative fits one universal VLS cell is unknown."
+   },
+   "warhead_kg": {
+    "value": null,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Hit-to-kill; no explosive warhead reported."
+   },
+   "warhead_type": "kinetic kill vehicle (hit-to-kill)",
+   "launch_weight_kg": {
+    "value": null,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure."
+   },
+   "length_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure."
+   },
+   "diameter_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure."
+   },
+   "ioc_year": {
+    "value": 2018,
+    "unit": "year",
+    "min": 2018,
+    "max": 2024,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-hq19",
+     "dod-cmpr-2024",
+     "atlanticcouncil-mezey-2024"
+    ],
+    "note": "Wikipedia (citing DoD's 2018 report and the CASI PLAAF primer) gives limited operation from 2018; DoD CMPR 2024 (p. 62) says the PRC 'is fielding' the CH-AB-02 (HQ-19); the Atlantic Council (September 2024) says it had 'possibly reached initial operating capability' but was not publicly deployed. The War Zone noted in 2021 that the then-current reporting name CH-AB-X-02 marked it as experimental."
+   },
+   "status": "limited service",
+   "carried_by": [],
+   "prospective_platforms": [
+    "CN_CG_055"
+   ],
+   "notes": "ROSTER CORRECTION: this entry covers a land-based PLA Air Force system plus an unfielded naval programme. There is NO confirmed sea-based ballistic missile defence interceptor in PLAN service as of December 2026, and no PLAN ship should be given an exo-atmospheric BMD capability in a present-day scenario. WHAT IS KNOWN: (1) HQ-19 is real, tested since the 2010s against 3,000 km-class targets, being fielded on land (DoD), revealed publicly in November 2024 and paraded in September 2025. China has announced mid-course intercept tests in 2010, 2013, 2014, 2018, 2021 (4 February) and 2023, without naming the interceptor each time; the higher-tier land systems are DN-3 and the HQ-29. (2) DoD says the Type 055 'has been identified as a platform for mid-course intercept capabilities, suggesting the PRC will have forward deployed missile defense soon' (CMPR 2024, p. 87); the Atlantic Council names the planned naval interceptor as HQ-26 and adds that the PLAN plans a new naval radar to support it. Wikipedia relays Chinese claims that the Type 346B can guide anti-satellite missiles. (3) The only naval anti-ballistic-capable round actually displayed is the HHQ-9C (September 2025), a PAC-3-like endo-atmospheric interceptor, covered under CN_SAM_HHQ9B. USE IN A SIMULATION: for scenarios set to 2026, PLAN ship self-defence against anti-ship ballistic missiles is limited to whatever terminal capability HHQ-9B has (DoD: 'limited capability for point defense against tactical ballistic missiles' for the HQ-9 family). A sea-based HQ-26 on Type 055 is a plausible option for scenarios set around 2030 or later, flagged as speculative; all its performance values would be invented. Land-based HQ-19 batteries are relevant only to defence of mainland bases. All performance figures in public are Chinese exhibition or state-media claims.",
+   "sources": [
+    "dod-cmpr-2024",
+    "dod-cmpr-2025",
+    "atlanticcouncil-mezey-2024",
+    "globalsecurity-hq-19",
+    "ie-hq19-2024",
+    "wiki-hq19",
+    "wiki-hq29",
+    "twz-midcourse-test-2021",
+    "twz-parade-rehearsal-2025",
+    "wiki-type055",
+    "navalnews-parade-2025",
+    "popsci-type055-launch-2017",
+    "wiki-parade-2025"
+   ]
+  },
+  {
+   "id": "CN_CIWS_730",
+   "country": "CN",
+   "category": "CIWS",
+   "designation": "H/PJ-12 (Type 730) seven-barrel 30 mm close-in weapon system",
+   "nato_name": null,
+   "display_name": "Type 730 (H/PJ-12) 30 mm CIWS",
+   "export_name": "Type 730 / Type 730B (off-mount sensors, Pakistan Navy); LD-2000 (land-based)",
+   "variant_modelled": "Shipboard H/PJ-12 with on-mount tracking radar and electro-optical director, as fitted to PLAN destroyers and frigates built from about 2003 to 2017.",
+   "variants_note": "Seven-barrel Gatling mount in the mould of the Dutch Goalkeeper (NavWeaps lists the Type 730 as a copy of the Goalkeeper mounting) but chambered for 30x165 mm. Derivatives: Type 730B (two 500-round boxes, off-mount sensors), Type 730C (gun plus six FL-3000N missiles, shown 2017, export), LD-2000 land-based C-RAM, and the eleven-barrel Type 1130 / H/PJ-11 (separate entry CN_CIWS_1130), which replaced it in new construction.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "calibre_mm": {
+    "value": 30,
+    "unit": "mm",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "wiki-type730",
+     "navtech-type-051c",
+     "navaltech-type052c"
+    ],
+    "note": "30 mm (30x165 mm cartridge per Wikipedia)."
+   },
+   "barrels": {
+    "value": 7,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "wiki-type730",
+     "navtech-type-051c",
+     "armyrec-052d-hpj11-2016"
+    ]
+   },
+   "rate_of_fire_rpm": {
+    "value": 5800,
+    "unit": "rpm",
+    "min": 4600,
+    "max": 5800,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "wiki-type730",
+     "navtech-type-051c",
+     "navaltech-type052c",
+     "afcea-bussert-2007",
+     "wiki-type052c",
+     "zhwiki-hpj11"
+    ],
+    "note": "4,600-5,800 rounds per minute (Naval Technology on both the Type 051C and Type 052C; Bussert, AFCEA; Chinese Wikipedia); Wikipedia's CIWS article gives 5,800 maximum. The 4,200 rpm figure (Jane's Fighting Ships via Wikipedia's Type 052C article; Wikipedia's CIWS article) is a sustained-fire limit, not a lower cyclic rate: Wikipedia says firing longer than one minute at 4,200 rpm is not recommended because of barrel wear. Reference-work figures; no official PRC data sheet was found. Naval Technology's Type 052D page attributes 10,000 rpm to the H/PJ-12, which is the Type 1130 figure."
+   },
+   "range_km": {
+    "value": 3,
+    "unit": "km",
+    "min": 2.5,
+    "max": 4,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navtech-type-051c",
+     "navaltech-type052c",
+     "wiki-type730"
+    ],
+    "note": "Effective range against anti-ship missiles / air targets: up to 3 km (Naval Technology; Wikipedia text). Wikipedia's infobox (uncited) gives 3-4 km against air targets, 4-5 km against surface targets and 5 km maximum; the land-based LD-2000 is quoted at 2.5-3.5 km."
+   },
+   "muzzle_velocity_ms": {
+    "value": 1000,
+    "unit": "m/s",
+    "min": 1000,
+    "max": 1150,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-type730"
+    ],
+    "note": "Wikipedia infobox gives 1,000-1,150 m/s, uncited; the upper figure presumably applies to sub-calibre (APDS) rounds."
+   },
+   "ammunition_rounds": {
+    "value": 1280,
+    "unit": "count",
+    "min": 640,
+    "max": 1280,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-type730",
+     "zhwiki-hpj11"
+    ],
+    "note": "Wikipedia's infobox gives one 1,280-round box (citing a CIWS survey article) while its text says one 640-round drum; Chinese Wikipedia says the Type 730 has a single magazine where the Type 1130 has two of 1,280. At 5,800 rpm, 1,280 rounds is about 13 seconds of fire (derived)."
+   },
+   "guidance": {
+    "midcourse": "not applicable",
+    "terminal": "unguided 30 mm projectiles; closed-loop fire control on the mount",
+    "datalink": false,
+    "note": "Self-contained mount with a J-band TR47C tracking radar (mechanical azimuth scan, electronic elevation scan; described by Wikipedia as a derivative of the EFR-1/LR66 'Rice Lamp' radar and listed on ship fits as Type 347G) plus an OFC-3 (H/ZGJ-4) electro-optical director with laser rangefinder, colour TV and infrared cameras. One target per mount at a time."
+   },
+   "fire_control_radar": null,
+   "ioc_year": {
+    "value": 2003,
+    "unit": "year",
+    "min": 2003,
+    "max": 2004,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-type730",
+     "wiki-type-052b"
+    ],
+    "note": "Wikipedia's infobox gives service from 2003 (uncited); the first production ship fit in the sources opened is the Type 052B destroyer Guangzhou, commissioned July 2004."
+   },
+   "status": "operational",
+   "carried_by": [
+    "CN_DDG_052B",
+    "CN_DDG_052C",
+    "CN_DDG_051C",
+    "CN_DDG_052D",
+    "CN_FFG_054A",
+    "CN_DDG_052"
+   ],
+   "notes": "FIT: two mounts on the Type 052B, Type 052C and Type 051C destroyers and on the first 16 Type 054A frigates; one mount forward of the bridge on early Type 052D destroyers (the first four ships at least; Navy Recognition estimated in 2016 that the Type 1130 would take over from the ninth Jiangnan-built and third Dalian-built hull). Also retrofitted to the Type 052 Luhu class in its 2010-11 refit, and exported (for example Pakistan's F-22P frigates and Algeria's C28A corvettes). ROLE: last-ditch gun defence against sea-skimming missiles, also usable against small surface craft. EMPLOYMENT CONSTRAINTS: one target per mount; about 3 km effective range gives only a few seconds of firing time against a supersonic missile; magazine depth is one or two engagements before reloading. On the Type 052C and Type 051C it is the ONLY inner-layer weapon beneath a long-range SAM, with no HHQ-10; on the Type 052D it covers the forward arc while the HHQ-10 covers aft. Chinese television's claim that the newer Type 1130 can stop Mach 4 missiles suggests (inference) that the Type 730 was judged inadequate against supersonic threats. No kill-probability data for the Type 730 is public. COMBAT RECORD: none.",
+   "sources": [
+    "wiki-type730",
+    "navtech-type-051c",
+    "navaltech-type052c",
+    "afcea-bussert-2007",
+    "wiki-type052c",
+    "zhwiki-hpj11",
+    "zhwiki-hpj12",
+    "armyrec-052d-hpj11-2016",
+    "navweaps-goalkeeper",
+    "wiki-type-052b",
+    "wiki-type-054a",
+    "usni-proceedings-054a-2020",
+    "wiki-type-052",
+    "navaltech-type052d",
+    "seaforces-type052d",
+    "seaforces-type-054a"
+   ]
+  },
+  {
+   "id": "CN_CIWS_1130",
+   "country": "CN",
+   "category": "CIWS",
+   "designation": "H/PJ-11 (Type 1130) eleven-barrel 30 mm close-in weapon system",
+   "nato_name": null,
+   "display_name": "Type 1130 (H/PJ-11) 30 mm CIWS",
+   "export_name": "Type 1130; LD-3000 (land-based, part of the HQ-11 system)",
+   "variant_modelled": "Shipboard H/PJ-11 with on-mount radar and electro-optical tracker, the standard PLAN gun CIWS on new construction since the mid-2010s.",
+   "variants_note": "Development of the Type 730 with eleven barrels (originally ten - 'Type 1030'), a second ammunition magazine and a higher rate of fire; the PRC defence ministry has publicised it as the 'Golden Shield' (cited by Wikipedia). Designation confusion: Navy Recognition's 2013 report on Liaoning called the mount H/PJ-14, which Chinese Wikipedia treats as a misidentification, and Wikipedia's Type 075 article still uses H/PJ-14; Naval Technology's older Liaoning page says 'Type 1030'. The mounts on the carrier Fujian carry a modified, possibly phased-array, radar (Wikipedia). LD-3000 is the land-based version shown at Zhuhai in 2022.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "calibre_mm": {
+    "value": 30,
+    "unit": "mm",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "wiki-type730",
+     "armyrec-052d-hpj11-2016",
+     "zhwiki-hpj11"
+    ],
+    "note": "30 mm (30x165 mm; Chinese Wikipedia says APFSDS ammunition)."
+   },
+   "barrels": {
+    "value": 11,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "wiki-type730",
+     "armyrec-052d-hpj11-2016",
+     "zhwiki-hpj11",
+     "usni-proceedings-055-2023",
+     "twz-type055-detailed-look",
+     "armyrec-taizhou-2026"
+    ]
+   },
+   "rate_of_fire_rpm": {
+    "value": 10000,
+    "unit": "rpm",
+    "min": 9000,
+    "max": 11000,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-type730",
+     "armyrec-052d-hpj11-2016",
+     "zhwiki-hpj11",
+     "armyrec-taizhou-2026"
+    ],
+    "note": "'10,000+' (Wikipedia, citing the PRC defence ministry article and Navy Recognition); 10,000 per Chinese local media (Navy Recognition 2016); 9,000-11,000 (Chinese Wikipedia); 10,000-11,000 (Army Recognition 2026). PRC state-media / ministry figure - a maximum cyclic rate, not independently measured."
+   },
+   "range_km": {
+    "value": 3,
+    "unit": "km",
+    "min": 3,
+    "max": 4,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "zhwiki-hpj11",
+     "wiki-type730"
+    ],
+    "note": "Chinese Wikipedia: 3,000 m effective against low-altitude / sea-skimming anti-ship missiles, 4,000 m against other air and surface targets, 5,000 m maximum with APFSDS. English Wikipedia's (uncited) family infobox gives 3-4 km air, 4-5 km surface. Value is the anti-ship-missile figure."
+   },
+   "muzzle_velocity_ms": {
+    "value": 1000,
+    "unit": "m/s",
+    "min": 1000,
+    "max": 1150,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-type730",
+     "zhwiki-hpj11"
+    ],
+    "note": "1,000-1,150 m/s in both Wikipedias, uncited."
+   },
+   "ammunition_rounds": {
+    "value": 2560,
+    "unit": "count",
+    "min": 1280,
+    "max": 2560,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "zhwiki-hpj11",
+     "wiki-type730"
+    ],
+    "note": "Two magazines of 1,280 rounds, one each side (Chinese Wikipedia; English Wikipedia infobox). English Wikipedia's text instead says two 640-round drums (1,280 total). At 10,000 rpm, 2,560 rounds is about 15 seconds of fire (derived)."
+   },
+   "claimed_performance": "Chinese state television, as reported by Navy Recognition (2016), claimed the H/PJ-11 can intercept anti-ship missiles flying at up to Mach 4 with a 96 percent success rate. This is an unverified publicity claim, recorded as a string and not as a datum; it should not be used as a kill probability.",
+   "guidance": {
+    "midcourse": "not applicable",
+    "terminal": "unguided 30 mm projectiles; closed-loop fire control on the mount",
+    "datalink": false,
+    "note": "Fire control combines radar, optical and infrared tracking on the mount (Chinese Wikipedia); no radar model is given in the sources opened for the standard mount. Seaforces lists an H/LJP-349 CIWS fire-control radar on the Type 052D. One target per mount at a time."
+   },
+   "fire_control_radar": null,
+   "ioc_year": {
+    "value": 2013,
+    "unit": "year",
+    "min": 2009,
+    "max": 2013,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "zhwiki-hpj11",
+     "wiki-type730"
+    ],
+    "note": "Upper bound ('in service by'): first seen on the carrier Liaoning (Wikipedia; Chinese Wikipedia) and reported there by Navy Recognition in March 2013 (reference cited by both Wikipedias). Chinese Wikipedia's table gives production / adoption from 2009. No declared IOC date exists."
+   },
+   "status": "operational",
+   "carried_by": [
+    "CN_CV_LIAONING",
+    "CN_CV_SHANDONG",
+    "CN_CV_FUJIAN",
+    "CN_CG_055",
+    "CN_DDG_052D",
+    "CN_DDG_052DL",
+    "CN_FFG_054A",
+    "CN_FFG_054B",
+    "CN_LHD_075",
+    "CN_LHD_076",
+    "CN_DDG_SOVREMENNY",
+    "CN_DDG_051B"
+   ],
+   "notes": "FIT: carriers Liaoning, Shandong and Fujian; one mount forward of the bridge on the Type 055 and on later Type 052D / all stretched 052DL (Chinese Wikipedia: from the second batch, starting with Nanjing; Navy Recognition 2016 estimated from the ninth Jiangnan and third Dalian hull); two on Type 054A frigates from the 17th ship, Huanggang, onward (Wertheim via Wikipedia); one on the Type 054B; two on the Type 075; three on the Type 076; two on the refitted Project 956EM destroyers Taizhou and Ningbo; two on the refitted Type 051B. Exported to Pakistan. ROLE: last-ditch defence against sea-skimming missiles, intended to restore a credible gun layer against supersonic threats that the Type 730 could not handle. On most large combatants there is ONE mount covering the forward arc, paired with an HHQ-10 launcher aft, so a threat axis usually faces one hard-kill system, not two. CONSTRAINTS: about 3 km effective range (roughly three seconds of firing against a Mach 3 sea-skimmer, derived); one target per mount; about 15 seconds of ammunition at full rate; the 96 percent / Mach 4 claim is publicity. No mount weight is published in the sources opened. COMBAT RECORD: none.",
+   "sources": [
+    "wiki-type730",
+    "zhwiki-hpj11",
+    "armyrec-052d-hpj11-2016",
+    "armyrec-taizhou-2026",
+    "usni-proceedings-055-2023",
+    "usni-proceedings-052d-2020",
+    "twz-type055-detailed-look",
+    "twz-type054b-2023",
+    "wiki-type-054a",
+    "wiki-type-054b",
+    "wiki-type075",
+    "wiki-type076",
+    "wiki-fujian",
+    "wiki-type-051b",
+    "wiki-sovremenny",
+    "seaforces-type052d",
+    "seaforces-type-054a",
+    "navaltech-type055"
+   ]
+  },
+  {
+   "id": "CN_CIWS_AK630",
+   "country": "CN",
+   "category": "CIWS",
+   "designation": "AK-630 / AK-630M (Russian-built) and H/PJ-13 (Chinese derivative) six-barrel 30 mm gun",
+   "nato_name": null,
+   "display_name": "AK-630 / H/PJ-13 six-barrel 30 mm gun",
+   "export_name": "AK-630M (Russian export); H/PJ-13 is also referred to as NG-18",
+   "variant_modelled": "AK-630M as delivered on the Russian-built Project 956E destroyers, and the Chinese H/PJ-13 in its faceted turret on the Type 022, Type 071 and Type 901.",
+   "variants_note": "AK-630M: Russian six-barrel AO-18 Gatling gun directed off-mount by the MR-123 Vympel (Bass Tilt) radar, which can control two mounts. H/PJ-13: Chinese upgraded AK-630M with a reduced-signature turret, a modified Type 347 radar in place of the MR-123-02, a domestic ZGJ-1B electro-optical tracker (TV, infrared, laser rangefinder) and ZFJ-1A fire-control system, and an APDS round developed to improve anti-missile performance (Wikipedia; Chinese Wikipedia). Chinese Wikipedia credits the Zhengzhou 713 Research Institute as manufacturer and calls the mount 'Type 630'. Many English-language ship references (Jane's as relayed by Wikipedia) simply say 'AK-630' for Chinese-built ships.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "calibre_mm": {
+    "value": 30,
+    "unit": "mm",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-ak630",
+     "wiki-ak630",
+     "zhwiki-hpj13"
+    ],
+    "note": "30x165 mm AO-18 (54-calibre barrel)."
+   },
+   "barrels": {
+    "value": 6,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-ak630",
+     "wiki-ak630",
+     "navtech-sovremenny",
+     "zhwiki-hpj13"
+    ]
+   },
+   "rate_of_fire_rpm": {
+    "value": 5000,
+    "unit": "rpm",
+    "min": 3000,
+    "max": 5000,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-ak630",
+     "wiki-ak630",
+     "navtech-sovremenny",
+     "zhwiki-hpj13"
+    ],
+    "note": "AK-630 / AK-630M: 4,000-5,000 rounds per minute (NavWeaps; Wikipedia); 5,000 (Naval Technology). Chinese Wikipedia gives only 3,000 rpm for the H/PJ-13, which may reflect a derated setting or an error; unresolved."
+   },
+   "range_km": {
+    "value": 4,
+    "unit": "km",
+    "min": 3,
+    "max": 5,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-ak630",
+     "wiki-ak630",
+     "navtech-sovremenny",
+     "zhwiki-hpj13"
+    ],
+    "note": "Effective range against air targets including low-flying anti-ship missiles: 4,000 m; 5,000 m against light surface targets (NavWeaps; Wikipedia; Naval Technology). Projectiles self-destruct at about 5,000 m; maximum ballistic range 8,100 m. Chinese Wikipedia gives the H/PJ-13 4,000 m against aircraft and 3,000 m against surface ships."
+   },
+   "muzzle_velocity_ms": {
+    "value": 900,
+    "unit": "m/s",
+    "min": 880,
+    "max": 1050,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-ak630",
+     "wiki-ak630",
+     "navtech-sovremenny",
+     "zhwiki-hpj13"
+    ],
+    "note": "900 m/s (NavWeaps); 880-900 (Wikipedia); 880 (Naval Technology). Chinese Wikipedia gives 1,050 m/s for the H/PJ-13 with its APDS round."
+   },
+   "ammunition_rounds": {
+    "value": 2000,
+    "unit": "count",
+    "min": 2000,
+    "max": 3000,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-ak630",
+     "wiki-ak630"
+    ],
+    "note": "2,000 rounds in the belt per mount (NavWeaps; Wikipedia), plus 1,000 in a reserve bin on the AK-630M (Wikipedia). Naval Technology gives 16,000 cartridges in total for a Sovremenny."
+   },
+   "guidance": {
+    "midcourse": "not applicable",
+    "terminal": "unguided 30 mm projectiles; off-mount director",
+    "datalink": false,
+    "note": "Not a self-contained CIWS: the gun has no radar on the mount and depends on a separate director. Russian-built ships use the MR-123 Vympel (Bass Tilt) radar with a TV sight; H/PJ-13 installations use a modified Type 347 radar and / or the ZGJ-1B electro-optical tracker (tracking range quoted by Chinese Wikipedia as over 17 km against air targets). On the Type 022 missile boat Wikipedia (from Jane's) lists only an optronic director and notes the boat has line-of-sight sensors only, so anti-missile capability there should be assumed poor (analyst inference)."
+   },
+   "fire_control_radar": null,
+   "ioc_year": {
+    "value": 1999,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-sovremenny",
+     "zhwiki-hpj13"
+    ],
+    "note": "PLAN service of the Russian AK-630M began with the Project 956E Hangzhou, commissioned 25 December 1999. Chinese Wikipedia dates H/PJ-13 production from the 1990s without an in-service year."
+   },
+   "status": "operational",
+   "carried_by": [
+    "CN_DDG_SOVREMENNY",
+    "CN_PCG_022",
+    "CN_LPD_071",
+    "CN_AOE_901",
+    "CN_FFG_054",
+    "CN_FFG_053H3"
+   ],
+   "notes": "FIT (per ship): Project 956E Hangzhou and Fuzhou - four AK-630M (Wikipedia; the 956EM pair had Kashtan instead, since replaced by Type 1130); Type 022 Houbei missile boat - one mount on the foredeck in a stealthy turret; Type 071 LPD - four; Type 901 fast combat support ship - four H/PJ-13; the two Type 054 frigates - four; refitted Type 053H3 frigates - two 'Type 630' in place of twin 37 mm guns; also the Type 818 coast guard cutters (Chinese Wikipedia). ROLE: on auxiliaries, amphibious ships and missile boats it is the only hard-kill air defence and is as much an anti-surface / anti-small-craft weapon as an anti-missile one. A Type 071 or Type 901 has guns and decoys only - no missile defence - and is a soft target for any anti-ship missile that leaks through the escorts. LIMITS: 1960s Soviet design; lower muzzle velocity and smaller engagement envelope than the Type 730 / 1130; off-mount director means boresight and reaction-time penalties; one director per pair of guns on the Russian-built ships (the MR-123 can control two guns at once). Russian sources claim exercise successes against anti-ship missiles, a claim Wikipedia tags as unreliable. The PLAN chose the indigenous Type 730 / 1130 for all front-line combatants, which is a fair indication of how it rated the AK-630 against modern missiles. COMBAT RECORD: none in Chinese service.",
+   "sources": [
+    "navweaps-ak630",
+    "wiki-ak630",
+    "zhwiki-hpj13",
+    "navtech-sovremenny",
+    "wiki-sovremenny",
+    "wiki-type-022",
+    "wiki-type071",
+    "wiki-type901",
+    "wiki-type-054",
+    "wiki-type-053h3"
+   ]
+  },
+  {
+   "id": "CN_GUN_PJ38",
+   "country": "CN",
+   "category": "GUN",
+   "designation": "H/PJ-38 130 mm single-barrel naval gun (also reported as H/PJ-45 / H/PJ-45A)",
+   "nato_name": null,
+   "display_name": "H/PJ-38 (H/PJ-45) 130 mm naval gun",
+   "export_name": null,
+   "variant_modelled": "Single 130 mm mount as fitted forward on Type 052D / 052DL destroyers (compact turret, muzzle brake) and Type 055 cruisers (full-size turret, no muzzle brake).",
+   "variants_note": "Chinese single-barrel adaptation of the Russian twin-barrel AK-130, which the PLAN operates on its four Sovremenny-class destroyers. DESIGNATION: called H/PJ-38 by The War Zone, Naval Technology, Popular Science and NavWeaps; Naval News and the Taiwanese writer Lu Yi (via Wikipedia) give the official designation as H/PJ-45, and Seaforces lists H/PJ-45A on the Type 052D. They are the same weapon; the roster's 'H/PJ-38' may be the less accurate label. Two turret varieties exist (Naval News, February 2026): a compact, weight-optimised turret with muzzle brake on the Type 052D (in service since 2014) and a full-size turret without muzzle brake on the Type 055 (since 2020), which may have a more capable feed mechanism. A 155 mm successor is in test: a new large-calibre gun (specification plate reading 155 mm, 21,800 kg) was photographed in April 2025 and seen fitted to a Type 910 trials ship in February 2026 (Naval News).",
+   "launch_platforms": [
+    "surface"
+   ],
+   "calibre_mm": {
+    "value": 130,
+    "unit": "mm",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navalnews-large-calibre-gun-2026",
+     "usni-proceedings-052d-2020",
+     "usni-proceedings-055-2023",
+     "wiki-hpj38"
+    ]
+   },
+   "barrels": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navalnews-large-calibre-gun-2026",
+     "navaltech-type052d",
+     "wiki-hpj38"
+    ]
+   },
+   "rate_of_fire_rpm": {
+    "value": null,
+    "unit": "rpm",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No figure for the H/PJ-38 / H/PJ-45 in the sources opened. For orientation only, the parent AK-130 fires 10-40 rounds per minute per barrel (NavWeaps; Naval Technology gives 20-35 per twin mount)."
+   },
+   "range_km": {
+    "value": 29.6,
+    "unit": "km",
+    "min": 23,
+    "max": 29.6,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "usni-proceedings-052d-2020",
+     "navweaps-ak130",
+     "navtech-sovremenny"
+    ],
+    "note": "Wertheim (USNI Proceedings): 'capable of firing projectiles as far as 16 nm' (29.6 km) - maximum range against surface or shore targets, ammunition type not stated. The parent AK-130 has a maximum ballistic range of 23 km (NavWeaps; 'over 22 km' per Naval Technology), so the 16 nm figure implies a longer-ranged round. Effective anti-aircraft / anti-missile range is much shorter: NavWeaps gives the AK-130 up to 15 km against aircraft and 8 km against missiles."
+   },
+   "muzzle_velocity_ms": {
+    "value": null,
+    "unit": "m/s",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No figure for the Chinese gun. The parent AK-130 is 850 m/s (NavWeaps)."
+   },
+   "shell_weight_kg": {
+    "value": null,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No figure for the Chinese gun. AK-130 projectiles weigh 33.4 kg (NavWeaps)."
+   },
+   "guidance": {
+    "midcourse": "not applicable",
+    "terminal": "unguided shells; Naval News notes PLAN interest in range-extended 'smart' ammunition in connection with the 155 mm successor, but no guided 130 mm round is confirmed in the sources opened",
+    "datalink": false,
+    "note": "Directed by the ship's Type 344 gun fire-control radar (Wikipedia; Seaforces: H/LJP-344A phased-array fire-control radar) and electro-optical directors."
+   },
+   "fire_control_radar": "CN_RADAR_344",
+   "ioc_year": {
+    "value": 2014,
+    "unit": "year",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navalnews-large-calibre-gun-2026",
+     "usni-proceedings-052d-2020"
+    ],
+    "note": "In service with the first Type 052D from 2014; Type 055 turret variant from 2020 (Naval News). Wikipedia dates the start of the design programme to 2005."
+   },
+   "status": "operational",
+   "carried_by": [
+    "CN_DDG_052D",
+    "CN_DDG_052DL",
+    "CN_CG_055"
+   ],
+   "notes": "ROLE: main gun of every Type 052D / 052DL destroyer and Type 055 cruiser - one mount forward. Primarily an anti-surface and naval gunfire support weapon (Naval News stresses the PLAN's land-attack requirement in a Taiwan contingency and the cost advantage of shells over missiles for sustained fire support), with a secondary anti-air role against slow or crossing targets; it should not be counted as a meaningful anti-missile layer. WHY 130 mm: the Type 052C used the 100 mm H/PJ-87, which Wikipedia says suffered jamming problems; the PLAN moved up to a single-barrel derivative of the AK-130 after judging the twin Russian mount out of date (programme started 2005; Wikipedia credits Chen Dingfeng as chief designer and the Inner Mongolia Second Machinery factory as maker, while NavWeaps and Naval Technology credit development to the Zhengzhou Mechanical-Electrical Engineering Research Institute). DATA GAPS: rate of fire, muzzle velocity, shell weight, magazine capacity and mount weight are not published in any source opened; figures that circulate online for these were not found in a citable source and are deliberately left null. If a placeholder is needed, AK-130 single-barrel figures (up to about 40 rpm, 850 m/s, 33.4 kg shell, 23 km ballistic range) are the nearest documented analogue - flag them as an analogue, not as H/PJ-38 data. FUTURE: a 155 mm gun under trial from 2025-26 may arm a Type 052D successor or later Type 055s (Naval News; speculative). COMBAT RECORD: none.",
+   "sources": [
+    "navalnews-large-calibre-gun-2026",
+    "usni-proceedings-052d-2020",
+    "usni-proceedings-055-2023",
+    "wiki-hpj38",
+    "navweaps-ak130",
+    "navtech-sovremenny",
+    "navaltech-type052d",
+    "navaltech-type055",
+    "twz-type055-detailed-look",
+    "popsci-type055-launch-2017",
+    "seaforces-type052d",
+    "seaforces-type055",
+    "wiki-type052d",
+    "wiki-type052c"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "dod-cmpr-2024",
+   "title": "Military and Security Developments Involving the People's Republic of China 2024: Annual Report to Congress (pp. 53, 62, 87-88 used here; copy hosted at andrewerickson.com)",
+   "publisher": "US Department of Defense",
+   "url": "https://www.andrewerickson.com/wp-content/uploads/2024/12/DoD_China-Report_2024.pdf",
+   "published": "2024-12-18",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "dod-cmpr-2025",
+   "title": "Report to Congress on Military and Security Developments Involving the People's Republic of China 2025 (copy hosted at andrewerickson.com)",
+   "publisher": "US Department of War (Defense)",
+   "url": "https://www.andrewerickson.com/wp-content/uploads/2025/12/China-Military-Power-Report_20251223.pdf",
+   "published": "2025-12-23",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "usni-proceedings-052d-2020",
+   "title": "China's Luyang III/Type 052D Destroyer Is a Potent Adversary (Eric Wertheim, Combat Fleets column)",
+   "publisher": "US Naval Institute Proceedings",
+   "url": "https://www.usni.org/magazines/proceedings/2020/january/chinas-luyang-iiitype-052d-destroyer-potent-adversary",
+   "published": "2020-01-01",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "usni-proceedings-055-2023",
+   "title": "Type 055 Renhai-class Cruiser: China's Premier Surface Combatant (Eric Wertheim, Combat Fleets column)",
+   "publisher": "US Naval Institute Proceedings",
+   "url": "https://www.usni.org/magazines/proceedings/2023/march/type-055-renhai-class-cruiser-chinas-premier-surface-combatant",
+   "published": "2023-03-01",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "usni-proceedings-054a-2020",
+   "title": "China's Multipurpose FFG (Eric Wertheim, Combat Fleets column, on the Type 054A)",
+   "publisher": "US Naval Institute Proceedings",
+   "url": "https://www.usni.org/magazines/proceedings/2020/june/chinas-multipurpose-ffg",
+   "published": "2020-06-01",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "navalnews-parade-2025",
+   "title": "Chinese Military Parade Details New Naval Missiles, Drones (Alex Luck)",
+   "publisher": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2025/09/chinese-military-parade-highlights-naval-drones-and-missiles/",
+   "published": "2025-09-04",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "navalnews-large-calibre-gun-2026",
+   "title": "Chinese Navy progresses development of new large calibre naval gun (Alex Luck)",
+   "publisher": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/02/chinese-navy-progresses-development-of-new-large-calibre-naval-gun/",
+   "published": "2026-02-24",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "twz-type055-detailed-look",
+   "title": "Our Most Detailed Look Yet At China's Type 055 Super Destroyer (Joseph Trevithick)",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/our-most-detailed-look-yet-at-chinas-type-055-super-destroyer",
+   "published": "2022-08-03",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "twz-type054b-2023",
+   "title": "This Is China's New Type 054B Frigate (Thomas Newdick)",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/this-is-chinas-new-type-054b-frigate-could-become-backbone-of-navy",
+   "published": "2023-08-28",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "twz-midcourse-test-2021",
+   "title": "China Claims It Has Conducted A New Midcourse Intercept Anti-Ballistic Missile Test (Joseph Trevithick)",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/39093/china-claims-it-has-conducted-a-new-midcourse-intercept-anti-ballistic-missile-test",
+   "published": "2021-02-04",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "twz-parade-rehearsal-2025",
+   "title": "All The New Chinese Missiles Spotted During Its Massive Military Parade Rehearsal (Joseph Trevithick)",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/land/all-the-new-chinese-missiles-spotted-during-its-massive-military-parade-rehearsal",
+   "published": "2025-08-19",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-type055",
+   "title": "Type 055 Class Destroyers",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/type-055-class-destroyers/",
+   "published": "2020-09-11",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-type052d",
+   "title": "Luyang-III Class / Type 052D Destroyers",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/luyang-052d-destroyers/",
+   "published": "2017-04-19",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-type052c",
+   "title": "Type 052C Class (Luyang II Class) Guided Missile Destroyers",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/luyangclassmissilede/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navtech-type-051c",
+   "title": "Type 051C / Luzhou Class Guided Missile Destroyers, China",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/type051cluzhoclassgu/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navtech-sovremenny",
+   "title": "Sovremenny Class (Type 956) Destroyer",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/sovremenny/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "afcea-bussert-2007",
+   "title": "China Adds Air Defense To Destroyers' Resume (James C. Bussert)",
+   "publisher": "AFCEA SIGNAL Magazine",
+   "url": "https://www.afcea.org/signal-media/international/china-adds-air-defense-destroyers-resume",
+   "published": "2007-10-01",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "armyrec-052d-hpj11-2016",
+   "title": "Newly Built PLAN Type 052D Destroyers Getting Fitted with Larger H/PJ-11 CIWS (Navy Recognition archive)",
+   "publisher": "Army Recognition / Navy Recognition",
+   "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2016/newly-built-plan-type-052d-destroyers-getting-fitted-with-larger-hpj-11-ciws",
+   "published": "2016-07-25",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "armyrec-956e-2016",
+   "title": "China's PLAN Upgrading its Project 956E Destroyers with VLS and YJ-12A Anti-Ship Missiles (Navy Recognition archive)",
+   "publisher": "Army Recognition / Navy Recognition",
+   "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2016/chinas-plan-upgrading-its-project-956e-destroyers-with-vls-and-yj-12a-anti-ship-missiles",
+   "published": "2016-04-15",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "armyrec-taizhou-2026",
+   "title": "China replaces all Russian systems on Taizhou destroyer to gain wider and faster missile coverage (Jerome Brahy)",
+   "publisher": "Army Recognition",
+   "url": "https://armyrecognition.com/news/navy-news/2026/china-replaces-all-russian-systems-on-taizhou-destroyer-to-gain-wider-and-faster-missile-coverage",
+   "published": "2026-04-27",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "atlanticcouncil-mezey-2024",
+   "title": "Russian and Chinese strategic missile defense: Doctrine, capabilities, and development (Jacob Mezey, issue brief)",
+   "publisher": "Atlantic Council",
+   "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/russian-and-chinese-strategic-missile-defense-doctrine-capabilities-and-development/",
+   "published": "2024-09-10",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "ie-hq19-2024",
+   "title": "China's HQ-19 missile system (Bojan Stojkovski; relays Chinese-media performance claims from Airshow China 2024)",
+   "publisher": "Interesting Engineering",
+   "url": "https://interestingengineering.com/military/china-hq-19-missile-system",
+   "published": "2024-11-10",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "C"
+  },
+  {
+   "id": "globalsecurity-hq-9",
+   "title": "HQ-9 (overview page; free preview)",
+   "publisher": "GlobalSecurity.org",
+   "url": "https://www.globalsecurity.org/military/world/china/hq-9.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "globalsecurity-hq-16",
+   "title": "HQ-16",
+   "publisher": "GlobalSecurity.org",
+   "url": "https://www.globalsecurity.org/military/world/china/hq-16.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "globalsecurity-hq-10",
+   "title": "HQ-10 / HHQ-10 Hongqi-10 Proximity Missile System",
+   "publisher": "GlobalSecurity.org",
+   "url": "https://www.globalsecurity.org/military/world/china/hq-10.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "globalsecurity-hq-19",
+   "title": "HQ-19 Hongqi-19 / CH-AB-2 (cites TurDef, China Daily, Defense One, Bulletin of the Atomic Scientists)",
+   "publisher": "GlobalSecurity.org",
+   "url": "https://www.globalsecurity.org/military/world/china/hq-19.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "missilery-fl3000n",
+   "title": "Anti-aircraft missile system HHQ-10 (FL-3000N)",
+   "publisher": "Missilery.info (Raketnaya Tekhnika)",
+   "url": "https://en.missilery.info/missile/fl-3000n",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "missilery-shtil1",
+   "title": "Shtil-1 shipborne anti-aircraft missile system (9M317E / 9M317ME)",
+   "publisher": "Missilery.info (Raketnaya Tekhnika)",
+   "url": "https://en.missilery.info/missile/schtil-1",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "missilery-uragan",
+   "title": "M-22 Uragan (Shtil) shipborne anti-aircraft missile system (9M38 / 9M38M1)",
+   "publisher": "Missilery.info (Raketnaya Tekhnika)",
+   "url": "https://en.missilery.info/missile/uragan",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "missilery-hq7",
+   "title": "HQ-7 (FM-80 / FM-90 / FM-90N) anti-aircraft missile system",
+   "publisher": "Missilery.info (Raketnaya Tekhnika)",
+   "url": "https://en.missilery.info/missile/hq7",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "missilery-hq16",
+   "title": "HQ-16 (LY-80) medium-range anti-aircraft missile system",
+   "publisher": "Missilery.info (Raketnaya Tekhnika)",
+   "url": "https://en.missilery.info/missile/hq16",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "ausairpower-hq7",
+   "title": "CPMIEC HQ-7 / FM-80 / FM-90 / CSA-4 Sino-Crotale (Technical Report APA-TR-2010-0901, Carlo Kopp)",
+   "publisher": "Air Power Australia",
+   "url": "https://www.ausairpower.net/APA-HQ-7-Crotale.html",
+   "published": "2010-09-01",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "B"
+  },
+  {
+   "id": "ausairpower-hq9-radars",
+   "title": "HQ-9 and HQ-12 SAM system battery radars (HT-233 engagement radar; Carlo Kopp)",
+   "publisher": "Air Power Australia",
+   "url": "https://www.ausairpower.net/APA-HQ-9-12-Battery-Radars.html",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "B"
+  },
+  {
+   "id": "csis-mt-s300",
+   "title": "S-300 (48N6 missile figures)",
+   "publisher": "CSIS Missile Threat",
+   "url": "https://missilethreat.csis.org/defsys/s-300/",
+   "published": "2021-07-06",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "navweaps-ak630",
+   "title": "Russia / USSR 30 mm/54 AK-630",
+   "publisher": "NavWeaps",
+   "url": "http://www.navweaps.com/Weapons/WNRussian_30mm-54_ak-630.php",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navweaps-ak130",
+   "title": "Russia / USSR 130 mm/70 AK-130 (with note on the Chinese H/PJ-38 derivative)",
+   "publisher": "NavWeaps",
+   "url": "http://www.navweaps.com/Weapons/WNRussian_51-70_ak130.php",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navweaps-goalkeeper",
+   "title": "Netherlands 30 mm Goalkeeper SGE-30 (GAU-8/A) - listed by NavWeaps as the pattern for the Chinese Type 730 mounting",
+   "publisher": "NavWeaps",
+   "url": "http://www.navweaps.com/Weapons/WNNeth_30mm_Goalkeeper.php",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "seaforces-type052d",
+   "title": "Type 052D Luyang III class Guided Missile Destroyer",
+   "publisher": "Seaforces.org",
+   "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-052D-Luyang-III-class-DDG.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "C"
+  },
+  {
+   "id": "seaforces-type055",
+   "title": "Type 055 Renhai class Guided Missile Destroyer",
+   "publisher": "Seaforces.org",
+   "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-055-Renhai-class-DDG.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "C"
+  },
+  {
+   "id": "seaforces-type-054a",
+   "title": "Type 054A Jiangkai II class Guided Missile Frigate",
+   "publisher": "Seaforces.org",
+   "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Frigates/Type-054A-Jiangkai-II-class.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "C"
+  },
+  {
+   "id": "scmp-051c-refit-2026",
+   "title": "China's Type 051C gets a refit as the PLA Navy's legacy warships near retirement (Liu Zhen; only the headline, standfirst, lead paragraph and photo caption were readable without a subscription)",
+   "publisher": "South China Morning Post",
+   "url": "https://www.scmp.com/news/china/military/article/3371635/chinas-type-051c-gets-refit-pla-navys-legacy-warships-near-retirement",
+   "published": "2026-10-21",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "rediff-hq10-2014",
+   "title": "China unveils new missile defence system (report on CCTV's first showing of the HQ-10)",
+   "publisher": "Rediff News",
+   "url": "https://www.rediff.com/news/report/defence-news-china-unveils-new-missile-defence-system/20140911.htm",
+   "published": "2014-09-11",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "popsci-type055-launch-2017",
+   "title": "China launches Asia's biggest post-WWII warship (Jeffrey Lin and P.W. Singer)",
+   "publisher": "Popular Science",
+   "url": "https://www.popsci.com/china-launches-asias-biggest-post-wwii-warship",
+   "published": "2017-06-28",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "wiki-hq9",
+   "title": "HQ-9 (cites McCabe, Air & Space Power Journal 2020; Dahm, JHU APL 2021; Janes; Defence International 2001; IISS Military Balance 2025)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/HQ-9",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-hq16",
+   "title": "HQ-16 (cites US Army ATP 7-100.3 Chinese Tactics 2021; SCMP 2022; Janes 2021; IISS Military Balance 2024)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/HQ-16",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-hq10",
+   "title": "HQ-10 (FL-3000N)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/HQ-10",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-hq7",
+   "title": "HQ-7 (cites US Army ATP 7-100.3 Chinese Tactics 2021; RAND MG-334; IISS Military Balance 2022)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/HQ-7",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-hq19",
+   "title": "HQ-19 (cites Atlantic Council 2024, DoD China Military Power Report 2018, CASI PLAAF primer)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/HQ-19",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-hq29",
+   "title": "HQ-29",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/HQ-29",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type730",
+   "title": "Type 730 CIWS (also covers Type 1130 / H/PJ-11, Type 730B/C, LD-2000, LD-3000)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_730_CIWS",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ak630",
+   "title": "AK-630 (includes the Chinese H/PJ-13 derivative)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/AK-630",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-hpj38",
+   "title": "H/PJ-38 130 mm naval gun (H/PJ-45)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/H/PJ-38_130mm_naval_gun",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-s300",
+   "title": "S-300 missile system (S-300F / S-300FM / Rif-M sections; 48N6 missile table)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/S-300_missile_system",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-buk",
+   "title": "Buk missile system (naval 3S90 Uragan / Ezh / Shtil / Shtil-1 sections)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Buk_missile_system",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type052c",
+   "title": "Type 052C destroyer (cites Jane's Fighting Ships 2009-2010)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_052C_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type052d",
+   "title": "Type 052D destroyer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_052D_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type055",
+   "title": "Type 055 destroyer (relays DoD CMPR 2021 p.80 and CMSI China Maritime Report No. 5)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_055_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type-054a",
+   "title": "Type 054A frigate (relays Wertheim, USNI Proceedings 2020 and 2025)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_054A_frigate",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type-054b",
+   "title": "Type 054B frigate (relays USNI Proceedings March 2025, SCMP 15 Aug 2025, Janes 2026)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_054B_frigate",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type-051c",
+   "title": "Type 051C destroyer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_051C_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type-052b",
+   "title": "Type 052B destroyer (cites Jane's Fighting Ships 2015-2016; Naval News 4 Sep 2025 for the HQ-16 refit)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_052B_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-sovremenny",
+   "title": "Sovremenny-class destroyer (Chinese Project 956E / 956EM ships and their mid-life modernisation)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sovremenny-class_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type-054",
+   "title": "Type 054 frigate (Jiangkai I)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_054_frigate",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type-053h3",
+   "title": "Type 053H3 frigate (Jiangwei II)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_053H3_frigate",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type-051b",
+   "title": "Type 051B destroyer (Luhai, Shenzhen)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_051B_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type-052",
+   "title": "Type 052 destroyer (Luhu; cites Jane's Fighting Ships 2015-2016 and China Military Online 28 Aug 2026)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_052_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type075",
+   "title": "Type 075 landing helicopter dock (relays CMSI China Maritime Report No. 23 and USNI Proceedings Aug 2024)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_075_landing_helicopter_dock",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type076",
+   "title": "Type 076 landing helicopter dock (relays The War Zone, 27 Dec 2024)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_076_landing_helicopter_dock",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type071",
+   "title": "Type 071 amphibious transport dock",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_071_amphibious_transport_dock",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type-022",
+   "title": "Type 022 missile boat (cites Jane's Fighting Ships 2015-2016)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_022_missile_boat",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-type901",
+   "title": "Type 901 fast combat support ship (relays Janes 2017, 2019, 2026)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Type_901_fast_combat_support_ship",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-fujian",
+   "title": "Chinese aircraft carrier Fujian",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Fujian",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-parade-2025",
+   "title": "2025 China Victory Day Parade (equipment lists: naval air defence formation HHQ-9C, HQ-16C, HQ-10A, LY-1)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/2025_China_Victory_Day_Parade",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "zhwiki-hq9",
+   "title": "红旗-9 (HQ-9, Chinese-language article)",
+   "publisher": "Wikipedia (zh)",
+   "url": "https://zh.wikipedia.org/wiki/红旗-9",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "zhwiki-hq16",
+   "title": "红旗-16中程防空导弹 (HQ-16, Chinese-language article)",
+   "publisher": "Wikipedia (zh)",
+   "url": "https://zh.wikipedia.org/wiki/红旗-16中程防空导弹",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "zhwiki-hq10",
+   "title": "红旗-10近程防空导弹 (HQ-10, Chinese-language article)",
+   "publisher": "Wikipedia (zh)",
+   "url": "https://zh.wikipedia.org/wiki/红旗-10",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "zhwiki-hpj11",
+   "title": "H/PJ-11型11管30毫米舰炮 (Type 1130 CIWS, Chinese-language article)",
+   "publisher": "Wikipedia (zh)",
+   "url": "https://zh.wikipedia.org/wiki/1130型近程防御武器系统",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "zhwiki-hpj12",
+   "title": "H/PJ-12型7管30毫米舰炮 (Type 730 CIWS, Chinese-language article)",
+   "publisher": "Wikipedia (zh)",
+   "url": "https://zh.wikipedia.org/wiki/H/PJ-12型7管30毫米舰炮",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "zhwiki-hpj13",
+   "title": "H/PJ-13型6管30毫米舰炮 (H/PJ-13 six-barrel 30 mm gun, Chinese-language article)",
+   "publisher": "Wikipedia (zh)",
+   "url": "https://zh.wikipedia.org/wiki/H/PJ-13型6管30毫米舰炮",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  }
+ ]
+}

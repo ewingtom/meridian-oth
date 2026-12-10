@@ -666,6 +666,13 @@ export class SceneView {
      * read — so the inset used to cut to a launch and film open water.
      */
     const pinned = this.pinned || null;
+    /*
+     * What may be drawn at all. The game sets `shown`: the player's own units always, anything
+     * else only while their picture holds it. The plot has always worked this way; the scene
+     * did not, so swinging the camera across the sea showed ships the plot was hiding. A hull
+     * already on screen when it is lost stays for its sinking.
+     */
+    const may = (u) => !this.shown || this.shown(u) || (!u.alive && this.views.has(u));
     const fx = cam.focus.x, fz = cam.focus.y;
     const camSimX = cam.origin.x + camera.position.x;
     const camSimZ = cam.origin.y + camera.position.z;
@@ -676,6 +683,7 @@ export class SceneView {
         // out; a hull that vanishes the instant its hit points reach zero robs
         // the player of the only feedback that actually lands.
         if (!u.alive && (u.despawned || !u.sunkAt || world.time - u.sunkAt > 50)) continue;
+        if (!may(u)) continue;
         const d = Math.hypot(u.x - fx, u.z - fz);
         if (d > bubble) continue;
         // Never draw a submerged submarine the player has no business seeing.
@@ -687,7 +695,10 @@ export class SceneView {
     }
     if (pinned) {
       for (const p of pinned) {
-        if (p && p.cls && (p.alive || (p.sunkAt && world.time - p.sunkAt <= 50))) wanted.add(p);
+        // Units only. The inset can pin a weapon in flight, which has a class too but is drawn
+        // by the ordnance views; given a unit view it threw on every frame it was pinned, and
+        // a thrown frame skips the HUD update.
+        if (p && p.cls && p.ordered && may(p) && (p.alive || (p.sunkAt && world.time - p.sunkAt <= 50))) wanted.add(p);
       }
     }
     for (const [u, v] of this.views) {
@@ -859,6 +870,7 @@ export class SceneView {
     const live = new Set();
     for (const o of world.weapons) {
       if (!o.alive) continue;
+      if (this.shown && !this.shown(o)) continue;      // a round nobody holds is not drawn
       const d = Math.hypot(o.x - cam.focus.x, o.z - cam.focus.y);
       const bubble = Math.max(this.bubble, cam.mode === 'MISSILE' ? 200000 : 0);
       // Same rule for rounds in the air: a launch the inset is filming needs

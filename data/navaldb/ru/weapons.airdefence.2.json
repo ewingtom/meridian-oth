@@ -1,0 +1,2966 @@
+{
+  "country": "RU",
+  "category": "weapons.airdefence",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_SAM_IGLA_GIBKA",
+      "country": "RU",
+      "category": "SAM_SHORT",
+      "designation": "3M-47 Gibka turret mount firing 9M39 Igla / 9M342 Igla-S / 9M336 Verba MANPADS missiles (Strelets launch modules)",
+      "nato_name": "SA-N-10 Grouse (naval Igla); the turret itself has no separate NATO name seen in the sources used",
+      "display_name": "3M-47 Gibka (Igla / Igla-S / Verba turret)",
+      "export_name": null,
+      "variants_note": "Gibka (Igla, 4 or 8 rounds), Gibka-R (RATEP version, shown IMDS-2005), Gibka-M5 / -M6 (mixed or all-Ataka 9M120-1 anti-armour loads, a land/boat concept), Gibka-S (Tigr-vehicle module for Verba / Igla-S). Modelled here: the shipborne turret with 9M39 Igla, with Igla-S / Verba figures given as the upper bounds. The same roster id is used by the platform files for hand-held and pedestal (MTU-4) Igla / Strela-3 / Verba MANPADS posts on other ships - those are NOT Gibka turrets (no stabilised mount, no thermal sight, one gunner per tube).",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 5.2,
+        "unit": "km",
+        "min": 5.2,
+        "max": 6.5,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-9k38-igla",
+          "wiki-ru-gibka",
+          "missilery-gibka",
+          "wiki-9k333-verba"
+        ],
+        "note": "Slant range of the missile. 9M39 Igla 5.2 km (Wikipedia Igla; ru.wikipedia Gibka gives 5200 m); Igla-S 6.0 km; Missilery.info quotes 0.5-6 km for the Gibka turret with Igla-family rounds; Verba 6.5 km (Wikipedia). Manufacturer-declared maxima against a receding, non-manoeuvring target; head-on shots against fast targets are much shorter."
+      },
+      "min_range_km": {
+        "value": 0.5,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-gibka"
+        ],
+        "note": "Missilery.info: firing range 0.5 to 6 km."
+      },
+      "max_altitude_m": {
+        "value": 3500,
+        "unit": "m",
+        "min": 3500,
+        "max": 4500,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-gibka",
+          "wiki-9k38-igla",
+          "wiki-9k333-verba"
+        ],
+        "note": "Igla 3.5 km (Missilery.info firing height 0.01-3.5 km; Wikipedia Igla ceiling 3.5 km). Verba 4.5 km (Wikipedia)."
+      },
+      "min_altitude_m": {
+        "value": 10,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-gibka"
+        ],
+        "note": "Missilery.info: firing height from 0.01 km."
+      },
+      "speed_mach": {
+        "value": 1.7,
+        "unit": "mach",
+        "min": 1.5,
+        "max": 2.3,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-9k38-igla",
+          "wiki-9k333-verba"
+        ],
+        "note": "Wikipedia Igla infobox gives 570 m/s peak but labels it 'about Mach 1.9'; 570 m/s is about Mach 1.7 at sea level, so the m/s figure is used. The same page's comparison table gives the 9M39 Igla 600 m/s average / 800 m/s peak (about Mach 2.3, the max) and the Igla-1 570 m/s sustained. Verba: up to 500 m/s (about Mach 1.5, the min). Wikipedia-only and internally inconsistent, hence low confidence."
+      },
+      "max_target_speed_ms": {
+        "value": 360,
+        "unit": "m/s",
+        "min": 320,
+        "max": 400,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-9k38-igla",
+          "missilery-gibka"
+        ],
+        "note": "Wikipedia Igla comparison table: 9M39 Igla 360 m/s receding, 320 m/s approaching (the min, also the Igla-S head-on figure); Igla-S 400 m/s receding (the max). Missilery.info's Gibka page also gives 'low-flying targets up to 400 m/s', but ties it to the configurations with the 9M120-1 (Ataka) missile, not to Igla rounds."
+      },
+      "guidance": {
+        "midcourse": "none (lock-on before launch, fire-and-forget)",
+        "terminal": "passive IR homing. Igla: nitrogen-cooled InSb plus uncooled PbS (two-colour); Igla-S adds a flare-rejection channel; Verba: three-channel UV / near-IR / mid-IR seeker.",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No seeker acquisition range published; the turret operator detects targets with the mount TV / thermal sight (see detection_range_vs_targets)."
+        },
+        "datalink": false,
+        "salvo_cooperation": "Two-missile salvo from different launch modules at one target (Missilery.info).",
+        "note": "IR, no illuminator and no fire-control radar. The mount has its own stabilised TV + thermal-imaging sight and a remote operator console; One target at a time."
+      },
+      "fire_control_radar": null,
+      "fire_control_note": "Own electro-optical (TV + thermal) sight on the mount. Cueing presumably comes from the ship search radar (RussianShips.info lists the 5P-26 Pozitiv on Project 21631), but no source opened describes the cueing chain.",
+      "quad_packed": {
+        "value": false,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-gibka",
+          "navaltech-buyan"
+        ],
+        "note": "Trainable above-deck turret with Strelets twin-round launch modules; not a VLS weapon."
+      },
+      "rounds_per_mount": {
+        "value": 4,
+        "unit": "count",
+        "min": 4,
+        "max": 8,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "navaltech-buyan",
+          "wiki-buyan-class",
+          "missilery-gibka",
+          "wiki-ru-gibka",
+          "russianships-21631"
+        ],
+        "note": "Sources disagree. Naval Technology and Wikipedia (Buyan class): four-tube launcher. Missilery.info: configurations of 4 or 8 Igla (two Strelets twin modules on Astrakhan). ru.wikipedia: up to 8 x 9M39 on Gibka / Gibka-R. RussianShips.info writes \"2x6 3M-47 Gibka\" for Project 21631 and \"1x6\" for Vice-Admiral Kulakov. Reloads are carried in the ship and loaded by hand (not more than 0.5 min per rail per Missilery.info)."
+      },
+      "engagement_channels": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-gibka"
+        ],
+        "note": "Missilery.info: simultaneous targets 1."
+      },
+      "reaction_time_s": {
+        "value": 8,
+        "unit": "s",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-gibka"
+        ],
+        "note": "Detection to launch, up to 8 s; readiness from cold not more than 3 min; 3-4 launches per minute."
+      },
+      "detection_range_vs_targets": [
+        {
+          "target": "fighter aircraft, TV channel / thermal channel",
+          "range_km": {
+            "value": 20,
+            "unit": "km",
+            "min": 18,
+            "max": 25,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-gibka"
+            ],
+            "note": "Missilery.info: 18-20 km by TV, 20-25 km by thermal imager (operator detection range, clear weather)."
+          }
+        },
+        {
+          "target": "anti-ship missile",
+          "range_km": {
+            "value": 6,
+            "unit": "km",
+            "min": 5,
+            "max": 7,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-gibka"
+            ],
+            "note": "Missilery.info: 5-7 km by TV or thermal imager."
+          }
+        },
+        {
+          "target": "surface ship of 400 t and above",
+          "range_km": {
+            "value": 19,
+            "unit": "km",
+            "min": 18,
+            "max": 20,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "missilery-gibka"
+            ],
+            "note": "Missilery.info: 18-20 km."
+          }
+        }
+      ],
+      "mount": {
+        "traverse": "+/-160 deg (Missilery.info, ru.wikipedia)",
+        "elevation": "-10 to +65 deg with Igla (Missilery.info); ru.wikipedia gives -10 to +30 deg",
+        "mass_t": {
+          "value": 1.3,
+          "unit": "t",
+          "min": 1.3,
+          "max": 2,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-gibka"
+          ],
+          "note": "Turret unit mass 1.3-2.0 t depending on configuration."
+        }
+      },
+      "warhead_kg": {
+        "value": 1.17,
+        "unit": "kg",
+        "min": 1.17,
+        "max": 2.5,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-9k38-igla",
+          "wiki-9k333-verba"
+        ],
+        "note": "Igla 1.17 kg (390 g HMX); Igla-S 2.5 kg (585 g HMX); Verba 1.5 kg. Wikipedia-only."
+      },
+      "warhead_type": "directed blast-fragmentation with delayed-impact, magnetic and grazing fuze (Wikipedia)",
+      "launch_weight_kg": {
+        "value": 10.8,
+        "unit": "kg",
+        "min": 10.8,
+        "max": 11.7,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-9k38-igla"
+        ],
+        "note": "Missile only: Igla 10.8 kg, Igla-S 11.7 kg (Wikipedia)."
+      },
+      "length_m": {
+        "value": 1.574,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-9k38-igla"
+        ],
+        "note": "Wikipedia Igla infobox."
+      },
+      "diameter_m": {
+        "value": 0.072,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-9k38-igla",
+          "wiki-9k333-verba"
+        ],
+        "note": "72 mm (Igla and Verba)."
+      },
+      "ioc_year": {
+        "value": 2006,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-gibka",
+          "wiki-ru-gibka"
+        ],
+        "note": "Developed 2004-2005, trials 2005-2006 on the Project 21630 small artillery ship Astrakhan, adopted by the Russian Navy in 2006."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FSG_BUYANM",
+        "RU_DDG_UDALOY"
+      ],
+      "carried_by_note": "Turret fits verified in the sources opened: Project 21631 Buyan-M (two turrets per RussianShips.info), Project 21630 Buyan (one, not in roster), Vice-Admiral Kulakov of Project 1155 only (one, per RussianShips.info and ru.wikipedia), Project 22460 border patrol ships (one, per ru.wikipedia; not in roster).",
+      "manpads_posts_referencing_this_id": [
+        "RU_FSG_KARAKURT",
+        "RU_FFG_GRIGOROVICH",
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FSG_NANUCHKA",
+        "RU_PCG_TARANTUL",
+        "RU_FF_GRISHA",
+        "RU_LST_ROPUCHA",
+        "RU_LST_GREN",
+        "RU_SSK_KILO",
+        "RU_SSK_KILO636",
+        "RU_SSK_LADA"
+      ],
+      "manpads_posts_note": "These platform entries point at this id for shoulder-launched or MTU-4 pedestal MANPADS, not for a Gibka turret. Only Project 22800 was checked here (RussianShips.info: 9K338 Igla-S with 8 x 9M342 or 9K333 Verba with 8 x 9M336). Use the missile figures above but drop the turret sight ranges and the 8 s reaction time for those ships - a hand-held post depends on a lookout seeing the target.",
+      "notes": "What it is: a small remotely operated, stabilised turret that fires ordinary army MANPADS rounds, designed by MNIIRE Altair with RATEP and KBM Kolomna. It is the only \"SAM\" on the Buyan-M missile corvettes and gives them nothing more than a last-ditch infrared point defence. Simulation guidance: (1) IR homing, lock-on before launch, so it needs no radar and gives no radar-warning cue, but it is a clear-weather, line-of-sight weapon - cloud, fog, heavy spray and sun-glare degrade it, and it cannot engage beyond the visual/thermal horizon. (2) Single engagement channel, two-round salvo, 3-4 launches a minute, 4-8 ready rounds per turret: one turret can deal with one or two helicopters or subsonic aircraft or drones, not a missile raid. (3) Against a sea-skimming anti-ship missile the operator detection range is only 5-7 km and the missile warhead is 1-2.5 kg; treat the kill probability against a head-on missile as poor and against a supersonic missile as negligible (target-speed limit 320-400 m/s). (4) Flare resistance depends on the round loaded: the basic Igla has a two-colour seeker, Igla-S adds a flare-rejection channel, and the three-band Verba cross-checks its channels to separate targets from decoys (Wikipedia). Combat record: no confirmed shipboard Gibka kill was found in the sources used. Wikipedia reports (flagged there as weakly sourced) that Buyan-M ships at Kaspiysk were damaged by a Ukrainian long-range drone on 6 November 2024, which is at least consistent with the weapon being a weak answer to small low-signature drones.",
+      "sources": [
+        "missilery-gibka",
+        "wiki-ru-gibka",
+        "wiki-9k38-igla",
+        "wiki-9k333-verba",
+        "navaltech-buyan",
+        "wiki-buyan-class",
+        "russianships-21631",
+        "russianships-22800",
+        "rsi-project-1155"
+      ]
+    },
+    {
+      "id": "RU_GUN_AK130",
+      "country": "RU",
+      "category": "GUN",
+      "designation": "AK-130 (gun mount A-218 / ZIF-94) twin 130 mm/70 dual-purpose automatic gun",
+      "nato_name": null,
+      "display_name": "AK-130 twin 130 mm gun",
+      "export_name": "AK-130 (also on the Chinese Hangzhou and Taizhou classes; the Chinese single-barrel H/PJ-38 is a reverse-engineered derivative per NavWeaps)",
+      "variants_note": "A-217 single-barrel prototype failed to reach the required 60 rounds/min, leading to the twin A-218 (ZIF-94) that became the AK-130. The single-barrel A-192M Armat (RU_GUN_A192) uses the same ammunition.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "calibre_mm": {
+        "value": 130,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130",
+          "wiki-ak130",
+          "navtech-sovremenny"
+        ]
+      },
+      "barrels": {
+        "value": 2,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130",
+          "wiki-ak130"
+        ]
+      },
+      "barrel_length_calibres": {
+        "value": 70,
+        "unit": "calibres",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130",
+          "wiki-ak130"
+        ],
+        "note": "Gun length overall 9.100 m (NavWeaps, Wikipedia)."
+      },
+      "rate_of_fire_rpm": {
+        "value": 80,
+        "unit": "rpm",
+        "min": 20,
+        "max": 90,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130",
+          "wiki-ak130",
+          "navtech-sovremenny"
+        ],
+        "note": "Whole twin mount. Derived from NavWeaps / Wikipedia \"10 - 40 rounds per minute per gun\" (2 x 40). Wikipedia text also says \"up to 90 RPM\"; Naval Technology gives 20 to 35 rounds/min (apparently per barrel). Barrels are liquid cooled, rate is selectable."
+      },
+      "rate_of_fire_per_barrel_rpm": {
+        "value": 40,
+        "unit": "rpm",
+        "min": 10,
+        "max": 40,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130",
+          "wiki-ak130"
+        ],
+        "note": "Selectable 10-40 rounds per minute per barrel."
+      },
+      "muzzle_velocity_ms": {
+        "value": 850,
+        "unit": "m/s",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130"
+        ],
+        "note": "NavWeaps: 2,788 fps (850 m/s)."
+      },
+      "range_km": {
+        "value": 23,
+        "unit": "km",
+        "min": 22,
+        "max": 23,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130",
+          "wiki-ak130",
+          "navtech-sovremenny"
+        ],
+        "note": "Maximum ballistic range against surface / shore targets with the 33.4 kg HE round (NavWeaps and Wikipedia 23,000 m; Naval Technology \"over 22 km\"). This is not the anti-air range - see the two fields below."
+      },
+      "effective_range_air_km": {
+        "value": 15,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130",
+          "wiki-ak130"
+        ],
+        "note": "Against aircraft: \"up to 15,000 m\" (NavWeaps, Wikipedia)."
+      },
+      "effective_range_missile_km": {
+        "value": 8,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130",
+          "wiki-ak130"
+        ],
+        "note": "Against anti-ship missiles: \"up to 8,000 m\" (NavWeaps, Wikipedia)."
+      },
+      "shell_weight_kg": {
+        "value": 33.4,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130",
+          "wiki-ak130"
+        ],
+        "note": "F-44 HE, ZS-44 AA (mechanical time fuze) and ZS-44R / ZS-44P AA (radio proximity fuze) all 33.4 kg with 3.56 kg burster. Complete fixed round 86.2 kg per NavWeaps (cartridge 52.8 kg)."
+      },
+      "proximity_fuze_miss_distance_m": {
+        "value": 8,
+        "unit": "m",
+        "min": 8,
+        "max": 15,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ak130"
+        ],
+        "note": "Wikipedia: radio-proximity fuze functions at up to 8 m miss distance against anti-ship missiles and 15 m against aircraft."
+      },
+      "ready_rounds": {
+        "value": 180,
+        "unit": "count",
+        "min": 150,
+        "max": 180,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130"
+        ],
+        "note": "NavWeaps: 150 to 180 ready rounds on the mount, automatic reloading from the magazine."
+      },
+      "magazine_note": "Ship stowage differs by source: Project 956 - 500 rounds per gun (NavWeaps), 320 per turret (Wikipedia), 2,000 rounds for the ship (Naval Technology); Project 1164 - 340 (Wikipedia); Project 1144 - 440 (Wikipedia); Project 11551 - 360 (RussianShips.info).",
+      "mount_weight_t": {
+        "value": 102,
+        "unit": "t",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130"
+        ],
+        "note": "NavWeaps: twin mount about 100 long tons (102 t). The Wikipedia figure of \"8 tons\" is plainly an error and is ignored."
+      },
+      "elevation": "-12 / +80 deg (NavWeaps; Wikipedia says 85 deg); train +/-200 deg; 25 deg/s in both axes; triaxially stabilised",
+      "barrel_life_rounds": {
+        "value": 1500,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130",
+          "navtech-sovremenny"
+        ],
+        "note": "About 1,500 rounds."
+      },
+      "fire_control_radar": "RU_RADAR_PUMA",
+      "fire_control_note": "MR-184 Lev-218 (NATO Kite Screech): dual-band radar with low-light TV, laser rangefinder and moving-target selection; search range 75 km, tracking 40 km, two targets tracked at once (NavWeaps, Wikipedia). The roster groups MR-184 with the later 5P-10 Puma under RU_RADAR_PUMA.",
+      "ioc_year": {
+        "value": 1985,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak130",
+          "wiki-ak130"
+        ],
+        "note": "Design work from 1967 (NavWeaps) / June 1976 on the twin (Wikipedia); adopted 1 November 1985."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_CGN_KIROV",
+        "RU_CG_SLAVA",
+        "RU_DDG_SOVREMENNY"
+      ],
+      "carried_by_note": "Project 956 has two twin mounts (fore and aft); Project 1164 one forward; Project 1144.2 one aft (the lead ship had two AK-100 instead). Also the single Project 11551 Udaloy II, Admiral Chabanenko (one twin mount, 360 rounds; not a roster id). On the modernised Admiral Nakhimov it has been replaced by the single-barrel A-192M.",
+      "notes": "The heaviest gun in current Russian service and one of the fastest-firing large-calibre naval mounts ever built: two liquid-cooled 130 mm/70 barrels in a 100-tonne stabilised turret firing fixed 86 kg rounds from a fully automatic feed. It is a true dual-purpose weapon with time-fuzed and radio-proximity AA shells, but for the air-defence model treat it as a useful anti-aircraft / anti-helicopter gun out to about 15 km and only a marginal anti-missile weapon inside 8 km: the mount is heavy and slews at 25 deg/s, and it is controlled through an MR-184 director that tracks two targets, so treat the 130 mm battery as one air-engagement channel. Its real value in a naval game is surface action and shore bombardment (23 km, about 2.7 tonnes of shell per minute per mount at the maximum rate). The price is size - it only fits cruisers and large destroyers, which is why the lighter single-barrel A-192M replaced it in new construction. Cross-check hull status in the platform entries.",
+      "sources": [
+        "navweaps-ak130",
+        "wiki-ak130",
+        "navtech-sovremenny",
+        "rsi-project-1155",
+        "twz-nakhimov-2025"
+      ]
+    },
+    {
+      "id": "RU_GUN_A192",
+      "country": "RU",
+      "category": "GUN",
+      "designation": "A-192M Armat single 130 mm lightweight naval gun (artillery complex A-192M-5P-10 with Puma fire control)",
+      "nato_name": null,
+      "display_name": "A-192M Armat 130 mm gun",
+      "export_name": "A-192 (export sales planned per ru.wikipedia)",
+      "variants_note": "A-192P (trials 1991, not adopted); A-192 (25 t, crew 5, elevation -15/+80); A-192M (24 t with automatic ammunition feed, crew 3, elevation -12/+75). Some Western sources write \"AK-192M\" (The War Zone). Derived from the AK-130 by replacing the two barrels with one; same ammunition.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "calibre_mm": {
+        "value": 130,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "russianships-22350",
+          "armyrec-gorshkov-22350",
+          "wiki-ru-a192"
+        ]
+      },
+      "barrels": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "russianships-22350",
+          "wiki-ru-a192",
+          "twz-nakhimov-2025"
+        ]
+      },
+      "rate_of_fire_rpm": {
+        "value": 30,
+        "unit": "rpm",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-a192"
+        ],
+        "note": "ru.wikipedia: up to 30 rounds per minute. Single secondary source; no manufacturer page could be opened in this session."
+      },
+      "muzzle_velocity_ms": {
+        "value": null,
+        "unit": "m/s",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not stated for the A-192M in the sources opened. It fires AK-130 ammunition, for which NavWeaps gives 850 m/s (see RU_GUN_AK130); that is an inference, not a published A-192M figure."
+      },
+      "range_km": {
+        "value": 23,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-a192"
+        ],
+        "note": "ru.wikipedia: up to 23 km against sea / shore targets (same as the AK-130 ballistic maximum). Not the anti-air range."
+      },
+      "effective_range_air_km": {
+        "value": 18,
+        "unit": "km",
+        "min": 15,
+        "max": 18,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-a192"
+        ],
+        "note": "ru.wikipedia: up to 18 km against air targets. Compare 15 km quoted for the AK-130 with the same ammunition - treat 15-18 km as the band."
+      },
+      "effective_range_missile_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No separate anti-missile range published for the A-192M; the AK-130 figure with the same ammunition is 8 km."
+      },
+      "shell_weight_kg": {
+        "value": 33.4,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-a192",
+          "navweaps-ak130"
+        ],
+        "note": "Projectile 33.4 kg, complete round 52.8 kg per ru.wikipedia; identical to the AK-130 F-44 / ZS-44 family described by NavWeaps."
+      },
+      "ready_rounds": {
+        "value": 60,
+        "unit": "count",
+        "min": 22,
+        "max": 60,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-a192"
+        ],
+        "note": "ru.wikipedia: 22 to 60 ready rounds for the installation."
+      },
+      "magazine_note": "Ship magazine capacity on Project 22350 is not published (RussianShips.info lists no round count).",
+      "mount_weight_t": {
+        "value": 24,
+        "unit": "t",
+        "min": 24,
+        "max": 25,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-a192"
+        ],
+        "note": "ru.wikipedia: 25 t without ammunition (A-192), 24 t for the A-192M - about a quarter of the AK-130 twin mount."
+      },
+      "elevation": "-12 to +75 deg, train +/-180 deg (A-192M, ru.wikipedia)",
+      "fire_control_radar": "RU_RADAR_PUMA",
+      "fire_control_note": "5P-10 Puma radar / electro-optical gun fire-control system by KB Ametist (RussianShips.info, Army Recognition, Wikipedia).",
+      "ioc_year": {
+        "value": 2018,
+        "unit": "year",
+        "min": 2018,
+        "max": 2021,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-frigate-admiral-gorshkov",
+          "wiki-ru-a192"
+        ],
+        "note": "First ship fit: Admiral Gorshkov, commissioned 28 July 2018 (Wikipedia), after several delays partly blamed on late delivery of the main gun. ru.wikipedia separately says A-192M qualification tests finished in 2021 with series production after that."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FFG_GORSHKOV",
+        "RU_CGN_KIROV_MOD"
+      ],
+      "carried_by_note": "One mount forward on each Project 22350 frigate; one mount aft on the modernised Admiral Nakhimov in place of the AK-130 (The War Zone, August 2025).",
+      "notes": "The standard medium gun for new Russian major combatants: one AK-130 barrel in a 24-tonne mount, built by Arsenal with the Ametist 5P-10 Puma director. It trades away the AK-130 volume of fire (about 30 rpm against 80 for the twin mount) for a mount that ru.wikipedia says can go on ships from 2,000 tonnes. For the air-defence model: a single mount with one director is one engagement channel; proximity-fuzed 33 kg shells give it some capability against aircraft, helicopters and subsonic missiles or drones out to roughly 15-18 km, but a 30 rpm gun is not a serious anti-missile system - the frigates rely on Redut and Palash for that. Reliability: delivery and proving of the gun was one of the stated causes of the long delay to Admiral Gorshkov. Guided and rocket-assisted rounds are described as planned, not fielded. Every performance figure here rests on ru.wikipedia (the Rosoboronexport catalogue page could not be opened), so all are low confidence; the calibre, single barrel, fire-control system and ship fits are well corroborated.",
+      "sources": [
+        "wiki-ru-a192",
+        "russianships-22350",
+        "armyrec-gorshkov-22350",
+        "wiki-gorshkov-class",
+        "wiki-frigate-admiral-gorshkov",
+        "twz-nakhimov-2025",
+        "navweaps-ak130"
+      ]
+    },
+    {
+      "id": "RU_GUN_A190",
+      "country": "RU",
+      "category": "GUN",
+      "designation": "A-190 / A-190-01 \"Universal\" 100 mm lightweight automatic naval gun (export A-190E)",
+      "nato_name": null,
+      "display_name": "A-190 100 mm gun",
+      "export_name": "A-190E (Indian Talwar-class frigates)",
+      "variants_note": "A-190E: original cupola, exported on Project 11356 for India. A-190-01 Universal: reduced-signature faceted cupola, the current Russian production version (first serial unit from Burevestnik / Motovilikha accepted 27 December 2012). Lightweight single-barrel successor to the AK-100, firing the same 100 mm ammunition family.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "calibre_mm": {
+        "value": 100,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navaltech-grigorovich",
+          "navaltech-steregushchy",
+          "russianships-21631",
+          "wiki-ru-a190"
+        ]
+      },
+      "barrels": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navaltech-grigorovich",
+          "russianships-21631"
+        ]
+      },
+      "rate_of_fire_rpm": {
+        "value": 80,
+        "unit": "rpm",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-grigorovich",
+          "wiki-ak100-naval-gun",
+          "wiki-ru-a190"
+        ],
+        "note": "Declared maximum: 80 rounds per minute (Naval Technology for the A-190E; both Wikipedias). ru.wikipedia reports that Arsenal-built mounts performed unsatisfactorily in Russian and Indian service and that crews avoid firing at the maximum rate - use a lower sustained rate in play."
+      },
+      "muzzle_velocity_ms": {
+        "value": null,
+        "unit": "m/s",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not stated for the A-190 in the sources opened. The AK-100, which fires the same projectiles, is 880 m/s per NavWeaps - an inference only."
+      },
+      "range_km": {
+        "value": 21,
+        "unit": "km",
+        "min": 20,
+        "max": 21,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-a190",
+          "navaltech-grigorovich",
+          "wiki-ak100-naval-gun"
+        ],
+        "note": "Maximum surface range: 21 km (ru.wikipedia); \"more than 20 km\" (Naval Technology, Wikipedia); hit targets at up to 20 km in acceptance tests. Not the anti-air range."
+      },
+      "effective_range_air_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No slant-range figure against aircraft or missiles was found for the A-190. ru.wikipedia gives a height reach of 15 km. For the older AK-100 with the same shells NavWeaps gives 10 km against aircraft and 5 km against missiles; that is the best available proxy."
+      },
+      "max_altitude_m": {
+        "value": 15000,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-a190"
+        ],
+        "note": "ru.wikipedia: reach by height 15 km."
+      },
+      "shell_weight_kg": {
+        "value": 15.6,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-a190",
+          "navweaps-ak100"
+        ],
+        "note": "Projectile 15.6 kg (ru.wikipedia), the same weight NavWeaps gives for the AK-100 OF-58 / ZS-58 / ZS-58P rounds. Ammunition: HE with impact fuze and AA with time (and proximity) fuze (Naval Technology)."
+      },
+      "ready_rounds": {
+        "value": 80,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ak100-naval-gun"
+        ],
+        "note": "Wikipedia: 80 rounds in the mount."
+      },
+      "magazine_note": "Project 21631 carries 600 rounds (RussianShips.info).",
+      "mount_weight_t": {
+        "value": 15,
+        "unit": "t",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-a190",
+          "wiki-ak100-naval-gun"
+        ],
+        "note": "15 tonnes - less than half the 35.5 t AK-100."
+      },
+      "elevation": "-15 to +85 deg, train +/-170 deg",
+      "fire_control_radar": "RU_RADAR_PUMA",
+      "fire_control_note": "5P-10 Puma family: 5P-10E on Project 11356 (Naval Technology: tracks and engages multiple targets); 5P-10-03 Laska on Project 21631 (RussianShips.info). On Marshal Shaposhnikov RussianShips.info lists the MR-123-02/3 Bagira system instead.",
+      "ioc_year": {
+        "value": 1997,
+        "unit": "year",
+        "min": 1997,
+        "max": 2012,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ak100-naval-gun",
+          "wiki-ru-a190"
+        ],
+        "note": "Wikipedia: entered service in 1997; series deliveries of the A-190-01 to the Russian Navy date from 2012 (first unit to the Buyan-M Grad Sviyazhsk)."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FFG_GRIGOROVICH",
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FSG_GREMYASHCHIY",
+        "RU_FSG_BUYANM",
+        "RU_DDG_UDALOY_MOD"
+      ],
+      "carried_by_note": "Also Project 21630 Buyan and, per Wikipedia, at least the first Project 22800 Karakurt (the class standard is the 76 mm AK-176MA). On Marshal Shaposhnikov one A-190 replaced the forward AK-100 (RussianShips.info).",
+      "notes": "The standard gun of Russian frigates and corvettes: a 15-tonne automatic 100 mm mount designed by TsNII Burevestnik, nominally 80 rounds/min to 21 km. Dual-purpose with time- and proximity-fuzed AA rounds and a Puma-family radar/EO director, it is the main anti-surface weapon of ships like the Buyan-M and a secondary air-defence gun: usable against helicopters, aircraft, drones and - at short range - subsonic missiles, but a single mount on a single director is one engagement channel. Reliability matters here: ru.wikipedia records that early Arsenal-built mounts were delivered late and performed poorly on Russian ships and Indian Talwar-class frigates, that production was moved to Burevestnik in the early 2010s with the price cut by a factor of 1.5-2, and that crews are reluctant to use the full rate of fire. Designers should model a lower practical rate (the platform files quote 50-60 rpm from Army Recognition for Project 20380) and a real chance of stoppages in sustained fire. Anti-air range is not published; the AK-100 proxy (10 km aircraft, 5 km missiles) is reasonable.",
+      "sources": [
+        "wiki-ru-a190",
+        "wiki-ak100-naval-gun",
+        "navaltech-grigorovich",
+        "navaltech-steregushchy",
+        "russianships-21631",
+        "rsi-project-1155",
+        "wiki-karakurt",
+        "navweaps-ak100"
+      ]
+    },
+    {
+      "id": "RU_GUN_AK100",
+      "country": "RU",
+      "category": "GUN",
+      "designation": "AK-100 (gun A-214, originally ZIF-91) single 100 mm/70 automatic dual-purpose gun",
+      "nato_name": null,
+      "display_name": "AK-100 100 mm gun",
+      "export_name": null,
+      "variants_note": "Single water-cooled barrel in a 35.5-tonne turret. Replaced in new construction by the 15-tonne A-190 (RU_GUN_A190), which fires the same ammunition.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "calibre_mm": {
+        "value": 100,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak100",
+          "wiki-ak100-naval-gun"
+        ]
+      },
+      "barrels": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak100",
+          "rsi-project-1155"
+        ],
+        "note": "Single-barrel mount; Project 1155 carries two (2x1) per RussianShips.info."
+      },
+      "barrel_length_calibres": {
+        "value": 70,
+        "unit": "calibres",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak100"
+        ],
+        "note": "NavWeaps lists the weapon as 100 mm/70 with an overall gun length of 7.000 m; some references call it /59."
+      },
+      "rate_of_fire_rpm": {
+        "value": 60,
+        "unit": "rpm",
+        "min": 50,
+        "max": 60,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak100",
+          "wiki-ak100-naval-gun"
+        ],
+        "note": "50-60 rounds per minute (NavWeaps; Wikipedia)."
+      },
+      "muzzle_velocity_ms": {
+        "value": 880,
+        "unit": "m/s",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak100"
+        ],
+        "note": "NavWeaps: 2,887 fps (880 m/s)."
+      },
+      "range_km": {
+        "value": 21,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak100"
+        ],
+        "note": "Maximum ballistic range with the OF-58 fragmentation round: 21,000 m. Not the anti-air range."
+      },
+      "effective_range_air_km": {
+        "value": 10,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak100"
+        ],
+        "note": "ZS-58P proximity-fuzed round against aircraft: 10,000 m."
+      },
+      "effective_range_missile_km": {
+        "value": 5,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak100"
+        ],
+        "note": "ZS-58P against anti-ship missiles: 5,000 m."
+      },
+      "shell_weight_kg": {
+        "value": 15.6,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak100"
+        ],
+        "note": "OF-58 FRAG, ZS-58 AA (mechanical time fuze) and ZS-58P AA (radio proximity fuze): 15.6 kg each with 1.53 kg burster; complete fixed round 26.8 kg (Wikipedia quotes 26.8 kg as the \"shell\" weight)."
+      },
+      "magazine_note": "Project 11540: 350 rounds (NavWeaps); Project 1155: 600 AZ-UZS-58 rounds for the two mounts (RussianShips.info).",
+      "mount_weight_t": {
+        "value": 35.5,
+        "unit": "t",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak100",
+          "wiki-ak100-naval-gun"
+        ],
+        "note": "35.5 tonnes."
+      },
+      "elevation": "-10 / +85 deg at 30 deg/s; train 360 deg at 35 deg/s",
+      "fire_control_radar": "RU_RADAR_PUMA",
+      "fire_control_note": "Lev-114 / MR-114 analogue fire-control system with the Kondensor-214A sight (NavWeaps); MR-145 Lev-218-100 on Project 1155 (RussianShips.info). NATO Kite Screech. The roster groups the Lev / Kite Screech family under RU_RADAR_PUMA.",
+      "ioc_year": {
+        "value": 1978,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak100"
+        ],
+        "note": "Designed 1967, trials from 1973, in service 1978."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_DDG_UDALOY",
+        "RU_FFG_NEUSTRASHIMY",
+        "RU_FFG_KRIVAK"
+      ],
+      "carried_by_note": "Two single mounts forward on Project 1155 (replaced by a single A-190 on the modernised Marshal Shaposhnikov per RussianShips.info); one on Project 11540; two on the Krivak II (Project 1135M) per the platform entry - NavWeaps lists the \"Bditelny class\". Also the lead Kirov (Admiral Ushakov), which had two AK-100 instead of the AK-130.",
+      "notes": "The late-Soviet medium gun: a recoil-operated automatic 100 mm with a water-cooled barrel, 50-60 rounds/min, proximity- and time-fuzed AA shells. Two mounts on an Udaloy give about 120 rounds/min total - a respectable surface and anti-aircraft battery, but with one Lev director per ship it is a single engagement channel. Published engagement envelope is 10 km against aircraft and 5 km against anti-ship missiles; treat it as a supplement to Kinzhal and the AK-630s rather than as a missile-defence layer. The original Lev-114 fire control is an analogue system. Carried by the Udaloy I, Neustrashimy and Krivak II classes - see the platform entries for hull status.",
+      "sources": [
+        "navweaps-ak100",
+        "wiki-ak100-naval-gun",
+        "rsi-project-1155",
+        "navtech-udaloy"
+      ]
+    },
+    {
+      "id": "RU_GUN_AK176",
+      "country": "RU",
+      "category": "GUN",
+      "designation": "AK-176 / AK-176M / AK-176MA single 76.2 mm/59 automatic dual-purpose gun",
+      "nato_name": null,
+      "display_name": "AK-176 / AK-176MA 76 mm gun",
+      "export_name": "AK-176M (widely exported; Chinese copy H/PJ-26)",
+      "variants_note": "AK-176 (1979, MR-123-02 Vympel radar control). AK-176M (late 1980s; adds TV sight and laser rangefinder). AK-176MA (range trials completed 2017): reduced-signature cupola, digital control, Sfera-2 optronic station, under 9 tonnes, quoted at 150 rounds/min; fitted to Project 22800, 22160 and 23550.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "calibre_mm": {
+        "value": 76.2,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176",
+          "wiki-ru-ak176"
+        ]
+      },
+      "barrels": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176"
+        ]
+      },
+      "barrel_length_calibres": {
+        "value": 59,
+        "unit": "calibres",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176",
+          "wiki-ru-ak176"
+        ],
+        "note": "Nominally 76 mm/60; actual barrel is 59 calibres (4.484 m overall)."
+      },
+      "rate_of_fire_rpm": {
+        "value": 120,
+        "unit": "rpm",
+        "min": 30,
+        "max": 150,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176",
+          "wiki-ru-ak176",
+          "navaltech-karakurt"
+        ],
+        "note": "Selectable 30, 60 or 120 (NavWeaps: 120-130) rounds/min for the AK-176 / AK-176M. Naval Technology quotes 150 rpm for the AK-176MA. The top rate is only available as a burst of about 70-75 rounds, after which the sea-water-cooled barrel must cool for 25-30 minutes."
+      },
+      "max_burst_rounds": {
+        "value": 75,
+        "unit": "count",
+        "min": 70,
+        "max": 75,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176",
+          "wiki-ru-ak176"
+        ],
+        "note": "75-round burst (NavWeaps, Wikipedia); ru.wikipedia says 70. Then 25-30 minutes of cooling."
+      },
+      "muzzle_velocity_ms": {
+        "value": 980,
+        "unit": "m/s",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176",
+          "wiki-ru-ak176"
+        ]
+      },
+      "range_km": {
+        "value": 15.7,
+        "unit": "km",
+        "min": 15,
+        "max": 15.7,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ru-ak176",
+          "wiki-ak176",
+          "navaltech-karakurt"
+        ],
+        "note": "Maximum ballistic range 15,700 m (NavWeaps, ru.wikipedia); Wikipedia 15.5 km; Naval Technology 15 km for the AK-176MA. Effective surface range 10 km (Wikipedia) to 12 km (ru.wikipedia). Not the anti-air range."
+      },
+      "effective_range_surface_km": {
+        "value": 12,
+        "unit": "km",
+        "min": 10,
+        "max": 12,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-ak176",
+          "wiki-ak176"
+        ],
+        "note": "Effective range 12 km (ru.wikipedia) / 10 km (Wikipedia)."
+      },
+      "max_altitude_m": {
+        "value": 11000,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ru-ak176"
+        ],
+        "note": "Ceiling 11,000 m with the ZS-63 AA round (limited by fuze self-destruct per ru.wikipedia)."
+      },
+      "effective_range_air_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No published effective slant range against aircraft or missiles. The ceiling is 11 km and the lethal radius of the AA shell against aircraft is 8 m (NavWeaps). In trials it consistently shot down Falanga (AT-2) anti-tank missiles standing in for Harpoon, at an average of 25 rounds per kill (NavWeaps, Wikipedia)."
+      },
+      "rounds_per_missile_kill_trials": {
+        "value": 25,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176"
+        ],
+        "note": "Trials average against AT-2 Swatter targets simulating Harpoon - a small subsonic target on a predictable course."
+      },
+      "shell_weight_kg": {
+        "value": 5.9,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ru-ak176"
+        ],
+        "note": "Projectile 5.9 kg (ZS-63 AA with 0.48 kg burster, OF-62 FRAG with 0.4 kg); complete round 12.4 kg (NavWeaps, Wikipedia) or 12.8 kg (ru.wikipedia). Ammunition common with the AK-726."
+      },
+      "ready_rounds": {
+        "value": 152,
+        "unit": "count",
+        "min": 75,
+        "max": 152,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ak176",
+          "wiki-ru-ak176",
+          "navweaps-ak176"
+        ],
+        "note": "152 rounds in the feed system (both Wikipedias; two 76-round magazines per side per ru.wikipedia). NavWeaps lists 75 ready rounds on the mount."
+      },
+      "mount_weight_t": {
+        "value": 11.2,
+        "unit": "t",
+        "min": 9,
+        "max": 16.8,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-ak176",
+          "navweaps-ak176",
+          "wiki-ak176"
+        ],
+        "note": "Without ammunition: 11.2 t (ru.wikipedia), 10.45 t (NavWeaps); 13.1 t with ammunition; English Wikipedia gives 16.8 t. AK-176MA is \"under 9 tonnes\"."
+      },
+      "elevation": "-15 to +85 deg; 30 deg/s elevation and 35 deg/s train under power",
+      "fire_control_radar": "RU_RADAR_VYMPEL",
+      "fire_control_note": "MR-123-02 Vympel (NATO Bass Tilt) radar with TV and laser channels; range 45 km without ECM, 30 km under jamming (NavWeaps). AK-176MA on Project 22800: MR-123-02/3 Bagira (RussianShips.info) with the Sfera-2 optronic station (Naval Technology). Optical back-up sights allow local control.",
+      "ioc_year": {
+        "value": 1979,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-ak176",
+          "wiki-ak176",
+          "wiki-ru-ak176"
+        ],
+        "note": "Adopted 22 June 1979."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FSG_KARAKURT",
+        "RU_FSG_NANUCHKA",
+        "RU_PCG_TARANTUL",
+        "RU_FF_GRISHA",
+        "RU_LST_ROPUCHA"
+      ],
+      "carried_by_note": "AK-176MA on Project 22800; AK-176 / AK-176M on Project 1234.1 Nanuchka III, Project 1241 Tarantul, Project 1124M Grisha V and the late Project 775M / 775-III Ropucha. Also Pauk, Parchim, Dergach, Gepard and many export hulls.",
+      "notes": "The universal Soviet small-combatant gun (\"used on most small combatants of the 1980s\" - NavWeaps). Fast-firing and high-velocity (980 m/s), it is the main anti-surface and anti-air weapon of missile boats and corvettes that have nothing else but AK-630s. For the air-defence model it is a genuine but limited anti-missile gun - trials needed about 25 rounds per small subsonic missile-type target, so a single engagement uses a third of the permitted burst, and after one 75-round burst at the full rate the gun is out of action at that rate for roughly half an hour. Model the burst limit: one or two missile engagements, then a drop to 30-60 rpm. One Bass Tilt (or Bagira) director gives one engagement channel; the MR-123 Vympel family also directs AK-630 mounts (RussianShips.info lists it for the AK-630M on Project 1155), so on a small ship gun and CIWS may be competing for the same director - check the platform entry. The AK-176MA (Karakurt) is lighter, more accurate (drive accuracy more than doubled per ru.wikipedia), digitally controlled and has an optronic director, which should allow engagements without radar emission.",
+      "sources": [
+        "navweaps-ak176",
+        "wiki-ak176",
+        "wiki-ru-ak176",
+        "navaltech-karakurt",
+        "russianships-22800"
+      ]
+    },
+    {
+      "id": "RU_AAM_R77",
+      "country": "RU",
+      "category": "AAM",
+      "designation": "R-77 (izdeliye 170) / R-77-1 (izdeliye 170-1) / R-77M (izdeliye 180)",
+      "nato_name": "AA-12 Adder (R-77-1: RS-AA-12B; R-77M: AA-12C)",
+      "display_name": "R-77 / R-77-1",
+      "export_name": "RVV-AE (R-77), RVV-SD (R-77-1), RVV-SDM (R-77M)",
+      "variants_note": "R-77 / RVV-AE: 80 km, 175 kg, in service 1994; most early production went for export. R-77-1 / RVV-SD: 110 km, 190 kg, streamlined nose, improved seeker - the standard Russian medium-range missile since the 2010s and the variant modelled here. R-77M (izd. 180): AESA seeker, dual-pulse motor, conventional (non-lattice) fins for Su-57 internal carriage; range unconfirmed (see range_km_r77m); reported in combat use from mid-2025. Ramjet RVV-AE-PD / izd. 180-PD never fielded.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 110,
+        "unit": "km",
+        "min": 80,
+        "max": 110,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-rvv-sd",
+          "wiki-r77",
+          "rusi-air-war-2022-pdf",
+          "missilery-r77",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "R-77-1 / RVV-SD: 110 km maximum launch range, head-on, high altitude (export-brochure figure reproduced by Missilery.info and Wikipedia). Consistent with RUSI: Russian fighters \"frequently\" locked and launched R-77-1 at Ukrainian fighters \"from over 100 km away\", though such shots have low kill probability; a Russian MoD video showed a launch-zone cue of about 75 km from an Su-35 at Mach 1.1 and 33,000 ft. Baseline R-77 / RVV-AE: 80 km (Missilery.info, Wikipedia); Kopp lists 54 nmi (100 km). Against low-flying targets Missilery.info gives only 20-25 km for the R-77."
+      },
+      "range_km_r77m": {
+        "value": 190,
+        "unit": "km",
+        "min": 160,
+        "max": 190,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-r77",
+          "twz-r37m-su35-tests-2020"
+        ],
+        "note": "R-77M (izd. 180), not the modelled variant. Wikipedia infobox: 190 km. The War Zone (2020) calls reports of double the R-77 range, \"or up to 100 miles\" (160 km), unconfirmed. No official figure."
+      },
+      "min_range_km": {
+        "value": 0.3,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r77",
+          "missilery-rvv-sd"
+        ],
+        "note": "0.3 km (rear aspect)."
+      },
+      "max_altitude_m": {
+        "value": 25000,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r77",
+          "missilery-rvv-sd",
+          "wiki-r77"
+        ],
+        "note": "Target altitude band 20 m to 25 km."
+      },
+      "min_altitude_m": {
+        "value": 20,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r77",
+          "missilery-rvv-sd"
+        ],
+        "note": "Targets down to 20 m."
+      },
+      "speed_mach": {
+        "value": 4,
+        "unit": "mach",
+        "min": 4,
+        "max": 4.5,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-r77",
+          "missilery-r77"
+        ],
+        "note": "Mach 4 (Wikipedia; Missilery.info text), Mach 4.5 in the Missilery.info table."
+      },
+      "max_target_g": {
+        "value": 12,
+        "unit": "g",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r77",
+          "missilery-rvv-sd",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "Designed to engage targets manoeuvring at up to 12 g; target speed up to 3,600 km/h."
+      },
+      "guidance": {
+        "midcourse": "inertial with radio-correction (datalink) updates from the launch aircraft",
+        "terminal": "ARH - active radar homing (9B-1348 seeker on the R-77; improved 9B-1248 / 9B-1103M-family seeker on the R-77-1; AESA seeker reported on the R-77M)",
+        "seeker_range_km": {
+          "value": 20,
+          "unit": "km",
+          "min": 16,
+          "max": 20,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "missilery-r77",
+            "wiki-r77",
+            "apa-kopp-rus-bvr-aam"
+          ],
+          "note": "Seeker lock-on / switch to active at about 20 km (Missilery.info; Wikipedia, uncited there). Kopp gives 8.6 nmi (16 km) for the 9B-1348E. Target size not stated."
+        },
+        "datalink": true,
+        "salvo_cooperation": "No missile-to-missile cooperation published. The launch aircraft can support several missiles in track-while-scan.",
+        "note": "Fire-and-forget once the seeker is active: the launch aircraft does NOT have to illuminate the target. RUSI stresses the tactical consequence - with N011M Bars or Irbis-E the missile can be launched in track-while-scan, so the target gets no radar-warning cue until the missile seeker goes active a few seconds before impact. At very short range the seeker goes active off the rail. Lattice (grid) tail fins give high control authority at the cost of drag and radar cross-section."
+      },
+      "fire_control_radar": "RU_RADAR_IRBIS",
+      "fire_control_note": "Launch radar depends on the carrier: N035 Irbis-E (Su-35S), N011M Bars (Su-30SM), Zhuk-ME (MiG-29K, RVV-AE), Zaslon-AM (MiG-31BM). See RU_RADAR_N011M, RU_RADAR_ZHUK, RU_RADAR_ZASLON_M.",
+      "warhead_kg": {
+        "value": 22.5,
+        "unit": "kg",
+        "min": 22,
+        "max": 22.5,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-rvv-sd",
+          "wiki-r77",
+          "missilery-r77"
+        ],
+        "note": "22.5 kg (R-77-1 / RVV-SD; Wikipedia for all variants); Missilery.info gives 22 kg for the R-77."
+      },
+      "warhead_type": "expanding continuous-rod with shaped-charge elements; laser proximity fuze plus contact fuze (RUSI photographed an R-77 warhead casing with the expanding-rod pattern)",
+      "launch_weight_kg": {
+        "value": 190,
+        "unit": "kg",
+        "min": 175,
+        "max": 190,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-rvv-sd",
+          "wiki-r77",
+          "missilery-r77"
+        ],
+        "note": "R-77-1: 190 kg. R-77 / RVV-AE: 175 kg."
+      },
+      "length_m": {
+        "value": 3.71,
+        "unit": "m",
+        "min": 3.6,
+        "max": 3.71,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-rvv-sd",
+          "wiki-r77",
+          "missilery-r77"
+        ],
+        "note": "R-77-1: 3.71 m. R-77: 3.6 m."
+      },
+      "diameter_m": {
+        "value": 0.2,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-rvv-sd",
+          "wiki-r77",
+          "missilery-r77"
+        ]
+      },
+      "ioc_year": {
+        "value": 1994,
+        "unit": "year",
+        "min": 1994,
+        "max": 2015,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r77",
+          "wiki-r77",
+          "twz-r37m-su35-tests-2020"
+        ],
+        "note": "R-77 adopted February 1994. R-77-1: development from 2003, series production from about 2010 (Missilery.info), in Russian service around 2015 (Wikipedia). R-77M: listed as in service 2025 by Wikipedia."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FTR_SU30SM",
+        "RU_FTR_SU35S",
+        "RU_FTR_MIG31",
+        "RU_STK_SU34",
+        "RU_FTR_MIG29K"
+      ],
+      "carried_by_note": "R-77-1 on Su-35S and Su-30SM (RUSI), Su-34 and MiG-31BM (up to four; Missilery.info, RUSI photo caption); RVV-AE on the MiG-29K (Naval Technology). No source seen for an active-radar missile on the Su-33, which remains an R-27 / R-73 aircraft - it is deliberately left out of carried_by although the platform file references this id with a caveat.",
+      "notes": "The Russian counterpart to AMRAAM (nicknamed \"Amraamski\" in the West, per Missilery.info) and the key to the fighter threat against a naval force: active-radar terminal homing means every carrying fighter can engage several targets at once and turn away after launch. Employment as documented by RUSI in Ukraine: Su-35S and Su-30SM fly high and fast, lock at long range and launch R-77-1 from beyond 100 km; hit probability at that range is low but the shots force the target defensive, and a few connected. Launch in track-while-scan denies warning until the seeker activates. For a simulation, scale the kinematic range hard with launch altitude and speed: RUSI cites footage with a launch-zone cue of about 75 km from an Su-35 at Mach 1.1 and 33,000 ft, and reasons that a faster, higher launch could exceed 100 km against a closing target; Missilery.info gives only 20-25 km against low-flying targets for the baseline R-77. By 2026 RUSI describes the R-77-1 as \"relatively limited\" and reports the Su-35S and Su-30SM2 fleets converting to the long-range R-37M as their main beyond-visual-range weapon. Supply history (Wikipedia): after the Soviet break-up R-77s were built at the Artem plant in Kyiv, the Ukrainian embargo disrupted Russian supply chains, and Russia signed large contracts for domestically sourced missiles in 2015 and 2020.",
+      "sources": [
+        "missilery-r77",
+        "missilery-rvv-sd",
+        "wiki-r77",
+        "apa-kopp-rus-bvr-aam",
+        "rusi-air-war-2022-pdf",
+        "rusi-bronk-air-power-threats-2026",
+        "twz-r37m-su35-tests-2020",
+        "navaltech-mig29k"
+      ]
+    },
+    {
+      "id": "RU_AAM_R27",
+      "country": "RU",
+      "category": "AAM",
+      "designation": "R-27R / R-27ER (semi-active radar) and R-27T / R-27ET (infrared); also R-27P / EP passive anti-radiation",
+      "nato_name": "AA-10 Alamo",
+      "display_name": "R-27 family (R / ER / T / ET)",
+      "export_name": "R-27R1 / ER1 / T1 / ET1 / P1 / EP1",
+      "variants_note": "Modular family: one airframe with interchangeable seekers (SARH, IR, passive RF) and two motors - standard (R, T; about 250 kg) and long-burn \"energetic\" (ER, ET; about 350 kg, 260 mm motor section). The active-radar R-27EA and the R-27EM were never fielded. Modelled value: R-27ER, the long-range SARH round of the Su-33 / Su-27 family.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 100,
+        "unit": "km",
+        "min": 80,
+        "max": 130,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "missilery-r27",
+          "wiki-r27",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "R-27ER maximum head-on, high-altitude launch range. Sources differ widely: export R-27ER1 advertised at 90-100 km head-on (60-62.5 km is also quoted) per Missilery.info and 100 km per Wikipedia; domestic R-27ER 117 km (Wikipedia variant list) or 130 km (Wikipedia infobox, Missilery.info text, Kopp 70.2 nmi); Missilery.info table gives 80 km and a maximum demonstrated range of 98 km. Practical range against a manoeuvring fighter is a fraction of this."
+      },
+      "variant_ranges": [
+        {
+          "variant": "R-27R (SARH, standard motor)",
+          "range_km": {
+            "value": 73,
+            "unit": "km",
+            "min": 58,
+            "max": 80,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-r27",
+              "missilery-r27",
+              "apa-kopp-rus-bvr-aam"
+            ],
+            "note": "Wikipedia 73 km (R-27R1 export 75 km); Missilery.info table 58 km; Kopp 43.2 nmi (80 km)."
+          }
+        },
+        {
+          "variant": "R-27T (IR, standard motor)",
+          "range_km": {
+            "value": 63,
+            "unit": "km",
+            "min": 40,
+            "max": 72,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-r27",
+              "missilery-r27",
+              "apa-kopp-rus-bvr-aam"
+            ],
+            "note": "Wikipedia variant list 63 km (infobox 40 km); Missilery.info table 57 km, R-27T1 65 km; Kopp 38.9 nmi (72 km). The seeker must see the target before launch, so real IR-shot ranges are set by seeker acquisition (roughly 10-15 km), not by kinematics."
+          }
+        },
+        {
+          "variant": "R-27ET (IR, energetic motor)",
+          "range_km": {
+            "value": 104,
+            "unit": "km",
+            "min": 74,
+            "max": 120,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-r27",
+              "missilery-r27",
+              "apa-kopp-rus-bvr-aam"
+            ],
+            "note": "Wikipedia variant list 104 km (infobox 120 km); Missilery.info table 74 km, R-27ET1 80 km; Kopp 64.8 nmi (120 km). Kinematic only - see the R-27T caveat."
+          }
+        },
+        {
+          "variant": "R-27EP (passive anti-radiation, energetic motor)",
+          "range_km": {
+            "value": 110,
+            "unit": "km",
+            "min": 72,
+            "max": 130,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "missilery-r27",
+              "wiki-r27"
+            ],
+            "note": "R-27EP1 110 km (Missilery.info; Wikipedia); R-27P about 72-80 km. Homes on fighter and AEW radar emissions."
+          }
+        }
+      ],
+      "min_range_km": {
+        "value": 0.5,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r27"
+        ],
+        "note": "0.5 km for all variants (Missilery.info table)."
+      },
+      "max_altitude_m": {
+        "value": 25000,
+        "unit": "m",
+        "min": 25000,
+        "max": 27000,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r27",
+          "wiki-r27"
+        ],
+        "note": "Targets from 20 m to 25 km (Missilery.info); Wikipedia gives 20 m to 27 km."
+      },
+      "min_altitude_m": {
+        "value": 20,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r27",
+          "wiki-r27"
+        ]
+      },
+      "speed_mach": {
+        "value": 4.5,
+        "unit": "mach",
+        "min": 4.5,
+        "max": 5.8,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "missilery-r27",
+          "wiki-r27"
+        ],
+        "note": "Maximum Mach 4.5 (Missilery.info). Wikipedia quotes Mach 4.5-5.8 \"version dependent\" without citation."
+      },
+      "max_target_g": {
+        "value": 8,
+        "unit": "g",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r27",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "Targets manoeuvring at up to 8 g; target speed up to 3,500 km/h."
+      },
+      "guidance": {
+        "midcourse": "R / ER: inertial with radio-correction updates from the launch aircraft (9B-1101K seeker, per Missilery.info and Kopp). T / ET: none - lock-on before launch.",
+        "terminal": "R-27R / ER: SARH - semi-active radar homing, needs continuous illumination by the launch aircraft radar until impact. R-27T / ET: passive IR (36T seeker). R-27P / EP: passive RF homing.",
+        "seeker_range_km": {
+          "value": 30,
+          "unit": "km",
+          "min": 10,
+          "max": 30,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "apa-kopp-rus-bvr-aam"
+          ],
+          "note": "Kopp: SARH seeker acquisition about 16 nmi (30 km); IR seeker 5.4-8.0 nmi (10-15 km). Target size / aspect not stated."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Kopp: the standard Soviet technique was to \"salvo two rounds, a semi-active radar homing weapon and a heatseeking weapon\" at one target, because single-shot kill probability under countermeasures is low and mixed seekers do not fail together.",
+        "note": "The decisive limitation for the air-defence model: the radar versions are SARH. RUSI (from Ukrainian pilots using the same missile) - the launching fighter must hold a single-target-track lock for the whole flight, the target receives a radar-warning indication at launch, and any break in lock from manoeuvre, jamming or chaff causes a miss. One target per aircraft at a time, and the shooter cannot turn away. The IR versions are fire-and-forget but must acquire before launch."
+      },
+      "fire_control_radar": "RU_RADAR_N001",
+      "fire_control_note": "N001 Mech on the Su-33 (the principal naval user). Also usable with N011M Bars and Irbis-E.",
+      "warhead_kg": {
+        "value": 39,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r27",
+          "wiki-r27"
+        ],
+        "note": "39 kg for all variants."
+      },
+      "warhead_type": "expanding continuous-rod / blast-fragmentation, radar proximity and impact fuzes",
+      "launch_weight_kg": {
+        "value": 350,
+        "unit": "kg",
+        "min": 245,
+        "max": 350,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r27",
+          "wiki-r27",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "R-27ER 350 kg; R-27ET 343 kg (Wikipedia 348); R-27R 253 kg; R-27T 245 kg. Kopp: 560 lb and 773 lb."
+      },
+      "length_m": {
+        "value": 4.775,
+        "unit": "m",
+        "min": 3.795,
+        "max": 4.775,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r27",
+          "wiki-r27",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "R-27ER 4.775 m; R-27R 4.08 m; R-27T 3.795 m; R-27ET 4.49 m."
+      },
+      "diameter_m": {
+        "value": 0.23,
+        "unit": "m",
+        "min": 0.23,
+        "max": 0.26,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r27",
+          "wiki-r27",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "230 mm body; 260 mm motor section on ER / ET."
+      },
+      "ioc_year": {
+        "value": 1987,
+        "unit": "year",
+        "min": 1983,
+        "max": 1990,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r27",
+          "wiki-r27"
+        ],
+        "note": "Missilery.info: R-27R / T formally adopted 1987, R-27ER / ET 1990. Wikipedia: in service from 1983."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FTR_SU33",
+        "RU_FTR_SU30SM",
+        "RU_FTR_SU35S",
+        "RU_STK_SU34"
+      ],
+      "carried_by_note": "The primary beyond-visual-range weapon of the Su-33 (Missilery.info lists the Su-33 and MiG-29K among R-27ER / ET carriers). Compatible with Su-30SM, Su-35S and Su-34 but displaced on them by the R-77-1 and R-37M.",
+      "notes": "The Soviet-era medium/long-range missile and the only radar-guided AAM that the sources used here associate with the Su-33, which makes it the missile that defines Russian carrier fighter defence. Kinematically impressive in the ER/ET long-burn versions, but its semi-active guidance is a generation behind: one target per fighter, the shooter must keep its nose on the target until impact, and the shot is announced by the illumination. RUSI describes this as the core of the Ukrainian disadvantage against R-77-1-armed Russian fighters. Combat record is thin: the Wikipedia account of the 1999 Ethiopia-Eritrea air fighting credits the R-27 with a single damaging proximity detonation; both sides have used it in Ukraine since 2022; Houthi forces adapted R-27T rounds as improvised SAMs. The IR R-27ET is a useful silent long-range shot against a non-manoeuvring target such as a patrol aircraft or helicopter if cued by the fighter IRST. The passive R-27P/EP is, per Kopp, \"designed to kill emitting fighters in the forward quarter by homing on their radar emissions\"; it would also matter against AEW aircraft and jammers.",
+      "sources": [
+        "missilery-r27",
+        "wiki-r27",
+        "apa-kopp-rus-bvr-aam",
+        "rusi-air-war-2022-pdf",
+        "aft-su35"
+      ]
+    },
+    {
+      "id": "RU_AAM_R73",
+      "country": "RU",
+      "category": "AAM",
+      "designation": "R-73 (RMD-1) / R-73M (RMD-2) / R-74 (izdeliye 740) / R-74M (izdeliye 750)",
+      "nato_name": "AA-11 Archer",
+      "display_name": "R-73 / R-74M",
+      "export_name": "R-73E, RVV-MD (export R-74 family), RVV-MD2 (export R-74M2)",
+      "variants_note": "R-73 RMD-1: 105 kg, +/-45 deg off-boresight (Wikipedia gives +/-40), 20-30 km. R-73M RMD-2: 110 kg, +/-60 deg, 40 km. R-74 / RVV-MD: +/-60 deg designation with +/-75 deg seeker gimbal, dual-band seeker, 40 km, 106 kg. R-74M (izd. 750): digital, reprogrammable. R-74M2 (izd. 760): reduced-span fins for Su-57 internal bays, trials completed 2019. Modelled: R-73 / R-74 family as carried by naval fighters.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 30,
+        "unit": "km",
+        "min": 20,
+        "max": 40,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-r73",
+          "missilery-r73",
+          "missilery-rvv-md",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "Maximum aerodynamic range, head-on at altitude: R-73 30 km (Wikipedia; Kopp 16 nmi), Missilery.info table 20 km for RMD-1; RMD-2 / R-74 / RVV-MD 40 km. This is a kinematic maximum for a co-operative high-altitude head-on target; realistic dogfight shots are a few kilometres and are bounded by IR seeker acquisition (about 10 km against a fighter in afterburner, tail aspect)."
+      },
+      "min_range_km": {
+        "value": 0.3,
+        "unit": "km",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r73",
+          "missilery-rvv-md",
+          "wiki-r73"
+        ],
+        "note": "0.3 km (tail-on)."
+      },
+      "max_altitude_m": {
+        "value": 20000,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r73",
+          "missilery-rvv-md"
+        ],
+        "note": "Targets from 20 m (5 m for the RMD-2) to 20 km."
+      },
+      "min_altitude_m": {
+        "value": 20,
+        "unit": "m",
+        "min": 5,
+        "max": 20,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r73",
+          "missilery-rvv-md"
+        ],
+        "note": "20 m; 5 m claimed for the R-73M RMD-2."
+      },
+      "speed_mach": {
+        "value": 2.5,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-r73"
+        ],
+        "note": "Wikipedia: Mach 2.5. No speed figure in Missilery.info."
+      },
+      "max_target_g": {
+        "value": 12,
+        "unit": "g",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r73",
+          "missilery-rvv-md",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "Engages targets pulling up to 12 g; missile limit 40 g; target speed up to 2,500 km/h."
+      },
+      "guidance": {
+        "midcourse": "none (lock-on before launch); inertial fly-out reported only for the R-74M2",
+        "terminal": "IR - all-aspect passive infrared with a cryogenically cooled seeker (MK-80 Mayak per Kopp); dual-band seeker on the R-74 / RVV-MD",
+        "seeker_range_km": {
+          "value": 10,
+          "unit": "km",
+          "min": 10,
+          "max": 15,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "missilery-rvv-md",
+            "apa-kopp-rus-bvr-aam"
+          ],
+          "note": "RVV-MD: lock-on 10 km against a fighter-type target, rear aspect, engine at maximum, medium altitude (Missilery.info). Kopp: 5.4-8.0 nmi (10-15 km) for the MK-80."
+        },
+        "off_boresight_deg": {
+          "value": 45,
+          "unit": "deg",
+          "min": 40,
+          "max": 75,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "missilery-r73",
+            "missilery-rvv-md",
+            "wiki-r73"
+          ],
+          "note": "Target-designation angle +/-45 deg for the R-73 RMD-1 (Wikipedia +/-40), +/-60 deg for RMD-2 / R-74 / RVV-MD; seeker gimbal limit +/-75 deg."
+        },
+        "datalink": false,
+        "salvo_cooperation": "none",
+        "note": "IR, fire-and-forget, no illuminator. Cued by the pilot helmet-mounted sight, the IRST or the radar; combined aerodynamic and thrust-vector (gas-dynamic vane) control lets it turn hard off the rail. Laser (R-73L / RVV-MDL) or radar proximity fuze. A Ukrainian pilot quoted by Wikipedia notes it does not track well through cloud."
+      },
+      "fire_control_radar": null,
+      "fire_control_note": "No radar required. Helmet-mounted sight / IRST / radar slaving.",
+      "warhead_kg": {
+        "value": 7.4,
+        "unit": "kg",
+        "min": 7.4,
+        "max": 8,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r73",
+          "wiki-r73",
+          "missilery-rvv-md"
+        ],
+        "note": "7.4 kg (R-73); 8 kg for the R-73E / RVV-MD."
+      },
+      "warhead_type": "continuous-rod (Missilery.info: uranium rods; lethal radius about 3.5 m)",
+      "launch_weight_kg": {
+        "value": 105,
+        "unit": "kg",
+        "min": 105,
+        "max": 110,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r73",
+          "wiki-r73",
+          "missilery-rvv-md",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "R-73 RMD-1 105 kg; RMD-2 110 kg; RVV-MD 106 kg."
+      },
+      "length_m": {
+        "value": 2.9,
+        "unit": "m",
+        "min": 2.9,
+        "max": 2.93,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r73",
+          "wiki-r73",
+          "missilery-rvv-md"
+        ],
+        "note": "2.90 m (Missilery.info); 2.93 m (Wikipedia); RVV-MD 2.92 m."
+      },
+      "diameter_m": {
+        "value": 0.17,
+        "unit": "m",
+        "min": 0.165,
+        "max": 0.17,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r73",
+          "missilery-rvv-md",
+          "wiki-r73"
+        ],
+        "note": "170 mm (Missilery.info); Wikipedia 165 mm."
+      },
+      "ioc_year": {
+        "value": 1984,
+        "unit": "year",
+        "min": 1983,
+        "max": 1984,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-r73",
+          "missilery-r73"
+        ],
+        "note": "Wikipedia: operational 1982, formally in service 1984. Missilery.info: adopted 1983. RVV-MD testing from 2012, production from about 2015."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FTR_SU33",
+        "RU_FTR_MIG29K",
+        "RU_FTR_SU30SM",
+        "RU_FTR_SU35S",
+        "RU_FTR_MIG31",
+        "RU_STK_SU34",
+        "RU_STK_SU24M"
+      ],
+      "carried_by_note": "Every Russian tactical aircraft carries it for self-defence. Missilery.info also lists the Ka-52 attack helicopter family as a carrier; the platform file for the Ka-52K does not reference it.",
+      "notes": "The standard Russian dogfight missile: thrust-vectoring, high off-boresight, helmet-cued. The newest R-74M2 is described as designed to match AIM-9X, IRIS-T and ASRAAM (Wikipedia). For a naval simulation it matters in three ways: (1) it is the self-defence and helicopter / drone / cruise-missile-killing weapon of every Russian fighter - RUSI records Ukrainian fighters using the same missile against Shahed-136 drones and cruise missiles; (2) a strike aircraft carrying two is not defenceless inside about 10 km; (3) it has been adapted by Ukraine as a surface-launched weapon, including on Magura V5 / Sea Dragon unmanned surface vessels, one of which destroyed a Russian Mi-8 in December 2024 - the first aircraft shot down by a drone boat (Wikipedia). Combat record: Cuban MiG-29 shoot-down of two Cessnas (1996), most kills of the Ethiopia-Eritrea air war, a Georgian UAV (2008), and a Ukrainian Mi-14 killed by an Su-35 in May 2022. IR guidance means cloud, sun and flares all matter; ranges beyond about 10-15 km are theoretical.",
+      "sources": [
+        "missilery-r73",
+        "missilery-rvv-md",
+        "wiki-r73",
+        "apa-kopp-rus-bvr-aam",
+        "rusi-air-war-2022-pdf",
+        "navaltech-mig29k",
+        "aft-su35"
+      ]
+    },
+    {
+      "id": "RU_AAM_R37M",
+      "country": "RU",
+      "category": "AAM",
+      "designation": "R-37M (izdeliye 610M)",
+      "nato_name": "AA-13 Axehead (RS-AA-13; development name AA-X-13 Arrow)",
+      "display_name": "R-37M",
+      "export_name": "RVV-BD (izdeliye 620)",
+      "variants_note": "K-37 / R-37 (izd. 610): 1980s-90s missile for the cancelled MiG-31M, 9B-1388 seeker, record 300 km (304 km) test kill in 1994, never fielded. R-37M (izd. 610M): redesigned, shorter, new 9B-1103M-350 seeker, dual-pulse motor; first MiG-31 launches 2011, service trials complete 2014. RVV-BD: export version declared at 200 km.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 300,
+        "unit": "km",
+        "min": 200,
+        "max": 400,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "missilery-r37",
+          "wiki-r37",
+          "twz-r37m-su35-tests-2020",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "Domestic R-37M maximum launch range against a large, non-manoeuvring, high-altitude target from a MiG-31 at high speed and altitude. Missilery.info: 300 km for the K-37M against \"some target types\"; Janes via Wikipedia: 300-400 km; export RVV-BD 200 km (manufacturer). The original R-37 was credited with 150 km for a direct shot and about 400 km in a lofted cruise-glide profile (Kopp; Wikipedia). Against a manoeuvring fighter, or from a slower / lower Su-35S or Su-30SM2, usable range is far shorter - no public figure."
+      },
+      "range_km_export": {
+        "value": 200,
+        "unit": "km",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r37",
+          "wiki-r37",
+          "twz-r37m-su35-tests-2020"
+        ],
+        "note": "RVV-BD manufacturer brochure: up to 200 km (124 miles) against \"some types\" of aerial target - a best-case sales figure, per The War Zone."
+      },
+      "min_range_km": {
+        "value": 3.7,
+        "unit": "km",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r37"
+        ],
+        "note": "Missilery.info: minimum launch range 3.7 km."
+      },
+      "max_altitude_m": {
+        "value": 25000,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r37",
+          "wiki-r37"
+        ],
+        "note": "Target altitude 15 m to 25 km."
+      },
+      "min_altitude_m": {
+        "value": 15,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r37",
+          "wiki-r37"
+        ]
+      },
+      "speed_mach": {
+        "value": 6,
+        "unit": "mach",
+        "min": 5,
+        "max": 6,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-r37"
+        ],
+        "note": "Wikipedia infobox \"Mach 6+\"; its text says about Mach 5. RUSI describes only an \"extremely high speed\". No official figure."
+      },
+      "max_target_g": {
+        "value": 8,
+        "unit": "g",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r37"
+        ],
+        "note": "Targets manoeuvring at up to 8 g; target-designation angles +/-60 deg."
+      },
+      "guidance": {
+        "midcourse": "inertial with radio-correction updates from the launch aircraft (correction link to about 100 km quoted for the earlier 9B-1388)",
+        "terminal": "ARH - active radar homing (9B-1103M-350 seeker on the R-37M; The War Zone describes a dual-band active seeker); earlier K-37 seeker could also home semi-actively",
+        "seeker_range_km": {
+          "value": 40,
+          "unit": "km",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "missilery-r37",
+            "twz-r37m-su35-tests-2020",
+            "apa-kopp-rus-bvr-aam"
+          ],
+          "note": "Lock-on at 40 km against a 5 m2 target (Missilery.info for the 9B-1388; The War Zone, citing the manufacturer, \"25 miles or more\" against a 54 sq ft target; Kopp 21.5 nmi against 5 m2)."
+        },
+        "datalink": true,
+        "salvo_cooperation": "none published",
+        "note": "Fire-and-forget in the terminal phase - no illumination needed, so a MiG-31BM can guide several at once (Zaslon-AM: 24 tracks, 6 missiles guided per Missilery.info). RUSI: the seeker is designed for engaging low-altitude targets. A cruise-glide (lofted) profile is described for long shots by the original R-37. The launch aircraft still has to detect and track the target, or receive a track by datalink, at these ranges - against a fighter-size target the radar, not the missile, is usually the limit."
+      },
+      "fire_control_radar": "RU_RADAR_ZASLON_M",
+      "fire_control_note": "Zaslon-AM on the MiG-31BM (detection 320 km, tracking 280 km, fighter detection 240 km per Missilery.info). On the Su-35S: N035 Irbis-E (RU_RADAR_IRBIS). On the Su-30SM2: its upgraded radar.",
+      "warhead_kg": {
+        "value": 60,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r37",
+          "wiki-r37"
+        ],
+        "note": "60 kg."
+      },
+      "warhead_type": "HE fragmentation with active radar proximity and contact fuzes (reported nuclear-capable like the R-33, per The War Zone; unconfirmed)",
+      "launch_weight_kg": {
+        "value": 510,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r37",
+          "wiki-r37",
+          "apa-kopp-rus-bvr-aam"
+        ],
+        "note": "Up to 510 kg (RVV-BD). Kopp: 1,100 lb."
+      },
+      "length_m": {
+        "value": 4.06,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r37",
+          "wiki-r37",
+          "twz-r37m-su35-tests-2020"
+        ],
+        "note": "4.06 m (RVV-BD; 140 mm shorter than the K-37)."
+      },
+      "diameter_m": {
+        "value": 0.38,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r37",
+          "wiki-r37",
+          "apa-kopp-rus-bvr-aam"
+        ]
+      },
+      "ioc_year": {
+        "value": 2014,
+        "unit": "year",
+        "min": 2014,
+        "max": 2019,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r37",
+          "twz-r37m-su35-tests-2020",
+          "wiki-r37"
+        ],
+        "note": "First launches from a MiG-31 in 2011; state / service trials completed and production begun in 2014 (Missilery.info, The War Zone). Wikipedia dates operational validation to 2018 and the operational version to 2019. First launched from an Su-35S in 2020; in combat use over Ukraine from 2022."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FTR_MIG31",
+        "RU_FTR_SU35S",
+        "RU_FTR_SU30SM"
+      ],
+      "carried_by_note": "MiG-31BM: four under the fuselage (primary carrier). Su-35S: up to four reported (two under the wings, two under the fuselage; The War Zone). Su-30SM2: converting per RUSI (January 2026). Su-57 also cleared (Wikipedia).",
+      "notes": "A \"very long-range\" missile (RUSI) and the Russian air weapon that most threatens the maritime patrol aircraft, tankers and AEW aircraft supporting a naval force - Kopp describes the R-37 lineage as intended to kill large ISR and electronic-warfare aircraft at long range. Half-tonne, very fast, active-radar terminal homing, 60 kg warhead. Documented employment (RUSI, November 2022): pairs of MiG-31BM or Su-35S hold defensive patrols well inside Russian-controlled airspace and fire R-37M from high altitude at Ukrainian aircraft flying low near the front; the VKS was firing up to six a day in October 2022; the combination of speed, range and a seeker built for low-altitude targets made it \"particularly difficult to evade\" and it let the MiG-31BM threaten aircraft from outside the reach of the defender. Effectiveness: mostly suppressive - RUSI (January 2026) notes that Russian fighters achieved \"only a handful\" of air-to-air kills in four years despite regularly firing R-37M at aircraft with limited defensive aids, and Ukrainian pilots report few hard kills but forced evasion (Wikipedia). By 2026 the Su-35S and Su-30SM2 fleets are converting to it as their main beyond-visual-range weapon, which RUSI judges a significant increase in the threat to NATO air operations. Modelling advice: use 300 km only for MiG-31BM shots at large, non-manoeuvring targets (MPA, AEW, tanker, transport); use roughly the 200 km export figure as the ceiling for fighter carriers; give fighter-size manoeuvring targets a low hit probability at long range but force them defensive.",
+      "sources": [
+        "missilery-r37",
+        "wiki-r37",
+        "twz-r37m-su35-tests-2020",
+        "apa-kopp-rus-bvr-aam",
+        "rusi-air-war-2022-pdf",
+        "rusi-bronk-air-power-threats-2026"
+      ]
+    },
+    {
+      "id": "RU_AAM_R33",
+      "country": "RU",
+      "category": "AAM",
+      "designation": "R-33 (K-33) / R-33S / R-33E",
+      "nato_name": "AA-9 Amos",
+      "display_name": "R-33",
+      "export_name": "R-33E",
+      "variants_note": "R-33: 120 km, 491 kg, 55 kg warhead (1981). R-33S: improved, 160 km; Wikipedia describes it as the nuclear-capable version, Missilery.info describes the \"R-33C\" as having an on-board digital computer and active homing - the sources conflict and neither is authoritative. R-33E: export, 160 km, 47 kg warhead. Basis for the R-37.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 120,
+        "unit": "km",
+        "min": 110,
+        "max": 160,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "missilery-r33",
+          "wiki-r33",
+          "twz-r37m-su35-tests-2020"
+        ],
+        "note": "R-33 maximum launch range 120 km (Missilery.info, Wikipedia); R-33S / R-33E 160 km; The War Zone gives 68 miles (110 km). The Wikipedia infobox figure of 304 km (2012) belongs to the R-37 lineage and is ignored. Quoted against large, high-flying, non-manoeuvring targets."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No minimum range published in the sources opened."
+      },
+      "max_altitude_m": {
+        "value": 28000,
+        "unit": "m",
+        "min": 26000,
+        "max": 28000,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r33"
+        ],
+        "note": "Targets from 25-50 m up to 26-28 km, up to 10 km above or below the carrier."
+      },
+      "min_altitude_m": {
+        "value": 25,
+        "unit": "m",
+        "min": 25,
+        "max": 50,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r33"
+        ],
+        "note": "25-50 m."
+      },
+      "speed_mach": {
+        "value": 4.5,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "missilery-r33",
+          "wiki-r33"
+        ],
+        "note": "Mach 4.5."
+      },
+      "max_target_g": {
+        "value": 8,
+        "unit": "g",
+        "min": 4,
+        "max": 8,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "missilery-r33",
+          "wiki-r33"
+        ],
+        "note": "Table figure 8 g, but Missilery.info text says targets manoeuvring at 4 g are destroyed with probability 0.6-0.8 - treat it as a weapon against bombers and cruise missiles, not agile fighters. Maximum target speed 3,700 km/h (Mach 3.5)."
+      },
+      "guidance": {
+        "midcourse": "inertial, with the Zaslon phased-array radar providing target updates",
+        "terminal": "SARH - semi-active radar homing; the MiG-31 Zaslon must illuminate the target in the terminal phase",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No seeker acquisition range published in the sources opened."
+        },
+        "datalink": true,
+        "salvo_cooperation": "Zaslon time-shares illumination between up to four R-33 against four separate targets (ten tracked); six on the MiG-31BM with Zaslon-AM.",
+        "note": "Although SARH, the electronically scanned Zaslon lets one MiG-31 engage four targets at once. The interceptor must keep the targets inside the radar scan sector until impact. First tested against four simultaneous targets in August 1978."
+      },
+      "fire_control_radar": "RU_RADAR_ZASLON_M",
+      "fire_control_note": "Zaslon (N007 / RP-31): tracks ten, engages four simultaneously (Airforce Technology, Missilery.info); Zaslon-AM on the MiG-31BM: 24 tracks, six engagements (Missilery.info).",
+      "warhead_kg": {
+        "value": 55,
+        "unit": "kg",
+        "min": 47,
+        "max": 55,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r33",
+          "wiki-r33"
+        ],
+        "note": "Domestic R-33 (carried by Russian MiG-31s) 55 kg per the Missilery.info variant table; export R-33E 47 kg (Missilery.info; Wikipedia infobox 47.5 kg) is the min. Missilery gives no figure for the R-33S."
+      },
+      "warhead_type": "HE fragmentation; a nuclear option is reported (Missilery.info notes its use is limited by the need to keep illuminating the target)",
+      "launch_weight_kg": {
+        "value": 490,
+        "unit": "kg",
+        "min": 490,
+        "max": 491,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r33",
+          "wiki-r33"
+        ],
+        "note": "490-491 kg."
+      },
+      "length_m": {
+        "value": 4.25,
+        "unit": "m",
+        "min": 4.14,
+        "max": 4.25,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "missilery-r33",
+          "wiki-r33"
+        ],
+        "note": "Domestic R-33 4.25 m per the Missilery.info variant table; export R-33E 4.15 m (Missilery.info; Wikipedia infobox 4.14 m) is the min."
+      },
+      "diameter_m": {
+        "value": 0.38,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r33",
+          "wiki-r33"
+        ]
+      },
+      "ioc_year": {
+        "value": 1981,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "missilery-r33",
+          "wiki-r33"
+        ],
+        "note": "State trials March 1979-1980; recommended for service by government decision of 6 May 1981."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_FTR_MIG31"
+      ],
+      "carried_by_note": "Four semi-recessed under the MiG-31 fuselage (Airforce Technology: 4 x R-33E). Only the MiG-31 can use it - it depends on the Zaslon radar.",
+      "notes": "The original long-range weapon of the MiG-31, designed against large high-speed aircraft such as the SR-71, B-1 and B-52 (Wikipedia) and able to reach targets down to 25-50 m. Still in service (Wikipedia) but on the upgraded MiG-31BM it has largely given way to the active-radar R-37M, which outranges it by a factor of two or more and does not tie the launch aircraft to terminal illumination. In a naval scenario the R-33 remains a credible threat to maritime patrol aircraft, tankers, AEW aircraft, bombers and subsonic cruise missiles within about 100 km of a MiG-31, and - given the 4 g target figure - a poor weapon against an alerted fighter. Use it for the legacy / non-BM loadout and for scenarios set before about 2015.",
+      "sources": [
+        "missilery-r33",
+        "wiki-r33",
+        "aft-mig31",
+        "twz-r37m-su35-tests-2020",
+        "missilery-r37"
+      ]
+    },
+    {
+      "id": "RU_DECOY_PK10",
+      "country": "RU",
+      "category": "DECOY",
+      "designation": "PK-10 Smely (KT-216 ten-tube 120 mm launcher); PK-2 / PK-2M (ZIF-121 twin 140 mm launcher); PK-16 (KL-101 sixteen-tube 82 mm launcher); KT-308 / Prosvet-M on new ships",
+      "nato_name": null,
+      "display_name": "PK-10 Smely / PK-2 / PK-16 decoy launchers",
+      "export_name": "PK-10E (KT-216-E launcher)",
+      "variants_note": "Three generations of rocket-decoy systems share this id. PK-16 (1971): fixed 16-tube 82 mm launchers on small ships. PK-2 / PK-2M: trainable, magazine-fed twin 140 mm ZIF-121 launchers with the Tertsiya control system on cruisers and destroyers - the only one that lays decoys at long range. PK-10 Smely (1984-85): fixed ten-tube 120 mm KT-216 launchers for close-range seduction in the terminal phase, now the fleet standard and usually fitted in groups of four. Project 22350 adds larger KT-308 launchers of the Prosvet-M complex, for which no performance data was found.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "type": "launcher-fired passive off-board decoy rockets: chaff (radar), IR flare / thermal, electro-optical aerosol / laser-masking, and combined chaff+IR rounds",
+      "effective_against": "radar-homing, IR-homing and electro-optical / laser-guided anti-ship missile seekers in the search and terminal phases (distraction for PK-2 / PK-16, close-in seduction for PK-10). No effect on command-guided, inertial/satnav-only or imaging seekers with good discrimination, and none on torpedoes.",
+      "calibre_mm": {
+        "value": 120,
+        "unit": "mm",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-pk10",
+          "navaltech-grigorovich"
+        ],
+        "note": "PK-10: 120 mm rounds (AZ-SR-50 radar, AZ-SO-50 / AZ-SOM-50 electro-optical, AZ-SK-50 combined, AZ-SMZ-50 masking), each 1,225 mm long. PK-16: 82 mm. PK-2: 140 mm."
+      },
+      "barrels": {
+        "value": 10,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-pk10",
+          "navaltech-buyan",
+          "wiki-buyan-class"
+        ],
+        "note": "KT-216 launcher: ten tubes (Naval Technology: each launcher fires \"up to ten electronic and optronic decoys\"). KL-101 (PK-16): 16 tubes. ZIF-121 (PK-2): two tubes, magazine-fed."
+      },
+      "systems": [
+        {
+          "name": "PK-10 Smely",
+          "launcher": "KT-216 (export KT-216-E), fixed, 10 x 120 mm tubes",
+          "deployment_range_km": {
+            "value": 0.05,
+            "unit": "km",
+            "min": 0.02,
+            "max": 0.07,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-pk10"
+            ],
+            "note": "ru.wikipedia: decoys are placed only 20-50 m from the launcher (20-70 m for the AZ-SOM-50) - a very close-in seduction system that relies on the decoy being a stronger return than the ship as the missile seeker range gate closes. The translated source was not fully clear on whether this is distance or burst geometry; treat as low confidence."
+          },
+          "round_weight_kg": {
+            "value": 25,
+            "unit": "kg",
+            "min": 19.4,
+            "max": 25,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-pk10"
+            ],
+            "note": "AZ-SR-50 chaff 25 kg; AZ-SO-50 20 kg (or 25); AZ-SOM-50 22 kg; AZ-SK-50 25 kg; AZ-SMZ-50 19.4 kg."
+          },
+          "launcher_weight_kg": {
+            "value": 336,
+            "unit": "kg",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-pk10"
+            ],
+            "note": "205 kg launcher plus 131 kg training mechanism."
+          },
+          "rounds": "AZ-SR-50 (chaff), AZ-SO-50 (electro-optical / aerosol), AZ-SOM-50 (EO with IR traps), AZ-SK-50 (combined IR + chaff), AZ-SMZ-50 (masking screen)",
+          "ioc_year": {
+            "value": 1984,
+            "unit": "year",
+            "min": 1984,
+            "max": 1985,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-pk10"
+            ],
+            "note": "Adopted 1984 (history section) or 1985 (introduction) per ru.wikipedia."
+          },
+          "note": "Most common fit is four launchers (ru.wikipedia). Designed by KBM Moscow; rounds by the Novosibirsk Institute of Applied Physics."
+        },
+        {
+          "name": "PK-16",
+          "launcher": "KL-101, fixed, 16 x 82 mm tubes; two or four launchers per ship",
+          "deployment_range_km": {
+            "value": 3.5,
+            "unit": "km",
+            "min": 0.5,
+            "max": 3.5,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-pk16"
+            ],
+            "note": "ru.wikipedia: radar decoys laid at 0.5-3.5 km, IR decoys at 2-3.5 km, at heights of 100-1,600 m."
+          },
+          "round_weight_kg": {
+            "value": 8.9,
+            "unit": "kg",
+            "min": 8.76,
+            "max": 8.92,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-pk16"
+            ],
+            "note": "TSP-60 round 8.76-8.92 kg."
+          },
+          "launcher_weight_kg": {
+            "value": 400,
+            "unit": "kg",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-pk16"
+            ],
+            "note": "400 kg (490 kg with external equipment)."
+          },
+          "rounds": "82 mm \"turbojet\" (the Russian term for spin-stabilised rocket) rounds: chaff with metallised dipoles (TSP-60) and IR flare-on-parachute",
+          "ioc_year": {
+            "value": 1971,
+            "unit": "year",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-pk16"
+            ],
+            "note": "Adopted 1971."
+          },
+          "note": "Rate of fire 2 rounds per second from a two-launcher installation."
+        },
+        {
+          "name": "PK-2 / PK-2M",
+          "launcher": "ZIF-121, trainable twin 140 mm, magazine-fed; two launchers per ship; Tertsiya control system",
+          "deployment_range_km": {
+            "value": 6,
+            "unit": "km",
+            "min": 0.5,
+            "max": 6,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-pk2"
+            ],
+            "note": "ru.wikipedia: decoys laid at 0.5 to 6 km."
+          },
+          "round_weight_kg": {
+            "value": 36,
+            "unit": "kg",
+            "min": 36,
+            "max": 38.5,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-pk2"
+            ],
+            "note": "TSP-47 36 kg, TST-47 37.5 kg, TSO-47 38.5 kg."
+          },
+          "launcher_weight_kg": {
+            "value": 3600,
+            "unit": "kg",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-ru-pk2"
+            ],
+            "note": "3,600 kg unloaded; crew of nine for the complex."
+          },
+          "rounds": "140 mm rocket rounds TSP-47 (chaff), TST-47 (IR), TSO-47 (optical)",
+          "ioc_year": {
+            "value": null,
+            "unit": "year",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Service-entry year not stated in the sources opened."
+          },
+          "note": "Rate of fire 15 salvoes per minute. Project 956 carries two launchers with 200 rockets (Naval Technology)."
+        }
+      ],
+      "range_km": {
+        "value": 0.05,
+        "unit": "km",
+        "min": 0.02,
+        "max": 0.07,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-pk10"
+        ],
+        "note": "PK-10 decoy placement distance (see systems[] for PK-16 at 0.5-3.5 km and PK-2 at 0.5-6 km)."
+      },
+      "ioc_year": {
+        "value": 1984,
+        "unit": "year",
+        "min": 1984,
+        "max": 1985,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ru-pk10"
+        ],
+        "note": "PK-10 adopted 1984-85; PK-16 adopted 1971."
+      },
+      "status": "operational",
+      "carried_by": [
+        "RU_DDG_SOVREMENNY",
+        "RU_DDG_UDALOY",
+        "RU_FFG_GORSHKOV",
+        "RU_FFG_GRIGOROVICH",
+        "RU_FFG_NEUSTRASHIMY",
+        "RU_FFG_KRIVAK",
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FSG_BUYANM",
+        "RU_FSG_KARAKURT",
+        "RU_FSG_NANUCHKA",
+        "RU_PCG_TARANTUL",
+        "RU_FF_GRISHA",
+        "RU_LST_ROPUCHA",
+        "RU_CGN_KIROV"
+      ],
+      "carried_by_note": "Verified in the sources opened: Project 956 (2 x PK-2 with 200 rockets per Naval Technology; also listed among PK-10 ships by ru.wikipedia); Project 1155 (2 x ZIF-121 PK-2M on all, 8 x KT-216 from hulls 115 / 734; 10 x KT-216 on Project 11551); Project 22350 (8 x KT-216 plus 2 or 4 KT-308 - RussianShips.info says 4, Army Recognition and Wikipedia 2); Project 11356 (PK-10 with KT-216-E); Project 11540 and 1135 (PK-10 and / or PK-16); Project 20380 (PK-10E); Project 21631 (2 x KT-216, count marked uncertain by RussianShips.info); Project 22800 (4 x KT-216); Project 1234, 1241, 1124 (PK-16 and / or PK-10); Project 775-III (PK-16); Project 1144 (listed by ru.wikipedia among PK-16 ships; the platform file gives PK-2M).",
+      "carried_by_unverified": [
+        "RU_CV_KUZNETSOV",
+        "RU_CG_SLAVA",
+        "RU_DDG_UDALOY_MOD",
+        "RU_FSG_GREMYASHCHIY"
+      ],
+      "carried_by_unverified_note": "These platform entries reference this id, but no page opened in this session confirmed the decoy fit for them.",
+      "notes": "Soft-kill by rocket decoy is the last layer of every Russian surface ship and, on the small missile ships, often the main defence against anti-ship missiles. How to model it: PK-2 (cruisers, destroyers) and PK-16 (older small ships) are distraction systems - they lay chaff and IR clouds 0.5-6 km out on the threat bearing before or during the missile seeker search, creating false targets; they need warning time and correct bearing, so their value depends on the ESM suite (the ASOR automatic emitter-detection link is part of PK-10, and Naval Technology lists TK-25E-5 / ASOR-11356 alongside the launchers). PK-10 Smely is a seduction system - fixed tubes dump chaff / IR / aerosol right beside the ship in the last seconds so that the seeker tracking gate slides onto the decoy as the ship manoeuvres clear; as a design judgement (not a sourced finding) expect it to work best against older radar and simple IR seekers and much less well against modern imaging or dual-mode seekers. Each KT-216 holds ten rounds, so the common four-launcher fit gives 40 ready rounds - enough for a few salvoes, not a sustained raid - and a decoy cloud must be reseeded for later missiles in a stream. No shipboard effectiveness figure (probability of seduction) is public. Two PK-10-fitted Project 22800 corvettes were hit in 2023-24 (Askold damaged by a missile strike, Tsiklon destroyed, per Wikipedia), which argues against crediting the system with high effectiveness against current Western seekers; it does nothing against optically or operator-guided drones.",
+      "sources": [
+        "wiki-karakurt",
+        "wiki-ru-pk10",
+        "wiki-ru-pk16",
+        "wiki-ru-pk2",
+        "navaltech-grigorovich",
+        "navaltech-steregushchy",
+        "navtech-sovremenny",
+        "navtech-udaloy",
+        "navaltech-buyan",
+        "wiki-buyan-class",
+        "russianships-21631",
+        "russianships-22350",
+        "russianships-22800",
+        "rsi-project-1155",
+        "armyrec-gorshkov-22350",
+        "wiki-gorshkov-class"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "navweaps-ak130",
+      "title": "Russia 130 mm/70 (5.1\") AK-130 / China 130 mm/70 H/PJ-38",
+      "publisher": "NavWeaps (Naval Weapons, Naval Technology and Naval Reunions)",
+      "url": "http://www.navweaps.com/Weapons/WNRussian_51-70_ak130.php",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navweaps-ak100",
+      "title": "Russia 100 mm/70 (3.9\") AK-100 (gun A-214)",
+      "publisher": "NavWeaps (Naval Weapons, Naval Technology and Naval Reunions)",
+      "url": "http://www.navweaps.com/Weapons/WNRussian_39-70_ak100.php",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navweaps-ak176",
+      "title": "Russia 76 mm/60 (3\") AK-176",
+      "publisher": "NavWeaps (Naval Weapons, Naval Technology and Naval Reunions)",
+      "url": "http://www.navweaps.com/Weapons/WNRussian_3-60_ak176.php",
+      "published": "2018-02-28",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-ak130",
+      "title": "AK-130",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AK-130",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ak100-naval-gun",
+      "title": "AK-100 (naval gun) (includes the A190 section)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AK-100_(naval_gun)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ak176",
+      "title": "AK-176",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AK-176",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-ak176",
+      "title": "АК-176",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/АК-176",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-a190",
+      "title": "А-190",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/А-190",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-a192",
+      "title": "А-192",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/А-192",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-gibka",
+      "title": "Гибка (3М-47)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/Гибка",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-pk10",
+      "title": "ПК-10",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/ПК-10",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-pk16",
+      "title": "ПК-16",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/ПК-16",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ru-pk2",
+      "title": "ПК-2",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/ПК-2",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-r77",
+      "title": "R-77",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/R-77",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-r27",
+      "title": "R-27 (air-to-air missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/R-27_(air-to-air_missile)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-r73",
+      "title": "R-73 (missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/R-73_(missile)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-r37",
+      "title": "R-37 (missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/R-37_(missile)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-r33",
+      "title": "R-33 (missile)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/R-33_(missile)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-9k38-igla",
+      "title": "9K38 Igla",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/9K38_Igla",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-9k333-verba",
+      "title": "9K333 Verba",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/9K333_Verba",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-buyan-class",
+      "title": "Buyan-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buyan-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-gorshkov-class",
+      "title": "Admiral Gorshkov-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Admiral_Gorshkov-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-frigate-admiral-gorshkov",
+      "title": "Russian frigate Admiral Gorshkov",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Russian_frigate_Admiral_Gorshkov",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-karakurt",
+      "title": "Karakurt-class corvette",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Karakurt-class_corvette",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "missilery-r77",
+      "title": "R-77 (RVV-AE) medium-range air-to-air missile",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/r77",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-rvv-sd",
+      "title": "R-77-1 / RVV-SD medium-range air-to-air missile (izdeliye 170-1)",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/rvv-cd",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-r27",
+      "title": "R-27 (K-27) medium-range air-to-air missile family",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/p27",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-r73",
+      "title": "R-73 short-range air-to-air missile",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/r73",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-rvv-md",
+      "title": "RVV-MD short-range air-to-air missile",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/rvv-md",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-r37",
+      "title": "R-37 / K-37M / RVV-BD long-range air-to-air missile",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/r37",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-r33",
+      "title": "R-33 (K-33) long-range air-to-air missile",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/r33",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "missilery-gibka",
+      "title": "3M-47 Gibka turret launcher",
+      "publisher": "Missilery.info (Rocket Technology information system)",
+      "url": "https://en.missilery.info/missile/gibka",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "apa-kopp-rus-bvr-aam",
+      "title": "The Russian Philosophy of Beyond Visual Range Air Combat (Technical Report APA-TR-2008-0301)",
+      "publisher": "Air Power Australia (Dr Carlo Kopp)",
+      "url": "https://www.ausairpower.net/APA-Rus-BVR-AAM.html",
+      "published": "2008-03-25",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "rusi-air-war-2022-pdf",
+      "title": "The Russian Air War and Ukrainian Requirements for Air Defence (Special Report, full text PDF)",
+      "publisher": "RUSI (Bronk, Reynolds, Watling)",
+      "url": "https://static.rusi.org/SR-Russian-Air-War-Ukraine-web-final.pdf",
+      "published": "2022-11-07",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "rusi-bronk-air-power-threats-2026",
+      "title": "The Evolution of Russian and Chinese Air Power Threats",
+      "publisher": "RUSI (Justin Bronk)",
+      "url": "https://www.rusi.org/explore-our-research/publications/insights-papers/evolution-russian-and-chinese-air-power-threats",
+      "published": "2026-01-08",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "twz-r37m-su35-tests-2020",
+      "title": "Russian Air-To-Air Missile Tests Signal Potential New Capabilities For Flanker and Felon",
+      "publisher": "The War Zone (Thomas Newdick)",
+      "url": "https://www.twz.com/36899/russian-air-to-air-missile-tests-signal-potential-new-capabilities-for-flanker-and-felon",
+      "published": "2020-10-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-nakhimov-2025",
+      "title": "Russia's Upgraded Nuclear Battlecruiser Back At Sea After Nearly Three Decades",
+      "publisher": "The War Zone (Thomas Newdick)",
+      "url": "https://www.twz.com/sea/russias-upgraded-nuclear-battlecruiser-back-at-sea-after-nearly-three-decades",
+      "published": "2025-08-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-karakurt",
+      "title": "Project 22800 Karakurt Class Corvettes",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/project-22800-karakurt-class-corvettes/",
+      "published": "2017-09-11",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-grigorovich",
+      "title": "Project 11356 Admiral Grigorovich Class Frigates",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/project-11356-admiral-grigorovich-class-frigates/",
+      "published": "2018-02-12",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-steregushchy",
+      "title": "Steregushchy Class Corvettes (Project 20380)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/steregushchy-class/",
+      "published": "2013-02-19",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-sovremenny",
+      "title": "Sovremenny Class (Type 956) Destroyer",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/sovremenny/",
+      "published": "2000-03-26",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navtech-udaloy",
+      "title": "Udaloy Class Anti-Submarine Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/udaloy-class/",
+      "published": "2010-03-17",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-buyan",
+      "title": "Buyan Class Corvettes",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/buyan-class-corvettes/",
+      "published": "2013-05-02",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-mig29k",
+      "title": "MiG-29K carrier-based multirole fighter",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/mig-29k/",
+      "published": "2011-11-23",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "aft-mig31",
+      "title": "MiG-31 Foxhound interceptor aircraft",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/mig-31/",
+      "published": "2021-02-18",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "aft-su35",
+      "title": "Su-35 Flanker-E multirole fighter",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/Su-35/",
+      "published": "2021-04-09",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-gorshkov-22350",
+      "title": "Admiral Gorshkov-class frigate Project 22350",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/military-products/navy/frigates/admiral-gorshkov-class-frigate-project-22350",
+      "published": "2026-08-14",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-21631",
+      "title": "Small Missile Ships - Project 21631",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_21631.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-22350",
+      "title": "Frigates - Project 22350",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_22350.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-22800",
+      "title": "Small missile ships - Project 22800 (Karakurt class)",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_22800.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "rsi-project-1155",
+      "title": "Large anti-submarine ships - Project 1155 / 11551 / 1155M",
+      "publisher": "RussianShips.info",
+      "url": "https://russianships.info/eng/warships/project_1155.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    }
+  ]
+}

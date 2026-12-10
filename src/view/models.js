@@ -803,10 +803,11 @@ export function buildSonobuoyMesh() {
   return g;
 }
 
+/** Procedural airframes, keyed by the model name a platform declares. */
 export const AIRCRAFT_BUILDERS = {
-  MPA_P8: buildPoseidon,
-  AEW_E2D: buildHawkeye,
-  MH60R: buildSeahawk,
-  MPA_BEAR: buildBear,
-  BOMBER_BACKFIRE: buildBackfire,
+  aircraft_p8: buildPoseidon,
+  aircraft_e2d: buildHawkeye,
+  aircraft_mh60: buildSeahawk,
+  aircraft_bear: buildBear,
+  aircraft_backfire: buildBackfire,
 };

@@ -1,3 +1,5 @@
+import { CAMPAIGNS, campaignById, campaignSpec, campaignOver, forceState, mergeCarry, portCall, redSunk } from './sim/campaign.db.js';
+import { Recorder } from './ui/Recorder.js';
 import * as THREE from 'three';
 import './ui/styles.css';
 import { RenderPipeline } from './core/renderer.js';
@@ -6,10 +8,21 @@ import { PipDirector } from './core/PipDirector.js';
 import { SceneView } from './view/SceneView.js';
 import { preloadModels } from './view/UnitView.js';
 import { TacticalOverlay } from './ui/TacticalOverlay.js';
-import { Hud, fmt } from './ui/Hud.js';
+import { Hud, fmt, objectivesHtml } from './ui/Hud.js';
+import { ledgerHtml } from './ui/DebriefLedger.js';
+import { recordResult, recordHtml, cardLine, dailyResult } from './ui/Results.js';
+import { principle } from './ui/principles.js';
+
+/** The three levels of help. One choice controls coaching, forecasts and (later) the opponent. */
+const ASSIST = {
+  NEWCOMER: { label: 'Newcomer', blurb: 'The staff advise you with cards, and the clock waits while you read. Forecasts shown.' },
+  REGULAR: { label: 'Regular', blurb: 'Staff advice in the message log; the clock keeps running. Forecasts shown.' },
+  PURIST: { label: 'Purist', blurb: 'No advice and no forecasts: only what your sensors report.' },
+};
 import { GameAudio } from './audio/GameAudio.js';
 import { buildScenario, defaultSpec, Mission } from './sim/Scenario.js';
-import { SCENARIOS, scenarioById } from './sim/scenarios.db.js';
+import { SCENARIOS, MISSIONS, DRILLS, scenarioById, missionContext } from './sim/scenarios.db.js';
+import { availableOpfor, opfor, fmt as fill } from './sim/opfor.js';
 import { serialise, deserialise, listSaves, writeSave, deleteSave } from './sim/Save.js';
 import { SetupScreen } from './ui/SetupScreen.js';
 import { Encyclopedia } from './ui/Encyclopedia.js';
@@ -89,9 +102,30 @@ class Game {
     const q = new URLSearchParams(location.search);
     const seedParam = q.get('seed');
     // ?mission=ALPHA picks one directly; otherwise the menu chooses.
-    this.missionId = restore ? restore.scenario
-      : handoff ? (handoff.spec.scenario || 'NORTH_ANCHOR')
-        : (q.get('mission') || 'NORTH_ANCHOR');
+    // With neither, the mission played last; and for someone who has never played, the first in
+    // the list, which is ordered shortest and simplest first. The default used to be the
+    // seven-hour full problem, so a newcomer's first click was the hardest way in.
+    let lastMission = null;
+    try { lastMission = localStorage.getItem('oth.mission'); } catch (e) { /* private mode */ }
+    this.missionId = scenarioById(restore ? restore.scenario
+      : handoff ? (handoff.spec.scenario || lastMission)
+        : (q.get('mission') || lastMission)).id;
+    // Which navy is on the other side. A saved watch or an edited engagement
+    // carries its own; otherwise ?opfor=CN, then whatever was fought last.
+    let lastOpfor = null;
+    try { lastOpfor = localStorage.getItem('oth.opfor'); } catch (e) { /* private mode */ }
+    this.nation = opfor(handoff ? handoff.spec.red?.nation : (q.get('opfor') || lastOpfor)).id;
+
+    // How much help: NEWCOMER (staff advice as cards that stop the clock, forecasts shown),
+    // REGULAR (advice in the message log, forecasts shown) or PURIST (neither). A sortie that
+    // is handed over or restored carries its own; otherwise the last choice, and for someone
+    // who has never chosen, NEWCOMER.
+    let lastAssist = null;
+    try { lastAssist = localStorage.getItem('oth.assist'); } catch (e) { /* private mode */ }
+    this.assist = ASSIST[restore ? restore.spec?.assist : handoff ? handoff.spec.assist : null]
+      ? (restore ? restore.spec.assist : handoff.spec.assist)
+      : (ASSIST[lastAssist] ? lastAssist : 'NEWCOMER');
+    if (handoff) handoff.spec.assist = this.assist;
 
     if (restore) {
       // A saved watch rebuilds its own world and mission together — the state
@@ -103,15 +137,21 @@ class Game {
       this.mission = r.mission;
       this._restored = restore;
     } else {
-      this.world = buildScenario(
-        handoff ? handoff.spec
-          : (seedParam ? (parseInt(seedParam, 10) | 0) : undefined),
-        this.missionId,
-      );
+      const built0 = handoff ? handoff.spec
+        : defaultSpec(seedParam ? (parseInt(seedParam, 10) | 0) : undefined, this.missionId, this.nation);
+      built0.assist = this.assist;
+      this.world = buildScenario(built0, this.missionId, this.nation);
       this.mission = new Mission(this.world);
     }
     this._handoff = handoff;
+    // Is this the stock sortie for its seed, or one the player edited on the setup screen?
+    // The debrief says which, because only the stock one is reproduced by the address alone.
+    // (The help level is the player's own preference, not part of the sortie, so it is left out.)
+    const built = restore ? restore.spec : handoff ? handoff.spec : null;
+    const bare = (sp) => { const c = JSON.parse(JSON.stringify(sp)); delete c.assist; return JSON.stringify(c); };
+    this._stock = !built || bare(built) === bare(defaultSpec(built.seed, built.scenario, built.red?.nation));
     this.world.mission = this.mission;
+    this.nation = this.world.scenario.nation || this.nation;
 
     this.view = new SceneView(this.pipeline, this.cam, this.world);
     // Warm the model cache while the player is still on the menu or the brief.
@@ -154,8 +194,10 @@ class Game {
     this.selection = [];
     this.selectedTrack = null;
     this.pendingOrder = null;
-    this.timeScale = 4;
-    this.lastScale = 4;
+    // A mission opens at 1x. It used to open at 4x, so a newcomer met a moving plot before
+    // they had read anything; the time bar is the first thing the hint line points at.
+    this.timeScale = 1;
+    this.lastScale = 1;
     this.running = false;
     this.keys = new Set();
     this.autoMissileCam = true;
@@ -229,13 +271,37 @@ class Game {
   }
 
   // ── world event → presentation ────────────────────────────────────────────
+  /**
+   * May the 3D scene and the inset camera show this unit or weapon?
+   *
+   * The player's own side always. Anything else only while the player's picture holds it: for a
+   * unit, a contact that has not faded; for a weapon, the same test the plot uses before it
+   * draws a hostile round. After the sortie (the debrief and its chart review) everything is
+   * shown, because by then the point is to see what was really there.
+   */
+  shown(x) {
+    if (this._showAll || !x) return true;
+    if (x.side === SIDE.BLUE) return true;
+    const t = this.world.picture(SIDE.BLUE)?.find(x.id);
+    if (!t || t.faded) return false;
+    return x.ordered ? true : (this.world.time - t.lastUpdate) < 25;
+  }
+
   _wireWorld() {
+    // The record of the sortie for the chart review (6.3). Reads the world, never changes it.
+    this.recorder = new Recorder(this.world);
+    const see = (x) => this.shown(x);
+    this.view.shown = see;
+    this.pipDir.shown = see;
     this.world.on((ev) => {
       const cam = this.cam;
       const dist = (x, z) => Math.hypot(x - cam.focus.x, z - cam.focus.y);
+      // Smoke, flash and sound from something the player's picture does not hold are not shown
+      // either: a launch cloud on an empty sea gives away the ship under it.
       switch (ev.type) {
         case 'LAUNCH': {
           const o = ev.ord, u = ev.unit;
+          if (u && !see(u)) break;
           if (u) {
             this.view.launchCloud(u.x, u.z, u.isAir ? u.alt : 12, o.heading,
               o.category === 'ASM' ? 1.5 : 1, o.phase === 'VLAUNCH');
@@ -275,6 +341,7 @@ class Game {
         case 'CATSHOT': {
           // An aircraft off the bow. Worth the inset: it is the one moment that
           // shows what a carrier actually is.
+          if (!see(ev.unit)) break;
           this.view.launchCloud(ev.unit.x, ev.unit.z, 22, ev.unit.heading, 1.1, false);
           this.audio.launch('ASM', dist(ev.unit.x, ev.unit.z));
           this.pipDir.offer('CATSHOT', {
@@ -283,6 +350,8 @@ class Game {
           break;
         }
         case 'HIT': {
+          // Seen if the target is held, or the round was the player's own (they watched it go).
+          if (!see(ev.target) && !see(ev.ord)) break;
           // A 450 kg warhead going off inside a frigate is not a modest event.
           // Scale with the actual charge rather than a two-bucket guess.
           const wh = ev.ord.def.warhead || 200;
@@ -313,12 +382,14 @@ class Game {
           break;
         }
         case 'CIWS_KILL': {
+          if (ev.unit && !see(ev.unit) && !see(ev.ord)) break;
           this.view.boom(ev.x, ev.z, Math.max(8, ev.alt), { scale: 0.4, airburst: true });
           this.audio.ciws(dist(ev.x, ev.z));
           break;
         }
         case 'CIWS_FIRE': {
           const u = ev.unit, o = ev.ord;
+          if (!see(u)) break;
           if (Math.hypot(u.x - cam.focus.x, u.z - cam.focus.y) < 14000) {
             const dir = new THREE.Vector3(o.x - u.x, 0, o.z - u.z).normalize();
             this.view.fx.ciwsBurst(
@@ -331,6 +402,7 @@ class Game {
           break;
         }
         case 'DECOY': {
+          if (ev.unit && !see(ev.unit)) break;
           this.view.fx.launchCloud(
             new THREE.Vector3(cam.rx(ev.x), 14, cam.rz(ev.z)),
             new THREE.Vector3(0, 1, 0), { scale: 1.6, color: 0xd8dde2, hot: 0xfff0d0 },
@@ -339,21 +411,34 @@ class Game {
         }
         case 'SUNK': {
           const u = ev.unit;
-          if (!u.despawned) {
+          if (!u.despawned && see(u)) {
             this.view.boom(u.x, u.z, 14, { scale: 3.2 });
             this.audio.boom(true, dist(u.x, u.z));
             this.pipDir.offer('SUNK', { unit: u, x: u.x, z: u.z, orbit0: u.heading + 2.2 });
           }
           break;
         }
-        case 'SEEKER_ON': {
-          if (ev.ord.side === SIDE.RED) this.hud.pushAlert('HOSTILE SEEKER ACTIVE', 'danger', 3);
+        // A hostile seeker switching on is not announced from here: the warning is the
+        // 'SEEKER' event below, raised when one of the player's own receivers hears it.
+        case 'COACH': {
+          // Important staff advice. A newcomer gets it as a card; everyone else has it in the
+          // message log already.
+          if (this.world.scenario.assist === 'NEWCOMER') this.hud.coach(ev);
           break;
         }
-        case 'RED_STRIKE': {
-          this.hud.pushAlert(`VAMPIRE VAMPIRE VAMPIRE — ${ev.count} INBOUND`, 'danger', 8);
+        case 'RAID_HELD': {
+          // Raised by the world when the player's own picture holds something inbound, with the
+          // number it holds. The opposing launch itself is no longer announced.
+          if (!ev.first) { this.hud.pushAlert(`RAID COUNT NOW ${ev.count} HELD`, 'danger', 5); break; }
+          this.hud.pushAlert(`VAMPIRE VAMPIRE VAMPIRE — ${ev.count} HELD INBOUND`, 'danger', 8);
           this.audio.alarm(7, 0.38);
-          if (this.timeScale > 4) this.setTimeScale(2);
+          // Slow down for the raid, and give the speed back when it is over. It used to be
+          // slowed and left there, which the decision cards never did.
+          if (this.timeScale > 4 && !this._raidHold) {
+            this._raidHold = { was: this.timeScale, set: 2 };
+            this.setTimeScale(2);
+            this.hud.pushAlert('TIME 2× — RAID INBOUND', 'info', 3);
+          }
           break;
         }
         case 'CONTACT': {
@@ -377,6 +462,9 @@ class Game {
           // ratcheted down to a crawl by its own signal traffic and the player
           // had to keep reaching for the time bar to undo it.
           if (ev.scored) this._holdTimeForDecision();
+          // Snapshot the watch as this decision opens, so the debrief can offer "replay from
+          // here". Taken after the current step finishes (see _frameBody), not in the middle of it.
+          if (ev.scored && ev.sig) this._decisionSavePending = ev.sig;
           break;
         }
         case 'SIGNAL_ANSWERED': {
@@ -452,6 +540,20 @@ class Game {
       // Hover feedback
       const hit = this.overlay.pick(e.clientX, e.clientY);
       c.style.cursor = this.pendingOrder ? 'crosshair' : (hit ? 'pointer' : 'default');
+      // While an order is armed, a line from the lead unit to the cursor with the bearing,
+      // distance and time of the leg, before the click commits it. The drawing code was
+      // already there; nothing ever fed it.
+      let preview = null;
+      if (this.pendingOrder && !dragging && this.cam.mode !== CAM.BRIDGE && e.target === c) {
+        const lead = this.selection.find(u => u.alive && u.side === SIDE.BLUE);
+        const sea = lead && this.cam.screenToSea(
+          (e.clientX / window.innerWidth) * 2 - 1, -(e.clientY / window.innerHeight) * 2 + 1);
+        if (sea) {
+          preview = { from: lead, to: sea, kind: this.pendingOrder,
+            speed: lead.ordered?.speed > 0.5 ? lead.ordered.speed : lead.speed };
+        }
+      }
+      this.overlay.orderPreview = preview;
     });
 
     window.addEventListener('pointerup', (e) => {
@@ -533,6 +635,10 @@ class Game {
     }, { passive: false });
 
     window.addEventListener('keydown', (e) => {
+      // A menu, briefing or debrief is a page: the scroll keys scroll it. Focus sits on the body,
+      // which does not scroll, so Page Down and the arrows did nothing and Space paused the game
+      // behind the menu instead.
+      if (this._scrollScreenKey(e)) return;
       if (e.repeat) return;
       this.keys.add(e.code);
       this._key(e);
@@ -643,12 +749,38 @@ class Game {
     if (!e.shiftKey) { this.selection = []; this.selectedTrack = null; }
   }
 
+  /** Scroll keys on a full-screen page (menu, briefing, help, debrief). True if handled. */
+  _scrollScreenKey(e) {
+    const steps = { PageDown: 0.9, PageUp: -0.9, ArrowDown: 60, ArrowUp: -60, Space: e.shiftKey ? -0.9 : 0.9, Home: -Infinity, End: Infinity };
+    if (!(e.code in steps) || e.metaKey || e.ctrlKey || e.altKey) return false;
+    const a = document.activeElement;
+    if (a && (a.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) return false;
+    // Space on a focused button presses it, as it should.
+    if (e.code === 'Space' && a && /^(BUTTON|A)$/.test(a.tagName)) return false;
+    const screen = [...document.querySelectorAll('.screen')]
+      .find(x => !x.classList.contains('gone') && !x.classList.contains('hidden'));
+    if (!screen) return false;
+    const scrolls = (x) => /(auto|scroll)/.test(getComputedStyle(x).overflowY) && x.scrollHeight > x.clientHeight + 2;
+    const box = scrolls(screen) ? screen : [...screen.querySelectorAll('*')].find(scrolls);
+    if (!box) return false;
+    // A focused element inside a scroller that is not this one keeps its own keys.
+    if (a && a !== document.body && !box.contains(a) && screen.contains(a) && a.closest('[class*=scroll], .brief')) return false;
+    e.preventDefault();
+    const st = steps[e.code];
+    const dy = Math.abs(st) <= 1 ? st * box.clientHeight : st;
+    if (dy === -Infinity) box.scrollTop = 0;
+    else if (dy === Infinity) box.scrollTop = box.scrollHeight;
+    else box.scrollTop += dy;
+    return true;
+  }
+
   _key(e) {
     const k = e.code;
     if (k === 'Escape') {
       const enc = $('screen-enc');
-      if (enc && !enc.classList.contains('gone')) { this._hideScreen('screen-enc'); return; }
+      if (enc && !enc.classList.contains('gone')) { this.closeEncyclopedia(); return; }
       if (this.hud.engage) { this.hud.closeEngage(); return; }
+      if (this.hud._objOpen) { this.hud.toggleObjectives(false); return; }
       if (this.pendingOrder) { this.pendingOrder = null; return; }
       if (this.cam.mode === CAM.MISSILE) { this.cam.exitMissile(); return; }
       if (this.cam.mode === CAM.BRIDGE) { document.exitPointerLock?.(); this.cam.setTactical(); return; }
@@ -695,6 +827,7 @@ class Game {
     }
     if (k === 'KeyB') { if (this.selection[0]) this.boardUnit(this.selection[0]); return; }
     if (k === 'KeyE') { if (this.selectedTrack) this.hud.openEngage(this.selectedTrack); return; }
+    if (k === 'KeyO') { this.hud.toggleObjectives(); return; }
     if (k === 'KeyV') {
       if (this.cam.mode === CAM.MISSILE) this.cam.exitMissile();
       else {
@@ -747,6 +880,19 @@ class Game {
   beginOrder(kind) { this.pendingOrder = this.pendingOrder === kind ? null : kind; }
 
   orderEmcon(e) {
+    // Say so on screen. Keys 1 to 4 change what a ship is radiating, which is the most
+    // consequential setting in the game, and the only acknowledgement was a line in the
+    // message log. A stray key press silenced or lit up a ship without the player noticing.
+    const NAME = { [EMCON.SILENT]: 'ALPHA — SILENT, NOTHING RADIATING', [EMCON.PASSIVE]: 'BRAVO — LISTENING ONLY',
+      [EMCON.RESTRICTED]: 'CHARLIE — OCCASIONAL SURFACE-SEARCH SWEEPS', [EMCON.FULL]: 'DELTA — EVERYTHING RADIATING' };
+    let changed = 0, last = null;
+    for (const u of this.selection) {
+      if (u.ordered.emcon !== e) { changed++; last = u; }
+    }
+    if (changed) {
+      const who = changed === 1 ? last.name : `${changed} UNITS`;
+      this.hud.pushAlert(`${who}: EMCON ${NAME[e] || e}`, e === EMCON.FULL ? 'warn' : 'info', 4);
+    }
     for (const u of this.selection) {
       if (u.setEmcon(e)) {
         this.world.comms.push({
@@ -1006,16 +1152,17 @@ class Game {
       slowest = Math.max(slowest, Math.hypot(track.x - p.s.x, track.z - p.s.z) / d.speed);
     }
     const arrival = now + slowest + 45;
-    let fired = 0;
+    let fired = 0, salvoId = null;
     for (const p of per) {
       if (p.n <= 0) continue;
       const r = this.world.engage([p.s], track, weaponId, p.n, {
         seekerActivateRange: seekerRange, timeOnTop: arrival,
       });
       fired += r.fired;
+      salvoId = salvoId || r.salvoId;
     }
     if (fired) this._rodeSalvo = new Set();
-    return { fired };
+    return { fired, salvoId };
   }
 
   /**
@@ -1030,12 +1177,16 @@ class Game {
    * dialog can do — hands the defender three separate small raids to defeat in
    * sequence. This is the button that turns the lesson into an action.
    */
-  alphaStrike(track) {
-    if (!track) return { fired: 0 };
-    const now = this.world.time;
+  /**
+   * Who would fire what in an alpha strike on this track, without firing it.
+   *
+   * One list, used both by the strike itself and by the forecast the panel shows before the
+   * player confirms, so the preview is of exactly the strike that will be ordered.
+   */
+  alphaPlan(track) {
+    const out = { plan: [], slowest: 0, total: 0 };
+    if (!track) return out;
     const cats = track.domain === DOMAIN.SUBSURFACE ? ['TORPEDO'] : ['ASM'];
-    const plan = [];
-    let slowest = 0;
     for (const u of this.world.units) {
       if (!u.alive || u.side !== SIDE.BLUE) continue;
       for (const w of u.cls.weapons || []) {
@@ -1045,17 +1196,26 @@ class Game {
         if (n <= 0) continue;
         const r = Math.hypot(track.x - u.x, track.z - u.z);
         if (r > d.range * 0.95) continue;
-        plan.push({ u, id: w.id, n, tof: r / d.speed });
-        slowest = Math.max(slowest, r / d.speed);
+        out.plan.push({ u, id: w.id, n, tof: r / d.speed });
+        out.slowest = Math.max(out.slowest, r / d.speed);
+        out.total += n;
       }
     }
+    return out;
+  }
+
+  alphaStrike(track) {
+    if (!track) return { fired: 0 };
+    const now = this.world.time;
+    const { plan, slowest } = this.alphaPlan(track);
     if (!plan.length) return { fired: 0, reason: 'nothing in range' };
     const arrival = now + slowest + 45;
-    let fired = 0;
+    let fired = 0, salvoId = null;
     const kinds = new Set();
     for (const p of plan) {
       const res = this.world.engage([p.u], track, p.id, p.n, { timeOnTop: arrival });
       fired += res.fired;
+      salvoId = salvoId || res.salvoId;
       if (res.fired) kinds.add(weapon(p.id).name);
     }
     if (fired) {
@@ -1065,7 +1225,7 @@ class Game {
         text: `ALPHA STRIKE. ${fired} rounds committed on ${track.id} — ${[...kinds].join(', ')}. Every round arrives together in ${Math.round(slowest / 60)} minutes. Hold that track.`,
       });
     }
-    return { fired };
+    return { fired, salvoId };
   }
 
   setTimeScale(s) {
@@ -1102,6 +1262,70 @@ class Game {
     if (!this.enc) this.enc = new Encyclopedia();
     this.enc.open(entryId);
     this._showScreen('screen-enc');
+    this.holdTimeForPanel('manual');
+  }
+
+  /** The manual at one of its "How it works" pages. False if there is no page on that topic. */
+  openDoctrine(topic) {
+    if (!principle(topic)) return false;
+    this.openEncyclopedia(`how:${topic}`);
+    return true;
+  }
+
+  closeEncyclopedia() {
+    this._hideScreen('screen-enc');
+    this.releaseTimeAfterPanel('manual');
+  }
+
+  /**
+   * The clock stops while a panel that has to be READ is open, and comes back when it closes.
+   *
+   * The manual, the firing panel, the flight deck and the saved watches all sat on top of a
+   * running war. A learner who opened the manual at 32x to look up the ship in front of them
+   * came back twenty game minutes later, possibly under attack, so the one thing a learner
+   * should use freely cost them time. A review against other games in the genre listed "no
+   * pause" among the mistakes to avoid; this is the same mistake one screen at a time.
+   *
+   * Several panels can be open at once, so the hold counts them and lets go with the last.
+   * Like the decision hold below, it only gives the speed back if the scale is still where
+   * this put it: a player who changes speed with a panel open has taken the wheel.
+   */
+  holdTimeForPanel(key) {
+    if (!this.running) return;                 // menus: there is no clock yet
+    if (!this._panelHold) {
+      this._panelHold = { was: this.timeScale, keys: new Set() };
+      this.timeScale = 0;                      // not setTimeScale: no click, and lastScale stays the player's
+    }
+    this._panelHold.keys.add(key);
+  }
+
+  releaseTimeAfterPanel(key) {
+    const h = this._panelHold;
+    if (!h) return;
+    h.keys.delete(key);
+    if (h.keys.size) return;
+    this._panelHold = null;
+    if (this.timeScale !== 0 || !h.was) return;   // the player took the wheel, or it was already paused
+    // A decision card that arrived while the panel was open still gets its real seconds.
+    const pending = this.world.signals.active.some(x => !x.resolved && x.choices?.length);
+    if (pending && h.was > 1) {
+      this._decisionHold = this._decisionHold || { was: h.was, set: 1 };
+      this.timeScale = 1;
+      return;
+    }
+    this.timeScale = h.was;
+  }
+
+  /** Give back the speed a raid alert took, once nothing inbound has been held for a while. */
+  _releaseTimeAfterRaid() {
+    const h = this._raidHold;
+    if (!h) return;
+    const r = this.world.raid;
+    if (r && (r.held > 0 || this.world.time - r.lastHeldAt < 30)) return;
+    this._raidHold = null;
+    if (this.timeScale !== h.set) return;      // the player took the wheel; leave it
+    this.setTimeScale(h.was);
+    this.hud.pushAlert(`TIME ${h.was}× RESUMED`, 'info', 2.5);
   }
 
   _hideScreen(id) {
@@ -1134,14 +1358,347 @@ class Game {
     const host = $('mission-pick');
     if (!host) return;
     host.innerHTML = '';
-    for (const d of SCENARIOS) {
+    // The drills: one row of small cards, one idea each, above the missions.
+    const drills = document.createElement('div');
+    drills.className = 'drill-row';
+    drills.innerHTML = '<div class="drill-h">Drills · one idea each, about ten minutes</div>';
+    for (const d of DRILLS) {
+      const b = document.createElement('button');
+      b.className = `mcard drill${d.id === this.missionId ? ' on' : ''}`;
+      b.innerHTML = `<div class="mt">${d.name.replace(/^DRILL \d+ · /, '')}</div>`
+        + `<div class="mg">Drill ${d.drill.order}</div>`
+        + `<div class="mb">${d.drill.idea}</div>`
+        + `<div class="mr">${cardLine(d.id)}</div>`;
+      b.title = d.blurb;
+      b.onclick = () => { this.selectMission(d.id); };
+      drills.appendChild(b);
+    }
+    host.appendChild(drills);
+    for (const d of MISSIONS) {
       const b = document.createElement('button');
       b.className = `mcard${d.id === this.missionId ? ' on' : ''}`;
+      // How long it runs and how hard it is, on the card. Both were written for every mission
+      // and neither was shown, so nothing told a newcomer which one to start with.
+      const hours = d.timeLimit / 3600;
+      const length = hours < 2 ? `${Math.round(hours * 60)} MIN` : `${+hours.toFixed(1)} H`;
       b.innerHTML = `<div class="mt">${d.name.replace(/^OPERATION /, '')}</div>`
-        + `<div class="mg">${d.tag}</div><div class="mb">${d.blurb}</div>`;
+        + `<div class="mg">${d.tag}</div>`
+        + `<div class="ml"><span>${MISSIONS.indexOf(d) + 1} OF ${MISSIONS.length}</span><span>UP TO ${length}</span></div>`
+        + `<div class="mb">${d.blurb}</div>`
+        + (d.difficulty ? `<div class="md">${d.difficulty}.</div>` : '')
+        + `<div class="mr">${cardLine(d.id)}</div>`;
       b.onclick = () => { this.selectMission(d.id); };
       host.appendChild(b);
     }
+    host.appendChild(this._dailyCard());
+    host.appendChild(this._campaignCard());
+    this._buildOpforPicker();
+    this._buildAssistPicker();
+  }
+
+  /**
+   * Today's sortie: one mission, one navy and one seed, the same for everyone on the same day.
+   *
+   * Worked out from the date alone (UTC), so two people who both press it are fighting the same
+   * sea and can compare a debrief. It only became possible when a sortie became repeatable from
+   * its seed. The mission and the navy rotate by day.
+   */
+  _daily() {
+    const now = new Date();
+    const date = `${now.getUTCFullYear()}-${String(now.getUTCMonth() + 1).padStart(2, '0')}-${String(now.getUTCDate()).padStart(2, '0')}`;
+    const dayNo = Math.floor(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()) / 86400000);
+    let h = 2166136261;
+    for (let i = 0; i < date.length; i++) { h ^= date.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
+    const navies = availableOpfor();
+    const mission = MISSIONS[dayNo % MISSIONS.length];
+    const navy = navies[dayNo % navies.length];
+    const seed = (h & 0x7fffffff) || 1;
+    return { date, mission, navy, seed,
+      url: `${location.pathname}?mission=${mission.id}&opfor=${navy.id}&seed=${seed}&daily=${date}` };
+  }
+
+  // ── campaign (6.4) ─────────────────────────────────────────────────────────
+  _campaignState() {
+    try { return JSON.parse(localStorage.getItem('oth.campaign') || 'null'); } catch (e) { return null; }
+  }
+
+  _campaignSave(st) {
+    try {
+      if (st) localStorage.setItem('oth.campaign', JSON.stringify(st));
+      else localStorage.removeItem('oth.campaign');
+    } catch (e) { /* private mode: the campaign lasts as long as the page */ }
+  }
+
+  /** Launch the campaign's current mission. */
+  _campaignLaunch(st) {
+    const c = campaignById(st.id);
+    // Every hull a mission needs may already be gone. Then there is nobody to send: the mission
+    // is recorded as not sailed and the campaign moves to the next one that can be.
+    const skipped = [];
+    let spec = null;
+    while (st.step < c.missions.length) {
+      spec = campaignSpec(st);
+      let sails = true;
+      try { sails = !!buildScenario(JSON.parse(JSON.stringify(spec)), spec.scenario).blueGuide; } catch (e) { sails = true; }
+      if (sails) break;
+      skipped.push(scenarioById(c.missions[st.step]).name);
+      st.results = [...(st.results || []), { mission: c.missions[st.step], status: 'NOT SAILED', rank: '—', total: 0 }];
+      st.step += 1;
+      spec = null;
+    }
+    if (skipped.length) alert(`${skipped.join(' and ')} could not be sailed: every ship ${skipped.length > 1 ? 'they' : 'it'} needed has been lost.${spec ? '' : ' That was the last of the campaign.'}`);
+    if (!spec) {
+      this._campaignArchive(st, 'No ship left to send.');
+      this._campaignSave(null);
+      this._buildMissionPicker();
+      return;
+    }
+    this._campaignSave(st);
+    spec.assist = this.assist;
+    this._launchMission(spec);
+  }
+
+  /** The menu card: start the campaign, or carry on with the one in progress. */
+  _campaignCard() {
+    const c = CAMPAIGNS[0];
+    const st = this._campaignState();
+    const b = document.createElement('button');
+    b.className = 'mcard campaign';
+    const names = c.missions.map(id => scenarioById(id).name.replace(/^OPERATION /, ''));
+    if (st && st.id === c.id && st.step < c.missions.length && !campaignOver(st)) {
+      const lost = Object.values(st.carry || {}).filter(x => x.lost).length;
+      b.innerHTML = `<div class="mg">Campaign · in progress</div>`
+        + `<div class="mt">${c.name} <span>mission ${st.step + 1} of ${c.missions.length}: ${names[st.step]}</span></div>`
+        + `<div class="mb">${lost ? `${lost} hull${lost > 1 ? 's' : ''} lost so far` : 'No hull lost so far'} · port call ${st.portLeft ? 'still available' : 'used'} · against the ${opfor(st.nation).label}.</div>`
+        + `<div class="mr">Press to sail. <span class="camp-abandon" role="button" tabindex="0">Abandon the campaign</span></div>`;
+      b.onclick = (e) => {
+        if (e.target.closest('.camp-abandon')) {
+          e.stopPropagation();
+          this._campaignSave(null);
+          this._buildMissionPicker();
+          return;
+        }
+        this.audio.ui('click');
+        this._campaignLaunch(st);
+      };
+    } else {
+      b.innerHTML = `<div class="mg">Campaign</div>`
+        + `<div class="mt">${c.name} <span>${names.join(' · ')}</span></div>`
+        + `<div class="mb">${c.blurb}</div>`
+        + `<div class="mr">Against the navy chosen below. No Run It Again inside a campaign.${this._campaignLast(c)}</div>`;
+      b.onclick = () => {
+        this.audio.ui('click');
+        const st0 = {
+          id: c.id, seed: (Math.random() * 0x7fffffff) | 0, nation: this.nation,
+          step: 0, carry: {}, portLeft: c.portCalls, reinforceNext: false, results: [],
+        };
+        this._campaignSave(st0);
+        this._campaignLaunch(st0);
+      };
+    }
+    return b;
+  }
+
+  /** The force table: one row a hull, from what the campaign carries (see forceState). */
+  _campaignRows(carry, w) {
+    return Object.entries(carry).map(([name, x]) => {
+      if (x.lost) return `<tr class="lost"><td>${name}</td><td colspan="3">LOST</td></tr>`;
+      const u = w.units.find(v => v.name === name);
+      // Anti-ship and air-defence rounds: what decides the next fight. (Sonobuoys and torpedoes
+      // are drawn down by the helicopter arming at the start of every sortie, so a total of all
+      // stocks reads as spent when nothing was fired.)
+      // A hull that sat this mission out is not in this world; what it carries is in the record.
+      const max = u ? u.magsMax : (x.magsMax || x.mags || {});
+      const count = (cat) => Object.keys(max).filter(k => max[k] > 0 && weapon(k)?.category === cat)
+        .reduce((a, k) => [a[0] + (x.port ? max[k] : (x.mags?.[k] ?? max[k])), a[1] + max[k]], [0, 0]);
+      const asm = count('ASM'), sam = count('SAM');
+      const mags = x.port ? 'full' : [asm[1] ? `anti-ship ${asm[0]}/${asm[1]}` : '', sam[1] ? `air defence ${sam[0]}/${sam[1]}` : ''].filter(Boolean).join(' · ');
+      // After a port call the record holds only that she was made good; her aircraft are her
+      // class's full complement.
+      const air = x.port ? (PLATFORMS[x.cls]?.aircraft || []).reduce((a, slot) => a + (slot.count || 0), 0)
+        : Object.values(x.air || {}).reduce((a, n) => a + n, 0);
+      return `<tr${u ? '' : ' class="away"'}><td>${name}${u ? '' : ' <span class="camp-away">not in this mission</span>'}</td><td>${x.port ? 'repaired' : `hull ${Math.round((x.hp ?? 1) * 100)}%`}</td>`
+        + `<td>${mags || '—'}</td><td>${air ? `${air} aircraft` : ''}</td></tr>`;
+    }).join('');
+  }
+
+  /**
+   * The campaign's part of the briefing: which mission this is, and the force as it sails. Before
+   * the first mission there is nothing carried and the table is the force as built.
+   */
+  _campaignBrief() {
+    const w = this.world, sc = w.scenario.campaign;
+    if (!sc) return '';
+    const c = campaignById(sc.id);
+    const st = this._campaignState();
+    if (!c) return '';
+    // Hulls in this mission are shown as they are now, which is what was carried in (or made
+    // good in port); hulls that are lost or elsewhere come from the record.
+    const carry = mergeCarry(st && st.id === sc.id ? st.carry : {}, forceState(w));
+    const lost = Object.values(carry).filter(x => x.lost).length;
+    return `<h3>CAMPAIGN · ${c.name} · MISSION ${sc.step + 1} OF ${sc.of}</h3>`
+      + `<p>${sc.step === 0
+        ? `This task force fights all ${sc.of} missions. What it loses stays lost, what it fires stays fired, and it may put into port once.`
+        : `${sc.fromPort ? 'The force sails from port, repaired and rearmed' : 'The force sails as the last mission left it'}${lost ? `, ${lost} hull${lost > 1 ? 's' : ''} short` : ''}.`}`
+      + `${sc.reinforced ? ' The days in port were days for them too: their surface group has one more frigate than it would have had.' : ''}`
+      + `${c.charge ? ` If ${c.charge.name} is lost the campaign ends.` : ''}`
+      + `${lost ? ' Where the orders below name a ship that is lost, read them without her.' : ''}</p>`
+      + `<table class="camp-t"><tr><th>Hull</th><th>Hull state</th><th>Magazines</th><th>Air</th></tr>${this._campaignRows(carry, w)}</table>`;
+  }
+
+  /**
+   * The campaign's part of the debrief: record this mission once, show what the force carries
+   * on, and offer the next mission with or without the port call.
+   */
+  _campaignDebrief(ev, g) {
+    const w = this.world, sc = w.scenario.campaign;
+    if (!sc) return '';
+    const c = campaignById(sc.id);
+    if (!c) return '';
+    // Recorded once, at the end of the sortie: there is no Run It Again inside a campaign. The
+    // debrief may be drawn again (after the chart review), so what it shows is kept from the
+    // first time.
+    if (!this._campaignView) {
+      const st = this._campaignState();
+      if (!st || st.id !== sc.id || st.step !== sc.step) {
+        this._campaignView = { stale: true };
+      } else {
+        st.carry = mergeCarry(st.carry, forceState(w));
+        st.results = [...(st.results || []), { mission: w.scenario.id, status: ev.status, rank: g.rank, total: g.total }];
+        st.redSunk = [...new Set([...(st.redSunk || []), ...redSunk(w)])];
+        st.step += 1;
+        st.fromPort = false;
+        // The port call's price is paid once, by the first mission with a surface group.
+        if (sc.reinforced) st.reinforceNext = false;
+        const over = campaignOver(st);
+        const ended = !!over || st.step >= c.missions.length;
+        if (ended) { this._campaignArchive(st, over); this._campaignSave(null); }
+        else this._campaignSave(st);
+        this._campaignView = { st, over, ended };
+      }
+    }
+    const v = this._campaignView;
+    // A sortie fought again from a save or a reload after it was recorded changes nothing.
+    if (v.stale) return '<p class="db-lead">This sortie is not the campaign\'s current mission, so it changes nothing in the campaign.</p>';
+    const st = v.st;
+    const head = `<h3>CAMPAIGN · ${c.name} · MISSION ${sc.step + 1} OF ${c.missions.length}</h3>`
+      + `<table class="camp-t"><tr><th>Hull</th><th>Hull state</th><th>Magazines</th><th>Air</th></tr>${this._campaignRows(st.carry, w)}</table>`;
+    if (v.ended) {
+      const total = st.results.reduce((a, r) => a + (r.total || 0), 0);
+      const won = st.results.filter(r => r.status === 'SUCCESS').length;
+      const fought = st.results.length;
+      const tally = `${won} of ${fought} mission${fought > 1 ? 's' : ''} accomplished, ${total > 0 ? '+' : ''}${total} points in all`;
+      const list = `<table class="camp-t"><tr><th>Mission</th><th>Outcome</th><th>Points</th></tr>${st.results.map(r =>
+        `<tr${r.status === 'SUCCESS' ? '' : ' class="away"'}><td>${scenarioById(r.mission).name}</td><td>${r.status === 'SUCCESS' ? 'Accomplished' : r.status === 'NOT SAILED' ? 'Not sailed' : 'Failed'}</td><td>${r.total > 0 ? '+' : ''}${r.total}</td></tr>`).join('')}</table>`;
+      return `${head}${list}<p class="db-lead">${v.over
+        ? `The campaign ends here. ${v.over} ${fought} of ${c.missions.length} missions fought: ${tally}.`
+        : `The campaign is complete: ${tally}.`}</p>`;
+    }
+    const nextName = scenarioById(c.missions[st.step]).name.replace(/^OPERATION /, '');
+    return `${head}<div class="menu-btns camp-btns">`
+      + `<button class="camp-next">Sail for ${nextName} as you are</button>`
+      + (st.portLeft ? `<button class="ghost camp-port" title="Repair, rearm and replace aircraft. Lost hulls stay lost. The days in port are days for them too: the next surface group you meet has one more frigate.">Put into port first (${st.portLeft} left)</button>` : '')
+      + `</div>`
+      + (st.portLeft ? `<p class="led-note" style="text-align:center">A port call repairs, rearms and replaces aircraft; lost hulls stay lost. The next surface group you meet will have one more frigate.</p>` : '');
+  }
+
+  /** One line for the menu card: how the last finished campaign went. */
+  _campaignLast(c) {
+    try {
+      const all = JSON.parse(localStorage.getItem('oth.campaignResults') || '[]').filter(r => r.id === c.id);
+      const r = all[all.length - 1];
+      if (!r) return '';
+      const won = r.results.filter(x => x.status === 'SUCCESS').length;
+      const total = r.results.reduce((a, x) => a + (x.total || 0), 0);
+      return ` Last time: ${won} of ${c.missions.length} accomplished, ${total > 0 ? '+' : ''}${total} points${r.endedEarly ? ', ended early' : ''}.`;
+    } catch (e) { return ''; }
+  }
+
+  /** Keep a finished campaign's results (the last twenty). */
+  _campaignArchive(st, over) {
+    try {
+      const all = JSON.parse(localStorage.getItem('oth.campaignResults') || '[]');
+      all.push({ id: st.id, nation: st.nation, results: st.results || [], endedEarly: over || null, at: Date.now() });
+      localStorage.setItem('oth.campaignResults', JSON.stringify(all.slice(-20)));
+    } catch (e) { /* private mode */ }
+  }
+
+  _wireCampaignDebrief() {
+    const body = $('db-body');
+    const go = (port) => {
+      const st = this._campaignState();
+      if (!st) return;
+      if (port && st.portLeft) { st.carry = portCall(st.carry); st.portLeft -= 1; st.reinforceNext = true; st.fromPort = true; }
+      this._campaignSave(st);
+      this._campaignLaunch(st);
+    };
+    body.querySelector('.camp-next')?.addEventListener('click', () => go(false));
+    body.querySelector('.camp-port')?.addEventListener('click', () => go(true));
+  }
+
+  _dailyCard() {
+    const d = this._daily();
+    const b = document.createElement('button');
+    const mine = dailyResult(d.date);
+    b.className = 'mcard daily';
+    b.innerHTML = `<div class="mg">Today's sortie · ${d.date}</div>`
+      + `<div class="mt">${d.mission.name.replace(/^OPERATION /, '')} <span>against the ${d.navy.label}</span></div>`
+      + `<div class="mb">One sea, the same for everyone today. Sortie ${d.seed}.</div>`
+      + `<div class="mr">${mine ? `Your result today: ${mine.rank} · ${mine.total > 0 ? '+' : ''}${mine.total}` : 'Not yet fought today'}</div>`;
+    b.onclick = () => { this.audio.ui('click'); location.href = d.url; };
+    return b;
+  }
+
+  /**
+   * Who you are fighting.
+   *
+   * The same five missions against either navy, because the two fleets pose
+   * different problems with the same tasking: the Northern Fleet has fewer
+   * hulls carrying very large supersonic missiles and a bomber force behind
+   * them; the PLA Navy has more hulls, deeper magazines and a long-range
+   * missile on almost everything. The choice is remembered between sessions.
+   */
+  _buildOpforPicker() {
+    const host = $('opfor-pick');
+    if (!host) return;
+    host.innerHTML = '';
+    const navies = availableOpfor();
+    if (navies.length < 2) { host.style.display = 'none'; return; }
+    for (const o of navies) {
+      const b = document.createElement('button');
+      b.className = `mcard opfor${o.id === this.nation ? ' on' : ''}`;
+      b.innerHTML = `<div class="mg">Opposing force</div><div class="mt">${o.label}</div><div class="mb">${o.blurb}</div>`;
+      b.onclick = () => { this.selectOpfor(o.id); };
+      host.appendChild(b);
+    }
+  }
+
+  /** The help level, chosen on the menu beside the navy. */
+  _buildAssistPicker() {
+    const host = $('assist-pick');
+    if (!host) return;
+    host.innerHTML = '';
+    for (const [id, a] of Object.entries(ASSIST)) {
+      const b = document.createElement('button');
+      b.className = `mcard assist${id === this.assist ? ' on' : ''}`;
+      b.innerHTML = `<div class="mg">Help</div><div class="mt">${a.label}</div><div class="mb">${a.blurb}</div>`;
+      b.onclick = () => {
+        this.assist = id;
+        try { localStorage.setItem('oth.assist', id); } catch (e) { /* private mode */ }
+        this._buildAssistPicker();
+        this.audio.ui('click');
+      };
+      host.appendChild(b);
+    }
+  }
+
+  selectOpfor(id) {
+    this.nation = opfor(id).id;
+    try { localStorage.setItem('oth.opfor', this.nation); } catch (e) { /* private mode */ }
+    this._editSpec = null;
+    this.setup = null;
+    this._buildOpforPicker();
+    this.audio.ui('click');
   }
 
   /**
@@ -1157,6 +1714,7 @@ class Game {
    */
   selectMission(id) {
     this.missionId = id;
+    try { localStorage.setItem('oth.mission', id); } catch (e) { /* private mode */ }
     this._editSpec = null;
     this.setup = null;
     this._buildMissionPicker();
@@ -1165,7 +1723,57 @@ class Game {
 
   /** True when the built world is not the mission the player has chosen. */
   get _missionStale() {
-    return this.world.scenario.id !== this.missionId;
+    return this.world.scenario.id !== this.missionId || this.world.scenario.nation !== this.nation;
+  }
+
+  /**
+   * Keep a snapshot of the watch at the moment a staff decision opens.
+   *
+   * The most useful question after a sortie is "what if I had answered that one differently",
+   * and the only way to ask it was to play the whole sortie again and hope the same signal came
+   * up. The snapshots are held in memory for this sortie only (at most twelve, newest kept) and
+   * offered on the debrief beside each decision.
+   */
+  _saveAtDecision() {
+    const sig = this._decisionSavePending;
+    this._decisionSavePending = null;
+    if (this.mission.status !== 'ACTIVE') return;
+    try {
+      const data = JSON.parse(JSON.stringify(serialise(this)));
+      // The decision hold has just dropped the clock to 1x; replay at the speed it was.
+      if (this._decisionHold) data.timeScale = this._decisionHold.was;
+      data._fromDecision = sig.subject || sig.kind;
+      (this._decisionSaves || (this._decisionSaves = new Map())).set(sig.id, data);
+      if (this._decisionSaves.size > 12) this._decisionSaves.delete(this._decisionSaves.keys().next().value);
+    } catch (e) { /* a snapshot that fails is a missing button, not a broken sortie */ }
+  }
+
+  /** Go back to the moment a decision opened and fight on from there. */
+  replayFromDecision(sigId) {
+    const data = this._decisionSaves?.get(sigId);
+    if (!data) return;
+    try {
+      sessionStorage.setItem('oth.load', JSON.stringify(data));
+      location.reload();
+    } catch (e) {
+      this.hud.pushAlert('Could not store the snapshot for replay', 'warn', 4);
+    }
+  }
+
+  /** The spec this world was built from, as plain data, for fighting the same sortie again. */
+  _specCopy() { return JSON.parse(JSON.stringify(this.world.spec)); }
+
+  /**
+   * The address that reproduces this sortie: mission, opposing navy and seed.
+   *
+   * Set when the operation begins, not when the page loads, so that reloading the menu still
+   * draws a new sea. It reproduces the stock sortie for that seed; a setup the player edited is
+   * carried between screens, not in the address.
+   */
+  _sortieUrl() {
+    const sc = this.world.scenario;
+    const daily = new URLSearchParams(location.search).get('daily');
+    return `${location.origin}${location.pathname}?mission=${sc.id}&opfor=${sc.nation}&seed=${sc.seed}${daily ? `&daily=${daily}` : ''}`;
   }
 
   /** Commit to a mission by handing it through a reload, as the editor does. */
@@ -1184,8 +1792,10 @@ class Game {
     $('btn-setup').onclick = () => {
       this.audio.unlock();
       if (!this.setup) {
-        this.setup = new SetupScreen(this._editSpec || (this._editSpec = defaultSpec(undefined, this.missionId)), {
+        this.setup = new SetupScreen(this._editSpec || (this._editSpec = defaultSpec(undefined, this.missionId, this.nation)), {
           onBegin: (spec) => {
+            spec.assist = ASSIST[spec.assist] ? spec.assist : this.assist;
+            try { localStorage.setItem('oth.assist', spec.assist); } catch (e) { /* private mode */ }
             try {
               sessionStorage.setItem('oth.setup', JSON.stringify({ spec, autostart: true }));
             } catch (e) { /* private mode: fall through and sail the default */ }
@@ -1196,23 +1806,43 @@ class Game {
             // A fresh draw of everything the generator decides — enemy bearing,
             // range and course — with the player's composition left alone,
             // because they did not ask to have their ships taken away.
-            const fresh = defaultSpec(undefined, this.missionId);
+            const fresh = defaultSpec(undefined, this.missionId, this.nation);
             const keep = this._editSpec;
             // Keep what the player composed; redraw only what the generator
             // decides — the enemy's bearing, range and course. Randomise should
             // not take somebody's ships away.
             fresh.blue.units = keep.blue.units;
+            fresh.blue.mpa = keep.blue.mpa; fresh.blue.aew = keep.blue.aew; fresh.weather = keep.weather;
             fresh.blue.x = keep.blue.x; fresh.blue.z = keep.blue.z;
             fresh.blue.course = keep.blue.course;
             fresh.red.subs = keep.red.subs;
             fresh.red.mpa = keep.red.mpa;
             fresh.red.bombers = keep.red.bombers;
+            fresh.red.subCls = keep.red.subCls; fresh.red.mpaCls = keep.red.mpaCls;
+            fresh.red.bomberCls = keep.red.bomberCls;
             fresh.neutral = keep.neutral;
             fresh.posture = keep.posture;
             this._editSpec = fresh;
             this.setup.setSpec(fresh);
           },
+          onNation: (id) => {
+            // A different navy is a different order of battle: redraw the whole
+            // opposing force from its own classes, and leave the player's ships,
+            // the traffic and the posture exactly as they set them.
+            this.selectOpfor(id);
+            const fresh = defaultSpec(undefined, this.missionId, this.nation);
+            const keep = this.setup.spec;
+            fresh.blue = keep.blue;
+            fresh.neutral = keep.neutral;
+            fresh.posture = keep.posture;
+            fresh.weather = keep.weather;
+            this._editSpec = fresh;
+            // selectOpfor drops the editor so the menu rebuilds it; this one is live.
+            this.setup = setupScreen;
+            setupScreen.setSpec(fresh);
+          },
         });
+        const setupScreen = this.setup;
         window.addEventListener('resize', () => {
           if (!$('screen-setup').classList.contains('gone')) this.setup.resize();
         });
@@ -1224,7 +1854,19 @@ class Game {
 
     $('btn-start').onclick = () => {
       this.audio.unlock();
-      if (this._missionStale) { this._launchMission(defaultSpec(undefined, this.missionId)); return; }
+      if (this._missionStale) {
+        const sp = defaultSpec(undefined, this.missionId, this.nation);
+        sp.assist = this.assist;
+        this._launchMission(sp);
+        return;
+      }
+      // Same sortie, different help level: rebuild it with the level the player just chose.
+      if (this.assist !== this.world.scenario.assist) {
+        const sp = this._specCopy();
+        sp.assist = this.assist;
+        this._launchMission(sp);
+        return;
+      }
       this._hideScreen('screen-menu');
       this._fillBrief();
       this._wireScroll('brief-body');
@@ -1235,7 +1877,7 @@ class Game {
     $('btn-enc').onclick = () => this.openEncyclopedia();
     $('btn-load').onclick = () => { this.audio.unlock(); this.hud.openSaves(true); };
     $('btn-manual').onclick = () => this.openEncyclopedia(this._manualSubject());
-    $('btn-enc-close').onclick = () => this._hideScreen('screen-enc');
+    $('btn-enc-close').onclick = () => this.closeEncyclopedia();
     this._attractShot();
     this._buildMissionPicker();
     $('btn-brief-go').onclick = () => {
@@ -1248,9 +1890,44 @@ class Game {
       this.running = true;
       this.audio.unlock();
       this._openingShot();
+      try { history.replaceState(null, '', this._sortieUrl()); } catch (e) { /* file: or sandboxed */ }
     };
-    $('btn-db-again').onclick = () => { $('hud').style.opacity = ''; location.reload(); };
-    $('btn-db-menu').onclick = () => location.reload();
+    $('btn-db-chart').onclick = () => this.openChartReview();
+    // A link that reproduces this sortie, for someone else to fight the same sea.
+    $('btn-db-link').onclick = async () => {
+      const url = this._sortieUrl();
+      const btn = $('btn-db-link');
+      let ok = false;
+      try { await navigator.clipboard.writeText(url); ok = true; } catch (e) { /* no clipboard permission */ }
+      btn.textContent = ok ? 'Link copied' : 'Copy from below';
+      const box = $('db-link');
+      box.style.display = '';
+      box.textContent = `${url}${this._stock ? '' : '   (this link gives the stock sortie for the seed; your setup changes are not in it)'}`;
+      setTimeout(() => { btn.textContent = 'Copy Link'; }, 2500);
+    };
+    $('rv-back').onclick = () => this.closeChartReview();
+    for (const [id, key] of [['rv-yours', 'yours'], ['rv-truth', 'truth'], ['rv-his', 'his']]) {
+      $(id).onclick = () => {
+        const r = this.overlay.review;
+        if (!r) return;
+        r[key] = !r[key];
+        $(id).classList.toggle('on', r[key]);
+        this._reviewLegend();
+      };
+    }
+    // RUN IT AGAIN is the same sortie: same seed, same forces, same weather. It used to reload
+    // the page, which drew a new seed, so "again" meant a different sea and nothing learned in
+    // the debrief could be tried against the fight it came from.
+    $('btn-db-again').onclick = () => { $('hud').style.opacity = ''; this._launchMission(this._specCopy()); };
+    // The same sea with the setup screen open on it, to change one thing and fight it again.
+    $('btn-db-change').onclick = () => {
+      try {
+        sessionStorage.setItem('oth.setup', JSON.stringify({ spec: this._specCopy(), openSetup: true }));
+      } catch (e) { /* private mode: the reload below still returns to the menu */ }
+      location.reload();
+    };
+    // A new sortie: leave the seed out of the address so the next one is drawn fresh.
+    $('btn-db-menu').onclick = () => { location.href = location.pathname; };
   }
 
   /**
@@ -1289,15 +1966,20 @@ class Game {
      * NORTH ANCHOR briefing, and reasonably concluded the picker was broken.
      */
     const def = scenarioById(s.id);
+    const w0 = this.world;
     $('brief-body').innerHTML = `
       <div class="stamp">SECRET // ${s.name} // ${fmt.clock(this.world.time)}Z</div>
-      <h3>SITUATION</h3>
+      ${def.drill ? `<p class="drill-idea">${def.drill.idea}</p>` : ''}
+      ${this._campaignBrief()}
+      <h3${w0.scenario.campaign ? ' style="margin-top:22px"' : ''}>SITUATION</h3>
       ${s.briefing.map(p => `<p>${p}</p>`).join('')}
+      <h3 style="margin-top:22px">OBJECTIVES</h3>
+      ${objectivesHtml(this.mission.objectives, { timeLimit: s.timeLimit })}
       <h3 style="margin-top:22px">ORDER OF BATTLE</h3>
       <div style="font-size:11px;line-height:1.9;color:var(--txt)">${oob}</div>
       <h3 style="margin-top:22px">COMMANDER'S INTENT</h3>
-      ${(def.intent || []).map(p => `<p>${p}</p>`).join('')}
-      ${def.caution ? `<p style="color:var(--dim);font-size:11px">${def.caution}</p>` : ''}
+      ${(def.intent || []).map(p => `<p>${fill(p, s.lex)}</p>`).join('')}
+      ${def.caution ? `<p style="color:var(--dim);font-size:11px">${fill(def.caution, s.lex)}</p>` : ''}
     `;
   }
 
@@ -1317,8 +1999,9 @@ class Game {
         <div><b>Shift + drag</b> box-select several</div><div><b>Double-click sea</b> zoom in there</div>
         <div><b>Right-click sea</b> steer there (same thing)</div><div><b>Shift + click</b> queue waypoints</div>
         <div><b>1 2 3 4</b> EMCON alpha → delta</div><div><b>E</b> engage designated track</div>
-        <div><b>G</b> set course mode</div><div><b>Space</b> pause · number keys on the bar for time</div>
+        <div><b>G</b> set course mode</div><div><b>Space</b> pause · click the time bar to change speed</div>
         <div><b>T</b> toggle kill web</div><div><b>R</b> toggle sensor rings</div>
+        <div><b>O</b> objectives and time remaining</div><div><b>F1</b> manual — the clock stops while it is open</div>
       </div>
       <h3 style="margin-top:20px">THE FLIGHT DECK</h3>
       <p style="font-size:11.5px">Select the carrier — or any ship with a hangar — and open
@@ -1347,6 +2030,8 @@ class Game {
   }
 
   showDebrief(ev) {
+    this._showAll = true;       // the sortie is over: the scene and the chart may show everything
+    this.recorder?.sample(true);  // the last frame is the moment it ended
     const g = ev.grade;
     const w = this.world;
     const s = w.stats;
@@ -1419,6 +2104,7 @@ class Game {
           <div class="det">${d.sig.expired
             ? 'The deadline passed with no order from the flag; the standing orders decided it.'
             : `You ordered: ${d.c ? d.c.label : '—'}`}</div>
+          ${this._decisionSaves?.has(d.sig.id) ? `<button class="replay-here" data-sig="${d.sig.id}" title="Go back to the moment this signal arrived and fight on from there">Replay from here</button>` : ''}
         </div>
         <div class="pt" style="color:${col}">${mark}</div>
       </div>`;
@@ -1475,15 +2161,59 @@ class Game {
       lessons.push(`<b>${expired}</b> signal${expired === 1 ? '' : 's'} ran out of time without an order from you. A deadline that passes is still a decision — it is simply one your standing orders made on your behalf.`);
     }
 
+    // Keep the result, once. A sortie restored from a save and finished counts like any other.
+    const run = {
+      at: Date.now(), seed: w.scenario.seed, nation: w.scenario.nation, stock: !!this._stock,
+      replay: this._restored?._fromDecision || null,
+      assist: w.scenario.assist,
+      daily: (this._stock && !this._restored && new URLSearchParams(location.search).get('daily')) || null,
+      status: ev.status, rank: g.rank, total: g.total,
+      minutes: Math.round((w.time - this.mission.startedAt) / 60),
+    };
+    const outcome = this._recorded || (this._recorded = recordResult(w.scenario.id, run));
+    // The next operation in the list, offered once this one is accomplished.
+    const order = SCENARIOS.map(d => d.id);
+    const nextId = order[order.indexOf(w.scenario.id) + 1];
+    const nextBtn = $('btn-db-next');
+    if (nextBtn) {
+      const offer = ev.status === 'SUCCESS' && nextId;
+      nextBtn.style.display = offer ? '' : 'none';
+      if (offer) {
+        nextBtn.textContent = `Next: ${scenarioById(nextId).name.replace(/^OPERATION /, '')}`;
+        nextBtn.onclick = () => {
+          try { localStorage.setItem('oth.mission', nextId); } catch (e) { /* private mode */ }
+          location.href = `${location.pathname}?mission=${nextId}`;
+        };
+      }
+    }
+
+    // One line written for this mission alone, before anything general.
+    const defD = scenarioById(w.scenario.id);
+    let lead = '';
+    try { lead = defD.debriefLine ? defD.debriefLine(w, this.mission, missionContext(w, this.mission)) : ''; } catch (e) { lead = ''; }
     $('db-body').innerHTML = `
+      ${this._campaignDebrief(ev, g)}
+      ${defD.drill ? `<p class="drill-idea">${defD.drill.idea}</p>` : ''}
+      ${lead ? `<p class="db-lead">${lead}</p>` : ''}
+      ${defD.drill && principle(defD.drill.topic) ? `<p style="text-align:center"><button class="ghost how-link" data-topic="${defD.drill.topic}">How it works: ${principle(defD.drill.topic).title}</button></p>` : ''}
       <div class="rank ${ev.status === 'SUCCESS' ? 'good' : 'bad'}">${g.rank}</div>
       <div class="rank-pts">${g.total > 0 ? '+' : ''}${g.total} POINTS</div>
+      <p class="led-note" style="text-align:center">SORTIE ${w.scenario.seed} · ${this._restored?._fromDecision ? `replayed from the decision “${this._restored._fromDecision}”` : w.scenario.campaign ? 'campaign mission' : this._stock ? 'stock setup' : 'setup edited before sailing'} · help: ${(ASSIST[w.scenario.assist] || ASSIST.REGULAR).label.toLowerCase()}${w.scenario.campaign ? '' : ' · Run It Again fights exactly this sortie from the start'}</p>
       ${rows}
       ${moments ? `<h3 style="margin-top:22px">THE WATCH</h3>${moments}` : ''}
       ${decisionRows ? `<h3 style="margin-top:22px">DECISIONS THAT MATTERED</h3>${decisionRows}` : ''}
+      ${ledgerHtml(w)}
       <h3 style="margin-top:22px">AFTER ACTION</h3>
       ${lessons.map(l => `<p>${l}</p>`).join('')}
+      ${recordHtml(w.scenario.id, run, outcome)}
     `;
+    for (const b of $('db-body').querySelectorAll('.replay-here')) b.onclick = () => this.replayFromDecision(b.dataset.sig);
+    for (const b of $('db-body').querySelectorAll('.how-link')) b.onclick = () => this.openDoctrine(b.dataset.topic);
+    this._wireCampaignDebrief();
+    // Inside a campaign what happened stays happened: no do-overs from the debrief.
+    const inCampaign = !!w.scenario.campaign;
+    for (const id of ['btn-db-again', 'btn-db-change', 'btn-db-next', 'btn-db-link']) { const e = $(id); if (e && inCampaign) e.style.display = 'none'; }
+    if (inCampaign) for (const b of $('db-body').querySelectorAll('.replay-here')) b.remove();
     // Stop the world FIRST. The debrief used to fade in over a HUD that had
     // already reset itself to 04:10:00 with an empty roster, so two application
     // states were on screen at once for about a second.
@@ -1637,9 +2367,10 @@ class Game {
     cam.focusTarget.set(g.x + ox, g.z + oz);
     cam.distTarget = 300;
     cam.pitchTarget = 0.085;
-    // The world still has to tick or the sea is a photograph. One tenth speed:
-    // the swell breathes, the wake streams, nothing decisive happens.
-    this.world.step(dt * 0.1, 1);
+    // The world does NOT tick behind the menu. It used to, at one tenth speed, to keep the frame
+    // alive, which meant a sortie began in a slightly different state depending on how long the
+    // player had spent reading the menu, and no seed could repeat it. The sea is animated by the
+    // view's own clock, so the frame is still alive.
   }
 
   _openingShot() {
@@ -1728,8 +2459,12 @@ class Game {
     // problems with completely different fixes.
     const _t0 = performance.now();
     if (this.running) {
-      this.world.step(dt, this.timeScale);
+      // At most 8 ms of simulation a frame; see World.step.
+      this.world.step(dt, this.timeScale, 8);
+      this.recorder?.sample();
       this.mission.step();
+      if (this._decisionSavePending) this._saveAtDecision();
+      if (this._raidHold) this._releaseTimeAfterRaid();
       this._stepOpening(dt);
       this._bridgeControls(dt);
       this._edgePan(dt);
@@ -1845,6 +2580,95 @@ class Game {
     if (this.timeScale !== h.set) return;   // the player took the wheel; leave it
     this.setTimeScale(h.was);
     this.hud.pushAlert(`TIME ${h.was}× RESUMED`, 'info', 2.5);
+  }
+
+  /**
+   * The final plot with the fog lifted, opened from the debrief.
+   *
+   * The world is stopped where the mission ended. Three layers can be shown together: what
+   * the player's own plot held, where everything really was, and what the other commander's
+   * plot held, with a line from each of his contacts to the thing it really was. Seeing the
+   * three side by side is the short form of a full replay: it answers "where was he?" and
+   * "did he know where I was?", which the score and the ledgers can only describe.
+   *
+   * It is reachable only from the debrief, because this is the one view that reads the truth.
+   */
+  openChartReview() {
+    this._hideScreen('screen-debrief');
+    $('hud').style.display = 'none';
+    this.selection = []; this.selectedTrack = null; this.pendingOrder = null;
+    this.overlay.review = { yours: true, truth: true, his: false };
+    // The inset camera was left holding its last cut over the chart.
+    this._pipWasEnabled = this.pipDir.enabled;
+    this.pipDir.enabled = false;
+    for (const [id, on] of [['rv-yours', true], ['rv-truth', true], ['rv-his', false]]) $(id).classList.toggle('on', on);
+    $('review-bar').classList.add('on');
+    this._reviewLegend();
+    this._reviewTimeline();
+    // Frame everything that was there, both sides, afloat or not.
+    const pts = this.world.units.filter(u => !u.despawned && u.side !== SIDE.NEUTRAL).map(u => ({ x: u.x, z: u.z }));
+    if (this.cam.mode !== CAM.TACTICAL) this.cam.setTactical();
+    this.cam.frameAll(pts);
+  }
+
+  /**
+   * The time slider. Its last position is the moment the mission ended, drawn from the live
+   * world with everything the review already shows; every earlier position is a recorded frame.
+   */
+  _reviewTimeline() {
+    const rec = this.recorder;
+    const slider = $('rv-slider'), play = $('rv-play'), clock = $('rv-clock');
+    if (!slider) return;
+    const frames = rec ? rec.frames : [];
+    const start = this.mission.startedAt;
+    const at = (t) => `${fmt.clock(t)}Z · ${Math.floor((t - start) / 3600)}:${String(Math.floor(((t - start) % 3600) / 60)).padStart(2, '0')} in`;
+    slider.min = 0; slider.max = Math.max(0, frames.length - 1); slider.value = slider.max;
+    const show = (i) => {
+      const last = i >= frames.length - 1;
+      this.overlay.review.frame = last ? null : frames[i];
+      this.overlay.review.meta = rec?.meta;
+      clock.textContent = frames.length ? `${at(frames[Math.min(i, frames.length - 1)].t)}${last ? ' · the end' : ''}` : 'the end';
+    };
+    show(+slider.value);
+    slider.oninput = () => { this._stopReviewPlay(); show(+slider.value); };
+    play.textContent = 'Play';
+    play.onclick = () => {
+      if (this._reviewPlay) { this._stopReviewPlay(); return; }
+      if (+slider.value >= +slider.max) slider.value = 0;
+      play.textContent = 'Pause';
+      this._reviewPlay = setInterval(() => {
+        const i = +slider.value + 1;
+        if (i > +slider.max) { this._stopReviewPlay(); return; }
+        slider.value = i; show(i);
+      }, 110);
+    };
+  }
+
+  _stopReviewPlay() {
+    clearInterval(this._reviewPlay);
+    this._reviewPlay = null;
+    const play = $('rv-play');
+    if (play) play.textContent = 'Play';
+  }
+
+  closeChartReview() {
+    this._stopReviewPlay();
+    this.overlay.review = null;
+    this.pipDir.enabled = this._pipWasEnabled !== false;
+    $('review-bar').classList.remove('on');
+    $('hud').style.display = '';
+    this._showScreen('screen-debrief');
+  }
+
+  _reviewLegend() {
+    const r = this.overlay.review;
+    if (!r) return;
+    const adj = this.world.scenario.lex?.ADJ || 'opposing';
+    const parts = [];
+    if (r.yours) parts.push('<b style="color:var(--accent)">Your picture</b>: the usual symbols, where your plot put them.');
+    if (r.truth) parts.push(`<b style="color:#ff8b84">The truth</b>: solid diamonds are ${adj} units where they really were; a cross marks a unit lost.`);
+    if (r.his) parts.push('<b style="color:#ffc046">His picture</b>: hollow squares are his contacts, with his error ellipse; a dotted line runs to where the thing really was.');
+    $('rv-legend').innerHTML = parts.join(' &nbsp; ') || 'All layers are off.';
   }
 
   /** Switch graphics preset live. */
@@ -2107,6 +2931,18 @@ async function boot() {
     game._fillBrief();
     game._wireScroll('brief-body');
     game._showScreen('screen-brief');
+  }
+  // Today's sortie, or a shared link opened with &go: straight to the briefing.
+  if (!game._handoff && !game._restored && /[?&](daily|go)\b/.test(location.search)) {
+    $('screen-menu').classList.add('hidden', 'gone');
+    game._fillBrief();
+    game._wireScroll('brief-body');
+    game._showScreen('screen-brief');
+  }
+  // "Change one thing" from a debrief: the setup screen, open on the same sea.
+  if (game._handoff && game._handoff.openSetup) {
+    game._editSpec = game._specCopy();
+    $('btn-setup').click();
   }
 
   // ?skip jumps straight into the operation. Used by the automated checks, and

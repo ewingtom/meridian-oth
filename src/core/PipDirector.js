@@ -59,6 +59,12 @@ export class PipDirector {
     this.cam = cam;
     this.world = world;
     this.enabled = true;
+    /**
+     * May the inset film this unit or weapon? Set by the game: the player's own always, anything
+     * else only while their picture holds it. Without it the inset cut to launches and hits the
+     * plot was not showing.
+     */
+    this.shown = null;
 
     this.shot = null;
     this.t = 0;
@@ -99,6 +105,7 @@ export class PipDirector {
    */
   offerLaunch(cand) {
     if (!this.enabled) return;
+    if (this.shown && !(this.shown(cand.unit) && this.shown(cand.ord))) return;
     if (this.shot && PRI[this.shot.kind] > PRI.LAUNCH) return;
     this._launchQ = this._launchQ || [];
     this._launchQ.push(cand);
@@ -132,6 +139,7 @@ export class PipDirector {
   /** An event worth filming. Returns true if it took the window. */
   offer(kind, { ord = null, unit = null, x = 0, z = 0, alt = 0, from = null, orbit0 = 0 } = {}) {
     if (!this.enabled) return false;
+    if (this.shown && ((unit && !this.shown(unit)) || (ord && !this.shown(ord)))) return false;
     const pri = PRI[kind];
     if (pri === undefined) return false;
     if (this.shot && this.t < MIN_HOLD) return false;
@@ -188,6 +196,7 @@ export class PipDirector {
       if (!o.alive || !o.acquired) continue;
       const t = o.truth;
       if (!t || !t.alive || t.isAir) continue;
+      if (this.shown && !(this.shown(o) && this.shown(t))) continue;
       if (this._seenTerminal.has(o.id ?? o)) continue;
       const r = Math.hypot(t.x - o.x, t.z - o.z);
       const ttg = r / Math.max(60, o.speed);

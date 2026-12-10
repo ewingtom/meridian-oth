@@ -1,0 +1,1330 @@
+{
+  "country": "US",
+  "category": "weapons.airdefence",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "US_AAM_AIM9X",
+      "country": "US",
+      "category": "AAM",
+      "designation": "AIM-9X Sidewinder (Block II / Block II+)",
+      "nato_name": null,
+      "display_name": "AIM-9X Block II Sidewinder",
+      "export_name": null,
+      "variants_note": "AIM-9X (Block I) entered service November 2003 as a lock-on-before-launch missile. Block II adds a one-way forward-quarter datalink and lock-on-after-launch (LOAL), allowing shots at targets the seeker cannot yet see, including limited beyond-visual-range and over-the-shoulder engagements. Block II+ appears in US budget tables as a separate, slightly dearer production line. Block III (planned 60 percent range increase, IOC 2022) was cancelled in the FY2016 budget; only its insensitive-munition warhead was kept. Also surface-launched from NASAMS and tested from the US Army Multi-Mission Launcher (not a US Navy shipboard weapon).",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 35,
+        "unit": "km",
+        "min": 16,
+        "max": 40,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-aim9",
+          "parsch-aim9",
+          "aft-aim9x"
+        ],
+        "note": "No official range is published. Airforce Technology says only that it exceeds ten miles (16 km); the Wikipedia infobox gives 1.0-35.4 km (flagged unverified); Parsch gives 40+ km (22+ nm) with a question mark. Treat as maximum aerodynamic range against a co-altitude, closing target from a fast, high launch; practical within-visual-range shots are far shorter, and the rear-hemisphere or low-altitude envelope is a fraction of this."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public AIM-9X figure. The Wikipedia AIM-9 Sidewinder infobox gives 1.0 km (0.6 mi) as the lower bound of the Sidewinder-family operational range, flagged there as unverified; it is not an AIM-9X minimum range and is not used. In the June 2017 Su-22 engagement the follow-up AMRAAM was fired from about half a mile, and the pilot thought his Sidewinder had not fuzed in time at close range."
+      },
+      "max_altitude_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure. An F-22 killed a balloon at 60,000-65,000 ft with one AIM-9X in February 2023 (launch altitude lower), which shows the high-altitude envelope is large."
+      },
+      "speed_mach": {
+        "value": 2.5,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-aim9"
+        ],
+        "note": "Family-level figure (Mach 2.5 or more) from Wikipedia; Airforce Technology describes it only as supersonic. The AIM-9X keeps the Mk 36 motor of the AIM-9M on a lower-drag airframe."
+      },
+      "flight_profile": {
+        "type": "direct intercept",
+        "note": "Short-burn boost then coast; jet-vane thrust-vector control gives very high turn rate just after launch (Wikipedia quotes 60 g), enabling high-off-boresight shots cued by the JHMCS helmet sight."
+      },
+      "guidance": {
+        "midcourse": "none in lock-on-before-launch mode; inertial with one-way datalink updates from the launch aircraft in lock-on-after-launch mode (Block II)",
+        "terminal": "IR - passive imaging infrared, 128x128 mid-wave staring focal-plane array; fire-and-forget, no illuminator and no radar emissions",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not public; depends heavily on target aspect, afterburner state, background and weather."
+        },
+        "off_boresight_deg": {
+          "value": 90,
+          "unit": "deg",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-aim9"
+          ],
+          "note": "Wikipedia reports this as a claimed, not verified, off-boresight capability."
+        },
+        "datalink": true,
+        "salvo_cooperation": "none published",
+        "note": "Cueing by JHMCS helmet sight, radar or IRST. NAVAIR acknowledged in 2013 that Block II helmetless high-off-boresight performance was below Block I (per Wikipedia). Being IR-guided it gives the target no radar warning; defeat is by flares/DIRCM, sun or cloud, and kinematics."
+      },
+      "fire_control_radar": null,
+      "quad_packed": false,
+      "warhead_kg": {
+        "value": 9.4,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "parsch-aim9",
+          "aft-aim9x",
+          "wiki-aim9"
+        ],
+        "note": "WDU-17/B annular blast-fragmentation, 20.8 lb; Airforce Technology gives 9.36 kg."
+      },
+      "warhead_type": "WDU-17/B annular blast-fragmentation with proximity fuze (carried over from AIM-9M)",
+      "launch_weight_kg": {
+        "value": 85,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "parsch-aim9",
+          "aft-aim9x"
+        ],
+        "note": "188 lb."
+      },
+      "length_m": {
+        "value": 3.02,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "parsch-aim9",
+          "aft-aim9x"
+        ],
+        "note": "Parsch 3.02 m (118.8 in); Airforce Technology \"3 m\"."
+      },
+      "diameter_m": {
+        "value": 0.127,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "parsch-aim9",
+          "aft-aim9x"
+        ]
+      },
+      "ioc_year": {
+        "value": 2003,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "aft-aim9x",
+          "parsch-aim9",
+          "wiki-aim9"
+        ],
+        "note": "November 2003 for the original AIM-9X. Block II began testing in September 2008 and was about halfway through operational test in January 2013; the Block II fleet-release date was not confirmed in the sources opened for this entry."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_FTR_FA18E",
+        "US_FTR_F35C",
+        "US_FTR_F35B",
+        "US_FTR_F15E"
+      ],
+      "notes": "Standard US short-range air-to-air missile; on the Super Hornet it lives on the two wingtip rails (the September 2024 VX-9 \"heavy air-to-air\" load was 4 AIM-174B + 3 AIM-120 + 2 AIM-9X). Airforce Technology also lists EA-18G, F-15C/E, F-16, F-22 and F-35 as carriers; the EA-18G is left out of carried_by because the EA-18G platform entry in this database does not list the weapon. On the F-35 it is an external-rail weapon (Wikipedia shows it on an F-35B outer wing pylon), so carrying it costs stealth. Combat record relevant to naval aviation: on 18 June 2017 a VFA-87 F/A-18E from USS George H.W. Bush fired a Sidewinder at a Syrian Su-22 at close range; it failed (Navy Times quotes the pilot as thinking it did not fuze in time; Wikipedia says the missile failed to track) and the kill was made with an AIM-120 from about half a mile. On 4 February 2023 a USAF F-22 destroyed a high-altitude balloon at 60,000-65,000 ft with a single AIM-9X. Raytheon had delivered 5,000 AIM-9X by June 2013. Wargame use: a short-range, all-aspect, high-off-boresight IR missile that needs no fire-control radar support and gives no RWR warning; do not model it as a reliable beyond-visual-range weapon despite the Block II datalink. Official performance (range, speed, altitude) is not published, so every kinematic figure here is a low-confidence open-source estimate.",
+      "sources": [
+        "aft-aim9x",
+        "parsch-aim9",
+        "wiki-aim9",
+        "navytimes-su22-2018",
+        "twz-fa18-heavy-aam-2024"
+      ]
+    },
+    {
+      "id": "US_AAM_AIM174",
+      "country": "US",
+      "category": "AAM",
+      "designation": "AIM-174B (SM-6 Air Launched Configuration)",
+      "nato_name": null,
+      "display_name": "AIM-174B Gunslinger (air-launched SM-6)",
+      "export_name": null,
+      "variants_note": "Air-launched derivative of the RIM-174 SM-6 (ERAM) without the Mk 72 booster. Seen as XAIM-174B / NAIM-174B (test), CATM-174B (captive) and DATM-174B (dummy, no motor or warhead). Nicknamed \"Gunslinger\" in the Naval Aviation 2025 playbook. Which SM-6 block the round is based on, and whether it keeps the anti-ship, land-attack and terminal ballistic-missile-defence modes of the ship-launched missile, is not public.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 240,
+        "unit": "km",
+        "min": 240,
+        "max": 480,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "defensepost-gunslinger-2025",
+          "wiki-aim174b",
+          "aviationist-aim174-first-2024",
+          "twz-aim174-strategy-2024"
+        ],
+        "note": "The US Navy has released no detailed performance. 130 nmi (241 km) is the figure reported by The Defense Post and described by Wikipedia as the only range the Navy has confirmed; it should be read as a floor. Analyst estimates collected by Wikipedia run 400-480 km. For scale, the ship-launched SM-6 with booster is credited with 200 nmi / about 370 km (The Aviationist; TWZ says about 230 miles), and both outlets expect the air-launched round to exceed that when released high and fast; TWZ notes published figures are deliberately understated. Maximum range applies to large, non-manoeuvring, high-altitude targets (AEW, tankers, bombers); against a manoeuvring fighter the no-escape range is much shorter and unpublished."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "max_altitude_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure for the air-launched round."
+      },
+      "speed_mach": {
+        "value": 3.5,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "aviationist-aim174-first-2024",
+          "defensepost-gunslinger-2025",
+          "wiki-aim174b"
+        ],
+        "note": "Mach 3.5 is the figure published for the ship-launched SM-6 and repeated for the AIM-174B. TWZ describes terminal velocity as near or above the hypersonic threshold; a high, supersonic launch should raise peak speed above the ship-launched case."
+      },
+      "flight_profile": {
+        "type": "boost, lofted coast, terminal dive",
+        "note": "Profile is inferred from SM-6 behaviour; not officially described for the air-launched version. Single rocket motor with no separate booster."
+      },
+      "guidance": {
+        "midcourse": "inertial with datalink updates; designed for off-board (third-party) targeting through the Navy networked fire-control architecture (NIFC-CA: E-2D, F-35, Aegis ships), per TWZ analysis",
+        "terminal": "ARH - active radar seeker derived from the AIM-120 AMRAAM (as in SM-6); the SM-6 also has a semi-active mode. No shooter illumination needed in the terminal phase.",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not public."
+        },
+        "datalink": true,
+        "salvo_cooperation": "none published",
+        "note": "Analyst inference, not an official statement: at the long end of its range the missile outreaches what the launching Super Hornet can reliably track with its own radar, so long shots depend on an E-2D, F-35 or ship holding the track. Model the weapon as only as good as the kill chain feeding it."
+      },
+      "fire_control_radar": null,
+      "quad_packed": false,
+      "warhead_kg": {
+        "value": 64,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-aim174b"
+        ],
+        "note": "140 lb blast-fragmentation warhead, the SM-6 warhead as quoted by Wikipedia. Not officially confirmed for the AIM-174B. (The Defense Post's 140 lb / 54 kg figure is labelled there as the missile weight, so it is not cited for the warhead.)"
+      },
+      "warhead_type": "blast-fragmentation with radar proximity and contact fuze (SM-6 warhead)",
+      "launch_weight_kg": {
+        "value": 857,
+        "unit": "kg",
+        "min": 830,
+        "max": 860,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "aviationist-aim174-size-2024",
+          "wiki-aim174b"
+        ],
+        "note": "Stencil on a photographed NAIM-174B reads 1,890 lb +/- 14 lb (857 kg +/- 6 kg). Wikipedia variously gives 1,830 lb (830 kg) and 1,900 lb (860 kg). More than five times the weight of an AIM-120D (356 lb)."
+      },
+      "length_m": {
+        "value": 5,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-aim174b",
+          "defensepost-gunslinger-2025"
+        ],
+        "note": "Wikipedia 16.5 ft (5.0 m); The Defense Post 16 ft. Not an official figure. (The Aviationist's eyeball comparison with the 6.4 m boosted SM-6 overstates it; the air-launched round has no booster.)"
+      },
+      "diameter_m": {
+        "value": 0.34,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-aim174b",
+          "defensepost-gunslinger-2025"
+        ],
+        "note": "13.5 in (Wikipedia); 14 in (The Defense Post)."
+      },
+      "ioc_year": {
+        "value": 2024,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "aviationist-aim174-size-2024",
+          "twz-aim174-strategy-2024",
+          "breakingdefense-aim174-2024"
+        ],
+        "note": "This is the year of first operational deployment, not a declared IOC. In early July 2024 the Navy acknowledged the missile as operationally deployed with CVW-2 (USS Carl Vinson) at RIMPAC 2024; The Aviationist (8 July 2024) called it only 'likely' at IOC, and Wikipedia gives in-service as '2021 (?)'. Test carriage dates back to at least 2018 (VX-31) and April 2021 (Aviation Week photo). No formal IOC declaration has been published; per The Aviationist (May 2025) DOT&E reported developmental test complete and operational test and live-fire still in progress."
+      },
+      "status": "limited service",
+      "carried_by": [
+        "US_FTR_FA18E"
+      ],
+      "notes": "The longest-ranged air-to-air missile the US has fielded and the first dedicated long-range Navy AAM since the AIM-54 Phoenix retired in 2004. Only the F/A-18E/F is confirmed to carry it. Carriage: underwing stations; fleet aircraft are normally seen with one per wing (two total), and a VX-9 F/A-18F was photographed in September 2024 with four captive rounds plus three AIM-120s, two AIM-9Xs, an IRST tank and ATFLIR, a load TWZ put at well over 16,000 lb. At about 857 kg a round it is a heavy, draggy store with real carrier bring-back implications. Deployment: USS Carl Vinson / CVW-2 (VFA-192, VFA-2, VFA-113) in 2024; CVW-5 / USS George Washington at Iwakuni by May 2025; USS Abraham Lincoln in Northern Edge 2025; a training round seen aboard USS George H.W. Bush in October 2025 (Wikipedia, citing Naval News and TWZ, counts four carriers). Intended targets: high-value airborne assets (AEW&C, tankers, maritime patrol, EW and ISR aircraft) and H-6 missile carriers before weapon release, i.e. pushing the carrier air wing's reach out against the PL-15/PL-17-armed PLA; TWZ considers its usefulness against agile fighters at long range uncertain. Limits: inventory is small and expensive (the ship-launched SM-6 costs over $4 million a round, and TWZ points to production constraints, since air-launched rounds draw on the same SM-6 output as ship magazines). The Missile Defense Agency has reportedly looked at the airframe as an air-launched hypersonic-defence interceptor. No combat use is known. All performance figures are open-source estimates; the Navy has deliberately published almost nothing.",
+      "sources": [
+        "twz-aim174-breaks-cover-2024",
+        "twz-aim174-strategy-2024",
+        "twz-fa18-heavy-aam-2024",
+        "aviationist-aim174-first-2024",
+        "aviationist-aim174-size-2024",
+        "aviationist-aim174-gunslinger-2025",
+        "defensepost-gunslinger-2025",
+        "breakingdefense-aim174-2024",
+        "wiki-aim174b",
+        "twz-aim260-breaks-cover-2026"
+      ]
+    },
+    {
+      "id": "US_AAM_AIM260",
+      "country": "US",
+      "category": "AAM",
+      "designation": "AIM-260A Joint Advanced Tactical Missile (JATM)",
+      "nato_name": null,
+      "display_name": "AIM-260A JATM",
+      "export_name": null,
+      "variants_note": "Joint USAF (lead) / USN programme, Lockheed Martin prime, started about 2017 in response to the Chinese PL-15. Largely a special-access programme; only the AIM-260A is known. Australia was announced in August 2026 as the first export customer (A$736 million, for RAAF F/A-18F first).",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 190,
+        "unit": "km",
+        "min": 160,
+        "max": 200,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "twz-aim260-breaks-cover-2026",
+          "aviationist-aim260-superhornet-2026",
+          "wiki-aim260"
+        ],
+        "note": "Classified. TWZ (citing Air & Space Forces Magazine): designed to reach at least 120 miles (193 km) and possibly more. The Aviationist reports a minimum threshold of 100 miles. Wikipedia infobox: at least 200 km (tagged as needing verification). All are reported minimum/threshold figures, so the true maximum is probably higher; Air & Space Forces Magazine says range is expected to be several times AMRAAM's, and Wikipedia quotes an Aviation Week editor describing a range circle roughly double AMRAAM's."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "max_altitude_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure."
+      },
+      "speed_mach": {
+        "value": 5,
+        "unit": "mach",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-aim260"
+        ],
+        "note": "Wikipedia infobox only (Mach 5), with no solid citation; TWZ and The Aviationist give no speed. Treat as speculative."
+      },
+      "flight_profile": {
+        "type": "boost, lofted coast, terminal dive",
+        "note": "Inferred. The airframe has four tail fins and no mid-body wings or strakes (low drag); TWZ assesses a highly loaded, probably dual-pulse rocket motor and thrust-vector control. It is not a ramjet (2019 statement)."
+      },
+      "guidance": {
+        "midcourse": "inertial with datalink (assumed two-way; networking and third-party targeting are expected features but details are classified)",
+        "terminal": "ARH - active radar (TWZ assesses an AESA seeker as likely; multi-mode IIR / passive RF has been speculated but is unconfirmed). No illuminator required.",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not public."
+        },
+        "datalink": true,
+        "salvo_cooperation": "cooperative engagement between networked missiles has been speculated by TWZ; nothing published",
+        "note": "Everything about the seeker is analyst inference from the programme's goals, not a declared fact."
+      },
+      "fire_control_radar": null,
+      "quad_packed": false,
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure. Wikipedia describes a high-explosive blast-fragmentation warhead; the first photographed live round carried a yellow (live HE) band."
+      },
+      "warhead_type": "high-explosive blast-fragmentation (reported)",
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure. Required to match the AIM-120 form factor so it fits F-22 and F-35 internal bays and AMRAAM stations."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure; the stated requirement is a form factor roughly matching the AIM-120, and the May 2026 photographs appear to confirm it."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure; AMRAAM-class."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not declared in any source opened. Planned for 2022; missed. In October 2025 a senior USAF official said JATM was not yet operational, citing integration problems on the F-22 and F-35, while another said the programme was going well but had missed its intended IOC; Air & Space Forces Magazine then expected it to become operational within about a year. Sources through 1 October 2026 still describe the IOC timeline as unknown."
+      },
+      "status": "in development",
+      "carried_by": [
+        "US_FTR_FA18E"
+      ],
+      "notes": "Roster name is correct. Status as of late 2026: in flight test since about 2020 with multiple live firings; first procurement money requested for FY2026 (Navy $301.9 million and USAF $368.6 million procurement per TWZ, about $670.5 million in total; for development TWZ's text says 'almost $687 million', the figure Wikipedia repeats, but TWZ's own line items, Navy RDT&E $222.8 million and USAF $425.0 million, sum to about $648 million), and The Aviationist reports requests rising from $894 million for 2026 to $2.9 billion for 2027 within a roughly $15.6 billion development-and-production plan. First public photograph of the missile was taken on 13 May 2026 at Eglin AFB on a VX-31 F/A-18F (fuselage station outboard of the right intake, live round); a RAAF F/A-18F carried an inert round at Gray Flag 2026 in September 2026. carried_by lists the F/A-18E/F because that is the Navy threshold platform and the only naval aircraft seen flying it, but fleet squadrons are not confirmed to hold the weapon: treat it as not available in a present-day (2026) scenario unless the scenario designer deliberately assumes early fielding, and as the standard long-range AAM in near-future scenarios. Planned carriers: F-22 and F/A-18E/F first, then F-35 variants, EA-18G (new in 2026 reporting), F-47, F/A-XX and Collaborative Combat Aircraft. Intended to succeed the AIM-120 and to sit below the much larger AIM-174B in the Navy's air-to-air inventory; because it fits AMRAAM stations, load-outs can be assumed one-for-one with AIM-120. Every performance figure is unofficial; the honest modelling position is: AMRAAM size, substantially more range than AIM-120D, active radar terminal homing, datalinked.",
+      "sources": [
+        "twz-aim260-meet-2019",
+        "twz-aim260-budget-2025",
+        "asfm-wilsbach-jatm-2025",
+        "twz-aim260-breaks-cover-2026",
+        "aviationist-aim260-superhornet-2026",
+        "twz-aim260-australia-2026",
+        "aviationist-aim260-raaf-2026",
+        "wiki-aim260",
+        "twz-aim174-strategy-2024"
+      ]
+    },
+    {
+      "id": "US_DECOY_NULKA",
+      "country": "US",
+      "category": "DECOY",
+      "designation": "Mk 53 Decoy Launching System (Nulka active missile decoy)",
+      "nato_name": null,
+      "display_name": "Mk 53 Nulka active decoy",
+      "export_name": "Nulka",
+      "variants_note": "Joint Australian/US system: Australia (DSTG concept; AWA Defence Industries, now BAE Systems Australia) supplies the hovering rocket vehicle, launcher and launcher interface; the US supplies the electronic (RF repeater) payload and fire control. In US service the Mk 36 SRBOC installation is modified with Nulka tubes and a Decoy Launch Processor and redesignated Mk 53. Lockheed Martin demonstrated launch of Nulka from a stand-alone ExLS launcher at Woomera in May 2012. A long-running BAE upgrade programme covers a new launch system; details of newer payloads are not in the sources opened.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "type": "active offboard decoy: broadband RF repeater on an autonomous hovering rocket",
+      "effective_against": "radar-homing anti-ship missiles in the terminal phase (seduction: presents a larger, ship-like radar return that walks the seeker off the ship). Designed to beat seekers with chaff/passive-decoy rejection. Not intended against IR/EO-guided, passive anti-radiation or command-guided weapons.",
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Stand-off distance and flight path are not public. The decoy flies away from the ship at a pre-programmed height and speed."
+      },
+      "flight_duration_s": {
+        "value": null,
+        "unit": "s",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Hover/flight endurance is not published in any source opened."
+      },
+      "guidance": {
+        "midcourse": "autonomous: pre-launch programmed flight profile, solid-state autopilot with thrust-vector control",
+        "terminal": "n/a (decoy); payload is a broadband RF repeater",
+        "datalink": false,
+        "note": "Flight programme is downloaded just before launch from the Decoy Launch Processor, which takes threat bearing and own-ship motion from the EW/combat system. Thrust and flight control allow launch in high sea states and winds, unlike chaff which drifts with the wind."
+      },
+      "launch_weight_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not given in the sources opened."
+      },
+      "length_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not given in the sources opened."
+      },
+      "diameter_m": {
+        "value": null,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not given in the sources opened."
+      },
+      "rounds_per_ship": {
+        "value": 8,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "fas-mk53"
+        ],
+        "note": "Mk 53 Mod 4 as described by FAS (1999): two Nulka tubes added to each of four Mk 137 launchers, so eight ready rounds, on ships that had the Mk 36 Mod 12. Later fits differ by class and are not documented in the sources opened; use the platform entry where it gives a count."
+      },
+      "ships_fitted": {
+        "value": 150,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "baes-nulka",
+          "wiki-nulka"
+        ],
+        "note": "BAE Systems says it is deployed on more than 150 Australian and US warships (figure dated July 2017 by Wikipedia, which adds Canada). BAE gave more than 130 ships in October 2010."
+      },
+      "rounds_produced": {
+        "value": 1400,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-nulka",
+          "baes-nulka-1000"
+        ],
+        "note": "Wikipedia: over 1,400 decoys produced, cited to a BAE Systems release of 20 October 2014, so the figure dates to 2014. BAE marked the 1,000th production round in October 2010."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not stated in the sources opened; FAS described the system as in joint development/introduction in June 1999 and BAE recorded the 12th successive annual production contract in 2010, which points to production from the late 1990s."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_CG_TICONDEROGA",
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III",
+        "US_LPD_SANANTONIO",
+        "US_LHA_AMERICA",
+        "US_FFG_CONSTELLATION",
+        "US_LCS_INDEPENDENCE"
+      ],
+      "notes": "The US Navy's primary anti-ship-missile seduction decoy. Unlike chaff it is an active emitter that holds station under rocket thrust, so it works regardless of wind, reacts quickly, can be placed where the tactical picture needs it, is not rejected by Doppler processing, and one round can deal with more than one inbound missile (FAS). It needs warning: it is launched on EW or combat-system cueing (AN/SLQ-32 / SSDS / Aegis), so a missile that is not detected, or that is not radar-homing, is unaffected. Under SEWIP Block 3 a soft-kill coordinator in the Aegis combat system schedules the onboard jammer and offboard decoys such as Nulka together. Ship fit: FAS (1999) listed DDG-51, CG-47, DD-963, LSD-41 and LPD-17 as planned fits; BAE says it is on all major US and Australian surface combatants and in 2010 said Nimitz-class carriers, then the only major ships without it, were to receive it. carried_by follows the platform files of this database; the LHA-6, FFG-62 and Independence-class LCS fits were not independently confirmed in the sources opened for this entry, and carrier/LSD fits are omitted for the same reason. Combat use: USS Mason deployed a Nulka (with two SM-2s and an ESSM) on 9 October 2016 against two cruise missiles fired from Houthi-held Yemen, both of which fell into the sea; on 15 October 2016 Mason again fired a radar decoy and the Navy reportedly credited USS Nitze's radar decoy with neutralising one of five missiles (Wikipedia, citing USNI News and others; whether hard kill, soft kill or missile failure defeated each weapon was never fully established). Physical data (mass, dimensions, hover time) are not in the open sources consulted and are left null rather than guessed. Magazine depth is small, so a designer should treat Nulka as a few high-quality seduction shots per ship rather than a sustained defence.",
+      "sources": [
+        "fas-mk53",
+        "baes-nulka",
+        "baes-nulka-1000",
+        "adm-nulka-exls-2012",
+        "wiki-nulka",
+        "wiki-uss-mason",
+        "twz-sewip-b3-capabilities-2021",
+        "fas-slq32"
+      ]
+    },
+    {
+      "id": "US_DECOY_SRBOC",
+      "country": "US",
+      "category": "DECOY",
+      "designation": "Mk 36 Super Rapid Bloom Offboard Countermeasures (SRBOC) decoy launching system with Mk 137 launchers",
+      "nato_name": null,
+      "display_name": "Mk 36 SRBOC / Mk 137 launcher",
+      "export_name": "Mk 36 SRBOC",
+      "variants_note": "Mods differ in launcher count: Mods 1 and 5 have 2 launchers (12 tubes); Mods 2, 6, 9 and 11 have 4 (24 tubes); Mods 10 and 12 have 6 (36 tubes); Mod 8 has 8 (48 tubes). Adding Nulka tubes and a Decoy Launch Processor turns a Mk 36 Mod 12 into the Mk 53, which keeps all SRBOC functions. NATO Sea Gnat rounds (Mk 214 / Mk 216) are fired from modified Mk 36 launchers.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "type": "chaff / IR: mortar-launched passive expendable decoys",
+      "effective_against": "radar-homing anti-ship missiles (chaff: Mk 182 and Mk 214 seduction, Mk 216 distraction) and IR-homing missiles (Mk 186 TORCH, Mk 245 GIANT flares) in the terminal phase; also intended to confuse hostile fire-control radars. Seekers able to discriminate chaff (FAS cites Doppler discrimination) are much less affected.",
+      "calibre_mm": {
+        "value": 130,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk36",
+          "wiki-mk36-srboc"
+        ]
+      },
+      "barrels": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk36",
+          "wiki-mk36-srboc"
+        ],
+        "note": "Tubes per Mk 137 launcher: six fixed tubes in two parallel rows, four at 45 degrees and two at 60 degrees elevation."
+      },
+      "launchers_per_ship": {
+        "value": 4,
+        "unit": "count",
+        "min": 2,
+        "max": 8,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-mk36-srboc",
+          "fas-mk53"
+        ],
+        "note": "Two on a small combatant up to eight on an aircraft carrier. Cruiser/destroyer fits with the Mk 36 Mod 12 / Mk 53 Mod 4 are described by FAS with four Mk 137 Mod 2 launchers, while Wikipedia's variant table credits Mod 12 with six; check the platform entry."
+      },
+      "ready_rounds_per_launcher_locker": {
+        "value": 35,
+        "unit": "count",
+        "min": 20,
+        "max": 35,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-mk36",
+          "wiki-mk36-srboc"
+        ],
+        "note": "FAS: each launcher has a deck locker with up to 20 Mk 5 or 35 Mk 6 rounds for quick reload, in addition to the six loaded tubes. The Wikipedia (United Defense) Mod table gives 140 ready rounds in 4 lockers for Mod 11 and 210 in 6 lockers for Mod 12, i.e. 35 per locker, so 35 is used for the surface combatants that dominate carried_by; 20 (Mk 5 locker) is kept as min. Neither source maps Mods to ship classes."
+      },
+      "muzzle_velocity_ms": {
+        "value": 75,
+        "unit": "m/s",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-mk36-srboc"
+        ],
+        "note": "Launch velocity of the decoy cartridge, per Wikipedia."
+      },
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Bloom distance and height are not given in the sources opened."
+      },
+      "rate_of_fire_rpm": {
+        "value": null,
+        "unit": "rpm",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable in the gun sense: tubes are fired singly or in patterns and reloaded by hand from the deck lockers."
+      },
+      "guidance": {
+        "midcourse": "none (unguided mortar round)",
+        "terminal": "n/a",
+        "datalink": false,
+        "note": "Controlled from the CIC master launcher control (Mk 158) or the bridge (Mk 164). The AN/SLQ-32 can fire decoys automatically on detecting a missile seeker: with the standard console the operator must authorise each launch (up to four launchers), while the Decoy Deployment Integration (DDI) console launches without operator action (up to six launchers) and takes ship speed directly."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not stated in the sources opened."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_CVN_NIMITZ",
+        "US_LHD_WASP",
+        "US_CG_TICONDEROGA",
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III",
+        "US_LPD_SANANTONIO",
+        "US_LSD_WHIDBEY",
+        "US_LCS_FREEDOM",
+        "US_LCS_INDEPENDENCE"
+      ],
+      "notes": "Baseline passive decoy system of the US surface fleet and of at least 19 navies (over 1,000 systems in use as of 2010). Rounds: Mk 182 seduction chaff; NATO Sea Gnat Mk 214 seduction and Mk 216 distraction chaff (longer range and larger payload than basic SRBOC rounds, not directly interchangeable with them); Mk 186 TORCH and Mk 245 GIANT infrared decoys. Employment is last-ditch: FAS describes use primarily against missiles that have leaked through to the terminal-defence area, and reports that SLQ-32-controlled automatic decoy deployment (DDI) proved more than 95 percent effective in 1990s testing against the threats of that period. Known limitations, as listed by FAS when explaining why Nulka was needed: chaff depends on wind, offers little freedom in where the decoy is placed, is slow to bloom relative to a fast sea-skimmer, and can be rejected by seekers with Doppler discrimination. Sea Gnat rounds foul the tubes and impose a heavy cleaning burden after firing. Because the tubes are fixed, placing the cloud correctly relative to wind and threat axis depends on tube selection and ship manoeuvre (inference from the launcher design, not a sourced statement). Power: ship 440 V supply stepped to 28 V, with 5-8 hours of battery backup. carried_by follows the platform files of this database; the two LCS variants are listed there with this id, but the sources opened for this entry do not confirm that LCS decoy launchers are Mk 137 (flagged for review). A sensible wargame treatment: a modest probability of seducing older or simpler radar/IR seekers, sharply reduced against modern discriminating seekers, limited to ready tubes per engagement, and dependent on EW warning.",
+      "sources": [
+        "fas-mk36",
+        "wiki-mk36-srboc",
+        "wiki-seagnat",
+        "fas-mk53",
+        "fas-slq32"
+      ]
+    },
+    {
+      "id": "US_ECM_SLQ32",
+      "country": "US",
+      "category": "DECOY",
+      "designation": "AN/SLQ-32(V)6 (SEWIP Block 2) / AN/SLQ-32(V)7 (SEWIP Block 3) - electronic attack function",
+      "nato_name": null,
+      "display_name": "AN/SLQ-32(V)6 / (V)7 SEWIP shipboard electronic warfare suite (electronic attack)",
+      "export_name": null,
+      "variants_note": "Legacy: (V)1 and (V)2 are receive-only; (V)3 added jammers (cruisers, destroyers, large amphibious ships); (V)4 is two (V)3 sets for carriers; (V)5 was (V)2 plus the Sidekick jammer for FFG-7 after the 1987 Stark attack. SEWIP: Block 1 sub-blocks (1B2 specific emitter identification, 1B3 high-gain high-sensitivity) plus Block 2 (new electronic-support receiver and antenna group) make the (V)6; Block 3 (Northrop Grumman) adds a new AESA electronic-attack subsystem and makes the (V)7. Block 3T is the interim AN/SLQ-59 Transportable EW Module fielded on 7th Fleet ships. A scaled-down Block 3 (reported designation SLQ-32C(V)7) was proposed for frigates and smaller ships, with no contract as of January 2022. Block 4 (EO/IR) is a proposal only.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "type": "onboard active ECM (noise and deception jamming) - soft kill; no expendables",
+      "effective_against": "radar-guided anti-ship missile seekers (deception jamming to break lock or pull the seeker off the ship) and the surveillance/targeting radars that cue them (noise jamming). No effect on IR, EO, passive anti-radiation or inertial/satnav-only terminal guidance.",
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published. Jamming effectiveness is a function of jammer power versus seeker burn-through range, not a fixed distance."
+      },
+      "aesa_arrays": {
+        "value": 16,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-sewip-b3-capabilities-2021",
+          "twz-sewip-b3-lite-2022"
+        ],
+        "note": "(V)7 / Block 3 on a DDG-51: 16 AESAs in four quadrants (two receive and two transmit per quadrant) for 360-degree coverage, housed in two large enclosures under the bridge wings; stated by the Northrop Grumman programme vice-president."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Northrop Grumman says Block 3 can engage several targets at once with narrow steered beams; no number is published. The legacy (V)3 transmitters give 360-degree coverage from two sides but far fewer simultaneous, lower-power beams."
+      },
+      "guidance": {
+        "midcourse": "n/a",
+        "terminal": "n/a",
+        "datalink": false,
+        "note": "Cued by its own electronic-support receivers (roster sensor US_ESM_SLQ32). On Aegis ships with Block 3 a soft-kill coordinator inside the combat system allocates the jammer and offboard decoys (Nulka, chaff) and deconflicts them with hard-kill weapons."
+      },
+      "ioc_year": {
+        "value": 2023,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-slq32",
+          "twz-pinckney-2023"
+        ],
+        "note": "Applies to the (V)7 / SEWIP Block 3 jammer only: year of first shipboard fielding, USS Pinckney (DDG-91) left dry dock with it in August 2023 (Wikipedia: first fielded September 2023). A formal IOC date was not found. Most jammer-equipped ships still carry the older (V)3/(V)4 transmitters under a (V)6 / SEWIP Block 2 upgrade, first installed on Arleigh Burke destroyers in 2014; the original AN/SLQ-32 reached IOC in FY1979."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_CVN_NIMITZ",
+        "US_LHD_WASP",
+        "US_CG_TICONDEROGA",
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III"
+      ],
+      "notes": "This entry is the jamming (electronic attack) side of the \"Slick-32\"; the receive side is the sensor entry US_ESM_SLQ32. The key modelling point is which ships can actually jam. (1) Ships with (V)2, or a (V)6 built on a (V)2 fit, are receive-only: they detect, identify and get a bearing on emitters and can trigger decoys, but have no onboard jammer; the platform files of this database treat the LPD-17 and LSD classes this way. (2) Ships with (V)3 / (V)4 heritage (cruisers, most destroyers, carriers, big-deck amphibious ships) have the 1970s-80s-technology jammer; SEWIP Block 2 replaced the receivers and antennas and greatly improved detection and emitter identification but, on the evidence of the sources opened, did not replace those transmitters. (3) Only (V)7 ships have the new Block 3 AESA jammer: USS Pinckney was first (2023) and the Navy planned as of early 2023 to fit about 20 Flight IIA destroyers during mid-life modernisation; Northrop Grumman expected nine full-size systems under contract by 2022; the first Flight III ship (Jack H. Lucas) was delivered with Block 2, not Block 3. The (V)7 is physically very large (developmental enclosure elements about 22 ft tall; the installation widens the forward superstructure), which is why smaller ships are not getting the full system. Block 3 is described by its maker as a soft-kill option with an effectively unlimited magazine, with wideband multi-function arrays also capable of communications and simple radar functions, an open architecture, and machine-learning waveform generation still in development as of 2021. Interim measure: from about 2013 Pacific Command urgently requested 24 AN/SLQ-59 TEWM terminal-defence jammer modules (SEWIP Block 3T), seen on 7th Fleet destroyers, cruisers and USS Ronald Reagan; a similar AN/SLQ-62 was reported for 6th Fleet. Legacy-system weaknesses recorded by FAS: noise from the jammer's travelling-wave tubes coupling back into the receivers, false emitters from superstructure reflections of own jamming, and receiver blanking by own-ship radars. 450 legacy systems were produced. Combat record: the suite is not known to have been publicly credited with a soft kill; the Stark incident (1987, a receive-only (V)2 ship hit by two Exocets) is the origin of the lesson that every escort needs a jammer. Jamming power, frequency coverage and effectiveness are classified; nothing quantitative about them is recorded here. Schema note: the weapon category list has no ECM value, so this soft-kill system is filed under DECOY with the type field stating that it is an onboard jammer. carried_by (revised December 2026) lists only classes whose jammer fit is reasonably supported: (V)4 carriers (Nimitz), (V)3 big-deck amphibious ships, cruisers and destroyers. Removed: USS America (LHA-6), which Wikipedia lists with AN/SLQ-32B(V)2, a receive-only fit; the Ford class and the Constellation-class frigate, which Wikipedia lists only as AN/SLQ-32(V)6 with no jammer confirmed, while TWZ (2022) named the frigate only as a possible SEWIP Block 3 Lite host. Treat these three classes as ESM-only (sensor entry US_ESM_SLQ32) unless a jammer fit is confirmed. Only two Constellation-class ships are now to be completed (programme cut back in November 2025, per Wikipedia).",
+      "sources": [
+        "fas-slq32",
+        "wiki-slq32",
+        "twz-slq59-2019",
+        "twz-sewip-b3-leap-2020",
+        "twz-sewip-b3-capabilities-2021",
+        "twz-sewip-b3-lite-2022",
+        "twz-pinckney-2023"
+      ]
+    },
+    {
+      "id": "US_LASER_HELIOS",
+      "country": "US",
+      "category": "CIWS",
+      "designation": "Mk 5 Mod 0 HELIOS (High Energy Laser with Integrated Optical-dazzler and Surveillance; SNLWS Increment 1) and ODIN (Optical Dazzling Interdictor, Navy)",
+      "nato_name": null,
+      "display_name": "HELIOS 60 kW-class laser / ODIN dazzler",
+      "export_name": null,
+      "variants_note": "Two different systems share this roster id. HELIOS (Lockheed Martin): 60 kW-class fibre laser with hard-kill, dazzler and surveillance functions, integrated with Aegis; one shipboard unit, on USS Preble (DDG-88), where it replaced the forward Phalanx. ODIN (developed in-house by NSWC Dahlgren): a stand-alone, low-power bolt-on dazzler with a high-power camera, soft-kill only; eight units built for Flight IIA destroyers. Earlier and separate efforts: AN/SEQ-3 LaWS (30 kW, USS Ponce 2014-2017), the 150 kW-class Northrop Grumman LWSD on USS Portland (installed 2019, disabled a UAV in May 2020, removed FY2023-24), Layered Laser Defense (defeated a subsonic cruise-missile surrogate at White Sands in February 2022; no fielding plan) and HELCAP (counter-cruise-missile laser research).",
+      "launch_platforms": [
+        "surface"
+      ],
+      "power_kw": {
+        "value": 60,
+        "unit": "kW",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "crs-r44175",
+          "seapower-helios-2022",
+          "twz-lasers-seven-ships-2020"
+        ],
+        "note": "HELIOS as installed is a 60 kW-class laser (CRS: '60 kW-class ... with growth potential to 150 kW'). Growth, not a source disagreement: Lockheed says scalable to 120 kW by adding fibre laser modules; CRS records growth potential to 150 kW. Model the installed system at 60 kW. ODIN power is undisclosed and described only as low."
+      },
+      "range_km": {
+        "value": 1.6,
+        "unit": "km",
+        "min": 1.6,
+        "max": 9.7,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "crs-r44175",
+          "wiki-helios"
+        ],
+        "note": "No HELIOS-specific range is published. CRS: shipboard high-energy lasers would generally counter targets at about one mile, perhaps eventually a few miles. Wikipedia cites up to 6 miles for multiple shots (weakly sourced). Hard-kill range is against small UAS and small boats in clear air; dazzling of EO/IR sensors is effective at longer range. Humidity, haze, salt spray, rain and fog cut all of these sharply."
+      },
+      "rate_of_fire_rpm": {
+        "value": null,
+        "unit": "rpm",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable. A laser needs seconds of dwell to damage a target and a further several seconds to slew to the next one (CRS); it engages one target at a time."
+      },
+      "calibre_mm": {
+        "value": null,
+        "unit": "mm",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable (directed-energy weapon)."
+      },
+      "cost_per_shot_usd": {
+        "value": 1.15,
+        "unit": "USD",
+        "min": 1,
+        "max": 10,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "crs-r44175"
+        ],
+        "note": "Navy estimate quoted by CRS: $1.15 per shot at 60 kW (and $9.20 at 480 kW); marginal electricity/fuel cost only."
+      },
+      "unit_cost_usd_million": {
+        "value": 100,
+        "unit": "USD million",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "crs-r44175"
+        ],
+        "note": "Navy estimate for a 60 kW-class laser at moderate production rate in limited quantity, per CRS."
+      },
+      "units_in_service": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "crs-r44175",
+          "armyrec-odin-training-2026"
+        ],
+        "note": "HELIOS: one shipboard unit (USS Preble) plus one land-based test unit; the contract carried options for up to nine production units that have not been exercised as far as the sources show. ODIN: eight units; CRS (FY2026 budget) says all eight operational in the fleet, while Army Recognition (May 2026) says seven destroyers plus one unit ashore at Point Mugu for training, transferred from USS Kidd during her overhaul."
+      },
+      "guidance": {
+        "midcourse": "n/a",
+        "terminal": "beam director with its own EO/IR tracking; HELIOS is cued by the Aegis combat system (first laser integrated with Aegis and with ship power and cooling); ODIN is a stand-alone bolt-on, not integrated with the combat system",
+        "datalink": false,
+        "note": "Line of sight only. In October 2021 land-based testing HELIOS took an Aegis track of a difficult high-speed target and engaged it."
+      },
+      "fire_control_radar": null,
+      "ioc_year": {
+        "value": 2022,
+        "unit": "year",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "crs-r44175",
+          "seapower-helios-2022"
+        ],
+        "note": "HELIOS was delivered to the Navy and installed on USS Preble in 2022 (phased delivery from March, delivered August 2022); this is an installation date, not a declared IOC. Fleet testing and sustainment ran from Q1 FY2024 to Q4 FY2025. ODIN was first installed on USS Dewey in 2019 and entered service in 2020."
+      },
+      "status": "limited service",
+      "carried_by": [
+        "US_DDG_BURKE_IIA"
+      ],
+      "notes": "Not a fleet-wide capability: one destroyer has a hard-kill laser and about seven or eight have a dazzler. HELIOS roles: destroy or disable small UAS and fast inshore attack craft, dazzle ISR sensors, and provide long-range optical surveillance, combat identification and battle-damage assessment. Lockheed has claimed on the basis of modelling that 60-120 kW could be useful against anti-ship cruise missiles, but CRS records that lethality against cruise missiles was undetermined, and CRS notes that lasers of around 600 kW could counter at least some anti-ship cruise missiles; do not credit HELIOS with anti-ship-missile hard kill. Wikipedia states Preble demonstrated HELIOS against a target drone in 2024 (the passage is tagged citation-needed there; the DOT&E FY2024 report is the likely origin, but it could not be opened for this entry). ODIN: approved in 2017 on an urgent Pacific Command request to counter surveillance drones, built by NSWC Dahlgren in about 30 months, fitted on the forward CIWS pedestal position of selected Flight IIA ships. Ships named in the sources: Dewey (DDG-105, first), Stockdale (DDG-106), Spruance (DDG-111); Wikipedia adds DDG-100 (Kidd), DDG-104 and DDG-113 as of 2023. It blinds or degrades EO/IR sensors on drones, aircraft, ships and possibly EO/IR missile seekers, and cannot destroy anything; there are no confirmed reports of combat use, including in the Red Sea. A Laser Weapon System Operator enlisted classification (NEC) took effect in February 2026 and the first formal operator course was run at Point Mugu in May 2026; ODIN remains outside a funded programme of record. Limitations that should drive any model (CRS): line of sight only; not all-weather (water vapour, salt, dust, smoke, rain and fog absorb and scatter the beam); thermal blooming is worst on a target flying straight down the beam at the ship; one target at a time, so saturable; less effective against hardened, ablative, reflective or fast-spinning targets; and it competes for scarce electrical power and cooling (Flight III has little margin). Senior officers have been openly cautious: in January 2024 Rear Adm. Fred Pyle said the Navy tends to over-promise and under-deliver on lasers, and in April 2025 Adm. James Kilby said he was not ready to commit to buying them until their effect in action was reasonably assured (both as recorded by CRS). Schema note: there is no laser category, so the entry is filed under CIWS with power_kw replacing calibre and rate of fire.",
+      "sources": [
+        "crs-r44175",
+        "seapower-helios-2022",
+        "twz-lasers-seven-ships-2020",
+        "twz-odin-2021",
+        "armyrec-odin-training-2026",
+        "wiki-helios",
+        "wiki-odin",
+        "wiki-uss-preble"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "aft-aim9x",
+      "title": "AIM-9X Sidewinder Air-to-Air Missile",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/aim-9x-sidewinder/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "parsch-aim9",
+      "title": "Raytheon (Philco/General Electric) AAM-N-7/GAR-8/AIM-9 Sidewinder",
+      "publisher": "Directory of U.S. Military Rockets and Missiles (Andreas Parsch, designation-systems.net)",
+      "url": "https://www.designation-systems.net/dusrm/m-9.html",
+      "published": "2008-07-09",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B",
+      "note": "Page last updated 2008; pre-dates Block II. Its AIM-9X range entry is marked with a question mark by the author."
+    },
+    {
+      "id": "wiki-aim9",
+      "title": "AIM-9 Sidewinder",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navytimes-su22-2018",
+      "title": "The inside story of how a US Navy pilot shot down a Syrian jet",
+      "publisher": "Navy Times",
+      "url": "https://www.navytimes.com/news/your-navy/2018/09/10/the-inside-story-of-how-a-us-navy-pilot-shot-down-a-syrian-jet/",
+      "published": "2018-09-10",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-aim174-breaks-cover-2024",
+      "title": "AIM-174 Super Hornet-Launched Variant Of SM-6 Missile Breaks Cover In Hawaii (Updated)",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/aim-174-super-hornet-launched-variant-of-sm-6-missile-breaks-cover-in-hawaii",
+      "published": "2024-07-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-aim174-strategy-2024",
+      "title": "AIM-174 Missile Brings Navy's Future Counter-China Air Combat Strategy Into Focus",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/disclosure-of-new-aim-174b-missile-brings-navys-future-air-to-air-strategy-into-focus",
+      "published": "2024-07-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-fa18-heavy-aam-2024",
+      "title": "F/A-18 Super Hornet Appears With Unprecedented Heavy Air-To-Air Missile Load",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/f-a-18-super-hornet-appears-with-unprecedented-heavy-air-to-air-missile-load",
+      "published": "2024-09-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-aim174-first-2024",
+      "title": "First Images Emerge Of U.S. Navy Super Hornet Carrying Two Air-Launched SM-6 Missiles",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2024/07/03/first-images-super-hornet-carrying-two-sm-6-missiles/",
+      "published": "2024-07-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-aim174-size-2024",
+      "title": "These Photos Provide a Size Comparison Between the New AIM-174B and AIM-120 Missiles",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2024/07/08/aim-174b-aim-120-size-comparison/",
+      "published": "2024-07-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-aim174-gunslinger-2025",
+      "title": "The AIM-174B Has Been Nicknamed 'Gunslinger'",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2025/05/14/aim-174b-gunslinger/",
+      "published": "2025-05-14",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "defensepost-gunslinger-2025",
+      "title": "US eyes Gunslinger missile for hypersonic defense (The Defense Post, Rojoef Manuel)",
+      "publisher": "The Defense Post",
+      "url": "https://thedefensepost.com/2025/06/26/us-gunslinger-hypersonic-defense/",
+      "published": "2025-06-26",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B",
+      "note": "Title paraphrased from the URL slug and page content. The article labels the 140 lb warhead figure as the missile weight, which is an error."
+    },
+    {
+      "id": "breakingdefense-aim174-2024",
+      "title": "The Navy's new air-to-air capability could set roadmap for repurposing old systems",
+      "publisher": "Breaking Defense (op-ed, Mackenzie Eaglen and Cole Spiller, AEI)",
+      "url": "https://breakingdefense.com/2024/07/the-navys-new-air-to-air-capability-could-set-roadmap-for-repurposing-old-systems/",
+      "published": "2024-07-16",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-aim174b",
+      "title": "AIM-174B",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AIM-174B",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-aim260-meet-2019",
+      "title": "Meet The AIM-260, The Air Force And Navy's Future Long-Range Air-To-Air Missile",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/28636/meet-the-aim-260-the-air-force-and-navys-future-long-range-air-to-air-missile",
+      "published": "2019-06-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-aim260-budget-2025",
+      "title": "AIM-260 Air-To-Air Missile Funding To Start Production Sought In New Budget",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/aim-260-air-to-air-missile-funding-to-start-production-sought-in-new-budget",
+      "published": "2025-06-27",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "asfm-wilsbach-jatm-2025",
+      "title": "Wilsbach Pledges Tight Coordination with Navy on AMRAAM and JATM Missile Buys",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/wilsbach-navy-amraam-jatm-missiles/",
+      "published": "2025-10-13",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-aim260-breaks-cover-2026",
+      "title": "Secretive AIM-260 Air-To-Air Missile Finally Breaks Cover",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/secretive-aim-260-air-to-air-missile-finally-breaks-cover",
+      "published": "2026-05-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-aim260-superhornet-2026",
+      "title": "First Photo Emerges Of AIM-260A JATM Missile Carried By A U.S. Navy F/A-18F Super Hornet",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2026/05/15/aim-260-jatm-on-super-hornet/",
+      "published": "2026-05-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-aim260-australia-2026",
+      "title": "Australia To Become First Foreign Operator Of AIM-260 Air-To-Air Missile",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/australia-to-become-first-foreign-operator-of-aim-260-air-to-air-missile",
+      "published": "2026-08-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "aviationist-aim260-raaf-2026",
+      "title": "RAAF F/A-18F Super Hornet Spotted with AIM-260 During Gray Flag Test Event",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2026/10/01/raaf-super-hornet-aim-260-gray-flag/",
+      "published": "2026-10-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-aim260",
+      "title": "AIM-260 JATM",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AIM-260_JATM",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-mk53",
+      "title": "MK-53 Nulka Decoy Launching System (DLS)",
+      "publisher": "Federation of American Scientists, Military Analysis Network",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/mk-53.htm",
+      "published": "1999-06-30",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "baes-nulka",
+      "title": "Nulka",
+      "publisher": "BAE Systems",
+      "url": "https://www.baesystems.com/en/product/nulka",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "baes-nulka-1000",
+      "title": "One Thousand Rounds of Applause For Nulka",
+      "publisher": "BAE Systems",
+      "url": "https://www.baesystems.com/en/article/one-thousand-rounds-of-applause-for-nulka",
+      "published": "2010-10-19",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "adm-nulka-exls-2012",
+      "title": "New launch system for Nulka from Lockheed",
+      "publisher": "Australian Defence Magazine",
+      "url": "https://www.australiandefence.com.au/news/new-launch-system-for-nulka-from-lockheed",
+      "published": "2012-06-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-nulka",
+      "title": "Nulka",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nulka",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-uss-mason",
+      "title": "USS Mason (DDG-87)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_Mason_(DDG-87)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-mk36",
+      "title": "MK 36 SRBOC Chaff and Decoy Launching System",
+      "publisher": "Federation of American Scientists, Military Analysis Network",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/mk-36.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-mk36-srboc",
+      "title": "Mark 36 SRBOC",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_36_SRBOC",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-seagnat",
+      "title": "Sea Gnat",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sea_Gnat",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-slq32",
+      "title": "AN/SLQ-32 Electronic Warfare (EW) system",
+      "publisher": "Federation of American Scientists, Military Analysis Network",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-slq-32.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B",
+      "note": "Late-1990s content (software status report dated November 1998); covers the legacy (V)1-(V)5 only."
+    },
+    {
+      "id": "wiki-slq32",
+      "title": "AN/SLQ-32 electronic warfare suite",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SLQ-32_electronic_warfare_suite",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-slq59-2019",
+      "title": "Shadowy New Electronic Warfare System Has Been Installed On U.S. Navy 7th Fleet Ships",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/29626/shadowy-new-electronic-warfare-system-has-been-installed-on-u-s-navy-7th-fleet-ships",
+      "published": "2019-08-30",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-sewip-b3-leap-2020",
+      "title": "The Navy Is About To Sail With Its Next Big Leap In Shipboard Electronic Warfare Systems",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/36880/the-navy-is-about-to-sail-with-its-next-big-leap-in-shipboard-electronic-warfare-systems",
+      "published": "2020-10-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-sewip-b3-capabilities-2021",
+      "title": "This Is What The Navy's New Shipboard Electronic Warfare System Can Actually Do",
+      "publisher": "The War Zone (interview with Northrop Grumman SEWIP Block 3 vice president Mike Meaney)",
+      "url": "https://www.twz.com/41829/this-is-what-the-navys-new-shipboard-electronic-warfare-system-can-actually-do",
+      "published": "2021-08-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-sewip-b3-lite-2022",
+      "title": "Navy's New Shipboard Electronic Warfare System Is Being Shrunk Down For Smaller Ships",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/43824/navys-new-shipboard-electronic-warfare-system-is-being-shrunk-down-for-smaller-ships",
+      "published": "2022-01-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-pinckney-2023",
+      "title": "Navy Destroyer Looks Significantly Different After Major Upgrade",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/navy-destroyer-looks-significantly-different-after-major-upgrade",
+      "published": "2023-09-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "crs-r44175",
+      "title": "Navy Shipboard Lasers: Background and Issues for Congress (R44175)",
+      "publisher": "Congressional Research Service (Ronald O'Rourke), HTML copy hosted by EveryCRSReport.com",
+      "url": "https://www.everycrsreport.com/reports/R44175.html",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A",
+      "note": "Version read included material dated through mid-2025 (FY2026 budget submission); exact version date on the mirror was ambiguous, so no published date is recorded."
+    },
+    {
+      "id": "seapower-helios-2022",
+      "title": "HELIOS Laser Weapon System Delivered for Installation on USS Preble",
+      "publisher": "Seapower Magazine (Navy League)",
+      "url": "https://seapowermagazine.org/helios-laser-weapon-system-delivered-for-installation-on-uss-preble/",
+      "published": "2022-03-31",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-lasers-seven-ships-2020",
+      "title": "Navy To Add Laser Weapons To At Least Seven More Ships In The Next Three Years",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/34663/navy-to-add-laser-weapons-to-at-least-seven-more-ships-in-the-next-three-years",
+      "published": "2020-07-08",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-odin-2021",
+      "title": "Here's Our Best Look Yet At The Navy's New Laser Dazzler System",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/41525/heres-our-best-look-yet-at-the-navys-new-laser-dazzler-system",
+      "published": "2021-07-13",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "armyrec-odin-training-2026",
+      "title": "US Navy completes ODIN laser weapon training in California",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/navy-news/2026/us-navy-completes-odin-laser-weapon-training-california",
+      "published": "2026-05-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-helios",
+      "title": "High Energy Laser with Integrated Optical-dazzler and Surveillance",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/High_Energy_Laser_with_Integrated_Optical-dazzler_and_Surveillance",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-odin",
+      "title": "Optical Dazzling Interdictor, Navy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Optical_Dazzling_Interdictor,_Navy",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-uss-preble",
+      "title": "USS Preble (DDG-88)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_Preble_(DDG-88)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

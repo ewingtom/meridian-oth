@@ -1,0 +1,2098 @@
+{
+  "country": "US",
+  "category": "sensors",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "US_RADAR_SPY1D",
+      "country": "US",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "AN/SPY-1D and AN/SPY-1D(V)",
+      "nato_name": null,
+      "display_name": "AN/SPY-1D(V) Aegis multi-function radar",
+      "technology": "PESA (passive electronically scanned array); four fixed octagonal faces in a single deckhouse, 360-degree coverage",
+      "band": "S (3-4 GHz; NATO E/F)",
+      "role": "Primary Aegis sensor on Arleigh Burke Flight I/II/IIA destroyers: volume and horizon search, automatic detection and track of air and surface targets, ballistic-missile tracking, and mid-course command uplink to Standard missiles. Terminal illumination for semi-active missiles is done by separate AN/SPG-62 illuminators.",
+      "variants_note": "SPY-1D: destroyer version of SPY-1B with all four faces in one deckhouse and the main array doubling as missile uplink (DDG-51, 1991). SPY-1D(V) \"Littoral Warfare Radar\": new track-initiation processor, coded waveforms and extra MTI waveforms for better clutter performance; operational test May 1996, low-rate production approved December 1996; introduced at sea on DDG-91 USS Pinckney. Flight I/II and Flight IIA DDG-79 to DDG-90 carry SPY-1D; DDG-91 onward (except Flight III) carry SPY-1D(V).",
+      "status": "operational",
+      "instrumented_range_km": {
+        "value": 324,
+        "unit": "km",
+        "min": 190,
+        "max": 370,
+        "note": "True performance is classified; all figures are open-source estimates. Wikipedia specification section gives 175 nmi (324 km) for the SPY-1A/B/D series and its infobox 370 km (200 nmi). CSIS says SPY-1 \"provides interceptors with track quality data to a range of around 370 km\", but its footnote traces this to a Lewis and Postol blog estimate of Aegis range against a ballistic-missile warhead target - a target-specific analyst estimate, not a published instrumented range - so the 324 km specification figure is kept as best value and 370 km as max. The commonly repeated official-style phrasing \"more than 100 nautical miles (190 km)\" is a floor, not a limit.",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-an-spy-1",
+          "csis-mt-an-spy-1",
+          "wiki-aegis-combat-system"
+        ]
+      },
+      "range_vs_targets": [
+        {
+          "target": "air target at altitude, track-quality data for SM-2 engagement (open-source estimate)",
+          "range_km": {
+            "value": 370,
+            "unit": "km",
+            "note": "CSIS cites an external estimate of about 370 km. Target RCS not specified.",
+            "confidence": "medium",
+            "estimate": true,
+            "sources": [
+              "csis-mt-an-spy-1"
+            ]
+          }
+        },
+        {
+          "target": "sea-skimming anti-ship missile",
+          "range_km": {
+            "value": 83,
+            "unit": "km",
+            "note": "Wikipedia gives 45 nmi (83 km) without stating target height or ducting conditions. Treat with caution: detection of a true sea-skimmer is governed by radar-horizon geometry from the array height, and a simulation should compute the horizon rather than use this figure.",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-an-spy-1"
+            ]
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 100,
+        "unit": "count",
+        "min": 100,
+        "max": 800,
+        "note": "The standard public phrasing is \"well over 100 targets\" (a floor). FAS says \"hundreds of targets at the same time\"; Naval Technology says \"several hundred targets\"; Wikipedia gives 200 per array, 800 total. The real track-file capacity depends on Aegis baseline and is not public.",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-aegis-combat-system",
+          "wiki-an-spy-1",
+          "navaltech-ticonderoga",
+          "fas-an-spy-1"
+        ]
+      },
+      "simultaneous_engagements": {
+        "value": 3,
+        "unit": "count",
+        "note": "Not a property of SPY-1 itself: an Arleigh Burke has three AN/SPG-62 illuminators, so three semi-active (SARH) missiles can be in terminal homing at any instant. Aegis time-shares the illuminators (illumination is needed only for the last seconds of flight, with SPY-1 providing mid-course uplink), so many more missiles can be in the air than there are illuminators. Missiles with their own active terminal seekers are not bound by illuminator count - see the weapons file for which Standard and ESSM variants those are.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-an-spg-62",
+          "navaltech-burke"
+        ]
+      },
+      "antenna": {
+        "faces": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "csis-mt-an-spy-1",
+            "fas-an-spy-1",
+            "wiki-an-spy-1"
+          ]
+        },
+        "face_width_m": {
+          "value": 3.7,
+          "unit": "m",
+          "note": "12 ft (3.7 m) octagon per face per Wikipedia.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-an-spy-1"
+          ]
+        },
+        "radiating_elements_per_face": {
+          "value": 4350,
+          "unit": "count",
+          "note": "Wikipedia: 4,350 radiators for SPY-1B (from which SPY-1D derives); 4,096 for SPY-1A.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-an-spy-1"
+          ]
+        },
+        "peak_power_kw": {
+          "value": 6000,
+          "unit": "kW",
+          "note": "Wikipedia: 6 MW in both the infobox and the specification section (\"Peak Power: 6 MW\"). Single encyclopedia source.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-an-spy-1"
+          ]
+        },
+        "average_power_kw": {
+          "value": 58,
+          "unit": "kW",
+          "note": "Wikipedia specification section (\"Average Power: 58 kW\"); not given in the infobox. Single encyclopedia source.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-an-spy-1"
+          ]
+        }
+      },
+      "units_in_service": {
+        "value": 74,
+        "unit": "count",
+        "note": "Ship-sets afloat on US destroyers: Wikipedia list (edited December 2026) shows 28 Flight I/II and 46 Flight IIA ships active, all SPY-1D or SPY-1D(V). CRS: 75 DDG-51s of all flights delivered as of 1 October 2025. CSIS (2025): 76 Aegis destroyers and 7 cruisers.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-list-arleigh-burke",
+          "crs-rl32109",
+          "csis-mt-aegis"
+        ]
+      },
+      "fitted_to": [
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA"
+      ],
+      "notes": "The backbone air-defence radar of the US surface fleet. Design points that matter in a simulation: (1) it is a passive array fed by a small number of high-power transmitters, and is markedly less sensitive than the AESA SPY-6 that replaces it - the Navy/Raytheon claim for SPY-6(V)1 is roughly 15 dB (about 30 times) more sensitivity, and the 9-module EASR is estimated to match SPY-1D(V) sensitivity; (2) the S-band arrays are supplemented at the horizon by a separate surface-search set (SPS-67) and, on later ships, the X-band SPQ-9B, which FAS says was integrated into Aegis specifically to improve capability against low-altitude threats; (3) SPY-1 provides search, track and mid-course uplink only - SARH engagements are channel-limited by the three SPG-62 illuminators; (4) reaction time is quoted by FAS as less than 10 seconds from initial detection to first missile movement; (5) per CSIS, until 2016 the radar could not run ballistic-missile defence and anti-ship cruise missile defence at the same time - simultaneous IAMD arrived with Aegis Baseline 9 and its Multi-Mission Signal Processor, so older-baseline ships tasked with BMD have degraded air defence. Raytheon builds the SPY-1D(V) transmitter; Lockheed Martin builds the radar. Replacement path: about 20 Flight IIA ships are to receive the 24-module SPY-6(V)4 and Aegis Baseline 10 under DDG MOD 2.0 (first live (V)4 test at PMRF reported August 2025); no source opened for this task confirms a completed shipboard (V)4 installation as of late 2026.",
+      "sources": [
+        "csis-mt-an-spy-1",
+        "csis-mt-aegis",
+        "fas-an-spy-1",
+        "wiki-an-spy-1",
+        "wiki-aegis-combat-system",
+        "wiki-arleigh-burke-class",
+        "wiki-list-arleigh-burke",
+        "navaltech-burke",
+        "navaltech-ticonderoga",
+        "rtx-aegis",
+        "crs-rl32109",
+        "wiki-an-spg-62",
+        "wiki-an-spy-6",
+        "breakingdefense-spy6v4-test-2025"
+      ]
+    },
+    {
+      "id": "US_RADAR_SPY1B",
+      "country": "US",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "AN/SPY-1A and AN/SPY-1B / SPY-1B(V)",
+      "nato_name": null,
+      "display_name": "AN/SPY-1B(V) Aegis multi-function radar (Ticonderoga class)",
+      "technology": "PESA (passive electronically scanned array); four fixed faces split between forward and aft deckhouses",
+      "band": "S (3-4 GHz; NATO E/F)",
+      "role": "Primary Aegis sensor of the Ticonderoga-class cruisers: volume search, automatic detect-and-track of air and surface targets, mid-course guidance uplink for Standard missiles.",
+      "variants_note": "SPY-1A: first operational version, CG-47 to CG-58 (first deployment 1983) - all of those hulls have left US service, so SPY-1A is no longer afloat in the US Navy. SPY-1B: CG-59 Princeton (1986) onward, with VLSI electronics, 7-bit phase shifters (up from 4-bit), sidelobes reduced by 15 dB, 4,350 radiators and electronics cabinets cut from 11 to 5. SPY-1B(V): moving-target-indication upgrade from 1997, retrofitted to CG-59 to CG-73. The remaining cruisers all carry SPY-1B(V).",
+      "status": "operational, class being retired",
+      "instrumented_range_km": {
+        "value": 324,
+        "unit": "km",
+        "min": 190,
+        "max": 370,
+        "note": "Open-source estimates for the SPY-1A/B/D series as a whole: 175 nmi (324 km) in the Wikipedia specification section; 370 km in its infobox and in CSIS, whose figure is footnoted to a Lewis and Postol estimate against a ballistic-missile warhead target (target-specific, so not preferred as the instrumented value); official-style floor \"more than 100 nmi (190 km)\". No variant-specific public figure for SPY-1B.",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-an-spy-1",
+          "csis-mt-an-spy-1",
+          "wiki-aegis-combat-system"
+        ]
+      },
+      "range_vs_targets": [
+        {
+          "target": "air target at altitude, track-quality data for SM-2 (open-source estimate, series-wide)",
+          "range_km": {
+            "value": 370,
+            "unit": "km",
+            "note": "CSIS-cited estimate; RCS not specified.",
+            "confidence": "medium",
+            "estimate": true,
+            "sources": [
+              "csis-mt-an-spy-1"
+            ]
+          }
+        },
+        {
+          "target": "sea-skimming anti-ship missile",
+          "range_km": {
+            "value": 83,
+            "unit": "km",
+            "note": "Wikipedia 45 nmi (83 km), conditions unstated; horizon geometry should govern in a simulation.",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-an-spy-1"
+            ]
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 100,
+        "unit": "count",
+        "min": 100,
+        "max": 800,
+        "note": "\"Well over 100 targets\" is the standard public floor; Naval Technology says \"several hundred\"; Wikipedia gives 200 per array, 800 total.",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-aegis-combat-system",
+          "wiki-an-spy-1",
+          "navaltech-ticonderoga"
+        ]
+      },
+      "simultaneous_engagements": {
+        "value": 4,
+        "unit": "count",
+        "note": "Set by the four AN/SPG-62 illuminators on a Ticonderoga: four SARH missiles in terminal homing at any instant, with time-sharing allowing more missiles in flight.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-an-spg-62",
+          "navaltech-ticonderoga"
+        ]
+      },
+      "antenna": {
+        "faces": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "csis-mt-an-spy-1",
+            "wiki-an-spy-1",
+            "fas-an-spy-1"
+          ]
+        },
+        "radiating_elements_per_face": {
+          "value": 4350,
+          "unit": "count",
+          "note": "SPY-1B per Wikipedia; SPY-1A had 4,096 radiators in 148 modules.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-an-spy-1"
+          ]
+        },
+        "peak_power_kw": {
+          "value": 6000,
+          "unit": "kW",
+          "note": "Wikipedia infobox, series-wide: 6 MW peak, 58 kW average.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-an-spy-1"
+          ]
+        }
+      },
+      "units_in_service": {
+        "value": 5,
+        "unit": "count",
+        "min": 5,
+        "max": 7,
+        "note": "Wikipedia: \"As of September 2026, five ships remain active\" - Princeton (CG-59), Robert Smalls (CG-62), Gettysburg (CG-64), Chosin (CG-65), Cape St. George (CG-71). CSIS counted 7 cruisers as of 2025. Gettysburg, Chosin and Cape St. George were extended through 2029 (Navy announcement, November 2024); the class is due to be gone by 2030.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-ticonderoga-class",
+          "csis-mt-aegis"
+        ]
+      },
+      "fitted_to": [
+        "US_CG_TICONDEROGA"
+      ],
+      "notes": "Same radar family and the same limitations as SPY-1D (passive array, S-band, separate illuminators), but split across two deckhouses (two faces forward, two aft). The cruisers pair it with the L-band AN/SPS-49 as a secondary 2D air-search set (removed from some ships during modernisation) and four SPG-62 illuminators, one more than a destroyer. Roster note: the id is labelled \"SPY-1A/B\", but SPY-1A went out of US service with the retirement of CG-47 to CG-58; model the in-service radar as SPY-1B(V). FAS records that SPY-1B(V) was installed in CG-59 and the remaining cruisers.",
+      "sources": [
+        "csis-mt-an-spy-1",
+        "csis-mt-aegis",
+        "fas-an-spy-1",
+        "wiki-an-spy-1",
+        "wiki-aegis-combat-system",
+        "wiki-ticonderoga-class",
+        "navaltech-ticonderoga",
+        "wiki-an-spg-62"
+      ]
+    },
+    {
+      "id": "US_RADAR_SPY6V1",
+      "country": "US",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "AN/SPY-6(V)1 Air and Missile Defense Radar (AMDR)",
+      "nato_name": null,
+      "display_name": "AN/SPY-6(V)1 AMDR",
+      "technology": "AESA with gallium-nitride transmit/receive modules; four fixed faces, each built from 37 Radar Modular Assemblies (each RMA a self-contained 2 ft x 2 ft x 2 ft radar block)",
+      "band": "S",
+      "role": "Primary integrated air and missile defence radar of the Arleigh Burke Flight III with Aegis Baseline 10: simultaneous ballistic-missile defence and anti-air warfare, tracking of ballistic, hypersonic and cruise missiles, aircraft and surface targets.",
+      "variants_note": "SPY-6(V)1: 4 faces x 37 RMAs (Flight III). SPY-6(V)4: 4 faces x 24 RMAs, the same radar scaled to the smaller Flight IIA deckhouse for the DDG MOD 2.0 backfit; back-end processing, cooling and power are scaled to match. (V)2 and (V)3 (9-RMA EASR) are covered under US_RADAR_SPY6V2. A 69-RMA growth version has been proposed but not ordered. The first 12 ship-sets use the existing rotating AN/SPQ-9B as the X-band horizon-search component; a new X-band radar is intended from set 13.",
+      "status": "operational (operational testing incomplete)",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public range figure. Raytheon and the Navy state only \"greater detection range, increased sensitivity and more accurate discrimination\" than legacy radars."
+      },
+      "range_vs_targets": [
+        {
+          "target": "relative to AN/SPY-1D(V): a target of half the radar cross-section at twice the distance",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Only a relative claim is public (Wikipedia, reporting the Navy/Raytheon line). No absolute detection range against any target has been released."
+          }
+        }
+      ],
+      "sensitivity_gain_db": {
+        "value": 15,
+        "unit": "dB",
+        "note": "Programme claim as reported by Wikipedia: about 15 dB more sensitive than SPY-1, also expressed as \"30 times more sensitive than AN/SPY-1D(V)\" and able to handle \"over 30 times the targets\". Only an encyclopedia source was opened for the numeric claim, hence low confidence; RTX pages confirm the qualitative claim without numbers.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-spy-6"
+        ]
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public. Described only as more than 30 times the simultaneous targets of SPY-1D(V) (Wikipedia)."
+      },
+      "simultaneous_engagements": {
+        "value": 3,
+        "unit": "count",
+        "note": "Flight III retains three AN/SPG-62 illuminators per the class-wide Wikipedia sensor list, so SARH terminal channels are unchanged from earlier Burkes; engagement capacity with active-seeker missiles is not limited by illuminators and no figure is public.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-arleigh-burke-class"
+        ]
+      },
+      "antenna": {
+        "faces": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "rtx-spy6-radars",
+            "rtx-spy6-nis",
+            "breakingdefense-spy6-2022-09"
+          ]
+        },
+        "rma_per_face": {
+          "value": 37,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "rtx-spy6-radars",
+            "rtx-spy6-nis",
+            "twz-easr-2019",
+            "breakingdefense-spy6-2022-09"
+          ]
+        },
+        "rma_edge_m": {
+          "value": 0.61,
+          "unit": "m",
+          "note": "Each RMA is a 2 ft x 2 ft x 2 ft box (about 0.6 m per side).",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "rtx-spy6-radars",
+            "twz-easr-2019"
+          ]
+        },
+        "aperture_m": {
+          "value": 4.3,
+          "unit": "m",
+          "note": "Wikipedia: the Burke deckhouse accommodates only a 14 ft (4.3 m) array; the Navy has said 20 ft (6.1 m) or more would be needed against future ballistic-missile threats.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-an-spy-6"
+          ]
+        }
+      },
+      "units_in_service": {
+        "value": 2,
+        "unit": "count",
+        "note": "USS Jack H. Lucas (DDG-125) commissioned 7 October 2023; USS Ted Stevens (DDG-128) \"was commissioned on 3 October 2026\" and is listed \"In active service\" (Wikipedia, ship article and destroyer list). The CSIS Aegis page (updated 17 September 2026) still counts only one SPY-6 destroyer in service, a snapshot that predates the Ted Stevens commissioning. Further Flight III ships (DDG-126, 129, 130, 131 ...) are launched or building with commissioning estimated 2027-2030.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-list-arleigh-burke",
+          "wiki-uss-ted-stevens",
+          "csis-mt-aegis"
+        ]
+      },
+      "fitted_to": [
+        "US_DDG_BURKE_III"
+      ],
+      "notes": "The qualitative step over SPY-1 is large: an active GaN array with far higher sensitivity, a modular build (each face is 37 self-contained RMAs sharing hardware and software with the rest of the family) and true simultaneous BMD plus air defence. Wikipedia reports that it needs about twice the electrical power of the previous radar while producing over 35 times the radar power; distributed-sensing software permitting bistatic operation between ships, and a possible electronic-attack role for the array, are reported but were not initial requirements. Honest caveats for scenario design: operational testing is not finished. DOT&E (January 2025, as quoted by CRS) said data from the March 2024 FTM-32 event were insufficient to assess Flight III operational effectiveness, that the engineering development model at the land-based test site was \"not operationally representative\", and that effectiveness, suitability and survivability assessments wait for IOT&E, expected in FY2028; GAO (via CRS) reported the AMDR initial capability date moved from August 2024 to September 2027 and that DDG-125 is targeted to be a fully tested and certified IAMD ship in FY2027. Wikipedia by contrast states Flight III reached IOC in 2024 - treat the ship as deployable but not fully proven. Raytheon production rate was quoted as one 37-RMA array per month (2022). Export: Germany selected SPY-6(V)1 for its F127 frigates in October 2025. SPY-6(V)4 backfit: about 20 Flight IIA ships planned; contract action for backfits March 2023; first live over-water test of the (V)4 at the Pacific Missile Range Facility reported August 2025; the roster has no separate id for (V)4.",
+      "sources": [
+        "rtx-spy6-radars",
+        "rtx-spy6-nis",
+        "wiki-an-spy-6",
+        "crs-rl32109",
+        "crs-rl33745",
+        "csis-mt-aegis",
+        "wiki-list-arleigh-burke",
+        "wiki-arleigh-burke-class",
+        "navaltech-burke",
+        "twz-easr-2019",
+        "breakingdefense-spy6-2022-09",
+        "breakingdefense-spy6-backfit-2022",
+        "breakingdefense-spy6-backfit-2023",
+        "breakingdefense-spy6v4-test-2025",
+        "wiki-uss-ted-stevens"
+      ]
+    },
+    {
+      "id": "US_RADAR_SPY6V2",
+      "country": "US",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "AN/SPY-6(V)2 and AN/SPY-6(V)3 Enterprise Air Surveillance Radar (EASR)",
+      "nato_name": null,
+      "display_name": "AN/SPY-6(V)2 / (V)3 EASR",
+      "technology": "GaN AESA built from 9 Radar Modular Assemblies per face. (V)2: one mechanically rotating face. (V)3: three fixed faces.",
+      "band": "S",
+      "role": "3D volume air search, ship self-defence cueing and air traffic control for carriers and amphibious ships, replacing AN/SPS-48 and AN/SPS-49; in the three-face (V)3 form it is the primary radar of the Constellation-class frigate and the volume-search radar of Ford-class carriers from CVN-79.",
+      "variants_note": "(V)2 rotator: amphibious ships (LPD-29 onward, LHA-8 onward) and Nimitz-class backfit. (V)3 fixed: CVN-79 onward and FFG-62. Both use the same RMAs and software as the destroyer radars; RTX lists air traffic control and ship self-defence as their missions (ATC on CVN only for (V)3) and does not claim ballistic-missile defence for them. The Ford-class article gives CVN-79 as SPY-6(V)3 plus SPQ-9B; the CVN-79 ship article infobox additionally lists an AN/SPY-3, so the X-band fit of CVN-79 is reported inconsistently.",
+      "status": "operational on first ships; most installations still building or in refit",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public range figure."
+      },
+      "range_vs_targets": [
+        {
+          "target": "sensitivity benchmark",
+          "range_km": {
+            "value": null,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No absolute figure. Wikipedia reports the 9-RMA EASR face is estimated to have the same sensitivity as an AN/SPY-1D(V) face - i.e. roughly destroyer-class Aegis search performance from a much smaller array."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public. EASR is described by RTX as an air-surveillance, air-traffic-control and ship-self-defence radar; on carriers and amphibious ships it feeds the Ship Self-Defense System. CRS (quoting DOT&E) notes the Constellation design has no tracker-illuminator, unlike other Aegis ships."
+      },
+      "antenna": {
+        "rma_per_face": {
+          "value": 9,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "rtx-spy6-radars",
+            "rtx-spy6-nis",
+            "twz-easr-2019",
+            "breakingdefense-spy6-2022-09"
+          ]
+        },
+        "faces_v2": {
+          "value": 1,
+          "unit": "count",
+          "note": "Single rotating face; rotation rate not public.",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "rtx-spy6-radars",
+            "twz-easr-2019"
+          ]
+        },
+        "faces_v3": {
+          "value": 3,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "rtx-spy6-radars",
+            "twz-easr-2019",
+            "breakingdefense-spy6-2022-09"
+          ]
+        }
+      },
+      "units_in_service": {
+        "value": 1,
+        "unit": "count",
+        "min": 1,
+        "max": 2,
+        "note": "Confirmed at sea: USS Richard M. McCool Jr. (LPD-29), SPY-6(V)2, commissioned 7 September 2024 - the first amphibious ship with the radar. USS John C. Stennis (CVN-74) is receiving (V)2 in place of SPS-48 and SPS-49 during a refuelling overhaul that Wikipedia expected to complete by October 2026; redelivery was not confirmed in sources opened. Not yet in service: USS Bougainville (LHA-8; fitting out, delivery July 2027), USS Harrisburg (LPD-30; launched), USS John F. Kennedy (CVN-79; (V)3, in sea trials, delivery scheduled March 2027), Constellation (FFG-62; (V)3, lead ship delivery planned April 2029).",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-uss-mccool",
+          "rtx-spy6-nis",
+          "breakingdefense-spy6-2023-01"
+        ]
+      },
+      "unit_cost_usd_million": {
+        "value": 180,
+        "unit": "USD million",
+        "note": "Wikipedia: initial per-unit EASR cost about $180 million, against about $500 million for the Dual Band Radar it replaces on Ford-class carriers.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-ford-class"
+        ]
+      },
+      "fitted_to": [
+        "US_LPD_SANANTONIO",
+        "US_CVN_NIMITZ",
+        "US_LHA_AMERICA",
+        "US_CVN_FORD",
+        "US_FFG_CONSTELLATION"
+      ],
+      "notes": "One radar family, two installations: model (V)2 as a rotating single-face 3D search radar (so its revisit is set by antenna rotation, as with the SPS-48 it replaces - a modelling inference, the rotation rate is not public) and (V)3 as a three-face fixed array with continuous 360-degree coverage. The two EASR versions are said to be 20 percent smaller than the radars they replace, and The War Zone reports EASR is capable enough to replace the L-band SPS-49 as well as the SPS-48 on ships that receive it. As of December 2026 very few hulls actually carry it: for the platform ids listed in fitted_to, only late San Antonio-class ships (LPD-29 on) are confirmed operational; on Nimitz it applies only to ships coming out of refuelling overhaul (Stennis first); America-class from LHA-8; Ford-class from CVN-79 (CVN-78 keeps the Dual Band Radar for now, and DOT&E recommends funding its replacement with the EASR configuration); Constellation-class was cut to two ships on 25 November 2025 with the lead about 12 percent complete, so FFG-62 will not be a factor before 2029. The Ford-class pairing is SPY-6(V)3 plus AN/SPQ-9B with SSDS Baseline 12; the Constellation pairing is SPY-6(V)3 with Aegis Baseline 10.",
+      "sources": [
+        "rtx-spy6-radars",
+        "rtx-spy6-nis",
+        "twz-easr-2019",
+        "breakingdefense-spy6-2022-09",
+        "breakingdefense-spy6-2023-01",
+        "breakingdefense-spy6-backfit-2023",
+        "wiki-an-spy-6",
+        "wiki-uss-mccool",
+        "wiki-uss-stennis",
+        "wiki-san-antonio-class",
+        "wiki-america-class",
+        "wiki-ford-class",
+        "wiki-constellation-class",
+        "crs-rs20643",
+        "crs-r44972",
+        "wiki-uss-jfk-cvn79"
+      ]
+    },
+    {
+      "id": "US_RADAR_SPY3",
+      "country": "US",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "AN/SPY-3 Multi-Function Radar (MFR)",
+      "nato_name": null,
+      "display_name": "AN/SPY-3 Multi-Function Radar",
+      "technology": "AESA, fixed faces (Raytheon)",
+      "band": "X (8-12 GHz)",
+      "role": "Horizon search, fire-control-quality tracking of low-observable sea-skimming missiles, and target illumination for ESSM and SM-2; on Zumwalt it also performs volume search by software modification. On CVN-78 it is the X-band half of the Dual Band Radar, paired with the S-band AN/SPY-4 Volume Search Radar.",
+      "variants_note": "Zumwalt class: SPY-3 alone. The S-band SPY-4 Volume Search Radar was deleted from DDG-1000 in June 2010 to cut cost during the Nunn-McCurdy recertification. USS Gerald R. Ford (CVN-78) is the only ship with both SPY-3 and SPY-4 integrated as the Dual Band Radar; per the Ford-class article, CVN-79 onward use SPY-6(V)3 plus SPQ-9B instead (\"DBR is replaced with AN/SPY-6(V)3 S band multifunction radar and an AN/SPQ-9B X band surface search radar\"). Sources are inconsistent: the USS John F. Kennedy (CVN-79) article infobox also lists an \"AN/SPY-3 X Band Air Search Radar\"; CVN-79 is not counted here as a SPY-3 ship.",
+      "status": "operational, four ship-sets only",
+      "instrumented_range_km": {
+        "value": 320,
+        "unit": "km",
+        "note": "Wikipedia infobox gives 200 mi (320 km) with no target or mode stated; single encyclopedia source and not corroborated by any official or manufacturer page opened. An X-band array of this size is primarily a horizon and fire-control sensor; do not treat this as a volume-search detection range.",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-an-spy-3"
+        ]
+      },
+      "range_vs_targets": [],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public. Per Wikipedia and Naval Technology the X-band array itself provides target illumination for ESSM and SM-2, so engagement channels depend on radar resource scheduling rather than on a count of separate illuminator dishes."
+      },
+      "antenna": {
+        "faces": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not stated unambiguously in the sources opened. A War Zone photo caption refers to \"the two fixed-face AN/SPY-3 antenna arrays\" fitted at one stage of construction; the installation is commonly described as three faces for 360-degree coverage, but that count was not confirmed on a page opened for this task."
+        }
+      },
+      "units_in_service": {
+        "value": 4,
+        "unit": "count",
+        "note": "Three Zumwalt-class destroyers plus CVN-78. The RTX Zumwalt page supports the three-ship class count only (it does not mention SPY-3); the radar fit rests on Wikipedia and The War Zone.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "rtx-zumwalt",
+          "wiki-an-spy-3",
+          "twz-zumwalt-radar-2020"
+        ]
+      },
+      "fitted_to": [
+        "US_DDG_ZUMWALT",
+        "US_CVN_FORD"
+      ],
+      "notes": "A capable X-band self-defence and fire-control radar asked to do a job it was not sized for. On the Zumwalts the loss of SPY-4 means SPY-3 must split its time between horizon and volume search; Wikipedia notes that when optimised for volume search its horizon search is limited, and The War Zone judged that it \"has nowhere near the performance that was supposed to come from the two radars operating in tandem\" and described the class as having only limited, localised air defence. For a simulation: treat Zumwalt as a strong short-range self-defence platform (ESSM, with SM-2 illumination supported by the radar per Wikipedia and Naval Technology) but a weak area-air-defence and long-range search platform, dependent on off-board cueing. Replacement: in 2020 the Navy was studying a backfit of an EASR (SPY-6) variant to the Zumwalts, with no decision announced at that time; no later decision was found in the sources opened. On CVN-78 the Dual Band Radar is a one-of-a-kind system: DOT&E (quoted by CRS) reported its availability declined during the FY2023 COMPTUEX with an intermittent failure, warned that availability depends on spare-parts access for the remaining life of the system, and recommended the Navy fully fund replacing it with the EASR configuration. Unit cost of the Dual Band Radar is put at about $500 million. Zumwalt underwater sensors are separate (AN/SQS-60 mid-frequency and AN/SQS-61 high-frequency hull sonars, AN/SQR-20 towed array).",
+      "sources": [
+        "wiki-an-spy-3",
+        "navaltech-zumwalt",
+        "twz-zumwalt-radar-2020",
+        "twz-zumwalt-2016",
+        "rtx-zumwalt",
+        "wiki-zumwalt-class",
+        "wiki-ford-class",
+        "wiki-uss-gerald-r-ford",
+        "crs-rs20643",
+        "wiki-uss-jfk-cvn79"
+      ]
+    },
+    {
+      "id": "US_RADAR_SPQ9B",
+      "country": "US",
+      "category": "RADAR_SURFACE_SEARCH",
+      "designation": "AN/SPQ-9B",
+      "nato_name": null,
+      "display_name": "AN/SPQ-9B horizon search and fire control radar",
+      "technology": "Mechanically rotating back-to-back slotted planar arrays under a radome; pulse-Doppler, track-while-scan; one main beam plus two look-back beams for track confirmation",
+      "band": "X (8-12 GHz; NATO I/J)",
+      "role": "High-resolution horizon search: detection and track of sea-skimming anti-ship missiles, low fliers and surface craft in clutter; gun fire control (Mk 160 gun computer / Mk 34 gun weapon system on Aegis ships; stand-alone or as the SPQ-9 replacement in the Mk 86 GFCS). Serves as the X-band component of the first twelve SPY-6(V)1 ship-sets.",
+      "variants_note": "SPQ-9A: 2D X-band surface/low-air gun fire-control radar of the Mk 86 system, 150 yd to 20 nmi, 1.2 kW, low-altitude air targets below 2,000 ft. SPQ-9B: redesigned antenna and pulse-Doppler processing adding an anti-ship-missile-defence (ASMD) air mode; first operational evaluation aboard USS Oldendorf in October 2002.",
+      "status": "operational",
+      "instrumented_range_km": {
+        "value": 37,
+        "unit": "km",
+        "note": "FAS: the ASMD air sector extends from radar minimum range to 20 nmi (37 km); surface and beacon modes are timed for 40,000 yd (36.6 km). Wikipedia gives the SPQ-9A range as 20 nm (37 km) and says the 9B \"provides twice the range compared to the SPQ-9A\", implying about 40 nmi (74 km); no source opened states 40 nmi as a figure. The FAS 20 nmi instrumented value is kept as best value; min/max span the two readings.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-an-spq-9",
+          "wiki-an-spq-9"
+        ],
+        "min": 37,
+        "max": 74
+      },
+      "min_range_km": {
+        "value": 0.137,
+        "unit": "km",
+        "note": "150 yd (137 m) is the SPQ-9A figure; the SPQ-9B minimum is not stated in sources opened.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-spq-9"
+        ]
+      },
+      "range_vs_targets": [
+        {
+          "target": "sea-skimming anti-ship missile (ASMD air mode, instrumented sector limit)",
+          "range_km": {
+            "value": 37,
+            "unit": "km",
+            "note": "Instrumented limit of the ASMD sector, not a guaranteed detection range; real detection of a sea-skimmer is bounded by the radar horizon from masthead height. FAS: the one-degree beam covers missiles up to about 500 ft altitude at about 10 nmi, with altitude coverage widening with range, and the ASMD function is aimed at targets with under 30 seconds time-to-go.",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "fas-an-spq-9"
+            ]
+          }
+        },
+        {
+          "target": "surface vessels (surface mode)",
+          "range_km": {
+            "value": 36.6,
+            "unit": "km",
+            "note": "Surface/beacon pulse repetition interval set for 40,000 yd. Surface-MTI displays targets with radial speed above 10 kn.",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "fas-an-spq-9"
+            ]
+          }
+        }
+      ],
+      "rotation_rate_rpm": {
+        "value": 30,
+        "unit": "rpm",
+        "note": "30 rpm, i.e. a 2-second revisit, with look-back beams to confirm tracks within a scan.",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-an-spq-9"
+        ]
+      },
+      "beamwidth_deg": {
+        "value": 1,
+        "unit": "deg",
+        "note": "FAS: \"one-degree beam\".",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-an-spq-9"
+        ]
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "FAS says only \"multiple targets\"; no public figure."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable in the missile sense: it cues and supports gun engagements and feeds the combat system; it does not illuminate for missiles."
+      },
+      "fitted_to": [
+        "US_CG_TICONDEROGA",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III",
+        "US_CVN_NIMITZ",
+        "US_CVN_FORD",
+        "US_LHA_AMERICA",
+        "US_LHD_WASP",
+        "US_LPD_SANANTONIO"
+      ],
+      "notes": "This is the radar that covers the weakness of the big S-band arrays at the horizon: narrow X-band beam, Doppler processing and a fast 30 rpm scan give early, clutter-resistant detection of sea-skimmers and small surface craft. It is 2D with limited elevation coverage (not a volume-search set). Fit: replaces SPQ-9A on Ticonderoga-class cruisers; replaces SPS-67 on Arleigh Burke from DDG-119 onward and is on Flight III; listed on Nimitz-class, America-class and San Antonio-class ships and on Ford-class from CVN-79 (paired with SPY-6(V)3). Wasp-class is listed among planned installations by FAS and Wikipedia but does not appear in the Wikipedia Wasp-class sensor list, so treat that fit as probable rather than confirmed. Earlier Burkes (to DDG-118) do not have it unless modernised. Manufacturer: Northrop Grumman.",
+      "sources": [
+        "fas-an-spq-9",
+        "wiki-an-spq-9",
+        "wiki-arleigh-burke-class",
+        "wiki-an-spy-6",
+        "wiki-nimitz-class",
+        "wiki-america-class",
+        "wiki-san-antonio-class",
+        "wiki-ford-class",
+        "wiki-ticonderoga-class",
+        "fas-an-spy-1"
+      ]
+    },
+    {
+      "id": "US_RADAR_SPS48",
+      "country": "US",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "AN/SPS-48E and AN/SPS-48G",
+      "nato_name": null,
+      "display_name": "AN/SPS-48E/G 3D air search radar",
+      "technology": "Frequency-scanned planar array: mechanically rotated in azimuth, stacked pencil beams steered electronically in elevation by changing transmit frequency; 3D (range, bearing, height)",
+      "band": "S (2-4 GHz; NATO E/F, 10 cm)",
+      "role": "Long-range 3D air search and height-finding for aircraft carriers and amphibious ships; primary air-picture sensor on those ships, used to direct targets for Sea Sparrow and RAM, and for air control.",
+      "variants_note": "SPS-48E (1987): twice the radiated power of the 48C, more sensitive receiver, four-stage solid-state transmitter, three power modes, 126,000 components against 280,000. SPS-48G: Radar Obsolescence, Availability Recovery (ROAR) rebuild with solid-state first and second RF stages, COTS processor, 87 percent fewer lowest-replaceable units and mean time between critical failure improved 104 percent over the E; 29 radars modernised under a $169.3 million contract, backfit 2011-2020, supportable to 2050.",
+      "status": "operational, being replaced by AN/SPY-6(V)2",
+      "instrumented_range_km": {
+        "value": 460,
+        "unit": "km",
+        "note": "Wikipedia: \"range exceeding 250 nautical miles (290 mi; 460 km)\"; the FAS page gives no range. Single encyclopedia (C) source, so confidence is low; target size not stated.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-sps-48"
+        ]
+      },
+      "max_altitude_m": {
+        "value": 30000,
+        "unit": "m",
+        "note": "100,000 ft. Elevation coverage 0-65 degrees in the infobox, 69 degrees in the text.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-sps-48"
+        ]
+      },
+      "range_vs_targets": [],
+      "rotation_rate_rpm": {
+        "value": 15,
+        "unit": "rpm",
+        "min": 7.5,
+        "max": 15,
+        "note": "7.5 or 15 rpm selectable (8-second or 4-second revisit).",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-sps-48"
+        ]
+      },
+      "average_power_kw": {
+        "value": 35,
+        "unit": "kW",
+        "note": "Wikipedia.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-sps-48"
+        ]
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public. FAS notes automatic detection and tracking of multiple air targets, with an Auxiliary Detection Processor increasing track capacity."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Search radar; does not provide engagement channels."
+      },
+      "antenna": {
+        "width_m": {
+          "value": 5.33,
+          "unit": "m",
+          "note": "17 ft by 17 ft 6 in square array, 4,500 lb (2,000 kg).",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-an-sps-48"
+          ]
+        }
+      },
+      "fitted_to": [
+        "US_CVN_NIMITZ",
+        "US_LHD_WASP",
+        "US_LHA_AMERICA",
+        "US_LPD_SANANTONIO"
+      ],
+      "notes": "The standard 3D air-search set of non-Aegis big decks for five decades. Being a rotating radar it revisits a bearing only every 4 or 8 seconds (from the rotation rates above), which a simulation should reflect in track quality against fast or manoeuvring targets compared with a fixed-face array (analyst comment), and its frequency-scan elevation steering ties beam position to frequency (FAS notes this consumes much of the band; frequency variation does give some jam resistance and addresses MTI blind speeds). FAS lists MTI for clutter and chaff, an anti-ship-missile detection emphasis under heavy ECM, and Auxiliary Detection Processor improvements for low, slow and small targets and near-land operation, with CEC (AN/USG-2) correlation. Fit: Nimitz-class (48E per the Wikipedia class list; The War Zone describes 48G), Wasp-class, America-class (48G) and San Antonio-class (48G) up to LPD-28. It is displaced by SPY-6(V)2 on LPD-29 onward, LHA-8 onward and on Nimitz-class ships as they come out of refuelling overhaul (John C. Stennis first). L3Harris is the manufacturer.",
+      "sources": [
+        "wiki-an-sps-48",
+        "fas-an-sps-48",
+        "twz-easr-2019",
+        "wiki-nimitz-class",
+        "wiki-wasp-class",
+        "wiki-america-class",
+        "wiki-san-antonio-class",
+        "wiki-uss-stennis"
+      ]
+    },
+    {
+      "id": "US_RADAR_SPS49",
+      "country": "US",
+      "category": "RADAR_AIR_SEARCH",
+      "designation": "AN/SPS-49(V) (US service variants (V)5, (V)8, A(V)1)",
+      "nato_name": null,
+      "display_name": "AN/SPS-49(V) 2D long-range air search radar",
+      "technology": "Mechanically rotating stabilised parabolic reflector; klystron transmitter; 2D (range and bearing only)",
+      "band": "L (850-942 MHz; NATO C/D)",
+      "role": "Very long-range 2D air surveillance; back-up and complement to the 3D radar on carriers and amphibious ships and (formerly) to SPY-1 on cruisers.",
+      "variants_note": "FAS lists nine configurations. (V)1: early 1970s baseline with coherent sidelobe canceller and digital MTI (FAS lists CV/CVN, CG, LHD-1, LSD-41 under it). (V)5: automatic detection and Doppler processing, New Threat Upgrade ships. The Wikipedia Nimitz-class infobox lists \"AN/SPS-49(V)5\" for the carriers, whereas FAS places CV/CVN under (V)1 - probably reflecting later upgrades, but the two sources differ. (V)7/(V)8: Aegis-cruiser versions, (V)8 with the Aegis tracker modification. A(V)1 (mid-1990s): radial-speed measurement on every target every scan and better clutter rejection; default 12 rpm with full-range detection at either rate.",
+      "status": "operational, being withdrawn",
+      "instrumented_range_km": {
+        "value": 463,
+        "unit": "km",
+        "min": 463,
+        "max": 474,
+        "note": "FAS: maximum range 250 nmi (463 km). Wikipedia: 256 nmi (474 km) for A(V)1.",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-an-sps-49",
+          "wiki-an-sps-49"
+        ]
+      },
+      "min_range_km": {
+        "value": 0.9,
+        "unit": "km",
+        "min": 0.9,
+        "max": 5.6,
+        "note": "FAS gives 0.5 nmi; Wikipedia gives 3 nmi (5.6 km) for A(V)1.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "fas-an-sps-49",
+          "wiki-an-sps-49"
+        ]
+      },
+      "max_altitude_m": {
+        "value": 45720,
+        "unit": "m",
+        "note": "150,000 ft per Wikipedia. No height-finding: the set is 2D.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-sps-49"
+        ]
+      },
+      "range_vs_targets": [
+        {
+          "target": "small fighter aircraft, long-range mode (must be high enough to be above the radar horizon)",
+          "range_km": {
+            "value": 417,
+            "unit": "km",
+            "note": "FAS: long-range mode \"detects small fighter aircraft at ranges beyond 225 nm\". This is a stated capability with no RCS or altitude given; it is only achievable against a high-altitude target.",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "fas-an-sps-49"
+            ]
+          }
+        }
+      ],
+      "rotation_rate_rpm": {
+        "value": 12,
+        "unit": "rpm",
+        "min": 6,
+        "max": 12,
+        "note": "6 rpm long-range mode, 12 rpm short-range mode.",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-an-sps-49",
+          "wiki-an-sps-49"
+        ]
+      },
+      "peak_power_kw": {
+        "value": 360,
+        "unit": "kW",
+        "min": 280,
+        "max": 360,
+        "note": "360 kW peak (280 kW specified); 12-13 kW average.",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-an-sps-49",
+          "wiki-an-sps-49"
+        ]
+      },
+      "beamwidth_deg": {
+        "value": 3.3,
+        "unit": "deg",
+        "note": "Azimuth beamwidth 3.3 degrees; elevation beamwidth 11 degrees with cosecant-squared coverage (FAS). Azimuth accuracy 0.5 degrees.",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-an-sps-49",
+          "wiki-an-sps-49"
+        ]
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Search radar; no engagement channels."
+      },
+      "antenna": {
+        "width_m": {
+          "value": 7.3,
+          "unit": "m",
+          "note": "7.3 m (24 ft) wide by 4.3 m (14.2 ft) high.",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "fas-an-sps-49",
+            "wiki-an-sps-49"
+          ]
+        }
+      },
+      "fitted_to": [
+        "US_CVN_NIMITZ",
+        "US_LHD_WASP",
+        "US_LHA_AMERICA",
+        "US_LSD_WHIDBEY",
+        "US_CG_TICONDEROGA"
+      ],
+      "notes": "A robust, long-reaching but coarse sensor: 2D only, a 3.3-degree azimuth beam and a 5- or 10-second revisit, so it provides early warning and a back-up air picture rather than fire-control-quality tracks. It operates in a different band from the S- and X-band sets it accompanies (FAS singles out operation in the 902-928 MHz portion as critical for detecting small, fast sea-skimming targets), and it offers fixed or frequency-agile operation across 48 discrete frequencies. More than 200 were built. In US service it is on the way out: Wikipedia notes it is being removed from Aegis cruisers during upgrades with no replacement, and SPY-6(V)2 EASR replaces both it and SPS-48 on ships that receive the new radar (John C. Stennis during her overhaul). Fits as listed in sources: Nimitz-class ((V)5), Wasp-class, America-class, Ticonderoga-class (removed on some ships), and LSD-41 class per FAS ((V)1) - the LSD fit was not confirmed from a current source.",
+      "sources": [
+        "fas-an-sps-49",
+        "wiki-an-sps-49",
+        "twz-easr-2019",
+        "wiki-nimitz-class",
+        "wiki-wasp-class",
+        "wiki-america-class",
+        "wiki-ticonderoga-class",
+        "wiki-uss-stennis",
+        "navaltech-ticonderoga"
+      ]
+    },
+    {
+      "id": "US_RADAR_SPS67",
+      "country": "US",
+      "category": "RADAR_SURFACE_SEARCH",
+      "designation": "AN/SPS-67(V) (with AN/SPS-73(V) navigation / surface search radar)",
+      "nato_name": null,
+      "display_name": "AN/SPS-67(V) surface search radar / AN/SPS-73(V)",
+      "technology": "Mechanically rotating 2D pulse radar with coaxial magnetron transmitter (SPS-67); SPS-73 is a separate short-range 2D surface-search/navigation set",
+      "band": "C (5.45-5.825 GHz; NATO G) for SPS-67",
+      "role": "Surface search and navigation, with a secondary capability against low-flying aircraft and anti-ship missiles; on later variants supports gun engagements. SPS-73 provides short-range surface search and navigation and backs up the bridge picture.",
+      "variants_note": "SPS-67(V)1: solid-state replacement for SPS-10 using its antenna. (V)2: improved linear-array antenna. (V)3: adds digital MTI, automatic target detection and track-while-scan - Arleigh Burke Flight I. (V)4: slotted-waveguide antenna. (V)5: more modern detection and tracking, gun-engagement support and better littoral performance - Arleigh Burke Flight II onward (and upgrades), fitted through DDG-118; from DDG-119 the X-band SPQ-9B takes its place. SPS-73(V)12: navigation/surface search on DDG-51 to DDG-86 (BridgeMaster E from DDG-87). SPS-73(V)18: the \"next-generation surface search radar\" listed for the Constellation class.",
+      "status": "operational",
+      "instrumented_range_km": {
+        "value": 104.1,
+        "unit": "km",
+        "note": "SPS-67: 56.2 nmi (104.1 km) per Wikipedia; FAS gives no range. This is the instrumented limit - detection of surface ships is bounded by the radar horizon. No range figure for SPS-73 was found in sources opened.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-sps-67"
+        ]
+      },
+      "range_vs_targets": [],
+      "rotation_rate_rpm": {
+        "value": 15,
+        "unit": "rpm",
+        "min": 15,
+        "max": 30,
+        "note": "15 or 30 rpm (SPS-67).",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-sps-67"
+        ]
+      },
+      "peak_power_kw": {
+        "value": 280,
+        "unit": "kW",
+        "note": "SPS-67, per Wikipedia, which gives \"280 kW\" without stating peak or average; peak assumed (magnetron surface-search set of this class).",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-sps-67"
+        ]
+      },
+      "beamwidth_deg": {
+        "value": 1.5,
+        "unit": "deg",
+        "note": "Azimuth 1.5 degrees; elevation beamwidth 12 degrees for (V)1, 31 degrees for (V)2/(V)3.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-sps-67"
+        ]
+      },
+      "pulse_modes": "SPS-67: long 1.0 microsecond at 750 pps, medium 0.25 microsecond at 1,200 pps, short 0.10 microsecond at 2,400 pps (FAS and Wikipedia agree on the PRFs; FAS prints the pulse-width units inconsistently).",
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not public."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable."
+      },
+      "fitted_to": [
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_LHD_WASP",
+        "US_FFG_CONSTELLATION"
+      ],
+      "notes": "A conventional magnetron surface-search radar: short pulse for navigation resolution and long pulse for range, with jitter mode and sector radiate for emission control and some ECM resistance (FAS). The (V)3/(V)5 on destroyers add MTI and automatic detection so the radar can feed the combat system and gun fire control, but it is a 2D set and its anti-ship-missile and low-flier role is described by FAS as secondary; the Navy replaced it with SPQ-9B on new destroyers from DDG-119. Fit as sourced: Arleigh Burke DDG-51 to DDG-118 (SPS-67(V)3 or (V)5), Wasp-class (one SPS-67), with the manufacturer given as DRS Technologies. The fitted_to entry for the Constellation class refers to SPS-73(V)18, not SPS-67. Roster issue: SPS-67 and SPS-73 are unrelated radars sharing one id here; the performance figures in this entry are for SPS-67 only, and no band, power or range figures for SPS-73 were found in the sources opened.",
+      "sources": [
+        "fas-an-sps-67",
+        "fas-an-sps-73",
+        "wiki-an-sps-67",
+        "wiki-arleigh-burke-class",
+        "navaltech-burke",
+        "wiki-wasp-class",
+        "wiki-constellation-class"
+      ]
+    },
+    {
+      "id": "US_RADAR_SPG62",
+      "country": "US",
+      "category": "RADAR_FIRE_CONTROL",
+      "designation": "AN/SPG-62 (Mk 99 Fire Control System)",
+      "nato_name": null,
+      "display_name": "AN/SPG-62 continuous-wave illuminator (Mk 99 FCS)",
+      "technology": "Continuous-wave illuminator; mechanically steered parabolic reflector dish. No search or autonomous track function - it is pointed by the Mk 99 fire control system using SPY-1 / SPY-6 track data.",
+      "band": "X (8-12 GHz; NATO I/J)",
+      "role": "Terminal target illumination for semi-active radar homing surface-to-air missiles (SM-2 is named by FAS) in the Aegis weapon system.",
+      "status": "operational",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public range figure. Effective illumination range is not the limiting factor in open sources; the missile kinematic range and the SPY-1 track are."
+      },
+      "range_vs_targets": [],
+      "average_power_kw": {
+        "value": 10,
+        "unit": "kW",
+        "note": "Wikipedia infobox: 10 kW average. Single encyclopedia source.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-spg-62"
+        ]
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not applicable: an illuminator, not a tracking radar."
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Per director the figure is not stated in the sources opened. Each director illuminates along one line of sight at a time; the ship-level number of simultaneous terminal illuminations is the number of directors (see per_ship), stretched by time-sharing because illumination is required only for the final seconds before intercept."
+      },
+      "per_ship": [
+        {
+          "platform_id": "US_CG_TICONDEROGA",
+          "count": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "wiki-an-spg-62",
+              "navaltech-ticonderoga"
+            ]
+          }
+        },
+        {
+          "platform_id": "US_DDG_BURKE_I",
+          "count": {
+            "value": 3,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "wiki-an-spg-62",
+              "navaltech-burke"
+            ]
+          }
+        },
+        {
+          "platform_id": "US_DDG_BURKE_IIA",
+          "count": {
+            "value": 3,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "wiki-an-spg-62",
+              "navaltech-burke"
+            ]
+          }
+        },
+        {
+          "platform_id": "US_DDG_BURKE_III",
+          "count": {
+            "value": 3,
+            "unit": "count",
+            "note": "Class-wide entry in the Wikipedia sensor list; not separately confirmed for Flight III in an official source opened.",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "wiki-arleigh-burke-class",
+              "wiki-an-spg-62"
+            ]
+          }
+        }
+      ],
+      "fitted_to": [
+        "US_CG_TICONDEROGA",
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III"
+      ],
+      "notes": "This is the engagement-channel bottleneck of legacy Aegis air defence and should be modelled explicitly. SPY-1 (or SPY-6) tracks the target and uplinks mid-course commands; an SPG-62 must then hold a continuous-wave beam on the target for the last few seconds of a semi-active missile's flight. A destroyer therefore has three, and a cruiser four, simultaneous terminal illuminations; under saturation attack Aegis schedules intercepts so that each director is time-shared, letting more missiles be in flight than there are directors, but closely spaced simultaneous arrivals on different bearings exceed the channel count. Director placement and firing-arc limits are not described in the sources opened. Missiles with active terminal seekers do not need the illuminator, which is why the weapons file should be consulted for which Standard and ESSM variants are semi-active and which are active. Raytheon is the manufacturer (and design agent for the Mk 99 FCS); first units went to sea on USS Ticonderoga in 1983. The Constellation-class frigate has no tracker-illuminator at all (DOT&E, quoted by CRS). On Zumwalt and CVN-78 the SPY-3 array is described as providing the illumination function instead.",
+      "sources": [
+        "wiki-an-spg-62",
+        "fas-an-spg-62",
+        "fas-mk-99",
+        "rtx-aegis",
+        "wiki-aegis-combat-system",
+        "navaltech-burke",
+        "navaltech-ticonderoga",
+        "wiki-arleigh-burke-class",
+        "crs-r44972",
+        "fas-an-spy-1"
+      ]
+    },
+    {
+      "id": "US_RADAR_TRS4D",
+      "country": "US",
+      "category": "RADAR_MULTIFUNCTION",
+      "designation": "Hensoldt TRS-4D rotator (AN/SPS-80) on Freedom-variant LCS; Saab Sea Giraffe AMB (AN/SPS-77(V)) on Independence-variant LCS",
+      "nato_name": null,
+      "display_name": "TRS-4D (AN/SPS-80) / Sea Giraffe AMB (AN/SPS-77) LCS air and surface search radars",
+      "technology": "TRS-4D: rotating GaN AESA, pulse-Doppler, 3D. Sea Giraffe AMB: rotating 3D agile multi-beam radar.",
+      "band": "C (NATO G) - both radars",
+      "role": "Medium-range 3D air and surface surveillance and weapon assignment for the littoral combat ships' self-defence weapons.",
+      "variants_note": "Two unrelated radars share this roster id. Freedom variant: TRS-3D/16 (AN/SPS-75) on early hulls, TRS-4D rotator (AN/SPS-80) from LCS-17 onward - 8 US sets, first installed 2019. Independence variant: Sea Giraffe AMB as AN/SPS-77(V)1 on LCS-2 and LCS-4 (both decommissioned), (V)2 on LCS-6 to LCS-22, (V)4 on LCS-24 and later. The datums at top level describe TRS-4D; Sea Giraffe figures are under alt_system.",
+      "status": "operational",
+      "instrumented_range_km": {
+        "value": 250,
+        "unit": "km",
+        "min": 180,
+        "max": 250,
+        "note": "TRS-4D rotator: 250 km instrumented (Wikipedia specification table; no Hensoldt page could be opened). Sea Giraffe AMB: 180 km instrumented (Wikipedia). Both are instrumented limits, not detection ranges.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-trs-4d"
+        ]
+      },
+      "min_range_km": {
+        "value": 0.2,
+        "unit": "km",
+        "note": "TRS-4D: less than 200 m.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-trs-4d"
+        ]
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter-type aircraft, track range (TRS-4D rotator)",
+          "range_km": {
+            "value": 100,
+            "unit": "km",
+            "note": "The Wikipedia table prints \"<100 km\" for the rotator and \"<110 km\" for the fixed-face version; the inequality sign is probably an error for \">\". Treat about 100 km as indicative only.",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-trs-4d"
+            ]
+          }
+        },
+        {
+          "target": "sea-skimming missile / small surface target at the radar horizon (TRS-4D)",
+          "range_km": {
+            "value": 14,
+            "unit": "km",
+            "note": "Stated as \"more than 14 km\" - a floor set by horizon geometry for a low mast rather than by radar power.",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-trs-4d"
+            ]
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 1000,
+        "unit": "count",
+        "note": "TRS-4D rotator: more than 1,000 targets (Wikipedia table). No track figure found for the naval Sea Giraffe AMB.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-trs-4d"
+        ]
+      },
+      "simultaneous_engagements": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No figure public. No illuminator radar is listed for either LCS variant in the sources opened; the search radar cues the ships' self-defence weapons (SeaRAM is cited for the trimaran design) through the combat system."
+      },
+      "elevation_coverage_deg": {
+        "value": 70,
+        "unit": "deg",
+        "note": "TRS-4D search -2 to +70 degrees (tracking to +90); Sea Giraffe AMB up to 70 degrees elevation.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-trs-4d",
+          "wiki-giraffe-radar"
+        ]
+      },
+      "alt_system": {
+        "designation": "Saab Sea Giraffe AMB (AN/SPS-77(V)2 / (V)4)",
+        "band": "C",
+        "instrumented_range_km": {
+          "value": 180,
+          "unit": "km",
+          "note": "Wikipedia; Saab's product page gives no range figure.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-giraffe-radar"
+          ]
+        },
+        "max_altitude_m": {
+          "value": 20000,
+          "unit": "m",
+          "note": "Coverage to 20,000 m at elevations up to 70 degrees.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-giraffe-radar"
+          ]
+        },
+        "revisit_time_s": {
+          "value": 1,
+          "unit": "s",
+          "note": "Saab: \"1-second target revisit time\" with 360-degree coverage (implying a 60 rpm antenna).",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "saab-sea-giraffe-amb"
+          ]
+        },
+        "features": "Saab lists classification and tracking of fixed-wing aircraft, moving and hovering helicopters, small UAVs, jammers and ballistic targets; a surface channel for very small targets near the water such as RIBs and periscopes; clutter maps, Doppler processing and ultra-low sidelobes.",
+        "fitted_to": [
+          "US_LCS_INDEPENDENCE"
+        ]
+      },
+      "units_in_service": {
+        "value": 25,
+        "unit": "count",
+        "note": "Hull count rather than radar-specific: Wikipedia lists 10 active Freedom-variant ships (LCS-13 and LCS-15 with TRS-3D by implication; LCS-17 to LCS-31, eight ships, with TRS-4D) and 17 active Independence-variant ships with Sea Giraffe. 25 = 8 TRS-4D + 17 Sea Giraffe.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-freedom-class",
+          "wiki-independence-class",
+          "wiki-trs-4d"
+        ]
+      },
+      "fitted_to": [
+        "US_LCS_FREEDOM",
+        "US_LCS_INDEPENDENCE"
+      ],
+      "notes": "Both are modern, fast-scanning C-band self-defence radars sized for a corvette: good against aircraft, helicopters, drones and small boats inside a few tens of kilometres, with useful sea-skimmer detection limited by low antenna height, and no long-range area-defence role. No illuminators or area-defence missiles are listed for either class in the sources opened, so the radar's job is early warning, track and cueing of self-defence weapons. For simulation: Sea Giraffe has the faster revisit (1 s, manufacturer figure); TRS-4D is the newer AESA with the larger instrumented range. Six early Freedom-variant ships (LCS-1 to LCS-11, odd numbers) and the first two Independence-variant ships have been decommissioned. Nearly all performance figures here rest on Wikipedia tables and are low confidence; the Hensoldt product page could not be opened. Roster issue: the id name suggests one system; in reality it covers TRS-3D/TRS-4D (Freedom) and Sea Giraffe AMB (Independence), and the US designation of TRS-4D is AN/SPS-80, while AN/SPS-77 is Sea Giraffe.",
+      "sources": [
+        "wiki-trs-4d",
+        "wiki-giraffe-radar",
+        "saab-sea-giraffe-amb",
+        "wiki-freedom-class",
+        "wiki-independence-class",
+        "navaltech-lcs"
+      ]
+    },
+    {
+      "id": "US_SONAR_SQS53",
+      "country": "US",
+      "category": "SONAR_HULL",
+      "designation": "AN/SQS-53C / AN/SQS-53D (hull sonar of the AN/SQQ-89 undersea warfare combat system)",
+      "nato_name": null,
+      "display_name": "AN/SQS-53C/D bow-mounted hull sonar (AN/SQQ-89A(V)15)",
+      "technology": "Large cylindrical transducer array in a bow dome; computer-controlled, fully stabilised beams; active and passive",
+      "frequency": "low end of mid-frequency: about 3 kHz active (3-4 kHz band in the SQS-26 lineage)",
+      "mode": "both",
+      "role": "Principal hull-mounted search-and-attack sonar of US cruisers and destroyers: active and passive detection, classification, localisation and tracking of submarines, feeding the SQQ-89 system and Mk 116 ASW control system for ASW weapon engagements.",
+      "variants_note": "SQS-53A: analogue original (early cruisers). SQS-53B: digital controls, AN/UYS-1 processor, integrated with SQQ-89 (CG-56 to CG-67). SQS-53C: about 50 percent smaller and lighter electronics than the 53B, higher-power wider-bandwidth transducers, mean time between failures 2,000 hours (CG-68 to CG-73 and all Arleigh Burkes). SQS-53D: 53A/B sets upgraded with COTS digital receivers. The sonar is one sensor within AN/SQQ-89, which fuses hull array, towed array and sonobuoy/helicopter data; current ships are at A(V)15 standard, in which the TB-37 Multi-Function Towed Array replaces the SQR-19.",
+      "status": "operational",
+      "detection_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public figure: no public detection-range figure exists for SQS-53C. For orientation only, see predecessor_range_km (AN/SQS-26, 18 to 64 km across direct-path, bottom-bounce and first-convergence-zone operation); that is not SQS-53C performance. Real performance depends entirely on the sound-speed profile, bottom type, sea state, ship speed and target."
+      },
+      "predecessor_range_km": {
+        "value": 18,
+        "unit": "km",
+        "min": 18,
+        "max": 64,
+        "note": "AN/SQS-26 (not SQS-53C): \"range from 18 to 64 km\", with direct path, bottom-reflected, passive and convergence-zone capabilities; 240 kW maximum output; passive around 1.5 kHz, active 3-4 kHz.",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-an-sqs-26"
+        ]
+      },
+      "active_modes": "Surface duct (direct path), bottom bounce, convergence zone (FAS). Active mode gives range and bearing; passive gives bearing.",
+      "array": {
+        "diameter_m": {
+          "value": 4.8,
+          "unit": "m",
+          "note": "Wikipedia: array diameter 4.8 m, height 1.6 m.",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-an-sqs-53"
+          ]
+        },
+        "height_m": {
+          "value": 1.6,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-an-sqs-53"
+          ]
+        }
+      },
+      "operating_frequency_khz": {
+        "value": 3,
+        "unit": "kHz",
+        "min": 3,
+        "max": 4,
+        "note": "Wikipedia gives an operating frequency of 3 kHz for SQS-53; the SQS-26 it derives from transmitted at 3-4 kHz. Source level is not given in any source opened.",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-an-sqs-53",
+          "wiki-an-sqs-26"
+        ]
+      },
+      "fitted_to": [
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III",
+        "US_CG_TICONDEROGA"
+      ],
+      "notes": "A very large, very powerful low-mid-frequency hull sonar - FAS describes high source level and wide convergence-zone annuli, and says it can detect surface ships at greater range than most radars. Employment points for a wargame (items 1-3 are general sonar-employment principles offered as analyst commentary, not statements taken from a cited page): (1) active transmission is detectable by a submarine at a multiple of the range at which the ship gets an echo, so going active gives away the ship's presence and bearing; (2) a hull array is beneath the surface layer only by the ship's draft, so a submarine below the layer is hard to hold on direct path - which is why the towed array (SQR-19, then TB-37 MFTA) and the MH-60R dipping sonar are the primary search sensors and the hull sonar is used for active prosecution and close-in localisation; (3) self-noise rises steeply with ship speed, degrading passive and active performance at high speed; (4) Wikipedia notes several Flight IIA destroyers lack a towed array (TB-37 from DDG-113), leaving the hull sonar and helicopters as their only organic ASW sensors. The sonar can be fitted with the Kingfisher small-object (mine) avoidance mode. Peacetime constraint: use of mid-frequency active sonar in training has been litigated over effects on marine mammals (Winter v. NRDC, 2008, in which the Supreme Court sided with the Navy). FAS records deficiencies found in 1998 in the SQQ-89 upgrade programme that led to a restructured, COTS-based system ((V)14 and later (V)15). Fit: all Arleigh Burke flights (SQS-53C, maker given as Edo Corporation) and the remaining Ticonderoga-class cruisers (SQS-53B/C/D within SQQ-89 up to A(V)15); Lockheed Martin is the SQQ-89 prime. Not fitted to Constellation (variable-depth sonar and towed array only), Zumwalt (SQS-60/SQS-61) or LCS.",
+      "sources": [
+        "fas-an-sqs-53",
+        "fas-an-sqq-89",
+        "wiki-an-sqs-53",
+        "wiki-an-sqs-26",
+        "wiki-an-sqq-89",
+        "navaltech-burke",
+        "wiki-arleigh-burke-class",
+        "wiki-ticonderoga-class",
+        "wiki-constellation-class",
+        "navaltech-zumwalt",
+        "wiki-winter-v-nrdc"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "crs-rl32109",
+      "title": "Navy DDG-51 and DDG-1000 Destroyer Programs: Background and Issues for Congress (RL32109)",
+      "publisher": "Congressional Research Service (hosted by EveryCRSReport)",
+      "url": "https://www.everycrsreport.com/reports/RL32109.html",
+      "published": "2025-12-05",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-rl33745",
+      "title": "Navy Aegis Ballistic Missile Defense (BMD) Program: Background and Issues for Congress (RL33745)",
+      "publisher": "Congressional Research Service (hosted by EveryCRSReport)",
+      "url": "https://www.everycrsreport.com/reports/RL33745.html",
+      "published": "2026-01-20",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-r44972",
+      "title": "Navy Constellation (FFG-62) Class Frigate Program: Background and Issues for Congress (R44972)",
+      "publisher": "Congressional Research Service (hosted by EveryCRSReport)",
+      "url": "https://www.everycrsreport.com/reports/R44972.html",
+      "published": "2026-01-20",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-rs20643",
+      "title": "Navy Ford (CVN-78) Class Aircraft Carrier Program: Background and Issues for Congress (RS20643)",
+      "publisher": "Congressional Research Service (hosted by EveryCRSReport)",
+      "url": "https://www.everycrsreport.com/reports/RS20643.html",
+      "published": "2025-12-04",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-an-spy-1",
+      "title": "AN/SPY-1 Radar",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/defsys/an-spy-1-radar/",
+      "published": "2021-06-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-aegis",
+      "title": "Aegis Ballistic Missile Defense",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/system/aegis/",
+      "published": "2026-09-17",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "rtx-spy6-radars",
+      "title": "U.S. Navy's SPY-6 Family of Radars",
+      "publisher": "RTX / Raytheon",
+      "url": "https://www.rtx.com/raytheon/what-we-do/sea/spy6-radars",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "rtx-spy6-nis",
+      "title": "U.S. Navy's SPY-6 Family of Radars (Naval Integrated Solutions page)",
+      "publisher": "RTX / Raytheon",
+      "url": "https://www.rtx.com/raytheon/what-we-do/sea/naval-integrated-solutions/spy-6",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "rtx-aegis",
+      "title": "Aegis (SPY-1D(V) transmitter and MK 99 Fire Control System)",
+      "publisher": "RTX / Raytheon",
+      "url": "https://www.rtx.com/raytheon/what-we-do/sea/aegis",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "rtx-zumwalt",
+      "title": "Zumwalt-Class Destroyer",
+      "publisher": "RTX / Raytheon",
+      "url": "https://www.rtx.com/raytheon/what-we-do/sea/zumwalt-class-destroyer",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "saab-sea-giraffe-amb",
+      "title": "Sea Giraffe AMB",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/products/sea-giraffe-amb",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "fas-an-spy-1",
+      "title": "AN/SPY-1 Radar",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-spy-1.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-an-sps-48",
+      "title": "AN/SPS-48C/E",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-sps-48.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-an-sps-49",
+      "title": "AN/SPS-49 Very Long-Range Air Surveillance Radar",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-sps-49.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-an-sps-67",
+      "title": "AN/SPS-67",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-sps-67.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-an-sps-73",
+      "title": "AN/SPS-73",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-sps-73.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-an-spq-9",
+      "title": "AN/SPQ-9 / AN/SPQ-9B Radar",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-spq-9.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-an-spg-62",
+      "title": "AN/SPG-62",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-spg-62.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-mk-99",
+      "title": "MK 99 Fire Control System",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/mk-99.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-an-sqs-53",
+      "title": "AN/SQS-53 Sonar",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-sqs-53.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-an-sqq-89",
+      "title": "AN/SQQ-89 ASW Combat System",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-sqq-89.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-burke",
+      "title": "Arleigh Burke Class (Aegis) Destroyer",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/burke/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-ticonderoga",
+      "title": "Ticonderoga Class Aegis Guided Missile Cruisers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/ticonderoga/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-zumwalt",
+      "title": "DDG 1000 Zumwalt Class Multimission Destroyer",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/dd21/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-lcs",
+      "title": "Littoral Combat Ship (LCS)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/littoral/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-easr-2019",
+      "title": "Behold The Navy's New Radar For Nimitz Class Carriers And Amphibious Assault Ships",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/29512/behold-the-navys-new-radar-for-nimitz-class-carriers-and-amphibious-assault-ships",
+      "published": "2019-08-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-zumwalt-radar-2020",
+      "title": "Navy's Troubled Stealth Destroyers May Have Radars Replaced Before Ever Sailing On A Mission",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/37082/navys-troubled-stealth-destroyers-may-have-radars-replaced-before-ever-sailing-on-a-mission",
+      "published": "2020-10-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-zumwalt-2016",
+      "title": "The Navy's New Stealth Destroyer Has Watered Down Capabilities, Questionable Future",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/5343/the-navys-new-stealth-destroyer-has-watered-down-capabilities-questionable-future",
+      "published": "2020-07-02",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-spy6v4-test-2025",
+      "title": "Navy, RTX complete first live test of SPY-6(V)4 radar",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2025/08/navy-rtx-complete-first-live-test-of-spy-6v4-radar/",
+      "published": "2025-08-26",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-spy6-backfit-2023",
+      "title": "Navy awards $619M to Raytheon for SPY-6 radar backfits for destroyers",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2023/03/navy-awards-619m-to-raytheon-for-spy-6-radar-backfits-for-destroyers/",
+      "published": "2023-03-31",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-spy6-2023-01",
+      "title": "Raytheon expects key SPY-6 contract for destroyer backfits in early 2023",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2023/01/raytheon-expects-key-spy-6-contract-for-destroyer-backfits-in-early-2023/",
+      "published": "2023-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-spy6-2022-09",
+      "title": "The Navy's newest, most advanced warships will all soon have one thing in common - the SPY-6 radar",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2022/09/the-navys-newest-most-advanced-warships-will-all-soon-have-one-thing-in-common-the-spy-6-radar/",
+      "published": "2022-09",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-spy6-backfit-2022",
+      "title": "Raytheon to start backfitting destroyers with SPY-6 radar",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2022/01/raytheon-to-start-back-fitting-destroyers-with-spy-6-radar/",
+      "published": "2022-01-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-an-spy-1",
+      "title": "AN/SPY-1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SPY-1",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-an-spy-6",
+      "title": "AN/SPY-6",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SPY-6",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-an-spy-3",
+      "title": "AN/SPY-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SPY-3",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-an-spq-9",
+      "title": "AN/SPQ-9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SPQ-9",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-an-sps-48",
+      "title": "AN/SPS-48",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SPS-48",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-an-sps-49",
+      "title": "AN/SPS-49",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SPS-49",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-an-sps-67",
+      "title": "AN/SPS-67",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SPS-67",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-an-spg-62",
+      "title": "AN/SPG-62",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SPG-62",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-an-sqs-53",
+      "title": "AN/SQS-53",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SQS-53",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-an-sqs-26",
+      "title": "AN/SQS-26",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SQS-26",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-an-sqq-89",
+      "title": "AN/SQQ-89",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SQQ-89",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-trs-4d",
+      "title": "TRS-4D",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/TRS-4D",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-giraffe-radar",
+      "title": "Giraffe radar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Giraffe_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-aegis-combat-system",
+      "title": "Aegis Combat System",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aegis_Combat_System",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-arleigh-burke-class",
+      "title": "Arleigh Burke-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-list-arleigh-burke",
+      "title": "List of Arleigh Burke-class destroyers",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Arleigh_Burke-class_destroyers",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ticonderoga-class",
+      "title": "Ticonderoga-class cruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-constellation-class",
+      "title": "Constellation-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Constellation-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-freedom-class",
+      "title": "Freedom-class littoral combat ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Freedom-class_littoral_combat_ship",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-independence-class",
+      "title": "Independence-class littoral combat ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Independence-class_littoral_combat_ship",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zumwalt-class",
+      "title": "Zumwalt-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zumwalt-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-ford-class",
+      "title": "Gerald R. Ford-class aircraft carrier",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gerald_R._Ford-class_aircraft_carrier",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-uss-gerald-r-ford",
+      "title": "USS Gerald R. Ford",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_Gerald_R._Ford",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-nimitz-class",
+      "title": "Nimitz-class aircraft carrier",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-wasp-class",
+      "title": "Wasp-class amphibious assault ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wasp-class_amphibious_assault_ship",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-america-class",
+      "title": "America-class amphibious assault ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/America-class_amphibious_assault_ship",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-san-antonio-class",
+      "title": "San Antonio-class amphibious transport dock",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/San_Antonio-class_amphibious_transport_dock",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-uss-mccool",
+      "title": "USS Richard M. McCool Jr.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_Richard_M._McCool_Jr.",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-uss-stennis",
+      "title": "USS John C. Stennis",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_John_C._Stennis",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-winter-v-nrdc",
+      "title": "Winter v. Natural Resources Defense Council",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Winter_v._Natural_Resources_Defense_Council",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-uss-ted-stevens",
+      "title": "USS Ted Stevens",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_Ted_Stevens",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-uss-jfk-cvn79",
+      "title": "USS John F. Kennedy (CVN-79)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_John_F._Kennedy_(CVN-79)",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

@@ -1,0 +1,3268 @@
+{
+  "country": "CN",
+  "category": "platforms.surface",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "CN_CV_LIAONING",
+      "country": "CN",
+      "kind": "surface",
+      "type": "CV",
+      "class_name": "Type 001",
+      "nato_name": "Kuznetsov (modified); US usage: Liaoning (CV-16)",
+      "display_name": "Type 001 Liaoning (CV-16) aircraft carrier",
+      "variant_modelled": "Liaoning as in service in 2026, after the 2018-19 and 2023-24 refits (STOBAR, J-15 air wing)",
+      "role": "China's first aircraft carrier: the unfinished Soviet Kuznetsov-class hull Varyag, bought from Ukraine in 1998 and completed in China. A short-take-off-but-arrested-recovery (ski-jump) carrier that began as the PLAN's training and development ship and is now a deployable fleet carrier providing fighter cover and limited strike for a surface action group, mostly inside and just beyond the First Island Chain.",
+      "status": {
+        "in_service": {
+          "value": 1,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153",
+            "dod-cmpr-2025"
+          ]
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153"
+          ],
+          "note": "One-off conversion. The follow-on ships are Shandong, Fujian and a fourth carrier reported under construction."
+        },
+        "first_commissioned": 2012,
+        "fleets": "Northern Theater Navy (home port Qingdao / Yuchi naval base)",
+        "note": "Commissioned 25 September 2012. DoD's 2025 report refers to 'the Northern Theater Command's Liaoning aircraft carrier'. The carrier group was declared to have reached initial operational capability in May 2018 (CRS, citing Janes). Refits at Dalian: August 2018 - January 2019 (island/flight-control changes, deck stripped and refurbished) and, per Chinese Wikipedia, March 2023 - February 2024 (weapons-elevator and deck-handling changes, adaptation for J-35). Active through 2026: western Pacific deployments reported in May-June and October 2026 (English Wikipedia, citing Japanese MoD, Reuters and USNI reporting)."
+      },
+      "hull_names": [
+        {
+          "name": "Liaoning",
+          "pennant": "16"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 304.5,
+          "unit": "m",
+          "min": 300,
+          "max": 306.4,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "csis-chinapower-shandong",
+            "wiki-liaoning",
+            "navaltech-liaoning"
+          ],
+          "note": "CSIS (from IISS Military Balance) 304.5 m; Wikipedia gives the Varyag design figure 306.4 m overall / 270 m waterline; Naval Technology rounds to 300 m."
+        },
+        "beam_m": {
+          "value": 75,
+          "unit": "m",
+          "min": 73,
+          "max": 75,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "csis-chinapower-shandong",
+            "wiki-liaoning"
+          ],
+          "note": "Maximum flight-deck width. CSIS 75 m; Wikipedia 74.4 m overall and 35 m at the waterline; Chinese Wikipedia also quotes 73 m."
+        },
+        "draft_m": {
+          "value": 10,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "zhwiki-liaoning"
+          ],
+          "note": "Original Soviet design figure as given by Chinese Wikipedia only."
+        },
+        "displacement_full_t": {
+          "value": 60000,
+          "unit": "t",
+          "min": 58900,
+          "max": 66000,
+          "confidence": "high",
+          "estimate": true,
+          "sources": [
+            "crs-rl33153",
+            "csis-chinapower-liaoning",
+            "wiki-liaoning",
+            "zhwiki-liaoning"
+          ],
+          "note": "CRS: 'estimated full load displacement of about 60,000 tons'. CSIS: roughly 60,000 metric tons (66,000 short tons). Wikipedia gives the Varyag design figures 60,900 t full load / 54,500 t normal; Chinese Wikipedia also quotes 58,900 t."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 29,
+          "unit": "kn",
+          "min": 29,
+          "max": 32,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "csis-chinapower-shandong",
+            "wiki-liaoning",
+            "zhwiki-liaoning"
+          ],
+          "note": "CSIS (Military Balance) 29 kn; the Soviet design speed quoted by Wikipedia is 32 kn and by Chinese Wikipedia 29-30 kn. Achieved speed after the rebuild is not public."
+        },
+        "cruise_speed_kn": {
+          "value": 20,
+          "unit": "kn",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "csis-chinapower-liaoning"
+          ],
+          "note": "CSIS describes a typical speed of around 20 knots and notes the Soviet-derived steam plant's history of poor design and maintenance."
+        },
+        "range_nm": {
+          "value": 8000,
+          "unit": "nm",
+          "min": 3850,
+          "max": 8000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "zhwiki-liaoning",
+            "wiki-liaoning"
+          ],
+          "note": "Soviet design figures only: 8,000 nm at 18 kn (Chinese Wikipedia) / 3,850 nm at 32 kn (English Wikipedia). No measured PLAN figure is public. (CSIS's Shandong page says Shandong is 'limited to six days at sea before refueling, which is similar to the Liaoning', unsourced; CSIS's Liaoning page gives no such figure.)"
+        },
+        "propulsion": "Conventional steam: 8 x KVG-4 oil-fired boilers, 4 x TV-12 geared steam turbines, 4 shafts, about 200,000 shp (150 MW); turbo- and diesel generators (design data for the Kuznetsov class as carried by Wikipedia; CSIS confirms conventional steam turbines with diesel generators)."
+      },
+      "crew": {
+        "value": 1960,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "csis-chinapower-shandong",
+          "wiki-liaoning"
+        ],
+        "note": "Ship's company 1,960 plus an air group of 626 (CSIS, from IISS Military Balance); Wikipedia adds 40 flag staff. Chinese Wikipedia also quotes 1,691 crew plus 620 air personnel."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "300 m-class carrier with a large conventional island, sponsons and deck park; no signature-reduction measures reported.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "No public acoustic data. Judged noisy by this database on general grounds only (large four-shaft steam-turbine ship built to 1980s Soviet-derived standards, no reported quieting measures); treat as an analyst judgement, not a sourced fact."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_346",
+          "count": 4,
+          "note": "Type 346 S-band AESA, four fixed faces on the island (CSIS; Naval Technology describes four multifunction active phased-array panels). Used here for volume air search and air control; the ship carries no area SAM for it to direct."
+        },
+        {
+          "sensor_id": "CN_RADAR_382",
+          "count": 1,
+          "note": "Type 382 3-D air/surface search radar on the mainmast (Wikipedia infobox; Naval Technology describes a 3-D air/surface search radar over the main mast)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_SAM_HHQ10",
+          "launcher": "3 x 18-cell HHQ-10 (FL-3000N) trainable launchers",
+          "mounts": 3,
+          "rounds": {
+            "value": 54,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "csis-chinapower-shandong",
+              "zhwiki-liaoning"
+            ],
+            "note": "3 launchers x 18 cells (CSIS table, citing IISS; Chinese Wikipedia). Reload stowage not public."
+          },
+          "note": "Fire-and-forget point defence; Naval Technology quotes engagement ranges of 9 km against subsonic and 6 km against supersonic targets with passive RF / imaging-IR guidance."
+        },
+        {
+          "weapon_id": "CN_CIWS_1130",
+          "launcher": "3 x H/PJ-11 Type 1130 11-barrel 30 mm mounts",
+          "mounts": 3,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Ready-use ammunition per mount is not public."
+          },
+          "note": "Three mounts per CSIS (IISS) and Chinese Wikipedia. Naval Technology's older page calls the gun 'Type 1030' and quotes 9,000 rounds per minute."
+        },
+        {
+          "weapon_id": "CN_ASW_RBU_CV",
+          "launcher": "2 x multi-barrel ASW / anti-torpedo rocket launchers on the stern quarters",
+          "mounts": 2,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Designation disputed: CSIS (IISS) lists 2 x RBU-6000; Chinese Wikipedia lists 2 x RBU-12000 (the Kuznetsov class's original UDAV-1 fit). Close-range torpedo / submarine self-defence only. Id coined here; the roster has no entry for it."
+        },
+        {
+          "weapon_id": "CN_DECOY_726",
+          "launcher": "24-tube decoy launchers (Chinese Wikipedia: 4 x 24-tube and 2 x 16-tube)",
+          "mounts": 4,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Naval Technology confirms 24-tube chaff/decoy launchers; the exact mount count comes only from Chinese Wikipedia."
+        },
+        {
+          "weapon_id": "CN_ECM_SHIP",
+          "launcher": "shipboard ESM/ECM suite",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not applicable."
+          },
+          "note": "Fit not described in detail in open sources."
+        }
+      ],
+      "vls": null,
+      "aviation": {
+        "launch_recovery": "STOBAR: bow ski-jump (14 degrees) and arresting wires; no catapults",
+        "ski_jump_deg": {
+          "value": 14,
+          "unit": "deg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "csis-chinapower-shandong",
+            "zhwiki-liaoning"
+          ]
+        },
+        "catapults": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153"
+          ],
+          "note": "CRS: Liaoning and Shandong launch fixed-wing aircraft using an upward-sloping ski ramp."
+        },
+        "hangar": 1,
+        "hangar_note": "Single hangar deck, 153 x 26 x 7.2 m per Chinese Wikipedia. The Soviet design's anti-ship missile tubes were not fitted and the space was reused for hangar or storage (Wikipedia; Naval Technology).",
+        "air_wing_total": {
+          "value": 36,
+          "unit": "count",
+          "min": 30,
+          "max": 40,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "crs-rl33153",
+            "wiki-liaoning",
+            "zhwiki-liaoning"
+          ],
+          "note": "CRS: 'can accommodate an air wing of 30 or more fixed-wing airplanes and helicopters, including 24 fighters'. A 2014 press listing carried by Wikipedia gives 36: 24 J-15, 6 Z-18F, 4 Z-18J, 2 Z-9C. Wikipedia's infobox claims '40+'."
+        },
+        "aircraft": [
+          {
+            "platform_id": "CN_FTR_J15",
+            "count": 24,
+            "note": "24 fighters per CRS and CSIS; CSIS (Military Balance) gives 18-24. Chinese Wikipedia's current listing is 20 J-15/J-35 plus 4 J-15D."
+          },
+          {
+            "platform_id": "CN_FTR_J15T",
+            "count": 0,
+            "note": "J-15T (and J-15D electronic-attack) airframes are STOBAR-compatible and, per The War Zone, have flown from the ski-jump carriers; numbers embarked are not public, so they are counted within the 24 fighters above."
+          },
+          {
+            "platform_id": "CN_FTR_J35",
+            "count": 0,
+            "note": "Not confirmed as an operational part of the air wing. A J-35 mock-up was carried in early 2024 and the 2023-24 refit reportedly adapted the ship for the type (Wikipedia / Chinese Wikipedia)."
+          },
+          {
+            "platform_id": "CN_HELO_Z18F",
+            "count": 10,
+            "note": "6 Z-18F ASW plus 4 Z-18J AEW (2014 listing carried by Wikipedia). The Z-18J is the ship's only organic airborne early warning. CSIS (IISS) gives up to 17 helicopters in total; see helicopters_total."
+          },
+          {
+            "platform_id": "CN_HELO_Z9C",
+            "count": 2,
+            "note": "Plane-guard / SAR."
+          }
+        ],
+        "note": "Air-wing figures are capacity statements, not observed deck loads. The ski-jump limits J-15 launch weight: CSIS estimates a maximum take-off weight of about 62,000 lb from Liaoning against 100,000 lb for aircraft catapulted from a Nimitz-class ship, and DoD has assessed that the ski-jump restricts J-15 range and armament. No fixed-wing AEW, tanker (other than J-15 buddy refuelling) or COD aircraft can operate from the ship.",
+        "helicopters_total": {
+          "value": 12,
+          "unit": "count",
+          "min": 12,
+          "max": 17,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-liaoning",
+            "csis-chinapower-shandong"
+          ],
+          "note": "12 = 2014 Shanghai Morning Post listing carried by English Wikipedia (6 Z-18F, 4 Z-18J, 2 Z-9C), modelled below. 17 = CSIS ChinaPower's carrier-comparison table citing IISS Military Balance ('17 Ka-28/Ka-31/Z-8S/Z-8JH/Z-8AEW helicopters'); the table layout leaves some doubt whether this line refers to Liaoning or Shandong. English Wikipedia's infobox now gives '40+' aircraft including 36 J-15, 4 Z-18 and 2 Z-9 (6 helicopters)."
+        }
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "The ship has no area-defence SAM; HHQ-10 and Type 1130 are autonomous point-defence systems. Area air defence comes from escorting Type 055 / 052D / 052C ships and the J-15 combat air patrol."
+        },
+        "note": "Self-defence only. HHQ-10 is fire-and-forget (passive RF / imaging IR), so engagements are limited by launcher count and arcs rather than by illuminator channels."
+      },
+      "notes": "Employment: Liaoning is the Northern Theater Navy's carrier. Escort compositions on record: in April 2021 it sailed with the Type 055 Nanchang (the first Type 055 carrier escort) and the Type 052Ds Chengdu and Taiyuan; in December 2025 it drilled near Okinawa with three destroyers; a Type 054B frigate joined the group for the first time in May 2026 (The Diplomat, via Wikipedia). Tempo data for wargame calibration: the Japanese Joint Staff counted over 300 fixed- and rotary-wing sorties during 3-15 May 2022; in June 2025 Liaoning and Shandong operated simultaneously beyond the First Island Chain for the first time, with Liaoning passing between Minamitorishima and Iwo Jima on 7 June and logging an estimated 550 take-offs and landings by 17 June; a Naval News headline puts the two carriers' combined total for that deployment at about 1,120 flight operations. Those figures count helicopters and both launch and recovery events, so real fighter sortie generation is well below Western CATOBAR norms. DoD records the first dual-carrier training with Shandong in October 2024 and Liaoning's participation in JOINT SWORD-2024B around Taiwan. In December 2025 J-15s from Liaoning directed fire-control radar at Japanese F-15Js near Okinawa. Limitations: STOBAR launch restricts J-15 fuel and weapon load; AEW is helicopter-borne (Z-18J) only; the ageing Soviet-pattern steam plant has a history of problems (a steam burst caused a loss of power on trials in 2014) and CSIS credits only about 20 kn as typical; the carrier has no long-range SAM and depends entirely on escorts for area air defence and ASW screening. CRS judges PLA carriers would be highly vulnerable against US naval and air forces but useful for operations against lesser opponents and for coercive presence. With Fujian in service Liaoning is best modelled as a second-line fleet carrier and training deck rather than a first-line strike carrier (analyst judgement).",
+      "sources": [
+        "crs-rl33153",
+        "dod-cmpr-2025",
+        "csis-chinapower-liaoning",
+        "csis-chinapower-shandong",
+        "navaltech-liaoning",
+        "twz-fujian-catapult-ops-2025",
+        "navalnews-carrier-flightops-2025",
+        "wiki-liaoning",
+        "zhwiki-liaoning",
+        "wiki-type730",
+        "wiki-hq10"
+      ]
+    },
+    {
+      "id": "CN_CV_SHANDONG",
+      "country": "CN",
+      "kind": "surface",
+      "type": "CV",
+      "class_name": "Type 002",
+      "nato_name": "No separate NATO class name; US usage: Shandong (CV-17). Formerly referred to as Type 001A.",
+      "display_name": "Type 002 Shandong (CV-17) aircraft carrier",
+      "variant_modelled": "Shandong as in service in 2026 (STOBAR, J-15 air wing)",
+      "role": "China's first domestically built carrier: an improved repeat of the Liaoning (Kuznetsov-derived) design built at Dalian, with a smaller island, a 12-degree ski-jump and more hangar and deck-park space. The Southern Theater Navy's carrier, used for South China Sea presence, Taiwan-contingency drills east of the island and Philippine Sea deployments.",
+      "status": {
+        "in_service": {
+          "value": 1,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153",
+            "dod-cmpr-2025"
+          ]
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153"
+          ],
+          "note": "No further ski-jump carriers; the next ship (Fujian) moved to catapults."
+        },
+        "first_commissioned": 2019,
+        "fleets": "Southern Theater Navy (Sanya / Yulin naval base, Hainan)",
+        "note": "Construction began November 2013 (CSIS); launched 26 April 2017; commissioned 17 December 2019 at Sanya. DoD's 2025 report lists an aircraft carrier among Southern Theater Command units. Wikipedia reports a November 2023 northbound Taiwan Strait transit, possibly for maintenance at Dalian (unconfirmed), and a port visit to Hong Kong on 3-7 July 2025."
+      },
+      "hull_names": [
+        {
+          "name": "Shandong",
+          "pennant": "17"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 304.5,
+          "unit": "m",
+          "min": 304.5,
+          "max": 305,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "csis-chinapower-shandong",
+            "wiki-shandong"
+          ],
+          "note": "CSIS table 304.5 m (same as Liaoning); Wikipedia about 305 m, flagged there as unsourced. No official figure."
+        },
+        "beam_m": {
+          "value": 75,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "csis-chinapower-shandong",
+            "wiki-shandong"
+          ],
+          "note": "Maximum flight-deck width."
+        },
+        "draft_m": {
+          "value": null,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure; presumably close to Liaoning's."
+        },
+        "displacement_full_t": {
+          "value": 66000,
+          "unit": "t",
+          "min": 60000,
+          "max": 70000,
+          "confidence": "high",
+          "estimate": true,
+          "sources": [
+            "crs-rl33153",
+            "csis-chinapower-fujian",
+            "csis-chinapower-shandong",
+            "wiki-shandong"
+          ],
+          "note": "CRS: 'displacement is estimated at about 66,000 tons'; CSIS 66,000 t (table: 66,000-70,000). Wikipedia infobox 60,000-70,000 t full load."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 31,
+          "unit": "kn",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "csis-chinapower-shandong",
+            "wiki-shandong"
+          ],
+          "note": "CSIS lists 31 kn as 'expected'; Wikipedia 31 kn. Not a measured figure."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "range_nm": {
+          "value": null,
+          "unit": "nm",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "csis-chinapower-shandong"
+          ],
+          "note": "No public range figure. CSIS's Shandong page states the ship is 'limited to six days at sea before refueling, which is similar to the Liaoning' (no source given by CSIS)."
+        },
+        "propulsion": "Conventional steam turbines with oil-fired boilers, 4 shafts, derived from Liaoning's plant; diesel generators (CSIS; Wikipedia)."
+      },
+      "crew": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published (CSIS lists it as to be determined). Liaoning's 1,960 + 626 air group is the nearest guide."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "300 m-class carrier; island about 10 percent smaller than Liaoning's (CSIS) but no signature-reduction design reported.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "No public acoustic data. Judged noisy by this database on general grounds only (large four-shaft steam-turbine ship built to 1980s Soviet-derived standards, no reported quieting measures); treat as an analyst judgement, not a sourced fact."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_346A",
+          "count": 4,
+          "note": "Type 346A S-band AESA on the island (CSIS; Wikipedia). Four fixed faces assumed from imagery-based descriptions; the count is not separately stated in the sources opened."
+        },
+        {
+          "sensor_id": "CN_RADAR_382",
+          "count": 1,
+          "note": "Type 382 3-D search radar (Wikipedia infobox)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_SAM_HHQ10",
+          "launcher": "3 x 18-cell HHQ-10 launchers",
+          "mounts": 3,
+          "rounds": {
+            "value": 54,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-shandong"
+            ],
+            "note": "3 x 18 cells per Wikipedia; CSIS only says the armament is 'likely similar' to Liaoning's 3 x 18-cell fit. Universally reported but only an encyclopedia page stating it was opened in this pass."
+          },
+          "note": "Point defence, fire-and-forget."
+        },
+        {
+          "weapon_id": "CN_CIWS_1130",
+          "launcher": "3 x H/PJ-11 Type 1130 11-barrel 30 mm mounts",
+          "mounts": 3,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Three mounts per Wikipedia; CSIS: likely similar to Liaoning."
+        },
+        {
+          "weapon_id": "CN_DECOY_726",
+          "launcher": "multi-tube decoy launchers",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Assumed similar to Liaoning; count not sourced."
+        },
+        {
+          "weapon_id": "CN_ECM_SHIP",
+          "launcher": "shipboard ESM/ECM suite",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not applicable."
+          },
+          "note": "Not described in open sources."
+        }
+      ],
+      "vls": null,
+      "aviation": {
+        "launch_recovery": "STOBAR: bow ski-jump (12 degrees) and arresting wires; no catapults",
+        "ski_jump_deg": {
+          "value": 12,
+          "unit": "deg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "csis-chinapower-shandong",
+            "wiki-shandong"
+          ],
+          "note": "Reduced from Liaoning's 14 degrees; CSIS marks it 'to be confirmed'."
+        },
+        "catapults": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153"
+          ]
+        },
+        "hangar": 1,
+        "hangar_note": "Hangar enlarged by deleting the Kuznetsov design's missile-silo space; aft-starboard sponsons extended to park up to eight more aircraft (Wikipedia). Arresting gear installed September 2018.",
+        "air_wing_total": {
+          "value": 40,
+          "unit": "count",
+          "min": 32,
+          "max": 42,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "crs-rl33153",
+            "wiki-shandong",
+            "csis-chinapower-shandong"
+          ],
+          "note": "CRS: features 'reportedly will permit it to embark and operate a larger air wing of 40 aircraft that includes 36 fighters' (a PRC-media claim). Wikipedia lists 36 J-15, 4 Z-18, 2 Z-9 (42). CSIS expected only about four more fixed-wing aircraft or eight more helicopters than Liaoning, i.e. roughly 32-36 aircraft."
+        },
+        "aircraft": [
+          {
+            "platform_id": "CN_FTR_J15",
+            "count": 36,
+            "note": "Upper-bound capacity claim (CRS, citing PRC media). CSIS's expectation of 'about four more fixed-wing aircraft than Liaoning' implies about 28. Use 24-32 for a realistic embarked number."
+          },
+          {
+            "platform_id": "CN_FTR_J15T",
+            "count": 0,
+            "note": "J-15T / J-15D numbers embarked not public; counted within the fighter total."
+          },
+          {
+            "platform_id": "CN_HELO_Z18F",
+            "count": 4,
+            "note": "Z-18F ASW / Z-18J AEW (Wikipedia: 4 Z-18)."
+          },
+          {
+            "platform_id": "CN_HELO_Z9C",
+            "count": 2,
+            "note": "Plane-guard / SAR."
+          }
+        ],
+        "note": "Same STOBAR constraints as Liaoning: no fixed-wing AEW, reduced J-15 launch weights. The War Zone notes the J-35 may eventually embark on the ski-jump carriers as well; not confirmed operational."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No area-defence SAM carried; point-defence systems only."
+        },
+        "note": "Relies on escorts (typically Type 055 and Type 052D/DL from the Southern Theater Navy) for area air defence."
+      },
+      "notes": "Employment: Southern Theater Navy carrier, based at Sanya/Yulin. Observed flight-deck tempo (Japanese MoD counts, as carried by Wikipedia): about 120 fighter and helicopter take-offs and landings in 48 hours east of Taiwan during the April 2023 Joint Sword drills; 240 fighter launches/recoveries and 140 helicopter movements in a nine-day deployment east of the Luzon Strait in July 2024; about 230 take-offs and landings by 17 June 2025 during the dual-carrier deployment with Liaoning beyond the First Island Chain. During the Strait Thunder-2025A exercise Shandong closed to within about 24 nm of Taiwan's coast. PRC media quoted by MP-IDSA credit Shandong with 54 sorties per day; treat as a claim. DoD notes the first dual-carrier training with Liaoning in October 2024, ranging across the Yellow, East China and South China Seas. Limitations mirror Liaoning's: ski-jump launch limits J-15 payload and range, AEW is helicopter-borne, there is no organic long-range SAM, and the conventional steam plant ties the ship to a Type 901 replenishment ship for sustained operations. Compared with Liaoning the ship has a slightly larger usable air wing, a newer flat-panel Type 346A radar and a better-arranged island, but it is not a qualitatively different capability.",
+      "sources": [
+        "crs-rl33153",
+        "dod-cmpr-2025",
+        "csis-chinapower-shandong",
+        "csis-chinapower-fujian",
+        "idsa-fujian-issue-brief-2025",
+        "twz-fujian-catapult-ops-2025",
+        "wiki-shandong",
+        "wiki-type730",
+        "wiki-hq10"
+      ]
+    },
+    {
+      "id": "CN_CV_FUJIAN",
+      "country": "CN",
+      "kind": "surface",
+      "type": "CV",
+      "class_name": "Type 003",
+      "nato_name": "No NATO class name; US usage: Fujian (CV-18)",
+      "display_name": "Type 003 Fujian (CV-18) aircraft carrier",
+      "variant_modelled": "Fujian as commissioned November 2025: conventionally powered CATOBAR carrier with three electromagnetic catapults",
+      "role": "China's first indigenously designed carrier and first with catapults: a conventionally powered flat-deck ship, close to a US supercarrier in size, with three electromagnetic catapults and electromagnetic arresting gear. It is the first PLAN carrier able to launch fully loaded fighters, the J-35 stealth fighter and a fixed-wing AEW aircraft (KJ-600), and is meant to give a carrier group a genuine blue-water air-defence and strike capability.",
+      "status": {
+        "in_service": {
+          "value": 1,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "csis-chinapower-fujian",
+            "janes-fujian-commissioned-2025"
+          ],
+          "note": "Commissioned 5 November 2025 at Sanya, Hainan (announced 7 November)."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153",
+            "dod-cmpr-2025",
+            "navalnews-plan-review-2025-surface"
+          ],
+          "note": "Fujian is a single ship. A fourth carrier (commonly called Type 004, assessed by observers as nuclear powered) is reported under construction at Dalian; DoD says the PLAN aims to produce six more carriers by 2035 for a total of nine."
+        },
+        "first_commissioned": 2025,
+        "fleets": "Reported assigned to the Southern Theater Navy (commissioned and initially based at Sanya, Hainan)",
+        "note": "Built by Jiangnan, Shanghai. Construction start is given as March 2017 by CSIS and 2016 by Janes; launched 17 June 2022; catapult tests from November 2023; first sea trial 1-8 May 2024; at least nine sea trials before commissioning (Janes). Catapult launches and arrested recoveries of J-35, J-15T and KJ-600 were shown on 22 September 2025. First at-sea training with escorts (Type 055 Yan'an, Type 054A Tongliao) on 18 November 2025 (MP-IDSA). In mid-December 2025 the ship left Hainan without aircraft and transited the Taiwan Strait northbound - English Wikipedia says to Jiangnan Shipyard for maintenance, Chinese Wikipedia says it reached Qingdao on 18 December; the two accounts conflict. Chinese state media (via USNI, April 2026, as carried by Wikipedia) said Fujian was expected to reach full operational readiness before the end of 2026. Treat as working up, not fully combat-ready, through 2026. Southern Theater assignment is from MP-IDSA and Chinese Wikipedia only."
+      },
+      "hull_names": [
+        {
+          "name": "Fujian",
+          "pennant": "18"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 316,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-fujian",
+            "zhwiki-fujian"
+          ],
+          "note": "About 316 m flight-deck length (both Wikipedias; Chinese Wikipedia adds about 300 m at the waterline). No official figure; NIDS describes the ship only as nearly equivalent in size to a Nimitz-class carrier."
+        },
+        "beam_m": {
+          "value": 76,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-fujian",
+            "zhwiki-fujian"
+          ],
+          "note": "Maximum flight-deck width about 76 m; about 40 m at the waterline (Chinese Wikipedia)."
+        },
+        "draft_m": {
+          "value": 11,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "zhwiki-fujian"
+          ],
+          "note": "Single encyclopedia source."
+        },
+        "displacement_full_t": {
+          "value": 80000,
+          "unit": "t",
+          "min": 80000,
+          "max": 85000,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "crs-rl33153",
+            "csis-chinapower-fujian",
+            "idsa-fujian-issue-brief-2025",
+            "wiki-fujian"
+          ],
+          "note": "CRS: 'estimated full load displacement of about 80,000 tons'; CSIS 'roughly 80,000 tonnes'; a member of the design team is quoted (via MP-IDSA) giving 80,000 tons. IISS-derived estimates carried by Wikipedia run to 85,000 t."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 30,
+          "unit": "kn",
+          "min": 30,
+          "max": 31,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-fujian",
+            "zhwiki-fujian"
+          ],
+          "note": "30 kn (English Wikipedia, citing a 2026 USNI Proceedings article) / 31 kn (Chinese Wikipedia). Not an official figure."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "range_nm": {
+          "value": 8000,
+          "unit": "nm",
+          "min": 8000,
+          "max": 10000,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-fujian"
+          ],
+          "note": "8,000-10,000 nm, an estimate carried by Wikipedia citing USNI Proceedings (2026)."
+        },
+        "propulsion": "Conventional (oil-fired) steam turbines, 4 shafts, with diesel generators; an observer's estimate, not official data, is 8 boilers and 4 turbines. A medium-voltage DC integrated power system supplies the electromagnetic catapults and arresting gear. Not nuclear (CRS, CSIS)."
+      },
+      "crew": {
+        "value": 3000,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-fujian"
+        ],
+        "note": "About 2,000 ship's company plus about 1,000 air-wing personnel, per Wikipedia only."
+      },
+      "signature": {
+        "rcs_class": "very_large",
+        "rcs_basis": "316 m flat-deck carrier. The island is compact with an integrated mast and flush fixed arrays (MP-IDSA), but the ship is not a reduced-signature design.",
+        "acoustic_class": "noisy",
+        "acoustic_basis": "No public acoustic data. Judged noisy by this database on general grounds only (very large conventionally powered steam-turbine carrier with no reported quieting measures); treat as an analyst judgement, not a sourced fact."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_FUJIAN",
+          "count": 1,
+          "note": "Integrated island/mast suite of fixed-face active arrays. MP-IDSA (from PRC media) describes an integrated electronic mast combining air and surface search, tracking, guidance, fire control, electronic reconnaissance and jamming, with S-band and X-band active arrays; Chinese Wikipedia identifies the main array as a Type 346A-family C/S-band AESA plus an X-band phased array. Designations and performance are not officially published."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_SAM_HHQ10",
+          "launcher": "4 x 24-cell HHQ-10 launchers",
+          "mounts": 4,
+          "rounds": {
+            "value": 96,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "idsa-fujian-issue-brief-2025",
+              "zhwiki-fujian"
+            ],
+            "note": "MP-IDSA: four HQ-10 24-cell systems (4 x 24 = 96); Chinese Wikipedia confirms four HQ-10 systems without a cell count."
+          },
+          "note": "Point defence, fire-and-forget."
+        },
+        {
+          "weapon_id": "CN_CIWS_1130",
+          "launcher": "4 x H/PJ-11 Type 1130 11-barrel 30 mm mounts",
+          "mounts": 4,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Four mounts per MP-IDSA and Chinese Wikipedia; Wikipedia's CIWS article says Fujian's mounts carry a modified radar."
+        },
+        {
+          "weapon_id": "CN_DECOY_726",
+          "launcher": "24/32-cell 122 mm multi-purpose rocket (decoy) launchers",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Described by MP-IDSA; number of launchers not given."
+        },
+        {
+          "weapon_id": "CN_DECOY_ACOUSTIC",
+          "launcher": "6-tube 324 mm anti-torpedo launcher",
+          "mounts": 1,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "MP-IDSA and Wikipedia list a six-tube 324 mm anti-torpedo (hard-kill) system; MP-IDSA also lists a 12-cell anti-swimmer grenade launcher. Mapped to the nearest roster id; the hard-kill anti-torpedo weapon itself has no roster entry."
+        },
+        {
+          "weapon_id": "CN_ECM_SHIP",
+          "launcher": "integrated-mast electronic warfare suite",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not applicable."
+          },
+          "note": "Electronic reconnaissance and jamming functions integrated into the mast arrays (MP-IDSA)."
+        }
+      ],
+      "vls": null,
+      "aviation": {
+        "launch_recovery": "CATOBAR: three electromagnetic catapults and electromagnetic arresting gear on an angled landing deck",
+        "catapults": {
+          "value": 3,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "idsa-fujian-issue-brief-2025",
+            "wiki-fujian",
+            "zhwiki-fujian"
+          ],
+          "note": "A design-team member is quoted (via MP-IDSA) describing 'three electromagnetic rails'; both Wikipedias give three. CRS, DoD, Janes and The War Zone confirm electromagnetic catapults without stating the number. The MVDC-powered system can reportedly launch a 30-tonne fighter as well as light drones."
+        },
+        "arresting_wires": {
+          "value": 4,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "zhwiki-fujian"
+          ],
+          "note": "Chinese Wikipedia only."
+        },
+        "elevators": {
+          "value": 2,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-fujian",
+            "zhwiki-fujian"
+          ],
+          "note": "Two deck-edge elevators on the starboard (island) side."
+        },
+        "hangar": 1,
+        "air_wing_total": {
+          "value": 52,
+          "unit": "count",
+          "min": 40,
+          "max": 60,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "janes-fujian-commissioned-2025",
+            "wiki-fujian",
+            "idsa-fujian-issue-brief-2025",
+            "zhwiki-fujian"
+          ],
+          "note": "Janes: about 40 fixed-wing aircraft plus helicopters. IISS (via Wikipedia): at least 40 fixed-wing and 12 helicopters (52). PRC-media-based figures (MP-IDSA, Chinese Wikipedia): 50-60."
+        },
+        "aircraft": [
+          {
+            "platform_id": "CN_FTR_J35",
+            "count": 20,
+            "note": "ANALYST ASSUMPTION. The J-35 / J-15T split is not public; Chinese Wikipedia gives 36-40 J-15T and J-35 combined. An even split is assumed here."
+          },
+          {
+            "platform_id": "CN_FTR_J15T",
+            "count": 20,
+            "note": "ANALYST ASSUMPTION: 16 J-15T strike fighters plus 4 J-15DT electronic-attack aircraft (the roster id covers both). Chinese Wikipedia lists 4 J-15DT."
+          },
+          {
+            "platform_id": "CN_AEW_KJ600",
+            "count": 4,
+            "note": "Chinese Wikipedia lists 4; Janes and The War Zone saw at least three aboard in September 2025."
+          },
+          {
+            "platform_id": "CN_HELO_Z20F",
+            "count": 6,
+            "note": "About 6 Z-20-family helicopters (Chinese Wikipedia); Z-20J seen at commissioning (Janes)."
+          },
+          {
+            "platform_id": "CN_HELO_Z18F",
+            "count": 4,
+            "note": "About 4 Z-18 (Chinese Wikipedia; MP-IDSA lists Z-18F ASW)."
+          },
+          {
+            "platform_id": "CN_HELO_Z9C",
+            "count": 2,
+            "note": "2 Z-9S search-and-rescue (Chinese Wikipedia); a Z-9 was seen aboard in September 2025 (The War Zone)."
+          }
+        ],
+        "note": "DoD (2025): the PLAN 'likely intends for Fujian's future airwing to include the J-35 stealth fighter, J-15T fighter jet, J-15D electronic warfare aircraft, Z-20 helicopter, KJ-600 early warning aircraft, and various UAVs' (MP-IDSA names the GJ-21 UAV). The numerical split above is an assumption for scenario design, not a published load-out. Sortie generation: PRC media quoted by MP-IDSA claim 160-180 sorties per day against 54 for Shandong - an unverified claim. NIDS and The Maritime Executive stress that EMALS and arresting-gear reliability, launch/recovery data for each aircraft and store configuration, and the supply of catapult-qualified pilots will constrain real output for some time; the US Navy needed years to mature the equivalent systems on Gerald R. Ford."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No area-defence SAM carried; HHQ-10 and Type 1130 are autonomous point-defence systems."
+        },
+        "note": "The fixed-array radar suite is for air surveillance, air-traffic and fighter control and cueing of point-defence weapons; area air defence is delegated to Type 055 / 052D escorts and to the air wing (J-35 / J-15T under KJ-600 control)."
+      },
+      "notes": "Why it matters: Fujian closes the three big gaps of the ski-jump carriers - launch weight (catapulted J-15T and J-35 can leave with full fuel and weapons), organic fixed-wing AEW&C (KJ-600, catapult-only) and electronic attack (J-15DT). China is the first country known to have launched a fifth-generation fighter from a carrier by electromagnetic catapult (Janes). Status for scenario design: commissioned 5 November 2025; working up through 2026, with PRC media projecting full operational readiness before the end of 2026; no operational deployment had been reported in the sources opened. Model it as fully capable only in scenarios set from 2027, and as a reduced-tempo ship before that. Limitations: conventional steam propulsion (not nuclear) means dependence on fleet oilers for both ship and aviation fuel; only two aircraft elevators; EMALS/arresting-gear maturity and a small pool of catapult-qualified aviators (NIDS); KJ-600 is judged by NIDS to fall short of the E-2D in operational reach; self-defence is limited to HHQ-10 and 30 mm CIWS. CRS notes observers expect it will be 'some time' before the ship makes regular deployments. Press criticism of the flight-deck layout and its effect on simultaneous launch and recovery could not be verified on a page opened in this research pass, so nothing is recorded about it here.",
+      "sources": [
+        "crs-rl33153",
+        "dod-cmpr-2025",
+        "csis-chinapower-fujian",
+        "nids-commentary-400-fujian",
+        "janes-fujian-commissioned-2025",
+        "janes-fujian-airwing-2025",
+        "twz-fujian-catapult-ops-2025",
+        "idsa-fujian-issue-brief-2025",
+        "maritimeexec-fujian-commissioned",
+        "navalnews-plan-review-2025-surface",
+        "wiki-fujian",
+        "zhwiki-fujian",
+        "wiki-type730"
+      ]
+    },
+    {
+      "id": "CN_CG_055",
+      "country": "CN",
+      "kind": "surface",
+      "type": "CG",
+      "class_name": "Type 055",
+      "nato_name": "Renhai",
+      "display_name": "Type 055 Renhai-class cruiser",
+      "variant_modelled": "Type 055 Batch I (hulls 101-108); Batch II hulls 109-110 commissioned March 2026 show no publicly documented armament change",
+      "role": "The PLAN's largest surface combatant: a 12,000-13,000 t multi-mission ship that China calls a destroyer and the US DoD classes as a cruiser. With 112 universal VLS cells, a dual-band (S-band Type 346B plus X-band) fixed-array radar suite, flag facilities and two helicopters it is the principal air-defence escort and anti-air warfare commander for carrier groups, and the flagship of independent surface action groups, carrying long-range SAMs, anti-ship and land-attack cruise missiles, the YJ-21 anti-ship ballistic missile and ASW weapons.",
+      "status": {
+        "in_service": {
+          "value": 11,
+          "unit": "count",
+          "min": 10,
+          "max": 12,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "zhwiki-type055",
+            "wiki-type055",
+            "seaforces-type055",
+            "armyrec-type055-tenth-2025"
+          ],
+          "note": "Eight Batch I ships commissioned January 2020 - April 2023 and Batch II hulls 109 Dongguan and 110 Anqing commissioned 8 March 2026 (both Wikipedias, Seaforces). As checked 2026-12-08: Chinese Wikipedia lists 183 Zhuhai commissioned 6 December 2026 (citing a Ministry of National Defense item) and 181 Harbin as in service with commissioning given only as 'December 2026'; English Wikipedia's infobox gives 11 active and lists 183 Zhuhai but not Harbin. Best value 11 (Zhuhai), upper bound 12 if Harbin's commissioning is confirmed. Chinese Wikipedia's hull table is tagged as under-sourced, so confidence is low."
+        },
+        "building_or_planned": {
+          "value": 2,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "zhwiki-type055",
+            "navalnews-plan-review-2025-surface"
+          ],
+          "note": "Chinese Wikipedia (checked 2026-12-08): 182 Qingdao (Jiangnan, launched September 2025) on sea trials and 184 (unnamed, Dalian, launched October 2025) fitting out, both expected to commission at the end of 2027. If 181 Harbin is not yet commissioned the figure is 3. English Wikipedia's infobox still shows 4 building and 16 planned. Naval News' review of 2025 says the second batch totals six hulls (three per builder) and that production 'appears to have concluded until further notice', i.e. a class of 14."
+        },
+        "first_commissioned": 2020,
+        "fleets": "Northern Theater Navy (101-104), Southern Theater Navy (105-108, 183), Eastern Theater Navy (109-110, 181)",
+        "note": "Built by Jiangnan (Shanghai) and Dalian. CRS records the first ship commissioned January 2020 and the tenth launched May 2024. Pennants and names of the Batch II follow-on hulls are disputed: Seaforces lists 111 Baoding, 112 Harbin, 113 Qingdao, 114 Fushun; Chinese Wikipedia lists 181 Harbin (Jiangnan, Eastern Theater), 183 Zhuhai (Dalian, Southern Theater), 182 Qingdao (Jiangnan, Eastern Theater) and 184 (unnamed, Dalian, Southern Theater), with no hull 180; English Wikipedia lists 183 Zhuhai. This database follows Chinese Wikipedia's pennants. Fleet allocation per Chinese Wikipedia."
+      },
+      "hull_names": [
+        {
+          "name": "Nanchang",
+          "pennant": "101"
+        },
+        {
+          "name": "Lhasa",
+          "pennant": "102"
+        },
+        {
+          "name": "Anshan",
+          "pennant": "103"
+        },
+        {
+          "name": "Wuxi",
+          "pennant": "104"
+        },
+        {
+          "name": "Dalian",
+          "pennant": "105"
+        },
+        {
+          "name": "Yan'an",
+          "pennant": "106"
+        },
+        {
+          "name": "Zunyi",
+          "pennant": "107"
+        },
+        {
+          "name": "Xianyang",
+          "pennant": "108"
+        },
+        {
+          "name": "Dongguan",
+          "pennant": "109"
+        },
+        {
+          "name": "Anqing",
+          "pennant": "110"
+        },
+        {
+          "name": "Harbin",
+          "pennant": "181"
+        },
+        {
+          "name": "Zhuhai",
+          "pennant": "183"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 180,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "navaltech-type055",
+            "armyrec-type055-tenth-2025",
+            "twz-type055-detailed-look",
+            "popsci-type055-launch-2017"
+          ],
+          "note": "The War Zone: 'just over 590.5 feet'."
+        },
+        "beam_m": {
+          "value": 20,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-type055",
+            "armyrec-type055-tenth-2025",
+            "popsci-type055-launch-2017"
+          ],
+          "note": "Popular Science: 'over 20 meters'."
+        },
+        "draft_m": {
+          "value": 6.6,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-type055",
+            "armyrec-type055-tenth-2025"
+          ]
+        },
+        "displacement_full_t": {
+          "value": 13000,
+          "unit": "t",
+          "min": 12000,
+          "max": 13400,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "crs-rl33153",
+            "navaltech-type055",
+            "twz-type055-detailed-look",
+            "armyrec-type055-tenth-2025",
+            "zhwiki-type055"
+          ],
+          "note": "CRS: 'reportedly displaces between 12,000 and 13,000 tons' (PRC media: 'more than 12,000 tons'). Naval Technology about 13,000 t full load; Chinese Wikipedia 13,400 t. Standard displacement 'more than 11,000 tonnes' per information released at the April 2019 fleet review (Janes)."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 30,
+          "unit": "kn",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-type055",
+            "armyrec-type055-tenth-2025"
+          ],
+          "note": "Naval Technology: 'over 30 knots'. Not an official figure."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "range_nm": {
+          "value": 5000,
+          "unit": "nm",
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "armyrec-type055-tenth-2025",
+            "navaltech-type055"
+          ],
+          "note": "5,000 nm, quoted at 12 kn by Army Recognition and at 18 kn by Naval Technology; the speed basis is unresolved."
+        },
+        "propulsion": "COGAG, 4 x QC-280 gas turbines (28 MW each, 112 MW total) on 2 shafts; 6 x QD-50 gas-turbine generators (5 MW each, about 30 MW electrical). Not integrated electric propulsion."
+      },
+      "crew": {
+        "value": 300,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-type055",
+          "seaforces-type055",
+          "zhwiki-type055"
+        ],
+        "note": "'300+' / 'about 300'; encyclopedia-grade sources only."
+      },
+      "signature": {
+        "rcs_class": "reduced",
+        "rcs_basis": "Signature-conscious design: fully enclosed foredeck and boat bays, a single integrated mast carrying the X-band arrays and EW antennas, and a shaped superstructure with flush Type 346B faces (Popular Science; The War Zone). Still a 180 m, 13,000 t hull.",
+        "acoustic_class": "average",
+        "acoustic_basis": "No public acoustic data for the class. 'average' is this database's default for a modern gas-turbine surface combatant, not a sourced assessment. DoD (quoted by CRS) judges that the PLAN 'continues to lack a robust deep-water ASW capability'."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_346B",
+          "count": 4,
+          "note": "Four fixed S-band AESA faces on the forward superstructure; panels estimated about 40 percent larger than the Type 052D's Type 346A (Wikipedia; Army Recognition; Naval Technology). The War Zone's text calls it 'Type 364B', evidently a transposition."
+        },
+        {
+          "sensor_id": "CN_RADAR_XBAND_055",
+          "count": 4,
+          "note": "Four smaller fixed X-band faces on the integrated mast for horizon search, precise tracking and weapons guidance (The War Zone; Wikipedia). Designation not public."
+        },
+        {
+          "sensor_id": "CN_SONAR_SJD9",
+          "count": 1,
+          "note": "Large bulbous-bow sonar (Naval Technology, Army Recognition, Popular Science); the model number is not confirmed in the sources opened - mapped to the roster's SJD-9 entry."
+        },
+        {
+          "sensor_id": "CN_SONAR_SJG311",
+          "count": 1,
+          "note": "Variable-depth sonar deployed through a stern port (Naval Technology; Army Recognition; Chinese Wikipedia names SJG-311)."
+        },
+        {
+          "sensor_id": "CN_SONAR_SJG206",
+          "count": 1,
+          "note": "Towed array (all sources list a towed array alongside the VDS; designation not confirmed)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_SAM_HHQ9B",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 112 cells; load-out not public."
+          },
+          "note": "Primary area-defence weapon (Naval Technology: HHQ-9B)."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ18",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 112 cells; load-out not public."
+          },
+          "note": "YJ-18A ship-launched variant (CSIS Missile Threat: carried by Renhai and Luyang III; estimated range 220-540 km)."
+        },
+        {
+          "weapon_id": "CN_LACM_CJ10",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 112 cells; load-out not public."
+          },
+          "note": "DoD (quoted by CRS): the PLAN revealed in April 2019 that the Renhai 'can employ long-range, land-attack cruise missiles'."
+        },
+        {
+          "weapon_id": "CN_ASBM_YJ21",
+          "launcher": "GJB 5860-2006 universal VLS (9 m cells)",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 112 cells; load-out not public."
+          },
+          "note": "DoD (quoted by CRS): a new ASBM, 'possibly designated the YJ-21, small enough to fit into a surface combatant's VLS cell', was test-fired from a Renhai in April 2022; press reporting quoted by CRS gives a range of about 1,500 km. Further launches surfaced in 2024."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ20",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 112 cells; load-out not public."
+          },
+          "note": "Low confidence: Wikipedia reports PRC state media showing a YJ-20 test launch from a Type 055 in December 2025. The relationship between the 'YJ-21' label used by DoD and the YJ-20 shown in September 2025 is not settled in open sources; they may be the same ship-launched weapon."
+        },
+        {
+          "weapon_id": "CN_ASW_YU8",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 112 cells; load-out not public."
+          },
+          "note": "Rocket-assisted torpedo (The War Zone, Naval Technology: Yu-8; Seaforces: CY-5)."
+        },
+        {
+          "weapon_id": "CN_GUN_PJ38",
+          "launcher": "1 x 130 mm single mount forward",
+          "mounts": 1,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Magazine capacity not public."
+          },
+          "note": "Called H/PJ-38 by The War Zone, Naval Technology and Popular Science and H/PJ-45 by Wikipedia / Seaforces; same weapon."
+        },
+        {
+          "weapon_id": "CN_CIWS_1130",
+          "launcher": "1 x H/PJ-11 Type 1130 11-barrel 30 mm, forward of the bridge",
+          "mounts": 1,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Covers the forward arc only."
+        },
+        {
+          "weapon_id": "CN_SAM_HHQ10",
+          "launcher": "1 x 24-cell launcher on the hangar roof",
+          "mounts": 1,
+          "rounds": {
+            "value": 24,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "twz-type055-detailed-look",
+              "armyrec-type055-tenth-2025"
+            ],
+            "note": "24 ready rounds; reloads not public."
+          },
+          "note": "Covers the after arc."
+        },
+        {
+          "weapon_id": "CN_TORP_YU7",
+          "launcher": "2 x triple 324 mm torpedo tubes",
+          "mounts": 2,
+          "rounds": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navaltech-type055",
+              "armyrec-type055-tenth-2025"
+            ],
+            "note": "Six tubes; reload stowage not public."
+          },
+          "note": "Yu-7 lightweight torpedoes."
+        },
+        {
+          "weapon_id": "CN_DECOY_726",
+          "launcher": "4 x 24-tube Type 726-series launchers, two per side aft",
+          "mounts": 4,
+          "rounds": {
+            "value": 96,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "twz-type055-detailed-look"
+            ],
+            "note": "4 x 24 tubes (The War Zone)."
+          },
+          "note": "Fire chaff, flares, active decoys and small anti-submarine/anti-torpedo rounds (The War Zone)."
+        },
+        {
+          "weapon_id": "CN_ECM_SHIP",
+          "launcher": "fixed-face EW arrays on the superstructure and mast",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not applicable."
+          },
+          "note": "ESM/ECM arrays noted by The War Zone and Naval Technology; designations not public."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 112,
+          "unit": "count",
+          "min": 112,
+          "max": 128,
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "janes-plan-review-2019",
+            "twz-type055-detailed-look",
+            "csis-chinapower-naval-modernization",
+            "armyrec-type055-tenth-2025"
+          ],
+          "note": "112 universal cells (Janes, CSIS, The War Zone). Naval Technology's 'up to 128 in two 64-cell silos' and Popular Science's early '112-128' are superseded."
+        },
+        "type": "GJB 5860-2006 universal VLS: square cells with 850 mm sides, 9 m, 7 m or 3.3 m deep, supporting cold launch and hot launch (concentric-canister exhaust inside each cell)",
+        "split": "64 forward, 48 aft",
+        "compatible": [
+          "CN_SAM_HHQ9B",
+          "CN_ASM_YJ18",
+          "CN_LACM_CJ10",
+          "CN_ASBM_YJ21",
+          "CN_ASW_YU8",
+          "CN_ASW_CY5"
+        ],
+        "compatible_unconfirmed": [
+          "CN_ASM_YJ20",
+          "CN_ASM_YJ100",
+          "CN_SAM_HHQ16",
+          "CN_SAM_HQ19",
+          "CN_ASM_YJ17"
+        ],
+        "typical_loadout_note": "The load-out mix is not public. Any mix used in a scenario is an analyst assumption; no source opened in this research pass states one. Unconfirmed compatibility claims: YJ-20 (Wikipedia, December 2025 state-media test report); YJ-100 (Naval Technology); HHQ-16 and quad-packed DK-10 (The War Zone, Popular Science - export-brochure capability of the launcher, not observed on PLAN ships); HQ-19-class midcourse interceptor (DoD in 2021 named the Type 055 as the expected future launch platform, per Wikipedia); YJ-17 and 'HQ-26' (Chinese Wikipedia only)."
+      },
+      "aviation": {
+        "hangar": 2,
+        "aircraft": [
+          {
+            "platform_id": "CN_HELO_Z20F",
+            "count": 2,
+            "note": "Twin hangar for two medium helicopters. Chinese Wikipedia lists two Z-20F; earlier sources list Z-9 or Z-18F, and The War Zone notes the hangars were sized around the Z-9 and may accommodate the Z-20F."
+          }
+        ],
+        "note": "Flight deck large enough for helicopters bigger than the Z-9 (The War Zone); Naval Technology describes a one-spot deck."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure for simultaneous engagements. The four Type 346B faces plus four X-band faces give all-round multi-target tracking and guidance; channel counts are not published."
+        },
+        "note": "Dual-band fixed-array system: S-band Type 346B for volume search and track, X-band mast arrays for horizon search, precision track and weapon guidance. Chinese literature (via Wikipedia) credits the ship with battle-group command facilities, which is the basis for the US 'cruiser' designation. Popular Science relays PRC claims of 500-600 km coverage and several hundred tracks - unverified."
+      },
+      "notes": "Role and employment: the high-end escort and air-defence commander in PLAN carrier and amphibious groups (Nanchang was the first to sail as a carrier escort, with Liaoning in April 2021; Yan'an escorted Fujian in its first group training in November 2025) and the flagship of long-range surface action groups - SCMP reporting cited by CRS describes Type 055s operating as far as Australia in February 2025. The group compositions cited in this file show one Type 055 per carrier group. Strike: the only PLAN surface class confirmed by DoD to have fired the YJ-21 anti-ship ballistic missile (April 2022) and to employ land-attack cruise missiles; with YJ-18A it can prosecute targets at several hundred kilometres given off-board targeting. Air defence: HHQ-9B in up to 112 cells, backed by one 24-round HHQ-10 aft and one Type 1130 forward - point defence is thin for the ship's value, with a single gun CIWS covering the forward arc and a single RAM-type launcher aft. ASW: bow sonar, VDS, towed array, two helicopters, hull torpedo tubes and VLS-launched rocket torpedoes make it the best-equipped PLAN surface ASW platform, but DoD still rates PLAN deep-water ASW as weak. Limits: no integrated electric propulsion (PRC writing ties future lasers/railguns to an IEP variant); ballistic-missile-defence capability is prospective, not fielded; reported unit cost about CN¥6 billion (US$888 million) including R&D (Army Recognition). VLS cell-count comparisons: 112 against 96 on a Flight III Arleigh Burke and 122 on a Ticonderoga (The War Zone), but the Chinese cell is larger than Mk 41 and takes bigger missiles.",
+      "sources": [
+        "crs-rl33153",
+        "csis-chinapower-naval-modernization",
+        "csis-mt-yj18",
+        "janes-plan-review-2019",
+        "twz-type055-detailed-look",
+        "navaltech-type055",
+        "armyrec-type055-tenth-2025",
+        "popsci-type055-launch-2017",
+        "navalnews-plan-review-2025-surface",
+        "idsa-fujian-issue-brief-2025",
+        "seaforces-type055",
+        "wiki-type055",
+        "zhwiki-type055",
+        "wiki-gjb5860",
+        "wiki-type346-radar",
+        "wiki-liaoning"
+      ]
+    },
+    {
+      "id": "CN_DDG_052D",
+      "country": "CN",
+      "kind": "surface",
+      "type": "DDG",
+      "class_name": "Type 052D",
+      "nato_name": "Luyang III",
+      "display_name": "Type 052D Luyang III-class destroyer",
+      "variant_modelled": "Original short-flight-deck Type 052D (Batches 1-2, 13 ships commissioned 2014-2020). The lengthened ships are modelled separately as CN_DDG_052DL.",
+      "role": "The PLAN's standard area-air-defence and general-purpose destroyer: a 7,500 t ship with four fixed Type 346A AESA faces and 64 universal VLS cells that can load HHQ-9B long-range SAMs, YJ-18A anti-ship missiles, land-attack cruise missiles and rocket-assisted torpedoes. It escorts carrier groups and forms the core of the destroyer flotillas in all three theater navies.",
+      "status": {
+        "in_service": {
+          "value": 13,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "crs-rl33153",
+            "zhwiki-type052d",
+            "wiki-type052d"
+          ],
+          "note": "13 original-length ships. CRS (quoting Naval News, August 2022): '13 Type 052D and 12 Type 052DL' then in service. The whole Luyang III family (this entry plus CN_DDG_052DL) stood at 35 commissioned by spring 2026 per both Wikipedias."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "zhwiki-type052d",
+            "navalnews-plan-review-2025-surface"
+          ],
+          "note": "Production moved to the lengthened variant in 2018; all later hulls are counted under CN_DDG_052DL."
+        },
+        "first_commissioned": 2014,
+        "fleets": "Southern Theater Navy (172-175, 161), Northern Theater Navy (117-121), Eastern Theater Navy (154, 155, 131)",
+        "note": "Lead ship Kunming (172) commissioned 21 March 2014; built by Jiangnan (Shanghai) and, from Guiyang (119), also Dalian. Chinese Wikipedia distinguishes a minor-upgrade group (131, 161, 121) that introduced the Type 1130 CIWS."
+      },
+      "hull_names": [
+        {
+          "name": "Kunming",
+          "pennant": "172"
+        },
+        {
+          "name": "Changsha",
+          "pennant": "173"
+        },
+        {
+          "name": "Hefei",
+          "pennant": "174"
+        },
+        {
+          "name": "Yinchuan",
+          "pennant": "175"
+        },
+        {
+          "name": "Xining",
+          "pennant": "117"
+        },
+        {
+          "name": "Xiamen",
+          "pennant": "154"
+        },
+        {
+          "name": "Urumqi",
+          "pennant": "118"
+        },
+        {
+          "name": "Guiyang",
+          "pennant": "119"
+        },
+        {
+          "name": "Nanjing",
+          "pennant": "155"
+        },
+        {
+          "name": "Taiyuan",
+          "pennant": "131"
+        },
+        {
+          "name": "Hohhot",
+          "pennant": "161"
+        },
+        {
+          "name": "Chengdu",
+          "pennant": "120"
+        },
+        {
+          "name": "Qiqihar",
+          "pennant": "121"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 157,
+          "unit": "m",
+          "min": 156,
+          "max": 157,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-type052d",
+            "seaforces-type052d",
+            "wiki-type052d"
+          ],
+          "note": "Naval Technology 156 m; Seaforces 157 m; Wikipedia 156-157 m."
+        },
+        "beam_m": {
+          "value": 17,
+          "unit": "m",
+          "min": 17,
+          "max": 18,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "seaforces-type052d",
+            "navaltech-type052d",
+            "wiki-type052d"
+          ],
+          "note": "Seaforces 17 m; Naval Technology 18 m; Wikipedia 17-18 m."
+        },
+        "draft_m": {
+          "value": 6,
+          "unit": "m",
+          "min": 6,
+          "max": 6.5,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "seaforces-type052d",
+            "navaltech-type052d",
+            "wiki-type052d"
+          ],
+          "note": "6 m (Seaforces, Wikipedia); Naval Technology 6.5 m."
+        },
+        "displacement_full_t": {
+          "value": 7500,
+          "unit": "t",
+          "min": 7000,
+          "max": 7500,
+          "confidence": "high",
+          "estimate": true,
+          "sources": [
+            "crs-rl33153",
+            "navaltech-type052d",
+            "seaforces-type052d"
+          ],
+          "note": "CRS: 'displaces about 7,500 tons'; Naval Technology: full-load 7,500 t. Chinese Wikipedia gives 7,000 t for the original-length ships."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 30,
+          "unit": "kn",
+          "min": 30,
+          "max": 32,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-type052d",
+            "seaforces-type052d",
+            "wiki-type052d"
+          ],
+          "note": "30 kn in English-language references; Chinese Wikipedia claims 32 kn."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure; the range figure below is quoted at 15 kn."
+        },
+        "range_nm": {
+          "value": 4500,
+          "unit": "nm",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type052d"
+          ],
+          "note": "4,500 nm at 15 kn, Wikipedia only; Naval Technology and Seaforces give no figure."
+        },
+        "propulsion": "CODOG, 2 x QC-280 gas turbines (28 MW each) and 2 x MTU 20V 956 TB92 diesels (6 MW each per Naval Technology; 3.82 MW per Seaforces), 2 shafts with controllable-pitch propellers."
+      },
+      "crew": {
+        "value": 280,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-type052d",
+          "seaforces-type052d",
+          "wiki-type052d"
+        ]
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Sloped superstructure sides and flush array faces, but conventional lattice/pole masts, exposed radars, decoy launchers and boats; not a low-observable design. Qualitative judgement from published imagery.",
+        "acoustic_class": "average",
+        "acoustic_basis": "No public acoustic data for the class. 'average' is this database's default for a modern gas-turbine surface combatant, not a sourced assessment. DoD (quoted by CRS) judges that the PLAN 'continues to lack a robust deep-water ASW capability'."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_346A",
+          "count": 4,
+          "note": "Four fixed flat-panel AESA faces on the bridge structure (Naval Technology; Wikipedia: liquid-cooled flat panels, reported range 400 km)."
+        },
+        {
+          "sensor_id": "CN_RADAR_518",
+          "count": 1,
+          "note": "Long-range L-band/VHF air-search radar on the after mast. Designation disputed: Wikipedia 'Type 518 (L-band) or Type 517B', Naval Technology 'Type 517H', Seaforces 'H/LJQ-517B'."
+        },
+        {
+          "sensor_id": "CN_RADAR_364",
+          "count": 1,
+          "note": "Type 364 air/surface search and low-altitude target-indication radar in the radome atop the foremast (Naval Technology; Seaforces)."
+        },
+        {
+          "sensor_id": "CN_RADAR_366",
+          "count": 1,
+          "note": "Type 366 over-the-horizon surface search and anti-ship targeting radar (Naval Technology; Seaforces)."
+        },
+        {
+          "sensor_id": "CN_RADAR_344",
+          "count": 1,
+          "note": "Type 344 gun fire-control radar (Wikipedia; Seaforces H/LJP-344A). The CIWS has its own tracker (H/LJP-349)."
+        },
+        {
+          "sensor_id": "CN_SONAR_SJD9",
+          "count": 1,
+          "note": "Hull-mounted sonar: SJD-9 per Wikipedia, Seaforces and Chinese Wikipedia; Naval Technology instead lists an MGK-335MS-E derivative."
+        },
+        {
+          "sensor_id": "CN_SONAR_SJG311",
+          "count": 1,
+          "note": "Variable-depth sonar (Naval Technology; Wikipedia SJG-311)."
+        },
+        {
+          "sensor_id": "CN_SONAR_SJG206",
+          "count": 1,
+          "note": "Towed array (Naval Technology; Wikipedia - designation not given)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_SAM_HHQ9B",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 64 cells; load-out not public."
+          },
+          "note": "Extended-range HHQ-9 (Naval Technology: 'HHQ-9 series'; Seaforces: HHQ-9B). Primary area-defence weapon."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ18",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 64 cells; load-out not public."
+          },
+          "note": "YJ-18A (CSIS Missile Threat: shipboard VLS variant on Luyang III; estimated range 220-540 km, Mach 0.8 cruise with a Mach 2.5-3.0 terminal sprint)."
+        },
+        {
+          "weapon_id": "CN_LACM_CJ10",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 64 cells; load-out not public."
+          },
+          "note": "Land-attack cruise missile listed for the class by Naval Technology and Wikipedia; operational embarkation on Type 052D is less well evidenced than on Type 055."
+        },
+        {
+          "weapon_id": "CN_ASW_CY5",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 64 cells; load-out not public."
+          },
+          "note": "CY-5 / Yu-8-series rocket-assisted torpedo (Naval Technology, Seaforces, Wikipedia)."
+        },
+        {
+          "weapon_id": "CN_GUN_PJ38",
+          "launcher": "1 x 130 mm single mount forward",
+          "mounts": 1,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Magazine capacity not public."
+          },
+          "note": "H/PJ-38 per Naval Technology; called H/PJ-45 by Wikipedia and Seaforces."
+        },
+        {
+          "weapon_id": "CN_CIWS_730",
+          "launcher": "1 x H/PJ-12 Type 730 7-barrel 30 mm forward of the bridge",
+          "mounts": 1,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Fitted to ten of the thirteen ships (172-175, 117, 154, 118, 155, 119, 120) per Chinese Wikipedia; Naval Technology quotes 10,000 rounds per minute for the mount, which is the Type 1130's figure - Wikipedia gives 5,800 rpm for Type 730."
+        },
+        {
+          "weapon_id": "CN_CIWS_1130",
+          "launcher": "1 x H/PJ-11 Type 1130 11-barrel 30 mm forward of the bridge",
+          "mounts": 1,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Replaces the Type 730 on Taiyuan (131), Hohhot (161) and Qiqihar (121) per Chinese Wikipedia; Seaforces: 'Type 730 early units, Type 1130 later units'. A ship carries one or the other, not both."
+        },
+        {
+          "weapon_id": "CN_SAM_HHQ10",
+          "launcher": "1 x 24-cell launcher on the hangar roof",
+          "mounts": 1,
+          "rounds": {
+            "value": 24,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-type052d",
+              "seaforces-type052d",
+              "zhwiki-type052d"
+            ],
+            "note": "24 ready rounds. Universally reported, but only reliability-C pages stating the figure could be opened in this research pass (search budget exhausted), hence the low confidence grade."
+          },
+          "note": "Covers the after arc."
+        },
+        {
+          "weapon_id": "CN_TORP_YU7",
+          "launcher": "2 x Type 7424B triple 324 mm torpedo tubes",
+          "mounts": 2,
+          "rounds": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navaltech-type052d",
+              "seaforces-type052d"
+            ],
+            "note": "Six tubes; reload stowage not public."
+          },
+          "note": "Yu-7 lightweight torpedoes (Naval Technology)."
+        },
+        {
+          "weapon_id": "CN_DECOY_726",
+          "launcher": "4 x 18-tube Type 726-4 decoy launchers",
+          "mounts": 4,
+          "rounds": {
+            "value": 72,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navaltech-type052d"
+            ],
+            "note": "4 x 18 tubes (Naval Technology)."
+          },
+          "note": "Chaff / IR decoy rockets."
+        },
+        {
+          "weapon_id": "CN_ECM_SHIP",
+          "launcher": "H/RJZ-726 ECM and NRJ-6A ESM suite",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not applicable."
+          },
+          "note": "Designations per Seaforces and Wikipedia."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 64,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-type052d",
+            "seaforces-type052d",
+            "zhwiki-type052d"
+          ],
+          "note": "64 cells in eight 8-cell modules. Universally reported, but only reliability-C pages stating the figure could be opened in this research pass (search budget exhausted), hence the low confidence grade. Naval Technology confirms the multi-purpose VLS and its weapons but does not state the count."
+        },
+        "type": "GJB 5860-2006 universal VLS: square cells with 850 mm sides, 9 m, 7 m or 3.3 m deep, supporting cold launch and hot launch (concentric-canister exhaust inside each cell)",
+        "split": "32 forward, 32 aft",
+        "compatible": [
+          "CN_SAM_HHQ9B",
+          "CN_ASM_YJ18",
+          "CN_LACM_CJ10",
+          "CN_ASW_CY5",
+          "CN_ASW_YU8"
+        ],
+        "compatible_unconfirmed": [
+          "CN_ASM_YJ20",
+          "CN_ASBM_YJ21",
+          "CN_SAM_HHQ16"
+        ],
+        "typical_loadout_note": "The load-out mix is not public. Any mix used in a scenario is an analyst assumption; no source opened in this research pass states one. Unconfirmed compatibility claims: YJ-20 anti-ship ballistic/hypersonic missile (both Wikipedias say the class can launch it; the VLS is the same standard as the Type 055's, from which DoD confirms a YJ-21 launch); HQ-16 and quad-packed DK-10A medium-range SAMs and YJ-83 (Naval Technology, Seaforces - a launcher capability from export literature, not observed in PLAN service)."
+      },
+      "aviation": {
+        "hangar": 1,
+        "aircraft": [
+          {
+            "platform_id": "CN_HELO_Z9C",
+            "count": 1,
+            "note": "One Z-9C or Ka-28 (Naval Technology). The original-length flight deck is too short for routine Z-20 operations, which is why the variant was stretched."
+          },
+          {
+            "platform_id": "CN_HELO_KA28",
+            "count": 0,
+            "note": "Alternative embarked type (Ka-28); one helicopter total."
+          }
+        ],
+        "note": "Single hangar and one-spot flight deck."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure for simultaneous HHQ-9B engagements. Four fixed Type 346A faces give all-round tracking; channel counts are not published."
+        },
+        "note": "Type 346A provides search, track and missile guidance support for HHQ-9B; no separate illuminator radars appear in any published sensor list for the class. Anti-ship targeting beyond the horizon depends on the Type 366, the embarked helicopter and off-board cueing via datalink."
+      },
+      "notes": "Employment: the workhorse AAW/multi-role destroyer of all three theater navies and the usual carrier escort alongside a Type 055: Chengdu and Taiyuan sailed with Liaoning and the Type 055 Nanchang in April 2021, and Wikipedia's projected Fujian group lists three Type 052Ds with one Type 055 and one Type 052C. CRS describes the class as displacing about 7,500 tons with phased-array radars and VLS 'outwardly broadly similar' to US Aegis ships and in serial production for over a decade. Strengths: first PLAN ship with a canister-based universal VLS (the Type 052C could fire only HHQ-9 from its revolver launchers), so the 64 cells can be re-roled between air defence, anti-ship, land attack and ASW; liquid-cooled flat-panel Type 346A; VDS and towed array on a destroyer hull. Weaknesses and modelling cautions: 64 cells is two-thirds of the 96 on a Flight III Arleigh Burke (The War Zone's figure) and none of the sources opened shows a quad-packed medium SAM in PLAN service, so every ASCM or ASW round loaded costs a long-range SAM; point defence is one gun CIWS forward and one 24-round HHQ-10 aft, leaving single-layer coverage on each arc; one small helicopter (Z-9C/Ka-28) limits ASW reach; the early ships carry the slower-firing Type 730. Naval Technology attributes the hull sonar to an MGK-335-family set rather than SJD-9 - sonar fit is not firmly established in open sources.",
+      "sources": [
+        "crs-rl33153",
+        "csis-chinapower-naval-modernization",
+        "csis-mt-yj18",
+        "navaltech-type052d",
+        "twz-type055-detailed-look",
+        "navalnews-plan-review-2025-surface",
+        "seaforces-type052d",
+        "wiki-type052d",
+        "zhwiki-type052d",
+        "wiki-gjb5860",
+        "wiki-type346-radar",
+        "wiki-type730",
+        "wiki-liaoning",
+        "wiki-fujian"
+      ]
+    },
+    {
+      "id": "CN_DDG_052DL",
+      "country": "CN",
+      "kind": "surface",
+      "type": "DDG",
+      "class_name": "Type 052DL",
+      "nato_name": "Luyang III (stretched variant; no separate NATO reporting name confirmed in the sources opened)",
+      "display_name": "Type 052DL Luyang III-class destroyer (stretched flight deck)",
+      "variant_modelled": "Lengthened Luyang III: Batch 3 '052DL' (12 ships, commissioned 2020-2022) and Batch 4 (commissioned from February 2025; called '052DM' by Naval News and '052DGII' in Chinese usage). Armament is identical; Batch 4 differs in radar fit.",
+      "role": "The current-production PLAN destroyer: a Type 052D with the hangar and flight deck lengthened by about 4 m to operate the Z-20F ASW helicopter, a new anti-stealth (metre-wave) air-search radar aft and, in the latest batch, a dual-face rotating X-band AESA on the foremast. Same 64-cell universal VLS and Type 346A radar as the base ship. Area air defence, anti-surface strike and improved ASW for carrier, amphibious and independent task groups.",
+      "status": {
+        "in_service": {
+          "value": 23,
+          "unit": "count",
+          "min": 22,
+          "max": 23,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "zhwiki-type052d",
+            "wiki-type052d",
+            "navalnews-plan-review-2025-surface",
+            "crs-rl33153"
+          ],
+          "note": "12 Batch 3 ships (CRS, quoting Naval News: 12 Type 052DL in service by August 2022) plus 11 Batch 4 ships commissioned February 2025 - 2026. Chinese Wikipedia (checked 2026-12-08) lists 36 of the 38-hull family (13 Type 052D + 23 lengthened) in service, the latest being 111 Xinyang (Jiangnan, launched March 2025, commissioned 2026, no day given). English Wikipedia gave a class total of 35 as of March 2026. Lower bound 22 if Xinyang's commissioning is not confirmed."
+        },
+        "building_or_planned": {
+          "value": 2,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "zhwiki-type052d",
+            "navalnews-plan-review-2025-surface"
+          ],
+          "note": "Chinese Wikipedia (checked 2026-12-08): 130 Shantou (Dajiang, launched June 2025) and 178 (unnamed, Jiangnan, launched August 2025), both on sea trials with service entry expected mid-2027. Naval News: Dalian built six Batch 4 ships and Jiangnan six or seven, 'up to 13 in total', consistent with 11 commissioned plus 2."
+        },
+        "first_commissioned": 2020,
+        "fleets": "Northern, Eastern and Southern Theater Navies",
+        "note": "First of type Zibo (156) launched 2018, commissioned 12 January 2020. Batch 4 began with Dazhou (135), launched December 2022 and commissioned February 2025. 'Type 052DL' is an unofficial label (Wikipedia; CSIS: 'informally called the Type 052DL'); Naval News calls the newest ships Type 052DM. Seaforces' list is stale for Batch 4 and gives 157 as 'Yeosu' (other sources: Lishui). Total family (052D + 052DL/DM) built or building: 38 per Chinese Wikipedia."
+      },
+      "hull_names": [
+        {
+          "name": "Zibo",
+          "pennant": "156"
+        },
+        {
+          "name": "Tangshan",
+          "pennant": "122"
+        },
+        {
+          "name": "Suzhou",
+          "pennant": "132"
+        },
+        {
+          "name": "Huainan",
+          "pennant": "123"
+        },
+        {
+          "name": "Nanning",
+          "pennant": "162"
+        },
+        {
+          "name": "Kaifeng",
+          "pennant": "124"
+        },
+        {
+          "name": "Guilin",
+          "pennant": "164"
+        },
+        {
+          "name": "Zhanjiang",
+          "pennant": "165"
+        },
+        {
+          "name": "Baotou",
+          "pennant": "133"
+        },
+        {
+          "name": "Jiaozuo",
+          "pennant": "163"
+        },
+        {
+          "name": "Shaoxing",
+          "pennant": "134"
+        },
+        {
+          "name": "Lishui",
+          "pennant": "157"
+        },
+        {
+          "name": "Dazhou",
+          "pennant": "135"
+        },
+        {
+          "name": "Cangzhou",
+          "pennant": "125"
+        },
+        {
+          "name": "Heze",
+          "pennant": "126"
+        },
+        {
+          "name": "Zhumadian",
+          "pennant": "127"
+        },
+        {
+          "name": "Weinan",
+          "pennant": "166"
+        },
+        {
+          "name": "Suzhou (Anhui)",
+          "pennant": "158"
+        },
+        {
+          "name": "Loudi",
+          "pennant": "176"
+        },
+        {
+          "name": "Rikaze",
+          "pennant": "159"
+        },
+        {
+          "name": "Ganzi",
+          "pennant": "128"
+        },
+        {
+          "name": "Tongchuan",
+          "pennant": "177"
+        },
+        {
+          "name": "Xinyang",
+          "pennant": "111"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 161,
+          "unit": "m",
+          "min": 159,
+          "max": 162,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "seaforces-type052d",
+            "wiki-type052d",
+            "zhwiki-type052d"
+          ],
+          "note": "Seaforces 161 m; English Wikipedia 162 m (body text: flight deck extended by 4 m); Chinese Wikipedia 159 m (4.5 m extension on 156 m). CSIS confirms only 'an extended helicopter deck'. Encyclopedia-grade figures only."
+        },
+        "beam_m": {
+          "value": 17,
+          "unit": "m",
+          "min": 17,
+          "max": 18,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "seaforces-type052d",
+            "wiki-type052d",
+            "navaltech-type052d"
+          ],
+          "note": "Unchanged from the base ship; Wikipedia 17.2 m for the stretched hull; Naval Technology 18 m for the class."
+        },
+        "draft_m": {
+          "value": 6,
+          "unit": "m",
+          "min": 6,
+          "max": 6.2,
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-type052d",
+            "seaforces-type052d"
+          ],
+          "note": "Wikipedia gives 6.2 m for the stretched hull."
+        },
+        "displacement_full_t": {
+          "value": 7700,
+          "unit": "t",
+          "min": 7500,
+          "max": 7700,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type052d",
+            "zhwiki-type052d",
+            "crs-rl33153"
+          ],
+          "note": "English Wikipedia 7,700 t for the stretched variant; Chinese Wikipedia 7,500 t; CRS gives 'about 7,500 tons' for the class without distinguishing variants."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 30,
+          "unit": "kn",
+          "min": 30,
+          "max": 32,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-type052d",
+            "seaforces-type052d",
+            "wiki-type052d"
+          ],
+          "note": "Class figure; Chinese Wikipedia claims 32 kn."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure."
+        },
+        "range_nm": {
+          "value": 4500,
+          "unit": "nm",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type052d"
+          ],
+          "note": "4,500 nm at 15 kn (class figure, Wikipedia only)."
+        },
+        "propulsion": "CODOG, 2 x QC-280 gas turbines (28 MW each) and 2 x MTU 20V 956 TB92 diesels, 2 shafts. Chinese Wikipedia, citing a 2026 PLA Daily report, says later hulls use the domestic CGT-30M gas turbine (low confidence)."
+      },
+      "crew": {
+        "value": 280,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-type052d",
+          "seaforces-type052d",
+          "wiki-type052d"
+        ],
+        "note": "Class figure."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "As Type 052D; no signature changes reported. Qualitative judgement from published imagery.",
+        "acoustic_class": "average",
+        "acoustic_basis": "No public acoustic data for the class. 'average' is this database's default for a modern gas-turbine surface combatant, not a sourced assessment. DoD (quoted by CRS) judges that the PLAN 'continues to lack a robust deep-water ASW capability'."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_346A",
+          "count": 4,
+          "note": "Four fixed flat-panel AESA faces, as on the base ship."
+        },
+        {
+          "sensor_id": "CN_RADAR_052DL_VHF",
+          "count": 1,
+          "note": "New 'anti-stealth' metre-wave air-search radar on the after mast replacing the Type 517B/518 Yagi array (CSIS: 'a new anti-stealth radar'; Chinese Wikipedia: 517B upgraded to a YLC-8B-derived set, nicknamed the 'fly swatter'). No official designation is public; id coined here."
+        },
+        {
+          "sensor_id": "CN_RADAR_364",
+          "count": 1,
+          "note": "Batch 3 ships only: Type 364 in the foremast radome."
+        },
+        {
+          "sensor_id": "CN_RADAR_368",
+          "count": 1,
+          "note": "Batch 4 ships only (low confidence, Chinese Wikipedia): the Type 364 is replaced by an H/LJQ-368 X-band dual-face rotating AESA, improving surface search and detection of low-observable sea-skimmers. Id coined here."
+        },
+        {
+          "sensor_id": "CN_RADAR_366",
+          "count": 1,
+          "note": "Type 366 over-the-horizon targeting radar."
+        },
+        {
+          "sensor_id": "CN_RADAR_344",
+          "count": 1,
+          "note": "Type 344 gun fire-control radar."
+        },
+        {
+          "sensor_id": "CN_SONAR_SJD9",
+          "count": 1,
+          "note": "Hull-mounted sonar (SJD-9 per Wikipedia / Seaforces; Naval Technology lists an MGK-335-family set for the class)."
+        },
+        {
+          "sensor_id": "CN_SONAR_SJG311",
+          "count": 1,
+          "note": "Variable-depth sonar."
+        },
+        {
+          "sensor_id": "CN_SONAR_SJG206",
+          "count": 1,
+          "note": "Towed array (designation not confirmed)."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_SAM_HHQ9B",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 64 cells; load-out not public."
+          },
+          "note": "Extended-range HHQ-9 (Naval Technology: 'HHQ-9 series'; Seaforces: HHQ-9B). Primary area-defence weapon."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ18",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 64 cells; load-out not public."
+          },
+          "note": "YJ-18A (CSIS Missile Threat: shipboard VLS variant on Luyang III; estimated range 220-540 km, Mach 0.8 cruise with a Mach 2.5-3.0 terminal sprint)."
+        },
+        {
+          "weapon_id": "CN_LACM_CJ10",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 64 cells; load-out not public."
+          },
+          "note": "Land-attack cruise missile listed for the class by Naval Technology and Wikipedia; operational embarkation on Type 052D is less well evidenced than on Type 055."
+        },
+        {
+          "weapon_id": "CN_ASW_CY5",
+          "launcher": "GJB 5860-2006 universal VLS",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Shares the 64 cells; load-out not public."
+          },
+          "note": "CY-5 / Yu-8-series rocket-assisted torpedo (Naval Technology, Seaforces, Wikipedia)."
+        },
+        {
+          "weapon_id": "CN_GUN_PJ38",
+          "launcher": "1 x 130 mm single mount forward",
+          "mounts": 1,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Magazine capacity not public."
+          },
+          "note": "H/PJ-38 (Naval Technology) / H/PJ-45 (Wikipedia, Seaforces)."
+        },
+        {
+          "weapon_id": "CN_CIWS_1130",
+          "launcher": "1 x H/PJ-11 Type 1130 11-barrel 30 mm forward of the bridge",
+          "mounts": 1,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "All lengthened ships carry the Type 1130 (Chinese Wikipedia: Type 1130 from hull 131 onward; Wikipedia's CIWS article: 'later Type 052D')."
+        },
+        {
+          "weapon_id": "CN_SAM_HHQ10",
+          "launcher": "1 x 24-cell launcher on the hangar roof",
+          "mounts": 1,
+          "rounds": {
+            "value": 24,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-type052d",
+              "seaforces-type052d",
+              "zhwiki-type052d"
+            ],
+            "note": "24 ready rounds. Universally reported, but only reliability-C pages stating the figure could be opened in this research pass (search budget exhausted), hence the low confidence grade."
+          },
+          "note": "Covers the after arc."
+        },
+        {
+          "weapon_id": "CN_TORP_YU7",
+          "launcher": "2 x Type 7424B triple 324 mm torpedo tubes",
+          "mounts": 2,
+          "rounds": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navaltech-type052d",
+              "seaforces-type052d"
+            ],
+            "note": "Six tubes; reload stowage not public."
+          },
+          "note": "Yu-7 lightweight torpedoes."
+        },
+        {
+          "weapon_id": "CN_DECOY_726",
+          "launcher": "4 x 18-tube Type 726-4 decoy launchers",
+          "mounts": 4,
+          "rounds": {
+            "value": 72,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navaltech-type052d"
+            ],
+            "note": "4 x 18 tubes (class figure, Naval Technology)."
+          },
+          "note": "Chaff / IR decoy rockets."
+        },
+        {
+          "weapon_id": "CN_ECM_SHIP",
+          "launcher": "H/RJZ-726 ECM and NRJ-6A ESM suite",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not applicable."
+          },
+          "note": "Designations per Seaforces and Wikipedia."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 64,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-type052d",
+            "seaforces-type052d",
+            "zhwiki-type052d"
+          ],
+          "note": "64 cells in eight 8-cell modules, unchanged from the base ship. Universally reported, but only reliability-C pages stating the figure could be opened in this research pass (search budget exhausted), hence the low confidence grade."
+        },
+        "type": "GJB 5860-2006 universal VLS: square cells with 850 mm sides, 9 m, 7 m or 3.3 m deep, supporting cold launch and hot launch (concentric-canister exhaust inside each cell)",
+        "split": "32 forward, 32 aft",
+        "compatible": [
+          "CN_SAM_HHQ9B",
+          "CN_ASM_YJ18",
+          "CN_LACM_CJ10",
+          "CN_ASW_CY5",
+          "CN_ASW_YU8"
+        ],
+        "compatible_unconfirmed": [
+          "CN_ASM_YJ20",
+          "CN_ASBM_YJ21",
+          "CN_ASM_YJ17",
+          "CN_SAM_HHQ16"
+        ],
+        "typical_loadout_note": "The load-out mix is not public. Any mix used in a scenario is an analyst assumption; no source opened in this research pass states one. Unconfirmed: YJ-20 (both Wikipedias) and, for Batch 4 only, YJ-17 (Chinese Wikipedia); HQ-16 / DK-10A / YJ-83 per export-literature capability lists (Naval Technology, Seaforces)."
+      },
+      "aviation": {
+        "hangar": 1,
+        "aircraft": [
+          {
+            "platform_id": "CN_HELO_Z20F",
+            "count": 1,
+            "note": "The stretch exists to operate the Z-20-family ASW helicopter (Wikipedia: flight deck extended 4 m 'likely for the Harbin Z-20'; Chinese Wikipedia: Z-20F)."
+          }
+        ],
+        "note": "Single hangar; lengthened hangar and flight deck."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure for simultaneous HHQ-9B engagements."
+        },
+        "note": "As Type 052D: Type 346A search and track with guidance support for HHQ-9B; no separate illuminator radars in published sensor lists. The metre-wave radar aft adds long-range early warning against low-observable aircraft but is not a fire-control sensor; the Batch 4 X-band rotating AESA improves horizon search against sea-skimmers."
+      },
+      "notes": "The numerically dominant modern PLAN destroyer and the type a 2026 scenario will most often meet: 22 lengthened ships in service on top of 13 originals, with Naval News calling 2025 a banner year (seven or eight delivered) and up to three more to come. Compared with the base Type 052D the gains are in sensors and aviation, not magazine depth: the larger Z-20F ASW helicopter in place of the Z-9C, a counter-stealth early-warning radar, and (Batch 4) a fast-refresh X-band AESA for the sea-skimmer problem at the cost of some of the Type 364's air-search function. The 64-cell VLS, single forward Type 1130 and single aft 24-round HHQ-10 are unchanged, so the same magazine trade-offs and thin point defence apply. Batch 4 radar details and the gas-turbine change rest on Chinese Wikipedia alone and should be treated as provisional. For hull-specific modelling: Batch 3 = 156, 122, 132, 123, 162, 124, 164, 165, 133, 163, 134, 157; Batch 4 = 135, 125, 126, 127, 166, 158, 176, 159, 128, 177.",
+      "sources": [
+        "crs-rl33153",
+        "csis-chinapower-naval-modernization",
+        "csis-mt-yj18",
+        "navaltech-type052d",
+        "navalnews-plan-review-2025-surface",
+        "seaforces-type052d",
+        "wiki-type052d",
+        "zhwiki-type052d",
+        "wiki-gjb5860",
+        "wiki-type730"
+      ]
+    },
+    {
+      "id": "CN_DDG_052C",
+      "country": "CN",
+      "kind": "surface",
+      "type": "DDG",
+      "class_name": "Type 052C",
+      "nato_name": "Luyang II",
+      "display_name": "Type 052C Luyang II-class destroyer",
+      "variant_modelled": "Type 052C as built (HHQ-9 revolver VLS, YJ-62, 100 mm gun, 2 x Type 730); any mid-life upgrade is not documented in detail",
+      "role": "China's first area-air-defence destroyer with a fixed four-face AESA radar (Type 346) and vertically launched long-range SAMs: 48 HHQ-9 in cold-launch revolver launchers plus eight YJ-62 long-range subsonic anti-ship missiles. Six ships serve as second-line air-defence escorts in the Southern and Eastern Theater Navies.",
+      "status": {
+        "in_service": {
+          "value": 6,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-type052c",
+            "seaforces-type052c",
+            "zhwiki-type052c",
+            "navaltech-type052c"
+          ],
+          "note": "Six ships, all listed active by both Wikipedias and Seaforces (Chinese Wikipedia page revised December 2026). Naval Technology's older page covers only the first two."
+        },
+        "building_or_planned": {
+          "value": 0,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "wiki-type052c",
+            "seaforces-type052c"
+          ],
+          "note": "Production ended with the sixth ship (commissioned 2015); superseded by the Type 052D."
+        },
+        "first_commissioned": 2004,
+        "fleets": "Southern Theater Navy (170, 171), Eastern Theater Navy (150-153)",
+        "note": "Two batches from Jiangnan: Lanzhou (170) and Haikou (171) launched 2003; four more launched 2010-2012 and commissioned 2013-2015. Commissioning date of the lead ship is given as 18 July 2004 by English Wikipedia and 18 October 2005 by Seaforces / Chinese Wikipedia. Chinese Wikipedia flags Lanzhou and Haikou as having 'completed upgrade refit' without details; no source opened describes the scope, so the as-built fit is modelled."
+      },
+      "hull_names": [
+        {
+          "name": "Lanzhou",
+          "pennant": "170"
+        },
+        {
+          "name": "Haikou",
+          "pennant": "171"
+        },
+        {
+          "name": "Changchun",
+          "pennant": "150"
+        },
+        {
+          "name": "Zhengzhou",
+          "pennant": "151"
+        },
+        {
+          "name": "Jinan",
+          "pennant": "152"
+        },
+        {
+          "name": "Xi'an",
+          "pennant": "153"
+        }
+      ],
+      "dimensions": {
+        "length_m": {
+          "value": 155,
+          "unit": "m",
+          "min": 153,
+          "max": 155.5,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-type052c",
+            "seaforces-type052c",
+            "navaltech-type052c",
+            "zhwiki-type052c"
+          ],
+          "note": "155 m (Wikipedia, Seaforces); 155.5 m (Chinese Wikipedia); 153 m (Naval Technology)."
+        },
+        "beam_m": {
+          "value": 17,
+          "unit": "m",
+          "min": 16.5,
+          "max": 17.2,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-type052c",
+            "seaforces-type052c",
+            "navaltech-type052c",
+            "zhwiki-type052c"
+          ],
+          "note": "17 m (Wikipedia, Seaforces); 17.2 m (Chinese Wikipedia); 16.5 m (Naval Technology)."
+        },
+        "draft_m": {
+          "value": 6,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-type052c",
+            "wiki-type052c",
+            "seaforces-type052c"
+          ]
+        },
+        "displacement_full_t": {
+          "value": 7000,
+          "unit": "t",
+          "min": 6600,
+          "max": 7000,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "wiki-type052c",
+            "seaforces-type052c",
+            "zhwiki-type052c",
+            "navaltech-type052c"
+          ],
+          "note": "7,000 t full load (Wikipedia, Seaforces - 5,800 t standard, Chinese Wikipedia); Naval Technology 6,600 t."
+        },
+        "mast_height_m": {
+          "value": null,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No reliable public figure."
+        }
+      },
+      "performance": {
+        "max_speed_kn": {
+          "value": 30,
+          "unit": "kn",
+          "min": 29,
+          "max": 31,
+          "confidence": "medium",
+          "estimate": true,
+          "sources": [
+            "navaltech-type052c",
+            "wiki-type052c",
+            "seaforces-type052c"
+          ],
+          "note": "Naval Technology 30 kn; Wikipedia 29 kn; Seaforces / Chinese Wikipedia 31+ kn."
+        },
+        "cruise_speed_kn": {
+          "value": null,
+          "unit": "kn",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure; range figures are quoted at 15-18 kn."
+        },
+        "range_nm": {
+          "value": 4500,
+          "unit": "nm",
+          "min": 4000,
+          "max": 4500,
+          "confidence": "low",
+          "estimate": true,
+          "sources": [
+            "wiki-type052c",
+            "seaforces-type052c",
+            "zhwiki-type052c"
+          ],
+          "note": "4,500 nm at 15 kn (Wikipedia) or about 4,000 nm at 18 kn (Seaforces, Chinese Wikipedia). Naval Technology prints '14,000 nm at 14 kt', which is not credible for the type and is disregarded."
+        },
+        "propulsion": "CODOG, 2 x gas turbines (Ukrainian DA80/DN80 / UGT-25000 in the first pair; Chinese-built QC-280 in the later four) and 2 x MTU 20V 956 TB92 diesels, 2 shafts with controllable-pitch propellers. Wikipedia notes blade problems with the DA80 turbines."
+      },
+      "crew": {
+        "value": 250,
+        "unit": "count",
+        "min": 220,
+        "max": 280,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "navaltech-type052c",
+          "wiki-type052c",
+          "seaforces-type052c"
+        ],
+        "note": "Sources disagree: 250 (Naval Technology), 280 (Wikipedia), 220 (Seaforces, Chinese Wikipedia)."
+      },
+      "signature": {
+        "rcs_class": "medium",
+        "rcs_basis": "Sloped hull and superstructure derived from the Type 052B with the bridge raised for the four arrays, but conventional masts, exposed box launchers and convex radar covers. Qualitative judgement from published imagery.",
+        "acoustic_class": "average",
+        "acoustic_basis": "No public acoustic data for the class. 'average' is this database's default for a modern gas-turbine surface combatant, not a sourced assessment. DoD (quoted by CRS) judges that the PLAN 'continues to lack a robust deep-water ASW capability'."
+      },
+      "sensors": [
+        {
+          "sensor_id": "CN_RADAR_346",
+          "count": 4,
+          "note": "Type 346 'Dragon Eye' AESA, four fixed faces under convex covers (the later Type 346A moved to flat, liquid-cooled panels); the first AESA radar of its kind in PLAN service; search, track and HHQ-9 fire control (Wikipedia; Naval Technology: four phased arrays)."
+        },
+        {
+          "sensor_id": "CN_RADAR_517",
+          "count": 1,
+          "note": "Type 517 / 517H-1 / 517B long-range VHF 2-D air-search Yagi radar on the after mast (Naval Technology; Wikipedia; Seaforces)."
+        },
+        {
+          "sensor_id": "CN_RADAR_364",
+          "count": 1,
+          "note": "Type 364 air/surface search radar in the foremast radome (Wikipedia; Seaforces)."
+        },
+        {
+          "sensor_id": "CN_RADAR_366",
+          "count": 1,
+          "note": "Type 366 ('Band Stand') over-the-horizon surface search and YJ-62 targeting radar (Wikipedia; Naval Technology: Band Stand)."
+        },
+        {
+          "sensor_id": "CN_RADAR_344",
+          "count": 1,
+          "note": "Type 344 main-gun fire-control radar (Wikipedia; Seaforces). Each Type 730 has its own Type 347G / LJP-349 tracker."
+        },
+        {
+          "sensor_id": "CN_SONAR_SJD9",
+          "count": 1,
+          "note": "Hull-mounted active/passive sonar: SJD-8/9 (Naval Technology), SJD-9 (Seaforces, Chinese Wikipedia). Wikipedia also lists a towed array; not corroborated, and no VDS."
+        }
+      ],
+      "armament": [
+        {
+          "weapon_id": "CN_SAM_HHQ9",
+          "launcher": "8 x six-round cold-launch revolver VLS modules (6 forward, 2 aft)",
+          "mounts": 8,
+          "rounds": {
+            "value": 48,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navaltech-type052c",
+              "wiki-type052c",
+              "seaforces-type052c",
+              "zhwiki-type052c"
+            ],
+            "note": "48 HHQ-9: 36 forward, 12 aft."
+          },
+          "note": "The only missile the VLS can fire."
+        },
+        {
+          "weapon_id": "CN_ASM_YJ62",
+          "launcher": "2 x quad canister launchers forward of the hangar",
+          "mounts": 2,
+          "rounds": {
+            "value": 8,
+            "unit": "count",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "navaltech-type052c",
+              "wiki-type052c",
+              "seaforces-type052c"
+            ],
+            "note": "8 missiles, no reloads."
+          },
+          "note": "Subsonic long-range ASCM; Naval Technology quotes 280 km."
+        },
+        {
+          "weapon_id": "CN_GUN_PJ87",
+          "launcher": "1 x 100 mm single mount forward",
+          "mounts": 1,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Magazine capacity not public."
+          },
+          "note": "H/PJ-87; Naval Technology quotes 90 rounds per minute."
+        },
+        {
+          "weapon_id": "CN_CIWS_730",
+          "launcher": "2 x H/PJ-12 Type 730 7-barrel 30 mm",
+          "mounts": 2,
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not public."
+          },
+          "note": "Naval Technology: 4,600-5,800 rounds per minute, 3 km range. Wikipedia records that the Type 730 suffered jamming in service, which may have influenced the Type 052D's CIWS choice."
+        },
+        {
+          "weapon_id": "CN_TORP_YU7",
+          "launcher": "2 x triple 324 mm torpedo tubes",
+          "mounts": 2,
+          "rounds": {
+            "value": 6,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-type052c",
+              "seaforces-type052c",
+              "zhwiki-type052c"
+            ],
+            "note": "Six tubes (encyclopedia-grade sources only); reloads not public."
+          },
+          "note": "Lightweight ASW torpedoes."
+        },
+        {
+          "weapon_id": "CN_DECOY_726",
+          "launcher": "4 x 18-tube H/RJZ-726-4A decoy launchers",
+          "mounts": 4,
+          "rounds": {
+            "value": 72,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "zhwiki-type052c",
+              "wiki-type052c"
+            ],
+            "note": "4 x 18 tubes per Chinese Wikipedia; English Wikipedia confirms four 726-4A launchers."
+          },
+          "note": "Chaff / IR decoy rockets."
+        },
+        {
+          "weapon_id": "CN_ECM_SHIP",
+          "launcher": "NRJ-6A ESM and H/RJZ-726 ECM suite",
+          "rounds": {
+            "value": null,
+            "unit": "count",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not applicable."
+          },
+          "note": "Naval Technology describes a then-new ECM system with phased-array jammers."
+        }
+      ],
+      "vls": {
+        "cells": {
+          "value": 48,
+          "unit": "count",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-type052c",
+            "wiki-type052c",
+            "seaforces-type052c"
+          ],
+          "note": "Eight six-round revolver modules, cold launch."
+        },
+        "type": "HHQ-9 cold-launch revolver (rotary) VLS, six rounds per module - not a universal launcher",
+        "split": "36 forward (six modules), 12 aft (two modules forward of the hangar)",
+        "compatible": [
+          "CN_SAM_HHQ9"
+        ],
+        "typical_loadout_note": "Fixed load-out: 48 HHQ-9. Whether the launchers accept the longer-range HHQ-9B is not established in open sources."
+      },
+      "aviation": {
+        "hangar": 1,
+        "aircraft": [
+          {
+            "platform_id": "CN_HELO_KA28",
+            "count": 1,
+            "note": "One Ka-28 ASW helicopter (Naval Technology, Wikipedia)."
+          },
+          {
+            "platform_id": "CN_HELO_Z9C",
+            "count": 0,
+            "note": "Alternative embarked type (Z-9C); one helicopter total."
+          }
+        ],
+        "note": "Single stern hangar and helicopter landing platform."
+      },
+      "fire_control": {
+        "area_sam_channels": {
+          "value": null,
+          "unit": "count",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "No public figure for simultaneous HHQ-9 engagements."
+        },
+        "note": "Type 346 directs HHQ-9 (track and uplink); Type 366 provides YJ-62 targeting, Type 344 the main gun, on-mount trackers the Type 730s (Wikipedia)."
+      },
+      "notes": "Employment: second-line area-air-defence escort. The four later ships form part of an Eastern Theater Navy destroyer flotilla (Chinese Wikipedia lists Changchun as a flagship) and the first pair serve in the South (Lanzhou and Haikou exercised in the South China Sea in January 2025); Wikipedia's projected Fujian group includes one Type 052C alongside one Type 055 and three Type 052Ds. Limitations relative to the Type 052D: the revolver VLS fires only HHQ-9, so there is no magazine flexibility, no land-attack missile and no VLS ASW weapon; anti-ship armament is eight subsonic YJ-62 in deck canisters; first-generation convex-cover Type 346 arrays; Type 730 CIWS that Wikipedia says suffered jamming; hull sonar only (no VDS; towed array uncorroborated); one Ka-28/Z-9C. Chinese Wikipedia itself notes that air defence rests solely on the long-range SAM and the terminal guns, with no medium/short-range missile layer (there is no HHQ-10). It does carry two Type 730 mounts, against the single gun CIWS of the later classes. Mid-life upgrade status is the main open question: an upgrade refit of the first pair is asserted without detail by one encyclopedia source.",
+      "sources": [
+        "crs-rl33153",
+        "navaltech-type052c",
+        "seaforces-type052c",
+        "wiki-type052c",
+        "zhwiki-type052c",
+        "wiki-type346-radar",
+        "wiki-type730",
+        "wiki-fujian"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "crs-rl33153",
+      "title": "China Naval Modernization: Implications for U.S. Navy Capabilities - Background and Issues for Congress (RL33153, updated April 24, 2025)",
+      "publisher": "Congressional Research Service (copy hosted by Federation of American Scientists)",
+      "url": "https://sgp.fas.org/crs/row/RL33153.pdf",
+      "published": "2025-04-24",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "dod-cmpr-2025",
+      "title": "Annual Report to Congress: Military and Security Developments Involving the People's Republic of China 2025",
+      "publisher": "U.S. Department of Defense / Department of War (copy hosted by andrewerickson.com)",
+      "url": "https://www.andrewerickson.com/wp-content/uploads/2025/12/China-Military-Power-Report_20251223.pdf",
+      "published": "2025-12-23",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A",
+      "note": "Read from the mirror copy; the official media.defense.gov URL returned HTTP 403 to the fetch tool."
+    },
+    {
+      "id": "csis-chinapower-fujian",
+      "title": "How Advanced Is China's Third Aircraft Carrier?",
+      "publisher": "CSIS ChinaPower Project",
+      "url": "https://chinapower.csis.org/china-type-003-fujian-aircraft-carrier/",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-chinapower-liaoning",
+      "title": "How Does China's First Aircraft Carrier Stack Up?",
+      "publisher": "CSIS ChinaPower Project",
+      "url": "https://chinapower.csis.org/aircraft-carrier/",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-chinapower-shandong",
+      "title": "What Do We Know (So Far) about China's Second Aircraft Carrier? (Type 001A / Type 002 Shandong)",
+      "publisher": "CSIS ChinaPower Project",
+      "url": "https://chinapower.csis.org/china-aircraft-carrier-type-001a/",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A",
+      "note": "Comparison table states its Liaoning data comes from IISS The Military Balance."
+    },
+    {
+      "id": "csis-chinapower-naval-modernization",
+      "title": "How Is China Modernizing Its Navy?",
+      "publisher": "CSIS ChinaPower Project",
+      "url": "https://chinapower.csis.org/china-naval-modernization/",
+      "published": "2023-11-09",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "csis-mt-yj18",
+      "title": "YJ-18",
+      "publisher": "CSIS Missile Threat",
+      "url": "https://missilethreat.csis.org/missile/yj-18/",
+      "published": "2024-04-23",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "nids-commentary-400-fujian",
+      "title": "China's Aircraft Carrier Fujian: Milestone Achieved, Challenges Ahead in Carrier Aviation (NIDS Commentary No. 400)",
+      "publisher": "National Institute for Defense Studies (Japan Ministry of Defense)",
+      "url": "https://www.nids.mod.go.jp/english/publication/commentary/pdf/commentary400e.pdf",
+      "published": "2025-10-03",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "A"
+    },
+    {
+      "id": "janes-fujian-commissioned-2025",
+      "title": "China commissions Fujian aircraft carrier",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/air/china-commissions-fujian-aircraft-carrier",
+      "published": "2025-11-07",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-fujian-airwing-2025",
+      "title": "China showcases carrier air wing capabilities aboard Fujian",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/osint-insights/defence-news/sea/china-showcases-carrier-air-wing-capabilities-aboard-fujian",
+      "published": "2025-09-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "janes-plan-review-2019",
+      "title": "Chinese navy puts newest platforms on display",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/chinese-navy-puts-newest-platforms-on-display",
+      "published": "2019-04-24",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-fujian-catapult-ops-2025",
+      "title": "China's Aircraft Carrier Capability Just Made A Stunning Leap Forward",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/chinas-aircraft-carrier-capability-just-made-a-stunning-leap-forward",
+      "published": "2025-09-22",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-type055-detailed-look",
+      "title": "Our Most Detailed Look Yet At China's Type 055 Super Destroyer",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/our-most-detailed-look-yet-at-chinas-type-055-super-destroyer",
+      "published": "2022-08-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "idsa-fujian-issue-brief-2025",
+      "title": "China's Fujian Aircraft Carrier: A Technological Leap in Shipbuilding (Issue Brief)",
+      "publisher": "Manohar Parrikar Institute for Defence Studies and Analyses (MP-IDSA)",
+      "url": "https://idsa.in/publisher/issuebrief/chinas-fujian-aircraft-carrier-a-technological-leap-in-shipbuilding",
+      "published": "2025-12-17",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B",
+      "note": "Figures are drawn mainly from PRC state and commercial media; treated as claims."
+    },
+    {
+      "id": "maritimeexec-fujian-commissioned",
+      "title": "China Commissions its Third and Most Advanced Aircraft Carrier",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/china-commissions-its-third-and-most-advanced-aircraft-carrier",
+      "published": "2025-11-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navalnews-plan-review-2025-surface",
+      "title": "Reviewing the Chinese Navy in 2025 - Part I: The Surface Fleet",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2026/01/reviewing-the-chinese-navy-in-2025-part-i-the-surface-fleet/",
+      "published": "2026-01",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B",
+      "note": "Read only as a search-result extract during this task; the page itself returned HTTP 403 to the fetch tool."
+    },
+    {
+      "id": "navalnews-carrier-flightops-2025",
+      "title": "Chinese aircraft carriers conduct about 1120 flight ops near Japan",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2025/06/chinese-aircraft-carriers-conduct-about-1120-flight-ops-near-japan/",
+      "published": "2025-06",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B",
+      "note": "Only the headline was seen (search result); the page returned HTTP 403 to the fetch tool. Used solely for the headline figure."
+    },
+    {
+      "id": "navaltech-type055",
+      "title": "Type 055 Class Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/type-055-class-destroyers/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type052d",
+      "title": "Luyang-III Class / Type 052D Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/luyang-052d-destroyers/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-type052c",
+      "title": "Type 052C Class (Luyang II Class) Guided Missile Destroyers",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/luyangclassmissilede/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B",
+      "note": "Older page describing the first two hulls only."
+    },
+    {
+      "id": "navaltech-liaoning",
+      "title": "Liaoning (ex-Varyag) Aircraft Carrier",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/varyag-aircraft-carrier-china/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B",
+      "note": "Older page; some figures (e.g. 33,000 t displacement) are not consistent with other sources and were not used."
+    },
+    {
+      "id": "armyrec-type055-tenth-2025",
+      "title": "China's tenth Type 055 destroyer starts sea trials to reinforce carrier protection in the Pacific",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-news-navy-2025/chinas-tenth-type-055-destroyer-starts-sea-trials-to-reinforce-carrier-protection-in-the-pacific",
+      "published": "2025-09-01",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "popsci-type055-launch-2017",
+      "title": "China launches Asia's biggest post-WWII warship",
+      "publisher": "Popular Science (Eastern Arsenal, J. Lin and P.W. Singer)",
+      "url": "https://www.popsci.com/china-launches-asias-biggest-post-wwii-warship",
+      "published": "2017-06-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "seaforces-type055",
+      "title": "Type 055 Renhai class Guided Missile Destroyer",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-055-Renhai-class-DDG.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "seaforces-type052d",
+      "title": "Type 052D Luyang III class Guided Missile Destroyer",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-052D-Luyang-III-class-DDG.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C",
+      "note": "Ship list is stale for Batch 4 (shows 2025-26 commissionings as pending)."
+    },
+    {
+      "id": "seaforces-type052c",
+      "title": "Type 052C Luyang II class Guided Missile Destroyer",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/marint/China-Navy-PLAN/Destroyers/Type-052C-Luyang-II-class-DDG.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type055",
+      "title": "Type 055 destroyer",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_055_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type052d",
+      "title": "Type 052D destroyer",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_052D_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type052c",
+      "title": "Type 052C destroyer",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_052C_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-liaoning",
+      "title": "Chinese aircraft carrier Liaoning",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Liaoning",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-shandong",
+      "title": "Chinese aircraft carrier Shandong",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Shandong",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-fujian",
+      "title": "Chinese aircraft carrier Fujian",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Fujian",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type346-radar",
+      "title": "Type 346 radar",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_346_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-gjb5860",
+      "title": "GJB 5860-2006",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/GJB_5860-2006",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-hq10",
+      "title": "HQ-10",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/HQ-10",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-type730",
+      "title": "Type 730 CIWS",
+      "publisher": "Wikipedia (English)",
+      "url": "https://en.wikipedia.org/wiki/Type_730_CIWS",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-type055",
+      "title": "055型驱逐舰 (Type 055 destroyer)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/055型驱逐舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-type052d",
+      "title": "052D型驱逐舰 (Type 052D destroyer)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/052D型驱逐舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-type052c",
+      "title": "052C型驱逐舰 (Type 052C destroyer)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/052C型驱逐舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-fujian",
+      "title": "福建号航空母舰 (Aircraft carrier Fujian)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/福建号航空母舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "zhwiki-liaoning",
+      "title": "辽宁号航空母舰 (Aircraft carrier Liaoning)",
+      "publisher": "Wikipedia (Chinese)",
+      "url": "https://zh.wikipedia.org/wiki/辽宁号航空母舰",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

@@ -26,10 +26,19 @@
       <div class="seg"><button id="btn-saves" class="tc-btn" title="Save or load this watch">SAVES</button></div>
       <div class="seg"><button id="btn-manual" class="tc-btn" title="Recognition manual (F1)">MANUAL</button></div>
       <div class="seg"><span class="k">Graphics</span><div class="tc-btns" id="gfx"></div></div>
-      <div class="seg grow" style="justify-content:flex-end">
+      <div class="seg grow" id="obj-seg" style="justify-content:flex-end" role="button" tabindex="0"
+           title="Show every objective and the time remaining (O)">
         <span class="k" id="obj-hint">Objective</span>
-        <span class="v" id="obj-text">Locate the Volsk surface action group</span>
+        <span class="v" id="obj-text">Locate the hostile surface action group</span>
+        <span class="k" id="obj-left"></span>
+        <span class="k" id="obj-caret">▾</span>
       </div>
+    </div>
+
+    <!-- Every objective, what it means, whether it is met, and the time left. -->
+    <div id="obj-panel" class="panel">
+      <div class="panel-h"><span>Objectives</span><span class="n" id="obj-count"></span></div>
+      <div id="obj-body"></div>
     </div>
 
     <!-- ── left column ─────────────────────────────────────────────────── -->
@@ -172,6 +181,8 @@
           build a kill web out of aircraft and submarines and destroyers, and shoot at a prediction.
         </p>
       </div>
+      <div id="opfor-pick"></div>
+      <div id="assist-pick"></div>
       <div id="mission-pick"></div>
       <div class="menu-btns">
         <button id="btn-start">Engage Now</button>
@@ -189,6 +200,7 @@
         <div>
           <h2>SET UP ENGAGEMENT</h2>
           <div class="sub">Compose both sides, place them, and choose how hot it starts.</div>
+          <div class="sub" id="setup-mission"></div>
         </div>
         <div class="setup-hd-r">
           <button class="ghost" id="btn-setup-fit">Fit</button>
@@ -207,6 +219,7 @@
       </div>
       <div class="setup-ft">
         <div id="setup-posture"></div>
+        <div id="setup-levers"></div>
         <div class="setup-ft-r">
           <div class="setup-tally" id="setup-tally"></div>
           <button id="btn-setup-go">Begin Operation</button>
@@ -236,7 +249,7 @@
       <div class="enc-hd">
         <div>
           <h2>RECOGNITION MANUAL</h2>
-          <div class="sub">Every hull, aircraft and weapon in the Kestrel Sea, and what each one is for.</div>
+          <div class="sub">Every hull, aircraft and weapon in the game, what each one is for, and the open-source figures behind it.</div>
         </div>
         <button class="ghost" id="btn-enc-close">Back</button>
       </div>
@@ -269,11 +282,33 @@
         <div class="brief" id="db-body"></div>
         <div class="scroll-more">▼  SCROLL FOR MORE  ▼</div>
       </div>
-      <div class="menu-btns">
-        <button id="btn-db-again">Run It Again</button>
+      <div id="db-link" class="db-link" style="display:none"></div>
+      <div class="menu-btns db-btns">
+        <button id="btn-db-again" title="The same sortie: same seed, same forces, same weather">Run It Again</button>
+        <button class="ghost" id="btn-db-change" title="Open the setup screen on this same sea, change one thing, and fight it again">Change One Thing</button>
+        <button class="ghost" id="btn-db-chart" title="The final plot with the fog lifted: where everything really was, and what he thought he knew">View Chart</button>
+        <button class="ghost" id="btn-db-link" title="Copy a link that reproduces this sortie: the same mission, navy and seed">Copy Link</button>
+        <button class="ghost" id="btn-db-next" style="display:none">Next Operation</button>
         <button class="ghost" id="btn-db-menu">Main Menu</button>
       </div>
     </div>
+  </div>
+
+  <!-- The final plot with the fog lifted, opened from the debrief. -->
+  <div id="review-bar">
+    <div class="rv-title">CHART REVIEW <span>· drag to pan, wheel to zoom</span></div>
+    <div class="rv-time">
+      <button id="rv-play" title="Play the sortie back from the slider's position">Play</button>
+      <input type="range" id="rv-slider" min="0" max="0" value="0" step="1" title="Wind the chart back to any moment of the sortie (a frame every twenty game seconds)">
+      <span id="rv-clock"></span>
+    </div>
+    <div class="rv-btns">
+      <button id="rv-yours" class="on" title="What your own plot showed">Your picture</button>
+      <button id="rv-truth" class="on" title="Where every ship and aircraft really was">The truth</button>
+      <button id="rv-his" title="What the opposing commander's plot showed, and how far off it was">His picture</button>
+      <button id="rv-back" class="back">Back to debrief</button>
+    </div>
+    <div class="rv-legend" id="rv-legend"></div>
   </div>
 
   <div id="loading">

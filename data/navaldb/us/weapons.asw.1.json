@@ -1,0 +1,2391 @@
+{
+  "country": "US",
+  "category": "weapons.asw",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "US_TORP_MK48",
+      "country": "US",
+      "category": "TORPEDO_HEAVY",
+      "designation": "Mk 48 Mod 6 ADCAP / Mod 7 CBASS (Common Broadband Advanced Sonar System)",
+      "nato_name": null,
+      "display_name": "Mk 48 ADCAP heavyweight torpedo (Mod 6 / Mod 7 CBASS)",
+      "export_name": null,
+      "variants_note": "Original Mk 48 (1972) -> Mk 48 ADCAP Mod 5 (1988) -> Mod 6 (improved guidance and control plus a quieter propulsion unit, IOC 1997) -> Mod 7 CBASS (broadband sonar for both deep and littoral water, developed jointly with the Royal Australian Navy, IOC 2006). Figures below are for the ADCAP generation (Mod 5/6/7); the US Navy has never published real performance, only floor values.",
+      "launch_platforms": [
+        "submarine"
+      ],
+      "range_km": {
+        "value": 38,
+        "unit": "km",
+        "min": 27,
+        "max": 50,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "wiki-mk48",
+          "fas-mk48",
+          "seaforces-mk48"
+        ],
+        "note": "Unofficial estimates for ADCAP: about 38-39 km at 55 kn and about 50 km at 40 kn (FAS: 42,530 yd at 55 kt, 54,685 yd at 40 kt; Wikipedia cites the same pair to Almanac of Seapower / Jane's). Wikipedia also carries a lower figure of 27.4 km at 65 kn (Zimmerman). Seaforces gives \"more than 25 NM (46 km)\". The only official US Navy statement is \"greater than 5 miles (8 km)\", which is a floor, not a performance figure. Value is the high-speed (55 kn) run; use ~50 km for a slow 40 kn run."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public minimum (arming) range figure."
+      },
+      "speed_kn": {
+        "value": 55,
+        "unit": "kn",
+        "min": 55,
+        "max": 65,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "fas-mk48",
+          "seaforces-mk48",
+          "wiki-mk48",
+          "navweaps-us-torpedoes-postwwii"
+        ],
+        "note": "Official figure is only \"greater than 28 knots\". FAS and Seaforces give 55 kn as the actual/estimated speed; NavWeaps estimates 63 kn for the ADCAP piston engine and Wikipedia lists an estimated 65 kn. Two-speed weapon: a slower (about 40 kn) transit setting trades speed for range."
+      },
+      "max_depth_m": {
+        "value": 800,
+        "unit": "m",
+        "min": 366,
+        "max": 914,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-mk48",
+          "seaforces-mk48",
+          "fas-mk48"
+        ],
+        "note": "Official figure is only \"greater than 1,200 ft (366 m)\". Estimates: 800 m (Jane's, as quoted by Wikipedia and Seaforces); FAS says \"reported 3,000 ft\" (914 m)."
+      },
+      "guidance": {
+        "midcourse": "wire guidance from the launching submarine's combat system (can also be fired fire-and-forget without the wire); inertial",
+        "terminal": "active / passive acoustic homing (Mod 7 CBASS: broadband, electronically steered sonar with multiband active and passive modes)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not public."
+        },
+        "datalink": true,
+        "salvo_cooperation": "None published.",
+        "note": "A thin wire spools out from torpedo and tube so the submarine's own sonar picture can steer the weapon and reject decoys; when the wire is cut or breaks the torpedo completes the attack on its own sonar. It can run programmed search/re-attack patterns and will circle back for another pass after a miss. Fuzed to detonate under the keel of a surface ship."
+      },
+      "warhead_kg": {
+        "value": 293,
+        "unit": "kg",
+        "min": 292.5,
+        "max": 295,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk48",
+          "navweaps-us-torpedoes-postwwii",
+          "milaero-mk48-cbass-2023",
+          "wiki-mk48"
+        ],
+        "note": "650 lb high-explosive (PBXN-103) warhead; sources convert this as 292.5-295 kg. NavWeaps rates it as equivalent to roughly 1,200 lb (544 kg) of TNT."
+      },
+      "warhead_type": "HE blast (PBXN-103), proximity / under-keel fuzed",
+      "launch_weight_kg": {
+        "value": 1676,
+        "unit": "kg",
+        "min": 1597,
+        "max": 1676,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-mk48",
+          "navweaps-us-torpedoes-postwwii",
+          "fas-mk48"
+        ],
+        "note": "ADCAP 3,695 lb (1,676 kg). NavWeaps gives Mod 6 as 3,520 lb (1,597 kg); the original pre-ADCAP Mk 48 was 3,434 lb."
+      },
+      "length_m": {
+        "value": 5.79,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk48",
+          "navweaps-us-torpedoes-postwwii",
+          "wiki-mk48"
+        ]
+      },
+      "diameter_mm": {
+        "value": 533,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk48",
+          "seaforces-mk48",
+          "wiki-mk48"
+        ],
+        "note": "21 in."
+      },
+      "diameter_m": {
+        "value": 0.533,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk48",
+          "seaforces-mk48",
+          "wiki-mk48"
+        ]
+      },
+      "propulsion": "Otto Fuel II monopropellant swash-plate piston engine driving a pump-jet propulsor",
+      "ioc_year": {
+        "value": 1988,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk48",
+          "navweaps-us-torpedoes-postwwii"
+        ],
+        "note": "Mk 48 ADCAP (Mod 5) operational 1988; Mod 6 IOC 1997; Mod 7 CBASS IOC 2006 (NavWeaps). Original Mk 48 entered service in 1972."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_SSN_VIRGINIA",
+        "US_SSN_VIRGINIA_V",
+        "US_SSN_LA",
+        "US_SSN_SEAWOLF",
+        "US_SSGN_OHIO",
+        "US_SSBN_OHIO",
+        "US_SSBN_COLUMBIA"
+      ],
+      "notes": "The only heavyweight torpedo in US service and the primary anti-ship and anti-submarine weapon of every US submarine class (attack, guided-missile and ballistic-missile boats). There is no US surface-ship or air-launched heavyweight torpedo. Also used by Australia (Collins class; Mod 7 CBASS is a joint US-Australian programme), Canada, the Netherlands, Brazil and Taiwan.\n\nEmployment: normally fired on a wire so the submarine can update the weapon from its own (much better) sonar and hold it at a quiet transit speed until late in the run; the wire limits the launching boat's manoeuvre. The published \"official\" range/speed/depth numbers (>5 miles, >28 kn, >1,200 ft) are deliberately uninformative floors; every real performance figure in this entry is an open-source estimate and should be treated as such. CBASS was specifically intended to improve performance against quiet diesel boats in shallow, cluttered water and against countermeasures.\n\nCombat and live-fire record: (1) Wikipedia (citing the Daily Telegraph, Guardian, BBC, The War Zone and others) reports that on 4 March 2026, during the 2026 Iran war, USS Charlotte (SSN-766, Los Angeles class) fired two Mk 48s at the Iranian frigate IRIS Dena about 19 nm off Galle, Sri Lanka; one hit and the ship sank. This rests here on Wikipedia only (reliability C) because the underlying press reports were not opened in this research pass. (2) SINKEX results: an ADCAP from USS Norfolk sank the ex-destroyer Jonas Ingram in July 1988 (FAS); a Mod 7 CBASS from HMAS Waller sank a retired US warship at RIMPAC 2008 (Wikipedia); USS Chicago broke the back of the ex-frigate Ingraham with a single Mk 48 during Large Scale Exercise 2021 (The War Zone). A single under-keel hit is generally a ship-killer against frigate/destroyer-size targets.\n\nKnown limitations: FAS (summarising 1990s operational test reporting) notes early ADCAP/Mod 6 performance shortfalls against some targets and environments, particularly shallow water - the gap CBASS was built to close. Inventory is not public; Seaforces quotes an undated figure of 1,046 torpedoes, which should not be relied upon.\n\ncarried_by note: US_SSBN_COLUMBIA is included as a design fit only. As of 2026-12-08 the lead boat, USS District of Columbia (SSBN-826), is under construction and not commissioned (Wikipedia: about 65% complete in Feb 2026, delivery targeted for 2028). A 2026 scenario should not field Columbia-class boats.",
+      "sources": [
+        "wiki-mk48",
+        "fas-mk48",
+        "navweaps-us-torpedoes-postwwii",
+        "seaforces-mk48",
+        "milaero-mk48-cbass-2023",
+        "twz-ingraham-sinkex-2021",
+        "wiki-iris-dena",
+        "wiki-ssbn826"
+      ]
+    },
+    {
+      "id": "US_TORP_MK54",
+      "country": "US",
+      "category": "TORPEDO_LIGHT",
+      "designation": "Mk 54 Lightweight Torpedo (Mod 0 / Mod 1 / Mod 2)",
+      "nato_name": null,
+      "display_name": "Mk 54 lightweight torpedo",
+      "export_name": null,
+      "variants_note": "Mod 0: original 2004 production weapon (Naval Technology: production ceased 2020). Mod 1: new sonar array (52 -> 112 elements) and processing hardware with better false-target rejection; replacing Mod 0 in inventory (Wikipedia, citing DOT&E FY23, says Mod 1 Increment 1 was fielded in 2021; Naval Technology gives IOC and full-rate production in 2023). Mod 2: a substantially new weapon developed with Australia, with a new Stored Chemical Energy Propulsion System (SCEPS) power plant - the propulsion concept of the Mk 50 - and a new warhead (Naval Technology 2020: $63.2M Aerojet Rocketdyne prototype SCEPS power plant for the Mod 2 ALWT; L3Harris, Aug 2025: first SCEPS power plant tested for MK 54 MOD 2 Increment 2); initial operational test planned for 2027, so NOT yet in service as of 2026-12-04. Figures below are Mod 0 / Mod 1.",
+      "launch_platforms": [
+        "surface",
+        "air"
+      ],
+      "range_km": {
+        "value": 9.1,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-mk54"
+        ],
+        "note": "Range is classified (NavWeaps lists it as \"Classified\"). 10,000 yd (9.1 km) is the uncited figure in the Wikipedia infobox and is consistent with the Mk 46 propulsion system the Mk 54 inherits (Mk 46 Mod 5: 8,000-12,000 yd). Treat as an estimate."
+      },
+      "speed_kn": {
+        "value": 40,
+        "unit": "kn",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-us-torpedoes-postwwii",
+          "seaforces-mk54",
+          "wiki-mk54",
+          "navaltech-mk54"
+        ],
+        "note": "FLOOR: Declared only as \"40+ knots\" (a floor). The Mk 46 Mod 5 propulsion section it re-uses is credited with about 45 kn. Stored with min = value to mark 40 kn as a declared lower bound; a simulation should treat it as a minimum, not a maximum. No sourced higher figure exists, so the value is not raised.",
+        "min": 40
+      },
+      "max_depth_m": {
+        "value": 450,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-mk54"
+        ],
+        "note": "Estimate (\">450 m\") quoted by Wikipedia from Weaponsystems.net; no official figure."
+      },
+      "guidance": {
+        "midcourse": "none after release - preset search pattern, inertial reference",
+        "terminal": "active or passive/active acoustic homing",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not public."
+        },
+        "datalink": false,
+        "note": "Fire-and-forget. Signal processing and tactical software derive from the Mk 50 and Mk 48 ADCAP programmes; designed for shallow water and countermeasure-rich environments. No wire."
+      },
+      "warhead_kg": {
+        "value": 43.9,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-us-torpedoes-postwwii",
+          "navaltech-mk54",
+          "wiki-mk54",
+          "seaforces-mk54"
+        ],
+        "note": "96.8 lb. Wikipedia/Seaforces (after the Navy fact file) describe it as PBXN-103 with a 238 lb TNT-equivalent blast yield, i.e. the legacy Mk 46 bulk-charge warhead (Military + Aerospace Electronics says the same); NavWeaps instead labels it a shaped charge. Mod 2 gets a new warhead."
+      },
+      "warhead_type": "HE (PBXN-103); sources disagree whether bulk-charge (Mk 46 heritage) or shaped charge",
+      "launch_weight_kg": {
+        "value": 276,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-us-torpedoes-postwwii",
+          "navaltech-mk54",
+          "wiki-mk54"
+        ],
+        "note": "608 lb; air-launched versions differ slightly in length and weight."
+      },
+      "length_m": {
+        "value": 2.72,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-us-torpedoes-postwwii",
+          "navaltech-mk54",
+          "wiki-mk54"
+        ],
+        "note": "106.9 in."
+      },
+      "diameter_mm": {
+        "value": 324,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-mk54",
+          "seaforces-mk54"
+        ],
+        "note": "12.75 in."
+      },
+      "diameter_m": {
+        "value": 0.324,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-mk54",
+          "seaforces-mk54"
+        ]
+      },
+      "propulsion": "Mk 46-derived two-speed reciprocating external-combustion engine, Otto Fuel II (Mod 0/1); Mod 2 moves to a stored chemical energy propulsion system",
+      "ioc_year": {
+        "value": 2004,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-us-torpedoes-postwwii",
+          "navaltech-mk54",
+          "wiki-mk54"
+        ],
+        "note": "Full-rate production began October 2004. VLA carriage (RUM-139C) reached IOC in 2010."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_MPA_P8A",
+        "US_HELO_MH60R",
+        "US_CG_TICONDEROGA",
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III"
+      ],
+      "notes": "The standard US lightweight ASW torpedo: dropped by MH-60R helicopters and P-8A patrol aircraft, fired from Mk 32 triple surface-vessel torpedo tubes on cruisers and destroyers, carried as the payload of the RUM-139C Vertical Launch ASROC (see US_ASW_VLA), and delivered from high altitude by the P-8A using the HAAWC glide kit (see US_ASW_HAAWC). It is a \"hybrid\" built to be cheap: Mk 50 sonar and processing married to the Mk 46 propulsion and warhead, with COTS electronics; existing Mk 46 and Mk 50 torpedoes are converted to Mk 54 with upgrade kits.\n\nLimitations a wargame should reflect: (1) short legs - a roughly 9 km, 40-45 kn weapon cannot run down a fast SSN in a long stern chase, so placement close to the target datum matters more than torpedo performance; (2) a small (about 44 kg) warhead that may not kill a large double-hulled submarine with one hit; (3) a troubled test history - per Wikipedia's summary of DOT&E annual reports, the FY2014 report assessed the Mk 54 (Block Upgrade) as \"not operationally effective\" in its intended role, with below-threshold performance in challenging realistic scenarios and failure mechanisms repeating those seen in 2004 testing, plus criticism that testing used unrealistic proxies for threat submarines; the Wikipedia P-8 article likewise reports a DOT&E finding that the Mk 54 was of limited use against evasive targets. Mod 1 and Mod 2 exist largely to address this. The underlying DOT&E PDFs could not be opened in this pass (site returned 403), so these findings rest on secondary summaries.\n\nConventional air delivery without the HAAWC kit requires the aircraft to drop from low altitude (about 100 ft). Widely exported (Australia, Canada, India, UK, Germany, Netherlands, Norway, New Zealand, Brazil, Mexico and others). Hammerhead encapsulated-torpedo mines (see US_MINE_QUICKSTRIKE notes) are designed around the Mk 54.",
+      "sources": [
+        "wiki-mk54",
+        "navaltech-mk54",
+        "navweaps-us-torpedoes-postwwii",
+        "seaforces-mk54",
+        "milaero-mk54-mod2-p8-2023",
+        "milaero-haawc-2013",
+        "wiki-p8",
+        "navaltech-aerojet-sceps-2020",
+        "l3harris-sceps-test-2025"
+      ]
+    },
+    {
+      "id": "US_TORP_MK46",
+      "country": "US",
+      "category": "TORPEDO_LIGHT",
+      "designation": "Mk 46 Mod 5A(SW) lightweight torpedo",
+      "nato_name": null,
+      "display_name": "Mk 46 Mod 5A(SW) lightweight torpedo",
+      "export_name": null,
+      "variants_note": "Mod 0 (1966-67); Mod 1/2 (early 1970s); Mod 4 (CAPTOR mine payload); Mod 5 NEARTIP (new sonar, two-speed engine; fleet date given as 1979 by FAS/Wikipedia/Seaforces and 1984 by NavWeaps); Mod 5A and 5A(S) (1989 shallow-water upgrade; 5A(S) usable in water as shallow as 40 m); Mod 5A(SW) (Service Life Extension Program, in the fleet from September 1996: better counter-countermeasures, target acquisition, bottom avoidance). Figures below are Mod 5-series.",
+      "launch_platforms": [
+        "surface",
+        "air"
+      ],
+      "range_km": {
+        "value": 11,
+        "unit": "km",
+        "min": 7.3,
+        "max": 11,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-mk46",
+          "seaforces-mk46",
+          "fas-mk46",
+          "navweaps-us-torpedoes-postwwii"
+        ],
+        "note": "12,000 yd (11 km) per Wikipedia/Seaforces (after the Almanac of Seapower / Navy fact file); FAS and NavWeaps give the official figure as 8,000 yd (7.3 km) and \"reportedly 11,400-12,000 yd at 45 kt\"."
+      },
+      "speed_kn": {
+        "value": 45,
+        "unit": "kn",
+        "min": 40,
+        "max": 45,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-mk46",
+          "navweaps-us-torpedoes-postwwii",
+          "wiki-mk46",
+          "seaforces-mk46"
+        ],
+        "note": "FAS and NavWeaps: 45 kn; Navy-derived figure is \"more than 40 knots\"."
+      },
+      "max_depth_m": {
+        "value": 366,
+        "unit": "m",
+        "min": 366,
+        "max": 457,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-mk46",
+          "seaforces-mk46",
+          "wiki-mk46"
+        ],
+        "note": "Official floor \"greater than 1,200 ft (365 m)\"; FAS adds \"reportedly 1,500 ft\" (457 m)."
+      },
+      "guidance": {
+        "midcourse": "none - preset snake or circle search after water entry",
+        "terminal": "active or passive/active acoustic homing",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not public."
+        },
+        "datalink": false,
+        "note": "Fire-and-forget. Mod 5 added the ability to engage surface targets; Mod 5A(S)/(SW) improved shallow-water and counter-countermeasure performance."
+      },
+      "warhead_kg": {
+        "value": 44,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk46",
+          "navweaps-us-torpedoes-postwwii",
+          "seaforces-mk46",
+          "wiki-mk46"
+        ],
+        "note": "96.8-98 lb PBXN-103 bulk charge."
+      },
+      "warhead_type": "HE bulk charge (PBXN-103)",
+      "launch_weight_kg": {
+        "value": 231,
+        "unit": "kg",
+        "min": 231,
+        "max": 235,
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "seaforces-mk46",
+          "wiki-mk46",
+          "fas-mk46",
+          "navweaps-us-torpedoes-postwwii"
+        ],
+        "note": "508 lb (231 kg) warshot per Wikipedia/Seaforces; 517.65-518 lb (235 kg) per FAS/NavWeaps."
+      },
+      "length_m": {
+        "value": 2.59,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "seaforces-mk46",
+          "wiki-mk46",
+          "fas-mk46"
+        ],
+        "note": "Tube-launch configuration (102.36 in per FAS = 2.60 m)."
+      },
+      "diameter_mm": {
+        "value": 324,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk46",
+          "seaforces-mk46",
+          "wiki-mk46"
+        ],
+        "note": "12.75 in."
+      },
+      "diameter_m": {
+        "value": 0.324,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk46",
+          "seaforces-mk46",
+          "wiki-mk46"
+        ]
+      },
+      "propulsion": "two-speed reciprocating external-combustion engine, Otto Fuel II monopropellant",
+      "ioc_year": {
+        "value": 1996,
+        "unit": "year",
+        "min": 1979,
+        "max": 1996,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "seaforces-mk46",
+          "wiki-mk46",
+          "fas-mk46",
+          "navweaps-us-torpedoes-postwwii"
+        ],
+        "note": "Value is the Mod 5A(SW) date, matching this entry's designation: Seaforces says the 5A(SW) was introduced to the fleet in September 1996; Wikipedia calls it the variant from the 1996 Service Life Extension Program (both reliability C, hence low). min 1979 is the Mod 5 (NEARTIP) family IOC per FAS, Seaforces and Wikipedia (NavWeaps gives 1984 for Mod 5 and 1989 for 5A/5A(S)); Mod 0 entered service 1966-67. For a scenario before 1996, use the Mod 5 / 5A performance and dates."
+      },
+      "status": "limited service",
+      "carried_by": [],
+      "notes": "Cold War NATO-standard lightweight torpedo and for decades the backbone of the US lightweight inventory. In US service it has been superseded by the Mk 54 (which re-uses the Mk 46 propulsion section and warhead; Mk 46 bodies are converted to Mk 54 with upgrade kits) - FAS, writing around 2000, expected it to remain in service only until 2015. As of 2026 it should be modelled as a legacy round: the Mod 5A(SW) remains the payload of any unconverted RUM-139B Vertical Launch ASROC rounds and may persist in war-reserve stocks, but no source opened in this pass states how many remain in US front-line use, so carried_by is left empty and US platforms in this database are given the Mk 54. It remains in wide service with allied navies (more than 25 countries acquired it).\n\nEmployment and limits: fire-and-forget, short-ranged (about 7-11 km), small 44 kg warhead; designed against 1960s-70s nuclear submarines and upgraded for shallow water only late in life. Formerly also the payload of the Mk 60 CAPTOR encapsulated-torpedo mine (in service 1979-2001). The ASROC figures printed on the FAS page (minimum/maximum ASROC launching range 1,500 to 12,000 yards) refer to the old rail-launched RUR-5 ASROC, not VLA.",
+      "sources": [
+        "wiki-mk46",
+        "fas-mk46",
+        "seaforces-mk46",
+        "navweaps-us-torpedoes-postwwii",
+        "navaltech-mk54",
+        "milaero-mk54-mod2-p8-2023",
+        "wiki-mk60-captor"
+      ]
+    },
+    {
+      "id": "US_TORP_MK50",
+      "country": "US",
+      "category": "TORPEDO_LIGHT",
+      "designation": "Mk 50 Advanced Lightweight Torpedo (ALWT) \"Barracuda\"",
+      "nato_name": null,
+      "display_name": "Mk 50 Barracuda advanced lightweight torpedo",
+      "export_name": null,
+      "variants_note": "Single production model with a mid-1990s software block upgrade for shallow water. A planned RUM-139 VLA variant carrying the Mk 50 was cancelled.",
+      "launch_platforms": [
+        "surface",
+        "air"
+      ],
+      "range_km": {
+        "value": 15,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-mk50"
+        ],
+        "note": "Range is classified (NavWeaps: \"Classified\"; FAS lists none). 16,000 yd (15 km) is the Wikipedia figure, attributed there to a Naval Technology page; single secondary source."
+      },
+      "speed_kn": {
+        "value": 40,
+        "unit": "kn",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-us-torpedoes-postwwii",
+          "fas-mk50",
+          "seaforces-mk50",
+          "wiki-mk50"
+        ],
+        "note": "FLOOR: Declared only as \"40+ knots\" (a floor). The weapon was designed to catch 40 kn-class deep-diving Soviet submarines such as the Alfa class, so true speed is presumably well above this, but no reliable public figure was found. Stored with min = value to mark 40 kn as a declared lower bound; a simulation should treat it as a minimum, not a maximum. No sourced higher figure exists, so the value is not raised.",
+        "min": 40
+      },
+      "max_depth_m": {
+        "value": 580,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-mk50",
+          "wiki-mk50"
+        ],
+        "note": "FLOOR: Declared as \"1,900+ ft\" (a floor). Stored with min = value to mark 580 m (1,900 ft) as a declared lower bound; a simulation should treat it as a minimum, not a maximum. No sourced higher figure exists, so the value is not raised.",
+        "min": 580
+      },
+      "guidance": {
+        "midcourse": "none - preset search after water entry",
+        "terminal": "active / passive acoustic homing with a programmable digital computer (AKY-14)",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not public."
+        },
+        "datalink": false,
+        "note": "Fire-and-forget; software-driven tactics and counter-countermeasure logic. Its sonar and processing section became the front end of the Mk 54."
+      },
+      "warhead_kg": {
+        "value": 45,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "navweaps-us-torpedoes-postwwii",
+          "fas-mk50",
+          "wiki-mk50",
+          "seaforces-mk50"
+        ],
+        "note": "About 100 lb."
+      },
+      "warhead_type": "HE shaped charge (to penetrate double-hulled submarines)",
+      "launch_weight_kg": {
+        "value": 340,
+        "unit": "kg",
+        "min": 340,
+        "max": 363,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-us-torpedoes-postwwii",
+          "fas-mk50",
+          "wiki-mk50",
+          "seaforces-mk50"
+        ],
+        "note": "750 lb (340 kg) per NavWeaps and the FAS data table; \"approx. 800 lb (360 kg)\" per the Navy fact file as quoted by Wikipedia/Seaforces; FAS narrative says about 775 lb."
+      },
+      "length_m": {
+        "value": 2.85,
+        "unit": "m",
+        "min": 2.85,
+        "max": 2.9,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navweaps-us-torpedoes-postwwii",
+          "fas-mk50",
+          "wiki-mk50"
+        ],
+        "note": "112 in (2.845 m) per NavWeaps/FAS; 9.5 ft (2.9 m) per the Navy fact file as quoted by Wikipedia."
+      },
+      "diameter_mm": {
+        "value": 324,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk50",
+          "wiki-mk50",
+          "seaforces-mk50"
+        ],
+        "note": "12.75 in."
+      },
+      "diameter_m": {
+        "value": 0.324,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "fas-mk50",
+          "wiki-mk50",
+          "seaforces-mk50"
+        ]
+      },
+      "propulsion": "Stored Chemical Energy Propulsion System (SCEPS): closed-cycle lithium / sulphur-hexafluoride boiler driving a steam turbine and pump-jet - no exhaust, so performance does not fall off with depth",
+      "ioc_year": {
+        "value": 1992,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "seaforces-mk50"
+        ],
+        "note": "First authorised for fleet use in October 1992 (Seaforces, single reliability-C source, hence low). Context: FAS gives early OT 1986-89, OPEVAL 1990-91 and IOT&E resumed in 1992; Wikipedia gives production from 1991. NavWeaps prints \"1981\" as an in-service date, which is inconsistent with the test history and is not used."
+      },
+      "status": "limited service",
+      "carried_by": [],
+      "notes": "Roster note: listed here for completeness - the Mk 50 is essentially out of the front-line US picture. It was the late-Cold-War high-end lightweight torpedo, built to kill fast, deep-diving, double-hulled Soviet SSNs (the Alfa class is the usual example) that could out-run and out-dive the Mk 46: closed-cycle SCEPS propulsion, a shaped-charge warhead and a much more capable sonar. It was expensive (FAS: average unit cost about $2.9M, low-rate production only against an inventory objective of 1,000) and was never bought in the numbers needed to replace the Mk 46. With the Soviet deep-water threat gone the Navy built the cheaper Mk 54 instead, combining the Mk 50 seeker with Mk 46 propulsion; Mk 50s are being converted to Mk 54 with upgrade kits (Military + Aerospace Electronics, 2023).\n\nStatus uncertainty: no source opened in this pass states a formal US retirement date or a remaining stock figure, so status is recorded as \"limited service\" with carried_by empty; a scenario set in 2026 should not arm US ships or aircraft with it by default. Its SCEPS propulsion concept returns in the Mk 54 Mod 2 (Naval Technology 2020; L3Harris 2025). All performance figures other than the declared floors are estimates.",
+      "sources": [
+        "wiki-mk50",
+        "fas-mk50",
+        "seaforces-mk50",
+        "navweaps-us-torpedoes-postwwii",
+        "milaero-mk54-mod2-p8-2023",
+        "designation-systems-rum139",
+        "navaltech-aerojet-sceps-2020",
+        "l3harris-sceps-test-2025"
+      ]
+    },
+    {
+      "id": "US_ASW_VLA",
+      "country": "US",
+      "category": "ASW_MISSILE",
+      "designation": "RUM-139 VL-ASROC (Vertical Launch ASROC, VLA): RUM-139B (Mk 46 Mod 5A(SW)) / RUM-139C (Mk 54)",
+      "nato_name": null,
+      "display_name": "RUM-139 Vertical Launch ASROC",
+      "export_name": null,
+      "variants_note": "RUM-139A (1993, Mk 46 Mod 5A(S) payload); RUM-139B (retrofit from 1996 with Mk 46 Mod 5A(SW); all A-models converted by 2001); RUM-139C (Mk 54 payload; Mk 54/VLA IOC 2010). The current fleet standard is the RUM-139C.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": 22,
+        "unit": "km",
+        "min": 22,
+        "max": 28,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-rum139",
+          "seaforces-rum139",
+          "designation-systems-rum139"
+        ],
+        "note": "12 nmi / 24,000 yd (22 km) per Wikipedia (after the Almanac of Seapower / Janes) and Seaforces; designation-systems.net gives 28 km (15 nm). This is the rocket's fly-out range to the torpedo water-entry point; add the torpedo's own run."
+      },
+      "min_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public minimum-range figure for VLA. (The old rail-launched RUR-5 ASROC had a 1,500 yd minimum per FAS.)"
+      },
+      "speed_mach": {
+        "value": 1,
+        "unit": "mach",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "designation-systems-rum139",
+          "wiki-rum139"
+        ],
+        "note": "Listed as Mach 1 maximum."
+      },
+      "payload": "One lightweight torpedo: Mk 54 (RUM-139C, current) or Mk 46 Mod 5A(SW) (RUM-139B, legacy), released at a pre-computed point and lowered by parachute",
+      "payload_id": "US_TORP_MK54",
+      "guidance": {
+        "midcourse": "inertial digital autopilot with thrust-vector control; ballistic fly-out to a water-entry point computed by the AN/SQQ-89 ASW combat system before launch",
+        "terminal": "none on the rocket - after airframe separation and parachute water entry the torpedo searches and homes acoustically on its own",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable to the rocket."
+        },
+        "datalink": false,
+        "note": "Range is controlled by motor cut-off and airframe separation at a precalculated point. No in-flight target update, so the weapon is only as good as the fire-control solution at launch."
+      },
+      "flight_profile": {
+        "type": "ballistic",
+        "note": "Vertical launch, pitch-over to a relatively shallow ballistic trajectory, airframe separation, parachute-retarded torpedo water entry."
+      },
+      "warhead_kg": {
+        "value": 43.9,
+        "unit": "kg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-mk54",
+          "navaltech-mk54"
+        ],
+        "note": "Warhead of the payload torpedo (Mk 54: 96.8 lb / 43.9 kg; Mk 46: 98 lb / 44 kg). Payload-torpedo figure, cited to the Mk 54 sources (designation-systems gives no warhead weight). Wikipedia and Naval Technology (B) agree."
+      },
+      "warhead_type": "lightweight torpedo payload",
+      "launch_weight_kg": {
+        "value": 639,
+        "unit": "kg",
+        "min": 630,
+        "max": 748,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-rum139",
+          "designation-systems-rum139",
+          "seaforces-rum139"
+        ],
+        "note": "1,409 lb (639 kg) per Wikipedia; 630 kg (1,400 lb) per designation-systems.net for RUM-139A/B; Seaforces gives 1,650 lb (748 kg), probably a canistered or RUM-139C figure."
+      },
+      "length_m": {
+        "value": 4.89,
+        "unit": "m",
+        "min": 4.89,
+        "max": 5.1,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-rum139",
+          "designation-systems-rum139",
+          "seaforces-rum139"
+        ],
+        "note": "4.89 m per Wikipedia and designation-systems.net; Seaforces gives 5.1 m (16.7 ft)."
+      },
+      "diameter_mm": {
+        "value": 358,
+        "unit": "mm",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-rum139",
+          "designation-systems-rum139",
+          "seaforces-rum139"
+        ],
+        "note": "14.1 in."
+      },
+      "diameter_m": {
+        "value": 0.358,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-rum139",
+          "designation-systems-rum139",
+          "seaforces-rum139"
+        ]
+      },
+      "propulsion": "Mk 114 solid-fuel rocket booster with thrust-vector control",
+      "quad_packed": false,
+      "cells_per_round": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "weaponsystems-mk41",
+          "wiki-mk41"
+        ],
+        "note": "One canistered round (Mk 15 canister) per Mk 41 cell, tactical or strike length (weaponsystems.net: \"Single weapon per Strike length or Tactical length cell\"). Wikipedia's Mk 41 article gives the general rule that a cell holds one, two or four missiles depending on diameter; VLA at 358 mm is a single-cell round. Confidence is low only because the explicit statement found is from an enthusiast reference (reliability C); the fact is not disputed."
+      },
+      "ioc_year": {
+        "value": 1993,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "designation-systems-rum139",
+          "wiki-rum139"
+        ],
+        "note": "RUM-139A operational 1993; RUM-139C with Mk 54 IOC 2010."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_CG_TICONDEROGA",
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III"
+      ],
+      "notes": "The surface fleet's only stand-off ASW weapon: an all-weather, 360-degree, quick-reaction rocket that throws a lightweight torpedo out to about 22 km from a Mk 41 VLS cell on Aegis cruisers and destroyers, cued by the AN/SQQ-89 sonar suite (hull sonar, towed array, or an MH-60R / sonobuoy contact passed to the ship). It exists so a ship can attack a submarine contact promptly, without waiting for a helicopter, at ranges beyond the reach of its own 324 mm tubes.\n\nWargame-relevant limits: (1) range (22-28 km) is short compared with the reach of the heavyweight torpedoes and submarine-launched anti-ship missiles a submarine can use against the ship; (2) it is ballistic with no mid-course update, so the torpedo is dropped on a predicted position and then has to find the target with a short-legged Mk 54; (3) each round occupies a full Mk 41 cell that could otherwise hold an SM-2/SM-6, a Tomahawk or four ESSM, so load-outs are small - actual numbers per ship are not public and any figure (a handful per destroyer is the usual assumption) is an analyst assumption; (4) more than 450 rounds had been procured by the mid-2000s, i.e. total inventory is modest relative to the number of VLS ships.\n\nCross-reference note: this database's Zumwalt platform entry lists VLA in its armament; none of the sources opened for this entry confirms VLA for the Mk 57 VLS, so US_DDG_ZUMWALT is deliberately not included in carried_by here. Also operated by Japan and other Mk 41 users.",
+      "sources": [
+        "wiki-rum139",
+        "designation-systems-rum139",
+        "seaforces-rum139",
+        "fas-mk46",
+        "wiki-mk54",
+        "weaponsystems-mk41",
+        "wiki-mk41"
+      ]
+    },
+    {
+      "id": "US_ASW_HAAWC",
+      "country": "US",
+      "category": "ASW_MISSILE",
+      "designation": "HAAWC (High Altitude Anti-Submarine Warfare Weapon Capability) Air Launch Accessory (ALA) for the Mk 54 torpedo",
+      "nato_name": null,
+      "display_name": "HAAWC high-altitude glide kit for Mk 54 (P-8A)",
+      "export_name": null,
+      "variants_note": "A Boeing bolt-on wing-and-tail kit (the Air Launch Accessory), not a torpedo in its own right: it needs little or no modification to the Mk 54 or the P-8A. A datalink for in-flight target updates has been described as being added in successive production lots (2022-2025 contract reporting).",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public glide-range figure was found. Sources give only release altitude (up to 30,000 ft) and a glide time of 7-10 minutes from that altitude; The War Zone says \"many miles\". Any specific range is an analyst inference and has not been stored."
+      },
+      "release_altitude_m": {
+        "value": 9144,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "milaero-haawc-2013",
+          "milaero-haawc-2022",
+          "milaero-haawc-2025",
+          "wiki-p8"
+        ],
+        "note": "Up to 30,000 ft. Without the kit a Mk 54 must be dropped from about 100 ft."
+      },
+      "glide_time_min": {
+        "value": 10,
+        "unit": "min",
+        "min": 7,
+        "max": 10,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "milaero-haawc-2013",
+          "milaero-haawc-2022",
+          "milaero-haawc-2023",
+          "milaero-haawc-2025"
+        ],
+        "note": "Seven to ten minutes from a 30,000 ft release to water entry."
+      },
+      "payload": "One Mk 54 lightweight torpedo; the kit sheds its wings and tail near the surface and a parachute lowers the torpedo into the water",
+      "payload_id": "US_TORP_MK54",
+      "guidance": {
+        "midcourse": "GPS-aided navigation with a flight-control computer (tail guidance kit derived from JDAM; folding wings derived from SLAM-ER); datalink for in-flight target-position updates reported as being fitted",
+        "terminal": "none on the kit - after water entry the Mk 54 searches and homes with its own active / passive acoustic sonar",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable to the kit."
+        },
+        "datalink": true,
+        "note": "Datalink status: described as an option in 2013 and as \"being added\" in 2022, 2023 and 2025 contract reporting; whether fielded rounds have it is not confirmed in the sources opened."
+      },
+      "flight_profile": {
+        "note": "No SCHEMA flight-profile type fits: unpowered glide from cruise altitude to a GPS aim point, then wing/tail jettison and parachute-retarded water entry."
+      },
+      "warhead_kg": {
+        "value": 43.9,
+        "unit": "kg",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "wiki-mk54",
+          "navaltech-mk54"
+        ],
+        "note": "Warhead of the Mk 54 payload."
+      },
+      "warhead_type": "lightweight torpedo payload",
+      "ioc_year": {
+        "value": 2022,
+        "unit": "year",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "boeing-haawc-ioc-2022",
+          "twz-haawc-ioc-2022"
+        ],
+        "note": "US Navy declared initial operational capability on 22 November 2022 (Boeing release; The War Zone same day), after the August 2022 full-rate production contract, squadron training and receipt of LRIP units."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_MPA_P8A"
+      ],
+      "notes": "Purpose: the P-8A is a high-altitude jet, unlike the P-3C it replaced. A conventional Mk 54 drop forces it down to about 100 ft, which costs fuel and time, breaks its radar/ESM/acoustic-monitoring picture and exposes it to submarine-launched or shipborne air defences. HAAWC lets the aircraft stay at up to 30,000 ft and glide the torpedo to a GPS point over the contact, including on third-party cueing.\n\nStatus: development contract to Boeing in April 2013 ($19.2M, options to $47M); production orders reported in August 2022 ($25.6M, options to $121.4M running to 2030), June 2023 ($12M) and July 2025 ($61.2M, work through January 2028), so it is in series production and listed in P-8A armament; it is recorded here as operational, but the exact IOC date and the number of kits bought are not confirmed by the sources opened (flagged as a gap). Treat stocks as limited.\n\nWargame-relevant limits: (1) time of fall - 7 to 10 minutes from release to water entry - is long against a manoeuvring submarine, so the aim point goes stale unless the weapon is updated by datalink; a datum error that would be trivial for a 100 ft drop becomes significant; (2) the torpedo at the end is still a short-ranged Mk 54 with that weapon's documented test weaknesses; (3) glide range is not public - do not assume JDAM-ER/SLAM-ER class stand-off without labelling it a game assumption; (4) GPS dependence. A related US Navy contracting notice (2020) also covers adding Quickstrike mines with stand-off wing kits to the P-8A.",
+      "sources": [
+        "milaero-haawc-2013",
+        "milaero-haawc-2022",
+        "milaero-haawc-2023",
+        "milaero-haawc-2025",
+        "twz-haawc-2016",
+        "wiki-p8",
+        "navaltech-mk54",
+        "twz-p8-weapons-2020",
+        "wiki-mk54",
+        "boeing-haawc-ioc-2022",
+        "twz-haawc-ioc-2022"
+      ]
+    },
+    {
+      "id": "US_SONOBUOY",
+      "country": "US",
+      "category": "SONOBUOY",
+      "designation": "A-size sonobuoys: AN/SSQ-53 DIFAR, AN/SSQ-62 DICASS, AN/SSQ-101 ADAR, AN/SSQ-125 MAC source, AN/SSQ-36 bathythermograph",
+      "nato_name": null,
+      "display_name": "US A-size sonobuoys (SSQ-53 / SSQ-62 / SSQ-101 / SSQ-125 / SSQ-36)",
+      "export_name": null,
+      "variants_note": "Current-production marks documented by the manufacturer: AN/SSQ-53G (passive DIFAR; a 53H is announced), AN/SSQ-62F (active DICASS; a 62G is announced), AN/SSQ-101B (ADAR receiver), AN/SSQ-125B (coherent multistatic source), AN/SSQ-36B (bathythermograph). SSQ-125 is the sound SOURCE of the Multistatic Active Coherent (MAC) system; it is used with fields of SSQ-101 ADAR and SSQ-53 DIFAR receivers - \"MAC\" in the roster name is the system, not a single buoy.",
+      "launch_platforms": [
+        "air",
+        "surface"
+      ],
+      "frequency": "SSQ-53G: DIFAR 5-2,400 Hz, constant shallow omni 30-5,000 Hz, calibrated omni 5-20 kHz (5-40 kHz extended). SSQ-62F: four selectable active sonar channels (frequencies not published). SSQ-125B: commandable waveforms (frequencies not published).",
+      "mode": "both (53/101 passive receivers; 62 active monostatic; 125 active source for multistatics)",
+      "detection_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public detection-range figures exist for any US sonobuoy; range depends entirely on target source level / target strength, depth, and propagation conditions. Any figure used in a simulation is a game abstraction."
+      },
+      "common": {
+        "form_factor": "NATO A-size, launched from LAU-126/A sonobuoy launch containers; parachute-retarded; can also be deployed over the side of a ship",
+        "length_m": {
+          "value": 0.91,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "fas-sonobuoys"
+          ],
+          "note": "36 in."
+        },
+        "diameter_mm": {
+          "value": 124,
+          "unit": "mm",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "fas-sonobuoys"
+          ],
+          "note": "4 7/8 in."
+        },
+        "max_weight_kg": {
+          "value": 17.7,
+          "unit": "kg",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "fas-sonobuoys"
+          ],
+          "note": "A-size weight \"does not exceed 39 pounds\"."
+        },
+        "launch_altitude_max_m": {
+          "value": 9144,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "ultra-ssq53g-datasheet",
+            "ultra-ssq62f-datasheet",
+            "ultra-ssq125b-datasheet"
+          ],
+          "note": "Launch envelope 40 to 30,000 ft, 0 to 370 KIAS."
+        },
+        "launch_altitude_min_m": {
+          "value": 12,
+          "unit": "m",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "ultra-ssq53g-datasheet",
+            "ultra-ssq62f-datasheet",
+            "ultra-ssq125b-datasheet"
+          ],
+          "note": "40 ft."
+        },
+        "rf_channels": {
+          "value": 97,
+          "unit": "count",
+          "confidence": "high",
+          "estimate": false,
+          "sources": [
+            "ultra-ssq53g-datasheet",
+            "ultra-ssq62f-datasheet",
+            "ultra-ssq125b-datasheet"
+          ],
+          "note": "97 selectable VHF channels, 136.000-173.500 MHz, 1 W minimum transmitter; UHF single-channel command receiver. GPS position reporting. (SSQ-36B: 99 channels, 0.25 W, no command receiver.)"
+        },
+        "radio_link": "line-of-sight VHF uplink to the monitoring aircraft; UHF command downlink (command function select)"
+      },
+      "variants": [
+        {
+          "designation": "AN/SSQ-53G DIFAR",
+          "type": "passive directional (Directional Frequency Analysis and Recording) plus calibrated omni hydrophones",
+          "weight_kg": {
+            "value": 9.5,
+            "unit": "kg",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq53g-datasheet"
+            ],
+            "note": "21 lb."
+          },
+          "operating_life_h": {
+            "value": 8,
+            "unit": "h",
+            "min": 0.5,
+            "max": 8,
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq53g-datasheet"
+            ],
+            "note": "Selectable 0.5, 1, 2, 4 or 8 hours."
+          },
+          "max_depth_m": {
+            "value": 305,
+            "unit": "m",
+            "min": 27,
+            "max": 305,
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq53g-datasheet"
+            ],
+            "note": "Selectable hydrophone depths 27 / 61 / 122 / 305 m (90 / 200 / 400 / 1,000 ft); constant shallow omni sensor fixed at 13.7 m."
+          },
+          "note": "Gives bearing (not range) to a noise source; two or more buoys cross-fix a contact. The workhorse search and tracking buoy."
+        },
+        {
+          "designation": "AN/SSQ-62F DICASS",
+          "type": "active, commandable (Directional Command Activated Sonobuoy System) - gives range and bearing",
+          "weight_kg": {
+            "value": 16.3,
+            "unit": "kg",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq62f-datasheet"
+            ],
+            "note": "36 lb."
+          },
+          "operating_life_h": {
+            "value": 4,
+            "unit": "h",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq62f-datasheet"
+            ],
+            "note": "\"100 ping seconds / 4 hour minimum\" - active transmission budget is 100 ping-seconds."
+          },
+          "ping_seconds": {
+            "value": 100,
+            "unit": "s",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq62f-datasheet"
+            ]
+          },
+          "sonar_channels": {
+            "value": 4,
+            "unit": "count",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq62f-datasheet"
+            ],
+            "note": "Four selectable sonar channels, multiple waveforms."
+          },
+          "max_depth_m": {
+            "value": 457,
+            "unit": "m",
+            "min": 15,
+            "max": 457,
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq62f-datasheet"
+            ],
+            "note": "Selectable: shallow set 15 / 46 / 91 m (50 / 150 / 300 ft) or deep set 27 / 122 / 457 m (90 / 400 / 1,500 ft)."
+          },
+          "note": "Used for final localisation \"in preparation for attack\"; pinging alerts the target."
+        },
+        {
+          "designation": "AN/SSQ-125B (MAC coherent source)",
+          "type": "active coherent sound source for multistatic fields",
+          "weight_kg": {
+            "value": 17.2,
+            "unit": "kg",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq125b-datasheet"
+            ],
+            "note": "38 lb."
+          },
+          "operating_life_h": {
+            "value": 8,
+            "unit": "h",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq125b-datasheet"
+            ]
+          },
+          "ping_seconds": {
+            "value": 200,
+            "unit": "s",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq125b-datasheet"
+            ],
+            "note": "200 ping-seconds at a maximum 8.3% duty cycle."
+          },
+          "max_depth_m": {
+            "value": 152.4,
+            "unit": "m",
+            "min": 19.8,
+            "max": 152.4,
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq125b-datasheet"
+            ],
+            "note": "Selectable 19.8 / 53.3 / 91.4 / 152.4 m (65 / 175 / 300 / 500 ft); can be commanded deeper only."
+          },
+          "note": "Generates a variety of waveforms on command; designed to work with AN/SSQ-53 DIFAR and AN/SSQ-101 ADAR receivers."
+        },
+        {
+          "designation": "AN/SSQ-101B ADAR",
+          "type": "passive receiver array (Air Deployable Active Receiver) for multistatic fields",
+          "weight_kg": {
+            "value": null,
+            "unit": "kg",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "No datasheet was available for the SSQ-101B on the manufacturer page."
+          },
+          "operating_life_h": {
+            "value": null,
+            "unit": "h",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published on the pages opened."
+          },
+          "max_depth_m": {
+            "value": null,
+            "unit": "m",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [],
+            "note": "Not published on the pages opened."
+          },
+          "note": "Listed by Ultra Maritime as one of five production-ready US-specification buoys (September 2026). The receiver half of MAC."
+        },
+        {
+          "designation": "AN/SSQ-36B EXBT",
+          "type": "expendable bathythermograph (temperature-versus-depth profile)",
+          "operating_life_h": {
+            "value": 0.2,
+            "unit": "h",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq36b-datasheet"
+            ],
+            "note": "12 minutes."
+          },
+          "max_depth_m": {
+            "value": 800,
+            "unit": "m",
+            "confidence": "high",
+            "estimate": false,
+            "sources": [
+              "ultra-ssq36b-datasheet"
+            ],
+            "note": "Profiles 0-800 m (0-2,625 ft)."
+          },
+          "note": "Dropped first to measure the sound-velocity profile so that buoy depths and expected ranges can be set. The datasheet gives the weight inconsistently (\"14.9 lbs / 4.8 kg\"), so no weight is stored."
+        }
+      ],
+      "status": "operational",
+      "carried_by": [
+        "US_MPA_P8A",
+        "US_HELO_MH60R"
+      ],
+      "notes": "Expendable, air-dropped acoustic sensors: the primary wide-area search sensor of the P-8A and a key sensor of the MH-60R. They are sensors, not weapons, but are stored in this file because the roster places them with ASW stores. Each buoy radios its hydrophone data to the aircraft on one of 97 selectable line-of-sight VHF channels; the aircraft's acoustic processor does the detection.\n\nTypical employment: drop a bathythermograph (SSQ-36) to get the temperature profile; lay a pattern of passive DIFARs (SSQ-53) set above/below the layer for covert search and tracking by bearing cross-fixes; for a quiet diesel-electric or modern nuclear boat that gives little passive signal, lay a multistatic field - SSQ-125 coherent sources pinging into a field of SSQ-101 ADAR receivers (the MAC system) - which gives wide-area active search without requiring the target to be noisy (the earlier Extended Echo Ranging system used the AN/SSQ-110 source buoy with the P-3C); then use DICASS (SSQ-62) for range-and-bearing localisation immediately before weapon release. Active buoys alert the submarine.\n\nLimits for a simulation: buoy life is 0.5-8 hours and patterns must be re-seeded on a long prosecution; DICASS and SSQ-125 have fixed ping budgets (100 and 200 ping-seconds); buoys are stationary and a submarine can run out of a field; the launch envelope (up to 30,000 ft, 370 KIAS) lets the P-8A lay fields from altitude; aircraft load is finite (see the platform entries for counts). Detection ranges are not public and are overwhelmingly environment-driven. Industrial base: Ultra (now Ultra Maritime, which the company states is part of Lockheed Martin) was described by a Northrop Grumman official in 2021 as making about 90% of the sonobuoys used in the West; the company claims production of more than 1,000 buoys per day across the US, UK and Canada.",
+      "sources": [
+        "ultra-ssq53g-datasheet",
+        "ultra-ssq62f-datasheet",
+        "ultra-ssq125b-datasheet",
+        "ultra-ssq36b-datasheet",
+        "ultra-sonobuoys-page",
+        "ultra-sonobuoy-portfolio-2026",
+        "fas-sonobuoys",
+        "twz-mq8c-sonobuoys-2021"
+      ]
+    },
+    {
+      "id": "US_MINE_QUICKSTRIKE",
+      "country": "US",
+      "category": "MINE",
+      "designation": "Quickstrike family: Mk 62 / Mk 63 / Mk 64 / Mk 65; Quickstrike-J and Quickstrike-ER (GBU-62); plus Mk 67 SLMM, Hammerhead and Clandestine Delivered Mine",
+      "nato_name": null,
+      "display_name": "Quickstrike / Quickstrike-ER air-delivered bottom mines (and US offensive mine family)",
+      "export_name": null,
+      "variants_note": "Mk 62 (500 lb class, Mk 82 bomb body), Mk 63 (1,000 lb, Mk 83), Mk 64 (2,000 lb, Mk 84) are general-purpose bombs fitted with a target detection device; Mk 65 is a purpose-built 2,000 lb thin-walled mine. Quickstrike-J = Quickstrike with a JDAM GPS tail kit (precise laying from altitude, short stand-off). Quickstrike-ER = Quickstrike with the JDAM-ER pop-out wing kit (500 lb version reported as GBU-62; a 2,000 lb Mk 84-based version was tested from a B-52H in 2018). The roster entry also bundles three other weapons that are NOT Quickstrike: Mk 67 SLMM (submarine-launched mobile mine, in service), Hammerhead (encapsulated Mk 54 torpedo mine, in development) and the Clandestine Delivered Mine (in development/prototype). They are described in the notes; the datums below are Quickstrike unless stated.",
+      "launch_platforms": [
+        "air"
+      ],
+      "range_km": {
+        "value": 74,
+        "unit": "km",
+        "min": 64,
+        "max": 80,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navylookout-minelaying-2023",
+          "twz-mine-warfare-2018",
+          "twz-quickstrike-er-2018",
+          "twz-slmm-2021"
+        ],
+        "note": "Quickstrike-ER glide stand-off only: Navy Lookout gives \"up to 40 nm from the target area when dropped from about 35,000 ft\" (74 km) for Quickstrike fitted with a wing kit (the page does not use the name \"-ER\"); The War Zone (2018) gives \"over 40 miles\" (64 km) and \"nearly 50 miles\" (80 km). Plain Quickstrike has no stand-off (laid by overflight, usually below 500 ft at about 300 kn or less); Quickstrike-J has only JDAM-class ballistic stand-off."
+      },
+      "release_altitude_m": {
+        "value": 10668,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "navylookout-minelaying-2023"
+        ],
+        "note": "About 35,000 ft quoted for the maximum-range Quickstrike-ER release (single source). Wing-kit versions can be released \"from any altitude\"."
+      },
+      "max_depth_m": {
+        "value": 91,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-quickstrike-er-2018",
+          "wiki-naval-mine"
+        ],
+        "note": "Laying depth: bottom mine for \"relatively shallow waters of about 300 feet or less\" (The War Zone); Wikipedia simply says \"shallow water\"."
+      },
+      "weight_classes": {
+        "mk62_kg": {
+          "value": 227,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "twz-mine-warfare-2018",
+            "asf-almanac-b-1"
+          ],
+          "note": "500 lb class (Mk 82 body). Nominal class weight converted to kg, not a weighed figure for the complete mine."
+        },
+        "mk63_kg": {
+          "value": 454,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "twz-mine-warfare-2018",
+            "wiki-naval-mine"
+          ],
+          "note": "1,000 lb class (Mk 83 body). Nominal class weight."
+        },
+        "mk64_kg": {
+          "value": 907,
+          "unit": "kg",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "twz-mine-warfare-2018",
+            "wiki-naval-mine"
+          ],
+          "note": "2,000 lb class (Mk 84 body). Nominal class weight."
+        },
+        "mk65_kg": {
+          "value": 910,
+          "unit": "kg",
+          "min": 910,
+          "max": 1086,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-naval-mine",
+            "asf-almanac-b-1"
+          ],
+          "note": "2,000 lb class purpose-built mine (910 kg per Wikipedia). Wikipedia's generic \"Quickstrike\" data block gives 1,086 kg and 0.74 x 3.25 m, which probably describes the Mk 65 with its tail/fairing."
+        }
+      },
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Explosive fill varies with the bomb body (\"various loads\"); no single reliable figure per mark was found on the pages opened."
+      },
+      "warhead_type": "HE blast (general-purpose bomb fill; Mk 65 thin-wall mine case)",
+      "guidance": {
+        "midcourse": "none (free-fall, retarded) for basic Quickstrike; GPS/INS JDAM tail kit for Quickstrike-J; GPS/INS plus pop-out wing kit (JDAM-ER) for Quickstrike-ER",
+        "terminal": "not applicable - bottom influence mine. Target detection devices sense magnetic, seismic and/or pressure signatures (The War Zone also lists acoustic); firing logic can be set for particular signature types and for activation windows",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not applicable."
+        },
+        "datalink": false,
+        "note": "An arming device in the nose and a target detection device in the tail; a field can be programmed to be live only for a set time window."
+      },
+      "ioc_year": {
+        "value": 1983,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-naval-mine"
+        ],
+        "note": "Quickstrike family deployed 1983 (Wikipedia, citing US Navy mine-history material). Quickstrike-ER: first tested at Valiant Shield about 2014, inert GBU-62s released by Navy Hornets in 2016, 2,000 lb version tested from a B-52H in September 2018; no declared IOC date was found."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_BMR_B52H",
+        "US_BMR_B1B",
+        "US_BMR_B2",
+        "US_FTR_FA18E",
+        "US_MPA_P8A"
+      ],
+      "notes": "QUICKSTRIKE (operational): the only US air-delivered mine family and the bulk of the US mine stockpile - shallow-water bottom influence mines used against surface ships and surfaced/shallow submarines. Basic laying needs a low, slow, straight overflight of the minefield (below about 500 ft, 300 kn or less), which is not survivable over defended water; hence Quickstrike-J (JDAM kit: several mines placed accurately in one high-altitude pass) and Quickstrike-ER (JDAM-ER wings: 40+ nm stand-off, precise enough to mine a specific channel or river mouth). Carrier capacity per Air & Space Forces Magazine: B-1B 84 Mk 62 or eight Mk 65; B-2A 80 Mk 62; B-52H Mk 62 (no count given; four 2,000 lb Quickstrike-ERs were seen on a B-52H in 2018). Navy F/A-18s released inert GBU-62 Quickstrike-ERs in 2016, and a 2020 Navy notice covers Mk 62/63/65 integration on the P-8A with stand-off wing kits. Whether Quickstrike-ER is stocked in operationally significant numbers is not public; it appeared on a 2020 unfunded-priorities list at $71M. Effects: a 500-2,000 lb bottom charge is a mission-kill-to-sinking weapon against ships in shallow water; mines are slow-acting area denial, not a prompt-kill weapon.\n\nMk 67 SLMM (operational, small numbers): Submarine Launched Mobile Mine, a modified Mk 37 electric torpedo fired from a submarine torpedo tube that swims into a channel or harbour and then settles as a bottom influence mine (magnetic/seismic/pressure). The War Zone: 13 ft long, 1,765 lb, 330 lb charge, usable to 600 ft, first deployed 1983, and the only submarine-laid mine in US service (USS Montpelier, a Los Angeles-class boat, exercised loading it at Souda Bay in June 2021). Wikipedia gives different figures (754 kg, 230 kg charge, 4.09 m, deployed 1987) and a swim-out distance of up to 16 km. The Navy planned to retire it in 2012 but kept it.\n\nHAMMERHEAD (in development; not known to be fielded as of 2026-12-04): successor to the retired Mk 60 CAPTOR - a moored, encapsulated-torpedo anti-submarine mine for intermediate-to-deep water consisting of a Mk 54 torpedo (early descriptions said Mk 46), mooring module, energy module, sensor module and command-and-control that detects, classifies and attacks submarines or UUVs autonomously. Intended to be laid covertly by the Orca XLUUV (see US_UUV_ORCA) at chokepoints. The Navy planned up to 30 prototypes from FY2021 and operationally relevant prototypes by end-FY2023; current status and contractor were not confirmed on pages opened in this pass. For reference CAPTOR (1979-2001) had a quoted torpedo-release range of 8,000 yd and lay active for weeks to months.\n\nCLANDESTINE DELIVERED MINE (CDM): a secretive submarine/large-UUV-laid mine; development began 2016, prototypes tested, reported to have completed testing in 2020. No performance data is public.\n\nAlso reported (single secondary source): Wikipedia, citing a Naval News article of August 2026, describes \"Liberator\", a seabed mine under development that would release a Mk 48 heavyweight torpedo against passing ships and would also be laid by Orca. Not verified against the primary article.\n\nDesign guidance: the US has a real, exercised air-mining capability (bombers and P-8A with Quickstrike / Quickstrike-ER) and a token submarine capability (SLMM); encapsulated-torpedo and UUV-laid mines should be treated as developmental or absent in a 2026 scenario unless the scenario explicitly assumes them.",
+      "sources": [
+        "twz-mine-warfare-2018",
+        "twz-quickstrike-er-2018",
+        "twz-slmm-2021",
+        "navylookout-minelaying-2023",
+        "wiki-naval-mine",
+        "twz-p8-weapons-2020",
+        "asf-almanac-b-1",
+        "asf-almanac-b-2",
+        "asf-almanac-b-52",
+        "breakingdefense-hammerhead-2020-10",
+        "breakingdefense-uuv-mines-2020-04",
+        "wiki-mk60-captor",
+        "crs-r45757-2025-03",
+        "wiki-orca-auv"
+      ]
+    },
+    {
+      "id": "US_DECOY_NIXIE",
+      "country": "US",
+      "category": "DECOY",
+      "designation": "AN/SLQ-25 Nixie torpedo countermeasures transmitting set (AN/SLQ-25A / C / E)",
+      "nato_name": null,
+      "display_name": "AN/SLQ-25 Nixie towed torpedo decoy",
+      "export_name": null,
+      "variants_note": "AN/SLQ-25 (original; simulated ship noise only, effective against passive homers only); SLQ-25A (1987; clean-sheet redesign, fibre-optic tow cable, RL-272C double-drum winch); SLQ-25B (adds a towed array sensor for torpedo alertment and the ability to return active-homing pings); SLQ-25C (procured from 2007; electronics refresh, extra countermeasure modes, longer littoral tow cable); SLQ-25D / SLQ-25X (open-architecture version folded into the Surface Ship Torpedo Defense programme in 2012 and cancelled with it in 2018); SLQ-25E (procurement from 2022; COTS/open-architecture obsolescence refresh - all existing units are being brought to this baseline). AN/SLQ-61 Lightweight Tow is a smaller relative for littoral combatants.",
+      "type": "towed acoustic",
+      "effective_against": "Passive acoustic homing torpedoes (emits simulated ship noise louder than the ship) and active acoustic homing torpedoes (receives the torpedo's ping, amplifies it roughly 2-3 times and re-transmits it). Wikipedia states it is also \"capable of defeating\" wake-homing and wire-guided torpedoes and that the SLQ-25E has \"improved capability\" against wake homers; no public test data supports this and an acoustic decoy has no obvious mechanism against a wake-following sensor, so treat effectiveness against wake-homing torpedoes as low to nil (analyst judgement).",
+      "launch_platforms": [
+        "surface"
+      ],
+      "tow_length_min_m": {
+        "value": 305,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-slq25"
+        ],
+        "note": "Operating rule quoted by FAS: do not transmit countermeasures with less than 1,000 ft of tow cable deployed. Total cable length is not published."
+      },
+      "deploy_speed_kn": {
+        "value": 15,
+        "unit": "kn",
+        "min": 10,
+        "max": 25,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "fas-slq25"
+        ],
+        "note": "Technical manual allows launch/retrieval at 10-25 kn, but the FAS text recommends not exceeding 15 kn because of tow-cable damage on some ship classes."
+      },
+      "components": "TB-14A towed decoy body (acoustic projector), combined tow / signal fibre-optic cable, shipboard signal generator, winch; larger ships carry two systems and can stream one or both",
+      "ioc_year": {
+        "value": 1987,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-slq25"
+        ],
+        "note": "SLQ-25A introduced 1987 (Wikipedia); the original SLQ-25 is older (date not found on the pages opened)."
+      },
+      "status": "operational",
+      "carried_by": [
+        "US_CVN_FORD",
+        "US_CVN_NIMITZ",
+        "US_CG_TICONDEROGA",
+        "US_DDG_BURKE_I",
+        "US_DDG_BURKE_IIA",
+        "US_DDG_BURKE_III",
+        "US_LHD_WASP",
+        "US_LPD_SANANTONIO",
+        "US_LSD_WHIDBEY",
+        "US_TAKE_LEWISCLARK",
+        "US_TAO_LEWIS"
+      ],
+      "notes": "The standard, and essentially the only, torpedo defence on US surface ships: a soft-kill decoy streamed astern on a long cable. After the cancellation of the hard-kill anti-torpedo torpedo (see US_ATT_CAT) US surface ships have no hard-kill torpedo defence at all; Nixie plus evasive manoeuvre (and expendable acoustic countermeasures such as the Mk 2 ADC noted by The War Zone) is the whole system.\n\nModelling points: (1) it must be streamed to work and takes time to deploy; streaming constrains speed (recommended 15 kn or less for launch/retrieval) and manoeuvre, and it is not normally streamed all the time; (2) it works by seduction - it offers a louder or more attractive acoustic target than the ship - so it is credible against older passive and simple active homers and progressively less so against modern torpedoes with wideband sonars, target-length/shape discrimination and wire guidance (the firing submarine can steer the weapon off the decoy); (3) against wake-homing torpedoes (a mode widely attributed to Russian and Chinese heavyweight anti-ship torpedoes - general background, not sourced to a page opened here) there is no public evidence that it works; (4) a torpedo seduced by the decoy can destroy the towed body, leaving the ship unprotected against a second weapon unless a second system is fitted (carriers and other large ships carry two). No kill/seduction probabilities are public; anything used in the game is an abstraction.\n\ncarried_by follows the general statement that Nixie is fitted to US (and allied) warships, with larger ships carrying two systems, and matches this database's platform entries; the sources opened do not give a class-by-class fit list (FAS names destroyers and the CG-47 class).",
+      "sources": [
+        "wiki-slq25",
+        "fas-slq25",
+        "twz-att-removal-2019"
+      ]
+    },
+    {
+      "id": "US_UUV_ORCA",
+      "country": "US",
+      "category": "UUV",
+      "designation": "Orca Extra Large Unmanned Undersea Vehicle (XLUUV), Boeing / HII, derived from Boeing Echo Voyager",
+      "nato_name": null,
+      "display_name": "Orca XLUUV (mine-laying extra-large unmanned undersea vehicle)",
+      "export_name": null,
+      "variants_note": "One test-and-training asset (\"Vehicle 0\" / XLE0, delivered December 2023) plus five \"operationally relevant prototype\" vehicles ordered in 2019. Not a program of record. Category \"UUV\" is not in the SCHEMA.md weapon-category list: Orca is an unmanned platform (a mine-layer), not a weapon, and is filed here only because the roster places it in weapons.asw.",
+      "launch_platforms": [
+        "pier"
+      ],
+      "role": "Pier-launched, long-endurance autonomous diesel-electric submarine with a modular payload bay. Initial and only funded mission: covert offensive mine-laying (Hammerhead encapsulated-torpedo mines, Clandestine Delivered Mine). Possible later missions discussed by the Navy: ISR, ASW tracking, anti-surface warfare, electronic warfare, strike.",
+      "dimensions": {
+        "length_m": {
+          "value": 26,
+          "unit": "m",
+          "min": 15.5,
+          "max": 26,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-orca-xluuv",
+            "wiki-orca-auv"
+          ],
+          "note": "85 ft (26 m) with the payload module; 51 ft (15.5 m) base vehicle without it (same as Echo Voyager)."
+        },
+        "beam_m": {
+          "value": 2.6,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-orca-xluuv",
+            "crs-r45757-2025-03"
+          ],
+          "note": "Echo Voyager figure: 8.5 x 8.5 ft cross-section (2.6 m). The Navy defines XLUUVs as larger than 84 in diameter - too big for a submarine to carry."
+        },
+        "weight_in_air_t": {
+          "value": 50,
+          "unit": "t",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-orca-xluuv",
+            "crs-r45757-2025-03",
+            "twz-orca-2019"
+          ],
+          "note": "About 50 tons in air - Echo Voyager figure; Orca with its payload module is heavier but no figure is published."
+        },
+        "payload_module_length_m": {
+          "value": 10.4,
+          "unit": "m",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "wiki-orca-auv",
+            "crs-r45757-2025-03"
+          ],
+          "note": "Up to 34 ft, about 2,000 cubic feet (Echo Voyager modular payload section)."
+        },
+        "payload_capacity_t": {
+          "value": 8,
+          "unit": "t",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-orca-xluuv",
+            "wiki-orca-auv"
+          ],
+          "note": "8 t dry weight in the payload bay; external payloads also possible."
+        }
+      },
+      "performance": {
+        "range_nm": {
+          "value": 6500,
+          "unit": "nm",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-orca-xluuv",
+            "crs-r45757-2025-03",
+            "twz-orca-2019"
+          ],
+          "note": "Up to 6,500 nautical miles (Echo Voyager, with one fuel module); Boeing has claimed about 7,500 miles. Sources mix statute and nautical miles."
+        },
+        "max_speed_kn": {
+          "value": 8,
+          "unit": "kn",
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-orca-xluuv",
+            "wiki-orca-auv"
+          ],
+          "note": "Maximum 8 kn."
+        },
+        "cruise_speed_kn": {
+          "value": 3,
+          "unit": "kn",
+          "min": 2.5,
+          "max": 3,
+          "confidence": "medium",
+          "estimate": false,
+          "sources": [
+            "navaltech-orca-xluuv",
+            "wiki-orca-auv"
+          ],
+          "note": "Optimal 2.5-3 kn."
+        },
+        "submerged_leg_km": {
+          "value": 240,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "twz-orca-2019"
+          ],
+          "note": "Echo Voyager: \"more than 150 miles\" on battery at about 3 mph before it must come to the surface/snorkel to run its diesel generators."
+        },
+        "endurance": "months (Boeing claims up to six months autonomous endurance for Echo Voyager)",
+        "max_depth_m": {
+          "value": 3350,
+          "unit": "m",
+          "confidence": "low",
+          "estimate": false,
+          "sources": [
+            "twz-orca-2019"
+          ],
+          "note": "Echo Voyager figure of 11,000 ft; Orca's operating depth is not published."
+        },
+        "propulsion": "hybrid diesel-electric: lithium-ion batteries submerged, diesel generators to recharge near the surface"
+      },
+      "payload": "Modular payload bay; intended loads are sea mines - Hammerhead (Mk 54 encapsulated-torpedo mine) and the Clandestine Delivered Mine. Wikipedia, citing Naval News (August 2026), adds a developmental \"Liberator\" seabed mine carrying a Mk 48, with \"dozens\" per Orca. No payload is confirmed as fielded.",
+      "number_ordered": {
+        "value": 6,
+        "unit": "count",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "gao-22-105974",
+          "crs-r45757-2025-03"
+        ],
+        "note": "Five prototype vehicles plus one test asset."
+      },
+      "number_delivered": {
+        "value": 1,
+        "unit": "count",
+        "min": 1,
+        "max": 6,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "navaltech-orca-xluuv",
+          "wiki-orca-auv",
+          "breakingdefense-xluuv-gao-2025"
+        ],
+        "note": "Confirmed: test asset XLE0 delivered December 2023. As of June 2025 GAO expected all five prototypes to be delivered by the end of 2025; no source opened in this pass confirms how many had actually been delivered by December 2026, so the true figure may be as high as 6."
+      },
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No IOC declared. Operational testing was planned to begin in 2025."
+      },
+      "status": "in development",
+      "carried_by": [],
+      "notes": "What it is: the US Navy's attempt to get a covert, expendable-ish mine-layer that can leave a friendly pier, cross an ocean at 2.5-3 kn on its own, lay a field of smart mines at a chokepoint or off a hostile base, and come home - without risking a manned SSN or revealing a bomber. It answers an urgent operational need (a Joint Emergent Operational Need).\n\nProgramme reality (as of the sources opened): troubled. Contract to Boeing (with HII) in February-March 2019 for five vehicles (about $274M) with delivery planned by end-2022; GAO found the effort at least $242M (64%) over its original estimate and at least three years late, with the contractor never required to demonstrate production readiness and major redesign needed relative to Echo Voyager. One test asset was delivered in December 2023; the five prototypes were expected through 2025. By June 2025 about $885M had been spent and GAO said it was \"unclear whether the Navy will transition the XLUUV to a program of record\", quoting officials that there are \"no clear requirements that the XLUUV can meet within current budget constraints\", with continuing technical challenges in autonomy, battery endurance and navigation and with proprietary autonomy software that the Navy must pay the contractor to modify. The FY2025 budget had programmed one additional vehicle per year in FY2026-29 at about $113-120M each; the FY2025 NDAA instead directed a competitive demonstration of large/extra-large UUVs including commercial designs, and the January 2026 edition of CRS report R45757 dropped its XLUUV coverage altogether. The 2026 status of follow-on procurement was not established in this pass.\n\nWargame treatment: do not field Orca as an operational force in a 2026 scenario without labelling it a scenario assumption - at most a handful of prototypes exist (risk-reduction testing has been off Southern California), with no publicly confirmed operational mine payload. If used: it is very slow (weeks to reach the western Pacific from a forward port), must snorkel/surface periodically to recharge (about every 240 km at 3 kn on Echo Voyager figures), is unarmed apart from the mines it lays, and is too large to be carried by a submarine.",
+      "sources": [
+        "navaltech-orca-xluuv",
+        "wiki-orca-auv",
+        "gao-22-105974",
+        "crs-r45757-2025-03",
+        "crs-r45757-2026-01",
+        "breakingdefense-xluuv-gao-2025",
+        "twz-orca-2019",
+        "navylookout-minelaying-2023"
+      ]
+    },
+    {
+      "id": "US_ATT_CAT",
+      "country": "US",
+      "category": "ANTI_TORPEDO",
+      "designation": "Countermeasure Anti-Torpedo (CAT) with Torpedo Warning System (TWS) - Anti-Torpedo Torpedo Defense System (ATTDS) of the Surface Ship Torpedo Defense (SSTD) programme",
+      "nato_name": null,
+      "display_name": "Countermeasure Anti-Torpedo (CAT) / Torpedo Warning System - cancelled",
+      "export_name": null,
+      "variants_note": "CAT (also called the Anti-Torpedo Torpedo, ATT) is the defensive member of the 6.75-inch Common/Compact Very Lightweight Torpedo (CVLWT) family developed by Penn State Applied Research Laboratory. An offensive sibling, the Compact Rapid Attack Weapon (CRAW), has been studied for submarines and unmanned aircraft and is a separate, later effort.",
+      "launch_platforms": [
+        "surface"
+      ],
+      "range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public engagement-range figure."
+      },
+      "speed_kn": {
+        "value": null,
+        "unit": "kn",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Top speed not published (The War Zone notes only that the CVLWT reaches 50% of its unspecified top speed in under 12 seconds)."
+      },
+      "guidance": {
+        "midcourse": "cueing from the Torpedo Warning System (a towed acoustic array plus tactical control stations giving detection, classification and targeting)",
+        "terminal": "active / passive acoustic seeker with inertial measurement unit; kills by collision or proximity detonation of a small warhead",
+        "seeker_range_km": {
+          "value": null,
+          "unit": "km",
+          "confidence": "low",
+          "estimate": true,
+          "sources": [],
+          "note": "Not public."
+        },
+        "datalink": false,
+        "note": "TWS was only ever operated in passive mode on deployment; its active component was still in test when work stopped."
+      },
+      "warhead_kg": {
+        "value": null,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Small explosive warhead; weight not published."
+      },
+      "warhead_type": "small HE / hit-to-kill",
+      "launch_weight_kg": {
+        "value": 100,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "twz-craw-2019"
+        ],
+        "note": "About 220 lb, quoted as the typical weight of the CVLWT family rather than CAT specifically."
+      },
+      "length_m": {
+        "value": 2.16,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-att-training-2019",
+          "twz-craw-2019"
+        ],
+        "note": "Approximately 85 in."
+      },
+      "diameter_mm": {
+        "value": 171,
+        "unit": "mm",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-att-training-2019",
+          "twz-craw-2019"
+        ],
+        "note": "6.75 in."
+      },
+      "diameter_m": {
+        "value": 0.171,
+        "unit": "m",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "twz-att-training-2019",
+          "twz-craw-2019"
+        ]
+      },
+      "propulsion": "Stored Chemical Energy Power System (lithium / sulphur hexafluoride, steam turbine)",
+      "ioc_year": {
+        "value": null,
+        "unit": "year",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Never reached IOC. Engineering development models went to sea from 2013; planned IOC slipped from 2018 to 2022 before cancellation."
+      },
+      "status": "retired",
+      "carried_by": [],
+      "notes": "Roster note: this system does not exist in the 2026 fleet. It was a prototype hard-kill torpedo defence for high-value ships - a towed Torpedo Warning System array to detect and classify incoming torpedoes (the War Zone describes the towed array as suited to detecting wake-homing torpedoes, the threat an acoustic decoy such as Nixie is least able to counter - analyst judgement) and a canister-launched miniature interceptor torpedo (CAT) to destroy them.\n\nHistory: first engineering development model installed on USS George H.W. Bush in 2013; five Nimitz-class carriers eventually carried prototype or roll-on systems (George H.W. Bush, Harry S. Truman, Nimitz, Dwight D. Eisenhower, Theodore Roosevelt). Early reporting credited the system with intercepting seven target torpedoes in initial carrier tests, and the 2016 plan was to equip all carriers and other high-value ships by 2035. Operational testers were unimpressed: DOT&E's FY2018 report said TWS \"demonstrated some capability to detect incoming torpedoes\" and CAT \"demonstrated some capability to defeat an incoming torpedo\" but with \"uncertain reliability\" and untested lethality; earlier reports cited high false-alarm rates in the presence of other ships, crews that rarely streamed the array on deployment, and highly scripted tests against US-designed surrogate torpedoes. The Navy suspended development in September 2018 after roughly $760M spent on SSTD overall and directed removal of the hardware from the five carriers by the end of 2023 as they entered shipyard periods (The War Zone; the article does not say calendar or fiscal year); crews were still training with it in mid-2019 (USS Dwight D. Eisenhower fired training CATs in July-August 2019).\n\nWargame treatment: no US surface ship in a 2026 scenario should have a hard-kill anti-torpedo capability. Torpedo defence is Nixie (US_DECOY_NIXIE), expendable acoustic countermeasures and manoeuvre only. For a 2014-2022 historical scenario the five named carriers could be given a low-reliability, low-confidence hard-kill layer. All performance figures are unknown; dimensions are from the CVLWT family.",
+      "sources": [
+        "twz-att-removal-2019",
+        "twz-att-install-2016",
+        "twz-att-training-2019",
+        "twz-craw-2019",
+        "wiki-slq25"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-mk48",
+      "title": "Mark 48 torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_48_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navweaps-us-torpedoes-postwwii",
+      "title": "Post-World War II Torpedoes of the United States of America",
+      "publisher": "NavWeaps",
+      "url": "http://www.navweaps.com/Weapons/WTUS_PostWWII.php",
+      "published": "2026-01-13",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "fas-mk48",
+      "title": "MK-48 Torpedo",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/mk-48.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "seaforces-mk48",
+      "title": "Mk-48 Torpedo",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/wpnsys/SUBMARINE/Mk-48-torpedo.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "milaero-mk48-cbass-2023",
+      "title": "Lockheed Martin to maintain and upgrade Navy MK 48 sonar-equipped submarine-launched heavyweight torpedo",
+      "publisher": "Military + Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/14290740/torpedo-submarine-sonar",
+      "published": "2023-03-09",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-ingraham-sinkex-2021",
+      "title": "Watch The Ex-USS Ingraham Frigate Get Its Back Broken By A Torpedo",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/42129/watch-the-ex-uss-ingraham-frigate-get-its-back-broken-by-a-torpedo",
+      "published": "2021-08-24",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-iris-dena",
+      "title": "IRIS Dena",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/IRIS_Dena",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-mk54",
+      "title": "Mark 54 lightweight torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_54_lightweight_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-mk54",
+      "title": "MK 54 Lightweight Torpedo",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/mk-54-lightweight-torpedo/",
+      "published": "2024-08-26",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "seaforces-mk54",
+      "title": "Mk-54 Torpedo",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/wpnsys/SURFACE/Mk-54-torpedo.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "milaero-mk54-mod2-p8-2023",
+      "title": "Raytheon to build hardware and software to integrate MK 54 lightweight torpedo on P-8A Poseidon aircraft",
+      "publisher": "Military + Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/14300516/software-torpedo-p-8a-poseidon",
+      "published": "2023-10-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-mk46",
+      "title": "Mark 46 torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_46_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-mk46",
+      "title": "MK-46 Torpedo",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/mk-46.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "seaforces-mk46",
+      "title": "Mk-46 Torpedo",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/wpnsys/SURFACE/Mk-46-torpedo.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-mk50",
+      "title": "Mark 50 torpedo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_50_torpedo",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-mk50",
+      "title": "MK-50 Advanced Lightweight Torpedo [ALWT]",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/mk-50.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "seaforces-mk50",
+      "title": "Mk-50 Torpedo",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/wpnsys/SURFACE/Mk-50-torpedo.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-rum139",
+      "title": "RUM-139 VL-ASROC",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/RUM-139_VL-ASROC",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "designation-systems-rum139",
+      "title": "Lockheed Martin (Loral/Goodyear) RUM-139 VL-ASROC",
+      "publisher": "Directory of U.S. Military Rockets and Missiles (designation-systems.net)",
+      "url": "https://www.designation-systems.net/dusrm/m-139.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "seaforces-rum139",
+      "title": "RUM-139 VL-ASROC",
+      "publisher": "Seaforces.org",
+      "url": "https://www.seaforces.org/wpnsys/SURFACE/RUM-139-VL-ASROC.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "milaero-haawc-2013",
+      "title": "Boeing to make flying torpedoes able to attack enemy submarines from 30,000 feet",
+      "publisher": "Military + Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/computers/article/16715935/boeing-to-make-flying-torpedoes-able-to-attack-enemy-submarines-from-30000-feet",
+      "published": "2013-04-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-haawc-2022",
+      "title": "Navy asks Boeing to build flying torpedo for airborne anti-submarine warfare (ASW) operations from aircraft",
+      "publisher": "Military + Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/14281632/anti-submarine-warfare-asw-airborne-torpedo",
+      "published": "2022-08-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-haawc-2023",
+      "title": "Boeing to provide kits to convert anti-submarine torpedoes into high-altitude long-range glide weapons",
+      "publisher": "Military + Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/14295460/long-range-torpedoes-glide-weapons",
+      "published": "2023-06-23",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "milaero-haawc-2025",
+      "title": "Navy picks Boeing to provide anti-submarine warfare (ASW) flying torpedoes for maritime patrol aircraft",
+      "publisher": "Military + Aerospace Electronics",
+      "url": "https://www.militaryaerospace.com/sensors/article/55306544/boeing-anti-submarine-warfare-asw-flying-torpedoes-on-maritime-patrol-aircraft",
+      "published": "2025-07-31",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-haawc-2016",
+      "title": "The P-8 Poseidon Will Get Winged Torpedoes To Kill Subs At Long-Range",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/3582/the-p-8-poseidon-will-get-winged-torpedoes-to-kill-subs-at-long-range",
+      "published": "2016-05-20",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-p8",
+      "title": "Boeing P-8 Poseidon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_P-8_Poseidon",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "twz-p8-weapons-2020",
+      "title": "Navy To Greatly Expand P-8 Poseidon's Mission With New Missiles, Mines, Bombs, And Decoys",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/32071/navy-to-greatly-expand-p-8-poseidons-mission-with-new-missiles-mines-bombs-and-decoys",
+      "published": "2020-02-03",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "ultra-ssq53g-datasheet",
+      "title": "AN/SSQ-53G DIFAR Sonobuoy datasheet (v3-3-26)",
+      "publisher": "Ultra Maritime",
+      "url": "https://umaritime.com/wp-content/uploads/2026/03/53G-US.pdf",
+      "published": "2026-03",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "ultra-ssq62f-datasheet",
+      "title": "AN/SSQ-62F DICASS Sonobuoy datasheet (v4-3-26)",
+      "publisher": "Ultra Maritime",
+      "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-62F.pdf",
+      "published": "2026-03",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "ultra-ssq125b-datasheet",
+      "title": "AN/SSQ-125B Powerful Multistatic Source Sonobuoy datasheet (v4-3-26)",
+      "publisher": "Ultra Maritime",
+      "url": "https://umaritime.com/wp-content/uploads/2026/03/AN-SSQ-125B.pdf",
+      "published": "2026-03",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "ultra-ssq36b-datasheet",
+      "title": "AN/SSQ-36B EXBT Sonobuoy datasheet (v3-3-26)",
+      "publisher": "Ultra Maritime",
+      "url": "https://umaritime.com/wp-content/uploads/2026/03/36B-US.pdf",
+      "published": "2026-03",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "ultra-sonobuoys-page",
+      "title": "Sonobuoys (product page and datasheet index)",
+      "publisher": "Ultra Maritime",
+      "url": "https://umaritime.com/sonobuoy-receivers/sonobuoys/",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "ultra-sonobuoy-portfolio-2026",
+      "title": "Ultra Maritime Powers the Next Era of Undersea Warfare with Complete, Production-Ready Sonobuoy Portfolio",
+      "publisher": "Ultra Maritime",
+      "url": "https://umaritime.com/ultra-maritime-powers-the-next-era-of-undersea-warfare-with-complete-production-ready-sonobuoy-portfolio/",
+      "published": "2026-09-02",
+      "accessed": "2026-12-04",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "fas-sonobuoys",
+      "title": "Sonobuoys",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/sonobuoys.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-mq8c-sonobuoys-2021",
+      "title": "Submarine Hunting Kit Will Let MQ-8C Fire Scout Drone Helicopters Launch Sonobuoys",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/38691/submarine-hunting-kit-will-let-mq-8c-fire-scout-drone-helicopters-launch-sonobuoys",
+      "published": "2021-02-04",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-mine-warfare-2018",
+      "title": "U.S. Is Betting Big On Naval Mine Warfare With These New Sub-Launched and Air-Dropped Types",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/25235/the-u-s-is-getting-back-into-naval-mine-warfare-with-new-sub-launched-and-air-dropped-types",
+      "published": "2018-11-30",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-quickstrike-er-2018",
+      "title": "B-52 Tested 2,000lb Quickstrike-ER Winged Standoff Naval Mines During Valiant Shield",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/23705/b-52-tested-2000lb-quickstrike-er-winged-standoff-naval-mines-during-valiant-shield",
+      "published": "2018-09-20",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-slmm-2021",
+      "title": "Navy Offers Glimpse Of Its Submarine-Launched Mine Capabilities In The Mediterranean",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/41309/navy-offers-glimpse-of-its-submarine-launched-mine-capabilities-in-the-mediterranean",
+      "published": "2021-06-28",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-naval-mine",
+      "title": "Naval mine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Naval_mine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navylookout-minelaying-2023",
+      "title": "Should the Royal Navy rebuild its minelaying capability?",
+      "publisher": "Navy Lookout",
+      "url": "https://www.navylookout.com/should-the-royal-navy-rebuild-its-minelaying-capability/",
+      "published": "2023-05-25",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-hammerhead-2020-10",
+      "title": "Navy Plans Hammerhead Mines To Box In Chinese, Russian Subs",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2020/10/navy-plans-hammerhead-mines-to-box-in-chinese-russian-subs-bottled-up/",
+      "published": "2020-10-19",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "breakingdefense-uuv-mines-2020-04",
+      "title": "PRC, Russian Subs May Soon Face UUV-Launched US Sea Mines",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2020/04/prc-russian-subs-may-soon-face-uuv-launched-us-sea-mines/",
+      "published": "2020-04-13",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-mk60-captor",
+      "title": "Mark 60 CAPTOR",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_60_CAPTOR",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "asf-almanac-b-1",
+      "title": "B-1B Lancer (weapons and platforms)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/b-1/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-almanac-b-2",
+      "title": "B-2A Spirit (weapons and platforms)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/b-2/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "asf-almanac-b-52",
+      "title": "B-52H Stratofortress (weapons and platforms)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/b-52/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-slq25",
+      "title": "AN/SLQ-25 Nixie",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AN/SLQ-25_Nixie",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-slq25",
+      "title": "AN/SLQ-25 NIXIE",
+      "publisher": "Federation of American Scientists (Military Analysis Network)",
+      "url": "https://man.fas.org/dod-101/sys/ship/weaps/an-slq-25.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-att-removal-2019",
+      "title": "The Navy Is Ripping Out Underperforming Anti-Torpedo Torpedoes From Its Supercarriers",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/26347/the-navy-is-ripping-out-underperforming-anti-torpedo-torpedoes-from-its-supercarriers",
+      "published": "2019-02-05",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-att-install-2016",
+      "title": "The Navy Is Quietly Arming Its Supercarriers With Anti-Torpedo Torpedoes",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/5543/the-navy-is-quietly-arming-its-supercarriers-with-anti-torpedo-torpedoes",
+      "published": "2016-10-13",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-att-training-2019",
+      "title": "Sailors On U.S. Navy Carriers Are Still Training To Use Unreliable Anti-Torpedo Torpedoes",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/29410/sailors-on-u-s-navy-carriers-are-still-training-to-use-unreliable-anti-torpedo-torpedoes",
+      "published": "2019-08-14",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-craw-2019",
+      "title": "U.S. Navy Looking To Arm Its Subs With Tiny Torpedoes That Intercept Incoming Torpedoes",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/27386/u-s-navy-looking-to-arm-its-subs-with-tiny-torpedoes-that-intercept-incoming-torpedoes",
+      "published": "2019-04-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-orca-auv",
+      "title": "Orca (AUV)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Orca_(AUV)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-orca-xluuv",
+      "title": "Orca XLUUV",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/orca-xluuv/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "gao-22-105974",
+      "title": "Extra Large Unmanned Undersea Vehicle: Navy Needs to Employ Better Management Practices to Ensure Swift Delivery to the Fleet (GAO-22-105974)",
+      "publisher": "U.S. Government Accountability Office",
+      "url": "https://www.gao.gov/products/gao-22-105974",
+      "published": "2022-09-28",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-r45757-2025-03",
+      "title": "Navy Large Unmanned Surface and Undersea Vehicles: Background and Issues for Congress (R45757, version of 25 March 2025)",
+      "publisher": "Congressional Research Service (hosted by EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/files/2025-03-25_R45757_1887273494ed22327286d364f244e12fc3434b7e.html",
+      "published": "2025-03-25",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "crs-r45757-2026-01",
+      "title": "Navy Large Unmanned Surface and Undersea Vehicles: Background and Issues for Congress (R45757, version of 16 January 2026)",
+      "publisher": "Congressional Research Service (hosted by EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/R45757.html",
+      "published": "2026-01-16",
+      "accessed": "2026-12-04",
+      "type": "government",
+      "reliability": "A"
+    },
+    {
+      "id": "breakingdefense-xluuv-gao-2025",
+      "title": "After $885 million, GAO warns it's 'unclear' if Navy's major UUV program will become program of record",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2025/06/after-885-million-gao-warns-its-unclear-if-navys-major-uuv-program-will-become-program-of-record/",
+      "published": "2025-06-11",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "twz-orca-2019",
+      "title": "Boeing Is Building Big Orca Drone Subs For The Navy To Hunt And Lay Mines And More",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/26513/boeing-is-building-the-navy-big-orca-submarine-drones-to-hunt-and-lay-mines-and-more",
+      "published": "2019-02-15",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-aerojet-sceps-2020",
+      "title": "Aerojet Rocketdyne to develop propulsion system for US Navy's MK 54 torpedo",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/news/aerojet-propulsion-mk-54/",
+      "published": "2020-02-25",
+      "accessed": "2026-12-08",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "l3harris-sceps-test-2025",
+      "title": "L3Harris successfully tests new power plant system for Advanced Lightweight Torpedo",
+      "publisher": "L3Harris",
+      "url": "https://www.l3harris.com/newsroom/editorial/2025/08/l3harris-successfully-tests-new-power-plant-system-advanced-lightweight",
+      "published": "2025-08-01",
+      "accessed": "2026-12-08",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "weaponsystems-mk41",
+      "title": "Mark 41 VLS",
+      "publisher": "weaponsystems.net",
+      "url": "https://weaponsystems.net/system/1599-Mark%2041%20VLS",
+      "accessed": "2026-12-08",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-mk41",
+      "title": "Mark 41 Vertical Launching System",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mark_41_Vertical_Launching_System",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "boeing-haawc-ioc-2022",
+      "title": "U.S. Navy Declares Initial Operational Capability for Boeing's HAAWC",
+      "publisher": "Boeing",
+      "url": "https://boeing.mediaroom.com/news-releases-statements?item=131177",
+      "published": "2022-11-22",
+      "accessed": "2026-12-08",
+      "type": "manufacturer",
+      "reliability": "A"
+    },
+    {
+      "id": "twz-haawc-ioc-2022",
+      "title": "Navy P-8 Poseidon Can Now Drop Winged Torpedoes In Combat",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/navy-p-8-poseidon-can-now-drop-winged-torpedos-in-combat",
+      "published": "2022-11-22",
+      "accessed": "2026-12-08",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-ssbn826",
+      "title": "USS District of Columbia (SSBN-826)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USS_District_of_Columbia_(SSBN-826)",
+      "accessed": "2026-12-08",
+      "type": "encyclopedia",
+      "reliability": "C"
+    }
+  ]
+}

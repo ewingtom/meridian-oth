@@ -1,8 +1,11 @@
 import { AO_HALF } from '../sim/constants.js';
 import {
-  BLUE_CATALOGUE, RED_CATALOGUE, RED_OTHER, POSTURES,
+  BLUE_CATALOGUE, redCatalogue, redOther, POSTURES,
   layoutBlue, layoutRed, countsOf,
 } from '../sim/forces.db.js';
+import { PLATFORMS } from '../sim/platforms.db.js';
+import { scenarioById } from '../sim/scenarios.db.js';
+import { availableOpfor, opfor, lexicon, fmt as fill } from '../sim/opfor.js';
 
 /**
  * The pre-mission setup screen.
@@ -34,11 +37,12 @@ import {
 const HANDLE = 46;      // course handle distance, px
 
 export class SetupScreen {
-  constructor(spec, { onBegin, onBack, onRandomise }) {
+  constructor(spec, { onBegin, onBack, onRandomise, onNation }) {
     this.spec = spec;
     this.onBegin = onBegin;
     this.onBack = onBack;
     this.onRandomise = onRandomise;
+    this.onNation = onNation;
     this.canvas = document.getElementById('setup-map');
     this.ctx = this.canvas.getContext('2d');
     this.drag = null;
@@ -67,6 +71,24 @@ export class SetupScreen {
     this._posture();
     this._tally();
     this.resize();
+  }
+
+  /**
+   * Which mission this is and what it asks for, in the header.
+   *
+   * The setup screen said nothing about the mission being set up, so a player rearranged two
+   * fleets without being told what the arrangement was for. The words are filled in for the
+   * navy and the flagship currently chosen, so they change as the opposing force is edited.
+   */
+  _mission() {
+    const host = document.getElementById('setup-mission');
+    if (!host) return;
+    const def = scenarioById(this.spec.scenario);
+    const lex = lexicon(this.spec.red.nation, this.spec.red);
+    const key = def.objectives.filter(o => o.key).map(o => fill(o.text, lex));
+    const h = def.timeLimit / 3600;
+    const span = h < 2 ? `${Math.round(h * 60)} min` : `${+h.toFixed(1)} h`;
+    host.innerHTML = `<b>${def.name}</b> · up to ${span} · to win: ${key.join('; ')}.`;
   }
 
   resize() {
@@ -168,9 +190,11 @@ export class SetupScreen {
     l.append(nm, h);
     row.append(l, stepper);
     parent.appendChild(row);
+    return row;
   }
 
   _columns() {
+    this._mission();                  // its wording names the classes chosen below
     const blue = document.getElementById('setup-blue');
     const red = document.getElementById('setup-red');
     blue.innerHTML = ''; red.innerHTML = '';
@@ -194,10 +218,29 @@ export class SetupScreen {
       'Working a bank on your track, with gear in the water. Slow, small, and exactly where you do not want them.',
       this._stepper(() => this.spec.neutral.trawlers, (v) => { this.spec.neutral.trawlers = v; }, 0, 7));
 
+    // Which navy. Changing it redraws the whole opposing force from that
+    // navy's own classes — a Slava and a Type 055 are not interchangeable, so
+    // there is no sensible way to "convert" a group from one to the other.
+    const nation = opfor(this.spec.red.nation);
+    const navies = availableOpfor();
+    if (navies.length > 1) {
+      const pick = document.createElement('div');
+      pick.className = 'setup-nation';
+      for (const o of navies) {
+        const b = document.createElement('button');
+        b.className = o.id === nation.id ? 'on' : '';
+        b.textContent = o.navy;
+        b.title = o.blurb;
+        b.onclick = () => { if (o.id !== nation.id && this.onNation) this.onNation(o.id); };
+        pick.appendChild(b);
+      }
+      red.appendChild(pick);
+    }
+
     const rh = document.createElement('div');
-    rh.className = 'setup-sec red'; rh.textContent = 'Volsk surface action group';
+    rh.className = 'setup-sec red'; rh.textContent = `${nation.navy} — surface action group`;
     red.appendChild(rh);
-    for (const c of RED_CATALOGUE) {
+    for (const c of redCatalogue(nation.id)) {
       this._row(red, c.label, c.hint, this._stepper(
         () => countsOf(this.spec.red.sag.units).get(c.cls) || 0,
         (v) => this._setCount('red', c.cls, v), 0, c.max));
@@ -205,9 +248,22 @@ export class SetupScreen {
     const oh = document.createElement('div');
     oh.className = 'setup-sec red'; oh.textContent = 'Everything else they have';
     red.appendChild(oh);
-    for (const c of RED_OTHER) {
-      this._row(red, c.label, c.hint, this._stepper(
+    for (const c of redOther(nation.id)) {
+      const cls = this.spec.red[c.clsKey] || c.dflt;
+      const row = this._row(red, c.label(cls), c.hint(cls), this._stepper(
         () => this.spec.red[c.key] || 0, (v) => { this.spec.red[c.key] = v; }, 0, c.max));
+      // More than one class can fill the role: the name is a button that steps
+      // through them, because which submarine it is changes the whole problem.
+      if (c.options.length > 1) {
+        const nm = row.querySelector('.nm');
+        nm.classList.add('cycle');
+        nm.title = 'Click to change class';
+        nm.onclick = () => {
+          const i = c.options.indexOf(cls);
+          this.spec.red[c.clsKey] = c.options[(i + 1) % c.options.length];
+          this._columns();
+        };
+      }
     }
   }
 
@@ -220,6 +276,54 @@ export class SetupScreen {
       b.innerHTML = `<div class="pl">${p.label}</div><div class="pb">${p.blurb}</div>`;
       b.onclick = () => { this.spec.posture = p.id; this._posture(); };
       box.appendChild(b);
+    }
+    this._levers();
+  }
+
+  /**
+   * Three things to take away or change, one at a time.
+   *
+   * "The same sea with one thing changed" is how a single idea is isolated: fight it with the
+   * early-warning aircraft, fight it again without. The force editor could already change the
+   * ships; it could not change the two assets that decide who sees first, or the weather that
+   * decides how far anything sees. Each lever shows the value the mission was written for.
+   */
+  _levers() {
+    const host = document.getElementById('setup-levers');
+    if (!host) return;
+    const s = this.spec, b = s.blue;
+    // Weather: "changing" is the usual sortie (fair to start, fronts come through); any other
+    // choice holds that weather for the whole sortie.
+    const WX = [null, 'CLEAR', 'FAIR', 'BROKEN', 'OVERCAST', 'GALE'];
+    const WX_NAME = { null: 'changing', CLEAR: 'clear', FAIR: 'fair', BROKEN: 'broken cloud', OVERCAST: 'overcast', GALE: 'gale' };
+    const HELP = ['NEWCOMER', 'REGULAR', 'PURIST'];
+    const HELP_NOTE = { NEWCOMER: 'advice as cards, forecasts shown', REGULAR: 'advice in the log, forecasts shown', PURIST: 'no advice, no forecasts' };
+    let savedHelp = null;
+    try { savedHelp = localStorage.getItem('oth.assist'); } catch (e) { /* private mode */ }
+    if (!HELP.includes(s.assist)) s.assist = HELP.includes(savedHelp) ? savedHelp : 'NEWCOMER';
+    const levers = [
+      { label: 'Help', get: () => HELP.indexOf(s.assist), set: (v) => { s.assist = HELP[v]; }, min: 0, max: 2,
+        show: (v) => HELP[v].toLowerCase(), note: HELP_NOTE[s.assist] },
+      { label: 'Patrol aircraft', get: () => b.mpa ?? 2, set: (v) => { b.mpa = v; }, min: 0, max: 2, std: 2,
+        show: (v) => `${v}`, note: 'P-8: your long-range eyes and ears' },
+      { label: 'Early-warning aircraft', get: () => b.aew ?? 1, set: (v) => { b.aew = v; }, min: 0, max: 1, std: 1,
+        show: (v) => (v ? 'on station' : 'none'), note: 'E-2D: sees low-flying missiles the ships cannot' },
+      { label: 'Weather', get: () => Math.max(0, WX.indexOf(s.weather || null)), set: (v) => { s.weather = WX[v]; }, min: 0, max: WX.length - 1, std: 0,
+        show: (v) => WX_NAME[WX[v]], note: 'held for the sortie; heavy weather shortens what sensors reach' },
+    ];
+    host.innerHTML = '';
+    for (const l of levers) {
+      const v = l.get();
+      const row = document.createElement('div');
+      const changed = l.std !== undefined && v !== l.std;
+      row.className = `lever${changed ? ' changed' : ''}`;
+      row.innerHTML = `<div class="ll">${l.label}</div>`
+        + `<div class="lc"><button class="lm" aria-label="less ${l.label}">−</button><span class="lv">${l.show(v)}</span><button class="lp" aria-label="more ${l.label}">+</button></div>`
+        + `<div class="ln">${changed ? `changed · the mission assumes ${l.show(l.std)}` : l.note}</div>`;
+      const step = (d) => { const n = Math.max(l.min, Math.min(l.max, l.get() + d)); if (n !== l.get()) { l.set(n); this._levers(); } };
+      row.querySelector('.lm').onclick = () => step(-1);
+      row.querySelector('.lp').onclick = () => step(1);
+      host.appendChild(row);
     }
   }
 
@@ -286,13 +390,16 @@ export class SetupScreen {
       g.fillStyle = 'rgba(150,170,150,0.30)';
       g.beginPath(); g.arc(p.px, p.py, Math.max(2, i.radius * v.ppm), 0, 7); g.fill();
     }
-    const obj = this.toPx(30000, 20000);
+    // The selected mission's own objective point, by its own name. This drew POINT OSCAR at
+    // one fixed place for all five missions, three of which have a different point.
+    const op = scenarioById(this.spec.scenario).objectivePoint || { x: 30000, z: 20000, name: 'OBJECTIVE' };
+    const obj = this.toPx(op.x, op.z);
     g.strokeStyle = 'rgba(120,230,170,0.75)'; g.lineWidth = 1.2;
     g.beginPath(); g.arc(obj.px, obj.py, 7, 0, 7); g.stroke();
     g.beginPath(); g.moveTo(obj.px - 11, obj.py); g.lineTo(obj.px + 11, obj.py);
     g.moveTo(obj.px, obj.py - 11); g.lineTo(obj.px, obj.py + 11); g.stroke();
     g.fillStyle = 'rgba(120,230,170,0.8)';
-    g.fillText('POINT OSCAR', obj.px + 12, obj.py + 3);
+    g.fillText(op.name, obj.px + 12, obj.py + 3);
 
     // Separation between the two group anchors.
     const pb = this.toPx(this.spec.blue.x, this.spec.blue.z);
@@ -336,7 +443,7 @@ export class SetupScreen {
       }
       if (hot || v.ppm > 0.0012) {
         g.fillStyle = hot ? '#ffffff' : `${h.colour}cc`;
-        g.fillText(SHORT[h.u.cls] || h.u.cls, p.px + r + 4, p.py + 3);
+        g.fillText(SHORT[h.u.cls] || PLATFORMS[h.u.cls]?.short || PLATFORMS[h.u.cls]?.type || h.u.cls, p.px + r + 4, p.py + 3);
       }
     }
 
@@ -471,8 +578,7 @@ function clampAO(v) {
 /** Short tags, so a crowded screen still reads. */
 const SHORT = {
   DDG_FLIGHT_IIA: 'DDG', FFG_CONSTELLATION: 'FFG', CVN_FORD: 'CVN',
-  LPD: 'LPD', AOE: 'AOE', SSN_VIRGINIA: 'SSN',
-  CG_SLAVA: 'CG', DDG_UDALOY: 'DD', FFG_STEREGUSHCHY: 'FF',
+  LPD: 'LPD', AOE: 'T-AKE', SSN_VIRGINIA: 'SSN',
 };
 
 /** Drawn for orientation only — the real ones come from the scenario. */

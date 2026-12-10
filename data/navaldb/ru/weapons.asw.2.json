@@ -1,0 +1,2648 @@
+{
+ "country": "RU",
+ "category": "weapons.asw",
+ "generated": "2026-12-04",
+ "entries": [
+  {
+   "id": "RU_ASW_91R",
+   "country": "RU",
+   "category": "ASW_MISSILE",
+   "designation": "91R1 (submarine-launched) / 91RT2 (ship-launched) anti-submarine missiles of the Kalibr family; shipboard complex \"Otvet\"; export 91RE1 (Club-S) / 91RE2 or 91RTE2 (Club-N)",
+   "nato_name": null,
+   "display_name": "91R1 / 91RT2 Kalibr ASW missile (Otvet)",
+   "export_name": "91RE1 (Club-S) / 91RTE2 (Club-N)",
+   "variants_note": "Two airframes. 91R1 / export 91RE1: two-stage, fired from 533 mm submarine torpedo tubes, 7.65 m, 2,100 kg, 5-50 km. 91RT2 / export 91RE2 (also written 91RTE2): shorter single-booster round for the 3S14 vertical launcher on surface ships, 6.2 m, 1,200 kg, 40 km. Russian Wikipedia also lists 91RU / 91RUK designations without data. Every performance figure in this entry is the EXPORT-brochure figure (Novator / Rosoboronexport as reproduced by Missilery.info); no figures for the domestic 91R1 / 91RT2 were found on any page opened. \"Otvet\" is the name used in Russian reporting for the Navy's shipboard system. No NATO reporting name for the ASW rounds appeared in the sources opened (the anti-ship members of the family are SS-N-27 Sizzler).",
+   "launch_platforms": [
+    "surface",
+    "submarine"
+   ],
+   "range_km": {
+    "value": 50,
+    "unit": "km",
+    "min": 35,
+    "max": 50,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-91re",
+     "ruwiki-kalibr"
+    ],
+    "note": "Export brochure figures. Submarine-launched 91RE1: 5-50 km when fired from 20-50 m depth, 5-35 km from 150 m. Ship-launched 91RE2 / 91RTE2: 40 km. Domestic 91R1 / 91RT2 range is not public; treat the export figures as the floor. This is rocket fly-out to the payload water-entry point."
+   },
+   "min_range_km": {
+    "value": 5,
+    "unit": "km",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-91re"
+    ],
+    "note": "91RE1. No minimum is published for the ship-launched 91RE2."
+   },
+   "speed_mach": {
+    "value": 2.5,
+    "unit": "mach",
+    "min": 2,
+    "max": 2.5,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-91re",
+     "ruwiki-kalibr"
+    ],
+    "note": "Maximum speed on the ballistic section: Mach 2.5 for 91RE1, Mach 2.0 for 91RE2 / 91RTE2. Average speed over the flight is not published."
+   },
+   "payload": "One lightweight homing weapon released over the target datum and lowered by parachute: the APR-3M(E) rocket-propelled anti-submarine \"missile-torpedo\" or the MPT-1UM(E) 324 mm electric homing torpedo. Sources disagree on which airframe carries which: English Wikipedia assigns APR-3M to the submarine-launched 91R1 and MPT-1UM to the ship-launched 91RT; the Russian Wikipedia table gives the reverse for the export rounds; Missilery.info says either payload can be fitted.",
+   "payload_id": "RU_TORP_APR3",
+   "payload_alternative_id": "RU_TORP_UMGT1",
+   "payload_details": {
+    "apr3me_weight_kg": {
+     "value": 475,
+     "unit": "kg",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "missilery-apr3"
+     ],
+     "note": "APR-3ME; the earlier APR-3E is 525 kg."
+    },
+    "apr3me_speed_kmh": {
+     "value": 130,
+     "unit": "km/h",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "missilery-apr3"
+     ],
+     "note": "APR-3ME \"up to 130 km/h\" (about 70 kn); APR-3E up to 120 km/h."
+    },
+    "apr3me_seeker_radius_m": {
+     "value": 2500,
+     "unit": "m",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "missilery-apr3"
+     ],
+     "note": "Hydroacoustic response radius \"up to 2,500 m\" (APR-3E: up to 2,000 m). Manufacturer figure; conditions not stated."
+    },
+    "apr3me_max_target_depth_m": {
+     "value": 800,
+     "unit": "m",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "missilery-apr3"
+     ]
+    },
+    "mpt1ume_weight_kg": {
+     "value": 300,
+     "unit": "kg",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "missilery-91re"
+     ],
+     "note": "MPT-1UME: 324 mm diameter, 3,000 mm long."
+    }
+   },
+   "guidance": {
+    "midcourse": "inertial; pre-launch aim point from the ship or submarine fire-control system (3R-14N on surface ships) using target designation data; ballistic fly-out with no in-flight update described",
+    "terminal": "none on the rocket - the payload (APR-3M or MPT-1UM) searches and homes acoustically after water entry",
+    "seeker_range_km": {
+     "value": 2.5,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "missilery-apr3"
+     ],
+     "note": "Payload acquisition radius, APR-3ME (\"up to 2,500 m\"); not a property of the rocket."
+    },
+    "datalink": false,
+    "salvo_cooperation": "Up to four missiles can be fired in one salvo against a single target (export brochure).",
+    "note": "The weapon is only as good as the fire-control solution at launch. At 40-50 km the firing ship or submarine normally needs a third-party datum (helicopter dip, sonobuoy field, another unit) or a towed-array contact."
+   },
+   "flight_profile": {
+    "type": "ballistic",
+    "cruise_alt_m": {
+     "value": null,
+     "unit": "m",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No apogee figure published."
+    },
+    "terminal_alt_m": {
+     "value": null,
+     "unit": "m",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Parachute-retarded payload water entry."
+    },
+    "note": "91RE1: the first-stage solid motor drives the round out of the torpedo tube, through the water and up to altitude, then separates; the second stage flies a controlled ballistic trajectory to the target area. 91RE2: a smaller booster lifts the round out of the vertical launcher; at the computed point the payload separates and descends by parachute."
+   },
+   "warhead_kg": {
+    "value": 74,
+    "unit": "kg",
+    "min": 60,
+    "max": 74,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-apr3",
+     "missilery-91re"
+    ],
+    "note": "Warhead of the payload: APR-3E / APR-3ME 74 kg (TNT equivalent); MPT-1UME 60 kg."
+   },
+   "warhead_type": "lightweight homing torpedo / rocket-torpedo payload (HE)",
+   "launch_weight_kg": {
+    "value": 2100,
+    "unit": "kg",
+    "min": 1200,
+    "max": 2100,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-91re",
+     "ruwiki-kalibr"
+    ],
+    "note": "91RE1 2,100 kg; 91RE2 / 91RTE2 1,200 kg."
+   },
+   "length_m": {
+    "value": 7.65,
+    "unit": "m",
+    "min": 6.2,
+    "max": 7.65,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-91re",
+     "ruwiki-kalibr"
+    ],
+    "note": "91RE1 7.65 m; 91RE2 / 91RTE2 6.2 m."
+   },
+   "diameter_m": {
+    "value": 0.533,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-91re",
+     "ruwiki-kalibr"
+    ]
+   },
+   "launch_depth_m": {
+    "value": 150,
+    "unit": "m",
+    "min": 20,
+    "max": 150,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-91re"
+    ],
+    "note": "91RE1 can be launched from 20-150 m depth at submarine speeds up to 15 kn; range falls from 50 km to 35 km at the deepest launch."
+   },
+   "launch_preparation_s": {
+    "value": 10,
+    "unit": "s",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-91re"
+    ],
+    "note": "Pre-launch preparation time, both variants (export brochure)."
+   },
+   "ioc_year": {
+    "value": 2020,
+    "unit": "year",
+    "min": 2000,
+    "max": 2021,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-admiral-kasatonov",
+     "wiki-gorshkov-class",
+     "missilery-91re"
+    ],
+    "note": "No declared IOC date found. Missilery.info dates the export missiles to 2000; the Russian Navy shipboard \"Otvet\" complex was tested aboard the frigate Admiral Kasatonov in 2019-2020, with state / acceptance trials reported complete in November-December 2020 (TASS via Wikipedia). 2020 is therefore the trials-completion year, used as a proxy."
+   },
+   "status": "limited service",
+   "carried_by": [
+    "RU_FFG_GORSHKOV",
+    "RU_DDG_UDALOY_MOD",
+    "RU_FSG_GREMYASHCHIY",
+    "RU_CGN_KIROV_MOD",
+    "RU_SSK_KILO636",
+    "RU_SSGN_YASEN",
+    "RU_SSGN_YASENM"
+   ],
+   "carried_by_note": "Firm: Project 22350 frigates (Otvet trials on Admiral Kasatonov completed 2020) and the modernised Project 1155M Marshal Shaposhnikov (Otvet fired at a submerged target in December 2021 per TASS via Wikipedia). Compatible by launcher: Russian Wikipedia says the 3S14 launchers of Projects 22350, 20385 and 11442M accept the ASW round. Low confidence: submarine carriage of 91R1 (Project 636.3, Yasen / Yasen-M) rests on generic Kalibr-PL descriptions - no page opened shows a Russian submarine firing one. Other 3S14 ships (Project 11356 frigates, Buyan-M and Karakurt corvettes) are physically compatible but nothing opened credits them with the ASW round, and the two corvette classes are not ASW ships.",
+   "notes": "Role: the Russian equivalent of VL-ASROC, and the replacement for both the Rastrub-B (SS-N-14) box-launched missile on surface ships and the Vodopad / Veter tube-launched weapons - Novator developed it from the 86R Vodopad. Unlike Rastrub-B it shares the universal 3S14 cell with Kalibr, Oniks and Zircon, so every ASW round displaces a strike missile; cell mixes are not public and any split is an analyst assumption. Performance: on export figures 40 km ship-launched and 50 km submarine-launched (for comparison this database stores about 22 km for VL-ASROC), with a supersonic fly-out, so time-late at the datum is short; the payload then has to find the submarine on its own inside a 2-2.5 km acquisition radius. No mid-course update is described. Evidence of service: trials aboard Admiral Kasatonov (2019-2020) and one reported firing from Marshal Shaposhnikov (December 2021); all success claims come from the Russian Ministry of Defence. No combat use. Stocks are unknown and probably small. Modelling suggestions: use 40 km (ship) / 50 km (submarine) as the envelope, require an external or towed-array datum beyond the hull-sonar range, allow salvos of up to four per target, and treat the kill as a function of the payload torpedo (RU_TORP_APR3 or RU_TORP_UMGT1), not the rocket.",
+   "sources": [
+    "missilery-91re",
+    "missilery-apr3",
+    "ruwiki-kalibr",
+    "wiki-3m54-kalibr",
+    "wiki-gorshkov-class",
+    "wiki-admiral-kasatonov",
+    "wiki-marshal-shaposhnikov"
+   ]
+  },
+  {
+   "id": "RU_ASW_RASTRUB",
+   "country": "RU",
+   "category": "ASW_MISSILE",
+   "designation": "URK-5 Rastrub-B (85RU missile); modernisation of URPK-3 / URPK-4 Metel (85R)",
+   "nato_name": "SS-N-14 Silex",
+   "display_name": "URK-5 Rastrub-B (SS-N-14 Silex)",
+   "export_name": null,
+   "variants_note": "URPK-3 Metel (Project 1134A cruisers) and URPK-4 Metel (Project 1135 frigates), adopted 1972-73, flew the 85R missile with a 533 mm AT-2 torpedo to about 50 km and were anti-submarine only. URK-5 Rastrub-B (\"universal\") with the 85RU missile replaced them from 1984: lighter 400 mm UMGT-1 torpedo, longer reach, and an added anti-ship mode using an infra-red seeker and a 185 kg charge in the missile body. 85RUS is listed by Wikipedia as a nuclear version. Russian Wikipedia calls the Project 1135 fit \"Rastrub-A\". The roster name \"URPK-5\" follows English Wikipedia; Russian-derived sources (Missilery.info, RussianShips.info, Russian Wikipedia) write URK-5.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 55,
+    "unit": "km",
+    "min": 55,
+    "max": 90,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "missilery-rastrub",
+     "ruwiki-metel",
+     "wiki-metel"
+    ],
+    "note": "Sources split. Missilery.info: launch range band 6-55 km. Russian Wikipedia: maximum 90 km. English Wikipedia: 5-90 km anti-submarine and 10-100 km anti-ship. The lower figure is stored as the working value because it comes from the better-rated source and because the missile is radio-command guided from the launching ship; the 90-100 km figures should be treated as an upper bound requiring off-board targeting."
+   },
+   "min_range_km": {
+    "value": 5,
+    "unit": "km",
+    "min": 5,
+    "max": 10,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "ruwiki-metel",
+     "wiki-metel",
+     "missilery-rastrub"
+    ],
+    "note": "5 km against submarines and 10 km against surface ships per Russian Wikipedia (English Wikipedia also gives 5 km). Missilery.info gives 6 km (6-55 km firing range) and is cited for that 6 km figure only, not for the 5 km value."
+   },
+   "speed_mach": {
+    "value": 0.95,
+    "unit": "mach",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-rastrub",
+     "wiki-metel",
+     "ruwiki-metel"
+    ],
+    "note": "Mach 0.95 / 290 m/s cruise."
+   },
+   "payload": "One UMGT-1 400 mm electric homing torpedo slung under the missile body (41 kn, 8 km run, search depth to 500 m, homing acquisition radius 1.5 km per Missilery.info and Russian Wikipedia), released at a commanded point and parachute-retarded. For the anti-ship mode the missile itself dives on the target with an infra-red seeker and a 185 kg charge.",
+   "payload_id": "RU_TORP_UMGT1",
+   "payload_details": {
+    "torpedo_speed_kn": {
+     "value": 41,
+     "unit": "kn",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "missilery-rastrub",
+      "ruwiki-metel"
+     ]
+    },
+    "torpedo_run_km": {
+     "value": 8,
+     "unit": "km",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "missilery-rastrub",
+      "ruwiki-metel"
+     ]
+    },
+    "torpedo_acquisition_radius_km": {
+     "value": 1.5,
+     "unit": "km",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "missilery-rastrub",
+      "ruwiki-metel"
+     ],
+     "note": "Homing-system response radius; conditions not stated."
+    },
+    "max_target_depth_m": {
+     "value": 500,
+     "unit": "m",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "missilery-rastrub",
+      "ruwiki-metel",
+      "wiki-metel"
+     ],
+     "note": "English Wikipedia: 20-500 m."
+    }
+   },
+   "guidance": {
+    "midcourse": "radio command from the launching ship (fire control derived from the Musson system of URPK-4, with a surface-target mode added), autopilot holding height from an altitude corrector; Russian Wikipedia says inertial autonomy was added by 1987",
+    "terminal": "ASW: none on the missile - the UMGT-1 homes acoustically after water entry. Anti-ship: infra-red (thermal) seeker on the missile",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No figure for the infra-red anti-ship seeker."
+    },
+    "datalink": true,
+    "salvo_cooperation": "Fired singly or in two-missile salvos.",
+    "note": "Target data from the ship's own sonar or from external designation by other ships, helicopters or sonobuoys. Because the missile is command guided the ship must keep tracking it, which ties the practical envelope to the ship's radar/command horizon."
+   },
+   "flight_profile": {
+    "type": "lo_lo",
+    "cruise_alt_m": {
+     "value": 400,
+     "unit": "m",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "missilery-rastrub",
+      "wiki-metel",
+      "ruwiki-metel"
+     ],
+     "note": "About 400 m when attacking a submarine."
+    },
+    "terminal_alt_m": {
+     "value": 15,
+     "unit": "m",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "missilery-rastrub",
+      "wiki-metel",
+      "ruwiki-metel"
+     ],
+     "note": "About 15 m in the anti-ship mode."
+    },
+    "note": "Winged subsonic cruise missile (folding wings and fin, solid boosters and solid sustainer), not a ballistic rocket: it flies level at about 400 m to the torpedo drop point, or at about 15 m against a surface ship."
+   },
+   "warhead_kg": {
+    "value": 185,
+    "unit": "kg",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-rastrub",
+     "wiki-metel"
+    ],
+    "note": "Additional charge in the missile body used in the anti-ship mode. The UMGT-1 torpedo warhead is not given by the sources opened here - see RU_TORP_UMGT1."
+   },
+   "warhead_type": "UMGT-1 homing torpedo (ASW); 185 kg shaped/HE charge in the missile body (anti-ship)",
+   "launch_weight_kg": {
+    "value": 3930,
+    "unit": "kg",
+    "min": 3930,
+    "max": 4000,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-metel",
+     "missilery-rastrub"
+    ],
+    "note": "3,930 kg per Wikipedia; \"around 4,000 kg\" per Missilery.info."
+   },
+   "length_m": {
+    "value": 7.2,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-rastrub"
+    ],
+    "note": "7.2 m per Missilery.info for the URK-5 missile. English Wikipedia (Metel) gives 7.2 m for the anti-ship 85R, not the 85RU, so it is no longer cited here."
+   },
+   "diameter_m": {
+    "value": 0.574,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-rastrub"
+    ],
+    "note": "Body diameter 574 mm; 1.35 m overall with the torpedo and folded surfaces."
+   },
+   "reaction_time_s": {
+    "value": 15,
+    "unit": "s",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ruwiki-metel"
+    ],
+    "note": "Readiness 15 s after receiving target designation (Russian Wikipedia)."
+   },
+   "ioc_year": {
+    "value": 1984,
+    "unit": "year",
+    "min": 1984,
+    "max": 1987,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-rastrub",
+     "ruwiki-metel",
+     "wiki-metel"
+    ],
+    "note": "Adopted 1984 as URK-5 after trials in 1978-1983 (Missilery.info; Russian Wikipedia history section, whose modifications list says 1987). English Wikipedia gives 1975 for the 85RU, which looks like an error; the original Metel entered service around 1969-1973."
+   },
+   "status": "limited service",
+   "carried_by": [
+    "RU_DDG_UDALOY",
+    "RU_FFG_KRIVAK"
+   ],
+   "carried_by_note": "Project 1155 (Udaloy I): 2 x 4 KT-100M-1155 box launchers under the bridge wings, 8 missiles, no reloads. Project 1135 (Krivak I survivors Ladny and Pytlivy): 1 x 4 trainable KT-M-1135 launcher on the forecastle, 4 missiles. Formerly also Project 1134A (Kresta II), 1134B (Kara) and the cruiser Kirov, all retired. Removed from Marshal Shaposhnikov in her 1155M rebuild (Uran launchers took its place; the Otvet missile in the 3S14 cells replaced the role). Admiral Chabanenko (1155.1) never carried it.",
+   "notes": "Role: the Cold War stand-off ASW weapon of Soviet large anti-submarine ships, and - after the 85RU upgrade - their only anti-ship missile, and a weak one (subsonic, command guided, 185 kg charge, IR terminal homing). Employment: fired on a sonar datum (Polinom on the Udaloys) or on a helicopter / sonobuoy / consort datum; the ship steers the missile by radio command to the drop point, where the UMGT-1 parachutes in and searches a 1.5 km radius. Limitations: only eight rounds on an Udaloy (four on a Krivak) with no reloads, command guidance that keeps the firing ship involved throughout the flight, a 5-10 km minimum range, and a torpedo payload with an 8 km run. Status: out of production for decades; Wikipedia estimated about 100 missiles remaining in 2006, and in September 2013 the Navy contracted to refurbish 39 85RU missiles (target-designation electronics) for 41.3 million roubles. It was still described as the Udaloy class's armament in 2019 and is being replaced, ship by ship, by Kh-35 Uran launchers plus Otvet (RU_ASW_91R) as Project 1155 hulls are rebuilt. For a 2026 scenario assume it is carried on unmodernised Udaloy I ships and the two Black Sea Krivaks, with doubtful missile reliability. No combat use.",
+   "sources": [
+    "missilery-rastrub",
+    "wiki-metel",
+    "ruwiki-metel",
+    "rsi-project-1155",
+    "russianships-1135",
+    "navtech-udaloy",
+    "wiki-udaloy-class",
+    "armyrec-1155-upgrade-2019",
+    "wiki-marshal-shaposhnikov"
+   ]
+  },
+  {
+   "id": "RU_ASW_RBU6000",
+   "country": "RU",
+   "category": "ASW_ROCKET",
+   "designation": "RBU-6000 Smerch-2 (RGB-60 rocket depth charge); RPK-8 Zapad upgrade (90R / 90R1 rocket with 90SG homing sub-projectile)",
+   "nato_name": null,
+   "display_name": "RBU-6000 Smerch-2 / RPK-8",
+   "export_name": "RPK-8E",
+   "variants_note": "RBU-6000 Smerch-2 (adopted 1961): 12-barrel 213 mm launcher firing the unguided RGB-60 rocket depth charge. RPK-8 Zapad (adopted 1991): the same launcher with a new fire-control set firing the 90R rocket, which releases the 90SG gravity sub-projectile with an active acoustic homing head; also fires the MG-94E countermeasure round. 90R1 (non-contact proximity fuze) in serial production from 2017 per Wikipedia. India's ERASR is a foreign extended-range rocket for the same launcher and is not a Russian Navy round.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 5.5,
+    "unit": "km",
+    "min": 5.23,
+    "max": 6,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu6000",
+     "ruwiki-rbu6000",
+     "navaltech-neustrashimy"
+    ],
+    "note": "RGB-60. English Wikipedia: two ballistic settings, 350-1,700 m and 1,500-5,500 m. Russian Wikipedia: 5,230 m. Naval Technology: 6,000 m (the nominal figure in the name)."
+   },
+   "min_range_km": {
+    "value": 0.35,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu6000"
+    ],
+    "note": "RGB-60, short ballistic setting. The 90R minimum is 600 m."
+   },
+   "range_90r_km": {
+    "value": 4.3,
+    "unit": "km",
+    "min": 0.6,
+    "max": 4.3,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-rpk8",
+     "wiki-rbu6000",
+     "ruwiki-rbu6000"
+    ],
+    "note": "90R homing rocket (RPK-8): 600-4,300 m. Manufacturer figure."
+   },
+   "max_depth_m": {
+    "value": 500,
+    "unit": "m",
+    "min": 450,
+    "max": 1000,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu6000",
+     "navaltech-neustrashimy",
+     "ruwiki-rbu6000",
+     "missilery-rpk8"
+    ],
+    "note": "RGB-60: targets at 10-500 m (English Wikipedia, Naval Technology); 450 m per Russian Wikipedia. 90R: submarines down to 1,000 m, torpedoes and divers at 4-10 m."
+   },
+   "payload": "RGB-60: unguided rocket depth charge, 113.5 kg with a 23 kg explosive charge, contact / preset-depth fuze. 90R: 112.5 kg rocket carrying the 90SG gravity sub-projectile (19.5 kg shaped-charge warhead, active acoustic homing, seek radius 130 m).",
+   "barrels": {
+    "value": 12,
+    "unit": "count",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu6000",
+     "ruwiki-rbu6000",
+     "navaltech-neustrashimy"
+    ],
+    "note": "Horseshoe (radial) arrangement; salvos of 1, 2, 4, 8 or 12."
+   },
+   "calibre_mm": {
+    "value": 213,
+    "unit": "mm",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu6000",
+     "ruwiki-rbu6000",
+     "navtech-udaloy"
+    ],
+    "note": "Launcher calibre 213 mm; rockets are quoted as 212 mm."
+   },
+   "rocket_weight_kg": {
+    "value": 113.5,
+    "unit": "kg",
+    "min": 112.5,
+    "max": 113.6,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu6000",
+     "ruwiki-rbu6000",
+     "missilery-rpk8"
+    ],
+    "note": "RGB-60 113.5-113.6 kg; 90R 112.5 kg."
+   },
+   "warhead_kg": {
+    "value": 23,
+    "unit": "kg",
+    "min": 19.5,
+    "max": 23,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu6000",
+     "missilery-rpk8"
+    ],
+    "note": "RGB-60: 23 kg explosive (Wikipedia only). 90R: 19.5 kg shaped charge (Missilery.info and Wikipedia)."
+   },
+   "warhead_type": "HE depth charge (RGB-60); shaped-charge homing sub-projectile (90R / 90SG)",
+   "sink_rate_ms": {
+    "value": 11.6,
+    "unit": "m/s",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu6000",
+     "ruwiki-rbu6000"
+    ],
+    "note": "RGB-60 sink / water-entry speed. At that rate a charge takes over 40 s to reach maximum depth."
+   },
+   "rocket_speed_ms": {
+    "value": 300,
+    "unit": "m/s",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ruwiki-rbu6000"
+    ],
+    "note": "RGB-60 flight speed (Russian Wikipedia)."
+   },
+   "homing_radius_m": {
+    "value": 130,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu6000"
+    ],
+    "note": "90SG seek radius (Wikipedia). Missilery.info confirms active acoustic homing but gives no radius."
+   },
+   "magazine_rounds_per_launcher": {
+    "value": 48,
+    "unit": "count",
+    "min": 48,
+    "max": 96,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "rsi-project-1155",
+     "russianships-1135",
+     "russianships-1124",
+     "rsi-project-1164",
+     "wiki-rbu6000"
+    ],
+    "note": "Ship fits per RussianShips.info: 96 RGB-60 for two launchers on Projects 1155 and 1135 (48 each), 48 for the single launcher of Project 1124M, 144 for two launchers on Project 1164 (72 each). Wikipedia quotes 72 or 96 rounds per launcher as the design magazine sizes. Naval Technology credits Neustrashimy with 96 rockets for one launcher."
+   },
+   "reaction_time_s": {
+    "value": 15,
+    "unit": "s",
+    "min": 15,
+    "max": 120,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "missilery-rpk8",
+     "ruwiki-rbu6000"
+    ],
+    "note": "RPK-8: ready to fire no more than 15 s after target detection data (manufacturer). The original Burya system needs 1-2 minutes from detection to firing (Russian Wikipedia)."
+   },
+   "claimed_single_salvo_pk": {
+    "value": 0.8,
+    "unit": "probability",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "missilery-rpk8"
+    ],
+    "note": "Manufacturer claim for RPK-8 / 90R only: \"up to 0.8\" against a submarine with one launcher salvo at 4.3 km and depths to 1,000 m. Unverified sales figure, not a measured result; no comparable figure exists for the unguided RGB-60, which would be far lower."
+   },
+   "guidance": {
+    "midcourse": "unguided ballistic rocket; launcher laid automatically in train and elevation by the Burya fire-control system (which can control up to four RBU-6000, and also the RBU-1000) or, on later ships, the Purga system, from sonar data",
+    "terminal": "RGB-60: none (preset-depth / contact fuze). 90R: 90SG sub-projectile with active acoustic homing",
+    "seeker_range_km": {
+     "value": 0.13,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "wiki-rbu6000"
+     ],
+     "note": "90SG seek radius 130 m."
+    },
+    "datalink": false,
+    "note": "Launcher elevation -15 to +65 deg, traverse about 180 deg, slew 30 deg/s; reloaded automatically, barrel by barrel, from a below-deck magazine (60UP loader) with the barrels depressed to 90 deg."
+   },
+   "ioc_year": {
+    "value": 1961,
+    "unit": "year",
+    "min": 1960,
+    "max": 1961,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ruwiki-rbu6000",
+     "wiki-rbu6000",
+     "missilery-rpk8"
+    ],
+    "note": "RBU-6000 adopted 1960-1961. RPK-8 adopted 26 November 1991."
+   },
+   "status": "operational",
+   "carried_by": [
+    "RU_CG_SLAVA",
+    "RU_DDG_UDALOY",
+    "RU_DDG_UDALOY_MOD",
+    "RU_FFG_KRIVAK",
+    "RU_FFG_NEUSTRASHIMY",
+    "RU_FFG_GRIGOROVICH",
+    "RU_FF_GRISHA"
+   ],
+   "carried_by_note": "Two launchers on Projects 1164, 1155 / 1155M and 1135; one on Projects 11540 (RPK-8), 11356 (fires 90R and RGB-60 per Naval Technology) and 1124M (two on the older Project 1124). The most widespread Soviet ASW rocket launcher; also on many retired classes and widely exported.",
+   "notes": "Role: the standard close-in ASW weapon of Soviet-designed surface combatants - a pattern weapon for a submarine detected inside about 5.5 km, and a last-ditch barrage against incoming torpedoes and against divers. With RGB-60 it is an unguided salvo of 23 kg charges that must detonate close to the hull at a preset depth; against a modern submarine manoeuvring at depth its lethality is low, and the sink time to deep targets (11.6 m/s) gives the submarine tens of seconds to move. The RPK-8 / 90R upgrade matters for a simulation: the 90SG sub-projectile homes actively within about 130 m, reaches 1,000 m, and the system reacts in about 15 s, for which the maker claims up to 0.8 per salvo - but range drops to 4.3 km, and only ships with the RPK-8 fire-control set (Project 11540, Project 11356, export ships) can use it. Assume older ships (Slava, Udaloy, Krivak, Grisha) fire RGB-60 only unless a source says otherwise. Anti-torpedo use is credited in Russian descriptions (the 90R is rated against torpedoes at 4-10 m depth) but no effectiveness figure is published. Wikipedia notes a shore-bombardment capability, and in the Russo-Ukrainian war RBU-6000 launchers have been photographed improvised onto MT-LB and T-80 chassis and Ural trucks as land rocket artillery, some reported destroyed. Magazine depth (48-96 rounds per launcher) allows four to eight full salvos.",
+   "sources": [
+    "wiki-rbu6000",
+    "ruwiki-rbu6000",
+    "missilery-rpk8",
+    "navaltech-neustrashimy",
+    "navaltech-grigorovich",
+    "navtech-udaloy",
+    "rsi-project-1155",
+    "russianships-1135",
+    "russianships-1124",
+    "rsi-project-1164",
+    "wiki-marshal-shaposhnikov"
+   ]
+  },
+  {
+   "id": "RU_ASW_RBU12000",
+   "country": "RU",
+   "category": "ANTI_TORPEDO",
+   "designation": "RKPTZ-1 Udav-1 / RKPTZ-1M Udav-1M anti-torpedo rocket complex (KT-153 ten-barrel launcher, often called RBU-12000)",
+   "nato_name": null,
+   "display_name": "RBU-12000 Udav-1 anti-torpedo rocket system",
+   "export_name": "Udav-1M (RKPTZ-1M)",
+   "variants_note": "Udav-1 (adopted 1986): KT-153 launcher with three rounds - 111SO decoy rocket, 111SZ mine-barrier rocket, 111SG depth-charge rocket. Udav-1M (adopted 2001, Navy order No. 491 of 2 November 2001): KT-153M launcher with two rounds - 111SO2 decoy (two false targets each) and 111SZG, which combines the barrier and depth-charge roles. \"RBU-12000\" is the label used by Wikipedia and the roster; the manufacturer (Splav, Tula) and RussianShips.info call the system RKPTZ-1 Udav-1 and the launcher KT-153. Categorised ANTI_TORPEDO because hard-kill torpedo defence is its design purpose; it is also a short-range ASW rocket launcher.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 3,
+    "unit": "km",
+    "min": 2,
+    "max": 3,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m",
+     "wiki-rbu12000",
+     "ruwiki-rbu12000"
+    ],
+    "note": "System maximum 3,000 m (manufacturer figure, repeated by both Wikipedias). By round (Udav-1M): 111SO2 decoy 700-3,000 m; 111SZG barrier / depth round 100-2,000 m."
+   },
+   "min_range_km": {
+    "value": 0.1,
+    "unit": "km",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m"
+    ],
+    "note": "System minimum 100 m (111SZG); the decoy round has a 700 m minimum."
+   },
+   "max_depth_m": {
+    "value": 600,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m",
+     "wiki-rbu12000",
+     "ruwiki-rbu12000"
+    ],
+    "note": "Depth of engagement up to 600 m."
+   },
+   "payload": "111SO / 111SO2: decoy rocket that sets up false acoustic targets to seduce a homing torpedo (201 kg; 111SO2 carries two decoys). 111SZ: mine-laying rocket with a hydro-acoustic proximity fuze that forms a drifting barrier in the torpedo's path. 111SG: depth-charge rocket with HE warhead and impact / time fuze. 111SZG (Udav-1M): 230 kg combined barrier / depth round with 80 kg of explosive.",
+   "barrels": {
+    "value": 10,
+    "unit": "count",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m",
+     "wiki-rbu12000",
+     "ruwiki-rbu12000",
+     "rsi-project-11435"
+    ]
+   },
+   "calibre_mm": {
+    "value": 300,
+    "unit": "mm",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m",
+     "wiki-rbu12000",
+     "ruwiki-rbu12000"
+    ]
+   },
+   "rocket_weight_kg": {
+    "value": 230,
+    "unit": "kg",
+    "min": 196,
+    "max": 250,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m",
+     "ruwiki-rbu12000"
+    ],
+    "note": "111SO2 201 kg; 111SZG 230 kg (Missilery.info). Russian Wikipedia gives 196-250 kg across the round types. All rounds are 2,200 mm long."
+   },
+   "warhead_kg": {
+    "value": 80,
+    "unit": "kg",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m"
+    ],
+    "note": "Explosive weight of the 111SZG round. No figures found for 111SG or 111SZ."
+   },
+   "warhead_type": "HE depth charge / proximity-fuzed barrier charge / acoustic decoy",
+   "launcher_weight_kg": {
+    "value": 6200,
+    "unit": "kg",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m",
+     "ruwiki-rbu12000"
+    ],
+    "note": "KT-153M launcher; the whole complex without ammunition weighs 17,800 kg."
+   },
+   "reaction_time_s": {
+    "value": 15,
+    "unit": "s",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m",
+     "wiki-rbu12000"
+    ],
+    "note": "Ready no more than 15 s after target data is received."
+   },
+   "reload_feed_time_s": {
+    "value": 72,
+    "unit": "s",
+    "min": 52,
+    "max": 72,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m"
+    ],
+    "note": "111UPM feeder: 52-72 s to bring rounds from the conveyor to the launcher; conveyor holds 21, 31 or 41 rounds."
+   },
+   "magazine_rounds_per_launcher": {
+    "value": 40,
+    "unit": "count",
+    "min": 30,
+    "max": 60,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navtech-kirov",
+     "rsi-project-11435",
+     "wiki-rbu12000",
+     "missilery-udav-1m"
+    ],
+    "note": "Kirov class: 40 rockets for one launcher (Naval Technology). Admiral Kuznetsov: 60 rounds for two launchers (RussianShips.info). Wikipedia: 40-60 rockets including reloads (per ship)."
+   },
+   "claimed_pk_straight_running_torpedo": {
+    "value": 0.9,
+    "unit": "probability",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m",
+     "wiki-rbu12000",
+     "ruwiki-rbu12000"
+    ],
+    "note": "Manufacturer claim, one salvo, Udav-1M. Unverified sales figure; no independent test data are public."
+   },
+   "claimed_pk_homing_torpedo": {
+    "value": 0.76,
+    "unit": "probability",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m",
+     "wiki-rbu12000",
+     "ruwiki-rbu12000"
+    ],
+    "note": "Manufacturer claim, one salvo, Udav-1M. Unverified sales figure."
+   },
+   "claimed_pk_submarine": {
+    "value": 0.8,
+    "unit": "probability",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m"
+    ],
+    "note": "Manufacturer claim, \"up to 0.8\" per salvo against a submarine. Unverified sales figure."
+   },
+   "guidance": {
+    "midcourse": "unguided ballistic rockets; launcher laid automatically in two planes from sonar torpedo-warning data",
+    "terminal": "none - decoys emit, barrier rounds use hydro-acoustic proximity fuzes, depth rounds use impact / time fuzes",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Not applicable."
+    },
+    "datalink": false,
+    "note": "Layered engagement sequence as described by Russian Wikipedia: (1) two decoy rounds set up four false targets and the torpedo turns onto them until its propulsion is exhausted; (2) if it leaks through, barrier rounds lay a drifting minefield across its track; (3) if it passes both, a salvo of depth rounds is fired at it."
+   },
+   "ioc_year": {
+    "value": 1986,
+    "unit": "year",
+    "min": 1986,
+    "max": 2001,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "missilery-udav-1m"
+    ],
+    "note": "Udav-1 adopted 1986; Udav-1M adopted 2001."
+   },
+   "status": "limited service",
+   "carried_by": [
+    "RU_CV_KUZNETSOV",
+    "RU_CGN_KIROV"
+   ],
+   "carried_by_note": "Admiral Kuznetsov: 2 x 10 KT-153 at the stern, 60 rounds. Project 11442 Kirov class (Admiral Nakhimov as built, Pyotr Velikiy): 1 x 10 KT-153, 40 rounds. Also Admiral Chabanenko (Project 1155.1 Udaloy II, two launchers in place of RBU-6000), which has no roster id of its own. Whether the rebuilt Admiral Nakhimov (RU_CGN_KIROV_MOD) keeps Udav-1 alongside Paket-NK is not stated in the sources opened. All three carrier classes are laid up, in refit or newly returning in 2026, so the system is close to out of use at sea.",
+   "notes": "Role: the first Soviet dedicated hard-kill / soft-kill torpedo-defence system, fitted only to the highest-value hulls (the carrier, the nuclear cruisers, the last Udaloy). It reacts in about 15 s to a sonar torpedo warning and fires a three-layer pattern out to 3 km: decoys first, then a proximity-fuzed drifting barrier, then depth charges. The maker claims 0.9 per salvo against a straight-running torpedo and 0.76 against a homing torpedo; these are brochure figures with no public test evidence and should be heavily discounted (analyst judgement), particularly against multi-torpedo salvos: there is one launcher with ten barrels on most ships and the feeder needs 52-72 s to bring up more rounds. It can also be used as an ASW rocket launcher against a close submarine (600 m depth) and against swimmers. Newer Russian ships carry the Paket-NK system (RU_TORP_PAKETNK) for torpedo defence instead - see the platform files. Modelling: treat as a single-shot layered defence per launcher against a torpedo detected inside 3 km, then a reload delay of about a minute.",
+   "sources": [
+    "missilery-udav-1m",
+    "wiki-rbu12000",
+    "ruwiki-rbu12000",
+    "rsi-project-11435",
+    "rsi-project-1144",
+    "navtech-kirov",
+    "navtech-udaloy",
+    "wiki-udaloy-class"
+   ]
+  },
+  {
+   "id": "RU_ASW_RBU1000",
+   "country": "RU",
+   "category": "ASW_ROCKET",
+   "designation": "RBU-1000 Smerch-3 (RGB-10 rocket depth charge)",
+   "nato_name": null,
+   "display_name": "RBU-1000 Smerch-3",
+   "export_name": null,
+   "variants_note": "Single type: six-barrel 300 mm launcher firing the RGB-10 rocket depth charge, sharing the Burya fire-control system with the RBU-6000 and usually mounted as the short-range / anti-torpedo complement to it.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 1,
+    "unit": "km",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu1000",
+     "navtech-sovremenny"
+    ],
+    "note": "RGB-10: 100-1,000 m (Wikipedia); \"Range is 1,000 m\" (Naval Technology)."
+   },
+   "min_range_km": {
+    "value": 0.1,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu1000"
+    ]
+   },
+   "max_depth_m": {
+    "value": 450,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu1000",
+     "ruwiki-rbu1000"
+    ],
+    "note": "Maximum depth 450 m (both Wikipedias)."
+   },
+   "payload": "RGB-10 unguided rocket depth charge: 300 mm, 1.8 m long, 195-196 kg, detonating at a preset depth or on impact.",
+   "barrels": {
+    "value": 6,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu1000",
+     "ruwiki-rbu1000",
+     "navtech-sovremenny",
+     "navtech-kirov"
+    ],
+    "note": "Salvos of 1, 2, 4 or 6 with about 1 s between rockets."
+   },
+   "calibre_mm": {
+    "value": 300,
+    "unit": "mm",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu1000",
+     "ruwiki-rbu1000"
+    ],
+    "note": "300 mm per English and Russian Wikipedia only; Naval Technology (Sovremenny page) does not state the calibre. Both sources are C, so low under SCHEMA.md."
+   },
+   "rocket_weight_kg": {
+    "value": 195,
+    "unit": "kg",
+    "min": 195,
+    "max": 196,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu1000",
+     "ruwiki-rbu1000"
+    ],
+    "note": "195 kg (English Wikipedia), 196 kg (Russian Wikipedia)."
+   },
+   "warhead_kg": {
+    "value": 100,
+    "unit": "kg",
+    "min": 55,
+    "max": 100,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu1000",
+     "navtech-sovremenny"
+    ],
+    "note": "Sources disagree: 100 kg warhead (Wikipedia) versus \"a 55 kg warhead\" (Naval Technology) - possibly total warhead versus explosive filling."
+   },
+   "warhead_type": "HE depth charge, preset-depth or impact fuze",
+   "sink_rate_ms": {
+    "value": 11.8,
+    "unit": "m/s",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu1000",
+     "ruwiki-rbu1000"
+    ]
+   },
+   "rocket_speed_ms": {
+    "value": 350,
+    "unit": "m/s",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ruwiki-rbu1000"
+    ],
+    "note": "Flight speed (Russian Wikipedia)."
+   },
+   "magazine_rounds_per_launcher": {
+    "value": 24,
+    "unit": "count",
+    "min": 24,
+    "max": 60,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "rsi-project-956",
+     "navtech-sovremenny",
+     "rsi-project-1144",
+     "navtech-kirov",
+     "wiki-rbu1000"
+    ],
+    "note": "Ship fits: Project 956 Sovremenny 48 RGB-10 for two launchers (RussianShips.info and Naval Technology agree) = 24 each; Project 1144 Kirov class 72 for two launchers per RussianShips.info but 102 per Naval Technology. Wikipedia quotes a design magazine of 48 or 60 rounds per launcher."
+   },
+   "reaction_time_s": {
+    "value": 120,
+    "unit": "s",
+    "min": 60,
+    "max": 120,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu1000"
+    ],
+    "note": "About 2 minutes from initial detection to first salvo, under 1 minute if target depth and speed are pre-entered (Wikipedia)."
+   },
+   "reload_time_s": {
+    "value": 180,
+    "unit": "s",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rbu1000"
+    ],
+    "note": "Reload \"less than 3 minutes\" (Wikipedia)."
+   },
+   "guidance": {
+    "midcourse": "unguided ballistic rocket; launcher laid automatically by the Burya fire-control system from sonar data",
+    "terminal": "none (preset-depth / impact fuze)",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Not applicable."
+    },
+    "datalink": false,
+    "note": "Launcher: elevation -15 to +65 deg, traverse about 180 deg, slew 30 deg/s, 2,900 kg; loaded from a below-deck magazine with the barrels depressed to 90 deg."
+   },
+   "ioc_year": {
+    "value": 1961,
+    "unit": "year",
+    "min": 1961,
+    "max": 1963,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ruwiki-rbu1000",
+     "wiki-rbu1000"
+    ],
+    "note": "Adopted 1961 (Russian Wikipedia); \"around 1962-1963\" (English Wikipedia)."
+   },
+   "status": "limited service",
+   "carried_by": [
+    "RU_CGN_KIROV",
+    "RU_DDG_SOVREMENNY"
+   ],
+   "carried_by_note": "Two launchers aft on Project 956 Sovremenny and on the Project 1144 / 11442 Kirov class. Both carrier classes are retired or laid up by 2026, so the weapon is effectively out of use in the Russian Navy; it remains relevant for scenarios set before about 2022 and for the Chinese Project 956E/EM ships unless refitted. Earlier fits (for example the Kashin class and the Kara-class Kerch) are retired.",
+   "notes": "Role: a very short-range (1 km) heavy depth-charge mortar, intended as much for breaking up an incoming torpedo attack as for attacking a submarine that has closed to very short range. Six 195 kg rockets with roughly 100 kg warheads give a far heavier pattern than the RBU-6000 but over one-fifth the range, with a slow reaction (1-2 minutes on the Burya system) and a reload of up to 3 minutes. It gives the ship no real stand-off ASW reach; model it as a point-defence barrage of low effectiveness (analyst judgement). No effectiveness figures are published. No combat use recorded in the sources opened.",
+   "sources": [
+    "wiki-rbu1000",
+    "ruwiki-rbu1000",
+    "navtech-sovremenny",
+    "navtech-kirov",
+    "rsi-project-956",
+    "rsi-project-1144"
+   ]
+  },
+  {
+   "id": "RU_MINE_NAVAL",
+   "country": "RU",
+   "category": "MINE",
+   "designation": "Russian naval mine family: MDM-series bottom influence mines (MDM-1 to MDM-5), SMDM self-propelled bottom mine, RM-2 / MShM rocket-rising mines, PMR-1 / PMR-2 (export PMK-1) anti-submarine mine-rockets, PMT-1 / MTPK-1 (export PMK-2) anti-submarine mine-torpedoes",
+   "nato_name": null,
+   "display_name": "Russian naval mines (MDM bottom mines, SMDM, RM-2 / MShM, PMR-2 / PMK-1, PMT-1 / PMK-2)",
+   "export_name": "MDM-1 Mod 1, MDM-2 Mod 1, MDM-3 Mod 1, PMK-1, PMK-2, MShM, SMDM",
+   "variants_note": "Four functional groups. (1) Bottom influence mines for shallow water: MDM-1 (533 mm, laid from submarine torpedo tubes and surface ships), MDM-2 (aircraft and surface ships), MDM-3 (reduced size, against small ships and landing craft), MDM-5 (enlarged). (2) SMDM: a torpedo-bodied self-propelled bottom mine that swims from the launching submarine to its laying point. (3) Rocket-rising mines for deeper water: RM-2 / RM-2G and the newer MShM shelf mine - a moored or bottom canister that fires a rocket-propelled warhead straight up at a ship or submarine passing overhead. (4) Deep-water anti-submarine encapsulated weapons: PMR-1 Kalmar / PMR-2 Golets mine-rockets (export name PMK-1) and the PMT-1 mine-torpedo with its successor MTPK-1 (export PMK-2), the Soviet counterparts of the US CAPTOR. NOTE on the roster name: PMR-2 is a rising mine-rocket, but PMK-2 is an encapsulated-torpedo mine, not a rising mine. Nearly all figures below come from Russian Wikipedia articles that reproduce Gidropribor data without footnotes, so every datum is low confidence; the Rosoboronexport catalogue pages could not be opened in this pass.",
+   "launch_platforms": [
+    "submarine",
+    "surface",
+    "air"
+   ],
+   "warhead_kg": {
+    "value": 1100,
+    "unit": "kg",
+    "min": 80,
+    "max": 1120,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ruwiki-mdm",
+     "periscope-mdm1"
+    ],
+    "note": "TNT-EQUIVALENT, not physical charge mass. MDM-1: 1,100 kg TNT equivalent (Russian Wikipedia infobox, unfootnoted) / 1,120 kg TNT equivalent (Military Periscope) in a mine of 960 kg total weight. The two independent figures agree, and a TNT equivalent above the physical charge mass is possible with a high-energy (aluminised) underwater filling, so the figure is kept; but the physical charge mass of the MDM-1 is not published. Do not compare directly with the physical charge weights of other types: SMDM 500 kg, MShM 320 kg, RM-2 200 kg, PMR-1 200 kg, PMT-1 torpedo 80 kg (see variants). Range max 1,120 spans both MDM-1 figures."
+   },
+   "max_depth_m": {
+    "value": 120,
+    "unit": "m",
+    "min": 120,
+    "max": 800,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ruwiki-mdm",
+     "ruwiki-smdm",
+     "ruwiki-mshm",
+     "ruwiki-pmr1"
+    ],
+    "note": "Laying depth of the MDM-1 and SMDM bottom mines: 8-120 m (SMDM 6-120 m). Rocket-rising and encapsulated types go far deeper: MShM to 600 m seabed depth, PMR-1 200-800 m."
+   },
+   "variants": [
+    {
+     "designation": "MDM-1 (Mod 1)",
+     "type": "bottom influence mine",
+     "laid_by": "submarine 533 mm torpedo tubes; surface ships",
+     "targets": "surface ships of all types and submarines",
+     "weight_kg": {
+      "value": 960,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mdm"
+      ]
+     },
+     "warhead_kg": {
+      "value": 1100,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mdm",
+       "periscope-mdm1"
+      ],
+      "note": "TNT equivalent, not physical charge mass: 1,100 kg (Russian Wikipedia) / 1,120 kg (Military Periscope, 2,470 lb). Total mine weight is 960 kg, so the physical charge is smaller than this; its mass is not published.",
+      "min": 1100,
+      "max": 1120
+     },
+     "length_m": {
+      "value": 2.86,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mdm"
+      ]
+     },
+     "diameter_mm": {
+      "value": 533,
+      "unit": "mm",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mdm"
+      ]
+     },
+     "laying_depth_min_m": {
+      "value": 8,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mdm"
+      ]
+     },
+     "laying_depth_max_m": {
+      "value": 120,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mdm"
+      ],
+      "note": "The same article elsewhere says the family can be used to mine areas up to 1,000 m deep, which is inconsistent with a bottom mine and is not used."
+     },
+     "service_life_on_station_years": {
+      "value": 1,
+      "unit": "year",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mdm"
+      ],
+      "note": "Self-destructs at the end of the set period."
+     },
+     "fuze": "three-channel influence fuze (acoustic, electromagnetic, hydrodynamic/pressure) with arming-delay, ship-count and self-destruct devices; fuze response range quoted as \"up to 300 m\"",
+     "laying_limits": "laying ship up to 15 kn, submarine up to 6 kn"
+    },
+    {
+     "designation": "MDM-2 (Mod 1)",
+     "type": "bottom influence mine",
+     "laid_by": "aircraft; surface ships",
+     "targets": "as MDM-1",
+     "note": "No dimensions or weights in the sources opened."
+    },
+    {
+     "designation": "MDM-3 (Mod 1)",
+     "type": "bottom influence mine, reduced size",
+     "laid_by": "aircraft; surface ships",
+     "targets": "small surface ships and landing craft",
+     "note": "H I Sutton reports that Iran may have imported the air-dropped MDM-3 from Russia. No dimensions or weights in the sources opened."
+    },
+    {
+     "designation": "MDM-5 (Mod 1)",
+     "type": "bottom influence mine, enlarged",
+     "laid_by": "aircraft; surface ships",
+     "targets": "as MDM-1",
+     "note": "No dimensions or weights in the sources opened."
+    },
+    {
+     "designation": "SMDM",
+     "type": "self-propelled (self-transporting) bottom mine on a torpedo body",
+     "laid_by": "submarine and surface-ship 533 mm torpedo tubes",
+     "weight_kg": {
+      "value": 2150,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-smdm"
+      ]
+     },
+     "warhead_kg": {
+      "value": 500,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-smdm"
+      ]
+     },
+     "length_m": {
+      "value": 7.9,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-smdm"
+      ]
+     },
+     "diameter_mm": {
+      "value": 533,
+      "unit": "mm",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-smdm"
+      ]
+     },
+     "transit_speed_kn": {
+      "value": 45,
+      "unit": "kn",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-smdm"
+      ],
+      "note": "Thermal (kerosene-oxygen) torpedo propulsion; transit depth 5-15 m."
+     },
+     "transit_range_km": {
+      "value": null,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": true,
+      "sources": [],
+      "note": "Transit range not given in the source opened."
+     },
+     "launch_depth_max_m": {
+      "value": 70,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-smdm"
+      ]
+     },
+     "laying_depth_min_m": {
+      "value": 6,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-smdm"
+      ]
+     },
+     "laying_depth_max_m": {
+      "value": 120,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-smdm"
+      ]
+     },
+     "service_life_on_station_years": {
+      "value": 1,
+      "unit": "year",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-smdm"
+      ]
+     },
+     "fuze": "three-channel influence fuze as MDM (acoustic, electromagnetic, hydrodynamic) with arming-delay, ship-count and self-destruct devices; response range up to 300 m",
+     "note": "Lets a submarine mine a harbour approach or strait without entering it: the weapon runs in on its own and settles on the bottom, then behaves as an MDM."
+    },
+    {
+     "designation": "RM-2 / RM-2G",
+     "type": "rocket-rising mine (bottom or moored)",
+     "laid_by": "submarine 533 mm torpedo tubes (ships and aircraft carry RM-1 / RM-2 per RussianShips.info and Russian Wikipedia)",
+     "targets": "surface ships and submarines",
+     "weight_kg": {
+      "value": 800,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rm2"
+      ]
+     },
+     "warhead_kg": {
+      "value": 200,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rm2"
+      ]
+     },
+     "length_m": {
+      "value": 3.85,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rm2"
+      ]
+     },
+     "laying_depth_min_m": {
+      "value": 40,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rm2"
+      ]
+     },
+     "laying_depth_max_m": {
+      "value": 300,
+      "unit": "m",
+      "min": 300,
+      "max": 600,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rm2"
+      ],
+      "note": "On the seabed to 150 m or moored to 300 m; RM-2G deep-water variant to 600 m."
+     },
+     "detection_height_m": {
+      "value": 140,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rm2"
+      ],
+      "note": "Passive acoustic sensor covers an inverted truncated cone 140 m high (20 m base diameter) above the mine."
+     },
+     "ioc_year": {
+      "value": 1963,
+      "unit": "year",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rm2"
+      ],
+      "note": "RM-2 1963; RM-2G 1965."
+     }
+    },
+    {
+     "designation": "MShM (shelf mine)",
+     "type": "rocket-rising broadband mine for the continental shelf",
+     "laid_by": "submarine 533 mm torpedo tubes; surface ships",
+     "targets": "surface ships and submarines",
+     "weight_kg": {
+      "value": 880,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mshm"
+      ]
+     },
+     "warhead_kg": {
+      "value": 320,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mshm"
+      ]
+     },
+     "length_m": {
+      "value": 3.85,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mshm"
+      ]
+     },
+     "diameter_mm": {
+      "value": 533,
+      "unit": "mm",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mshm"
+      ]
+     },
+     "seabed_depth_min_m": {
+      "value": 60,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mshm"
+      ]
+     },
+     "seabed_depth_max_m": {
+      "value": 600,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mshm"
+      ],
+      "note": "Seabed depth 60-600 m; the mine itself sits 60-300 m below the surface."
+     },
+     "engagement_radius_m": {
+      "value": 300,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mshm"
+      ],
+      "note": "Reaction range \"up to 300 m\"."
+     },
+     "service_life_on_station_years": {
+      "value": 1,
+      "unit": "year",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mshm"
+      ]
+     },
+     "laying_limits": "laying ship up to 20 kn, submarine up to 6 kn",
+     "note": "Passive acoustic detection; a rocket-propelled warhead attacks so quickly that the target cannot evade (qualitative claim; rocket speed not given). In service; Mod 1 and Mod 2 versions."
+    },
+    {
+     "designation": "PMR-1 Kalmar / PMR-2 Golets (export PMK-1)",
+     "type": "moored anti-submarine mine-rocket",
+     "laid_by": "surface ships; submarine 533 mm torpedo tubes",
+     "targets": "submarines at 6-30 kn, 30-400 m depth",
+     "weight_kg": {
+      "value": 1700,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmr1"
+      ]
+     },
+     "warhead_kg": {
+      "value": 200,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmr1"
+      ]
+     },
+     "length_m": {
+      "value": 7.8,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmr1"
+      ]
+     },
+     "diameter_mm": {
+      "value": 533,
+      "unit": "mm",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmr1"
+      ]
+     },
+     "laying_depth_min_m": {
+      "value": 200,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmr1"
+      ]
+     },
+     "laying_depth_max_m": {
+      "value": 800,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmr1"
+      ]
+     },
+     "detection_radius_m": {
+      "value": 340,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmr1"
+      ],
+      "note": "Upward-facing hemisphere of 340 m radius."
+     },
+     "rocket_speed_ms": {
+      "value": 80,
+      "unit": "m/s",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmr1"
+      ]
+     },
+     "field_spacing_m": {
+      "value": 450,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmr1"
+      ],
+      "note": "450 m between mines, 700 m between lines."
+     },
+     "ioc_year": {
+      "value": 1970,
+      "unit": "year",
+      "min": 1970,
+      "max": 1973,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmr1"
+      ],
+      "note": "PMR-1 1970; PMR-2 1973 (active-passive detection, inertially guided rocket, combined fuze, three safety stages). PMK-1 is the export PMR-2."
+     }
+    },
+    {
+     "designation": "PMT-1 / MTPK-1 (export PMK-2)",
+     "type": "moored anti-submarine mine-torpedo (encapsulated homing torpedo)",
+     "laid_by": "surface ships; submarine 533 mm torpedo tubes; aircraft",
+     "targets": "submarines at 6-30 kn, 20-200 m depth (PMT-1)",
+     "weight_kg": {
+      "value": 1800,
+      "unit": "kg",
+      "min": 1800,
+      "max": 1850,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmt1",
+       "ruwiki-mtpk1"
+      ],
+      "note": "PMT-1 1,800 kg; MTPK-1 1,850 kg."
+     },
+     "warhead_kg": {
+      "value": 80,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmt1"
+      ],
+      "note": "Warhead of the SET-40 payload torpedo."
+     },
+     "length_m": {
+      "value": 7.8,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmt1"
+      ]
+     },
+     "diameter_mm": {
+      "value": 533,
+      "unit": "mm",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmt1"
+      ]
+     },
+     "laying_depth_min_m": {
+      "value": 20,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmt1"
+      ]
+     },
+     "laying_depth_max_m": {
+      "value": 600,
+      "unit": "m",
+      "min": 400,
+      "max": 600,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmt1",
+       "ruwiki-mtpk1"
+      ],
+      "note": "PMT-1 20-600 m; MTPK-1 200-400 m."
+     },
+     "detection_radius_m": {
+      "value": 500,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmt1"
+      ],
+      "note": "PMT-1 detection zone: a cylinder 1,000 m in diameter and 180 m high."
+     },
+     "torpedo_speed_kn": {
+      "value": 29,
+      "unit": "kn",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmt1"
+      ],
+      "note": "SET-40 small homing torpedo during search (PMT-1)."
+     },
+     "torpedo_range_km": {
+      "value": 4,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-mtpk1"
+      ],
+      "note": "MTPK-1 torpedo range 4,000 m."
+     },
+     "field_spacing_m": {
+      "value": 1700,
+      "unit": "m",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmt1"
+      ],
+      "note": "1,700 m between mines, 350 m between lines."
+     },
+     "service_life_on_station_years": {
+      "value": 1,
+      "unit": "year",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmt1"
+      ],
+      "note": "At least one year."
+     },
+     "ioc_year": {
+      "value": 1972,
+      "unit": "year",
+      "min": 1972,
+      "max": 1983,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-pmt1",
+       "ruwiki-mtpk1"
+      ],
+      "note": "PMT-1 1972; improved PMK-2 / MTPK-1 1983 (active-passive sonar, wider laying depths, combined fuze). Russian Wikipedia says MTPK-1 was intended against quiet nuclear submarines and claims it outperformed CAPTOR."
+     }
+    }
+   ],
+   "platform_capacities": {
+    "note": "Mines replace torpedoes in submarine tubes and racks; surface ships carry them on deck rails. Figures are capacities, not routine load-outs - mines are embarked only for a minelaying task.",
+    "kilo_submarine": {
+     "value": 24,
+     "unit": "count",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "wiki-kilo"
+     ],
+     "note": "Kilo class: 24 mines in place of torpedoes (Wikipedia specifies \"24 DM-1\")."
+    },
+    "udaloy_destroyer": {
+     "value": 26,
+     "unit": "count",
+     "min": 22,
+     "max": 26,
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "rsi-project-1155"
+     ],
+     "note": "Project 1155: 26 mines (KSM, RM-2, PMR-1, PMR-2) or 22 RM-1."
+    },
+    "krivak_frigate": {
+     "value": 18,
+     "unit": "count",
+     "min": 4,
+     "max": 18,
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "russianships-1135"
+     ],
+     "note": "Project 1135: 18 IGDM-500 or 10 KSM or 14 KAM or 14 KB Krab or 10 Serpey, or 4 PMR-1 / 7 PMR-2 / 7 MTPK-1 / 14 RM-1 / 12 UDM-2."
+    },
+    "grisha_corvette": {
+     "value": 18,
+     "unit": "count",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "russianships-1124"
+     ]
+    },
+    "sovremenny_destroyer": {
+     "value": 22,
+     "unit": "count",
+     "min": 6,
+     "max": 40,
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "rsi-project-956",
+      "navtech-sovremenny"
+     ],
+     "note": "Project 956: 22 RM-1 / RM-2 / RM-2G / UDM-500 / UKSM-1, or 12 PM-2, 14 KSM, or 6 PMR-1 / PMR-2 / PMT-1 (RussianShips.info); Naval Technology lists 40 mines."
+    }
+   },
+   "stockpile": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No sourced figure for the Russian mine stockpile was found on any page opened in this pass; do not assume one."
+   },
+   "guidance": {
+    "midcourse": "not applicable (static weapon); SMDM uses torpedo propulsion and a preset course to reach its laying point",
+    "terminal": "bottom mines: multi-influence fuze (acoustic + magnetic/electromagnetic + pressure). Rising mines: passive acoustic detection, then an unguided or inertially guided rocket ascent with proximity / contact fuze. PMT-1 / PMK-2: acoustic detection, then release of an acoustic homing torpedo",
+    "seeker_range_km": {
+     "value": 0.5,
+     "unit": "km",
+     "min": 0.14,
+     "max": 0.5,
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "ruwiki-pmt1",
+      "ruwiki-pmr1",
+      "ruwiki-mshm"
+     ],
+     "note": "Detection / engagement radius by type: PMT-1 about 500 m (1,000 m diameter cylinder), PMR-1 340 m, MShM up to 300 m, RM-2 a narrow cone 140 m high."
+    },
+    "datalink": false,
+    "note": "Ship counters and arming delays (MDM series) mean a field may let several ships pass before it fires - model as a per-transit probability, not a certain kill."
+   },
+   "status": "operational",
+   "carried_by": [
+    "RU_SSK_KILO",
+    "RU_SSK_KILO636",
+    "RU_SSK_LADA",
+    "RU_SSN_AKULA",
+    "RU_SSN_SIERRA",
+    "RU_SSN_VICTOR3",
+    "RU_SSGN_OSCAR",
+    "RU_SSGN_YASEN",
+    "RU_SSGN_YASENM",
+    "RU_DDG_UDALOY",
+    "RU_FFG_KRIVAK",
+    "RU_FF_GRISHA",
+    "RU_DDG_SOVREMENNY",
+    "RU_MPA_TU142",
+    "RU_MPA_IL38N"
+   ],
+   "carried_by_note": "Sourced directly here: Kilo (24 mines), Projects 1155, 1135, 1124 and 956 (deck rails), Tu-142 (RM-1, RM-2, UDM per Russian Wikipedia) and Il-38 (sea mines listed among stores). The other submarines are included on the general basis that the tube-laid types (MDM-1, SMDM, RM-2, MShM, PMR, PMT) are all 533 mm weapons laid from standard torpedo tubes; per-class capacities are in the platform files.",
+   "notes": "Employment (general characterisation, not taken from a cited doctrinal document): mines serve both as defensive barriers off bases and patrol areas and as covert offensive fields laid by submarines - a Kilo can load 24 mines instead of torpedoes - off ports and in straits. The inventory spans shallow-water influence mines that are hard to sweep (three-channel fuzes with ship counters), stand-off self-propelled mines (SMDM), and deep-water rising and encapsulated-torpedo mines aimed at submarines and escorts in up to 600-800 m of water. For a simulation the important distinctions are depth band and danger radius: MDM bottom mines work only in water shallower than about 120 m and must be nearly overrun; MShM / RM-2 rising mines cover the shelf (60-600 m) with a 140-300 m engagement radius; PMR / PMT weapons defend deep chokepoints against submarines with a 340-500 m detection radius and field spacings of 450-1,700 m. Most figures are Soviet-era and from an unfootnoted secondary source, so treat them as indicative. Laying capacity is modest per platform (18-26 on a destroyer, frigate or corvette, 24 on a Kilo), so large fields take many sorties. Combat record: in the first month of the 2022 invasion Ukraine accused Russia of deliberately setting mines adrift in the Black Sea, while Ukraine mined its own approaches; drifting mines reached Turkish and Romanian waters and were defused there, and the merchant ship Helt struck a free-floating mine while at anchor south of Odesa on 3 March 2022 (all six crew rescued). Wikipedia does not name the mine types involved or settle who laid them; attribution remains disputed. Stockpile size: no sourced figure found.",
+   "sources": [
+    "ruwiki-mdm",
+    "ruwiki-smdm",
+    "ruwiki-mshm",
+    "ruwiki-rm2",
+    "ruwiki-pmr1",
+    "ruwiki-pmt1",
+    "ruwiki-mtpk1",
+    "wiki-kilo",
+    "rsi-project-1155",
+    "russianships-1135",
+    "russianships-1124",
+    "rsi-project-956",
+    "navtech-sovremenny",
+    "ruwiki-tu142",
+    "ruwiki-il38",
+    "wiki-naval-warfare-ukraine",
+    "wiki-naval-mine",
+    "hisutton-iran-mines"
+   ]
+  },
+  {
+   "id": "RU_SONOBUOY_RGB",
+   "country": "RU",
+   "category": "SONOBUOY",
+   "designation": "RGB-series radio-hydroacoustic buoys: legacy Berkut set (RGB-1, RGB-2, RGB-3), helicopter RGB-NM / RGB-NM-1, Korshun-family RGB-15 / -25 / -55A / -75, and later RGB-16 / -26 / -36 (RGB-16MK on Ka-27M); RGB-41 and RGB-48 named by the roster for Il-38N Novella",
+   "nato_name": null,
+   "display_name": "RGB-series sonobuoys (RGB-1/2/3, RGB-NM, RGB-16/26/36, RGB-41/48)",
+   "export_name": null,
+   "variants_note": "Soviet practice paired each buoy set with an aircraft search-and-attack system rather than standardising on one size. Berkut (Il-38, early Tu-142): RGB-1 passive omnidirectional, RGB-2 passive directional, RGB-3 active-passive. Ka-27PL: RGB-NM and RGB-NM-1 monitored through the A-100 Pakhra receiver (not integrated with the Osminog system). Korshun / Korshun-K (Tu-142M/MK): low-frequency RGB-15, RGB-25, RGB-55A, RGB-75. Later: RGB-16 (added to the Il-38 with the Izumrud upgrade from the 1980s; Tu-142MZ), RGB-26 (improved RGB-25) and RGB-36 (Tu-142MZ with Zarechye processing), and RGB-16MK with the Kema installation on the Ka-27M. RGB-41 and RGB-48, named in the roster as Il-38N Novella buoys, did not appear on any page that could be opened in this pass, so nothing is recorded for them beyond the roster name.",
+   "launch_platforms": [
+    "air"
+   ],
+   "frequency": "Not published for individual buoys in the sources opened; Russian Wikipedia describes the Korshun-family buoys as infrasonic (very low frequency).",
+   "mode": "both (RGB-1, RGB-2, RGB-NM passive; RGB-3 active-passive)",
+   "detection_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public detection-range figure exists for the buoys in current service (RGB-16 family, RGB-41, RGB-48). The only published figures are 1960s trials results for the RGB-1 - see the variant entry - and they are for a snorkelling / fast diesel submarine in calm seas. Any figure used for modern buoys against a quiet nuclear submarine is a game abstraction."
+   },
+   "variants": [
+    {
+     "designation": "RGB-1",
+     "type": "passive omnidirectional",
+     "system": "Berkut (Il-38, Tu-142)",
+     "weight_kg": {
+      "value": 14,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb",
+       "ruwiki-tu142"
+      ]
+     },
+     "endurance_h": {
+      "value": 3,
+      "unit": "h",
+      "min": 0.75,
+      "max": 3,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb"
+      ],
+      "note": "Standby mode 3 hours; 45 minutes in marker (beacon) mode."
+     },
+     "radio_range_km": {
+      "value": 45,
+      "unit": "km",
+      "min": 40,
+      "max": 50,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb"
+      ],
+      "note": "Radio link to the aircraft 40-50 km."
+     },
+     "detection_range_km": {
+      "value": 2,
+      "unit": "km",
+      "min": 1.5,
+      "max": 4,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb",
+       "ruwiki-il38"
+      ],
+      "note": "Trials: 1,500-2,000 m against a diesel submarine at 6-8 kn in sea state 1-2 in the Black Sea, 1.5-2 times more in the Barents Sea (Russian Wikipedia, sonobuoy article); the Il-38 article gives 1,700-4,000 m for the same conditions."
+     },
+     "set_size": {
+      "value": 24,
+      "unit": "count",
+      "min": 22,
+      "max": 24,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb",
+       "ruwiki-tu142"
+      ],
+      "note": "Each buoy in a set has its own transmitter frequency and beacon code; set of 24 (Russian Wikipedia sonobuoy article) or cassettes of 22 (Tu-142 article)."
+     },
+     "note": "Three auto-start thresholds set before loading. The Il-38 article says up to 30% of RGB-1 buoys were defective in service."
+    },
+    {
+     "designation": "RGB-2",
+     "type": "passive directional (rotating hydrophone, about 15 deg beam at 8 rpm, gives magnetic bearing)",
+     "system": "Berkut (Il-38, Tu-142)",
+     "weight_kg": {
+      "value": 40,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb",
+       "ruwiki-tu142"
+      ]
+     },
+     "endurance_h": {
+      "value": 0.75,
+      "unit": "h",
+      "min": 0.67,
+      "max": 0.75,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb"
+      ],
+      "note": "40-45 minutes."
+     },
+     "set_size": {
+      "value": 10,
+      "unit": "count",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb",
+       "ruwiki-tu142"
+      ]
+     },
+     "note": "Detection range stated only as not less than RGB-1."
+    },
+    {
+     "designation": "RGB-3",
+     "type": "active-passive directional (listens, then pings on a coded command from the aircraft)",
+     "system": "Berkut (Il-38)",
+     "weight_kg": {
+      "value": 185,
+      "unit": "kg",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb"
+      ]
+     },
+     "endurance_h": {
+      "value": 0.083,
+      "unit": "h",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb"
+      ],
+      "note": "Active mode lasts 5 minutes."
+     },
+     "detection_range_km": {
+      "value": 2,
+      "unit": "km",
+      "min": 1,
+      "max": 2,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb"
+      ],
+      "note": "Active range 2 km; passive bearing mode 1-1.5 km."
+     },
+     "set_size": {
+      "value": 4,
+      "unit": "count",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-rgb"
+      ]
+     },
+     "note": "Found no practical use on the Tu-142 (Russian Wikipedia)."
+    },
+    {
+     "designation": "RGB-NM / RGB-NM-1",
+     "type": "small passive buoy for helicopters",
+     "system": "Ka-27PL (A-100 Pakhra receiver)",
+     "note": "Up to 36 carried in the Ka-27PL weapons bay in place of weapons. No performance data in the sources opened."
+    },
+    {
+     "designation": "RGB-15, RGB-25, RGB-55A, RGB-75",
+     "type": "Korshun-family low-frequency buoys (individual roles not given in the sources opened)",
+     "system": "Korshun / Korshun-K (Tu-142M, Tu-142MK)",
+     "note": "Used with explosive sound sources (MGAB series) to obtain echoes from a quiet or stationary submarine."
+    },
+    {
+     "designation": "RGB-16, RGB-26, RGB-36",
+     "type": "later-generation buoys (RGB-26 described as an improved RGB-25; RGB-36 Tu-142MZ only)",
+     "system": "Tu-142MZ (Korshun-KN-N / Zarechye); RGB-16 also on Il-38 with the Izumrud upgrade",
+     "note": "English Wikipedia says the buoy fit of the Tu-142MZ gave 50% greater coverage than the earlier set. No per-buoy data."
+    },
+    {
+     "designation": "RGB-16MK",
+     "type": "current helicopter buoy",
+     "system": "Ka-27M (Kema hydroacoustic installation)",
+     "note": "Named by Red Samovar only; no performance data."
+    },
+    {
+     "designation": "RGB-41, RGB-48",
+     "type": "not confirmed in the sources opened",
+     "system": "attributed by the roster to Il-38N Novella",
+     "note": "No page opened in this pass names or describes these buoys; TASS / Army Recognition say only that the Il-38N carries \"new-generation sonobuoys\" and that Novella increases submarine-search capability fourfold."
+    }
+   ],
+   "loads": {
+    "il38_berkut": "Il-38 (Berkut): 144 RGB-1, 10 RGB-2 and 3 RGB-3 listed as the search fit (Russian Wikipedia).",
+    "il38_rgb1_count": {
+     "value": 144,
+     "unit": "count",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "ruwiki-il38"
+     ]
+    },
+    "tu142_max_count": {
+     "value": 400,
+     "unit": "count",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "ruwiki-tu142"
+     ],
+     "note": "Russian Wikipedia: \"up to 400\" buoys of all types on the Tu-142M / MZ. Single unfootnoted figure; the platform file for RU_MPA_TU142 may use a different, separately sourced load."
+    },
+    "ka27_count": {
+     "value": 36,
+     "unit": "count",
+     "confidence": "low",
+     "estimate": false,
+     "sources": [
+      "wiki-ka27",
+      "ruwiki-ka27",
+      "redsamovar-ka27m-2017"
+     ],
+     "note": "Up to 36 RGB-NM / RGB-NM-1 in the weapons bay, instead of a torpedo or depth bombs. All three sources are rated C, so confidence is low under SCHEMA.md."
+    }
+   },
+   "status": "operational",
+   "carried_by": [
+    "RU_MPA_TU142",
+    "RU_MPA_IL38N",
+    "RU_HELO_KA27"
+   ],
+   "notes": "What a designer needs: Russian airborne ASW is buoy-limited in quality rather than quantity. The legacy passive buoys have very short detection ranges (about 2 km against a noisy diesel boat in good conditions), short lives (45 minutes to 3 hours) and a 40-50 km radio link, so the aircraft has to stay close to its field and lay dense patterns - hence the large loads (144 RGB-1 on an Il-38, reportedly up to 400 on a Tu-142). Reliability was poor (up to 30% of RGB-1 defective). Localisation relied on the directional RGB-2 and the heavy active RGB-3, later on explosive-echo ranging with the Korshun buoys. The Tu-142MZ (RGB-16 / 26 / 36 with Zarechye processing) and the Il-38N with Novella are described as substantially better - \"50% greater coverage\" and a claimed fourfold increase in search capability respectively - but no detection-range figures for the current buoys are public, and the roster's RGB-41 and RGB-48 could not be documented at all in this pass. The Ka-27PL carries 36 small buoys only as an alternative to its weapon load and normally hunts with its dipping sonar; its buoy receiver is not integrated with the Osminog tactical system. Buoys self-scuttle after use. For modelling, give legacy fields a per-buoy detection radius of the order of 2 km against a conventional submarine at speed, much less against a quiet SSN, and treat any improvement factor for Novella-era buoys as an explicitly labelled assumption.",
+   "sources": [
+    "ruwiki-rgb",
+    "ruwiki-il38",
+    "ruwiki-tu142",
+    "ruwiki-ka27",
+    "wiki-tu142",
+    "wiki-ka27",
+    "redsamovar-ka27m-2017",
+    "armyrec-il38n-2017"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "missilery-91re",
+   "title": "Antisubmarine missiles 91RE1 and 91RE2",
+   "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+   "url": "https://en.missilery.info/missile/91re",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B",
+   "note": "Reproduces Novator / Rosoboronexport export-brochure figures for the Club-S and Club-N anti-submarine missiles."
+  },
+  {
+   "id": "missilery-apr3",
+   "title": "APR-3 \"Oryol-M\" anti-submarine missile",
+   "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+   "url": "https://en.missilery.info/missile/apr3",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "missilery-rastrub",
+   "title": "Universal rocket system URK-5 \"Rastrub-B\"",
+   "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+   "url": "https://en.missilery.info/missile/rastrub",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "missilery-rpk8",
+   "title": "Antisubmarine missile complex RPK-8",
+   "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+   "url": "https://en.missilery.info/missile/rpk8",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B",
+   "note": "Reproduces Splav (Tula) manufacturer figures for the RPK-8 / 90R."
+  },
+  {
+   "id": "missilery-udav-1m",
+   "title": "Udav-1M anti-torpedo protection rocket complex (RKPTZ-1M)",
+   "publisher": "Missilery.info (Raketnaya Tekhnika information system)",
+   "url": "https://en.missilery.info/missile/udav-1m",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B",
+   "note": "Reproduces Splav (Tula) manufacturer figures, including the claimed single-salvo probabilities."
+  },
+  {
+   "id": "wiki-3m54-kalibr",
+   "title": "3M-54 Kalibr",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/3M-54_Kalibr",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-kalibr",
+   "title": "Калибр (крылатая ракета) [Kalibr (cruise missile)]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Калибр_(крылатая_ракета)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-gorshkov-class",
+   "title": "Admiral Gorshkov-class frigate",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Admiral_Gorshkov-class_frigate",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-admiral-kasatonov",
+   "title": "Russian frigate Admiral Kasatonov",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Russian_frigate_Admiral_Kasatonov",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-marshal-shaposhnikov",
+   "title": "Russian destroyer Marshal Shaposhnikov",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Russian_destroyer_Marshal_Shaposhnikov",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-metel",
+   "title": "Metel Anti-Ship Complex",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Metel_Anti-Ship_Complex",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-metel",
+   "title": "Метель (ракетный комплекс) [Metel / Rastrub-B missile complex]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Метель_(ракетный_комплекс)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-udaloy-class",
+   "title": "Udaloy-class destroyer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Udaloy-class_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "armyrec-1155-upgrade-2019",
+   "title": "Russian Navy to get upgraded antisubmarine warfare ships",
+   "publisher": "Army Recognition",
+   "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2019/russian-navy-to-get-upgraded-antisubmarine-warfare-ships",
+   "published": "2019-05",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "wiki-rbu6000",
+   "title": "RBU-6000",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/RBU-6000",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-rbu6000",
+   "title": "РБУ-6000 [RBU-6000]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/РБУ-6000",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-rbu12000",
+   "title": "RBU-12000",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/RBU-12000",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-rbu12000",
+   "title": "РБУ-12000 [RBU-12000]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/РБУ-12000",
+   "published": "2025-08-30",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-rbu1000",
+   "title": "RBU-1000",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/RBU-1000",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-rbu1000",
+   "title": "РБУ-1000 [RBU-1000]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/РБУ-1000",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "rsi-project-1155",
+   "title": "Large anti-submarine ships - Project 1155 / 11551 / 1155M",
+   "publisher": "RussianShips.info",
+   "url": "https://russianships.info/eng/warships/project_1155.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "C",
+   "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+  },
+  {
+   "id": "rsi-project-1144",
+   "title": "Heavy nuclear-powered missile cruisers - Project 1144 / 11442",
+   "publisher": "RussianShips.info",
+   "url": "https://russianships.info/eng/warships/project_1144.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "C",
+   "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+  },
+  {
+   "id": "rsi-project-11435",
+   "title": "Heavy aircraft-carrying cruiser - Project 11435",
+   "publisher": "RussianShips.info",
+   "url": "https://russianships.info/eng/warships/project_11435.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "C",
+   "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+  },
+  {
+   "id": "rsi-project-956",
+   "title": "Destroyers - Project 956",
+   "publisher": "RussianShips.info",
+   "url": "https://russianships.info/eng/warships/project_956.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "C",
+   "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+  },
+  {
+   "id": "rsi-project-1164",
+   "title": "Missile cruisers - Project 1164",
+   "publisher": "RussianShips.info",
+   "url": "https://russianships.info/eng/warships/project_1164.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "C",
+   "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+  },
+  {
+   "id": "russianships-1135",
+   "title": "Guard Ships - Project 1135",
+   "publisher": "RussianShips.info",
+   "url": "https://russianships.info/eng/warships/project_1135.htm",
+   "published": "2026",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "C",
+   "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+  },
+  {
+   "id": "russianships-1124",
+   "title": "Small anti-submarine ships - Project 1124 / 1124M (Grisha class)",
+   "publisher": "RussianShips.info",
+   "url": "https://russianships.info/eng/warships/project_1124.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "C",
+   "note": "Enthusiast-compiled reference database drawing on Russian-language handbooks; rated C under the schema's 'enthusiast sites' rule although its per-hull detail is generally good."
+  },
+  {
+   "id": "navtech-udaloy",
+   "title": "Udaloy Class Anti-Submarine Destroyers",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/udaloy-class/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navtech-kirov",
+   "title": "Kirov Class (Type 1144.2) (Peter the Great) nuclear-powered cruiser",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/kirov/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navtech-sovremenny",
+   "title": "Sovremenny Class (Type 956) Destroyer",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/sovremenny/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-neustrashimy",
+   "title": "Neustrashimy Class (Type 11540) Frigates",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/neustrashimy/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-grigorovich",
+   "title": "Project 11356 Admiral Grigorovich Class Frigates",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/project-11356-admiral-grigorovich-class-frigates/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "ruwiki-mdm",
+   "title": "МДМ (мина) [MDM bottom mine]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/МДМ_(мина)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C",
+   "note": "Article carries a no-sources maintenance banner and, when opened, an obviously wrong developer/country infobox line; used for the MDM-1 data table only, at low confidence."
+  },
+  {
+   "id": "periscope-mdm1",
+   "title": "MDM-1 bottom mine",
+   "publisher": "Military Periscope",
+   "url": "https://www.militaryperiscope.com/weapons/naval-warfare/mines/mdm-1-bottom-mine/overview/",
+   "accessed": "2026-12-08",
+   "type": "reference",
+   "reliability": "B",
+   "note": "Commercial military reference database; overview page states the charge as equivalent to 2,470 lb (1,120 kg) of TNT and a 12-120 m deployment depth."
+  },
+  {
+   "id": "ruwiki-smdm",
+   "title": "СМДМ [SMDM self-transporting bottom mine]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/СМДМ",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-mshm",
+   "title": "МШМ (мина) [MShM shelf mine]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/МШМ_(мина)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C",
+   "note": "Article carries a missing-footnotes banner."
+  },
+  {
+   "id": "ruwiki-rm2",
+   "title": "РМ-2 [RM-2 rocket-rising mine]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/РМ-2",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-pmr1",
+   "title": "ПМР-1 (противолодочная мина-ракета) [PMR-1 anti-submarine mine-rocket]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/ПМР-1_(противолодочная_мина-ракета)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-pmt1",
+   "title": "ПМТ-1 [PMT-1 anti-submarine mine-torpedo]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/ПМТ-1",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-mtpk1",
+   "title": "МТПК-1 [MTPK-1 mine-torpedo anti-submarine complex]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/МТПК-1",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-kilo",
+   "title": "Kilo-class submarine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kilo-class_submarine",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-naval-warfare-ukraine",
+   "title": "Naval warfare in the Russian invasion of Ukraine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Naval_warfare_in_the_Russian_invasion_of_Ukraine",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-naval-mine",
+   "title": "Naval mine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Naval_mine",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "hisutton-iran-mines",
+   "title": "Guide To Iran's Naval Mines",
+   "publisher": "Covert Shores (H I Sutton)",
+   "url": "https://hisutton.com/Iranian-Naval-Mines.html",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "ruwiki-rgb",
+   "title": "Радиогидроакустический буй [Sonobuoy]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Радиогидроакустический_буй",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-il38",
+   "title": "Ил-38 [Il-38]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Ил-38",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-tu142",
+   "title": "Ту-142 [Tu-142]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Ту-142",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-ka27",
+   "title": "Ка-27 [Ka-27]",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Ка-27",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-tu142",
+   "title": "Tupolev Tu-142",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-142",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ka27",
+   "title": "Kamov Ka-27",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kamov_Ka-27",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "redsamovar-ka27m-2017",
+   "title": "[Dossier] Modernisation des Kamov Ka-27",
+   "publisher": "Red Samovar (blog, French)",
+   "url": "https://redsamovar.com/2017/03/03/dossier-modernisation-des-kamov-ka-27/",
+   "published": "2017-03-03",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "armyrec-il38n-2017",
+   "title": "Russian Navy to receive about 30 upgraded Il-38 maritime patrol aircraft (TASS report)",
+   "publisher": "Army Recognition / Navy Recognition",
+   "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2017/russian-navy-to-receive-about-30-upgraded-il-38-maritime-patrol-aircraft",
+   "published": "2017-02-05",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  }
+ ]
+}

@@ -1,0 +1,2693 @@
+{
+ "country": "US",
+ "category": "weapons.airdefence",
+ "generated": "2026-12-08",
+ "entries": [
+  {
+   "id": "US_SAM_SM2",
+   "country": "US",
+   "category": "SAM_MEDIUM",
+   "designation": "RIM-66M SM-2MR Block IIIA / Block IIIB; SM-2 Block IIIC",
+   "nato_name": null,
+   "display_name": "SM-2MR Block IIIA / IIIB / IIIC (RIM-66)",
+   "export_name": null,
+   "variants_note": "Block IIIA (RIM-66M-2/-3, 1991): command/inertial midcourse, monopulse semi-active terminal, Mk 125 warhead, better low-altitude fuzing. Block IIIB (RIM-66M-5 and later, 1998): adds a side-mounted infrared seeker to the semi-active seeker (dual SARH/IR terminal) for high-ECM and low-RCS targets; USN Block III/IIIA rounds are being upgraded to IIIB. Block IIIC: conversion of IIIA/IIIB rounds with a dual-mode active/semi-active seeker derived from SM-6 Block I, new dorsal fins and a thrust-vectoring jet-tab assembly (Wikipedia lists it as RIM-66P; that designation is not confirmed by the other sources opened). Block IIIAZ is a IIIA conversion for the Zumwalt class (SPY-3 interrupted-CW illumination). Block IIICU (new guidance section from SM-6 Block IU) was put on contract in April 2024. The extended-range SM-2 Block IV (RIM-156) is a different, boosted missile and is not modelled here.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 167,
+    "unit": "km",
+    "min": 74,
+    "max": 170,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "rtx-sm2",
+     "csis-mt-sm2",
+     "wiki-rim66"
+    ],
+    "note": "Raytheon: defends 'out to 90 nautical miles' (167 km); CSIS: about 90 nm for Block III. Wikipedia infobox gives 40-92 nmi (74-170 km) across the SM-2MR family; designation-systems gives 74 km (40 nm) for the original RIM-66C. 90 nm is a kinematic maximum against a high, non-manoeuvring target; range against sea-skimmers is set by the radar horizon of the SPG-62 illuminator unless the active-seeker Block IIIC is used."
+   },
+   "min_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure for minimum engagement range in the sources opened."
+   },
+   "max_altitude_m": {
+    "value": 19800,
+    "unit": "m",
+    "min": 19800,
+    "max": 25000,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "rtx-sm2",
+     "wiki-rim66",
+     "ds-rim66"
+    ],
+    "note": "Raytheon states an altitude limit of 65,000 ft (19,800 m). Wikipedia gives 'more than 25,000 m (82,000 ft)' and designation-systems 'more than 24,400 m (80,000 ft)' for RIM-66C. The manufacturer figure is stored; the higher figures are the max."
+   },
+   "min_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No published figure. Block III/IIIA were specifically improved for low-altitude (sea-skimming) targets (Mk 45 Mod 9 target detecting device)."
+   },
+   "speed_mach": {
+    "value": 3.5,
+    "unit": "mach",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ds-rim66",
+     "wiki-rim66"
+    ],
+    "note": "Mach 3.5 is the figure both references give for the SM-2MR family; no official figure was seen."
+   },
+   "guidance": {
+    "midcourse": "inertial (autopilot) with command updates uplinked by the Aegis weapon system (the Aegis S-band uplink); the missile flies an energy-efficient trajectory and is not illuminated until the terminal phase",
+    "terminal": "SARH (monopulse semi-active radar homing; needs an X-band illuminator - AN/SPG-62 on Aegis ships, SPY-3 ICWI on Zumwalt) on Block IIIA; SARH + IR dual-mode on Block IIIB; dual-mode ARH/SARH (active seeker from SM-6) on Block IIIC",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Not public."
+    },
+    "datalink": true,
+    "salvo_cooperation": "none published",
+    "note": "Because illumination is needed only for the last seconds of flight, an Aegis ship time-shares its illuminators between many missiles in flight; the number of simultaneous terminal engagements is still bounded by the number of SPG-62 directors (see US_RADAR_SPG62). Raytheon describes the seekers as operating in continuous-wave and interrupted-continuous-wave modes. Block IIIC removes the illuminator dependency in the endgame."
+   },
+   "fire_control_radar": "US_RADAR_SPG62",
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "rtx-sm2",
+     "wiki-mk41"
+    ],
+    "note": "One round per Mk 41 (tactical-length or longer) or Mk 57 cell."
+   },
+   "warhead_kg": {
+    "value": 64,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "ds-rim174"
+    ],
+    "note": "Inferred, not stated for SM-2: designation-systems' RIM-66 page says 'Block IIIA has a new MK 125 warhead with heavier grain explosive' but gives no weight; its SM-6 (RIM-174) page gives the Mk 125 as 64 kg, so the figure applies only to Block IIIA and later. Earlier SM-2 blocks used the Mk 115, whose weight no source opened gives."
+   },
+   "warhead_type": "Mk 125 blast-fragmentation (directional), radar proximity and contact fuze",
+   "launch_weight_kg": {
+    "value": 707,
+    "unit": "kg",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm2",
+     "wiki-rim66"
+    ],
+    "note": "About 1,558 lb (707 kg) for SM-2MR Block III per CSIS and Wikipedia. Designation-systems lists 621 kg for the earlier RIM-66B/C."
+   },
+   "length_m": {
+    "value": 4.72,
+    "unit": "m",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm2",
+     "ds-rim66",
+     "wiki-rim66"
+    ]
+   },
+   "diameter_m": {
+    "value": 0.343,
+    "unit": "m",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm2",
+     "ds-rim66",
+     "wiki-rim66"
+    ]
+   },
+   "wingspan_m": {
+    "value": 1.07,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ds-rim66",
+     "wiki-rim66"
+    ]
+   },
+   "ioc_year": {
+    "value": 1991,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm2",
+     "wiki-rim66"
+    ],
+    "note": "Block IIIA entered service 1991 and Block IIIB 1998 (CSIS). Block IIIC: low-rate production contract July 2021, four targets engaged from USS Frank E. Petersen Jr. in July 2022, fleet fielding expected 2QFY2024 per Wikipedia - not independently confirmed in the sources opened."
+   },
+   "unit_cost_usd": {
+    "value": 2400000,
+    "unit": "USD",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-rim66",
+     "twz-navy-missile-costs-2020",
+     "twz-pac3-sm2-2025"
+    ],
+    "note": "Wikipedia quotes roughly $2.4 million per SM-2 fired in the Red Sea. FY2021 budget: Block IIIC conversion kit $2.349 million, Block IIIAZ kit $1.2 million (TWZ 2020); TWZ 2025 quotes $2.5 million per IIIC kit."
+   },
+   "status": "operational",
+   "carried_by": [
+    "US_CG_TICONDEROGA",
+    "US_DDG_BURKE_I",
+    "US_DDG_BURKE_IIA",
+    "US_DDG_BURKE_III",
+    "US_DDG_ZUMWALT",
+    "US_FFG_CONSTELLATION"
+   ],
+   "notes": "The US Navy's standard area-defence SAM since about 1980 and still the bulk of the fleet's VLS air-defence load; magazine mixes are not public. Fired from Mk 41 and from the Zumwalt class's Mk 57 (Raytheon). Raytheon reports more than 12,000 delivered to the US and allies and more than 2,800 successful flight tests; the line was closed in 2013, restarted from 2017, and the first new-production round flew in 2020. Employment: Aegis launches on SPY-1/SPY-6 track, uplinks midcourse commands, and assigns an SPG-62 illuminator for terminal homing, so SARH rounds (IIIA/IIIB) cannot be used beyond the illuminator's radar horizon and saturate when more targets arrive simultaneously in the terminal phase than there are illuminator time-slots. Block IIIC's active seeker is the fix and is to arm Arleigh Burke destroyers and was planned for the Constellation class (Wikipedia); treat it as present only in small numbers in 2026. Combat record: USS Mason fired two SM-2 (plus one ESSM) at Houthi anti-ship cruise missiles on 9 October 2016; USS Carney fired SM-2s on 19 October 2023 to down three land-attack cruise missiles and eight drones; from October 2023 several destroyers shot down dozens of Houthi missiles and drones in the Red Sea 'mainly with SM-2s' (Wikipedia), at roughly $2.4 million a shot, which drove concern about magazine depletion and cost-exchange against cheap drones. The German frigate Hessen fired two SM-2 at a US MQ-9 by mistake in February 2024 and both failed for a 'technical defect'. Wikipedia (citing Foreign Policy) also records SM-2 use in the 2026 Iran war - single-source, treat as low confidence. Lockheed Martin describes the SM-2 as 'obsolescing out' and is pitching PAC-3 MSE as its replacement (TWZ 2025; competitor's characterisation). Carried_by includes US_FFG_CONSTELLATION only as a planned fit for a truncated programme: on 25 November 2025 all but the first two ships were cancelled; FFG-62 is under construction with commissioning planned for 2029 and FFG-63 awarded (Wikipedia) - no ship is in service in 2026.",
+   "sources": [
+    "rtx-sm2",
+    "csis-mt-sm2",
+    "ds-rim66",
+    "ds-rim174",
+    "ds-rim162",
+    "wiki-rim66",
+    "wiki-mk41",
+    "twz-navy-missile-costs-2020",
+    "twz-pac3-sm2-2025",
+    "wiki-constellation-class"
+   ]
+  },
+  {
+   "id": "US_SAM_SM6",
+   "country": "US",
+   "category": "SAM_LONG",
+   "designation": "RIM-174A SM-6 Block I / RIM-174B SM-6 Block IA / SM-6 Block IB (Standard ERAM)",
+   "nato_name": null,
+   "display_name": "SM-6 Block I / IA / IB (RIM-174 ERAM)",
+   "export_name": null,
+   "variants_note": "Block I (RIM-174A): IOC 2013, FOC December 2017. Block IA (RIM-174B): adds GPS (enabling the anti-surface/strike mode) and guidance fixes; IOC October 2019 per Wikipedia, FOC end of 2022. 'Dual I' and 'Dual II' (with software upgrade, SWUP) are sea-based-terminal ballistic-missile-defence configurations of the same rounds. Block IB replaces the 13.5-inch Mk 104 second stage with a 21-inch dual-thrust rocket motor (approved January 2018) for higher speed and range against air, surface and hypersonic targets; designation-systems reports low-rate production from 2024, and CRS in January 2026 still describes it as planned - model it as not yet fielded in late 2026. Block IU (new guidance section) was contracted in April 2024. Air-launched derivative: AIM-174B (see US_AAM_AIM174). Anti-surface employment is entered separately as US_ASM_SM6.",
+   "launch_platforms": [
+    "surface",
+    "coastal",
+    "air"
+   ],
+   "range_km": {
+    "value": 370,
+    "unit": "km",
+    "min": 240,
+    "max": 460,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "csis-mt-sm6",
+     "navaltech-sm6",
+     "ds-rim174",
+     "wiki-rim174",
+     "twz-sm6-block-ib-2019"
+    ],
+    "note": "The Navy has not published the range. CSIS gives 370 km and Naval Technology 200 nm (370 km). The older official-derived figure is 130 nmi / 'more than 240 km' (Wikipedia citing Popular Mechanics; designation-systems), which TWZ says 'drastically undervalues' the missile; Wikipedia also cites Naval News for 'upwards of 250 nmi (460 km)' and IISS for about 500 km against land targets. Block I/IA anti-air figure stored; Block IB is expected to be longer-ranged (TWZ 2019 guesses roughly 30 percent more). Achieving anything near this range requires a remote track supplied through CEC (an airborne sensor or another Aegis ship) because the target is far beyond the firing ship's radar horizon unless it is at high altitude."
+   },
+   "min_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure. Lockheed Martin (a competitor) argues that because SM-6 boosts to altitude it is poor against low, close-in manoeuvring targets (TWZ 2025)."
+   },
+   "max_altitude_m": {
+    "value": 33500,
+    "unit": "m",
+    "min": 33000,
+    "max": 34000,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "ds-rim174",
+     "wiki-rim174"
+    ],
+    "note": "Wikipedia: more than 110,000 ft (34,000 m); designation-systems: 33,000 m (110,000 ft). Not an official figure."
+   },
+   "min_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No published figure; the active seeker allows engagement of sea-skimming cruise missiles over the horizon when cued by an elevated sensor."
+   },
+   "speed_mach": {
+    "value": 3.5,
+    "unit": "mach",
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "ds-rim174",
+     "wiki-rim174",
+     "csis-mt-sm6"
+    ],
+    "note": "Mach 3.5 (designation-systems, Wikipedia); CSIS gives 1.03 km/s, which is the same figure. Block I/IA. Block IB is intended to reach hypersonic speed (TWZ 2022); no figure published."
+   },
+   "guidance": {
+    "midcourse": "inertial with command uplink from Aegis; GPS added on Block IA; can be launched and guided on a remote track through Cooperative Engagement Capability (NIFC-CA engage-on-remote)",
+    "terminal": "ARH - active radar seeker derived from the AIM-120 AMRAAM seeker - with a semi-active (SARH) mode also available when a ship illuminates the target",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Not public."
+    },
+    "datalink": true,
+    "salvo_cooperation": "none published",
+    "note": "Because the seeker is active the missile does not need an SPG-62 illuminator and can engage beyond the firing ship's radar horizon. Demonstrated engage-on-remote in 2014 (cruiser firing on a destroyer's track) and record over-the-horizon CEC-supported shots in January 2016. See US_DATALINK_CEC."
+   },
+   "fire_control_radar": "US_RADAR_SPY1D",
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "ds-rim174",
+     "wiki-mk41"
+    ],
+    "note": "One per strike-length Mk 41 cell (the missile is 6.55 m long with its Mk 72 booster)."
+   },
+   "warhead_kg": {
+    "value": 64,
+    "unit": "kg",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm6",
+     "ds-rim174",
+     "navaltech-sm6",
+     "wiki-rim174"
+    ]
+   },
+   "warhead_type": "Mk 125 blast-fragmentation, radar proximity and contact fuze",
+   "launch_weight_kg": {
+    "value": 1500,
+    "unit": "kg",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "ds-rim174",
+     "navaltech-sm6",
+     "wiki-rim174"
+    ],
+    "note": "3,300 lb with Mk 72 booster."
+   },
+   "length_m": {
+    "value": 6.55,
+    "unit": "m",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm6",
+     "ds-rim174",
+     "wiki-rim174"
+    ]
+   },
+   "diameter_m": {
+    "value": 0.343,
+    "unit": "m",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm6",
+     "ds-rim174",
+     "wiki-rim174"
+    ],
+    "note": "13.5 in missile body; the Mk 72 booster is 0.53 m (21 in). Block IB is 21 in for the whole propulsion stack."
+   },
+   "wingspan_m": {
+    "value": 1.57,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ds-rim174",
+     "wiki-rim174"
+    ],
+    "note": "Designation-systems gives a 1.57 m fin span; Wikipedia's infobox gives 1.07 m. The larger figure is the booster fin span."
+   },
+   "ioc_year": {
+    "value": 2013,
+    "unit": "year",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm6",
+     "ds-rim174",
+     "navaltech-sm6",
+     "wiki-rim174"
+    ],
+    "note": "Block I fielded aboard USS Kidd in November 2013. Block IA IOC October 2019 (Wikipedia). Block IB IOC was once expected in early FY2024 and had not been reported achieved in the sources opened."
+   },
+   "unit_cost_usd": {
+    "value": 4300000,
+    "unit": "USD",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "twz-navy-missile-costs-2020",
+     "twz-pac3-sm2-2025",
+     "wiki-rim174"
+    ],
+    "note": "FY2021 average $4.32 million (TWZ 2020; Wikipedia); about $4.27 million in the FY2025 request (TWZ 2025)."
+   },
+   "status": "operational",
+   "carried_by": [
+    "US_CG_TICONDEROGA",
+    "US_DDG_BURKE_I",
+    "US_DDG_BURKE_IIA",
+    "US_DDG_BURKE_III",
+    "US_DDG_ZUMWALT",
+    "US_USV_LUSV"
+   ],
+   "notes": "Raytheon's 'three missiles in one': long-range anti-air warfare against aircraft and cruise missiles, sea-based terminal defence against ballistic missiles in their final phase, and a fast anti-surface/strike weapon (US_ASM_SM6). It marries the SM-2 Block IV airframe and Mk 72 booster to an AMRAAM-derived active seeker. Certification was extended from five Baseline 9 ships to more than 35 ships in January 2015 (CSIS); Naval Technology says about 60 ships can deploy it. More than 500 had been delivered by the early 2020s against a planned buy of about 1,800, so inventory per ship is small and loads are not public. Doctrine: the outer layer of fleet air defence under NIFC-CA - an off-board sensor (airborne or another ship) provides the track through CEC and the missile completes the engagement with its own seeker, so the launching ship need never see the target. In the BMD role MDA calls it the nation's only (and 'nascent') defence against manoeuvring hypersonic threats (TWZ 2022); test record is mixed: a two-round Dual II salvo in May 2021 hit only one of two MRBM targets, Dual II SWUP intercepted MRBM targets in March 2023 and March 2024, and FTX-40 (March 2025) was a tracking step toward the planned FTM-43 hypersonic intercept test (CRS). Combat record: Wikipedia credits USS Laboon with downing three Houthi anti-ship ballistic missiles with SM-6 on 26 December 2023 and USS Carney with an ASBM kill on 30 January 2024, the latter being the first the Department of Defense acknowledged; Wikipedia (citing the Washington Post, May 2026) says US ships fired more than 100 SM-3 and SM-6 in the 2026 Iran war - single-source. CRS records the Navy saying in June 2025 that interceptors were being used at an 'alarming rate'. Other launchers: the Army's Typhon (Mid-Range Capability) fires SM-6, and the Ghost Fleet USV Ranger test-fired one from a containerised four-cell launcher in 2021 (hence US_USV_LUSV; that is a demonstration, not a fielded load). Zumwalt-class Mk 57 cells are stated to accept SM-6 (Wikipedia) but integration status is not confirmed.",
+   "sources": [
+    "csis-mt-sm6",
+    "rtx-sm6",
+    "ds-rim174",
+    "navaltech-sm6",
+    "wiki-rim174",
+    "wiki-mk41",
+    "wiki-zumwalt-class",
+    "crs-rl33745-2026",
+    "twz-sm6-block-ib-2019",
+    "twz-sm6-hypersonic-2022",
+    "twz-usv-sm6-2021",
+    "twz-navy-missile-costs-2020",
+    "twz-pac3-sm2-2025"
+   ]
+  },
+  {
+   "id": "US_SAM_SM3",
+   "country": "US",
+   "category": "SAM_LONG",
+   "designation": "RIM-161 SM-3 Block IB / SM-3 Block IIA",
+   "nato_name": null,
+   "display_name": "SM-3 Block IB / IIA (RIM-161)",
+   "export_name": null,
+   "variants_note": "Exo-atmospheric hit-to-kill ballistic-missile interceptor; it has no capability against aircraft or cruise missiles. Block IB: 13.5-inch upper stages on a 21-inch Mk 72 booster, two-colour infrared seeker, throttleable divert and attitude control system; in service 2014. Block IB Threat Upgrade is the current IB standard. Block IIA (US-Japan co-development): 21 inches along its full length, higher burnout velocity, larger kinetic warhead with a more sensitive seeker; in service about 2019, full-rate production October 2024. Block IA is the retired/ageing earlier version; Block IIB was cancelled in 2013. Sources disagree on sub-designations: designation-systems gives RIM-161C = Block IB and RIM-161D = Block IIA, CSIS labels Block IB as RIM-161D.",
+   "launch_platforms": [
+    "surface",
+    "coastal"
+   ],
+   "range_km": {
+    "value": 2500,
+    "unit": "km",
+    "min": 1200,
+    "max": 2500,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "csis-mt-sm3",
+     "ds-rim161",
+     "wiki-rim161"
+    ],
+    "note": "Block IIA. CSIS gives 2,500 km; designation-systems 'more than 1,200 km'; Wikipedia 1,200 km. None is an official figure and 'range' for an exo-atmospheric interceptor depends on the engagement geometry. See range_km_block_ib for the smaller missile."
+   },
+   "range_km_block_ib": {
+    "value": 700,
+    "unit": "km",
+    "min": 500,
+    "max": 1200,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "csis-mt-sm3",
+     "ds-rim161",
+     "wiki-rim161"
+    ],
+    "note": "Block IA/IB. CSIS 700 km; designation-systems 'more than 500 km'; Wikipedia 900-1,200 km."
+   },
+   "min_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure."
+   },
+   "max_altitude_m": {
+    "value": 900000,
+    "unit": "m",
+    "min": 900000,
+    "max": 1050000,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-rim161"
+    ],
+    "note": "Wikipedia only: Block IIA flight ceiling 900-1,050 km depending on target type. No figure in CSIS, CRS or MDA material opened. Block IB is lower (no figure found)."
+   },
+   "min_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No published figure. The kill vehicle's infrared seeker and divert system work only outside the atmosphere (midcourse phase), so the missile cannot engage endo-atmospheric targets; terminal-phase defence is the job of SM-6."
+   },
+   "speed_mach": {
+    "value": 13.2,
+    "unit": "mach",
+    "min": 8.8,
+    "max": 13.2,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "csis-mt-sm3",
+     "ds-rim161",
+     "wiki-rim161"
+    ],
+    "note": "Block IIA burnout velocity 4.5 km/s (about Mach 13.2 as converted by Wikipedia); Block IA/IB 3.0 km/s (about Mach 8.8). CSIS, designation-systems and Wikipedia agree; CRS confirms only that IIA has the higher burnout velocity."
+   },
+   "burnout_velocity_kms": {
+    "value": 4.5,
+    "unit": "km/s",
+    "min": 3.0,
+    "max": 4.5,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "csis-mt-sm3",
+     "ds-rim161",
+     "wiki-rim161"
+    ],
+    "note": "Block IIA 4.5 km/s; Block IB 3.0 km/s."
+   },
+   "guidance": {
+    "midcourse": "GPS-aided inertial with command uplink from the Aegis BMD weapon system; can launch or engage on remote sensor data (FTM-44 used off-board tracks)",
+    "terminal": "passive long-wave / two-colour infrared seeker on the LEAP-derived kinetic warhead, which steers with a throttleable divert and attitude control system; hit-to-kill, no illuminator required",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Not public."
+    },
+    "datalink": true,
+    "salvo_cooperation": "none published",
+    "note": "MDA states the Block IIA seeker has more than double the sensitivity and the kill vehicle more than triple the divert capability of Block IB (via CSIS)."
+   },
+   "fire_control_radar": "US_RADAR_SPY1D",
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm3",
+     "wiki-mk41"
+    ],
+    "note": "One per strike-length Mk 41 cell."
+   },
+   "warhead_kg": {
+    "value": null,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No explosive warhead: the payload is a kinetic kill vehicle (LEAP-derived kinetic warhead). Its mass is not given in the sources opened."
+   },
+   "warhead_type": "kinetic hit-to-kill (exo-atmospheric kinetic warhead with infrared seeker)",
+   "launch_weight_kg": {
+    "value": 1500,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-rim161"
+    ],
+    "note": "Wikipedia infobox ('1.5 t'), Block I family; CSIS and designation-systems list no weight."
+   },
+   "length_m": {
+    "value": 6.55,
+    "unit": "m",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm3",
+     "ds-rim161",
+     "wiki-rim161"
+    ]
+   },
+   "diameter_m": {
+    "value": 0.53,
+    "unit": "m",
+    "min": 0.34,
+    "max": 0.53,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm3",
+     "crs-rl33745-2026",
+     "ds-rim161"
+    ],
+    "note": "Block IIA is 21 in (0.53 m) for its full length. Block IA/IB have a 21 in booster and are 13.5 in (0.34 m) above it."
+   },
+   "ioc_year": {
+    "value": 2019,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm3"
+    ],
+    "note": "Block IIA, matching the entry's primary range, speed and diameter: CSIS status table 'In Service: Block IA, 2005; IB, 2014; IIA, 2019' (deployment predicted for FY2019; testing issues delayed some initial production; the undated MDA page still says deployment 'scheduled to begin' in 2021). Full-rate production October 2024. Block IB date is in ioc_year_block_ib."
+   },
+   "ioc_year_block_ib": {
+    "value": 2014,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "csis-mt-sm3",
+     "ds-rim161",
+     "wiki-rim161"
+    ],
+    "note": "Block IB: operational deployment began April 2014; CSIS says it was declared operationally ready after FTM-22 in 2013 and lists 2014 as its in-service year."
+   },
+   "unit_cost_usd": {
+    "value": 28700000,
+    "unit": "USD",
+    "min": 11830000,
+    "max": 36387000,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "twz-pac3-sm2-2025",
+     "twz-navy-missile-costs-2020"
+    ],
+    "note": "Block IIA $28.7 million and Block IB $12.5 million in the FY2025 request (TWZ 2025); FY2021 figures were $36.4 million and $11.8 million (TWZ 2020)."
+   },
+   "status": "operational",
+   "carried_by": [
+    "US_DDG_BURKE_I",
+    "US_DDG_BURKE_IIA",
+    "US_DDG_BURKE_III",
+    "US_CG_TICONDEROGA"
+   ],
+   "notes": "The midcourse layer of Aegis BMD: it defeats short- to intermediate-range ballistic missiles outside the atmosphere (MDA) and is the only Navy weapon able to do so; it is useless against aircraft, cruise missiles and sea-skimmers. For a naval simulator its relevance is defence against anti-ship ballistic missiles during their midcourse and against theatre ballistic-missile raids on bases and allies. Only BMD-configured Aegis ships can fire it: MDA's FY2026 submission projects 63 BMD-capable ships by the end of FY2026 (CRS). Ashore, the two Aegis Ashore sites (Deveselu, Romania, operational 2016; Redzikowo, Poland, activated November 2024) hold 24 SM-3 each. Inventory is the binding constraint: the FY2026 request buys 12 Block IIA and no Block IB (CRS); CSIS counted about 336 SM-3 of all blocks in 2018; magazine loads per ship are not public and should be assumed to be a handful. Test record: more than 45 intercept tests since 2002 (CSIS); Operation Burnt Frost satellite shoot-down by USS Lake Erie in 2008; FTM-44 on 16 November 2020, in which USS John Finn used a Block IIA and off-board tracking to hit an ICBM-class target. Combat record: first combat use in April 2024, when USS Arleigh Burke and USS Carney fired four to seven SM-3 at Iranian ballistic missiles bound for Israel (CRS); used again in October 2024 (Wikipedia); Wikipedia also reports SM-3 use against Iranian missiles in the 2026 Iran war, with a Washington Post count of more than 100 SM-3 and SM-6 fired - single-source, low confidence. CRS quotes safe service lives of 12 years (IB, extended from 8) and 12 years (IIA).",
+   "sources": [
+    "csis-mt-sm3",
+    "crs-rl33745-2026",
+    "mda-aegis-bmd",
+    "ds-rim161",
+    "wiki-rim161",
+    "wiki-mk41",
+    "twz-pac3-sm2-2025",
+    "twz-navy-missile-costs-2020"
+   ]
+  },
+  {
+   "id": "US_SAM_ESSM",
+   "country": "US",
+   "category": "SAM_MEDIUM",
+   "designation": "RIM-162 Evolved SeaSparrow Missile Block 1 / Block 2",
+   "nato_name": null,
+   "display_name": "RIM-162 ESSM Block 1 / Block 2",
+   "export_name": null,
+   "variants_note": "Block 1: RIM-162A (Mk 41 on Aegis ships, S-band uplink, four per cell), RIM-162B (Mk 41, non-Aegis), RIM-162C (Mk 48), RIM-162D and G (Mk 29 trainable box launcher), RIM-162E (Mk 56), RIM-162F (Mk 57 on Zumwalt). Block 2 (designations RIM-162H/J/K allocated) keeps the motor and replaces the 8-inch semi-active forebody with a full 10-inch guidance section carrying a dual-mode active/semi-active X-band seeker and a new warhead; first intercept test July 2018, US Navy IOC announced 2021, in production.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 50,
+    "unit": "km",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-essm",
+     "ds-rim162",
+     "navaltech-essm",
+     "wiki-rim162"
+    ],
+    "note": "'50+ km' / '27+ nmi' in every source opened; no separate Block 2 figure is published."
+   },
+   "min_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure."
+   },
+   "max_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure in the sources opened."
+   },
+   "min_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure; designed against sea-skimming anti-ship missiles."
+   },
+   "speed_mach": {
+    "value": 4,
+    "unit": "mach",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-essm",
+     "ds-rim162",
+     "navaltech-essm",
+     "wiki-rim162"
+    ],
+    "note": "'Mach 4+'."
+   },
+   "guidance": {
+    "midcourse": "inertial with midcourse uplink from the ship's combat system (S-band on Aegis ships, X-band on others)",
+    "terminal": "Block 1: SARH (semi-active radar homing; requires continuous-wave or interrupted-continuous-wave illumination from the ship). Block 2: dual-mode ARH/SARH X-band seeker - can complete the engagement with its own active radar without ship illumination",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Not public."
+    },
+    "datalink": true,
+    "salvo_cooperation": "none published",
+    "note": "Block 1 engagements are limited by illuminator channels (SPG-62 on Aegis ships, the directors of the Mk 57 NATO SeaSparrow system on older non-Aegis ships, interrupted-CW illumination from the multifunction radar on Zumwalt per that platform entry). Block 2 lifts that limit and is what lets the missile be used over the horizon or by ships without dedicated illuminators."
+   },
+   "fire_control_radar": "US_RADAR_SPG62",
+   "quad_packed": true,
+   "cells_per_round": {
+    "value": 0.25,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-essm",
+     "ds-rim162",
+     "wiki-rim162",
+     "wiki-zumwalt-class"
+    ],
+    "note": "Four per Mk 41 cell in a quad-pack canister and four per Mk 57 cell. Mk 29 box launchers hold eight rounds; Mk 48 canisters two; Mk 56 one."
+   },
+   "warhead_kg": {
+    "value": 39,
+    "unit": "kg",
+    "min": 39,
+    "max": 40.5,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "ds-rim162",
+     "wiki-rim162",
+     "navaltech-essm"
+    ],
+    "note": "39 kg (86 lb) Mk 139 blast-fragmentation per designation-systems and Wikipedia; Naval Technology says 40.5 kg. Block 2 has a new blast-fragmentation warhead (CSIS), weight not published."
+   },
+   "warhead_type": "Mk 139 blast-fragmentation, insensitive-munition, proximity fuze",
+   "launch_weight_kg": {
+    "value": 280,
+    "unit": "kg",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "ds-rim162",
+     "navaltech-essm",
+     "wiki-rim162"
+    ]
+   },
+   "length_m": {
+    "value": 3.66,
+    "unit": "m",
+    "min": 3.64,
+    "max": 3.66,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "ds-rim162",
+     "wiki-rim162",
+     "csis-mt-essm",
+     "navaltech-essm"
+    ],
+    "note": "3.66 m (designation-systems, Wikipedia) or 3.64 m (CSIS, Naval Technology)."
+   },
+   "diameter_m": {
+    "value": 0.254,
+    "unit": "m",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-essm",
+     "ds-rim162",
+     "navaltech-essm",
+     "wiki-rim162"
+    ]
+   },
+   "ioc_year": {
+    "value": 2004,
+    "unit": "year",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "csis-mt-essm",
+     "ds-rim162",
+     "navaltech-essm"
+    ],
+    "note": "Block 1: fleet introduction February 2004. Block 2: US Navy IOC announced 2021 (designation-systems)."
+   },
+   "unit_cost_usd": {
+    "value": 1795000,
+    "unit": "USD",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "twz-navy-missile-costs-2020"
+    ],
+    "note": "FY2021 average across Block 1 and Block 2 purchases."
+   },
+   "status": "operational",
+   "carried_by": [
+    "US_CVN_FORD",
+    "US_CVN_NIMITZ",
+    "US_LHA_AMERICA",
+    "US_LHD_WASP",
+    "US_CG_TICONDEROGA",
+    "US_DDG_BURKE_I",
+    "US_DDG_BURKE_IIA",
+    "US_DDG_BURKE_III",
+    "US_DDG_ZUMWALT"
+   ],
+   "notes": "The fleet's medium-range self-defence and local-area missile, built by a NATO SeaSparrow consortium. It is a 10-inch boost-only motor with tail control and thrust vectoring (about 50 g) behind a Sparrow-derived front end, optimised to kill manoeuvring supersonic sea-skimmers; Raytheon also lists helicopters and fast surface craft as targets. Quad-packing is its key property for a simulator: each Mk 41 or Mk 57 cell given to ESSM yields four shots, so a destroyer trading eight cells gets 32 missiles. Carriers (and, by the same NATO SeaSparrow lineage, the big-deck amphibious ships) fire it from eight-round Mk 29 trainable launchers under the Ship Self-Defense System rather than from VLS. Block 1 is semi-active and shares the ship's illuminators with SM-2; Block 2's active seeker (IOC 2021) removes that bottleneck, though CSIS notes that August 2021 testing revealed deficiencies to be corrected. First combat use was by USS Mason on 9 October 2016 (one ESSM with two SM-2 against two Houthi cruise missiles; whether the ESSM hit is unknown). Raytheon cites more than 330 live firings. Which US hulls actually carry Block 2 in 2026, and in what proportion, is not public. The Constellation class and San Antonio-class VLS space are not listed in carried_by because no source opened for this entry confirms a fitted, in-service installation.",
+   "sources": [
+    "csis-mt-essm",
+    "rtx-essm",
+    "ds-rim162",
+    "navaltech-essm",
+    "wiki-rim162",
+    "wiki-zumwalt-class",
+    "twz-navy-missile-costs-2020"
+   ]
+  },
+  {
+   "id": "US_SAM_RAM",
+   "country": "US",
+   "category": "SAM_SHORT",
+   "designation": "RIM-116C Rolling Airframe Missile Block 2 (Mk 31 GMWS / Mk 49 GMLS); Mk 15 Mod 31/32 SeaRAM",
+   "nato_name": null,
+   "display_name": "RIM-116 RAM Block 2 / SeaRAM",
+   "export_name": null,
+   "variants_note": "RIM-116A Block 0 (1992): passive RF homing with IR terminal. RIM-116B Block 1/1A (1999-2000): adds IR-only and IR dual-mode guidance, and the HAS software mode against helicopters, aircraft and surface craft. RIM-116C Block 2 (IOC 15 May 2015; full-rate production 2018): larger 6.25-inch motor, four independent canards, improved passive RF and IR seekers, longer range and more manoeuvre. RIM-116D Block 2A (fleet by end 2019): multi-target processing software. RIM-116E Block 2B: improved IR seeker and a missile-to-missile link for coordinated raids; described as operational in 2025. Launchers: Mk 49 GMLS (21 rounds, cued by the ship's combat system, no sensors of its own) and SeaRAM (11 rounds on a Phalanx Block 1B mount using the Phalanx Ku-band radar and FLIR, fully autonomous).",
+   "launch_platforms": [
+    "surface"
+   ],
+   "range_km": {
+    "value": 14,
+    "unit": "km",
+    "min": 9,
+    "max": 18.5,
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "ds-rim116",
+     "wiki-rim116"
+    ],
+    "note": "Block 2: 14 km (7.5 nm) per designation-systems. Block 0/1: 9 km (designation-systems, Wikipedia infobox) to 10 km. Wikipedia reports a Raytheon Australia statement in 2025 that the publicly disclosed Block 2B range is 10 nautical miles (18.5 km). No official US Navy figure was seen."
+   },
+   "min_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure."
+   },
+   "max_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure."
+   },
+   "min_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure; designed against sea-skimming anti-ship missiles."
+   },
+   "speed_mach": {
+    "value": 2,
+    "unit": "mach",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ds-rim116",
+     "wiki-rim116",
+     "rtx-ram"
+    ],
+    "note": "'Mach 2+' (designation-systems, Wikipedia); Raytheon says only 'supersonic'."
+   },
+   "guidance": {
+    "midcourse": "none - fire-and-forget; the launcher is pointed at the predicted intercept by the ship's combat system (Mk 49) or by the mount's own Phalanx radar/FLIR (SeaRAM)",
+    "terminal": "passive RF homing on the target missile's active radar seeker, handing over to IR terminal homing; IR-only (autonomous IR all the way) and IR dual-mode available from Block 1",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Not public."
+    },
+    "datalink": false,
+    "salvo_cooperation": "Block 2B adds a missile-to-missile link for target prioritisation within a salvo (designation-systems)",
+    "note": "No illuminator and no uplink: there is no fire-control channel limit, so the launcher can ripple rounds at a multi-missile raid. The passive RF mode works only against targets that are radiating; against radar-silent or IR/EO-guided threats the missile depends on its IR seeker and therefore on weather and target signature."
+   },
+   "fire_control_radar": null,
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not a VLS weapon in US service: fired from the 21-round Mk 49 box launcher or the 11-round SeaRAM mount. (Wikipedia's Mk 41 article lists RAM Block 2 as a possible self-defence-length load; no US installation is reported.)"
+   },
+   "launcher_rounds": {
+    "value": 21,
+    "unit": "count",
+    "min": 11,
+    "max": 21,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "ds-rim116",
+     "wiki-rim116"
+    ],
+    "note": "Mk 49 GMLS (Mk 144 launcher). SeaRAM holds 11 (Raytheon, designation-systems, Wikipedia)."
+   },
+   "warhead_kg": {
+    "value": 11.3,
+    "unit": "kg",
+    "min": 9.1,
+    "max": 11.3,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-rim116",
+     "ds-rim116"
+    ],
+    "note": "Wikipedia: 11.3 kg blast-fragmentation; designation-systems: 9.1 kg (20 lb) WDU-17/B (the Sidewinder warhead) for RIM-116A/B and no figure for Block 2."
+   },
+   "warhead_type": "blast-fragmentation with laser proximity fuze",
+   "launch_weight_kg": {
+    "value": 88.2,
+    "unit": "kg",
+    "min": 73.5,
+    "max": 88.2,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ds-rim116",
+     "wiki-rim116"
+    ],
+    "note": "Block 2: 88.2 kg (designation-systems). Block 1: 73.5-74.4 kg."
+   },
+   "length_m": {
+    "value": 2.88,
+    "unit": "m",
+    "min": 2.79,
+    "max": 2.88,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ds-rim116",
+     "wiki-rim116"
+    ],
+    "note": "Block 2 2.88 m (designation-systems); Block 1 2.79-2.82 m."
+   },
+   "diameter_m": {
+    "value": 0.159,
+    "unit": "m",
+    "min": 0.127,
+    "max": 0.159,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ds-rim116",
+     "wiki-rim116"
+    ],
+    "note": "Block 2 (6.25 in). Block 0/1 are 0.127 m (5 in)."
+   },
+   "ioc_year": {
+    "value": 2015,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ds-rim116",
+     "wiki-rim116"
+    ],
+    "note": "Block 2 IOC 15 May 2015. Block 0 was declared ready for service in 1992; Block 1A deployed 1999."
+   },
+   "unit_cost_usd": {
+    "value": 905330,
+    "unit": "USD",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "twz-navy-missile-costs-2020"
+    ],
+    "note": "FY2021 average across the variants ordered."
+   },
+   "status": "operational",
+   "carried_by": [
+    "US_CVN_FORD",
+    "US_CVN_NIMITZ",
+    "US_LHA_AMERICA",
+    "US_LHD_WASP",
+    "US_LPD_SANANTONIO",
+    "US_LSD_WHIDBEY",
+    "US_LCS_FREEDOM",
+    "US_LCS_INDEPENDENCE",
+    "US_DDG_BURKE_I",
+    "US_DDG_BURKE_IIA"
+   ],
+   "notes": "US-German inner-layer missile: a spinning 5-inch (6.25-inch on Block 2) airframe built from Sidewinder, Chaparral and Stinger components, fired at the last few kilometres of an anti-ship missile's flight. Raytheon says the Mk 49 and SeaRAM launchers are on more than 165 ships in 11 countries (the same page elsewhere says more than 100 ships), 'from fast patrol boats to aircraft carriers'. In US service the 21-round Mk 49 arms carriers, big-deck amphibious ships, LPD-17s, LSDs and Freedom-class LCS; SeaRAM (11 rounds, self-contained, drops into a Phalanx footprint) arms Independence-class LCS, later LCS and, from November 2015, the forward-deployed Arleigh Burke destroyers at Rota in place of one Phalanx (Wikipedia; Raytheon shows it aboard USS Porter) - so on US_DDG_BURKE_I/IIA it is a fit on a few hulls, not the class. Flight IIA examples confirmed: Roosevelt (DDG-80), Bulkeley (DDG-84) and Paul Ignatius (DDG-117), all Rota-based, each with the aft Phalanx replaced by SeaRAM (Wikipedia ship articles). Strengths for a simulator: fire-and-forget, no illuminator, fast reaction, salvo fire; Wikipedia cites a test hit rate above 95 percent. Weaknesses: short reach (one, at most two, engagement opportunities against a supersonic sea-skimmer), small warhead, dependence on the target's own emissions or IR signature, and a Mk 49 that is blind without the ship's sensors. Wikipedia records no specific combat engagement. Planned for the Constellation class (not in carried_by: no source opened here confirms it).",
+   "sources": [
+    "rtx-ram",
+    "rtx-searam",
+    "ds-rim116",
+    "wiki-rim116",
+    "wiki-mk41",
+    "twz-navy-missile-costs-2020",
+    "wiki-ddg80",
+    "wiki-ddg84",
+    "wiki-ddg117"
+   ]
+  },
+  {
+   "id": "US_SAM_PAC3",
+   "country": "US",
+   "category": "SAM_MEDIUM",
+   "designation": "PAC-3 MSE (Patriot Advanced Capability-3 Missile Segment Enhancement) - Aegis / Mk 41 VLS integration",
+   "nato_name": null,
+   "display_name": "PAC-3 MSE (Aegis integration, in development)",
+   "export_name": null,
+   "variants_note": "PAC-3 MSE is the US Army's current Patriot hit-to-kill interceptor (first deliveries October 2015, IOC 2016), with a larger dual-pulse motor and bigger folding fins than the original PAC-3 CRI. The naval programme integrates the unmodified MSE round with the Aegis combat system and the Mk 41 VLS; it is NOT in fleet service as of December 2026. The smaller PAC-3 CRI has been mentioned by Lockheed as a possible later quad-packable option; the Navy has taken no decision on it.",
+   "launch_platforms": [
+    "surface",
+    "coastal"
+   ],
+   "range_km": {
+    "value": 120,
+    "unit": "km",
+    "min": 60,
+    "max": 120,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-mim104",
+     "csis-mt-patriot"
+    ],
+    "note": "Wikipedia only (itself flagged as an estimate): about 120 km against aircraft and about 60 km against ballistic missiles. CSIS gives no number, saying only that MSE is meant to 'nearly double' PAC-3's range; Lockheed claims up to 50 percent more. For comparison designation-systems gives 20 km for the original PAC-3 (ERINT). Treat as a rough planning figure."
+   },
+   "min_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No reliable public figure. TWZ (2025) quotes Lockheed's Chris Mang that the missile can 'come out of the can and be on the deck in under a kilometer' - a statement about how quickly it descends to low altitude after launch, not a minimum engagement range."
+   },
+   "max_altitude_m": {
+    "value": 36000,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-mim104"
+    ],
+    "note": "Wikipedia variant table only."
+   },
+   "min_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No public figure."
+   },
+   "speed_mach": {
+    "value": 5,
+    "unit": "mach",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "ds-pac3"
+    ],
+    "note": "'Mach 5+' is quoted for the baseline PAC-3 (ERINT); no MSE figure appears in the sources opened. The MSE's dual-pulse motor should make it at least as fast."
+   },
+   "guidance": {
+    "midcourse": "inertial with command uplink from the fire-control system (Patriot radar in Army service; the Aegis weapon system in the naval configuration)",
+    "terminal": "ARH - Ka-band active radar seeker; hit-to-kill, steered in the endgame by forebody attitude-control motors as well as fins; no illuminator required",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Not public."
+    },
+    "datalink": true,
+    "salvo_cooperation": "none published",
+    "note": "The sources opened do not describe how the uplink is implemented on Aegis ships; Lockheed says only that it invested its own money to integrate the missile with Aegis and Mk 41 and that datalinks are a critical supply item."
+   },
+   "fire_control_radar": "US_RADAR_SPY1D",
+   "quad_packed": false,
+   "cells_per_round": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "twz-pac3-sm2-2025",
+     "wiki-mk41"
+    ],
+    "note": "Offered as a single round in any Mk 41 cell (Wikipedia lists it as a tactical-length load); the MSE is too large to quad-pack."
+   },
+   "warhead_kg": {
+    "value": null,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Hit-to-kill body-to-body impact with a small 'lethality enhancer' fragment charge; the enhancer mass is not given in the sources opened."
+   },
+   "warhead_type": "hit-to-kill (kinetic) with a small lethality-enhancer fragmentation charge",
+   "launch_weight_kg": {
+    "value": null,
+    "unit": "kg",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No MSE figure in the sources opened. The original PAC-3 is 312 kg (CSIS) to 320 kg (designation-systems); the MSE is heavier."
+   },
+   "length_m": {
+    "value": 5.3,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-mim104",
+     "ds-pac3"
+    ],
+    "note": "Wikipedia estimate for MSE; designation-systems gives 5.2 m for the original PAC-3."
+   },
+   "diameter_m": {
+    "value": 0.29,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-mim104"
+    ],
+    "note": "Wikipedia estimate for MSE (the original PAC-3 is 0.25 m)."
+   },
+   "ioc_year": {
+    "value": null,
+    "unit": "year",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No naval IOC: Aegis integration is under contract (April 2026) and has not been fielded. In Army service the MSE reached IOC in 2016 (CSIS: 'late 2016'; Wikipedia: August 2016)."
+   },
+   "army_ioc_year": {
+    "value": 2016,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "csis-mt-patriot",
+     "wiki-mim104"
+    ],
+    "note": "Army Patriot service, not naval."
+   },
+   "unit_cost_usd": {
+    "value": 4200000,
+    "unit": "USD",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "twz-pac3-sm2-2025",
+     "crs-rl33745-2026"
+    ],
+    "note": "About $4.2 million per round in the FY2025 request (TWZ); CRS cites a 2024 press figure of roughly $4 million."
+   },
+   "status": "in development",
+   "carried_by": [],
+   "notes": "Roster entry is accurate: this is a programme, not a fielded naval weapon. Timeline from the sources opened: February 2023, Lockheed Martin showed PAC-3 MSE fitted to the Mk 41 VLS and said it was spending about $100 million of its own money on Aegis integration; 20 May 2024, at White Sands Missile Range, an MSE launched from a containerised Mk 70 launcher under the Virtualized Aegis Weapon System destroyed a cruise-missile target - the first launch in that configuration (land test, no ship involved); April 2025, the Navy had not decided to buy but 'seemed to be tracking in that direction' (TWZ); 21 April 2026, the US government awarded Lockheed a contract for 'development, integration and testing of PAC-3 MSE into the Aegis Combat System', with Lockheed describing the Navy as joining the Army and 16 partner nations as a user. No shipboard firing, fielding date or ship list has been published in the sources opened, so carried_by is empty and the weapon should not be available to in-service 2026 ships except in a what-if scenario. Rationale (Lockheed's, so treat as advocacy): hit-to-kill lethality against ballistic, cruise and hypersonic missiles; fills the low-altitude, short-range, manoeuvring-target gap that the lofting SM-6 covers badly; replaces the ageing SM-2 at about the price of an SM-6; and draws on a production line running at about 600 rounds a year in 2025 and being expanded under very large 2025-2026 Army and multiyear contracts. Counter-points: one missile per cell against four ESSM; competition with Army and export demand for the same rounds; and Wikipedia relays reporting that Russian missiles given terminal manoeuvres in 2025 sharply reduced Patriot interception rates in Ukraine. Combat record of the round itself (land-based): Ukrainian Patriot batteries are credited with shooting down Kinzhal air-launched ballistic missiles from May 2023. Close-in agility claim (Lockheed via TWZ 2025): the round can be 'on the deck in under a kilometer' after leaving the launcher, credited to its attitude-control motors; no minimum engagement range is published.",
+   "sources": [
+    "lm-pac3-aegis-test-2024",
+    "lm-pac3-aegis-contract-2026",
+    "lm-news-pac3-listing",
+    "twz-pac3-sm2-2025",
+    "csis-mt-patriot",
+    "ds-pac3",
+    "wiki-mim104",
+    "wiki-mk41",
+    "crs-rl33745-2026"
+   ]
+  },
+  {
+   "id": "US_CIWS_PHALANX",
+   "country": "US",
+   "category": "CIWS",
+   "designation": "Mk 15 Phalanx Close-In Weapon System Block 1B (Baseline 2), 20 mm M61A1",
+   "nato_name": null,
+   "display_name": "Mk 15 Phalanx Block 1B CIWS",
+   "export_name": null,
+   "variants_note": "Block 0 (989 rounds, -10/+80 deg elevation), Block 1 (1,550 rounds, improved radar and elevation), Block 1A (new computer), Block 1B (first installed September 2000): adds a stabilised FLIR with automatic video tracker, longer Optimized Gun Barrels, the Mk 244 Enhanced Lethality Cartridge and a surface mode against boats, helicopters and slow aircraft. Block 1B Baseline 2 is a radar upgrade for detection and reliability, reported on all US Navy mounts by 2019. SeaRAM (see US_SAM_RAM) replaces the gun with an 11-round RAM launcher on the same mount; the Army's land-based version is used against rockets, artillery and mortars.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "calibre_mm": {
+    "value": 20,
+    "unit": "mm",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-phalanx",
+     "wiki-phalanx"
+    ],
+    "note": "20 x 102 mm."
+   },
+   "barrels": {
+    "value": 6,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "wiki-phalanx",
+     "navweaps-phalanx"
+    ],
+    "note": "M61A1 six-barrel rotary cannon; Block 1B barrels are about 1.98 m (78 in) long against 1.52 m on earlier blocks."
+   },
+   "rate_of_fire_rpm": {
+    "value": 4500,
+    "unit": "rpm",
+    "min": 3000,
+    "max": 4500,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-phalanx",
+     "rtx-phalanx",
+     "wiki-phalanx"
+    ],
+    "note": "Selectable 3,000 or 4,500 rounds per minute (Raytheon: '3,000 to 4,500')."
+   },
+   "muzzle_velocity_ms": {
+    "value": 1100,
+    "unit": "m/s",
+    "min": 1100,
+    "max": 1113,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-phalanx",
+     "navweaps-phalanx"
+    ],
+    "note": "Wikipedia 1,100 m/s; NavWeaps 1,113 m/s for the Mk 149 APDS round. No figure published for the heavier Mk 244 ELC."
+   },
+   "range_km": {
+    "value": 1.49,
+    "unit": "km",
+    "min": 1.49,
+    "max": 5.5,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-phalanx",
+     "wiki-phalanx"
+    ],
+    "note": "Maximum effective range against anti-ship missiles: 1,625 yd (about 1,490 m). Maximum ballistic range is 5,500 m. Wikipedia's text elsewhere loosely describes the effective range as 'about 1 to 5 nautical miles'; the 1.49 km figure is the one both references tabulate."
+   },
+   "max_range_km": {
+    "value": 5.5,
+    "unit": "km",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-phalanx",
+     "wiki-phalanx"
+    ],
+    "note": "6,000 yd at 45 degrees elevation - ballistic, not effective."
+   },
+   "magazine_rounds": {
+    "value": 1550,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-phalanx",
+     "wiki-phalanx"
+    ],
+    "note": "On-mount drum, Block 1 onward. At 4,500 rpm that is about 20 seconds of fire in total; reload takes under five minutes with a pre-loaded cassette (NavWeaps)."
+   },
+   "elevation_deg": "-25 / +85 (Block 1B)",
+   "mount_weight_kg": {
+    "value": 6120,
+    "unit": "kg",
+    "min": 5700,
+    "max": 6120,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-phalanx",
+     "wiki-phalanx"
+    ],
+    "note": "NavWeaps: 13,600 lb (6,120 kg) for later models; Wikipedia: 5,700 kg for early models."
+   },
+   "guidance": {
+    "midcourse": "n/a",
+    "terminal": "self-contained closed-loop gun system: Ku-band search radar (digital MTI) and Ku-band pulse-Doppler monopulse track radar on the mount track both the target and the outgoing rounds; Block 1B adds FLIR and video tracking",
+    "datalink": false,
+    "note": "Performs search, detection, threat evaluation, tracking, engagement and kill assessment autonomously (Raytheon). It has no IFF: in automatic mode it engages anything that meets its closing-speed and geometry criteria."
+   },
+   "ammunition": "Mk 244 Mod 0 Enhanced Lethality Cartridge (tungsten APDS, 0.15 kg); earlier Mk 149 APDS",
+   "ioc_year": {
+    "value": 2000,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-phalanx"
+    ],
+    "note": "Block 1B: service evaluation aboard USS Underwood in 1999, first operational installation USS Taylor, September 2000."
+   },
+   "status": "operational",
+   "carried_by": [
+    "US_CVN_FORD",
+    "US_CVN_NIMITZ",
+    "US_LHA_AMERICA",
+    "US_LHD_WASP",
+    "US_LSD_WHIDBEY",
+    "US_CG_TICONDEROGA",
+    "US_DDG_BURKE_I",
+    "US_DDG_BURKE_IIA",
+    "US_DDG_BURKE_III"
+   ],
+   "notes": "The last-ditch gun layer. Raytheon says it is on all US Navy surface combatant classes and with 24 allied navies; Wikipedia notes the exceptions are the Zumwalt class and the San Antonio-class LPDs. Mount counts per ship are in the platform entries. For a simulator the important limits are: about 1.5 km effective range, so a supersonic sea-skimmer is inside the envelope for only a second or two and wreckage of a missile killed that close can still strike the ship; one target at a time per mount; roughly 20 seconds of ammunition before a multi-minute reload; and no IFF. NavWeaps notes the Mk 244 round's different centre of gravity can cause feed jams unless the feed is modified. Operational record: in January 2024 USS Gravely's Phalanx destroyed a Houthi anti-ship cruise missile that had come within about a mile of the ship - the first such at-sea kill (Raytheon, Wikipedia); USS Stark's mount was in standby and never fired when two Exocets hit her in May 1987; in February 1991 USS Jarrett's Phalanx, in automatic, fired on chaff launched by USS Missouri and put four rounds into the battleship; in 1996 the Japanese destroyer Yugiri shot down a US A-6 towing a target; and Wikipedia lists a 1989 incident in which rounds from USS El Paso's mount struck USS Iwo Jima, killing an officer. Block 1B's FLIR also lets the mount engage small boats, helicopters and drones and cue RAM.",
+   "sources": [
+    "navweaps-phalanx",
+    "rtx-phalanx",
+    "wiki-phalanx"
+   ]
+  },
+  {
+   "id": "US_GUN_MK45",
+   "country": "US",
+   "category": "GUN",
+   "designation": "5-inch/62-calibre Mk 45 Mod 4 (Mk 36 gun)",
+   "nato_name": null,
+   "display_name": "Mk 45 Mod 4 5-inch/62 gun",
+   "export_name": null,
+   "variants_note": "Mod 4 (designed 1995, in service 2000) has the 62-calibre barrel (7.874 m) and a faceted reduced-signature gun shield. It was first fitted to USS Winston S. Churchill (DDG-81) and arms DDG-81 onward; DDG-51 to DDG-80 carry the 54-calibre Mk 45 Mod 2, and Ticonderoga-class cruisers carried Mod 2, with CG-52-73 receiving Mod 4 only when put through cruiser modernisation (Wikipedia); NavWeaps names Cowpens (CG-63, first) and Gettysburg (CG-64) and does not confirm the other hulls. Figures below are for Mod 4.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "calibre_mm": {
+    "value": 127,
+    "unit": "mm",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk45-mod4",
+     "wiki-mk45"
+    ]
+   },
+   "barrels": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk45-mod4"
+    ]
+   },
+   "rate_of_fire_rpm": {
+    "value": 20,
+    "unit": "rpm",
+    "min": 16,
+    "max": 20,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk45-mod4",
+     "wiki-mk45"
+    ],
+    "note": "16-20 rounds per minute with conventional ammunition."
+   },
+   "muzzle_velocity_ms": {
+    "value": 831,
+    "unit": "m/s",
+    "min": 760,
+    "max": 1052,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk45-mod4",
+     "wiki-mk45"
+    ],
+    "note": "Mk 80 HE projectile with the standard Mk 67 charge: 831 m/s. NavWeaps gives 1,052 m/s with the high-energy EX-175 charge; Wikipedia's 760 m/s is the 54-calibre Mod 2."
+   },
+   "range_km": {
+    "value": 23.7,
+    "unit": "km",
+    "min": 23.7,
+    "max": 38.4,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk45-mod4",
+     "wiki-mk45"
+    ],
+    "note": "Surface/shore fire, conventional ammunition with the Mk 67 charge at 47 degrees: 25,880 yd (23.66 km). Wikipedia quotes an 'effective range' of 20 nmi (37 km) for Mod 4, which matches NavWeaps' 36.6-38.4 km for the high-energy EX-175 charge rather than standard fleet ammunition. No anti-air effective range or ceiling is published in the sources opened."
+   },
+   "shell_weight_kg": {
+    "value": 31.75,
+    "unit": "kg",
+    "min": 30.7,
+    "max": 31.75,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-mk45",
+     "navweaps-mk45-mod4"
+    ],
+    "note": "Conventional projectile about 70 lb; NavWeaps lists 30.7 kg (Mk 80 HE-PD) to 31.6 kg (Mk 116 HE-VT)."
+   },
+   "magazine_rounds": {
+    "value": 680,
+    "unit": "count",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk45-mod4"
+    ],
+    "note": "Arleigh Burke magazine capacity per gun, conventional rounds. The loader drum holds 20 ready rounds."
+   },
+   "mount_weight_kg": {
+    "value": 22886,
+    "unit": "kg",
+    "confidence": "medium",
+    "estimate": true,
+    "sources": [
+     "navweaps-mk45-mod4"
+    ],
+    "note": "NavWeaps estimate, without lower hoist (24,674 kg with four-flight lower hoist)."
+   },
+   "guidance": {
+    "midcourse": "n/a",
+    "terminal": "unguided ballistic projectiles (point-detonating, variable-time/controlled-variable-time proximity, infrared-fuzed, illumination, ICM); directed by the Mk 34 Gun Weapon System on Aegis destroyers (Mk 86 GFCS on older ships)",
+    "datalink": false,
+    "note": "No guided round is in service: ERGM was cancelled in March 2008 after failed tests, BTERM likewise, and the Navy's Hypervelocity Projectile effort was reported cancelled in 2021."
+   },
+   "ioc_year": {
+    "value": 2000,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk45-mod4"
+    ],
+    "note": "Mod 4. Designed 1995."
+   },
+   "status": "operational",
+   "carried_by": [
+    "US_DDG_BURKE_IIA",
+    "US_DDG_BURKE_III",
+    "US_CG_TICONDEROGA"
+   ],
+   "notes": "The standard US medium-calibre gun on Arleigh Burke destroyers and Ticonderoga cruisers (mount counts are in the platform entries). Primary roles are surface action and naval gunfire support; it is also a legitimate anti-air weapon with proximity-fuzed ammunition, and Wikipedia records US destroyers using their Mk 45s against one-way attack drones in the Red Sea in 2024-2025 - a cheap alternative to missiles against slow targets. At 16-20 rounds a minute and with a 20-round ready drum it is not a credible defence against fast anti-ship missiles. US_DDG_BURKE_I (DDG-51 to 78) and the first two Flight IIA ships (DDG-79, 80) have the shorter 54-calibre Mod 2 (Wikipedia: 'DDG 81-112: Mod 4'): same rate of fire, lower muzzle velocity and about 13 nmi (24 km) range per Wikipedia. US_DDG_BURKE_I is therefore not in carried_by for this Mod 4 entry; no separate Mod 2 entry exists in this file, so treat Flight I/II ships as carrying a 5-inch/54 with the Mod 2 figures given here. US_CG_TICONDEROGA stays in carried_by only for modernised CG-52-73 ships; of the five cruisers Wikipedia lists as active in September 2026 (CG-59, 62, 64, 65, 71) only Gettysburg is confirmed by NavWeaps as a Mod 4 ship. Hypervelocity Projectile: USS Dewey fired 20 HVP rounds from a standard Mk 45 in 2018 (quoted at about Mach 3, 18 kg launch package); the Navy programme was reported cancelled in June 2021, but the Army awarded BAE a production and integration contract in December 2024 that includes Navy systems, and Wikipedia says developmental testing resumed in 2024 - treat HVP as not fielded in 2026.",
+   "sources": [
+    "navweaps-mk45-mod4",
+    "wiki-mk45",
+    "wiki-ticonderoga-class"
+   ]
+  },
+  {
+   "id": "US_GUN_MK110",
+   "country": "US",
+   "category": "GUN",
+   "designation": "Mk 110 Mod 0 57 mm/70 (BAE Systems Bofors 57 Mk 3)",
+   "nato_name": null,
+   "display_name": "Mk 110 57 mm gun",
+   "export_name": "Bofors 57 Mk 3",
+   "variants_note": "US designation of the Bofors 57 mm Mk 3 (in service 1998); accepted by the Coast Guard as Mk 110 Mod 0 in September 2004, first shipboard firing aboard USCGC Bertholf on 11 February 2008. Ammunition: Mk 295 Mod 0 3P (pre-fragmented, programmable, proximity-fuzed, six modes). Guided rounds in development, not confirmed fielded: Mk 332 HE-4G (ALaMO programme, critical design review 2017), BAE's ORKA (Mk 295 Mod 1), and a Northrop Grumman self-guided shell contracted in October 2023.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "calibre_mm": {
+    "value": 57,
+    "unit": "mm",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-57mm-mk110",
+     "wiki-bofors57"
+    ]
+   },
+   "barrels": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "wiki-bofors57"
+    ]
+   },
+   "rate_of_fire_rpm": {
+    "value": 220,
+    "unit": "rpm",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "bae-57mm-mk110",
+     "navweaps-57mm-mk110",
+     "wiki-bofors57"
+    ],
+    "note": "'Up to 220 rounds per minute' (BAE)."
+   },
+   "muzzle_velocity_ms": {
+    "value": 1035,
+    "unit": "m/s",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-57mm-mk110",
+     "wiki-bofors57"
+    ],
+    "note": "3P / HE round. 1,025 m/s for older PFHE, 950 m/s for HCER."
+   },
+   "range_km": {
+    "value": 8.5,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-bofors57"
+    ],
+    "note": "Effective range with the HE round against surface targets, Wikipedia only. BAE gives no figure, describing the gun as covering the 'close-to-medium range engagement zone'. Effective range against air targets is shorter and unpublished; NavWeaps gives an anti-aircraft ceiling of 7,600 m with proximity-fuzed ammunition."
+   },
+   "max_range_km": {
+    "value": 17,
+    "unit": "km",
+    "min": 13.8,
+    "max": 17,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-57mm-mk110",
+     "wiki-bofors57"
+    ],
+    "note": "Ballistic maximum at 45 degrees: 17,000 m (NavWeaps attributes this to the HCER round and gives 13,800 m for HE; Wikipedia gives 17,000 m for HE)."
+   },
+   "aa_ceiling_m": {
+    "value": 7600,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-57mm-mk110"
+    ],
+    "note": "With PFHE in proximity mode."
+   },
+   "shell_weight_kg": {
+    "value": 2.4,
+    "unit": "kg",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-57mm-mk110",
+     "wiki-bofors57"
+    ],
+    "note": "3P projectile; complete round 6.1 kg."
+   },
+   "ready_rounds": {
+    "value": 120,
+    "unit": "count",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-57mm-mk110",
+     "wiki-bofors57"
+    ],
+    "note": "120 ready rounds in the mount's dual magazines plus up to 40 in the hoists; the Mk 3 mounting can hold 1,000 rounds. Figures are for the Mk 3 generally; US ship magazine stowage is not published in the sources opened."
+   },
+   "mount_weight_kg": {
+    "value": 7500,
+    "unit": "kg",
+    "min": 7500,
+    "max": 14000,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-57mm-mk110",
+     "wiki-bofors57"
+    ],
+    "note": "Without ammunition; 14,000 kg with 1,000 rounds."
+   },
+   "elevation_deg": "-10 / +77",
+   "guidance": {
+    "midcourse": "n/a",
+    "terminal": "unguided 3P programmable ammunition (proximity, time/air-burst, impact and armour-piercing modes set at the moment of firing from fire-control data); muzzle-velocity radar on the mount",
+    "datalink": false,
+    "note": "Fire control comes from the ship's combat system and its radar/EO director, not from the mount."
+   },
+   "ioc_year": {
+    "value": 2008,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-57mm-mk110"
+    ],
+    "note": "First shipboard firing in US service (USCGC Bertholf, February 2008); Mk 110 Mod 0 accepted September 2004."
+   },
+   "status": "operational",
+   "carried_by": [
+    "US_LCS_FREEDOM",
+    "US_LCS_INDEPENDENCE",
+    "US_FFG_CONSTELLATION"
+   ],
+   "notes": "Main gun of both littoral combat ship variants (one each), the Coast Guard's Legend- and Heritage-class cutters, and the planned gun of the Constellation-class frigate (NavWeaps lists the class; the programme was cut on 25 November 2025 to the first two ships, FFG-62 under construction with commissioning planned for 2029 and FFG-63 awarded, so none is in service in 2026 - Wikipedia). Its value is rate of fire and the 3P round: each shell carries thousands of tungsten pellets and can be set for proximity or air-burst against missiles, aircraft, UAVs and boat swarms, with two ammunition types selectable instantly from the dual feed. It is the LCS's only gun defence beyond 30 mm range and a useful counter to small craft and drones, but a light shell (2.4 kg) with little effect on larger warships or shore targets. The Navy originally chose it as the close-in gun for DDG-1000 and then replaced it there with 30 mm Mk 46 mounts in 2014. Wikipedia notes six Freedom-class and two Independence-class ships carrying it have already been retired.",
+   "sources": [
+    "bae-57mm-mk110",
+    "navweaps-57mm-mk110",
+    "wiki-bofors57",
+    "wiki-constellation-class"
+   ]
+  },
+  {
+   "id": "US_GUN_MK38",
+   "country": "US",
+   "category": "GUN",
+   "designation": "Mk 38 Mod 2/3 25 mm Machine Gun System (M242 Bushmaster); Mk 38 Mod 4 and Mk 46 Mod 2 30 mm Gun Weapon System (Mk 44 Bushmaster II)",
+   "nato_name": null,
+   "display_name": "Mk 38 25 mm / Mk 46 30 mm gun systems",
+   "export_name": null,
+   "variants_note": "Mk 38 Mod 1 (1988): manually trained, unstabilised 25 mm M242 on the Mk 88 mount. Mod 2 (from 2004-06): remotely operated, stabilised, with EO/IR sight, laser rangefinder and auto-tracker, two selectable ammunition types; about three times the hit probability of Mod 1. Mod 3: separate 330-degree surveillance sensor, new console, optional coaxial 7.62 mm chain gun, 168 ready rounds. Mod 4: 30 mm Mk 44 Bushmaster II in place of the 25 mm, developed against unmanned aerial systems and fast unmanned surface craft, IOC planned FY2022 on Aegis Baseline 9 destroyers. Mk 46 GWS: a separate enclosed, stabilised 30 mm turret (FLIR, low-light TV, laser rangefinder; 400 rounds in two 200-round feeds), in service from 2004 on the San Antonio class, in the LCS surface-warfare package, and as two Mk 46 Mod 2 mounts on each Zumwalt. The top-level datums are for the 25 mm Mk 38 Mod 2/3; the 30 mm figures are under mk46_30mm.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "calibre_mm": {
+    "value": 25,
+    "unit": "mm",
+    "min": 25,
+    "max": 30,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk38",
+     "wiki-mk38"
+    ],
+    "note": "25 x 137 mm (Mk 38 Mod 1-3). Mk 38 Mod 4 and Mk 46 are 30 x 173 mm - see mk46_30mm."
+   },
+   "barrels": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk38"
+    ],
+    "note": "Single-barrel chain gun."
+   },
+   "rate_of_fire_rpm": {
+    "value": 180,
+    "unit": "rpm",
+    "min": 175,
+    "max": 200,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk38",
+     "wiki-mk38"
+    ],
+    "note": "NavWeaps 175-200 rpm cyclic; Wikipedia 'up to 180', about 200 at high rate."
+   },
+   "muzzle_velocity_ms": {
+    "value": 1100,
+    "unit": "m/s",
+    "min": 1100,
+    "max": 1345,
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk38",
+     "wiki-mk38"
+    ],
+    "note": "HEI-T 1,100 m/s; APDS-T 1,345 m/s."
+   },
+   "range_km": {
+    "value": 2.5,
+    "unit": "km",
+    "min": 2.46,
+    "max": 2.5,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk38",
+     "wiki-mk38"
+    ],
+    "note": "Effective range against small surface craft: 2,457 m (NavWeaps) / 2,500 m (Wikipedia). Maximum ballistic range 6,800 m."
+   },
+   "max_range_km": {
+    "value": 6.8,
+    "unit": "km",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk38",
+     "wiki-mk38"
+    ]
+   },
+   "ready_rounds": {
+    "value": 168,
+    "unit": "count",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk38"
+    ],
+    "note": "Mk 38 Mod 3 on-mount. Mod 1 carried 150 linked rounds."
+   },
+   "elevation_deg": "-20 / +55 (Mk 88 mounting, Mod 1); not published for Mod 2/3 (NavWeaps lists N/A)",
+   "mk46_30mm": {
+    "calibre_mm": {
+     "value": 30,
+     "unit": "mm",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "navweaps-mk46-30mm",
+      "wiki-mk44"
+     ],
+     "note": "30 x 173 mm Mk 44 Bushmaster II."
+    },
+    "rate_of_fire_rpm": {
+     "value": 200,
+     "unit": "rpm",
+     "min": 200,
+     "max": 250,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "wiki-mk44",
+      "navweaps-mk46-30mm"
+     ],
+     "note": "Wikipedia: fires at 200 rpm (100/200 selectable); NavWeaps: 250 rpm cyclic."
+    },
+    "muzzle_velocity_ms": {
+     "value": 1080,
+     "unit": "m/s",
+     "min": 1080,
+     "max": 1385,
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "navweaps-mk46-30mm",
+      "wiki-mk44"
+     ],
+     "note": "HEI-T 1,080 m/s; APFSDS-T 1,385 m/s."
+    },
+    "range_km": {
+     "value": 2.0,
+     "unit": "km",
+     "min": 2.0,
+     "max": 5.1,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navweaps-mk46-30mm",
+      "wiki-mk44"
+     ],
+     "note": "Effective range about 2,000 m with full-calibre HE or AP rounds (both sources); NavWeaps gives 4,000 m maximum. Wikipedia's infobox separately quotes 5,100 m for 'naval application', which is not reconciled with the 2,000 m figure."
+    },
+    "ready_rounds": {
+     "value": 400,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "navweaps-mk46-30mm",
+      "wiki-mk44"
+     ],
+     "note": "Two 200-round feeds."
+    },
+    "in_service_year": {
+     "value": 2004,
+     "unit": "year",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "navweaps-mk46-30mm"
+     ]
+    }
+   },
+   "guidance": {
+    "midcourse": "n/a",
+    "terminal": "unguided; Mk 38 Mod 2/3/4 and Mk 46 are remotely operated and gyro-stabilised with on-mount EO/IR sight, laser rangefinder and auto-tracker",
+    "datalink": false,
+    "note": "Line-of-sight optical fire control only; no radar director."
+   },
+   "ioc_year": {
+    "value": 1988,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-mk38",
+     "wiki-mk38"
+    ],
+    "note": "Mk 38 Mod 1 naval service entry. Mod 2 contract June 2004; Mk 46 in service 2004; Mod 4 IOC planned FY2022."
+   },
+   "status": "operational",
+   "carried_by": [
+    "US_CVN_FORD",
+    "US_CVN_NIMITZ",
+    "US_LHA_AMERICA",
+    "US_LHD_WASP",
+    "US_LSD_WHIDBEY",
+    "US_CG_TICONDEROGA",
+    "US_DDG_BURKE_I",
+    "US_DDG_BURKE_IIA",
+    "US_DDG_BURKE_III",
+    "US_LPD_SANANTONIO",
+    "US_DDG_ZUMWALT",
+    "US_LCS_FREEDOM",
+    "US_LCS_INDEPENDENCE"
+   ],
+   "notes": "The roster groups two different small-calibre systems under one id; both exist and both are in service. They are force-protection weapons against small boats, unmanned surface vessels and, at short range, helicopters and drones - not anti-missile guns. The Mk 38's 55-degree maximum elevation limits its use against air targets (Wikipedia); Mod 4's move to 30 mm was explicitly driven by the UAS and fast-USV threat. Mount counts are in the platform entries. Mk 38 is on carriers, big-deck amphibious ships, LSDs, cruisers and destroyers; the Mk 46 30 mm turret is the fitted gun of the San Antonio class, is carried by both LCS variants only when the surface-warfare mission package is embarked, and is the only gun armament left on the Zumwalt class (two Mk 46 Mod 2, which replaced the planned 57 mm Mk 110 in 2014). Effective reach is about 2-2.5 km. A laser-equipped Mk 38 Mod 2 'Tactical Laser System' variant was trialled against surface and air targets including UAVs. Elevation: NavWeaps gives -20/+55 degrees for the Mk 88 mounting only and 'N/A' for the stabilised mounts; the earlier '-15 / +55' had no source and has been removed. The 55-degree maximum (Wikipedia) is used here for Mod 2/3 as an unverified assumption.",
+   "sources": [
+    "navweaps-mk38",
+    "navweaps-mk46-30mm",
+    "navweaps-57mm-mk110",
+    "wiki-mk38",
+    "wiki-mk44",
+    "wiki-zumwalt-class"
+   ]
+  },
+  {
+   "id": "US_GUN_AGS",
+   "country": "US",
+   "category": "GUN",
+   "designation": "155 mm/62 Mk 51 Advanced Gun System (AGS)",
+   "nato_name": null,
+   "display_name": "155 mm Advanced Gun System (inoperative; being removed)",
+   "export_name": null,
+   "variants_note": "Built only for the three Zumwalt-class destroyers (two mounts each). Designed solely around the rocket-assisted, GPS-guided Long Range Land Attack Projectile (LRLAP); it cannot fire standard 155 mm ammunition. A lighter AGS-L for DDG-51 Flight III was proposed and never built.",
+   "launch_platforms": [
+    "surface"
+   ],
+   "calibre_mm": {
+    "value": 155,
+    "unit": "mm",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-ags",
+     "wiki-ags"
+    ]
+   },
+   "barrels": {
+    "value": 1,
+    "unit": "count",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-ags"
+    ],
+    "note": "One water-cooled barrel per mount, 9.61 m bore length."
+   },
+   "rate_of_fire_rpm": {
+    "value": 10,
+    "unit": "rpm",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "navweaps-ags",
+     "wiki-ags"
+    ],
+    "note": "Derated from 12 rpm in 2005."
+   },
+   "muzzle_velocity_ms": {
+    "value": 825,
+    "unit": "m/s",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-ags"
+    ]
+   },
+   "range_km": {
+    "value": 150,
+    "unit": "km",
+    "min": 150,
+    "max": 180,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-ags",
+     "navweaps-ags"
+    ],
+    "note": "Design range with LRLAP against fixed land targets: Wikipedia 83 nmi (150 km); NavWeaps about 100 nm (180 km). Academic: no LRLAP rounds exist, so effective range today is zero."
+   },
+   "shell_weight_kg": {
+    "value": 102,
+    "unit": "kg",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-ags"
+    ],
+    "note": "LRLAP, about 225 lb."
+   },
+   "magazine_rounds": {
+    "value": 335,
+    "unit": "count",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "navweaps-ags",
+     "wiki-ags"
+    ],
+    "note": "About 335 rounds per gun in the automated magazine (NavWeaps; Wikipedia says 'more than 300'), plus a 320-round auxiliary store. None were ever stocked for service."
+   },
+   "mount_weight_kg": {
+    "value": 106000,
+    "unit": "kg",
+    "min": 94000,
+    "max": 106000,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "navweaps-ags",
+     "wiki-ags"
+    ],
+    "note": "NavWeaps: 104 tons (106 t); Wikipedia: 104 short tons (94 t)."
+   },
+   "guidance": {
+    "midcourse": "LRLAP: GPS/inertial guided, rocket-assisted projectile",
+    "terminal": "GPS/INS to fixed coordinates; no seeker, no capability against moving ships or air targets",
+    "datalink": false,
+    "note": "Land-attack fire-support weapon by design."
+   },
+   "ioc_year": {
+    "value": null,
+    "unit": "year",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Never operational: the lead ship commissioned in 2016 and LRLAP procurement was halted that November before any combat load was bought."
+   },
+   "status": "retired",
+   "carried_by": [
+    "US_DDG_ZUMWALT"
+   ],
+   "notes": "Roster description is correct, with a qualification: 'removed from Zumwalt' is true of the lead ship; it is in the weapons list as a dead system and should have zero combat value in any 2026 scenario. History: the Navy stopped buying LRLAP in November 2016 when the projected unit price reached at least $800,000 (CRS; $800,000 to $1 million elsewhere, against a 2004 goal of $35,000) after the class was cut from 32 ships to three; no replacement round was funded, so the guns have never had ammunition, and in December 2017 the class's mission was changed from fire support to surface strike. Under the Conventional Prompt Strike conversion, large-diameter launch tubes replace the guns: four tubes of three missiles, 12 per ship. Sources differ on how much is removed - CRS (December 2025) still describes one AGS and its below-deck equipment being removed per ship, while Maritime Executive (December 2024), citing aerial photographs, reports both mounts gone from USS Zumwalt at Ingalls. For DDG-1001 Michael Monsoor, CRS cites a modernisation period for the CPS installation planned from mid-2026, and for DDG-1002 Lyndon B. Johnson a modification starting in 2026 before a late-2026 delivery; the sources opened do not confirm whether their guns had actually been lifted out by December 2026, so those two ships may still show inert AGS mounts. See US_HGV_CPS for the replacement.",
+   "sources": [
+    "navweaps-ags",
+    "wiki-ags",
+    "wiki-zumwalt-class",
+    "crs-rl32109-2025",
+    "maritimeexec-zumwalt-guns-2024"
+   ]
+  },
+  {
+   "id": "US_AAM_AIM120",
+   "country": "US",
+   "category": "AAM",
+   "designation": "AIM-120C-7 / AIM-120D (D-3) AMRAAM",
+   "nato_name": null,
+   "display_name": "AIM-120C-7 / D AMRAAM",
+   "export_name": "AIM-120C-8 (export-standard counterpart of the D-3 hardware refresh)",
+   "variants_note": "C-5 introduced the longer 'boost-only' motor and shortened control section; C-7 (development from 1998, fielded from about 2006) added an upgraded seeker, better ECCM and more range. AIM-120D (originally C-8; IOC 2015): two-way datalink, GPS-aided inertial unit, expanded no-escape zone, improved high-off-boresight capability and about 50 percent more range than C-7. D-3 and the export C-8 embody the Form, Fit, Function Refresh (F3R: 15 new circuit cards in the guidance section); all production since April 2023 is D-3 or C-8. A possible AIM-120E has been hinted at in contract language but not confirmed. Successors/complements: AIM-260 JATM (US_AAM_AIM260) and the very-long-range AIM-174B (US_AAM_AIM174).",
+   "launch_platforms": [
+    "air"
+   ],
+   "range_km": {
+    "value": 160,
+    "unit": "km",
+    "min": 130,
+    "max": 180,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "wiki-aim120",
+     "ds-aim120"
+    ],
+    "note": "AIM-120D. Not officially published. Wikipedia's infobox gives 70-86 nmi (130-160 km) and its text 'about 100 miles (160 km), possibly 112 miles (180 km)'; designation-systems says about 50 percent more than the C-7. These are maximum kinematic ranges for a high, fast launch against a co-operative head-on target; no-escape range is a fraction of this. See range_km_c7."
+   },
+   "range_km_c7": {
+    "value": 105,
+    "unit": "km",
+    "min": 90,
+    "max": 105,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "ds-aim120",
+     "wiki-aim120"
+    ],
+    "note": "AIM-120C-5/C-7. Designation-systems: 'more than 105 km (65 miles)' for C-5 (and it labels its ranges rough estimates); Wikipedia infobox: 49 nmi (90 km) for the C series. The longest recorded combat kill is about 45 km (Turkish F-16s, AIM-120C-7, 2020)."
+   },
+   "min_range_km": {
+    "value": 2,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "ds-aim120"
+    ],
+    "note": "About 2 km quoted for the original AIM-120A."
+   },
+   "max_altitude_m": {
+    "value": null,
+    "unit": "m",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable in the SAM sense; no published engagement ceiling."
+   },
+   "speed_mach": {
+    "value": 4,
+    "unit": "mach",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-aim120",
+     "ds-aim120"
+    ],
+    "note": "Mach 4 in both references; peak speed depends on launch speed and altitude."
+   },
+   "guidance": {
+    "midcourse": "inertial with datalink updates from the launch aircraft's radar (two-way datalink and GPS-aided inertial unit on AIM-120D, allowing third-party updates)",
+    "terminal": "ARH - active radar seeker (fire-and-forget once the seeker is active)",
+    "seeker_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "Not public."
+    },
+    "datalink": true,
+    "salvo_cooperation": "none published",
+    "note": "No illumination needed from the launch aircraft in the terminal phase; several missiles can be supported against several targets at once, limited by the fighter radar's track capacity."
+   },
+   "fire_control_radar": "US_RADAR_APG79",
+   "quad_packed": false,
+   "warhead_kg": {
+    "value": 20,
+    "unit": "kg",
+    "min": 18,
+    "max": 20,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-aim120",
+     "ds-aim120"
+    ],
+    "note": "Wikipedia: 44 lb (20 kg) for C-5/6/7; designation-systems: 18 kg (40 lb) WDU-41/B from C-4 onward (earlier A/B: 23 kg WDU-33/B)."
+   },
+   "warhead_type": "WDU-41/B high-explosive blast-fragmentation, FZU-49 proximity fuze",
+   "launch_weight_kg": {
+    "value": 161.5,
+    "unit": "kg",
+    "min": 157,
+    "max": 161.5,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-aim120",
+     "ds-aim120"
+    ],
+    "note": "Wikipedia 356 lb (161.5 kg) for C-5/6/7; designation-systems 157 kg for A/B."
+   },
+   "length_m": {
+    "value": 3.65,
+    "unit": "m",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "wiki-aim120",
+     "ds-aim120"
+    ],
+    "note": "3.65-3.66 m (12 ft)."
+   },
+   "diameter_m": {
+    "value": 0.178,
+    "unit": "m",
+    "confidence": "high",
+    "estimate": false,
+    "sources": [
+     "wiki-aim120",
+     "ds-aim120"
+    ]
+   },
+   "wingspan_m": {
+    "value": 0.447,
+    "unit": "m",
+    "min": 0.447,
+    "max": 0.484,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "ds-aim120",
+     "wiki-aim120"
+    ],
+    "note": "Clipped C-series surfaces: 44.7 cm (designation-systems); Wikipedia gives 48.4 cm."
+   },
+   "ioc_year": {
+    "value": 2015,
+    "unit": "year",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-aim120",
+     "ds-aim120"
+    ],
+    "note": "AIM-120D IOC 2015 (Wikipedia). AIM-120A IOC September 1991; C-7 was beginning to be fielded in early 2006 (designation-systems)."
+   },
+   "status": "operational",
+   "carried_by": [
+    "US_FTR_FA18E",
+    "US_EW_EA18G",
+    "US_FTR_F35C",
+    "US_FTR_F35B",
+    "US_FTR_F15E"
+   ],
+   "notes": "The standard US beyond-visual-range air-to-air missile and the main air-to-air weapon of carrier air wings. Raytheon lists it on the F-15, F-16, F/A-18 Super Hornet, F-22 and all F-35 variants (it calls AMRAAM the only radar-guided air-to-air missile cleared on the F-35), procured by more than 40 countries, with more than 6,000 test shots; the clipped surfaces of the C series are what allow internal carriage (six in an F-22). The EA-18G is included on the strength of Wikipedia naming the Growler and F-35 as integration platforms for Australia's AIM-120D purchase. Employment: launched on the fighter's radar track (AN/APG-79 on Super Hornet/Growler, AN/APG-81 on F-35), guided inertially with datalink updates, autonomous once its seeker goes active - so the shooter can turn away, and with the D's two-way link another platform can supply updates. Wikipedia credits AMRAAM with 16 air-to-air kills, including a US Navy Super Hornet's shoot-down of a Syrian Su-22 in June 2017. Limitations for a simulator: published maximum ranges are far beyond the no-escape zone against a manoeuvring fighter, and the warhead is only about 20 kg; AIM-260 and AIM-174B are the longer-ranged follow-ons. A 2025 report says Raytheon has increased AMRAAM range 'significantly', mostly through software, on the latest standard (reference title seen via Wikipedia; no figure). The surface-launched AMRAAM-ER used with NASAMS is a different, larger-motor round.",
+   "sources": [
+    "rtx-amraam",
+    "wiki-aim120",
+    "ds-aim120"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "csis-mt-sm2",
+   "title": "Standard Missile-2 Block II/III",
+   "publisher": "CSIS Missile Threat",
+   "url": "https://missilethreat.csis.org/defsys/sm-2/",
+   "published": "2021-06-24",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "csis-mt-sm6",
+   "title": "Standard Missile-6 (SM-6)",
+   "publisher": "CSIS Missile Threat",
+   "url": "https://missilethreat.csis.org/defsys/sm-6/",
+   "published": "2026-01-28",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "csis-mt-sm3",
+   "title": "Standard Missile-3 (SM-3)",
+   "publisher": "CSIS Missile Threat",
+   "url": "https://missilethreat.csis.org/defsys/sm-3/",
+   "published": "2023-03-09",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "csis-mt-essm",
+   "title": "Evolved Seasparrow Missile (ESSM)",
+   "publisher": "CSIS Missile Threat",
+   "url": "https://missilethreat.csis.org/defsys/evolved-seasparrow-missile-essm/",
+   "published": "2023-03-03",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "csis-mt-patriot",
+   "title": "Patriot",
+   "publisher": "CSIS Missile Threat",
+   "url": "https://missilethreat.csis.org/system/patriot/",
+   "published": "2023-08-23",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "A"
+  },
+  {
+   "id": "rtx-sm2",
+   "title": "SM-2 Missile",
+   "publisher": "RTX (Raytheon)",
+   "url": "https://www.rtx.com/raytheon/what-we-do/sea/sm-2-missile",
+   "accessed": "2026-12-04",
+   "type": "manufacturer",
+   "reliability": "A"
+  },
+  {
+   "id": "rtx-sm6",
+   "title": "SM-6 Missile",
+   "publisher": "RTX (Raytheon)",
+   "url": "https://www.rtx.com/raytheon/what-we-do/sea/sm-6-missile",
+   "accessed": "2026-12-04",
+   "type": "manufacturer",
+   "reliability": "A"
+  },
+  {
+   "id": "rtx-essm",
+   "title": "ESSM Missile",
+   "publisher": "RTX (Raytheon)",
+   "url": "https://www.rtx.com/raytheon/what-we-do/sea/essm-missile",
+   "accessed": "2026-12-04",
+   "type": "manufacturer",
+   "reliability": "A"
+  },
+  {
+   "id": "rtx-ram",
+   "title": "RAM Missile",
+   "publisher": "RTX (Raytheon)",
+   "url": "https://www.rtx.com/raytheon/what-we-do/sea/ram-missile",
+   "accessed": "2026-12-04",
+   "type": "manufacturer",
+   "reliability": "A"
+  },
+  {
+   "id": "rtx-searam",
+   "title": "SeaRAM Ship Defense System",
+   "publisher": "RTX (Raytheon)",
+   "url": "https://www.rtx.com/raytheon/what-we-do/sea/searam-ship-defense-system",
+   "accessed": "2026-12-04",
+   "type": "manufacturer",
+   "reliability": "A"
+  },
+  {
+   "id": "rtx-phalanx",
+   "title": "Phalanx Close-In Weapon System",
+   "publisher": "RTX (Raytheon)",
+   "url": "https://www.rtx.com/raytheon/what-we-do/sea/phalanx-close-in-weapon-system",
+   "accessed": "2026-12-04",
+   "type": "manufacturer",
+   "reliability": "A"
+  },
+  {
+   "id": "rtx-amraam",
+   "title": "AMRAAM Missile",
+   "publisher": "RTX (Raytheon)",
+   "url": "https://www.rtx.com/raytheon/what-we-do/air/amraam-missile",
+   "accessed": "2026-12-04",
+   "type": "manufacturer",
+   "reliability": "A"
+  },
+  {
+   "id": "bae-57mm-mk110",
+   "title": "57mm Naval Gun System (Bofors 57 Mk3 / Mk 110)",
+   "publisher": "BAE Systems",
+   "url": "https://www.baesystems.com/en/product/57mm-naval-gun-system",
+   "accessed": "2026-12-04",
+   "type": "manufacturer",
+   "reliability": "A"
+  },
+  {
+   "id": "lm-pac3-aegis-test-2024",
+   "title": "PAC-3 MSE Integrated with Aegis Weapon System Defeats Target in Flight Test",
+   "publisher": "Lockheed Martin",
+   "url": "https://news.lockheedmartin.com/2024-05-20-pac-3-mse-integrated-with-aegis-weapon-system-defeats-target-in-flight-test",
+   "published": "2024-05-20",
+   "accessed": "2026-12-04",
+   "type": "manufacturer",
+   "reliability": "A"
+  },
+  {
+   "id": "lm-pac3-aegis-contract-2026",
+   "title": "Lockheed Martin Awarded Landmark U.S. Navy Contract to Integrate PAC-3 MSE into Aegis Combat System For the First Time",
+   "publisher": "Lockheed Martin",
+   "url": "https://news.lockheedmartin.com/2026-04-21-Lockheed-Martin-Awarded-Landmark-U-S-Navy-Contract-to-Integrate-Worlds-Most-Advanced-Air-Defense-Missile-PAC-3-MSE-into-Aegis-Combat-System-For-the-First-Time",
+   "published": "2026-04-21",
+   "accessed": "2026-12-04",
+   "type": "manufacturer",
+   "reliability": "A"
+  },
+  {
+   "id": "lm-news-pac3-listing",
+   "title": "News releases (PAC-3 keyword listing)",
+   "publisher": "Lockheed Martin",
+   "url": "https://news.lockheedmartin.com/news-releases?l=25&keywords=PAC-3",
+   "accessed": "2026-12-04",
+   "type": "manufacturer",
+   "reliability": "A",
+   "note": "Index page: used only for the titles and dates of PAC-3 MSE production releases in 2025-2026."
+  },
+  {
+   "id": "crs-rl33745-2026",
+   "title": "Navy Aegis Ballistic Missile Defense (BMD) Program: Background and Issues for Congress (RL33745, updated 20 January 2026)",
+   "publisher": "Congressional Research Service (mirrored at EveryCRSReport)",
+   "url": "https://www.everycrsreport.com/reports/RL33745.html",
+   "published": "2026-01-20",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "crs-rl32109-2025",
+   "title": "Navy DDG-51 and DDG-1000 Destroyer Programs: Background and Issues for Congress (RL32109, 5 December 2025)",
+   "publisher": "Congressional Research Service (mirrored at EveryCRSReport)",
+   "url": "https://www.everycrsreport.com/files/2025-12-05_RL32109_6621cc81ef26f13a96a96019be1dad8d063c37b6.html",
+   "published": "2025-12-05",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "mda-aegis-bmd",
+   "title": "Aegis Ballistic Missile Defense",
+   "publisher": "Missile Defense Agency",
+   "url": "https://www.mda.mil/system/aegis_bmd.html",
+   "accessed": "2026-12-04",
+   "type": "government",
+   "reliability": "A"
+  },
+  {
+   "id": "ds-rim66",
+   "title": "Raytheon RIM-66 Standard MR",
+   "publisher": "Directory of U.S. Military Rockets and Missiles (designation-systems.net, A. Parsch)",
+   "url": "https://www.designation-systems.net/dusrm/m-66.html",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "ds-rim174",
+   "title": "Raytheon RIM-174 ERAM (SM-6)",
+   "publisher": "Directory of U.S. Military Rockets and Missiles (designation-systems.net, A. Parsch)",
+   "url": "https://www.designation-systems.net/dusrm/m-174.html",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "ds-rim161",
+   "title": "Raytheon RIM-161 Standard SM-3",
+   "publisher": "Directory of U.S. Military Rockets and Missiles (designation-systems.net, A. Parsch)",
+   "url": "https://www.designation-systems.net/dusrm/m-161.html",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "ds-rim162",
+   "title": "Raytheon RIM-162 ESSM",
+   "publisher": "Directory of U.S. Military Rockets and Missiles (designation-systems.net, A. Parsch)",
+   "url": "https://www.designation-systems.net/dusrm/m-162.html",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "ds-rim116",
+   "title": "Raytheon (General Dynamics) RIM-116 RAM",
+   "publisher": "Directory of U.S. Military Rockets and Missiles (designation-systems.net, A. Parsch)",
+   "url": "https://www.designation-systems.net/dusrm/m-116.html",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "ds-aim120",
+   "title": "Raytheon (Hughes) AIM-120 AMRAAM",
+   "publisher": "Directory of U.S. Military Rockets and Missiles (designation-systems.net, A. Parsch)",
+   "url": "https://www.designation-systems.net/dusrm/m-120.html",
+   "published": "2007-07",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "ds-pac3",
+   "title": "Lockheed Martin Patriot PAC-3 (ERINT)",
+   "publisher": "Directory of U.S. Military Rockets and Missiles (designation-systems.net, A. Parsch)",
+   "url": "https://www.designation-systems.net/dusrm/app4/pac-3.html",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navweaps-phalanx",
+   "title": "USA 20 mm Phalanx Close-in Weapon System (CIWS)",
+   "publisher": "NavWeaps",
+   "url": "http://www.navweaps.com/Weapons/WNUS_Phalanx.php",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navweaps-mk45-mod4",
+   "title": "USA 5\"/62 (12.7 cm) Mark 45 Mod 4",
+   "publisher": "NavWeaps",
+   "url": "http://www.navweaps.com/Weapons/WNUS_5-62_mk45.php",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navweaps-57mm-mk110",
+   "title": "Sweden / USA Bofors 57 mm/70 SAK Marks 1, 2 and 3 (US Mark 110)",
+   "publisher": "NavWeaps",
+   "url": "http://www.navweaps.com/Weapons/WNSweden_57-70_mk123.php",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navweaps-mk38",
+   "title": "USA 25 mm/87 Mark 38 Machine Gun System",
+   "publisher": "NavWeaps",
+   "url": "http://www.navweaps.com/Weapons/WNUS_25mm_mk38.php",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navweaps-mk46-30mm",
+   "title": "USA 30 mm Bushmaster II (Mark 46 Gun Weapon System)",
+   "publisher": "NavWeaps",
+   "url": "http://www.navweaps.com/Weapons/WNUS_30mm_BushmasterII.php",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navweaps-ags",
+   "title": "USA 155 mm/62 (6.1\") Mark 51 Advanced Gun System (AGS)",
+   "publisher": "NavWeaps",
+   "url": "http://www.navweaps.com/Weapons/WNUS_61-62_ags.php",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-sm6",
+   "title": "Standard Missile-6 (SM-6)",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/standard-missile-6/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "navaltech-essm",
+   "title": "Evolved Sea Sparrow Missile (ESSM)",
+   "publisher": "Naval Technology",
+   "url": "https://www.naval-technology.com/projects/evolved-sea-sparrow-missile-essm/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "twz-navy-missile-costs-2020",
+   "title": "Here Is What Each Of The Navy's Ship-Launched Missiles Actually Costs",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/38102/here-is-what-each-of-the-navys-ship-launched-missiles-actually-costs",
+   "published": "2020-12-11",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "twz-sm6-block-ib-2019",
+   "title": "Navy To Supersize Its Ultra Versatile SM-6 Missile For Even Longer Range And Higher Speed",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/27068/navy-to-supersize-its-ultra-versatile-sm-6-missile-for-even-longer-range-and-higher-speed",
+   "published": "2019-03-20",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "twz-sm6-hypersonic-2022",
+   "title": "SM-6 Missiles Are America's Only Defense Against Hypersonic Weapons Missile Defense Chief Says",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/44142/sm-6-missiles-are-americas-only-defense-against-hypersonic-weapons-missile-defense-chief-says",
+   "published": "2022-02-03",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "twz-usv-sm6-2021",
+   "title": "This 'Ghost Fleet' Ship Firing An SM-6 Missile From A Modular Launcher Is A Glimpse Of The Future",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/42254/video-of-ghost-fleet-ship-firing-an-sm-6-missile-from-a-modular-launcher-is-a-glimpse-of-the-future",
+   "published": "2021-09-03",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "twz-pac3-sm2-2025",
+   "title": "Patriot PAC-3 Missile Puts Crosshairs On Replacing Navy's Long-Serving SM-2",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/sea/patriot-pac-3-missile-puts-crosshairs-on-replacing-navys-long-serving-sm-2",
+   "published": "2025-04-09",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "maritimeexec-zumwalt-guns-2024",
+   "title": "Ingalls Removes USS Zumwalt's Iconic Guns, Installs Hypersonic Missiles",
+   "publisher": "The Maritime Executive",
+   "url": "https://maritime-executive.com/article/ingalls-removes-uss-zumwalt-s-iconic-guns-installs-hypersonic-missiles",
+   "published": "2024-12-08",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "wiki-rim66",
+   "title": "RIM-66 Standard",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/RIM-66_Standard",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-rim174",
+   "title": "RIM-174 Standard ERAM",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/RIM-174_Standard_ERAM",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-rim161",
+   "title": "RIM-161 Standard Missile 3",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/RIM-161_Standard_Missile_3",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-rim162",
+   "title": "RIM-162 ESSM",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/RIM-162_ESSM",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-rim116",
+   "title": "RIM-116 Rolling Airframe Missile",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/RIM-116_Rolling_Airframe_Missile",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-mim104",
+   "title": "MIM-104 Patriot",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-mk41",
+   "title": "Mark 41 vertical launching system",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mark_41_vertical_launching_system",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-phalanx",
+   "title": "Phalanx CIWS",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Phalanx_CIWS",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-mk45",
+   "title": "5-inch/54-caliber Mark 45 gun",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/5-inch/54-caliber_Mark_45_gun",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-bofors57",
+   "title": "Bofors 57 mm Naval Automatic Gun L/70",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bofors_57_mm_Naval_Automatic_Gun_L/70",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-mk38",
+   "title": "Mk 38 25 mm Machine Gun System",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mk_38_25_mm_Machine_Gun_System",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-mk44",
+   "title": "Mk44 Bushmaster II",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mk44_Bushmaster_II",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ags",
+   "title": "Advanced Gun System",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Advanced_Gun_System",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-zumwalt-class",
+   "title": "Zumwalt-class destroyer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zumwalt-class_destroyer",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-aim120",
+   "title": "AIM-120 AMRAAM",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/AIM-120_AMRAAM",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-constellation-class",
+   "title": "Constellation-class frigate",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Constellation-class_frigate",
+   "accessed": "2026-12-08",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ddg80",
+   "title": "USS Roosevelt (DDG-80)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Roosevelt_(DDG-80)",
+   "accessed": "2026-12-08",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ddg84",
+   "title": "USS Bulkeley",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Bulkeley",
+   "accessed": "2026-12-08",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ddg117",
+   "title": "USS Paul Ignatius",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/USS_Paul_Ignatius",
+   "accessed": "2026-12-08",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-ticonderoga-class",
+   "title": "Ticonderoga-class cruiser",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser",
+   "accessed": "2026-12-08",
+   "type": "encyclopedia",
+   "reliability": "C"
+  }
+ ]
+}

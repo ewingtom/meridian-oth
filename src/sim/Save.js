@@ -33,7 +33,7 @@ import { GENERATORS, Signal } from './Signals.js';
  *   Aircraft trails and particle effects. Cosmetic, and they rebuild in seconds.
  */
 
-const VERSION = 3;
+const VERSION = 4;   // 4: opposing force is a real navy; class ids changed
 const KEY = 'oth.saves';
 const MAX_SLOTS = 6;
 
@@ -56,6 +56,10 @@ function saveUnit(u) {
     rtb: !!u.rtb, flagship: !!u.flagship, hvu: !!u.hvu, neutral: !!u.neutral,
     lane: u.lane, radiating: !!u.radiating,
     strikeTrack: u.strikeTrack ? u.strikeTrack.id : null,
+    // A strike aircraft holding for its package, and a rescue helicopter's time on scene.
+    holdSince: u._holdSince ?? null, holding: !!u._holding, sarHomeAt: u._sarHomeAt ?? null,
+    // Detached-duty timers: without them a loaded game left the escort off the screen for good.
+    shoulderUntil: u._shoulderUntil ?? null, sarUntil: u._sarUntil ?? null, prosecuting: u._prosecuting ?? null, rasUntil: u._rasUntil ?? null,
     // Class weapons are rewritten at launch from an aircraft's loadout, so the
     // list has to travel with the unit or a saved strike fighter reloads unarmed.
     clsWeapons: u.airRole ? (u.cls.weapons || []).map(w => ({ ...w })) : null,
@@ -89,6 +93,8 @@ function applyUnit(u, s, byId, trackById) {
   u.airRole = s.airRole; u.loadoutId = s.loadoutId;
   u.rtb = s.rtb; u.flagship = s.flagship; u.lane = s.lane;
   u.strikeTrack = s.strikeTrack ? trackById.get(s.strikeTrack) || null : null;
+  u._holdSince = s.holdSince ?? null; u._holding = !!s.holding; u._sarHomeAt = s.sarHomeAt ?? null;
+  u._shoulderUntil = s.shoulderUntil ?? null; u._sarUntil = s.sarUntil ?? null; u._prosecuting = s.prosecuting ?? null; u._rasUntil = s.rasUntil ?? null;
   if (s.clsWeapons) u.cls = { ...u.cls, weapons: s.clsWeapons };
   if (s.deck && u.deck) {
     u.deck._launchTimer = s.deck.launchTimer;
@@ -179,6 +185,13 @@ export function serialise(game) {
     })),
     buoys: (w.buoys || []).map(b => ({ ...b })),
     weather: { ...w.weather },
+    // Where each random stream has got to, so a restored watch draws the numbers the original
+    // would have drawn next. (An older save without this still loads; its streams start again.)
+    rng: {
+      world: w.rng.s, damage: w._damageRng ? w._damageRng.s : null,
+      defence: w.defense.rng.s, ordnance: w.ordnance.rng.s,
+      sensors: w.sensors.rng.s, signals: w.signals.rng.s,
+    },
     stats: JSON.parse(JSON.stringify(w.stats)),
     comms: w.comms.slice(-60),
     signals: {
@@ -368,6 +381,15 @@ export function deserialise(save) {
   const doneIds = new Set(ms.done);
   for (const o of mission.objectives) o.done = doneIds.has(o.id);
   w.mission = mission;
+
+  // Last, after everything above that may have drawn a number while rebuilding.
+  if (save.rng) {
+    const put = (rng, v) => { if (rng && typeof v === 'number' && v > 0) rng.s = v >>> 0; };
+    put(w.rng, save.rng.world);
+    if (save.rng.damage) { if (!w._damageRng) w._damageRng = w.stream('damage'); put(w._damageRng, save.rng.damage); }
+    put(w.defense.rng, save.rng.defence); put(w.ordnance.rng, save.rng.ordnance);
+    put(w.sensors.rng, save.rng.sensors); put(w.signals.rng, save.rng.signals);
+  }
 
   return { world: w, mission };
 }

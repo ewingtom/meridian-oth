@@ -1,0 +1,1735 @@
+{
+  "country": "RU",
+  "category": "sensors",
+  "generated": "2026-12-04",
+  "entries": [
+    {
+      "id": "RU_SONAR_IRTYSH",
+      "country": "RU",
+      "category": "SONAR_BOW_SPHERE",
+      "designation": "MGK-600 Irtysh-Amfora (Irtysh-Amfora-Yasen) on Project 885; \"Ayaks\" (Ajax) suite reported for Project 885M; MGK-600B Irtysh-Amfora-B-055 on Project 955",
+      "nato_name": null,
+      "display_name": "MGK-600 Irtysh-Amfora sonar suite",
+      "technology": "Integrated digital sonar suite: large-diameter spherical bow array (Amfora) filling the whole bow, flank arrays and a towed array",
+      "band": null,
+      "frequency": "low / medium (bow sphere active-passive; flank and towed arrays passive low frequency). No frequency figures are published.",
+      "mode": "both",
+      "role": "Primary search, classification and fire-control sonar of the fourth-generation Yasen SSGN; variants equip Yasen-M and the Borei SSBN.",
+      "arrays": "Spherical bow array + flank arrays + towed array (Project 885). On Project 885M the large vertical flank array behind the bow is deleted and the bow is shorter, which Covert Shores reads as a possible conformal bow array; Russian Wikipedia says 885M carries the \"Ayaks\" suite with additional antennas along the whole hull.",
+      "detection_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public detection-range figure exists for Irtysh-Amfora or Ayaks. Sources consulted give only qualitative statements. Any range used in the simulation is a game abstraction."
+      },
+      "range_vs_targets": [],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "fitted_to": [
+        "RU_SSGN_YASEN",
+        "RU_SSGN_YASENM",
+        "RU_SSBN_BOREI"
+      ],
+      "fitted_to_note": "RU_SSGN_YASEN (K-560 Severodvinsk): MGK-600 Irtysh-Amfora with bow sphere. RU_SSGN_YASENM: suite reported as \"Ayaks\" with altered array layout (no roster id exists for it, so it is modelled here). RU_SSBN_BOREI: RussianShips.info lists an MGK-600B Irtysh-Amfora variant.",
+      "notes": "Severodvinsk was the first Russian submarine with a spherical bow sonar instead of the traditional cylindrical array; because the sphere fills the bow, the ten 533 mm torpedo tubes are moved aft and angled outward (Wikipedia, Covert Shores, Naval Technology, Russian Wikipedia). The suite was developed by TsNII Morfizpribor and its bow and flank arrays were trialled on a converted Yankee-class boat (Kazan, pr. 09780) in 2005-07 (Covert Shores). Yasen-M (Kazan onward) is roughly 10-12 m shorter; Covert Shores identifies deletion of the large flank array behind the bow sonar as the most significant external change and judges the newer boats unlikely to be less capable \"except perhaps in terms of passive sonar due to the reduced flank arrays\". Whether Yasen-M retains a true sphere or uses a conformal bow array is NOT confirmed in open sources - treat it as equivalent to, or marginally below, Severodvinsk in passive search for game purposes. Naval Technology's equipment list for the class (\"MGK-500 Shark Gill bow array, Mouse Roar flank array, Skat 3 towed array\") re-uses third-generation designations and should not be taken literally. Boats as of December 2026: K-560 Severodvinsk (885) plus 885M Kazan, Novosibirsk, Krasnoyarsk, Arkhangelsk; Wikipedia lists Perm as commissioned 27 November 2026 while RussianShips.info still shows her under construction; Ulyanovsk launched 2026. Covert Shores describes the class as widely regarded as coming close to the latest Western submarines in stealth; for game purposes assume passive employment by default (designer guidance, not a sourced doctrine statement). No quantitative performance has been released by Russia or published by ONI in the material that could be opened for this entry.",
+      "sources": [
+        "wiki-yasen-class",
+        "hisutton-pr885-severodvinsk",
+        "navaltech-yasen-graney",
+        "russianships-pr885",
+        "ruwiki-pr885",
+        "warbook-pr885",
+        "russianships-pr955"
+      ]
+    },
+    {
+      "id": "RU_SONAR_RUBIKON",
+      "country": "RU",
+      "category": "SONAR_HULL",
+      "designation": "MGK-400 Rubikon (Project 877); MGK-400E (877EKM export); MGK-400V1 Rubikon / MGK-400EM Rubikon-M (Project 636, 636.3 and modernised export boats); with MG-519 Arfa mine-avoidance sonar",
+      "nato_name": "Shark Gill (MGK-400; UNVERIFIED - given only by Wikipedia, uncited there, and the same name is applied to MGK-540 Skat-3); Mouse Roar (MG-519 Arfa)",
+      "display_name": "MGK-400 Rubikon / MGK-400EM Rubikon-M",
+      "technology": "Bow-mounted hull sonar suite (main array in the lower part of the bow); the MGK-400EM is described as a digital sonar",
+      "band": null,
+      "frequency": "Not published in the sources consulted.",
+      "mode": "both",
+      "role": "Main passive search / active attack sonar of the Kilo and Improved Kilo; passive listening, echo-ranging, sonar-intercept and underwater communication.",
+      "detection_range_km": {
+        "value": 16,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-kilo-class"
+        ],
+        "note": "Export-brochure figure quoted by Wikipedia from the Rosoboronexport MGK-400EM catalogue page (the Rosoboronexport site itself could not be opened for this entry because of a TLS certificate failure): passive detection of a submarine radiating 0.05 Pa/Hz at 16 km. Favourable-conditions brochure number, not an operational estimate; against a modern quiet SSN at patrol speed real ranges will be far shorter."
+      },
+      "range_vs_targets": [
+        {
+          "target": "submarine, radiated noise 0.05 Pa/Hz (passive, brochure conditions)",
+          "range_km": {
+            "value": 16,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-kilo-class"
+            ],
+            "note": "Rosoboronexport brochure figure as relayed by Wikipedia."
+          }
+        },
+        {
+          "target": "surface ship, radiated noise 10 Pa/Hz (passive, brochure conditions)",
+          "range_km": {
+            "value": 100,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-kilo-class"
+            ],
+            "note": "Rosoboronexport brochure figure as relayed by Wikipedia; implies convergence-zone or very favourable propagation."
+          }
+        }
+      ],
+      "active_sector_deg": {
+        "value": 60,
+        "unit": "deg",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "navaltech-kilo636"
+        ],
+        "note": "Total sector width. Naval Technology: echo-ranging (active) works in a +/-30 degree sector about the target relative bearing (MGK-400EM on Type 636), i.e. 60 degrees in all; stored as the full width so an engine does not halve the coverage."
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "navaltech-kilo877"
+        ],
+        "note": "No sonar track capacity is published. Naval Technology's figure of five targets tracked at once (two automatically, three manually) belongs to the MVU-110EM combat information system on the 877EKM, not to the MGK-400 sonar; it is a platform/combat-system limit and is kept here only as context."
+      },
+      "fitted_to": [
+        "RU_SSK_KILO",
+        "RU_SSK_KILO636"
+      ],
+      "notes": "MGK-400 Rubikon is fitted to Project 877; Project 636 boats carry MGK-400V1 or the digital MGK-400EM Rubikon-M, and the MG-519 Arfa mine-detection sonar is upgraded to MG-519EM (RussianShips.info, Wikipedia). The suite gives passive detection of submarines and surface ships, echo ranging in a narrow sector, interception and bearing of hostile active sonar, and underwater telephone/telegraph communication (Naval Technology). None of the sources opened lists a flank array or a towed array for the Kilo family: the bow array (plus the Arfa mine-avoidance set and intercept/communication sonars) is the whole acoustic fit described. On that basis a designer should treat the boat as having no stern-arc coverage and limited passive ranging compared with boats that carry flank and towed arrays (designer inference). Naval Technology repeats the builder claim that the Type 636 can detect an enemy submarine at three to four times the range at which it can itself be detected - a claim about the boat's quietness (\"black hole\") rather than sonar excellence. NATO-name caution: \"Shark Gill\" is also applied to the MGK-500/540 Skat family on nuclear boats (FAS, Wikipedia). Fleet as of 2026 per Russian Wikipedia: twelve Project 636.3 in service (six Black Sea Fleet, of which Rostov-on-Don is listed as under repair, and six Pacific Fleet), with further 636.3 ordered for the Northern and Baltic Fleets; a small number of original Project 877 boats also remain (exact count not established for this entry).",
+      "sources": [
+        "wiki-kilo-class",
+        "navaltech-kilo636",
+        "navaltech-kilo877",
+        "russianships-pr877",
+        "ruwiki-pr877",
+        "ruwiki-pr636",
+        "fas-pr949",
+        "wiki-akula-class"
+      ]
+    },
+    {
+      "id": "RU_SONAR_LIRA",
+      "country": "RU",
+      "category": "SONAR_HULL",
+      "designation": "Lira sonar complex (Project 677 Lada; export Amur-1650)",
+      "nato_name": null,
+      "display_name": "Lira sonar complex (Lada)",
+      "technology": "Digital sonar suite built around a very large, highly sensitive passive (noise-direction-finding) bow array, described by analysts as conformal",
+      "band": null,
+      "frequency": "Not published.",
+      "mode": "both",
+      "role": "Main sonar of the Project 677 Lada SSK: long-range passive search for quiet targets, feeding the Litiy combat system.",
+      "detection_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public detection-range figure. Russian sources say only that the bow array area is several times that of earlier-generation SSK arrays and that it can detect \"particularly quiet\" targets."
+      },
+      "range_vs_targets": [],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "fitted_to": [
+        "RU_SSK_LADA"
+      ],
+      "notes": "NVO (2004) describes Lira as having a high-sensitivity noise-direction-finding antenna in the bow whose area is several times that of the antennas of previous-generation boats; the forward hydroplanes were moved to the sail to minimise interference with it (Russian Wikipedia). Covert Shores refers to the Lada as having a conformal bow array. Detailed array inventory (flank arrays, towed array, active and mine-avoidance arrays) is widely reported elsewhere but could not be confirmed in the sources opened for this entry, so it is not asserted here. RussianShips.info lists the class electronics as the Lira sonar complex, KRM-66 Kodak radar complex and Litiy combat information system. The suite was one of the two failure points of the lead boat: Russian Wikipedia records that the Navy halted the programme in 2011 over problems with the power plant and the \"acoustic complex\"; Rubin reportedly fixed the sonar while propulsion still fell short. NVO (2021) claims the lead boat significantly outperforms German submarines in sonar characteristics - a builder-side claim. Status (English Wikipedia, which supports only these status dates and says nothing about the sonar): B-585 Sankt-Peterburg (2010) was decommissioned on 5 February 2024 for scrapping; B-586 Kronshtadt commissioned 31 January 2024 (Northern Fleet) and B-587 Velikiye Luki 16 December 2025; Vologda, Yaroslavl and later hulls are building. For game purposes treat Lira as a clear step up in passive search over the Kilo's Rubikon-M, on a quieter hull, but in very few boats. Do not confuse with Project 705 \"Lira\" (Alfa-class SSN), an unrelated use of the name.",
+      "sources": [
+        "nvo-2004-sankt-peterburg",
+        "nvo-2021-submarines",
+        "russianships-pr677",
+        "wiki-lada-class",
+        "ruwiki-pr677",
+        "hisutton-pr885-severodvinsk"
+      ]
+    },
+    {
+      "id": "RU_SONAR_VGS3",
+      "country": "RU",
+      "category": "SONAR_DIPPING",
+      "designation": "VGS-3 \"Ros-V\" dipping sonar (hydroacoustic subsystem of the Osminog search-and-attack system)",
+      "nato_name": null,
+      "display_name": "VGS-3 Ros-V dipping sonar",
+      "technology": "Cable-lowered active/passive dipping sonar; omnidirectional transmit, electronically formed and rotated receive beams (five circular or five sector beams)",
+      "band": null,
+      "frequency": "Not published; five selectable transmit frequency standards to prevent mutual interference inside a helicopter group.",
+      "mode": "both",
+      "role": "Primary submarine detection and localisation sensor of the Ka-27PL / Ka-28 Helix-A.",
+      "detection_range_km": {
+        "value": 8,
+        "unit": "km",
+        "min": 7,
+        "max": 8,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "airwar-ka27",
+          "ruwiki-ka27"
+        ],
+        "note": "1977 Black Sea trials against a Project 613 (Whiskey) diesel submarine at 6-8 kn, 100 m depth, sea state 2: 8 km in passive (noise direction-finding) mode, 7 km in active (echo-ranging) mode. A noisy 1950s target in good conditions - expect much less against a modern quiet boat."
+      },
+      "range_vs_targets": [
+        {
+          "target": "Project 613 (Whiskey) SSK, 6-8 kn, depth 100 m, sea state 2 - passive mode",
+          "range_km": {
+            "value": 8,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "airwar-ka27",
+              "ruwiki-ka27"
+            ],
+            "note": "1977 trial result."
+          }
+        },
+        {
+          "target": "Project 613 (Whiskey) SSK, 6-8 kn, depth 100 m, sea state 2 - active mode",
+          "range_km": {
+            "value": 7,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "airwar-ka27"
+            ],
+            "note": "1977 trial result."
+          }
+        }
+      ],
+      "max_depth_m": {
+        "value": 150,
+        "unit": "m",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "airwar-ka27"
+        ],
+        "note": "Maximum lowering depth of the transducer body."
+      },
+      "scan_time_s": {
+        "value": 30,
+        "unit": "s",
+        "min": 7.5,
+        "max": 110,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "airwar-ka27"
+        ],
+        "note": "One passive all-round sweep takes no more than 30 s; active all-round 7.5-30 s depending on range scale; active sector search 45-110 s."
+      },
+      "dip_cycle_min": {
+        "value": 11,
+        "unit": "min",
+        "min": 10,
+        "max": 12,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "airwar-ka27"
+        ],
+        "note": "Observed cycle in fleet use - establish hover, lower sonar, listen, raise, transit to next dip - was 10-12 minutes, giving a group search speed of about 50-60 km/h."
+      },
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published; a single contact is tracked (manual, semi-automatic or automatic tracking modes)."
+      },
+      "fitted_to": [
+        "RU_HELO_KA27"
+      ],
+      "notes": "Six operating modes: passive noise direction-finding (ShP), echo-ranging (EP), active step search (AP), and manual, semi-automatic and automatic tracking (airwar.ru; Russian Wikipedia counts seven including a self-check). Radiated power was substantially increased over the Ka-25's VGS-2. Fleet practice (airwar.ru, drawing on Soviet naval aviation accounts): search was flown mainly in the passive mode, with 3-3.5 km between helicopters of a group and a 4-6 km step between dips; active modes were used sparingly because they alert the submarine; a nuclear boat exceeding 15 kn was followed by its wake rather than by sonar. Dipping search was flown ONLY IN DAYLIGHT because of the difficulty of hovering over water without natural light - at night the helicopter switches to its 36 RGB-NM / RGB-NM-1 sonobuoys. Group effectiveness was degraded by an order restricting crews to one of the five frequency standards for secrecy. The associated APM-73V MAD has a quoted detection range of only about 400 m and proved unreliable at high latitudes. Platform limits: Naval Technology gives a 200 km tactical radius with 2 h on task and the ability to prosecute submarines down to 500 m depth at up to 75 km/h; The helicopter flies in distinct load variants - a search variant with 36 sonobuoys and a search-strike variant with torpedoes or depth bombs (airwar.ru) - so search and attack loads trade against each other. The Ka-27M upgrade (46 conversions planned; first eight delivered December 2016, half the fleet done by December 2018 per Wikipedia) replaces the Osminog suite with a new radar command-tactical system including an AESA radar and new acoustic and magnetometer systems (Wikipedia); the designation and performance of the Ka-27M dipping sonar could not be confirmed in the sources opened, so this entry describes the legacy VGS-3.",
+      "sources": [
+        "airwar-ka27",
+        "ruwiki-ka27",
+        "navaltech-ka27",
+        "wiki-ka27"
+      ]
+    },
+    {
+      "id": "RU_ESM_SUB",
+      "country": "RU",
+      "category": "ESM",
+      "designation": "Submarine radar-intercept (\"reconnaissance radar\" / RTR) masts: MRP-21 / MRP-21A, MRP-23, MRP-25; \"Bukhta\" ESM/ECM",
+      "nato_name": "Rim Hat (intercept array on nuclear boats)",
+      "display_name": "Submarine ESM masts (MRP-21 family / Rim Hat, Bukhta)",
+      "technology": "Passive radar-warning and direction-finding receivers on a retractable mast",
+      "band": "Not published (radar bands; broadband warning receiver).",
+      "role": "Warn a submarine at periscope depth of airborne and surface search radars before it exposes masts, and give bearing / emitter identification for targeting support.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure. Intercept range is set by radar horizon from a mast a few metres above the sea and by the emitter, not by the receiver; ESM normally detects a radar well beyond that radar's own detection range against a mast."
+      },
+      "range_vs_targets": [],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published."
+      },
+      "fitted_to": [
+        "RU_SSN_AKULA",
+        "RU_SSN_SIERRA",
+        "RU_SSN_VICTOR3",
+        "RU_SSBN_DELTA4",
+        "RU_SSGN_OSCAR",
+        "RU_SSGN_YASEN",
+        "RU_SSK_KILO",
+        "RU_SSK_KILO636"
+      ],
+      "fitted_to_note": "By class, as listed in the sources: Project 971 Akula - MRP-21A (MRP-23 on some boats), plus \"Bukhta ESM/ECM\" per Wikipedia; Project 945 Sierra I - MRP-21, Project 945A Sierra II - MRP-23; Project 671RTM/RTMK Victor III - MRP-21A; Project 667BDRM Delta IV - MRP-21A; Project 949A Oscar II - \"Rim Hat intercept array\" (FAS); Project 885 Yasen - \"Rim Hat\" radar intercept receiver (Naval Technology); Project 877 / 636 Kilo - MRP-25 (MRP-25E on export boats). No ESM designation was found in the sources opened for Yasen-M, Borei, Lada or Belgorod; they certainly carry an equivalent mast but it is not asserted here.",
+      "notes": "This roster entry is a composite: Russian sources list an MRP-series \"reconnaissance radar\" on every boat (really a passive intercept set), while Western references use the NATO name Rim Hat for the intercept array on third- and fourth-generation nuclear boats and Wikipedia gives \"Bukhta\" as the ESM/ECM fit on Akula. None of the sources opened explicitly equates MRP-21 with Rim Hat or with Bukhta, so the pairing in the roster name should be read as \"the same functional slot\", not a confirmed one-to-one identity. No frequency coverage, sensitivity or bearing accuracy is public. Game use: model as a warning receiver that is only effective with a mast raised (periscope depth, low speed), which detects surface-search and airborne maritime radars at or beyond the radar horizon and before those radars can detect the mast (designer guidance). It gives no protection against passive or acoustic sensors and none when deep.",
+      "sources": [
+        "russianships-pr971",
+        "russianships-pr945",
+        "russianships-pr671rtm",
+        "russianships-pr667bdrm",
+        "russianships-pr877",
+        "fas-pr949",
+        "navaltech-yasen-graney",
+        "wiki-akula-class"
+      ]
+    },
+    {
+      "id": "RU_ESM_TK25",
+      "country": "RU",
+      "category": "ESM",
+      "designation": "TK-25 / TK-25-2 shipboard EW complex; MP-401S Start and MP-407 Start-2 ESM (Soviet-era); MP-405-1 (small combatants)",
+      "nato_name": "Bell Shroud / Bell Squat / Bell Crown / Foot Ball (Football B) for the Soviet-era suites; no NATO name known for TK-25",
+      "display_name": "TK-25 / MP-401 Start / MP-407 shipboard ESM-ECM",
+      "technology": "Shipboard radar-intercept receivers with an emitter library; TK-25 is described as an active jamming station as well",
+      "band": "Not reliably published. Russian Wikipedia quotes \"64-2000 MHz\" for TK-25, which looks truncated or misprinted (a ship self-protection suite must cover the centimetric bands of anti-ship missile seekers).",
+      "role": "Detect, identify and bearing-fix hostile radars (search, targeting and missile-seeker emissions), warn of attack and jam them; ships so fitted also carry PK-10 / PK-2 decoy launchers.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No public figure; passive intercept is horizon-limited against ship radars and far longer against high-flying airborne radars."
+      },
+      "range_vs_targets": [],
+      "simultaneous_tracks": {
+        "value": 256,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "ruwiki-pr20380"
+        ],
+        "note": "TK-25: detects/handles up to 256 emitters, against a library of 1,000 radar types (Russian Wikipedia, apparently from export brochure data). Variant caveat: Russian Wikipedia footnotes these figures to KRET's product page for the TK-25E (export) complex, while the ships listed carry the domestic TK-25 / TK-25-2; treat as an export-brochure proxy."
+      },
+      "simultaneous_engagements": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "ruwiki-pr20380"
+        ],
+        "note": "TK-25: can jam up to 4 radars simultaneously (Russian Wikipedia). The same source repeats a claim that the suite cuts the ship's probability of being hit by up to a factor of three - an advertising claim, not a measured result. Variant caveat: Russian Wikipedia footnotes these figures to KRET's product page for the TK-25E (export) complex, while the ships listed carry the domestic TK-25 / TK-25-2; treat as an export-brochure proxy."
+      },
+      "emitter_library": {
+        "value": 1000,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "ruwiki-pr20380"
+        ],
+        "note": "Radar-type library size quoted for TK-25. Russian Wikipedia footnotes this to KRET's TK-25E (export) product page; the domestic TK-25 / TK-25-2 figure is not published."
+      },
+      "fitted_to": [
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FSG_GREMYASHCHIY",
+        "RU_FFG_GRIGOROVICH",
+        "RU_DDG_UDALOY_MOD",
+        "RU_DDG_SOVREMENNY",
+        "RU_DDG_UDALOY",
+        "RU_CG_SLAVA",
+        "RU_CGN_KIROV",
+        "RU_FSG_KARAKURT"
+      ],
+      "fitted_to_note": "TK-25-2: Project 20380 / 20385 corvettes and the modernised Project 1155M Marshal Shaposhnikov; TK-25 on the Russian-built Project 11356R frigates (RussianShips.info). MP-401S Start + MP-407 Start-2: Project 956 Sovremenny, Project 1155 Udaloy (2 + 2; Admiral Panteleyev has four MP-401S) and Project 1164 Slava (alongside MP-150/152 Gurzuf jammers, MR-262 Ograda and MRP-52 Koltso). Project 11442 Pyotr Velikiy: MP-407 Start-2 with the MP-503 Kantata-M suite. Project 22800 Karakurt: MP-405-1. NOT this system: Project 22350 Gorshkov uses the newer TK-28 ESM radar system with the Prosvet-M decoy system (KT-308 / KT-216 launchers) and 5P42 Filin optical jammers (RussianShips.info); RussianShips.info lists no ESM for Project 21631 Buyan-M.",
+      "notes": "A composite roster entry spanning two generations. (1) Soviet-era \"Start\" family: MP-401S Start and MP-407 Start-2 (both listed as ESM systems by RussianShips.info), which presumably correspond to the equipment NATO catalogued as Bell Shroud (intercept), Bell Squat (jammer) and Bell Crown (intercept) on Udaloy and Sovremenny, with Football B on Sovremenny (Wikipedia; the exact Russian-designation-to-NATO-name mapping is not stated in the sources opened and is inferred from co-listing). Slava adds Side Globe (Gurzuf A/B) and Rum Tub (MR-404). The NATO name \"Wine Glass\" could not be verified against any source opened. The export designation TK-25E is confirmed by Russian Wikipedia's footnote to KRET's product page \"Корабельный комплекс радиоэлектронного подавления ТК-25Э\" (archived; the archive copy could not be opened for this entry), which is the source of the 256-target / 1,000-radar / 4-jammed / 64-2000 MHz figures, so those are export-variant brochure values. (2) Current TK-25: the standard EW complex of 2000s-2010s construction (corvettes and Grigorovich frigates) and of modernised Udaloys; it combines ESM, an emitter library and active jamming, on ships that also carry PK-10 Smely decoy launchers. No frequency coverage, sensitivity, bearing accuracy or jammer power could be reliably sourced. Combat record relevant to designers: the Slava-class cruiser Moskva, carrying the full Soviet-era suite (Gurzuf, Start, Koltso, PK-2 and PK-10 decoys), was lost in 2022 - RussianShips.info records a fire and ammunition detonation; the widely reported attribution to Ukrainian Neptune anti-ship missile hits was not checked against a source for this entry. Suggested treatment (designer guidance): Soviet-era Start-family ships have dated ESM, TK-25 ships a moderately capable one.",
+      "sources": [
+        "russianships-pr20380",
+        "russianships-pr11356",
+        "russianships-pr1155",
+        "russianships-pr956",
+        "russianships-pr1164",
+        "russianships-pr1144",
+        "russianships-pr22800",
+        "russianships-pr21631",
+        "russianships-pr22350",
+        "ruwiki-pr20380",
+        "ruwiki-pr22350",
+        "wiki-udaloy-class",
+        "wiki-sovremenny-class",
+        "wiki-slava-class",
+        "wiki-gorshkov-class"
+      ]
+    },
+    {
+      "id": "RU_EO_SANDAL",
+      "country": "RU",
+      "category": "EO_IR",
+      "designation": "MTK-201M multifunction TV / optronic complex (variants MTK-201M-S1, MT-201M1.2); Sandal-V; Sfera-02 / MR-123-02 gun fire-control optical channel; 5P-520",
+      "nato_name": null,
+      "display_name": "MTK-201 / Sandal-V / Sfera-02 electro-optical directors",
+      "technology": "Shipboard opto-electronic / television sighting and tracking systems (sources describe an \"optical television system\" / \"multifunctional opto-electronic television complex\"; channel make-up not published in the sources opened)",
+      "band": "visible (TV); infrared and laser channels not confirmed in the sources opened",
+      "role": "Passive surveillance, target identification and tracking of air, surface and shore targets; back-up and emission-silent fire control for guns and close-in weapons.",
+      "instrumented_range_km": {
+        "value": null,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "No reliable public range figure could be sourced (the Rosoboronexport catalogue could not be opened). Performance is weather- and horizon-limited."
+      },
+      "range_vs_targets": [],
+      "simultaneous_tracks": {
+        "value": null,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [],
+        "note": "Not published; each turret tracks one target at a time."
+      },
+      "fitted_to": [
+        "RU_FSG_STEREGUSHCHIY",
+        "RU_FSG_GREMYASHCHIY",
+        "RU_FSG_KARAKURT",
+        "RU_FFG_GORSHKOV",
+        "RU_CGN_KIROV_MOD",
+        "RU_DDG_UDALOY_MOD"
+      ],
+      "fitted_to_note": "Project 20380 / 20385: MTK-201M optical television system, two Sandal-V, and the MR-123-02 \"Sfera\" fire-control system for the AK-630M mounts (RussianShips.info). Project 22800 Karakurt: MTK-201M-S1 multifunctional opto-electronic television complex, with MR-123-02/3 Bagira gun fire control. Project 22350 Gorshkov: 2 x MTK-201M and 2 x 5P-520 (Wikipedia infobox). Project 11442M Admiral Nakhimov: MT-201M1.2 optical complex. Project 1155 / 1155M Udaloy: MR-123-02/3 Bagira (radar plus electro-optical) gun fire control - on Marshal Shaposhnikov (1155M, 2016-21) it replaced the MR-145 Lev-218-100; on Admiral Tributs (2008-09) and on Admiral Vinogradov and Severomorsk (2013) it replaced one MR-123 Vympel-A (RussianShips.info). Project 11356R Grigorovich carries the MR-123-02 Vympel variant; whether it includes the same optical head is not stated in the sources opened, so it is not listed.",
+      "notes": "A composite roster entry for the electro-optical sensors of post-2000 Russian surface combatants. MTK-201M is the general-purpose observation and tracking turret; Sandal-V is listed (as two units, which RussianShips.info labels as radars) on the Steregushchiy family and was not found on Project 22350 in the sources opened, where the equivalent slot is the 5P-520; \"Sfera-02\" is the electro-optical element associated with the MR-123-02 / MR-123-02/3 Bagira radar-optical gun fire-control system rather than an independent director. Older ships have only crude TV sights: Wikipedia lists a single \"Squeeze Box\" TV/laser/IR system on Sovremenny. No detection or tracking ranges, fields of view or slew rates were found in any source that could be opened; do not invent them - derive game values from horizon geometry and weather. Game use: these give a ship a passive (EMCON-silent) means of classifying and tracking contacts inside the visual/IR horizon, and of laying guns (A-190, AK-176MA, AK-630M) when fire-control radars are jammed or shut down; they are of little use in fog, heavy rain or against targets below the horizon; nothing in the sources indicates a SAM-guidance role (designer guidance).",
+      "sources": [
+        "russianships-pr20380",
+        "russianships-pr22800",
+        "russianships-pr1144",
+        "russianships-pr1155",
+        "russianships-pr11356",
+        "wiki-gorshkov-class",
+        "wiki-sovremenny-class"
+      ]
+    },
+    {
+      "id": "RU_RADAR_N011M",
+      "country": "RU",
+      "category": "RADAR_AIRBORNE",
+      "designation": "N011M Bars",
+      "nato_name": null,
+      "display_name": "N011M Bars PESA (Su-30SM)",
+      "technology": "Hybrid PESA: electronically scanned planar array on a mechanically steered mount; TWT transmitter",
+      "band": "X (with L-band IFF array)",
+      "role": "Multimode fire-control radar of the Su-30SM: air search and track, missile guidance, ground mapping and sea-surface search (Kh-31A is the anti-ship weapon listed for the type).",
+      "antenna_diameter_m": {
+        "value": 0.96,
+        "unit": "m",
+        "min": 0.9,
+        "max": 0.96,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-bars-radar",
+          "apa-flanker-radars"
+        ],
+        "note": "Wikipedia gives 960 mm; Air Power Australia describes a 0.9 m vertically polarised hybrid phased array."
+      },
+      "peak_power_kw": {
+        "value": 4.8,
+        "unit": "kW",
+        "min": 4,
+        "max": 7,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "apa-flanker-radars",
+          "wiki-bars-radar"
+        ],
+        "note": "APA table lists 1.2 kW average / 4.8 kW peak (and a 1.6 / 6.5 kW higher-power variant), with TWT peak ratings of 4-7 kW; Wikipedia gives 4-5 kW peak, 1.2 kW average."
+      },
+      "average_power_kw": {
+        "value": 1.2,
+        "unit": "kW",
+        "min": 1.2,
+        "max": 1.6,
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "apa-flanker-radars",
+          "wiki-bars-radar"
+        ],
+        "note": "See peak_power_kw."
+      },
+      "scan_limits": "Electronic +/-70 deg azimuth, +/-40 to 45 deg elevation; about +/-90 deg azimuth with the mechanical drive.",
+      "instrumented_range_km": {
+        "value": 400,
+        "unit": "km",
+        "min": 200,
+        "max": 400,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-bars-radar",
+          "wiki-su30sm"
+        ],
+        "note": "Wikipedia: \"search range 400 km, tracking range 200 km\", 60 km to the rear. The 400 km figure is an instrumented/large-target maximum, not a fighter-detection range."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter (MiG-29 size), head-on / closing, high PRF",
+          "range_km": {
+            "value": 140,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "apa-flanker-radars",
+              "wiki-bars-radar"
+            ],
+            "note": "APA: up to 76 nmi (about 141 km) against a closing target; Wikipedia: 140 km head-on against a MiG-29-type fighter. Manufacturer-derived specification figure."
+          }
+        },
+        {
+          "target": "fighter (MiG-29 size), tail-on / receding",
+          "range_km": {
+            "value": 60,
+            "unit": "km",
+            "min": 60,
+            "max": 93,
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-bars-radar",
+              "apa-flanker-radars"
+            ],
+            "note": "Wikipedia 60 km in pursuit; APA quotes up to 50 nmi (93 km) for a receding target."
+          }
+        },
+        {
+          "target": "destroyer-size ship",
+          "range_km": {
+            "value": 100,
+            "unit": "km",
+            "min": 80,
+            "max": 120,
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-bars-radar"
+            ],
+            "note": "Wikipedia gives 80-120 km against a destroyer-sized target (and 40-50 km against a group of tanks) for the N011 family."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 15,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-bars-radar"
+        ],
+        "note": "Track-while-scan of up to 15 air targets (Wikipedia); two surface targets tracked at once."
+      },
+      "simultaneous_engagements": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-bars-radar"
+        ],
+        "note": "Up to 4 air targets engaged simultaneously with active-radar missiles (Wikipedia)."
+      },
+      "fitted_to": [
+        "RU_FTR_SU30SM"
+      ],
+      "notes": "The Bars is the radar of the baseline Su-30SM, the main shore-based multirole fighter of Russian Naval Aviation (Wikipedia: roughly 17 Su-30SM plus 8+ Su-30SM2 in naval service in 2024, two more delivered in 2025, 50 planned; a 2020 contract covered 21 Su-30SM2 for the Navy). The Su-30SM2 sub-variant replaces Bars with the N035 Irbis-E (see RU_RADAR_IRBIS) - model SM2 airframes with that radar. As a PESA with a single TWT transmitter it can interleave air and surface modes and steer its beam quickly, but average power is modest (about 1.2 kW) and, as a single-transmitter passive array, it should be modelled as less jam-resistant and more detectable than an AESA (analyst judgement, not a sourced figure). Maritime use: sea-search mode supports the Kh-31A anti-ship missile; the destroyer-class detection range above is radar-horizon limited, so the aircraft must climb to exploit it. All performance figures are manufacturer or brochure derived via secondary sources.",
+      "sources": [
+        "apa-flanker-radars",
+        "wiki-bars-radar",
+        "wiki-su30sm"
+      ]
+    },
+    {
+      "id": "RU_RADAR_IRBIS",
+      "country": "RU",
+      "category": "RADAR_AIRBORNE",
+      "designation": "N035 Irbis-E",
+      "nato_name": null,
+      "display_name": "N035 Irbis-E PESA (Su-35S, Su-30SM2)",
+      "technology": "Hybrid PESA: 900 mm passive phased array (1,772 radiating elements per Wikipedia) on a two-axis hydraulic drive; twin Chelnok TWT transmitter",
+      "band": "X",
+      "role": "Multimode fire-control radar of the Su-35S and Su-30SM2: very long-range air search, track-while-scan and guidance of R-77-family and R-37M missiles, plus ground-mapping (SAR) and air-to-sea modes.",
+      "antenna_diameter_m": {
+        "value": 0.9,
+        "unit": "m",
+        "confidence": "high",
+        "estimate": false,
+        "sources": [
+          "aft-su35",
+          "apa-flanker-radars",
+          "wiki-irbis-e"
+        ],
+        "note": "900 mm passive phased array."
+      },
+      "peak_power_kw": {
+        "value": 20,
+        "unit": "kW",
+        "min": 18.6,
+        "max": 20,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-flanker-radars",
+          "wiki-irbis-e"
+        ],
+        "note": "Two 10 kW Chelnok TWTs (EGSP-27 transmitter); APA text 20 kW, APA table 18.6 kW."
+      },
+      "average_power_kw": {
+        "value": 5,
+        "unit": "kW",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-flanker-radars",
+          "wiki-irbis-e"
+        ],
+        "note": "5 kW average, 2 kW CW illumination."
+      },
+      "scan_limits": "Electronic about +/-60 deg in azimuth and elevation; +/-120 deg azimuth with the hydraulic mount.",
+      "instrumented_range_km": {
+        "value": 400,
+        "unit": "km",
+        "min": 200,
+        "max": 400,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-flanker-radars",
+          "aft-su35",
+          "wiki-irbis-e",
+          "wiki-su35"
+        ],
+        "note": "Manufacturer (NIIP) claim: 350-400 km against a closing 3 m2 co-altitude target, achieved only in a narrow cued search sector; about 200 km in normal volume search (Wikipedia)."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter, 3 m2 RCS, head-on, narrow cued sector",
+          "range_km": {
+            "value": 400,
+            "unit": "km",
+            "min": 350,
+            "max": 400,
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "apa-flanker-radars",
+              "aft-su35",
+              "wiki-irbis-e"
+            ],
+            "note": "NIIP claim of 190-215 nmi (350-400 km) per Air Power Australia. Manufacturer figure, not independently verified."
+          }
+        },
+        {
+          "target": "fighter, 3 m2 RCS, normal volume search",
+          "range_km": {
+            "value": 200,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-irbis-e"
+            ],
+            "note": "Wikipedia: 400 km in a narrow field of view, 200 km otherwise."
+          }
+        },
+        {
+          "target": "low-observable target, 0.01 m2 RCS, head-on",
+          "range_km": {
+            "value": 90,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": false,
+            "sources": [
+              "aft-su35",
+              "apa-flanker-radars"
+            ],
+            "note": "Manufacturer claim: up to 90 km (APA: about 50 nmi) against a closing 0.01 m2 target."
+          }
+        },
+        {
+          "target": "1 m2 RCS target",
+          "range_km": {
+            "value": 283,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "apa-flanker-radars"
+            ],
+            "note": "Air Power Australia table value of about 153 nmi against 1 m2 - an analyst calculation."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 30,
+        "unit": "count",
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-flanker-radars",
+          "aft-su35",
+          "wiki-irbis-e",
+          "wiki-su35"
+        ],
+        "note": "Up to 30 air targets in track-while-scan."
+      },
+      "simultaneous_engagements": {
+        "value": 8,
+        "unit": "count",
+        "min": 2,
+        "max": 8,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "apa-flanker-radars",
+          "wiki-irbis-e",
+          "wiki-su35"
+        ],
+        "note": "Up to 8 targets with active-radar missiles (R-77 family); only 2 with semi-active R-27. Wikipedia adds up to 4 surface targets attacked with precision weapons."
+      },
+      "fitted_to": [
+        "RU_FTR_SU35S",
+        "RU_FTR_SU30SM"
+      ],
+      "fitted_to_note": "RU_FTR_SU35S (all aircraft). RU_FTR_SU30SM: only the Su-30SM2 sub-variant, which integrates Irbis-E in place of the N011M Bars.",
+      "notes": "The most powerful Russian fighter radar in widespread service, but still a passive array with a single (twin-TWT) transmitter: very high peak power buys range at the cost of being a conspicuous emitter, and its headline 350-400 km figure applies to a narrow cued sector against a 3 m2 target, not to routine volume search. Airforce Technology lists air-to-air, air-to-ground, air-to-sea, mapping, Doppler beam sharpening and SAR modes; no sea-target detection range is published. On the Su-35S it is paired with the OLS-35 IRST (Airforce Technology: about 50 km against a non-afterburning target head-on, 90 km tail-on) for emission-silent engagements. Wikipedia does not record Su-35S in Russian Naval Aviation; the type flies with the Aerospace Forces, while the Navy receives Irbis-E through the Su-30SM2. Designer guidance: in the long-range R-37M role the radar, not the missile, is likely to be the limiting element against small targets unless the fighter is cued by AEW or ground control.",
+      "sources": [
+        "apa-flanker-radars",
+        "aft-su35",
+        "wiki-irbis-e",
+        "wiki-bars-radar",
+        "wiki-su35",
+        "wiki-su30sm"
+      ]
+    },
+    {
+      "id": "RU_RADAR_N001",
+      "country": "RU",
+      "category": "RADAR_AIRBORNE",
+      "designation": "N001 Mech (Myech), RLPK-27 radar sighting system",
+      "nato_name": "Slot Back",
+      "display_name": "N001 Mech (Su-33)",
+      "technology": "Mechanically scanned twist-Cassegrain antenna, pulse-Doppler (medium and high PRF)",
+      "band": "X (3 cm)",
+      "role": "Air-intercept radar of the Su-27 family and the carrier-based Su-33: look-down/shoot-down search and track, illumination for semi-active R-27 missiles.",
+      "antenna_diameter_m": {
+        "value": 1.075,
+        "unit": "m",
+        "min": 1.075,
+        "max": 1.1,
+        "confidence": "medium",
+        "estimate": false,
+        "sources": [
+          "wiki-n001-myech",
+          "apa-flanker-radars"
+        ],
+        "note": "Wikipedia 1.075 m; Air Power Australia 1.1 m twisted Cassegrain."
+      },
+      "peak_power_kw": {
+        "value": 4,
+        "unit": "kW",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "apa-flanker-radars"
+        ],
+        "note": "Air Power Australia table: 1.0 kW average, 4.0 kW peak."
+      },
+      "average_power_kw": {
+        "value": 1,
+        "unit": "kW",
+        "confidence": "medium",
+        "estimate": true,
+        "sources": [
+          "apa-flanker-radars",
+          "wiki-n001-myech"
+        ],
+        "note": "APA 1.0 kW; Wikipedia 1 kW average."
+      },
+      "scan_limits": "+/-60 deg azimuth, -55 to +60 deg elevation (mechanical).",
+      "instrumented_range_km": {
+        "value": 140,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-n001-myech"
+        ],
+        "note": "Search range against a large bomber (Wikipedia)."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter, head-on search (3 m2 per Wikipedia; APA tabulates the same band against 1 m2)",
+          "range_km": {
+            "value": 90,
+            "unit": "km",
+            "min": 80,
+            "max": 100,
+            "confidence": "medium",
+            "estimate": true,
+            "sources": [
+              "wiki-n001-myech",
+              "apa-flanker-radars"
+            ],
+            "note": "Wikipedia: 80-100 km head-on against 3 m2; Air Power Australia: 43-53 nmi (80-98 km), tabulated in its 1 m2 column with conditions unspecified. The RCS basis therefore differs between sources."
+          }
+        },
+        {
+          "target": "fighter, 3 m2, tail-on (pursuit) search",
+          "range_km": {
+            "value": 40,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-n001-myech"
+            ],
+            "note": "Wikipedia."
+          }
+        },
+        {
+          "target": "fighter, 3 m2, track (lock-on) range",
+          "range_km": {
+            "value": 65,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-n001-myech"
+            ],
+            "note": "Wikipedia."
+          }
+        },
+        {
+          "target": "large bomber, head-on search",
+          "range_km": {
+            "value": 140,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-n001-myech"
+            ],
+            "note": "Wikipedia."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 10,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-n001-myech"
+        ],
+        "note": "Track-while-scan of 10 targets (N001 / N001V per Wikipedia)."
+      },
+      "simultaneous_engagements": {
+        "value": 1,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-n001-myech"
+        ],
+        "note": "Single-target engagement on the baseline N001 / N001V; only the export N001VE (Su-30MKK) engages two with R-77."
+      },
+      "mtbf_h": {
+        "value": 100,
+        "unit": "h",
+        "min": 5,
+        "max": 200,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-n001-myech"
+        ],
+        "note": "Early units 5 h MTBF, later 100 h, eventually raised to 200 h (Wikipedia)."
+      },
+      "fitted_to": [
+        "RU_FTR_SU33"
+      ],
+      "notes": "The Su-33 retains an essentially unmodified N001 inside its SUV-33 weapons-control system, with sea-optimised look-down reported but uncited (Wikipedia). It is a 1980s single-target-engagement set: one target at a time with the semi-active R-27 (the radar must keep illuminating), plus R-73 infrared missiles; Wikipedia notes speculation that Slot Back has poor multi-target tracking, leaving the Su-33 dependent on other radar platforms such as the Ka-31 AEW helicopter and ship control. It has no meaningful air-to-surface mode in Russian naval service - Gordon and Gunston are quoted as calling the Su-33 incapable of launching missiles against surface targets; ground attack relies on unguided bombs and rockets aimed with the SVP-24 computing sight fitted to at least six aircraft before the 2016 Syria deployment. Planned radar upgrades were not funded. Fleet: 24 built; Wikipedia cites about 18-19 airframes remaining in 2015-17 (an IISS-attributed \"40+\" in the same article is inconsistent with production).  For the game: range and look-down adequate against non-stealthy aircraft, weak against low-RCS targets and jamming, one SARH engagement at a time.",
+      "sources": [
+        "wiki-n001-myech",
+        "apa-flanker-radars",
+        "wiki-su33"
+      ]
+    },
+    {
+      "id": "RU_RADAR_ZHUK",
+      "country": "RU",
+      "category": "RADAR_AIRBORNE",
+      "designation": "Zhuk-ME (N010 family; export designation of Zhuk-M)",
+      "nato_name": null,
+      "display_name": "Zhuk-ME (MiG-29K/KUB)",
+      "technology": "Mechanically scanned slotted planar array, pulse-Doppler, multimode",
+      "band": "X",
+      "role": "Multimode radar of the MiG-29K/KUB carrier fighter: air search, track and multi-target engagement, sea-surface search, ground mapping and terrain following.",
+      "antenna_diameter_m": {
+        "value": 0.624,
+        "unit": "m",
+        "min": 0.624,
+        "max": 0.7,
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-zhuk-radar",
+          "apa-zhuk-ae"
+        ],
+        "note": "Wikipedia: 624 mm slotted array. Air Power Australia describes the MiG-29 fit as the \"0.7 metre aperture configuration\" (the antenna structure envelope)."
+      },
+      "weight_kg": {
+        "value": 220,
+        "unit": "kg",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-zhuk-radar",
+          "wiki-mig29k"
+        ],
+        "note": "Wikipedia."
+      },
+      "scan_limits": "+/-85 deg azimuth, +56 / -40 deg elevation (mechanical).",
+      "instrumented_range_km": {
+        "value": 300,
+        "unit": "km",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-zhuk-radar",
+          "wiki-mig29k"
+        ],
+        "note": "Largest quoted figure: destroyer-class ship detected at up to 300 km (export-brochure figure via Wikipedia; requires high altitude for horizon)."
+      },
+      "range_vs_targets": [
+        {
+          "target": "fighter, 5 m2 RCS, head-on",
+          "range_km": {
+            "value": 120,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-zhuk-radar",
+              "wiki-mig29k"
+            ],
+            "note": "Export-brochure figure relayed by Wikipedia (two Wikipedia articles, same origin)."
+          }
+        },
+        {
+          "target": "destroyer-size ship",
+          "range_km": {
+            "value": 300,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-zhuk-radar",
+              "wiki-mig29k"
+            ],
+            "note": "Export-brochure figure via Wikipedia; radar-horizon limited, so only from high altitude."
+          }
+        },
+        {
+          "target": "bridge-size fixed target",
+          "range_km": {
+            "value": 120,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-zhuk-radar",
+              "wiki-mig29k"
+            ],
+            "note": "Export-brochure figure via Wikipedia."
+          }
+        },
+        {
+          "target": "tank",
+          "range_km": {
+            "value": 25,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": false,
+            "sources": [
+              "wiki-zhuk-radar",
+              "wiki-mig29k"
+            ],
+            "note": "Export-brochure figure via Wikipedia."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 10,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-zhuk-radar",
+          "wiki-mig29k"
+        ],
+        "note": "Up to 10 air targets tracked; up to 2 surface targets tracked at once."
+      },
+      "simultaneous_engagements": {
+        "value": 4,
+        "unit": "count",
+        "confidence": "low",
+        "estimate": false,
+        "sources": [
+          "wiki-zhuk-radar",
+          "wiki-mig29k"
+        ],
+        "note": "Up to 4 air targets engaged simultaneously with active-radar missiles."
+      },
+      "fitted_to": [
+        "RU_FTR_MIG29K"
+      ],
+      "notes": "A compact mechanically scanned set - about half the aperture of the Flanker radars - so air-to-air detection range is modest (roughly 120 km against a 5 m2 fighter). Its real value to a carrier air wing is that, unlike the Su-33's N001, it is genuinely multimode: it has sea-search, ground-mapping and terrain-following modes, and its four simultaneous air engagements imply active-radar missiles. Reliability is a documented weakness: Wikipedia reports Indian Navy Zhuk-ME sets becoming defective after around 60 flight hours and India pursuing an indigenous AESA replacement (the Zhuk-AE AESA is described as a modular upgrade path for existing Zhuk-ME sets). Russian Navy: 20 MiG-29KR and 4 MiG-29KUBR delivered by 2016 to the 100th Independent Shipborne Fighter Aviation Regiment; one KUBR lost off Admiral Kuznetsov on 13 November 2016; about 22 in service. Air Power Australia gives 1 kW average / 5 kW peak for the original N010 Zhuk baseline but nothing specific to Zhuk-ME, so no power figure is recorded.",
+      "sources": [
+        "wiki-zhuk-radar",
+        "wiki-mig29k",
+        "apa-zhuk-ae"
+      ]
+    },
+    {
+      "id": "RU_RADAR_ZASLON_M",
+      "country": "RU",
+      "category": "RADAR_AIRBORNE",
+      "designation": "Zaslon-AM (upgraded N007 / RP-31 Zaslon of the MiG-31BM, Baget-55 processor); frequently called \"Zaslon-M\" in secondary sources",
+      "nato_name": null,
+      "display_name": "Zaslon-AM PESA (MiG-31BM)",
+      "technology": "Fixed PESA, X-band radar array interleaved with an L-band IFF/transponder array; digital processor upgraded from Argon-15A to Baget",
+      "band": "X (with L-band IFF section)",
+      "role": "Long-range interception radar of the MiG-31BM: wide-area search, multi-target track and guidance of R-33S / R-37M long-range missiles; forms a four-aircraft datalinked barrier.",
+      "antenna_diameter_m": {
+        "value": 1.1,
+        "unit": "m",
+        "min": 1.1,
+        "max": 1.4,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-zaslon"
+        ],
+        "note": "Original Zaslon antenna 1.1 m. The 1.4 m antenna belongs to the Zaslon-M built for the cancelled MiG-31M; Wikipedia also attributes Zaslon-M to the MiG-31BM, so some sources would give 1.4 m. The BM is a rebuild of existing airframes and Zaslon-AM is described only as a processor upgrade, hence 1.1 m is recorded."
+      },
+      "scan_limits": "+/-70 deg azimuth, +70 / -60 deg elevation (electronic, fixed array) for the base Zaslon.",
+      "instrumented_range_km": {
+        "value": 320,
+        "unit": "km",
+        "min": 200,
+        "max": 400,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-mig31",
+          "ruwiki-mig31"
+        ],
+        "note": "MiG-31BM maximum air-target detection range 320 km (English and Russian Wikipedia). Figures of 400 km against a 19-20 m2 target and 282 km against 5 m2 are quoted for \"Zaslon-M\"; the original Zaslon gave about 200 km against a 16-19 m2 bomber (Wikipedia, Airforce Technology)."
+      },
+      "range_vs_targets": [
+        {
+          "target": "air target, maximum (MiG-31BM, type unspecified)",
+          "range_km": {
+            "value": 320,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-mig31",
+              "ruwiki-mig31"
+            ],
+            "note": "Both Wikipedia editions; provenance Russian press statements."
+          }
+        },
+        {
+          "target": "large aircraft, 19-20 m2 RCS (quoted for Zaslon-M)",
+          "range_km": {
+            "value": 400,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-zaslon",
+              "wiki-mig31",
+              "ruwiki-mig31"
+            ],
+            "note": "Quoted for Zaslon-M; whether it applies to the fielded Zaslon-AM is unclear."
+          }
+        },
+        {
+          "target": "fighter-bomber, 5 m2 RCS (quoted for Zaslon-M)",
+          "range_km": {
+            "value": 282,
+            "unit": "km",
+            "confidence": "low",
+            "estimate": true,
+            "sources": [
+              "wiki-zaslon",
+              "wiki-mig31",
+              "ruwiki-mig31"
+            ],
+            "note": "Quoted for Zaslon-M."
+          }
+        },
+        {
+          "target": "bomber, 16-19 m2 RCS, head-on (original Zaslon baseline)",
+          "range_km": {
+            "value": 200,
+            "unit": "km",
+            "confidence": "medium",
+            "estimate": true,
+            "sources": [
+              "wiki-zaslon",
+              "aft-mig31",
+              "ruwiki-mig31"
+            ],
+            "note": "Baseline Zaslon; Airforce Technology gives a 200 km scan distance. Rear-hemisphere detection of a 3 m2 fighter is only 35 km."
+          }
+        }
+      ],
+      "simultaneous_tracks": {
+        "value": 24,
+        "unit": "count",
+        "min": 10,
+        "max": 24,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-mig31",
+          "ruwiki-mig31",
+          "aft-mig31"
+        ],
+        "note": "MiG-31BM tracks up to 24 targets (original Zaslon: 10). Airforce Technology words this as the BM being able to \"intercept 24 targets simultaneously\", which is a track count, not an engagement count."
+      },
+      "simultaneous_engagements": {
+        "value": 6,
+        "unit": "count",
+        "min": 4,
+        "max": 8,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "wiki-zaslon",
+          "wiki-mig31",
+          "ruwiki-mig31",
+          "aft-mig31"
+        ],
+        "note": "Sources disagree. 6 is the best-supported figure: the Zaslon article gives 6 for Zaslon-A (\"was originally 4\") and for Zaslon-M, and the MiG-31 article's radar and variant-differences sections give 6 for the BM. 8 appears only in the MiG-31 article's BM variants paragraph (and Russian Wikipedia). The original Zaslon engaged 4 (Airforce Technology, Wikipedia), and the BM's Baget computer selects four highest-priority targets for R-33S guidance; with four long-range missiles under the fuselage, 4 is the practical long-range salvo."
+      },
+      "automatic_track_range_km": {
+        "value": 280,
+        "unit": "km",
+        "min": 120,
+        "max": 280,
+        "confidence": "low",
+        "estimate": true,
+        "sources": [
+          "ruwiki-mig31"
+        ],
+        "note": "Russian Wikipedia gives a maximum engagement range of 280 km for the MiG-31BM complex; base Zaslon automatic track range 120 km."
+      },
+      "fitted_to": [
+        "RU_FTR_MIG31"
+      ],
+      "notes": "Roster note: the roster id says ZASLON_M while its name says Zaslon-AM. Open sources conflate two things - Zaslon-M, the enlarged 1.4 m radar developed for the cancelled MiG-31M (used in the April 1994 R-37 shot at 300 km), and Zaslon-AM, the Leninets/NIIP upgrade of the in-service Zaslon/Zaslon-A in which the Argon-15A computer is replaced by Baget processors (Wikipedia). The MiG-31BM in service carries the latter; the performance figures attributed to it in secondary sources (320 km detection, 24 tracks, 6-8 engagements, target closing speeds to Mach 6) are Russian press-statement values and should be treated as optimistic. Wikipedia quotes a claim that the BM is 2.6 times as effective as the basic MiG-31. Employment: MiG-31s operate as a datalinked group - the APD-518 link lets four aircraft up to 200 km apart share radar pictures and cover a front of 800-900 km, and a MiG-31 can act as a mini-AWACS directing other fighters; it also exchanges data with the A-50. The R-37M is carried only by the BM. Designer guidance: model this as a long-range look-down interceptor radar for use against bombers, AEW / tanker / patrol aircraft and cruise missiles, with a fixed array (limited off-boresight coverage), poor rear-hemisphere performance (35 km against a 3 m2 fighter on the base set) and only a secondary, claimed air-to-surface capability (Kh-31 family). Inventory per Wikipedia (2020): 85-131 MiG-31BM in the Aerospace Forces; Naval Aviation 22 MiG-31BM and 10 MiG-31B/BS. The radar fit of the MiG-31K / MiG-31I Kinzhal carriers could not be confirmed in the sources opened.",
+      "sources": [
+        "wiki-zaslon",
+        "wiki-mig31",
+        "ruwiki-mig31",
+        "aft-mig31"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wiki-yasen-class",
+      "title": "Yasen-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Yasen-class_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "hisutton-pr885-severodvinsk",
+      "title": "Yasen Class: Russia's most potent submarines",
+      "publisher": "Covert Shores (H I Sutton)",
+      "url": "http://www.hisutton.com/Pr885_Severodvinsk_Class.html",
+      "published": "2019-04-13",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-yasen-graney",
+      "title": "Yasen / Graney Class Submarine, Russia",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/yasengraneysubmarine/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-pr885",
+      "title": "Nuclear-powered cruise missile submarines, Project 885 / 08851",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_885.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "ruwiki-pr885",
+      "title": "Podvodnye lodki proekta 885 «Yasen» (Project 885 Yasen submarines)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D0%BB%D0%BE%D0%B4%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0_885_%C2%AB%D0%AF%D1%81%D0%B5%D0%BD%D1%8C%C2%BB",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "warbook-pr885",
+      "title": "Podvodnye lodki proekta 885 «Yasen»",
+      "publisher": "war-book.ru",
+      "url": "https://war-book.ru/podvodnye-lodki-proekta-885-yasen/",
+      "accessed": "2026-12-04",
+      "type": "other",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr955",
+      "title": "Nuclear-powered ballistic missile submarines, Project 955 / 955A",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_955.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-kilo-class",
+      "title": "Kilo-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kilo-class_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-kilo636",
+      "title": "SSK Kilo Class (Type 636)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/kilo/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "navaltech-kilo877",
+      "title": "SSK Kilo Class (Type 877EKM)",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/kilo877/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-pr877",
+      "title": "Diesel-electric submarines, Project 877 / 636",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_877.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "ruwiki-pr877",
+      "title": "Podvodnye lodki proekta 877 «Paltus»",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D0%BB%D0%BE%D0%B4%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0_877_%C2%AB%D0%9F%D0%B0%D0%BB%D1%82%D1%83%D1%81%C2%BB",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "ruwiki-pr636",
+      "title": "Podvodnye lodki proekta 636 «Varshavyanka»",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D0%BB%D0%BE%D0%B4%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0_636_%C2%AB%D0%92%D0%B0%D1%80%D1%88%D0%B0%D0%B2%D1%8F%D0%BD%D0%BA%D0%B0%C2%BB",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "nvo-2004-sankt-peterburg",
+      "title": "Article on the launch of the Project 677 submarine Sankt-Peterburg (Nezavisimoye Voyennoye Obozreniye, 12 November 2004)",
+      "publisher": "Nezavisimoye Voyennoye Obozreniye (NVO)",
+      "url": "http://nvo.ng.ru/armament/2004-11-12/6_peterburg.html",
+      "published": "2004-11-12",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "nvo-2021-submarines",
+      "title": "Article on Russian non-nuclear submarine exports and the Lada / Amur-1650 (Nezavisimoye Voyennoye Obozreniye, 21 October 2021)",
+      "publisher": "Nezavisimoye Voyennoye Obozreniye (NVO)",
+      "url": "https://nvo.ng.ru/nvo/2021-10-21/4_1163_submarines.html",
+      "published": "2021-10-21",
+      "accessed": "2026-12-04",
+      "type": "trade_press",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-pr677",
+      "title": "Diesel-electric submarines, Project 677",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_677.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-lada-class",
+      "title": "Lada-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lada-class_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "ruwiki-pr677",
+      "title": "Podvodnye lodki proekta 677 «Lada»",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5_%D0%BB%D0%BE%D0%B4%D0%BA%D0%B8_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0_677_%C2%AB%D0%9B%D0%B0%D0%B4%D0%B0%C2%BB",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "airwar-ka27",
+      "title": "Ka-27 (history and description of the Ka-27PL and its Osminog search system)",
+      "publisher": "Ugolok Neba (airwar.ru)",
+      "url": "http://www.airwar.ru/enc/sh/ka27.html",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "ruwiki-ka27",
+      "title": "Ka-27",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0-27",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "navaltech-ka27",
+      "title": "Ka-27 / Ka-28 Helix anti-submarine helicopter",
+      "publisher": "Naval Technology",
+      "url": "https://www.naval-technology.com/projects/ka27/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-ka27",
+      "title": "Kamov Ka-27",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-27",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "fas-pr949",
+      "title": "Project 949 Granit / Oscar I, Project 949A Antey / Oscar II",
+      "publisher": "Federation of American Scientists",
+      "url": "https://nuke.fas.org/guide/russia/theater/949.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "russianships-pr971",
+      "title": "Nuclear-powered attack submarines, Project 971",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_971.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr945",
+      "title": "Nuclear-powered attack submarines, Project 945 / 945A",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_945.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr671rtm",
+      "title": "Nuclear-powered attack submarines, Project 671RTM / 671RTMK",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_671rtm.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr667bdrm",
+      "title": "Nuclear-powered ballistic missile submarines, Project 667BDRM",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/submarines/project_667bdrm.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-akula-class",
+      "title": "Akula-class submarine",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Akula-class_submarine",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr956",
+      "title": "Destroyers, Project 956 / 956E / 956EM",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_956.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr1155",
+      "title": "Large anti-submarine ships, Project 1155 / 1155M",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_1155.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr1164",
+      "title": "Missile cruisers, Project 1164",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_1164.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr1144",
+      "title": "Heavy nuclear-powered missile cruisers, Project 1144 / 11442 / 11442M",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_1144.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr20380",
+      "title": "Corvettes, Project 20380 / 20385",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_20380.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr11356",
+      "title": "Frigates, Project 11356",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_11356.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr22800",
+      "title": "Small missile ships, Project 22800",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_22800.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr21631",
+      "title": "Small missile ships, Project 21631",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_21631.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "russianships-pr22350",
+      "title": "Frigates, Project 22350",
+      "publisher": "RussianShips.info",
+      "url": "http://russianships.info/eng/warships/project_22350.htm",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "C"
+    },
+    {
+      "id": "ruwiki-pr20380",
+      "title": "Korvety proekta 20380 (Project 20380 corvettes)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%B2%D0%B5%D1%82%D1%8B_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0_20380",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "ruwiki-pr22350",
+      "title": "Fregaty proekta 22350 (Project 22350 frigates)",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D1%8B_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0_22350",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-gorshkov-class",
+      "title": "Admiral Gorshkov-class frigate",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Admiral_Gorshkov-class_frigate",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-slava-class",
+      "title": "Slava-class cruiser",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-udaloy-class",
+      "title": "Udaloy-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Udaloy-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-sovremenny-class",
+      "title": "Sovremenny-class destroyer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sovremenny-class_destroyer",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "apa-flanker-radars",
+      "title": "Flanker Radars",
+      "publisher": "Air Power Australia",
+      "url": "https://www.ausairpower.net/APA-Flanker-Radars.html",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "apa-zhuk-ae",
+      "title": "Phazotron Zhuk AE: Assessing Russia's First Fighter AESA",
+      "publisher": "Air Power Australia",
+      "url": "https://www.ausairpower.net/APA-Zhuk-AE-Analysis.html",
+      "accessed": "2026-12-04",
+      "type": "think_tank",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-bars-radar",
+      "title": "Bars radar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bars_radar",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-irbis-e",
+      "title": "Irbis-E",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Irbis-E",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-su35",
+      "title": "Su-35 Flanker-E Multirole Fighter",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/su-35/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    },
+    {
+      "id": "wiki-su35",
+      "title": "Sukhoi Su-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-35",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-su30sm",
+      "title": "Sukhoi Su-30 (Su-30SM / SM2 sections)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-30SM",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-n001-myech",
+      "title": "N001 Myech",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/N001_Myech",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-su33",
+      "title": "Sukhoi Su-33",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-33",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zhuk-radar",
+      "title": "Zhuk (radar)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zhuk_(radar)",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-mig29k",
+      "title": "Mikoyan MiG-29K",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29K",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-zaslon",
+      "title": "Zaslon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zaslon",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "wiki-mig31",
+      "title": "Mikoyan MiG-31",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "ruwiki-mig31",
+      "title": "MiG-31",
+      "publisher": "Wikipedia (Russian)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%93-31",
+      "accessed": "2026-12-04",
+      "type": "encyclopedia",
+      "reliability": "C"
+    },
+    {
+      "id": "aft-mig31",
+      "title": "MiG-31 Foxhound Interceptor",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/mig-31/",
+      "accessed": "2026-12-04",
+      "type": "reference",
+      "reliability": "B"
+    }
+  ]
+}

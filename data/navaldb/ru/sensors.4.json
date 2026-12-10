@@ -1,0 +1,1524 @@
+{
+ "country": "RU",
+ "category": "sensors",
+ "generated": "2026-12-04",
+ "entries": [
+  {
+   "id": "RU_RADAR_PNA",
+   "country": "RU",
+   "category": "RADAR_AIRBORNE",
+   "designation": "PNA (Planeta-Nositel, izdeliye 030A) navigation/attack radar; PNA-D on the Tu-22M3; NV-45 / NV-45M on upgraded Tu-22M3 and Tu-22M3M",
+   "nato_name": "Down Beat",
+   "display_name": "PNA \"Down Beat\" navigation/attack radar (Tu-22M3) and NV-45 (Tu-22M3M)",
+   "technology": "PNA: pulse radar with a mechanically steered parabolic antenna in the nose, duplicated transmitter and processing chains. NV-45 / NV-45M: replacement radar, described by English Wikipedia as a phased array (not confirmed by a primary source).",
+   "band": "Not stated in the sources consulted.",
+   "role": "Forward-looking search, navigation-update and missile-targeting radar of the Tu-22M3: finds and designates large radar-contrast targets (ships, coastal and area targets) for the Kh-22 / Kh-32, corrects the NK-45 navigation complex, and supports radar bombing together with the OPB-015T optical/TV bombsight.",
+   "variants_note": "Air Power Australia names the Backfire-B radar PNA-B \"Rubin\" and the Backfire-C (Tu-22M3) radar \"Leninets PNA-D\", the latter adding Doppler beam sharpening and terrain-avoidance modes. Wikipedia calls the Tu-22M3 set \"Almaz PNA (Planeta Nositel, izdeliye 030A)\", NATO \"Down Beat\". The roster spelling \"PN-A / PN-AD\" corresponds to these PNA / PNA-D designations. NV-45: work began 2007, first flown on a Tu-22M in 2008, four overhauled Tu-22M3 refitted with it in 2014-2015; the Tu-22M3M was to receive a further modified NV-45M. Russian Wikipedia says that, per Tupolev, the Tu-22M3M received a \"fundamentally new\" radar, and separately reports that Chinese specialist military media identified it as Irbis-E (unconfirmed third-hand report; Irbis-E is the Su-35 fighter radar). The separate, cheaper SVP-24-22 Gefest upgrade is a computing/bombing subsystem with digital radar-signal processing that keeps the original radar.",
+   "status": "operational (PNA on surviving Tu-22M3); NV-45 on a handful of aircraft; Tu-22M3M prototypes only confirmed",
+   "instrumented_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No instrumented or detection range for the PNA or NV-45 was found in any source opened for this task. Do not invent one: derive detection of ships from radar-horizon geometry and the launch-range data below."
+   },
+   "peak_power_kw": {
+    "value": 130,
+    "unit": "kW",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ruwiki-tu22m"
+    ],
+    "note": "Russian Wikipedia: pulse power \"up to 130 kW\". Single encyclopedia source."
+   },
+   "range_vs_targets": [
+    {
+     "target": "large ship (\"point\" radar-contrast target): practical Kh-22 launch range, which requires the aircraft radar to have found and designated the target and the missile seeker to have locked on before release",
+     "range_km": {
+      "value": 300,
+      "unit": "km",
+      "min": 140,
+      "max": 300,
+      "confidence": "low",
+      "estimate": true,
+      "sources": [
+       "ruwiki-tu22m",
+       "ruwiki-kh22"
+      ],
+      "note": "Russian Wikipedia (Tu-22M): Kh-22 maximum launch range \"up to 300 km against point targets and up to 600 km against area targets\". Russian Wikipedia (Kh-22): firing range 140-300 km (460-600 km for the long-range/area mode). This is a launch-envelope figure used as a proxy for the radar-plus-seeker lock range against a large ship; it is not a published radar specification."
+     }
+    },
+    {
+     "target": "US carrier task forces (USS Enterprise, USS Midway), 30 Sep - 1 Oct 1982 North Pacific simulated attack: distance to which eight Tu-22Ms closed while locked on",
+     "range_km": {
+      "value": 200,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": true,
+      "sources": [
+       "wiki-tu22m"
+      ],
+      "note": "Wikipedia: eight aircraft \"locked onto\" the task forces and came within about 200 km (120 mi). An observed peacetime data point for the earlier Tu-22M2 force, not a maximum detection range."
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not published."
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not published. The practical limit is the missile load: up to three Kh-22/Kh-32 per Tu-22M3 (one or two typical)."
+   },
+   "fitted_to": [
+    "RU_BMR_TU22M3"
+   ],
+   "notes": "EMPLOYMENT. The Tu-22M3 is a missile carrier whose anti-ship kill chain runs through this radar: the crew must find the target on the PNA, hand it to the missile, and (for the active-radar Kh-22 variants) obtain seeker lock while the missile is still on the pylon before launch. That forces the bomber to climb and radiate inside the launch envelope - roughly 140-300 km from a ship - so a wargame should model the Tu-22M3 as needing either its own radar line of sight to the target at that distance or third-party cueing, and as detectable by ESM whenever it is searching. Air Power Australia lists a SMKRITs receiver for RORSAT (Legenda) satellite targeting data, and mentions the Tu-95RTs Bear-D as a Soviet off-board targeting source (in the Kh-15 context, not explicitly as cueing for the Backfire radar); Legenda is defunct (see RU_SAT_LIANA). LIMITATIONS. The original Kh-22 seeker worked on fixed frequencies and was vulnerable to jamming, which is why the Kh-32 was developed; the Kh-32 (inertial plus radar seeker, 600-1,000 km quoted range) far out-ranges anything the launching aircraft can see with its own radar, so long-range Kh-32 shots depend on off-board targeting (analyst inference, not a sourced statement). Russian Wikipedia notes that the Kh-22 radar guidance struggles to distinguish targets in urban terrain, which matters for its land-attack use against Ukraine (English Wikipedia relays an August 2024 report by Ukraine's commander-in-chief implying 362 Kh-22/Kh-32 fired by then; Ukrainian media in January 2026 gave 412 used against Ukraine - Ukrainian figures, not independently verified) but not for open-ocean ship targets. Russian Wikipedia says the Tu-22M3M programme (45.03M) was specifically about improving the range, resolution and jam-resistance of the radar and adding a new weapon-control system for the Kh-32. No terrain-following radar is fitted (APA). ASSOCIATED EQUIPMENT (not separate roster ids): NK-45 navigation complex; OPB-015T optical/TV bombsight; PRS-4KM Krypton (\"Box Tail\") tail gun-laying radar with about 4 km lock range; Ural self-protection suite (Avtomat-3 RWR, SPS-171/172 Sorbtsiya jammers, L-082 MAK-UL IR missile-approach warner, APP-50 dispensers). FLEET STATUS. Tu-22M3M: rolled out 16 Aug 2018, first flight 28 Dec 2018, second aircraft flew 20 Mar 2020; up to 30 conversions were planned but no source opened confirms more than the prototypes. Ukrainian analysis relayed in June 2026 puts the nominal Tu-22M3 inventory at 41 at the start of the war and only about 9-10 operational by mid-2026; satellite imagery confirmed four destroyed at Belaya on 1 June 2025. Treat the anti-ship Backfire force as small and shrinking.",
+   "sources": [
+    "wiki-tu22m",
+    "ruwiki-tu22m",
+    "apa-backfire",
+    "ruwiki-kh22",
+    "wiki-kh22",
+    "wiki-kh32",
+    "euromaidan-tu22m3-2026",
+    "twz-spiderweb-evidence-2025",
+    "online-ua-kh22-2026"
+   ]
+  },
+  {
+   "id": "RU_RADAR_KORSHUN",
+   "country": "RU",
+   "category": "RADAR_AIRBORNE",
+   "designation": "Korshun (\"Kite\") radar of the Korshun-K search-and-targeting system (Tu-142MK, Bear-F Mod 3); Korshun-KN-N system with Nashatyr-Nefrit ASW avionics and Zarechye sonobuoy processor (Tu-142MZ, Bear-F Mod 4)",
+   "nato_name": "Wet Eye (attribution uncertain - the same NATO name is also applied to the Il-38 Berkut radar)",
+   "display_name": "Korshun-K / Korshun-KN-N search-and-targeting system (Tu-142MK / MZ)",
+   "technology": "Mechanically scanned 360-degree surface-search radar in a ventral teardrop radome ahead of the forward weapons bay, integrated with a digital computer (Argon-15), sonobuoy receivers/processors, MAD and navigation system.",
+   "band": "Not stated in the sources consulted.",
+   "role": "Maritime surface search (surfaced submarines, masts, ships), navigation, sonobuoy-field management and attack computation for long-range ASW patrol aircraft.",
+   "variants_note": "Tu-142 (Mod 1): Berkut-95 system shared with the Il-38. Tu-142M (Mod 2) / Tu-142MK (Mod 3): Korshun / Korshun-K, first Tu-142 with a MAD (MMS-106 Ladoga on the fin tip). Tu-142MZ (Tu-142M3, Mod 4): Korshun-KN-N with Nashatyr-Nefrit avionics and the Zarechye acoustic processor (replacing Kaira), able to work RGB-16 and RGB-26 buoys plus the older Berkut RGB-1A / RGB-2; operational 1993.",
+   "status": "operational (small fleet)",
+   "instrumented_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No manufacturer or official range figure found. The only number seen is 277.8 km (150 nm) maximum / 0.4 km minimum for \"Korshun-KN-N [Wet Eye]\" in a hobby wargame database relayed by a secondary blog; it is not used as the value here. Radar horizon from patrol altitude, not radar power, will normally govern detection of ships."
+   },
+   "range_vs_targets": [],
+   "simultaneous_tracks": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not published."
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable (search and ASW attack-computation system)."
+   },
+   "sonobuoy_capacity": {
+    "value": 176,
+    "unit": "count",
+    "min": 126,
+    "max": 400,
+    "confidence": "low",
+    "estimate": true,
+    "sources": [
+     "apa-bear-tr",
+     "thaimil-tu142-2021",
+     "ruwiki-tu142"
+    ],
+    "note": "Sources disagree widely: Air Power Australia gives a bay capacity of up to 176 buoys (typically RGB-15, RGB-25, RGB-55A, RGB-75); a compilation citing Navy Recognition gives a typical load of 126 buoys plus 6 torpedoes; Russian Wikipedia says up to 400 buoys in total. The load trades against torpedoes and depth charges."
+   },
+   "mad": "MMS-106 Ladoga magnetometer in an aft-facing fairing on the fin tip (Tu-142MK onward). Russian Wikipedia notes its practical use is badly hampered by its location in an area where static charge builds up in flight.",
+   "fitted_to": [
+    "RU_MPA_TU142"
+   ],
+   "notes": "WHAT IT IS. \"Korshun\" names both the radar and the whole search-and-targeting system (STS). Submarine detection is done by the sonobuoy field, not the radar: passive omni and directional buoys, low-frequency (infrasonic) buoys and explosive sound sources for active echo-ranging, processed on board; the radar finds surfaced or snorkelling boats and ships, positions the buoy field and navigates. A pair of Korshun-equipped Tu-142s can exchange tactical data automatically (Russian Wikipedia). RELIABILITY AND OBSOLESCENCE. Stage A trials from November 1975 showed poor performance; Stage B trials (April-October 1978) found the avionics \"extremely unreliable\", yet the Tu-142MK was cleared for service in November 1980. Wikipedia states that the Korshun-K system was already becoming obsolete as it entered service because submarine quieting had overtaken its acoustic-band buoys - hence the Tu-142MZ, whose new buoys and processor are credited with 50 percent greater coverage. Neither variant has had a modern mission-system refit comparable to the Il-38N Novella: 2018 reporting describes Taganrog deliveries as overhauls, plus a planned SVP-24 bombing computer and, for Northern Fleet aircraft, a datalink to receive targeting data from Forpost UAVs. Model it as a 1970s/1980s-generation system: adequate against noisy targets and surface contacts, weak against modern quiet SSNs/SSKs. NUMBERS. 43 Tu-142MK built; Tu-142 production ended in 1994 after about 100 aircraft. Russian Wikipedia (citing The Military Balance 2024) lists 12 Tu-142MK/MZ plus 10 Tu-142MR communications relay aircraft; a 2018 Army Recognition report cited 22 Tu-142M/MR (from The Military Balance). English Wikipedia lists 29 Tu-142M3/MR/MK in service, but its footnote for that figure is the same 2018 Army Recognition page, which says 22, so 29 is weakly supported. Working range: 22-29 airframes in total (including the MR relay aircraft), of which about 12 are ASW-capable MK/MZ; the claimed May 2026 Taganrog strike may have removed two more. Bases: Kipelovo/Fedotovo (Northern Fleet) and Kamenny Ruchey (Pacific Fleet). Ukraine claimed two Tu-142 destroyed by drones at Taganrog on 30 May 2026 (Ukrainian claim with video, not independently confirmed). OTHER SENSORS mentioned by APA for the Tu-142M family: Pingvin thermal imager, an infrared tracker, a diesel-exhaust sniffer; the Mod 4 has an improved EW suite.",
+   "sources": [
+    "wiki-tu142",
+    "ruwiki-tu142",
+    "apa-bear-tr",
+    "thaimil-tu142-2021",
+    "armyrec-tu142mk-2018",
+    "armyrec-tu142-svp24-2018",
+    "kyivindependent-tu142-taganrog-2026",
+    "wiki-il38"
+   ]
+  },
+  {
+   "id": "RU_RADAR_NOVELLA",
+   "country": "RU",
+   "category": "RADAR_AIRBORNE",
+   "designation": "Novella-P-38 search-and-targeting system (Il-38N); export name Sea Dragon (Il-38SD)",
+   "nato_name": null,
+   "display_name": "Novella-P-38 / Sea Dragon mission system (Il-38N)",
+   "technology": "Integrated digital maritime-patrol mission system by Leninets: surface/air search radar, high-resolution thermal-imaging/optical turret under the nose, electronic-intelligence array in a box structure on struts above the forward fuselage, magnetometer, sonobuoy processing, digital computer and two operator consoles.",
+   "band": "Not confirmed. Air Power Australia mentions an X-band array in connection with the Sea Dragon suite.",
+   "role": "Replaces the 1960s Berkut-38 system on modernised Il-38N aircraft: detection and tracking of surface, air and underwater targets, ASW search with new-generation acoustic and magnetic buoys, ELINT, maritime ISR and target indication.",
+   "variants_note": "Sea Dragon was fitted to Indian Navy Il-38SD aircraft (retired 31 October 2023); Novella-P-38 is the Russian Navy version. The Berkut-38 it replaces is a panoramic stabilised radar with circular/sector scan and a detailed surface-mapping mode, NATO \"Wet Eye\".",
+   "status": "operational (small fleet)",
+   "instrumented_range_km": {
+    "value": 320,
+    "unit": "km",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "lenta-il38n-2012",
+     "armyrec-il38n-2017",
+     "wiki-il38"
+    ],
+    "note": "Russian MoD statement relayed by Lenta.ru (2012): the radar detects underwater, surface and air targets \"at up to 320 km\". Army Recognition and Wikipedia attach the 320 km figure to surface targets only. Target size and aircraft altitude are not stated; 320 km against a ship requires the aircraft to be at several kilometres altitude for line of sight."
+   },
+   "range_vs_targets": [
+    {
+     "target": "surface ship (size unspecified)",
+     "range_km": {
+      "value": 320,
+      "unit": "km",
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "armyrec-il38n-2017",
+       "wiki-il38",
+       "lenta-il38n-2012"
+      ],
+      "note": "Declared headline figure; horizon-limited in practice. Periscope/snorkel detection range is not published."
+     }
+    },
+    {
+     "target": "air target (type unspecified)",
+     "range_km": {
+      "value": 90,
+      "unit": "km",
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "armyrec-il38n-2017",
+       "wiki-il38"
+      ],
+      "note": "Army Recognition commentary and Wikipedia: aerial targets at up to 90 km. This is a self-protection / situational-awareness capability, not an AEW function."
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": 32,
+    "unit": "count",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "armyrec-il38n-2017",
+     "wiki-il38"
+    ],
+    "note": "\"Can track 32 above- and underwater targets simultaneously\" - air, surface and subsurface tracks combined."
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not published."
+   },
+   "fitted_to": [
+    "RU_MPA_IL38N"
+   ],
+   "notes": "CAPABILITY. The Russian Navy aviation chief (Kozhin, 2017) claimed Novella quadruples the aircraft's ability to search for submarines compared with the baseline Il-38; buoy data are shown on the operators' displays and the suite adds SIGINT and general ISR roles. On the evidence gathered here it is the only modern fixed-wing ASW mission system in Russian service - the Tu-142 fleet retains Korshun-generation equipment (see RU_RADAR_KORSHUN) - which is an assessment, not a sourced statement. Weapons integration reported for the Il-38N includes the APR-3 ASW missile-torpedo. DELIVERIES. First Il-38N to the Northern Fleet in March 2012; six delivered 2012-2015 (five under a May 2012 contract), and two more under a May 2015 contract, the eighth flying post-conversion tests in December 2016. About 30 conversions were announced in 2017, but Russian Wikipedia (citing The Military Balance 2024) lists only 7 Il-38N alongside 15 unmodernised Il-38. Treat each airframe as a scarce asset. COMBAT RECORD. In December 2025 Defense Express reported that an SBU drone with an airburst fragmentation warhead disabled an Il-38N at Yeysk - described as the only aircraft of its class available to Russia in the Black Sea theatre - detonating above the compartment housing its mission equipment and radar, and that this cleared the way for a subsequent Ukrainian attack on a Project 636 submarine in Novorossiysk (Ukrainian claim). LIMITS FOR MODELLING. The published ranges are declared maxima without stated target RCS; the sim should compute horizon range from aircraft altitude and cap it at 320 km for ships and 90 km for aircraft. No public figure exists for periscope detection, MAD range or buoy performance.",
+   "sources": [
+    "wiki-il38",
+    "ruwiki-il38",
+    "armyrec-il38n-2017",
+    "lenta-il38n-2012",
+    "bmpd-il38n-2016",
+    "defexpress-il38n-yeysk-2025",
+    "apa-bear-tr"
+   ]
+  },
+  {
+   "id": "RU_RADAR_OSMINOG",
+   "country": "RU",
+   "category": "RADAR_AIRBORNE",
+   "designation": "Initsiativa-2KM radar of the Osminog (\"Octopus\") search-and-sighting system (Ka-27PL); Kopyo-A (also reported as FH-A) AESA radar of the Phazotron-NIIR radar command-tactical system (Ka-27M)",
+   "nato_name": null,
+   "display_name": "Osminog suite / Initsiativa-2KM radar (Ka-27PL) and Kopyo-A AESA (Ka-27M)",
+   "technology": "Ka-27PL: mechanically scanned Initsiativa-2KM radar in a chin radome. Ka-27M: coherent-pulse radar with an active phased-array antenna mounted under the fuselage, giving all-round coverage.",
+   "band": "Not stated in the sources consulted.",
+   "role": "Shipborne ASW helicopter mission system: surface search (surfaced submarines, periscopes/snorkels, ships), navigation, and integration of dipping sonar, sonobuoys and MAD for submarine localisation and attack.",
+   "variants_note": "Osminog (Ka-27PL) has four subsystems - hydroacoustic (VGS-3 Ros-V dipping sonar), radar (Initsiativa-2KM), navigation/tactical display and computing - and was developed by Kvant in Ukraine according to Red Samovar. The Ka-27M replaces it with a Phazotron-NIIR suite (called \"Bumerang\" by Red Samovar, RKTS in Russian sources) built around the Kopyo-A AESA, with a new acoustic system, fixed MMS-27 magnetometer, Kema installation for RGB-16MK buoys, upgraded VGS-3 Ros-VME sonar, a signals-intelligence system and new LCD operator displays.",
+   "status": "operational (Ka-27PL and Ka-27M both in service)",
+   "instrumented_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No radar instrumented range is published for either set. Red Samovar says the Ka-27M \"search zone\" grew from 180 km to 250 km, but it is unclear whether that is a radar range or the helicopter's tactical search radius, so it is not used as a radar figure."
+   },
+   "range_vs_targets": [
+    {
+     "target": "Initsiativa-2KM (Ka-27PL): surface target with RCS 250 m2, helicopter at 100-500 m altitude",
+     "range_km": {
+      "value": 25,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-ka27"
+      ],
+      "note": "Russian Wikipedia: \"not less than 25 km\" - a specification floor, not a maximum. Single encyclopedia source."
+     }
+    },
+    {
+     "target": "Initsiativa-2KM (Ka-27PL): surface target with RCS 2 m2 (periscope/snorkel class)",
+     "range_km": {
+      "value": 5,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-ka27"
+      ],
+      "note": "Russian Wikipedia: \"not less than 5 km\". Sea state not given. Single encyclopedia source."
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": 10,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "redsamovar-ka27m-2017"
+    ],
+    "note": "Ka-27M Kopyo-A: Red Samovar states outright that it tracks 10 targets at once (declared figure, single secondary source, hence low confidence). No figure found for the Ka-27PL radar."
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not published."
+   },
+   "fitted_to": [
+    "RU_HELO_KA27"
+   ],
+   "notes": "NAMING. \"Osminog\" is the whole mission system of the Ka-27PL, not the radar; the radar proper is the Initsiativa-2KM. The Ka-27M radar appears as \"Kopyo-A\" in Red Samovar and as \"FH-A\" in Wikipedia - apparently the same Phazotron AESA. KA-27PL SENSOR SET. Initsiativa-2KM radar; VGS-3 Ros-V dipping sonar (see RU_SONAR_VGS3 - quoted figures seen: a submarine at 20 km per Red Samovar, versus 8 km against a Project 613 diesel boat at 6-8 kn, 100 m depth, sea state 2 per Russian Wikipedia); APM-73V towed magnetometer on an 85 m cable, which can only be carried in place of the dipping sonar; up to 36 RGB-NM / RGB-NM-1 sonobuoys with the A-100 Pakhra receiver. A data-transfer system allows cooperative work between helicopters (Red Samovar). KA-27M. Conversion of existing Ka-27PL airframes during overhaul (no new-build). Prototype work dates from 1998, state trials completed 2015; contracts for 8 (2013) and 14 (2014) aircraft; the first eight were handed over in December 2016, further batches from 2018 to the Baltic, Pacific and Northern Fleets; 46 conversions were planned. Russian Wikipedia (citing The Military Balance 2024) lists about 22 Ka-27M and about 45 Ka-27PL. The Russian MoD describes the Ka-27M as having a new search system and advanced radio-acoustic equipment for finding and attacking submarines; no detection ranges have been published. MODELLING. Treat the Ka-27PL radar as a short-range surface-search set (tens of km against ships, single-digit km against periscopes) and the Ka-27M as a modern multi-target maritime radar of unpublished range limited mainly by horizon at helicopter altitudes. A Ukrainian claim (May 2026) reports a Ka-27 struck by drones at Yeysk.",
+   "sources": [
+    "wiki-ka27",
+    "ruwiki-ka27",
+    "redsamovar-ka27m-2017",
+    "tass-ka27m-2017",
+    "tass-ka27m-2018",
+    "ukrinform-yeysk-2026"
+   ]
+  },
+  {
+   "id": "RU_RADAR_E801",
+   "country": "RU",
+   "category": "RADAR_AEW",
+   "designation": "E-801 Oko (\"Eye\")",
+   "nato_name": null,
+   "display_name": "E-801 Oko AEW radar (Ka-31)",
+   "technology": "Planar array about 6 m x 1 m (5.75 m long, 6 m2; 96 modules per Red Samovar) stowed flat under the fuselage and swung down 90 degrees for use; mechanically rotated in azimuth with electronic scanning in elevation. Developed by NNIIRT, Nizhny Novgorod.",
+   "band": "L-band (decimetric)",
+   "role": "Helicopter-borne airborne early warning and surface surveillance radar: extends the radar horizon of a ship group against low-flying aircraft/missiles and surface ships and passes the picture to ships for processing.",
+   "variants_note": "The designation E-801M is also seen for the radar but was not confirmed in the sources opened. Ka-31R is the Russian Navy version. The land-forces Ka-35 (Ka-31SV) replaces the E-801 with the 15S100.10 radar optimised for ground targets (about 5.5 m antenna, up to 80 tracks) and adds the L381 Vitebsk self-protection suite; it was used in Syria from 2016.",
+   "status": "operational (two helicopters in Russian Navy service)",
+   "instrumented_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No instrumented range published; see the target-specific figures. From the 3,500 m patrol altitude the 4/3-earth radar horizon to a sea-level target is about 245 km (geometry, not a sourced figure), which bounds surface detection."
+   },
+   "range_vs_targets": [
+    {
+     "target": "fighter-size air target",
+     "range_km": {
+      "value": 110,
+      "unit": "km",
+      "min": 100,
+      "max": 150,
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "wiki-ka31",
+       "redsamovar-ka31r-2020",
+       "aft-ka31",
+       "ruwiki-ka31"
+      ],
+      "note": "Wikipedia and Red Samovar: 110 km. Airforce Technology: up to 150 km. Russian Wikipedia: 100-150 km. Brochure-type figures; target RCS and altitude not stated."
+     }
+    },
+    {
+     "target": "surface ship (patrol-boat to ship size)",
+     "range_km": {
+      "value": 200,
+      "unit": "km",
+      "min": 100,
+      "max": 285,
+      "confidence": "medium",
+      "estimate": false,
+      "sources": [
+       "wiki-ka31",
+       "redsamovar-ka31r-2020",
+       "aft-ka31",
+       "ruwiki-ka31"
+      ],
+      "note": "Wikipedia and Red Samovar: 200 km for ship-size targets. Airforce Technology: 100-200 km. Russian Wikipedia: 250-285 km (250 km against a patrol boat). The higher figures approach or exceed the radar horizon from 3,500 m and should be treated as optimistic."
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": 40,
+    "unit": "count",
+    "min": 20,
+    "max": 40,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-ka31",
+     "aft-ka31",
+     "redsamovar-ka31r-2020",
+     "ruwiki-ka31"
+    ],
+    "note": "Wikipedia, Airforce Technology and Red Samovar: up to 40 targets. Russian Wikipedia: up to 20."
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable: the Ka-31 has no fighter-control or weapon-direction capability of its own; it relays its radar picture to ships."
+   },
+   "antenna_rotation_rpm": {
+    "value": 6,
+    "unit": "rpm",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-ka31",
+     "aft-ka31",
+     "redsamovar-ka31r-2020",
+     "ruwiki-ka31"
+    ],
+    "note": "Six revolutions per minute (Russian Wikipedia: one rotation every 10 seconds). 360-degree coverage."
+   },
+   "patrol_altitude_m": {
+    "value": 3500,
+    "unit": "m",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-ka31",
+     "aft-ka31",
+     "ruwiki-ka31"
+    ],
+    "note": "Maximum operating / patrol altitude 3,500 m; the radar is stated to cover targets from 5 m to 3,500 m altitude."
+   },
+   "on_station_endurance_h": {
+    "value": 2.5,
+    "unit": "h",
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "wiki-ka31",
+     "aft-ka31",
+     "ruwiki-ka31"
+    ],
+    "note": "About 2 h 30 min on patrol at 3,500 m."
+   },
+   "fitted_to": [
+    "RU_HELO_KA31"
+   ],
+   "notes": "HOW IT WORKS. The antenna takes about two minutes to deploy and the landing gear retracts so as not to obstruct it. The helicopter carries a crew of two (three per Russian Wikipedia) and does little or no on-board battle management: radar data go automatically by datalink to ships or command posts, which do the tracking and control. Wikipedia quotes digital communications equipment with a range of up to about 400 km. Modes: air-to-air, air-to-sea and mixed. LIMITATIONS. Short endurance (about 2.5 h on station), low ceiling (3,500 m), modest fighter-detection range (about 110-150 km) and no self-defence suite or decoys (Red Samovar) - a far weaker capability than a fixed-wing carrier AEW aircraft, and useless without a cooperating ship in datalink range. RUSSIAN INVENTORY. Only two Ka-31R (delivered June and August 2012), reported with the Black Sea Fleet's 318th regiment at Kacha in 2020 after earlier service at Yeysk; The Military Balance 2024 (via Russian Wikipedia) still lists two. In a simulation the Russian Navy therefore has essentially no organic at-sea AEW unless one of these two airframes is embarked. EXPORT. India ordered four in 1999 and five more in 2001 (first batch in service April 2003).",
+   "sources": [
+    "wiki-ka31",
+    "ruwiki-ka31",
+    "aft-ka31",
+    "redsamovar-ka31r-2020"
+   ]
+  },
+  {
+   "id": "RU_RADAR_SHMEL",
+   "country": "RU",
+   "category": "RADAR_AEW",
+   "designation": "Shmel-M radio-technical complex (A-50U); Shmel on the A-50, Shmel-2 on the A-50M; radar also referred to as Vega-M",
+   "nato_name": null,
+   "display_name": "Shmel-M airborne early warning radar complex (A-50U)",
+   "technology": "Three-coordinate surveillance radar with a passive direction-finding channel; mechanically rotated antenna in a dorsal rotodome (9 m diameter per Wikipedia, 10.5 m x 2 m per Russian Wikipedia). A-50U: analogue processing replaced by digital, new computer and LCD consoles (NPO Vega).",
+   "band": "Centimetric (band letter not stated in the sources consulted).",
+   "role": "Airborne early warning and control for the Aerospace Forces: long-range detection and tracking of aircraft and cruise missiles including low flyers, detection of ships to the radar horizon, and command guidance of fighters.",
+   "variants_note": "A-50 (1980s): original Shmel. A-50M: Shmel-2, air refuelling. A-50U: Shmel-M with digital avionics, better detection of low-flying and low-observable targets, helicopters and supersonic targets under jamming, lighter equipment (more fuel), crew rest area. Successor A-100 with the Vega Premier AESA radar is not in service.",
+   "status": "operational (very few serviceable aircraft)",
+   "instrumented_range_km": {
+    "value": 650,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-a50",
+     "ruwiki-a50"
+    ],
+    "note": "Headline figure: Wikipedia \"650 km for air targets\"; Russian Wikipedia \"bombers: up to 650 km\". Applies to large high-flying aircraft only."
+   },
+   "range_vs_targets": [
+    {
+     "target": "bomber-size aircraft at altitude",
+     "range_km": {
+      "value": 650,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-a50",
+       "wiki-a50"
+      ],
+      "note": "Declared Soviet/Russian figure repeated by both Wikipedia editions; no higher-grade source was found, hence low confidence."
+     }
+    },
+    {
+     "target": "fighter-size aircraft",
+     "range_km": {
+      "value": 450,
+      "unit": "km",
+      "min": 200,
+      "max": 600,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-a50",
+       "wiki-a50"
+      ],
+      "note": "Russian Wikipedia specification list: fighters 450 km; its history section gives 200-400 km for a fighter-class target at low altitude and 300-600 km at high altitude. English Wikipedia says up to 150 targets are tracked \"within 230 km\". Use the lower end for small or low-flying targets."
+     }
+    },
+    {
+     "target": "cruise missile, RCS 1 m2",
+     "range_km": {
+      "value": 215,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-a50"
+      ],
+      "note": "Russian Wikipedia specification list. Single encyclopedia source."
+     }
+    },
+    {
+     "target": "surface ship (RCS 250 m2 and larger)",
+     "range_km": {
+      "value": 400,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "wiki-a50",
+       "ruwiki-a50"
+      ],
+      "note": "English Wikipedia: large targets such as surface ships tracked at 400 km. Russian Wikipedia: sea targets with RCS 250 m2 \"to the radio horizon\" (history section: up to 400 km). In practice horizon-limited by aircraft altitude."
+     }
+    },
+    {
+     "target": "ground targets: single tactical-missile launcher / tank column",
+     "range_km": {
+      "value": 300,
+      "unit": "km",
+      "min": 250,
+      "max": 300,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-a50",
+       "wiki-a50"
+      ],
+      "note": "Russian Wikipedia: single launcher-type target up to 300 km, group target such as a tank column up to 250 km. English Wikipedia: 300 km for ground targets."
+     }
+    },
+    {
+     "target": "boost-phase plume of a non-strategic ballistic missile (optical/IR sensor, not the radar)",
+     "range_km": {
+      "value": 800,
+      "unit": "km",
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-a50"
+      ],
+      "note": "Russian Wikipedia: 800 km \"by optical means\"."
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": 300,
+    "unit": "count",
+    "min": 50,
+    "max": 300,
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ruwiki-a50",
+     "aft-a50u",
+     "wiki-a50",
+     "aft-a50"
+    ],
+    "note": "Sources differ widely and probably describe different generations: 50-60 targets (Airforce Technology A-50 page, original system); up to 150 (English Wikipedia; Russian Wikipedia history section); up to 300 (Russian Wikipedia specification list, for the A-50U). Airforce Technology's A-50U project page also gives 300 tracks, but attributes it to the \"Shmel II\" system (A-50M), not the A-50U Shmel-M. 300 is taken for the A-50U on the Russian Wikipedia figure; the A-50U is unlikely to be worse than the A-50M."
+   },
+   "simultaneous_engagements": {
+    "value": 12,
+    "unit": "count",
+    "min": 10,
+    "max": 12,
+    "confidence": "medium",
+    "estimate": false,
+    "sources": [
+     "aft-a50",
+     "ruwiki-a50",
+     "wiki-a50"
+    ],
+    "note": "Number of fighters guided simultaneously: 10-12 (Airforce Technology; Russian Wikipedia history section; English Wikipedia says up to ten). Russian Wikipedia specification list separates 12 under command guidance from 30 under \"on-board\" (own-radar) guidance; the Airforce Technology A-50U project page says interceptors can be directed against 40 targets, but gives that figure for the Shmel II system (A-50M)."
+   },
+   "on_station_endurance_h": {
+    "value": 4,
+    "unit": "h",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-a50",
+     "ruwiki-a50",
+     "aft-a50"
+    ],
+    "note": "4 h on patrol at 1,000 km from base without refuelling (7 h with one refuelling, per Russian Wikipedia). Airforce Technology gives 1 h 25 min at 2,000 km."
+   },
+   "fitted_to": [
+    "RU_AEW_A50U"
+   ],
+   "notes": "ROLE IN A NAVAL SCENARIO. The A-50U is an Aerospace Forces asset, not a naval one, but it is the only Russian sensor that can provide a wide-area low-altitude air picture and long-range surface picture over a sea area, and it can guide fighters onto air targets and strike aircraft onto land and sea targets (TASS). Mission crew of 10 plus 5 flight crew. The passive channel lets it locate emitters without radiating. Sea targets are detected out to the radar horizon, so it can also provide surface targeting support. AVAILABILITY IS THE BINDING CONSTRAINT. About seven or eight aircraft were upgraded to A-50U between 2011 and September 2023. Two A-50U were then shot down: on 14 January 2024 over the Sea of Azov (aircraft \"37 red\"; a US Army officer later confirmed a Ukrainian-operated Patriot) and on 23 February 2024 over Krasnodar Krai (\"42 red\"; Ukraine claims an S-200; ten crew reported killed). Ukraine's military intelligence chief said six remained operational after that; other analysts suggested as few as two serviceable. On 1 June 2025 (Operation Spiderweb) two A-50s at Ivanovo were hit by drones; imagery suggests they may have been non-operational stored airframes (weathered radomes, missing engines). Rostec announced a production restart in 2024, judged unrealistic in the near term; the A-100 successor remains a prototype and Ukraine claimed to have destroyed the A-100LL testbed in November 2025. A simulation should allow Russia at most one, intermittently manned, AEW orbit, kept well back (the two shoot-downs occurred when aircraft operated within reach of long-range SAMs). PERFORMANCE CAVEATS. All ranges are declared figures of Soviet/Russian origin relayed by encyclopedias and trade references; the rotodome scan rate and band are not given in the sources opened. The stated improvements of the A-50U are in detecting low-flying and low-observable targets, helicopters and supersonic targets under jamming, which implies the analogue baseline was weaker in exactly those cases.",
+   "sources": [
+    "wiki-a50",
+    "ruwiki-a50",
+    "aft-a50",
+    "aft-a50u",
+    "tass-a50u-2023",
+    "defexpress-a50u-production-2024",
+    "wiki-a100",
+    "twz-spiderweb-evidence-2025"
+   ]
+  },
+  {
+   "id": "RU_SAT_LIANA",
+   "country": "RU",
+   "category": "SATELLITE_TARGETING",
+   "designation": "14K160 Liana space reconnaissance and target-designation system: Lotos-S (14F138) and Lotos-S1 (14F145) ELINT satellites, Pion-NKS (14F139) ELINT-plus-radar satellite. Predecessor: Legenda (US-A radar and US-P / US-PM ELINT ocean-reconnaissance satellites).",
+   "nato_name": null,
+   "display_name": "Liana ocean reconnaissance satellites (Lotos-S1 / Pion-NKS); predecessor Legenda",
+   "technology": "Low-earth-orbit constellation. Lotos-S1: passive electronic intelligence (Bars payload with on-board digital processing and emitter geolocation). Pion-NKS: radio-intercept sensors plus an active radar (dual imaging radar by Vega) intended mainly for detecting and imaging ships regardless of weather and light.",
+   "band": "Not published for Pion-NKS. The closely related civil Fikus radar proposal used 9.5, 23.5 and 65 cm wavelengths (roughly S, L and P/UHF band).",
+   "role": "Global detection, location and identification of ships (and land emitters) and provision of target data for long-range anti-ship missiles; replacement for both the nuclear-powered US-A radar satellites and the US-P/US-PM ELINT satellites of the Soviet Legenda system.",
+   "variants_note": "Lotos-S (one development satellite, Kosmos-2455, 2009) and Lotos-S1 (series from 2014) also replace the Tselina-2 general ELINT system and serve all armed services; Pion-NKS is the naval component. Development began in 1993; Pion was delayed about a decade behind Lotos by payload problems, the 2014 break with Ukrainian suppliers and sanctions.",
+   "status": "partially operational: Lotos-S1 ELINT satellites launched regularly to December 2024; a single Pion-NKS radar satellite (2021) at or beyond its stated design life; second Pion-NKS not launched as far as the sources opened show",
+   "instrumented_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable in the radar-range sense. No swath width, revisit time, geolocation accuracy or detectable ship size has been published for Lotos-S1 or Pion-NKS. For orientation only: the similar civil Fikus radar proposal quoted two 500 km swaths with 100 m resolution in survey mode and 5 m in detail mode."
+   },
+   "range_vs_targets": [],
+   "simultaneous_tracks": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not published."
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable."
+   },
+   "constellation": {
+    "lotos_s1_launched": {
+     "value": 8,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "gunter-lotos-s1",
+      "rsw-liana"
+     ],
+     "note": "Lotos-S1 No. 802-809: Kosmos-2502 (25 Dec 2014), 2524 (2 Dec 2017), 2528 (25 Oct 2018), 2549 (2 Feb 2021), 2554 (7 Apr 2022), 2565 (30 Nov 2022), 2570 (27 Oct 2023), 2580 (4 Dec 2024). Plus the development Lotos-S Kosmos-2455 (20 Nov 2009). A ninth Lotos-S1 was listed as planned for 2026; its launch could not be confirmed. The number still working is not public - a 2005 study aimed at a five-year life, so the earliest satellites are probably dead; Wikipedia counted four operational Liana satellites in July 2021."
+    },
+    "pion_nks_launched": {
+     "value": 1,
+     "unit": "count",
+     "confidence": "high",
+     "estimate": false,
+     "sources": [
+      "gunter-pion-nks",
+      "rsw-pion"
+     ],
+     "note": "Kosmos-2550, launched 25 June 2021 from Plesetsk on Soyuz-2-1b. A second satellite (No. 902) is listed as planned with no confirmed date. Imagery analysis cited by Gunter's Space Page suggests only one of its two radar antennas deployed."
+    },
+    "lotos_s1_orbit_altitude_km": {
+     "value": 905,
+     "unit": "km",
+     "min": 890,
+     "max": 925,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "gunter-lotos-s1",
+      "rsw-liana"
+     ],
+     "note": "Gunter: 901 x 910 km at 67.15 degrees (value is the midpoint). RussianSpaceWeb: Kosmos-2455 circularised at 890-905 km, Kosmos-2502 at 903 x 925 km, 67.15 degrees. Planned constellation geometry: three satellites with orbital planes 120 degrees apart."
+    },
+    "pion_nks_orbit_altitude_km": {
+     "value": 455,
+     "unit": "km",
+     "min": 447,
+     "max": 500,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "gunter-pion-nks",
+      "rsw-pion"
+     ],
+     "note": "Gunter: 447 x 462 km at 67.13 degrees (value is the midpoint). RussianSpaceWeb: planned final orbit 500 km at 67 degrees."
+    },
+    "pion_nks_mass_t": {
+     "value": 6.5,
+     "unit": "t",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "rsw-pion"
+     ],
+     "note": "RussianSpaceWeb: 6.5 tons."
+    },
+    "pion_nks_design_life_years": {
+     "value": 5,
+     "unit": "years",
+     "min": 4,
+     "max": 5,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "rsw-pion",
+      "rsw-liana"
+     ],
+     "note": "RussianSpaceWeb: 4 to 5 years operational life (a 2005 study targeted five years for Lotos and four for Pion). Launched June 2021, so nominal end of life falls in 2025-2026."
+    }
+   },
+   "predecessor_legenda": {
+    "us_a_launched": {
+     "value": 32,
+     "unit": "count",
+     "min": 32,
+     "max": 33,
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "gunter-us-a",
+      "wiki-us-a",
+      "wiki-legenda"
+     ],
+     "note": "US-A nuclear-powered radar ocean reconnaissance satellites (RORSAT). Gunter lists 32 (Kosmos 367 on 3 Oct 1970 to Kosmos 1932 on 14 Mar 1988, one launch failure in 1973); Wikipedia gives 33 in its text and 32 on the Legenda page. BES-5 reactor of about 2 kW. Wikipedia's table shows final orbits of roughly 850-1,000 km for most satellites (the storage orbit to which the reactor section was boosted at end of life) and about 250-266 km for the two that failed to boost (Kosmos 954, Kosmos 1402), i.e. the low operating orbit."
+    },
+    "us_p_launched": {
+     "value": 37,
+     "unit": "count",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "gunter-us-p",
+      "wiki-legenda"
+     ],
+     "note": "US-P solar-powered ELINT ocean reconnaissance satellites (EORSAT): Kosmos 699 (24 Dec 1974) to Kosmos 2122 (18 Jan 1991); 3,300 kg, about 420 km orbit at 65 degrees."
+    },
+    "us_pm_launched": {
+     "value": 13,
+     "unit": "count",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "gunter-us-pm"
+     ],
+     "note": "Improved US-PM (US-PU): Kosmos 2238 (30 Mar 1993) to Kosmos 2421 (25 Jun 2006), the last of the line, which reportedly failed to deploy part of its solar array."
+    },
+    "note": "Legenda became operational in 1978 as the satellite targeting system \"mated to\" the P-700 Granit (SS-N-19). After the last US-A flight in 1988 there was no radar ocean-surveillance satellite until Pion-NKS in 2021, and after Kosmos 2421 (2006) no dedicated naval ELINT satellite until the Lotos series matured."
+   },
+   "supports_weapons": [
+    "RU_ASM_P700"
+   ],
+   "fitted_to": [],
+   "notes": "WHAT IT DOES FOR A WARGAME. Liana is the Russian answer to the over-the-horizon targeting problem for long-range anti-ship missiles (P-700 Granit historically; by extension P-1000, Oniks, Kalibr and Tsirkon - the extension to newer missiles is widely assumed but RussianSpaceWeb only says the satellite is \"believed to be capable of guiding Russian Navy missiles to their targets\"). It is not fitted to any platform, so fitted_to is empty; platform entries that list it as a sensor are referring to their satellite-data receiving equipment. HONEST ASSESSMENT OF CAPABILITY. (1) The ELINT layer (Lotos-S1, about 900 km orbit, 67 degrees inclination) only sees ships that are radiating; a task group in emission control is invisible to it. Geolocation accuracy is unpublished, and RussianSpaceWeb reports the system was much more expensive than Tselina with little or no improvement in capability. (2) The active radar layer consists of one satellite, Kosmos-2550, in a roughly 450-500 km orbit, launched in June 2021 with a 4-5 year design life and possibly only one of two antennas deployed. One low-orbit radar satellite gives brief, widely spaced passes over any given ocean area rather than continuous tracking; revisit and time-late figures are not public. (3) The Soviet Legenda system consumed about 80 satellite launches between 1970 and 2006 (32 US-A, 37 US-P, 13 US-PM), which indicates the scale of effort a persistent capability requires. RECOMMENDED MODELLING. Treat Liana as an intermittent, strategic-level cue: occasional position reports on emitting or large surface groups with significant time lag and position uncertainty, good enough to vector MPA/submarines or to start a long-range missile salvo into a search basket, not a continuous fire-control-quality track. By the scenario date (December 2026) the radar component may no longer be working; that is unknown from open sources.",
+   "sources": [
+    "rsw-liana",
+    "rsw-pion",
+    "gunter-pion-nks",
+    "gunter-lotos-s1",
+    "gunter-us-a",
+    "gunter-us-p",
+    "gunter-us-pm",
+    "wiki-us-a",
+    "wiki-legenda"
+   ]
+  },
+  {
+   "id": "RU_OTH_PODSOLNUKH",
+   "country": "RU",
+   "category": "RADAR_OTH_TARGETING",
+   "designation": "5P21 Podsolnukh (\"Sunflower\") coastal HF surface-wave over-the-horizon radar; export Podsolnukh-E. Also covered here: 29B6 Konteyner (Container) skywave OTH radar.",
+   "nato_name": null,
+   "display_name": "Podsolnukh-E coastal surface-wave OTH radar (and 29B6 Konteyner skywave)",
+   "technology": "Podsolnukh: shore-based HF (shortwave) radar using surface-wave (ground-wave diffraction) propagation over sea water to see beyond the line-of-sight horizon; containerised equipment, fixed antenna fields, developed by NIIDAR. Konteyner: bistatic HF skywave radar reflecting off the ionosphere.",
+   "band": "HF (shortwave). Russian Wikipedia gives 3-18 MHz for surface-wave radars generally; English Wikipedia lists Konteyner at 3-30 MHz with observed emissions at 9.2-19.745 MHz.",
+   "role": "Podsolnukh: continuous surveillance of surface ships and aircraft, including very low flyers, within the 200-nautical-mile exclusive economic zone off a defended coast, and target indication to coastal forces and ships. Konteyner: strategic air and missile warning to about 3,000 km.",
+   "variants_note": "Prototype \"Telets\" first reported in 1999; state tests passed 2008; export Podsolnukh-E marketed from 2007; a Podsolnukh-TS (5P21-Ts) variant is listed without details. The category RADAR_OTH_TARGETING is used because the schema has no surface-wave OTH category; the Konteyner part of this roster entry is a true skywave system (see konteyner_29b6).",
+   "status": "operational (three stations reported on duty)",
+   "instrumented_range_km": {
+    "value": 450,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "wiki-oth-radar",
+     "ruwiki-podsolnukh",
+     "ruwiki-oth-radar"
+    ],
+    "note": "Design headline: detects surface and air targets \"at a distance of 450 km\" (English and Russian Wikipedia, which cite the Rosoboronexport catalogue and NIIDAR; the manufacturer pages themselves could not be opened for this task, hence low confidence). Figures are for the export variant; Russian Wikipedia notes the characteristics of the domestic stations are not public."
+   },
+   "range_vs_targets": [
+    {
+     "target": "surface ship, large displacement (smaller vessels toward the lower bound)",
+     "range_km": {
+      "value": 400,
+      "unit": "km",
+      "min": 200,
+      "max": 400,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-podsolnukh"
+      ],
+      "note": "Russian Wikipedia, export variant: ships at 200-400 km depending on displacement."
+     }
+    },
+    {
+     "target": "aircraft at altitudes from 3 m upward",
+     "range_km": {
+      "value": 450,
+      "unit": "km",
+      "min": 200,
+      "max": 500,
+      "confidence": "low",
+      "estimate": false,
+      "sources": [
+       "ruwiki-podsolnukh",
+       "wiki-oth-radar"
+      ],
+      "note": "Russian Wikipedia, export variant: aircraft at 200-500 km for flight altitudes from 3 m up; 450 km is the general design figure."
+     }
+    }
+   ],
+   "simultaneous_tracks": {
+    "value": 300,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ruwiki-podsolnukh"
+    ],
+    "note": "Russian Wikipedia, export variant: up to 300 ships tracked; air tracks are counted separately (see simultaneous_air_tracks)."
+   },
+   "simultaneous_air_tracks": {
+    "value": 100,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ruwiki-podsolnukh"
+    ],
+    "note": "Russian Wikipedia, export variant: up to 100 aircraft."
+   },
+   "sector_deg": {
+    "value": 120,
+    "unit": "deg",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "ruwiki-podsolnukh"
+    ],
+    "note": "Russian Wikipedia: 120-degree sector. Fixed bearing - the station cannot be re-pointed."
+   },
+   "simultaneous_engagements": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable (surveillance / target-indication radar)."
+   },
+   "konteyner_29b6": {
+    "range_km": {
+     "value": 3000,
+     "unit": "km",
+     "confidence": "medium",
+     "estimate": false,
+     "sources": [
+      "tass-konteiner-2020",
+      "wiki-container-radar",
+      "ruwiki-oth-radar"
+     ],
+     "note": "TASS (defence-industry source): tracks launches \"at the distance of up to 3,000 km\". Wikipedia: about 3,000 km range, airspace up to 100 km altitude."
+    },
+    "min_range_km": {
+     "value": null,
+     "unit": "km",
+     "confidence": "low",
+     "estimate": true,
+     "sources": [],
+     "note": "No minimum (skip-zone) range found in the sources opened; skywave radars have a short-range dead zone by their nature."
+    },
+    "targets": "Mass take-offs of combat aircraft, cruise-missile launches and hypersonic weapons (TASS); long-distance airspace monitoring and ballistic-missile detection (Wikipedia). No source opened claims detection or tracking of ships.",
+    "sites": "Receiver about 8 km south-west of Kovylkino, Mordovia (144 masts each 34 m high, 1,300 m array); original transmitter near Gorodets, Nizhny Novgorod region, about 300 km away, dismantled by February 2018 and replaced by a transmitter (36 masts, 440 m wide) about 15 km south-east of the receiver. Boresight bearings 095 and 275 degrees. Experimental duty December 2013; combat duty 1 December 2019. A second station is under construction near Zeya, Amur Oblast (started 2021 or 2022); stations for Kaliningrad and the Arctic were announced. Russian Wikipedia reports a Ukrainian drone attack on the radar on 11 April 2024.",
+    "note": "Konteyner is an air/missile early-warning asset, not a naval targeting sensor; include it in a naval simulation only as strategic warning of large air raids and missile launches over Europe, the Mediterranean and the Black Sea."
+   },
+   "fitted_to": [],
+   "notes": "DEPLOYMENT. Three Podsolnukh stations are reported on duty, covering the Sea of Okhotsk, the Sea of Japan (a station near Vladivostok, built 2009) and the Caspian Sea (delivered to the Caspian Flotilla in 2012-2013). Reports of about six further stations for the Arctic, the first on Novaya Zemlya, are unconfirmed. USE. In Caspian exercises the radar detected low-flying Su-24MR aircraft and passed data to the missile ship Dagestan, and in 2014 it provided detection and target data for missile and gun firings by Buyan-M corvettes Grad Sviyazhsk and Uglich - so it can be modelled as a shore sensor that feeds target indication to nearby ships and, by assumption, to coastal missile units (Bal, Bastion), to be refined by another sensor before weapon release. STRENGTHS. Surface-wave propagation follows the sea surface, so sea-skimming aircraft and missiles and surface ships are detectable well beyond the microwave radar horizon; radar-absorbent shaping has little effect at HF wavelengths (stealth ships and aircraft are not stealthy to it). WEAKNESSES. Fixed 120-degree sector; coarse resolution in range and bearing and dependence on sea state, ionospheric clutter and HF interference are general characteristics of HF surface-wave radar rather than sourced figures for this system (no accuracy data are published) - assume enough to cue, not to guide a missile, with range falling off quickly for small targets; large, fixed, unhardened antenna fields at known coastal locations are easy to target. All performance figures are export-brochure values relayed by encyclopedias, hence low confidence. NOTE ON SOURCES. English Wikipedia's NIIDAR page lists both radars as \"VHF\", which conflicts with every other description (HF) and is disregarded.",
+   "sources": [
+    "wiki-oth-radar",
+    "ruwiki-podsolnukh",
+    "ruwiki-oth-radar",
+    "wiki-container-radar",
+    "tass-konteiner-2020",
+    "wiki-niidar"
+   ]
+  },
+  {
+   "id": "RU_SOSUS_GARMONIYA",
+   "country": "RU",
+   "category": "SONAR_SEABED",
+   "designation": "Garmoniya (Harmony) seabed hydroacoustic surveillance network; related fixed system MGK-608M Sever",
+   "nato_name": null,
+   "display_name": "Harmony (Garmoniya) seabed acoustic surveillance network",
+   "technology": "Planned/partly deployed network of sonar arrays laid on the Arctic sea floor, cabled to shore or to autonomous power and relay nodes, with satellite links between isolated segments. Assessed by H I Sutton as most likely passive only.",
+   "frequency": "Not published (assessed passive, low frequency).",
+   "mode": "passive (assessed; active sonar judged impractical under ice)",
+   "band": "Not applicable (acoustic).",
+   "role": "Wide-area detection and tracking of foreign submarines approaching the Barents Sea bastion and the Russian Arctic, to protect ballistic-missile submarines and cue Russian attack submarines and ASW forces - loosely comparable in purpose to the US SOSUS / IUSS.",
+   "variants_note": "The roster id uses \"SOSUS\", which is the name of the American system; Harmony (Russian: Garmoniya) is the Russian programme name. Sutton's 2016 analysis also describes the MGK-608M Sever fixed system being installed in the Barents Sea (a string of short seabed line arrays linked to shore stations) and AMGA-type moored buoy arrays networking up to 60 receivers; Harmony may extend or reuse such components. The similarly named Garmoniya-GID (Project 7R22) is a Rubin autonomous underwater vehicle design, not the sensor network.",
+   "status": "in development / partial deployment; operational status and extent unconfirmed in open sources",
+   "detection_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "No detection range has been published or credibly estimated. Performance would depend entirely on array location, water depth, ice noise and target quieting. Do not assign a number without flagging it as a game assumption."
+   },
+   "instrumented_range_km": {
+    "value": null,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not applicable."
+   },
+   "range_vs_targets": [],
+   "simultaneous_tracks": {
+    "value": null,
+    "unit": "count",
+    "confidence": "low",
+    "estimate": true,
+    "sources": [],
+    "note": "Not published."
+   },
+   "shore_link_km": {
+    "value": 200,
+    "unit": "km",
+    "confidence": "low",
+    "estimate": false,
+    "sources": [
+     "hisutton-arctic-2016"
+    ],
+    "note": "Sutton (2016): MGK-608M Sever seabed line arrays are linked to ground stations \"up to 200 km (110 nm)\" away. This bounds how far from a shore or power node a cabled array of that generation can sit; it is not a detection range, and it describes Sever rather than Harmony itself."
+   },
+   "associated_platforms": [
+    "RU_SSAN_BELGOROD"
+   ],
+   "fitted_to": [],
+   "notes": "WHAT IS KNOWN. Open-source knowledge rests largely on Russian press reporting (Izvestia, 2016) as analysed by H I Sutton, who describes Harmony as a planned Arctic sea-floor network of multiple sonar arrays, with the special-mission submarine Belgorod (Project 09852, operated for the Main Directorate of Deep-Sea Research, GUGI) carrying elements of it in the payload position on its back, and nuclear-powered deep-diving midget submarines (Losharik, about 70 m, working to about 2,500 m; Paltus class, about 55 m, about 1,000 m) laying and maintaining the seabed sensors. Arrays were expected on the Arctic shelf slopes where the sea floor falls from about 1,000 m to about 4,000 m, possibly under the ice cap, with unmanned outstations on remote islands or the Siberian coast. POWER. The network is linked to the ATGU \"Shelf\" unattended nuclear turbine-generator unit by NIKIET: a pressure container about 8 m in diameter and 14 m long weighing 335 tons, with an official output of 6.4 MW (Sutton notes earlier figures of about 44 kW with pumped circulation and about 28 kW on natural circulation fit a sensor network better); Belgorod could carry one at a time. SETBACKS. The 2019 fire aboard Losharik was a major setback for the programme. NAMING. The 2016 Covert Shores analysis describes the network without naming it; the Harmony name appears in the 2021 Belgorod article and the site index. Wikipedia's Belgorod article likewise describes \"a network of sonar listening stations positioned on the Arctic seabed (code name Harmony)\" as a project to modernise and deploy. WHAT IS NOT KNOWN. Number and location of arrays, whether any segment is operational, detection performance, and data latency. No official Russian description exists. MODELLING. If used at all, treat Harmony as a scenario option rather than a database fact: a small number of fixed passive barrier lines on the approaches to the Barents Sea and along the Arctic shelf edge that give delayed, coarse cueing (a contact area, not a track) against noisier or faster-moving submarines, and little or nothing against a slow, modern SSN. Any detection probability or range is a game assumption. The arrays, cables and shore stations are fixed and vulnerable to seabed warfare in the same way Western cables are.",
+   "sources": [
+    "hisutton-belgorod-2021",
+    "hisutton-arctic-2016",
+    "wiki-belgorod"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-tu22m",
+   "title": "Tupolev Tu-22M",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-22M",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-tu22m",
+   "title": "Ту-22М (Russian-language article; navigation, bombing and radio-electronic equipment sections)",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Ту-22М",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "apa-backfire",
+   "title": "Tupolev Tu-22M Backfire bomber / missile carrier (technical report, Dr Carlo Kopp)",
+   "publisher": "Air Power Australia",
+   "url": "https://www.ausairpower.net/APA-Backfire.html",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "B"
+  },
+  {
+   "id": "ruwiki-kh22",
+   "title": "Х-22 (Russian-language article)",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Х-22",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-kh22",
+   "title": "Kh-22",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kh-22",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "online-ua-kh22-2026",
+   "title": "\"This is an unprecedented case.\" Russia strikes Kyiv with Kh-22 missiles",
+   "publisher": "Online.ua",
+   "url": "https://news.online.ua/en/this-is-an-unprecedented-case-russia-strikes-kyiv-with-kh-22-missiles-900870/",
+   "accessed": "2026-12-08",
+   "type": "trade_press",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-kh32",
+   "title": "Kh-32",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kh-32",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "euromaidan-tu22m3-2026",
+   "title": "Russia started war with 41 Tu-22M3 irreplaceable bombers. It may have nine left",
+   "publisher": "Euromaidan Press (citing Defense Express)",
+   "url": "https://euromaidanpress.com/2026/06/16/russia-started-war-with-41-tu-22m3-irreplaceble-bombers-it-may-have-nine-left/",
+   "published": "2026-06-16",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "twz-spiderweb-evidence-2025",
+   "title": "Firm evidence of Russian aircraft losses after Ukrainian drone strikes",
+   "publisher": "The War Zone",
+   "url": "https://www.twz.com/air/firm-evidence-of-russian-aircraft-losses-after-ukrainian-drone-strikes",
+   "published": "2025-06-04",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "wiki-tu142",
+   "title": "Tupolev Tu-142",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-142",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-tu142",
+   "title": "Ту-142 (Russian-language article)",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Ту-142",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "apa-bear-tr",
+   "title": "Tupolev Tu-95 and Tu-142 Bear (Technical Report APA-TR-2007-0706, Dr Carlo Kopp)",
+   "publisher": "Air Power Australia",
+   "url": "https://www.ausairpower.net/APA-Bear.html",
+   "published": "2012-04",
+   "accessed": "2026-12-04",
+   "type": "think_tank",
+   "reliability": "B"
+  },
+  {
+   "id": "thaimil-tu142-2021",
+   "title": "Tu-142M/MR/MZ long-range anti-submarine aircraft (compilation citing Navy Recognition, militaryrussia.ru, ausairpower.net)",
+   "publisher": "Thai Military and Asian Region (blog)",
+   "url": "https://thaimilitaryandasianregion.wordpress.com/2021/12/09/tu-142m-mr-mz-long-range-anti-submarine-aircraft/",
+   "published": "2021-12-09",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "armyrec-tu142mk-2018",
+   "title": "Beriev plant hands over another upgraded Tu-142MK to Russian Navy",
+   "publisher": "Army Recognition / Navy Recognition",
+   "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2018/beriev-plant-hands-over-another-upgraded-tu-142mk-to-russian-navy",
+   "published": "2018-11-21",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "armyrec-tu142-svp24-2018",
+   "title": "Russian Navy to upgrade Tu-142 MPA with SVP-24 targeting system (TASS report)",
+   "publisher": "Army Recognition / Navy Recognition",
+   "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2018/russian-navy-to-upgrade-tu-142-mpa-with-svp-24-targeting-system",
+   "published": "2018-08-27",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "kyivindependent-tu142-taganrog-2026",
+   "title": "Ukrainian drones destroy two Russian Tu-142 long-range bombers, Iskander missile system (video)",
+   "publisher": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/ukrainian-drones-destroy-two-russian-tu-142-long-range-bombers-iskander-missile-system-releases-video/",
+   "published": "2026-05-30",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "B"
+  },
+  {
+   "id": "wiki-il38",
+   "title": "Ilyushin Il-38",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-38",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-il38",
+   "title": "Ил-38 (Russian-language article)",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Ил-38",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "armyrec-il38n-2017",
+   "title": "Russian Navy to receive about 30 upgraded Il-38 maritime patrol aircraft (TASS report)",
+   "publisher": "Army Recognition",
+   "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2017/russian-navy-to-receive-about-30-upgraded-il-38-maritime-patrol-aircraft",
+   "published": "2017-02-05",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "lenta-il38n-2012",
+   "title": "Северный флот получил модернизированный противолодочный самолет (Northern Fleet receives modernised ASW aircraft; relays Russian MoD statement)",
+   "publisher": "Lenta.ru",
+   "url": "https://lenta.ru/news/2012/03/05/il38n/",
+   "published": "2012-03-05",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "B"
+  },
+  {
+   "id": "bmpd-il38n-2016",
+   "title": "Восьмой модернизированный Ил-38Н (The eighth modernised Il-38N)",
+   "publisher": "bmpd (Centre for Analysis of Strategies and Technologies blog)",
+   "url": "https://bmpd.livejournal.com/2341327.html",
+   "published": "2016-12-23",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "B"
+  },
+  {
+   "id": "defexpress-il38n-yeysk-2025",
+   "title": "Ukrainian strike on Russia's Il-38N aircraft cleared way for submarine attack in Novorossiysk",
+   "publisher": "Defense Express",
+   "url": "https://en.defence-ua.com/news/ukrainian_strike_on_russias_il_38n_aircraft_cleared_way_for_submarine_attack_in_novorossiysk_video-16908.html",
+   "published": "2025-12-24",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "wiki-ka27",
+   "title": "Kamov Ka-27",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kamov_Ka-27",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-ka27",
+   "title": "Ка-27 (Russian-language article)",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Ка-27",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "redsamovar-ka27m-2017",
+   "title": "[Dossier] Modernisation des Kamov Ka-27",
+   "publisher": "Red Samovar (blog, French)",
+   "url": "https://redsamovar.com/2017/03/03/dossier-modernisation-des-kamov-ka-27/",
+   "published": "2017-03-03",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "tass-ka27m-2017",
+   "title": "TASS report: first eight modernised Ka-27M helicopters delivered to Naval Aviation",
+   "publisher": "TASS",
+   "url": "https://tass.com/defense/923825",
+   "published": "2017-01-05",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "B"
+  },
+  {
+   "id": "tass-ka27m-2018",
+   "title": "TASS report: Russian Helicopters delivers a batch of Ka-27M helicopters to the Navy",
+   "publisher": "TASS",
+   "url": "http://tass.com/defense/984289",
+   "published": "2018-01-09",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "B"
+  },
+  {
+   "id": "ukrinform-yeysk-2026",
+   "title": "Ukrainian drones destroy Be-200 amphibious aircraft and strike Ka-27 helicopter in Yeysk, Russia",
+   "publisher": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4123610-ukrainian-drones-destroy-be200-amphibious-aircraft-and-strike-ka27-helicopter-in-yeysk-russia.html",
+   "published": "2026-05-15",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "B"
+  },
+  {
+   "id": "wiki-ka31",
+   "title": "Kamov Ka-31",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kamov_Ka-31",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-ka31",
+   "title": "Ка-31 (Russian-language article)",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Ка-31",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "aft-ka31",
+   "title": "Ka-31 radar picket AEW helicopter (project page)",
+   "publisher": "Airforce Technology",
+   "url": "https://www.airforce-technology.com/projects/ka31/",
+   "published": "2004-08-23",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "redsamovar-ka31r-2020",
+   "title": "[Actu] Le Kamov Ka-31(R)",
+   "publisher": "Red Samovar (blog, French)",
+   "url": "https://redsamovar.com/2020/03/21/actu-le-kamov-ka-31r/",
+   "published": "2020-03-21",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-a50",
+   "title": "Beriev A-50",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Beriev_A-50",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-a50",
+   "title": "А-50 (Russian-language article; radar characteristics list)",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/А-50",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "aft-a50",
+   "title": "A-50 Mainstay airborne early warning and control aircraft (project page)",
+   "publisher": "Airforce Technology",
+   "url": "https://www.airforce-technology.com/projects/a50/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "aft-a50u",
+   "title": "A-50U airborne early warning and control aircraft (project page)",
+   "publisher": "Airforce Technology",
+   "url": "https://www.airforce-technology.com/projects/a-50/",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "tass-a50u-2023",
+   "title": "Rostec delivers upgraded A-50U to Russian Aerospace Force",
+   "publisher": "TASS",
+   "url": "https://tass.com/defense/1678869",
+   "published": "2023-09-22",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "B"
+  },
+  {
+   "id": "defexpress-a50u-production-2024",
+   "title": "Rostec wants to resume production of A-50U AEW&C systems but new aircraft won't be ready any soon, history shows",
+   "publisher": "Defense Express",
+   "url": "https://en.defence-ua.com/industries/rostec_wants_to_resume_production_of_a_50u_aewc_systems_but_new_aircraft_wont_be_ready_any_soon_history_shows-9703.html",
+   "published": "2024-03-02",
+   "accessed": "2026-12-04",
+   "type": "trade_press",
+   "reliability": "B"
+  },
+  {
+   "id": "wiki-a100",
+   "title": "Beriev A-100",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Beriev_A-100",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "rsw-liana",
+   "title": "Liana electronic intelligence system (Lotos-S / Lotos-S1), by Anatoly Zak",
+   "publisher": "RussianSpaceWeb.com",
+   "url": "https://www.russianspaceweb.com/liana.html",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "rsw-pion",
+   "title": "Pion-NKS (14F139) / Kosmos-2550 launch report, by Anatoly Zak",
+   "publisher": "RussianSpaceWeb.com",
+   "url": "https://www.russianspaceweb.com/pion.html",
+   "published": "2021-06-25",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "gunter-pion-nks",
+   "title": "Pion-NKS (14F139)",
+   "publisher": "Gunter's Space Page (Gunter D. Krebs)",
+   "url": "https://space.skyrocket.de/doc_sdat/pion-nks.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "gunter-lotos-s1",
+   "title": "Lotos-S1 (14F145)",
+   "publisher": "Gunter's Space Page (Gunter D. Krebs)",
+   "url": "https://space.skyrocket.de/doc_sdat/lotos-s1.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "gunter-us-a",
+   "title": "US-A (RORSAT)",
+   "publisher": "Gunter's Space Page (Gunter D. Krebs)",
+   "url": "https://space.skyrocket.de/doc_sdat/us-a.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "gunter-us-p",
+   "title": "US-P (EORSAT)",
+   "publisher": "Gunter's Space Page (Gunter D. Krebs)",
+   "url": "https://space.skyrocket.de/doc_sdat/us-p.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "gunter-us-pm",
+   "title": "US-PM (US-PU)",
+   "publisher": "Gunter's Space Page (Gunter D. Krebs)",
+   "url": "https://space.skyrocket.de/doc_sdat/us-pm.htm",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "wiki-us-a",
+   "title": "US-A (Radar Ocean Reconnaissance Satellite)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/US-A",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-legenda",
+   "title": "Legenda (satellite system)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Legenda_(satellite_system)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-oth-radar",
+   "title": "Over-the-horizon radar (Russian systems section: Podsolnukh, Container)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Over-the-horizon_radar",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-podsolnukh",
+   "title": "Подсолнух (загоризонтный радиолокатор) - 5P21 Podsolnukh OTH radar",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Подсолнух_(загоризонтный_радиолокатор)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "ruwiki-oth-radar",
+   "title": "Загоризонтная РЛС (over-the-horizon radar; list of Russian systems)",
+   "publisher": "Wikipedia (Russian)",
+   "url": "https://ru.wikipedia.org/wiki/Загоризонтная_РЛС",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "wiki-container-radar",
+   "title": "Container radar (29B6)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Container_radar",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "tass-konteiner-2020",
+   "title": "TASS report: second Konteiner over-the-horizon radar planned for Kaliningrad (defence-industry source)",
+   "publisher": "TASS",
+   "url": "https://tass.com/defense/1132191",
+   "published": "2020-03-19",
+   "accessed": "2026-12-04",
+   "type": "other",
+   "reliability": "B"
+  },
+  {
+   "id": "wiki-niidar",
+   "title": "NIIDAR (product list)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/NIIDAR",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  },
+  {
+   "id": "hisutton-belgorod-2021",
+   "title": "Russia's New Super Submarine, Belgorod (K-329)",
+   "publisher": "Covert Shores / H I Sutton",
+   "url": "http://www.hisutton.com/Belgorod-Class-Submarine.html",
+   "published": "2021-06-29",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "hisutton-arctic-2016",
+   "title": "Analysis: Russia seeks submarine advantage in Arctic",
+   "publisher": "Covert Shores / H I Sutton",
+   "url": "https://hisutton.com/Analysis-20-Russia-20seeks-20submarine-20advantage-20in-20Arctic.html",
+   "published": "2016-09-20",
+   "accessed": "2026-12-04",
+   "type": "reference",
+   "reliability": "B"
+  },
+  {
+   "id": "wiki-belgorod",
+   "title": "Russian submarine Belgorod (K-329)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Russian_submarine_Belgorod_(K-329)",
+   "accessed": "2026-12-04",
+   "type": "encyclopedia",
+   "reliability": "C"
+  }
+ ]
+}

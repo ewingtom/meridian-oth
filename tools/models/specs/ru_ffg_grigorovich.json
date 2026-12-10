@@ -1,0 +1,67 @@
+{
+  "name": "RU_FFG_GRIGOROVICH",
+  "class": "Project 11356R (Admiral Grigorovich class)",
+  "basis": "Dimensions, armament and sensor fit from the database entry RU_FFG_GRIGOROVICH. Layout from memory of published profile drawings and photographs of Admiral Grigorovich / Admiral Essen and of the parent Talwar (Project 11356) design; the English Wikipedia articles on both classes were read as text and confirm what is fitted but give almost no positions, so fractions of length are estimates. Signature features: Krivak-derived hull with a long sheered forecastle and sharply raked stem; A-190 100 mm gun; a stepped pile ahead of the bridge (Shtil-1 VLS deckhouse, taller UKSK house, RBU-6000 platform, bridge); Garpun-B radome and Orekh illuminator over the bridge; one heavy plated pyramid mainmast with Fregat 'Top Plate' at the head; low waist with boats and torpedo tubes; one big square black-capped funnel; hangar with AK-630M either side on the roof, the aft Orekh and a short aft mast; flight deck to the stern at upper-deck level.",
+  "hull": {
+    "L": 124.8, "B": 15.2, "T": 4.6,
+    "deck": [[0, 5.2], [0.5, 5.2], [0.7, 6.1], [0.86, 7.4], [1.0, 9.6]],
+    "beam": { "transom": 0.8, "max_from": 0.3, "max_to": 0.58, "stern_pow": 2.0, "bow_pow": 2.1 },
+    "flare": 0.38, "rake_bow": 10.5, "rake_stern": 0.8, "boot": 0.8,
+    "knuckle": [3.4, 0.5],
+    "deck_mat": "DeckRed",
+    "sonar_dome": { "t": 0.86, "r": 1.5, "len": 6.0 }
+  },
+  "blocks": [
+    { "id": "shtil", "t": [0.757, 0.812], "w": 8.4, "w_f": 7.0, "w_top": 7.8, "h": 1.5, "rake_f": 0.5, "top_mat": "DeckRed" },
+    { "id": "uksk", "t": [0.716, 0.759], "w": 9.0, "w_top": 8.2, "h": 3.1, "rake_f": 0.5, "top_mat": "DeckRed" },
+    { "id": "fwd", "t": [0.556, 0.718], "z0": 5.2, "w": 13.6, "w_f": 11.6, "w_top": 12.0, "h": 5.2, "rake_f": 1.0, "top_mat": "DeckRed" },
+    { "id": "bridge", "t": [0.558, 0.684], "on": "fwd", "w": 11.4, "w_f": 10.0, "w_top": 10.4, "h": 2.7, "rake_f": 1.0, "rake_a": 0.3, "windows": { "at": 0.62, "h": 0.9, "len": 4.5 } },
+    { "id": "bridge_top", "t": [0.580, 0.660], "on": "bridge", "w": 6.6, "w_top": 6.0, "h": 2.2, "rake_f": 0.6, "rake_a": 0.3 },
+    { "id": "mid", "t": [0.458, 0.558], "z0": 5.2, "w": 11.6, "w_top": 11.0, "h": 3.0, "top_mat": "DeckRed" },
+    { "id": "aft01", "t": [0.225, 0.46], "z0": 5.2, "w": 13.6, "w_top": 12.8, "h": 2.6, "top_mat": "DeckRed" },
+    { "id": "fbase", "t": [0.384, 0.474], "on": "aft01", "w": 9.4, "w_top": 8.8, "h": 2.6, "rake_f": 0.4 },
+    { "id": "hangar", "t": [0.225, 0.378], "on": "aft01", "w": 12.2, "w_top": 11.4, "h": 3.0, "rake_a": 0.2 }
+  ],
+  "fittings": [
+    { "type": "gun", "t": 0.829, "w": 3.4, "l": 4.4, "h": 2.4, "cal": 0.1, "barrel": 5.9, "elev": 6 },
+    { "type": "vls", "t": 0.7845, "on": "shtil", "rows": 6, "cols": 4, "cell": 0.85, "gap": 0.3, "group": 2, "group_gap": 0.5, "raise": 0.2, "base_mat": "Super" },
+    { "type": "vls", "t": 0.7375, "on": "uksk", "rows": 2, "cols": 4, "cell": 1.15, "gap": 0.3, "raise": 0.2, "base_mat": "Super" },
+    { "type": "rbu", "t": 0.699, "on": "fwd" },
+
+    { "type": "director", "t": 0.672, "on": "bridge", "r": 0.85, "ped": 1.5 },
+    { "type": "dome", "t": 0.64, "on": "bridge_top", "r": 1.3, "ped": 0.9 },
+    { "type": "tower", "t": 0.614, "on": "bridge_top", "h": 9.6, "w": 5.5, "l": 7.5, "taper": 0.45, "lean": -0.5, "platforms": [[0.45, 0.9], [0.78, 0.6]], "yards": [[0.62, 9.0]] },
+    { "type": "radar_planar", "t": 0.607, "z": 24.9, "yaw": 30, "w": 4.6, "h": 2.8, "ped": 1.0, "tilt": 25, "double": true },
+    { "type": "radar_bar", "t": 0.629, "z": 19.85, "w": 2.4, "ped": 0.6 },
+    { "type": "radar_bar", "t": 0.596, "z": 19.85, "w": 1.8, "ped": 0.6 },
+    { "type": "ball", "t": 0.622, "z": 23.0, "r": 0.6, "ped": 0.3 },
+    { "type": "dome", "t": 0.609, "z": 19.85, "y": 1.95, "mirror": true, "r": 0.55, "ped": 0.6 },
+    { "type": "director", "t": 0.57, "on": "bridge", "y": 3.7, "mirror": true, "r": 0.85, "ped": 1.5, "yaw": 60 },
+
+    { "type": "torpedo_tubes", "t": 0.512, "y": 6.0, "mirror": true, "n": 2, "yaw": 6 },
+    { "type": "boat", "t": 0.50, "on": "mid", "y": 4.2, "mirror": true, "l": 7.0, "w": 2.2 },
+    { "type": "rafts", "t": 0.54, "on": "mid", "y": 3.4, "mirror": true, "n": 3 },
+    { "type": "crane", "t": 0.552, "on": "mid", "h": 1.2, "jib": 4.5, "elev": 2, "yaw": 180 },
+
+    { "type": "funnel", "t": 0.424, "on": "fbase", "l": 9.2, "w": 6.4, "h": 5.2, "rake": 0.9, "taper": 0.84, "cap": 1.0 },
+    { "type": "rafts", "t": 0.42, "on": "aft01", "y": 5.5, "mirror": true, "n": 2 },
+    { "type": "box", "t": 0.447, "on": "aft01", "y": 5.5, "mirror": true, "l": 1.5, "w": 1.0, "h": 0.7, "yaw": 90, "pitch": 30, "lift": 0.3, "mat": "DarkMetal" },
+    { "type": "box", "t": 0.395, "on": "aft01", "y": 5.5, "mirror": true, "l": 1.5, "w": 1.0, "h": 0.7, "yaw": 90, "pitch": 30, "lift": 0.3, "mat": "DarkMetal" },
+
+    { "type": "tower", "t": 0.352, "on": "hangar", "h": 5.6, "w": 2.6, "l": 2.8, "taper": 0.5, "platforms": [[0.6, 0.5]], "yards": [[0.8, 5.0]] },
+    { "type": "ball", "t": 0.352, "on": "hangar", "lift": 5.6, "r": 0.95, "ped": 0.4 },
+    { "type": "director", "t": 0.318, "on": "hangar", "r": 0.6, "ped": 1.4, "yaw": 180 },
+    { "type": "ciws", "style": "ak630", "t": 0.29, "on": "hangar", "y": 4.3, "mirror": true, "yaw": 90 },
+    { "type": "director", "t": 0.256, "on": "hangar", "r": 0.85, "ped": 2.0, "yaw": 180 },
+    { "type": "box", "t": 0.2245, "z": 5.25, "l": 0.2, "w": 5.6, "h": 4.9, "mat": "DarkMetal" },
+
+    { "type": "helipad", "t": 0.11, "r": 5.2 },
+    { "type": "box", "t": 0.055, "y": 6.47, "z": 2.9, "mirror": true, "l": 5.0, "w": 0.3, "h": 1.6, "yaw": 3.8, "mat": "DarkMetal" },
+    { "type": "box", "t": -0.0035, "z": 2.6, "l": 0.3, "w": 4.6, "h": 1.6, "mat": "DarkMetal" },
+    { "type": "bulwark", "t": [0.885, 1.0], "h": 0.9, "h_aft": 0.0, "flare": 0.1 },
+    { "type": "net", "t": 0.008, "y": 6.3, "mirror": true, "l": 26.0, "h": 0.5 },
+    { "type": "whips", "t": 0.39, "on": "fbase", "y": 3.8, "mirror": true, "n": 1, "h": 8 },
+    { "type": "pole", "t": 0.004, "h": 3.5, "r": 0.07 },
+    { "type": "pole", "t": 0.985, "h": 3.0, "r": 0.07 }
+  ]
+}
