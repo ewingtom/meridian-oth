@@ -635,6 +635,10 @@ class Game {
     }, { passive: false });
 
     window.addEventListener('keydown', (e) => {
+      // A menu, briefing or debrief is a page: the scroll keys scroll it. Focus sits on the body,
+      // which does not scroll, so Page Down and the arrows did nothing and Space paused the game
+      // behind the menu instead.
+      if (this._scrollScreenKey(e)) return;
       if (e.repeat) return;
       this.keys.add(e.code);
       this._key(e);
@@ -743,6 +747,31 @@ class Game {
       return;
     }
     if (!e.shiftKey) { this.selection = []; this.selectedTrack = null; }
+  }
+
+  /** Scroll keys on a full-screen page (menu, briefing, help, debrief). True if handled. */
+  _scrollScreenKey(e) {
+    const steps = { PageDown: 0.9, PageUp: -0.9, ArrowDown: 60, ArrowUp: -60, Space: e.shiftKey ? -0.9 : 0.9, Home: -Infinity, End: Infinity };
+    if (!(e.code in steps) || e.metaKey || e.ctrlKey || e.altKey) return false;
+    const a = document.activeElement;
+    if (a && (a.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) return false;
+    // Space on a focused button presses it, as it should.
+    if (e.code === 'Space' && a && /^(BUTTON|A)$/.test(a.tagName)) return false;
+    const screen = [...document.querySelectorAll('.screen')]
+      .find(x => !x.classList.contains('gone') && !x.classList.contains('hidden'));
+    if (!screen) return false;
+    const scrolls = (x) => /(auto|scroll)/.test(getComputedStyle(x).overflowY) && x.scrollHeight > x.clientHeight + 2;
+    const box = scrolls(screen) ? screen : [...screen.querySelectorAll('*')].find(scrolls);
+    if (!box) return false;
+    // A focused element inside a scroller that is not this one keeps its own keys.
+    if (a && a !== document.body && !box.contains(a) && screen.contains(a) && a.closest('[class*=scroll], .brief')) return false;
+    e.preventDefault();
+    const st = steps[e.code];
+    const dy = Math.abs(st) <= 1 ? st * box.clientHeight : st;
+    if (dy === -Infinity) box.scrollTop = 0;
+    else if (dy === Infinity) box.scrollTop = box.scrollHeight;
+    else box.scrollTop += dy;
+    return true;
   }
 
   _key(e) {
