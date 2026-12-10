@@ -1,4 +1,4 @@
-import { CAMPAIGNS, campaignById, campaignSpec, campaignOver, forceState, mergeCarry, portCall } from './sim/campaign.db.js';
+import { CAMPAIGNS, campaignById, campaignSpec, campaignOver, forceState, mergeCarry, portCall, redSunk } from './sim/campaign.db.js';
 import { Recorder } from './ui/Recorder.js';
 import * as THREE from 'three';
 import './ui/styles.css';
@@ -1536,6 +1536,7 @@ class Game {
       } else {
         st.carry = mergeCarry(st.carry, forceState(w));
         st.results = [...(st.results || []), { mission: w.scenario.id, status: ev.status, rank: g.rank, total: g.total }];
+        st.redSunk = [...new Set([...(st.redSunk || []), ...redSunk(w)])];
         st.step += 1;
         st.fromPort = false;
         // The port call's price is paid once, by the first mission with a surface group.

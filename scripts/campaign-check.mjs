@@ -13,7 +13,7 @@
  *   node scripts/campaign-check.mjs 60 RU      minutes, then navies
  */
 import { buildScenario, Mission } from '../src/sim/Scenario.js';
-import { CAMPAIGNS, campaignSpec, campaignOver, forceState, mergeCarry, portCall } from '../src/sim/campaign.db.js';
+import { CAMPAIGNS, campaignSpec, campaignOver, forceState, mergeCarry, portCall, redSunk } from '../src/sim/campaign.db.js';
 import { SIDE } from '../src/sim/constants.js';
 
 const minutes = Number(process.argv[2]) || 30;
@@ -75,6 +75,8 @@ for (const nation of nations) {
             }
           }
           if (lostName && blueHulls(world).some(u => u.name === lostName)) bad(label, `${lostName} sails after being lost`);
+          // Theirs too: a hull sunk earlier in the campaign does not sail again under the same name.
+          for (const u of world.units) if (u.side === SIDE.RED && !u.isAir && (state.redSunk || []).includes(u.name)) bad(label, `${u.name} was sunk and sails again in mission ${step + 1}`);
 
           // The charge is a real hull of the first mission, by the name the campaign gives.
           if (step === 0 && c.charge && !blueHulls(world).some(u => u.name === c.charge.name)) bad(label, `the charge ${c.charge.name} is not in the first mission`);
@@ -86,6 +88,9 @@ for (const nation of nations) {
           // After the first mission, hurt the force by hand: one escort lost, one damaged and
           // emptied, one aircraft gone.
           if (step === 0) {
+            // And sink their first hull, so the name check below has something to catch.
+            const theirs = world.units.find(u => u.side === SIDE.RED && !u.isAir && u.alive);
+            if (theirs) { theirs.alive = false; theirs.hp = 0; }
             const hulls = blueHulls(world).filter(u => u.alive && u.name !== c.charge?.name);
             const victim = hulls[hulls.length - 1];
             if (victim && hulls.length > 1) { victim.alive = false; victim.hp = 0; lostName = victim.name; }
@@ -96,6 +101,7 @@ for (const nation of nations) {
             if (hurt.deck && hurt.deck.frames.length) hurt.deck.frames.pop();
           }
           state.carry = mergeCarry(state.carry, forceState(world));
+          state.redSunk = [...new Set([...(state.redSunk || []), ...redSunk(world)])];
           if (spec.campaign.reinforced) state.reinforceNext = false;
           // Nobody is at the controls, so the charge may well be lost; the campaign then ends.
           if (campaignOver(state)) { endedAt = step + 1; break; }

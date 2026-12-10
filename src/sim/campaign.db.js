@@ -106,12 +106,19 @@ export function portCall(carry) {
  * The spec for a campaign's next mission. Its own seed comes from the campaign's seed and the
  * step, so a campaign started from the same seed is the same campaign.
  */
+/** Names of enemy hulls on the bottom after this mission. */
+export function redSunk(world) {
+  return world.units.filter(u => u.side === 'RED' && !u.isAir && !u.alive && !u.despawned).map(u => u.name);
+}
+
 export function campaignSpec(state) {
   const c = campaignById(state.id);
   const missionId = c.missions[state.step];
   const seed = (state.seed + state.step * 7919) | 0;
   const spec = defaultSpec(seed, missionId, state.nation);
   spec.blue.carry = state.carry || {};
+  // Sunk is sunk for them too: their next group is not given a name already on the bottom.
+  if (spec.red) spec.red.sunk = (state.redSunk || []).slice();
   // The port call's price: the other side had the same days. It is paid in the first mission
   // after the port call that has a surface group to reinforce.
   const reinforced = !!(state.reinforceNext && spec.red?.sag?.units?.length);

@@ -219,19 +219,27 @@ function roster(list, catalogue) {
   return out;
 }
 
-/** Pull the next unused name for a class. */
-function nameFor(cls, used) {
-  const n = (used[cls] = (used[cls] || 0) + 1) - 1;
-  // A class the database has no ship names for is called by its class and a
-  // serial, the way a plot labels a hull nobody has identified by name.
-  if (!HULL_NAMES[cls]) {
-    const p = platform(cls);
-    const word = String(p.display).replace(/\s*\(.*$/, '').replace(/-class.*$/, '').toUpperCase();
-    return { name: `${word} ${n + 1}`, hullNo: null };
+/**
+ * Pull the next unused name for a class. `sunk` holds names a campaign has already sent to the
+ * bottom: VICE-ADMIRAL KULAKOV, sunk in HAMMERFALL, used to sail again in IRON RAIN.
+ */
+function nameFor(cls, used, sunk = null) {
+  for (let guard = 0; ; guard++) {
+    const n = (used[cls] = (used[cls] || 0) + 1) - 1;
+    let out;
+    // A class the database has no ship names for is called by its class and a
+    // serial, the way a plot labels a hull nobody has identified by name.
+    if (!HULL_NAMES[cls]) {
+      const p = platform(cls);
+      const word = String(p.display).replace(/\s*\(.*$/, '').replace(/-class.*$/, '').toUpperCase();
+      out = { name: `${word} ${n + 1}`, hullNo: null };
+    } else {
+      const pool = HULL_NAMES[cls];
+      const [name, hull] = pool[n % pool.length];
+      out = { name: n < pool.length ? name : `${name} (${n + 1})`, hullNo: hull };
+    }
+    if (!sunk || !sunk.has(out.name) || guard > 50) return out;
   }
-  const pool = HULL_NAMES[cls];
-  const [name, hull] = pool[n % pool.length];
-  return { name: n < pool.length ? name : `${name} (${n + 1})`, hullNo: hull };
 }
 
 /**
@@ -397,11 +405,12 @@ function spawnBlue(world, spec, scenario) {
 function spawnRed(world, spec, scenario, rng) {
   const r = spec.red;
   const used = {};
+  const sunk = r.sunk?.length ? new Set(r.sunk) : null;
   const sag = [];
   const roles = opfor(r.nation).roles;
   const subCls = r.subCls || roles.SUB, mpaCls = r.mpaCls || roles.MPA, bomberCls = r.bomberCls || roles.BOMBER;
   (r.sag.units || []).forEach((h, i) => {
-    const nm = nameFor(h.cls, used);
+    const nm = nameFor(h.cls, used, sunk);
     sag.push(world.spawn({
       className: h.cls, side: SIDE.RED, id: `RED-S${i}`, name: nm.name, hullNo: nm.hullNo,
       x: h.x, z: h.z, heading: r.sag.course, speed: 15 * KNOT,
@@ -419,7 +428,7 @@ function spawnRed(world, spec, scenario, rng) {
     // always sat in the same box was the one contact nobody had to search for.
     const sub = world.spawn({
       className: subCls, side: SIDE.RED, id: `RED-SS${i}`,
-      name: nameFor(subCls, used).name,
+      name: nameFor(subCls, used, sunk).name,
       // A scenario may say where the boat is hunting; otherwise it takes its own
       // bearing about the objective, independent of the surface group — a
       // submarine that always sat in the same box was the one contact nobody
@@ -791,8 +800,11 @@ export class Mission {
         { priority: 'FLASH', topic: 'defence', from: 'TF-44 AAW' });
     }
     if (inbound >= 8) {
+      // Counted, not assumed: the text said "six" whatever the force was. IRON RAIN's has 34.
+      const channels = w.units.filter(u => u.alive && u.side === 'BLUE' && !u.isAir)
+        .reduce((n, u) => n + Math.max(0, (u.fcChannels || 0) - Math.round(u.damage.weapons * (u.fcChannels || 0))), 0);
       this.hint('SATURATION',
-        'This is a saturation raid — they are all arriving together on purpose. We have six fire control channels across the force. Prioritise the ones heading for the high value units.',
+        `This is a saturation raid — they are all arriving together on purpose. We have ${channels} fire control channels across the force, and every one engagement holds a channel until it is assessed. Prioritise the ones heading for the high value units.`,
         { priority: 'FLASH', topic: 'saturation', from: 'TF-44 AAW' });
     }
     // The shadower, and the decision it forces.
@@ -821,9 +833,13 @@ export class Mission {
         // Only for a contact that is hostile or looks like a warship: this used to warn about
         // "the SAG's missiles" beside any unidentified ship making way, merchants included.
         if (t.identity !== 'HOSTILE' && !/WARSHIP/.test(t.classification || '')) continue;
-        if (Math.hypot(t.x - a.x, t.z - a.z) > 105000) continue;
+        const d = Math.hypot(t.x - a.x, t.z - a.z);
+        if (d > 105000) continue;
+        // What the plot knows: how far she is from a warship. It used to say she was inside the
+        // envelope with the battery reaching "nearly fifty miles past" her, which put a cruiser's
+        // missiles at a hundred miles, from eighty kilometres out of a seventy-five kilometre reach.
         this.hint('SAM_ENVELOPE',
-          `${a.name} is inside the SAG's surface-to-air envelope — their long-range battery reaches nearly fifty miles past where she is now. Pull her back and hold custody from outside it, or we lose our eyes.`,
+          `${a.name} is ${Math.round(d / NM)} miles from ${t.identity === 'HOSTILE' ? 'a hostile warship' : 'a ship the radar images as a warship'}. A long-range naval missile battery reaches about that far. Pull her back and hold custody from outside it, or we lose our eyes.`,
           { priority: 'FLASH', topic: 'scout', from: 'TF-44 TAO' });
         break;
       }
@@ -844,7 +860,11 @@ export class Mission {
         'The SAG has gone active — every one of their air-search sets is radiating. They would not do that unless they thought they had us. Assume we are being targeted.',
         { priority: 'PRIORITY', topic: 'emcon' });
     }
-    if (guide && guide.emcon === 'FULL' && !this._hintsShown.has('EMCON_WARN')) {
+    // Not when the raid is already in the air, or when the mission opens with everyone radiating on
+    // purpose: IRON RAIN's first card told the force to go quiet while the briefing said the only
+    // question was whether the screen holds.
+    if (guide && guide.emcon === 'FULL' && !this._hintsShown.has('EMCON_WARN') && inbound === 0
+      && w.scenario.posture !== 'HOT') {
       this.hint('EMCON_WARN',
         'We are radiating. SPY is a hundred-kilowatt beacon — their ESM will hold us at better than twice the range we can see them. Recommend we get the picture we need and go quiet again.',
         { priority: 'PRIORITY', topic: 'emcon' });
