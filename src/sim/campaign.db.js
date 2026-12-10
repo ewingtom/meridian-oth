@@ -1,4 +1,5 @@
 import { SIDE } from './constants.js';
+import { loadout } from './airwing.db.js';
 import { defaultSpec } from './Scenario.js';
 import { opfor } from './opfor.js';
 
@@ -51,13 +52,28 @@ export function forceState(world) {
   for (const u of world.units) {
     if (u.side !== SIDE.BLUE || u.isAir || !u.cls) continue;
     const air = {};
-    if (u.deck) for (const f of u.deck.frames) air[f.type] = (air[f.type] || 0) + 1;
+    const mags = { ...u.mags };
+    if (u.deck) {
+      for (const f of u.deck.frames) {
+        air[f.type] = (air[f.type] || 0) + 1;
+        // Weapons on an aircraft armed on deck or still flying are the ship's, and come home with
+        // it. Counting only the magazine lost the alert helicopter's load every mission.
+        const ld = f.loadout ? loadout(f.type, f.loadout) : null;
+        if (!ld) continue;
+        const flying = f.unit && f.unit.alive ? f.unit : null;
+        for (const w of ld.weapons) {
+          const n = flying ? Math.min(w.count, Math.max(0, flying.mags?.[w.id] || 0))
+            : (f.state === 'PREPPING' || f.state === 'READY' || f.state === 'LAUNCHING') ? w.count : 0;
+          if (n) mags[w.id] = (mags[w.id] || 0) + n;
+        }
+      }
+    }
     out[u.name] = {
       cls: u.className || u.cls.id || null,
       lost: !u.alive,
       hp: u.alive ? +(u.hp / u.maxHp).toFixed(3) : 0,
       damage: { ...u.damage },
-      mags: { ...u.mags },
+      mags,
       magsMax: { ...u.magsMax },
       air,
     };
