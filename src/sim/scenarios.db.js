@@ -1,4 +1,4 @@
-import { SIDE, DOMAIN, IDENT, D2R, KNOT, WEAPONS_QUALITY_TQ } from './constants.js';
+import { SIDE, DOMAIN, IDENT, D2R, KNOT, NM, WEAPONS_QUALITY_TQ } from './constants.js';
 import { layoutBlue, layoutRed } from './forces.db.js';
 import { DRILLS } from './drills.db.js';
 
@@ -21,6 +21,14 @@ import { DRILLS } from './drills.db.js';
  */
 
 const MIN = 60, H = 3600;
+
+// For the sentence at the top of a mission's debrief (debriefLine): plain counts and times from
+// the sortie's ledger, about the one thing that mission is for.
+const nmText = (m) => `${Math.round(m / NM)} nm`;
+const minText = (s) => (s < 60 ? 'under a minute' : `${Math.round(s / 60)} min`);
+const asmRounds = (w, side) => (w.stats.ledger ? w.stats.ledger.rounds.filter(r => r.side === side && r.cat === 'ASM') : []);
+const hits = (rounds) => rounds.filter(r => r.fate === 'HIT').length;
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
 /** Everything a check might want, worked out once per step. */
 export function missionContext(w, m) {
@@ -132,6 +140,12 @@ export const MISSIONS = [
       }
       return null;
     },
+    debriefLine: (w, m, c) => {
+      const red = asmRounds(w, SIDE.RED);
+      if (!red.length) return 'No anti-ship round was fired at the force.';
+      const d = Object.values(w.stats.ledger.defence[SIDE.BLUE] || {}).reduce((a, r) => [a[0] + r.fired, a[1] + r.kills], [0, 0]);
+      return `${plural(red.length, 'anti-ship round was', 'anti-ship rounds were')} fired at the force and ${hits(red)} reached a ship. The screen fired ${plural(d[0], 'interceptor', 'interceptors')} for ${plural(d[1], 'kill', 'kills')}.`;
+    },
     spec: (seed, rng, R) => {
       const brg = rng.range(-1.1, 1.1), rge = rng.range(150000, 220000);
       const bx = -20000, bz = -140000;
@@ -202,6 +216,12 @@ export const MISSIONS = [
       if (c.elapsed > w.scenario.timeLimit) return { status: 'FAILURE', reason: 'The window has closed with the flagship still afloat.' };
       return null;
     },
+    debriefLine: (w, m, c) => {
+      const blue = asmRounds(w, SIDE.BLUE);
+      if (!blue.length) return 'No anti-ship round was fired.';
+      const first = blue[0];
+      return `The first anti-ship round left ${minText(first.t0 - m.startedAt)} in, on a track of quality ${first.tq ?? 'unknown'}. ${hits(blue)} of ${plural(blue.length, 'round', 'rounds')} hit.`;
+    },
     spec: (seed, rng, R) => {
       const brg = rng.range(-0.9, 0.9) + 0.6, rge = rng.range(230000, 300000);
       const rx = 30000 + Math.sin(brg) * rge, rz = 20000 + Math.cos(brg) * rge;
@@ -269,6 +289,11 @@ export const MISSIONS = [
         return { status: 'FAILURE', reason: 'The convoy is entering the lane and the submarine is still out there somewhere.' };
       }
       return null;
+    },
+    debriefLine: (w, m, c) => {
+      const first = w.stats.ledger?.firsts.find(f => f.side === SIDE.BLUE && c.redSubs.some(r => r.id === f.targetId));
+      if (!first) return 'The submarine was never held.';
+      return `The submarine was first held by ${first.by} at ${nmText(first.range)}, ${minText(first.t - m.startedAt)} in.${m.done('KILL') ? ' She was sunk.' : m.done('HOLD') ? ' She was tracked but not sunk.' : ' Contact was not developed into a track that could be attacked.'}`;
     },
     spec: (seed, rng, R) => {
       const brg = rng.range(-2.2, 2.2), rge = rng.range(55000, 130000);
@@ -340,6 +365,13 @@ export const MISSIONS = [
       if (m.done('OSCAR') && c.redAlive.length === 0) return { status: 'SUCCESS', reason: `Objective secured. The ${w.scenario.lex.SEA} belongs to Task Force 44.` };
       if (c.elapsed > w.scenario.timeLimit) return { status: 'FAILURE', reason: 'The landing window has closed. GRANITE BAY did not reach POINT OSCAR in time.' };
       return null;
+    },
+    debriefLine: (w, m, c) => {
+      const tq = w.stats.timeToFirstWeaponsQuality;
+      const blue = asmRounds(w, SIDE.BLUE);
+      const a = tq !== null ? `The first weapons-quality track came ${minText(tq)} in` : 'There was never a weapons-quality track';
+      const b = blue.length ? `the first anti-ship round left ${minText(blue[0].t0 - m.startedAt)} in (${hits(blue)} of ${blue.length} hit)` : 'no anti-ship round was fired';
+      return `${a}; ${b}. GRANITE BAY ${m.done('OSCAR') ? 'reached' : 'did not reach'} POINT OSCAR.`;
     },
     spec: (seed, rng, R) => {
       // The enemy in polar coordinates about the objective, so the bearing is a
@@ -414,6 +446,11 @@ export const MISSIONS = [
           : { status: 'FAILURE', reason: 'Time expired, and there is a neutral hull on the bottom with your name on it.' };
       }
       return null;
+    },
+    debriefLine: (w, m, c) => {
+      const blue = asmRounds(w, SIDE.BLUE);
+      const neutral = w.stats.neutralLosses.filter(l => l.by === SIDE.BLUE).length;
+      return `${plural(blue.length, 'anti-ship round', 'anti-ship rounds')} fired, ${hits(blue)} hit. ${neutral ? `${plural(neutral, 'neutral hull was', 'neutral hulls were')} sunk by the force.` : 'No neutral hull was sunk.'}`;
     },
     spec: (seed, rng, R) => {
       const brg = rng.range(-1.3, 1.3), rge = rng.range(90000, 150000);

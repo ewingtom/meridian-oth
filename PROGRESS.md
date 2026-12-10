@@ -304,3 +304,8 @@ Checked: the campaign check passes (20 and 45 minutes a mission); `game-data-che
 
 - A save now records where each random stream has got to, and a restore puts them back. Older saves still load.
 - **Still a limit:** a restored watch is not an identical continuation. Tested on four missions against both navies: the world is identical at the moment of restore, but ten minutes later the opposing ships are a few hundred metres from where the original run has them, because the opposing commander's plan state and the systems' timers are not in the save. Closing that means saving those too; not done.
+
+### 2026-12-09 — a debrief line for each mission
+
+- Each of the five missions now opens its debrief with one sentence of counts and times from that sortie, as the drills do: rounds fired at the force and how many arrived (IRON RAIN); when the first anti-ship round left and on what track quality (HAMMERFALL); who first held the submarine and how far away (COLD IRON); when the first weapons-quality track came, the first shot, and whether GRANITE BAY arrived (NORTH ANCHOR); rounds fired and neutral hulls sunk (CLEAN HANDS).
+- **Seen while testing, not changed:** in NORTH ANCHOR the Hawkeye starts airborne and radiating, and on two of three seeds tried it holds the opposing surface group at weapons quality within seconds of the start, from over 160 nm. On those seeds the mission has no search phase unless the player takes the Hawkeye away on the setup screen. This is a balance question for the owner.
