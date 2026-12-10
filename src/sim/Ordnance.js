@@ -271,6 +271,21 @@ export class OrdnanceSystem {
     if (skimmer && dToAim < Math.max(80000, o.seekerActivateRange * 1.4) && o.phase !== 'BOOST') {
       o.alt += clamp((def.terminalAlt ?? 6) - o.alt, -70 * dt, 40 * dt);
     }
+    // A diver comes down on a line from its cruise height to the target, starting about one and a
+    // half cruise heights out. It used to start down only when its seeker locked, at no more than
+    // 420 m/s, so a Kh-32 locking 35 km out at Mach 5 arrived at 31 km altitude and was counted a
+    // hit. It never crossed an SM-2, ESSM or RAM envelope on the way: once the SM-6s were gone it
+    // could not be touched, and in IRON RAIN twelve of them sank three escorts with 128 ESSM unfired.
+    if (!skimmer && o.phase !== 'BOOST') {
+      const ta = def.terminalAlt ?? 400;
+      const top = Math.max(ta, def.cruiseAlt || o.alt);
+      const diveStart = Math.max(20000, top * 1.5);
+      const dTgt = o.acquired && o.truth ? Math.hypot(o.truth.x - o.x, o.truth.z - o.z) : dToAim;
+      if (dTgt < diveStart) {
+        const want = ta + (top - ta) * (dTgt / diveStart);
+        if (o.alt > want) o.alt = Math.max(want, o.alt - 3000 * dt);
+      }
+    }
 
     // Steering
     let tx = o.aim.x, tz = o.aim.z;
@@ -314,7 +329,8 @@ export class OrdnanceSystem {
     // Impact
     if (o.acquired && o.truth) {
       const r = Math.hypot(o.truth.x - o.x, o.truth.z - o.z);
-      if (r < Math.max(35, o.speed * dt * 1.2)) return this._impact(o, o.truth, now);
+      // Down at the target's height, too: a round passing overhead has not hit it.
+      if (r < Math.max(35, o.speed * dt * 1.2) && o.alt < Math.max(1500, (def.terminalAlt ?? 6) * 3)) return this._impact(o, o.truth, now);
       if (!o.truth.alive) { o.acquired = false; o.truth = null; o.phase = 'SEARCH'; }
     }
     if (o.decoyed) {
