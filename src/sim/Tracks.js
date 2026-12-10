@@ -129,12 +129,12 @@ export class Track {
    * ellipse to a point — and that is triangulation, the oldest trick in the book
    * and still the backbone of passive targeting.
    */
-  seedBearing(sx, sz, bearing, assumedRange, bearingSigma) {
+  seedBearing(sx, sz, bearing, assumedRange, bearingSigma, alongSigma = null) {
     this.measured = true;
     const mx = sx + Math.sin(bearing) * assumedRange;
     const mz = sz + Math.cos(bearing) * assumedRange;
     this.x = mx; this.z = mz; this.vx = 0; this.vz = 0;
-    const along = assumedRange * 0.75;               // range is a guess
+    const along = alongSigma ?? assumedRange * 0.75;  // range is a guess
     const cross = Math.max(400, assumedRange * bearingSigma);
     // Rotate diag(cross², along²) into world frame along the bearing
     const c = Math.cos(bearing), s = Math.sin(bearing);

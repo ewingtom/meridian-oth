@@ -368,7 +368,7 @@ export class SensorSystem {
     if ((s.mode === 'PASSIVE' || s.mode === 'DUAL') && s.passiveRange) {
       const selfNoise = s.towed ? Math.max(u.sonarSelfNoiseFactor, 0.5) : u.sonarSelfNoiseFactor;
       let rmax = s.passiveRange * Math.pow(Math.max(0.02, acoustic / REF_ACOUSTIC), 0.55) * selfNoise * layer * lf;
-      let pd = 0;
+      let pd = 0, czAt = 0;
       if (range < rmax) {
         pd = 1 / (1 + Math.pow(range / (rmax * 0.8), 7));
       } else {
@@ -378,7 +378,8 @@ export class SensorSystem {
         for (let n = 1; n <= 2; n++) {
           const r0 = cz * n;
           const d = Math.abs(range - r0);
-          if (d < 5500) pd = Math.max(pd, 0.55 * (1 - d / 5500) * Math.pow(Math.max(0.02, acoustic), 0.4) / n);
+          const p = d < 5500 ? 0.55 * (1 - d / 5500) * Math.pow(Math.max(0.02, acoustic), 0.4) / n : 0;
+          if (p > pd) { pd = p; czAt = r0; }
         }
       }
       pd *= (1 - u.damage.sensors * 0.7);
@@ -387,7 +388,14 @@ export class SensorSystem {
         if (trk) {
           const sig = s.towed ? TOWED_BEARING_SIGMA : SONAR_BEARING_SIGMA;
           const nb = bearing + this.rng.normal(0, sig);
-          if (trk.contributors.size === 0 && trk.sigma > 60000) trk.seedBearing(u.x, u.z, nb, rmax * 0.55, sig);
+          // A contact heard in the convergence zone is placed in the zone, which the operator knows
+          // from the arrival: its range is the zone's and its error the zone's width. It used to be
+          // placed at direct-path range like any other, so a boat heard at 55 km went on the plot
+          // at 7 km as a track good enough to attack.
+          if (trk.contributors.size === 0 && trk.sigma > 60000) {
+            if (czAt) trk.seedBearing(u.x, u.z, nb, czAt, sig, 5500);
+            else trk.seedBearing(u.x, u.z, nb, rmax * 0.55, sig);
+          }
           else trk.updateBearing(u.x, u.z, nb, sig);
           trk.bearingCuts.push({ x: u.x, z: u.z, b: nb, t: now, range: rmax, unit: u.id, kind: 'SONAR' });
           if (trk.bearingCuts.length > 8) trk.bearingCuts.shift();

@@ -1183,6 +1183,10 @@ export class TacticalOverlay {
 
     for (const t of list) {
       if (t.faded && now - t.lastUpdate > 900) continue;
+      // A track no sensor has measured yet is a placeholder at the contact's real position, made
+      // the moment a sensor has the faintest chance of it. Drawing one put a faded symbol exactly
+      // on a submarine nobody had heard.
+      if (!t.own && !t.measured) continue;
       const isAir = t.domain === DOMAIN.AIR;
       const alt = isAir ? Math.max(0, t.alt) : 0;
       // Own units report their own position and never jitter; only estimates
