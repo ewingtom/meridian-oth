@@ -207,7 +207,20 @@ export const EXISTING_REFS = {
  */
 const GUN_FC = 'gun fire-control director: not a search sensor';
 const ASM_FC = 'anti-ship missile guidance link: not a search sensor';
+/*
+ * A camera an aircraft's class entry lists, where the sensors database has no entry for the set.
+ * The automatic fit drops a set it cannot look up. For these three that removed the only means
+ * of identifying a ship by eye from the air: the helicopter's pass, the patrol aircraft's turret
+ * and the fighter's pod. They are fitted here with the reach the hand-written tables gave them.
+ */
+const CAMERA = (id, name, eo) => ({ standIn: { id, name, eo, height: 0, domains: 'S', extra: { identifies: true },
+  why: 'the class entry lists this set but the sensors database has no entry for it; the reach is the figure the hand-written table used, not a sourced one' } });
+
 export const SENSORS = {
+  // United States: aircraft cameras with no database entry (see CAMERA above)
+  US_EO_MX20: CAMERA('MX20', 'MX-20HD electro-optical turret', 40000),
+  US_EO_AAS44: CAMERA('FLIR', 'AN/AAS-44 FLIR', 22000),
+  US_EO_ATFLIR: CAMERA('ATFLIR', 'AN/ASQ-228 ATFLIR', 32000),
   // Russia
   RU_RADAR_PUMA: { skip: GUN_FC },
   RU_RADAR_VYMPEL: { skip: GUN_FC },

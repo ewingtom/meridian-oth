@@ -2097,7 +2097,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+        "fingerprint": "MR-700 TOP STEER / TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -2277,7 +2277,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-800 TOP PAIR (TOP SAIL + BIG NET)"
+        "fingerprint": "MR-800 TOP PAIR"
       },
       {
         "mode": "ACTIVE",
@@ -2296,7 +2296,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+        "fingerprint": "MR-700 TOP STEER / TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -2534,7 +2534,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+        "fingerprint": "MR-700 TOP STEER / TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -2741,7 +2741,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-800 TOP PAIR (TOP SAIL + BIG NET)"
+        "fingerprint": "MR-800 TOP PAIR"
       },
       {
         "mode": "ACTIVE",
@@ -2779,7 +2779,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+        "fingerprint": "MR-700 TOP STEER / TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -2963,7 +2963,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+        "fingerprint": "MR-700 TOP STEER / TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -3151,7 +3151,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+        "fingerprint": "MR-700 TOP STEER / TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -3321,7 +3321,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+        "fingerprint": "MR-700 TOP STEER / TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -3542,7 +3542,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "5P-27 FURKE (5P-27M FURKE-2 ON PROJECT 20380; FURKE-4 ON PROJECT 22350; EXPORT FURKE-E VARIANTS 1-3)"
+        "fingerprint": "5P-27 FURKE"
       },
       {
         "mode": "PASSIVE",
@@ -3694,7 +3694,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+        "fingerprint": "MR-700 TOP STEER / TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -3889,7 +3889,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+        "fingerprint": "MR-700 TOP STEER / TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -4188,7 +4188,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MF RLK ZASLON (MULTIFUNCTIONAL RADAR COMPLEX; EXPORT MF RLK \"ZASLON\")"
+        "fingerprint": "MF RLK ZASLON"
       },
       {
         "mode": "ACTIVE",
@@ -4207,7 +4207,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "5P-27 FURKE (5P-27M FURKE-2 ON PROJECT 20380; FURKE-4 ON PROJECT 22350; EXPORT FURKE-E VARIANTS 1-3)"
+        "fingerprint": "5P-27 FURKE"
       },
       {
         "mode": "PASSIVE",
@@ -4349,7 +4349,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MF RLK ZASLON (MULTIFUNCTIONAL RADAR COMPLEX; EXPORT MF RLK \"ZASLON\")"
+        "fingerprint": "MF RLK ZASLON"
       },
       {
         "mode": "PASSIVE",
@@ -4945,7 +4945,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "MR-700 TOP STEER (FREGAT-M, MR-710 ANTENNA) / TOP PLATE (FREGAT-MA AND M2, MR-750/760 ANTENNAS)"
+        "fingerprint": "MR-700 TOP STEER / TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -6409,7 +6409,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "KORSHUN WET EYE (ATTRIBUTION UNCERTAIN - THE SAME NATO NAME IS ALSO APPLIED TO THE IL-38 BERKUT RADAR)",
+        "fingerprint": "KORSHUN WET EYE",
         "isar": true
       },
       {
@@ -6488,7 +6488,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "NOVELLA-P-38 SEARCH-AND-TARGETING SYSTEM (IL-38N); EXPORT NAME SEA DRAGON (IL-38SD)",
+        "fingerprint": "NOVELLA-P-38 SEARCH-AND-TARGETING SYSTEM",
         "isar": true
       },
       {
@@ -7106,7 +7106,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "ZHUK-ME (N010 FAMILY; EXPORT DESIGNATION OF ZHUK-M)",
+        "fingerprint": "ZHUK-ME",
         "isar": true
       },
       {
@@ -7184,7 +7184,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "ZASLON-AM (UPGRADED N007 / RP-31 ZASLON OF THE MIG-31BM, BAGET-55 PROCESSOR); FREQUENTLY CALLED \"ZASLON-M\" IN SECONDARY SOURCES"
+        "fingerprint": "ZASLON-AM"
       },
       {
         "mode": "PASSIVE",
@@ -7262,7 +7262,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "SHMEL-M RADIO-TECHNICAL COMPLEX (A-50U); SHMEL ON THE A-50, SHMEL-2 ON THE A-50M; RADAR ALSO REFERRED TO AS VEGA-M"
+        "fingerprint": "SHMEL-M RADIO-TECHNICAL COMPLEX"
       },
       {
         "mode": "PASSIVE",
@@ -7329,7 +7329,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "INITSIATIVA-2KM RADAR OF THE OSMINOG (\"OCTOPUS\") SEARCH-AND-SIGHTING SYSTEM (KA-27PL); KOPYO-A (ALSO REPORTED AS FH-A) AESA RADAR OF THE PHAZOTRON-NIIR RADAR COMMAND-TACTICAL SYSTEM (KA-27M)",
+        "fingerprint": "INITSIATIVA-2KM RADAR OF THE OSMINOG SEARCH-AND-SIGHTING SYSTEM",
         "isar": true
       },
       {
@@ -7419,7 +7419,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "E-801 OKO (\"EYE\")",
+        "fingerprint": "E-801 OKO",
         "isar": true
       },
       {
@@ -7512,7 +7512,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "H/LJQ-382 TOP PLATE (WESTERN WRITERS REUSE THE REPORTING NAME OF THE RUSSIAN FREGAT PARENT)"
+        "fingerprint": "H/LJQ-382 TOP PLATE"
       },
       {
         "mode": "PASSIVE",
@@ -7634,7 +7634,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "H/LJQ-382 TOP PLATE (WESTERN WRITERS REUSE THE REPORTING NAME OF THE RUSSIAN FREGAT PARENT)"
+        "fingerprint": "H/LJQ-382 TOP PLATE"
       },
       {
         "mode": "PASSIVE",
@@ -7737,7 +7737,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "NOT OFFICIALLY PUBLISHED; CHINESE WIKIPEDIA LISTS A TYPE 346A-FAMILY C/S-BAND ACTIVE PHASED ARRAY PLUS AN X-BAND PHASED ARRAY"
+        "fingerprint": "FUJIAN ISLAND FIXED-FACE AESA SUITE"
       },
       {
         "mode": "PASSIVE",
@@ -7859,7 +7859,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "DESIGNATION NOT PUBLIC (X-BAND MULTIFUNCTION RADAR OF THE TYPE 055 DUAL-BAND SYSTEM)"
+        "fingerprint": "TYPE 055 INTEGRATED-MAST X-BAND AESA"
       },
       {
         "mode": "PASSIVE",
@@ -8053,7 +8053,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 518 (EXPORT REL-2; CHINESE NAME HAI YING, \"SEA EAGLE\")"
+        "fingerprint": "TYPE 518"
       },
       {
         "mode": "ACTIVE",
@@ -8089,7 +8089,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+        "fingerprint": "TYPE 364"
       },
       {
         "mode": "ACTIVE",
@@ -8108,7 +8108,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "fireControl": true,
-        "fingerprint": "H/LJP-344 (TYPE 344); EXPORT MR34; LATER 344A"
+        "fingerprint": "H/LJP-344"
       },
       {
         "mode": "PASSIVE",
@@ -8333,7 +8333,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+        "fingerprint": "TYPE 364"
       },
       {
         "mode": "ACTIVE",
@@ -8352,7 +8352,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "fireControl": true,
-        "fingerprint": "H/LJP-344 (TYPE 344); EXPORT MR34; LATER 344A"
+        "fingerprint": "H/LJP-344"
       },
       {
         "mode": "PASSIVE",
@@ -8577,7 +8577,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+        "fingerprint": "TYPE 364"
       },
       {
         "mode": "ACTIVE",
@@ -8596,7 +8596,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "fireControl": true,
-        "fingerprint": "H/LJP-344 (TYPE 344); EXPORT MR34; LATER 344A"
+        "fingerprint": "H/LJP-344"
       },
       {
         "mode": "PASSIVE",
@@ -8735,7 +8735,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+        "fingerprint": "TYPE 364"
       },
       {
         "mode": "ACTIVE",
@@ -8893,7 +8893,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+        "fingerprint": "TYPE 364"
       },
       {
         "mode": "ACTIVE",
@@ -8931,7 +8931,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "fireControl": true,
-        "fingerprint": "H/LJP-344 (TYPE 344); EXPORT MR34; LATER 344A"
+        "fingerprint": "H/LJP-344"
       },
       {
         "mode": "PASSIVE",
@@ -9049,7 +9049,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "H/LJQ-382 TOP PLATE (WESTERN WRITERS REUSE THE REPORTING NAME OF THE RUSSIAN FREGAT PARENT)"
+        "fingerprint": "H/LJQ-382 TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -9217,7 +9217,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "H/LJQ-382 TOP PLATE (WESTERN WRITERS REUSE THE REPORTING NAME OF THE RUSSIAN FREGAT PARENT)"
+        "fingerprint": "H/LJQ-382 TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -9253,7 +9253,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+        "fingerprint": "TYPE 364"
       },
       {
         "mode": "ACTIVE",
@@ -9437,7 +9437,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "NOT PUBLISHED (NEW-TYPE S-BAND DUAL-FACE ROTATING ACTIVE PHASED ARRAY ON THE TYPE 054B FORWARD INTEGRATED MAST)"
+        "fingerprint": "TYPE 054B DUAL-FACE ROTATING AESA"
       },
       {
         "mode": "ACTIVE",
@@ -9775,7 +9775,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "H/LJQ-382 TOP PLATE (WESTERN WRITERS REUSE THE REPORTING NAME OF THE RUSSIAN FREGAT PARENT)"
+        "fingerprint": "H/LJQ-382 TOP PLATE"
       },
       {
         "mode": "ACTIVE",
@@ -9794,7 +9794,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+        "fingerprint": "TYPE 364"
       },
       {
         "mode": "PASSIVE",
@@ -9878,7 +9878,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 364 (H/LJQ-364; SEAGULL-C; EXPORT SR-64)"
+        "fingerprint": "TYPE 364"
       },
       {
         "mode": "ACTIVE",
@@ -9897,7 +9897,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "fireControl": true,
-        "fingerprint": "H/LJP-344 (TYPE 344); EXPORT MR34; LATER 344A"
+        "fingerprint": "H/LJP-344"
       },
       {
         "mode": "PASSIVE",
@@ -10968,7 +10968,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "KQ-200 (Y-8Q / Y-9Q, GX-6) MISSION SUITE: CHIN SURFACE-SEARCH RADAR, TAIL MAD BOOM, SONOBUOY SYSTEM AND EO/IR TURRET (EQUIPMENT DESIGNATIONS NOT PUBLIC)",
+        "fingerprint": "KQ-200 MISSION SUITE",
         "isar": true
       },
       {
@@ -11041,7 +11041,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "H-6K / H-6J NOSE-MOUNTED ATTACK AND SURFACE-SEARCH RADAR (DESIGNATION NOT PUBLIC)",
+        "fingerprint": "H-6K / H-6J NOSE-MOUNTED ATTACK AND SURFACE-SEARCH RADAR",
         "isar": true
       },
       {
@@ -11114,7 +11114,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "H-6K / H-6J NOSE-MOUNTED ATTACK AND SURFACE-SEARCH RADAR (DESIGNATION NOT PUBLIC)",
+        "fingerprint": "H-6K / H-6J NOSE-MOUNTED ATTACK AND SURFACE-SEARCH RADAR",
         "isar": true
       },
       {
@@ -11187,7 +11187,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "H-6K / H-6J NOSE-MOUNTED ATTACK AND SURFACE-SEARCH RADAR (DESIGNATION NOT PUBLIC)",
+        "fingerprint": "H-6K / H-6J NOSE-MOUNTED ATTACK AND SURFACE-SEARCH RADAR",
         "isar": true
       },
       {
@@ -11314,7 +11314,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "J-16 AESA FIRE-CONTROL RADAR (DESIGNATION NOT PUBLIC)",
+        "fingerprint": "J-16 AESA FIRE-CONTROL RADAR",
         "isar": true
       },
       {
@@ -11398,7 +11398,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 1493 PULSE-DOPPLER RADAR (J-15 / J-15S; ALSO J-11B / BH); UNNAMED 607 INSTITUTE AESA DERIVED FROM THE J-11D RADAR (J-15T, J-15D / DT)",
+        "fingerprint": "TYPE 1493 PULSE-DOPPLER RADAR",
         "isar": true
       },
       {
@@ -11482,7 +11482,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 1493 PULSE-DOPPLER RADAR (J-15 / J-15S; ALSO J-11B / BH); UNNAMED 607 INSTITUTE AESA DERIVED FROM THE J-11D RADAR (J-15T, J-15D / DT)",
+        "fingerprint": "TYPE 1493 PULSE-DOPPLER RADAR",
         "isar": true
       },
       {
@@ -11559,7 +11559,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "NOT PUBLISHED (AESA FIRE-CONTROL RADAR OF THE SHENYANG J-35 / J-35A)"
+        "fingerprint": "J-35 AESA RADAR AND SENSOR SUITE"
       },
       {
         "mode": "PASSIVE",
@@ -11631,7 +11631,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 1475 (KLJ-5) AESA - DESIGNATION REPORTED BY JANES BUT NOT OFFICIALLY CONFIRMED; THE ENTHUSIAST REFERENCE CHINESE MILITARY AVIATION GIVES \"TYPE 149X?\""
+        "fingerprint": "TYPE 1475 AESA"
       },
       {
         "mode": "PASSIVE",
@@ -11708,7 +11708,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "TYPE 1493 PULSE-DOPPLER RADAR (J-15 / J-15S; ALSO J-11B / BH); UNNAMED 607 INSTITUTE AESA DERIVED FROM THE J-11D RADAR (J-15T, J-15D / DT)"
+        "fingerprint": "TYPE 1493 PULSE-DOPPLER RADAR"
       },
       {
         "mode": "PASSIVE",
@@ -11843,7 +11843,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "KJ-500 DIGITAL ARRAY RADAR (DESIGNATION NOT PUBLIC); CETC 38TH RESEARCH INSTITUTE"
+        "fingerprint": "KJ-500 DIGITAL ARRAY RADAR"
       },
       {
         "mode": "PASSIVE",
@@ -11909,7 +11909,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "KJ-600 ROTODOME RADAR (DESIGNATION NOT PUBLIC; REPORTED TO BE BASED ON THE CETC 14TH INSTITUTE KLC-7)"
+        "fingerprint": "KJ-600 ROTODOME RADAR"
       },
       {
         "mode": "PASSIVE",
@@ -12230,7 +12230,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPY-3 MULTI-FUNCTION RADAR (MFR)"
+        "fingerprint": "AN/SPY-3 MULTI-FUNCTION RADAR"
       },
       {
         "mode": "PASSIVE",
@@ -12351,7 +12351,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPS-48E AND AN/SPS-48G"
+        "fingerprint": "AN/SPS-48E"
       },
       {
         "mode": "ACTIVE",
@@ -12370,7 +12370,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPS-49(V) (US SERVICE VARIANTS (V)5, (V)8, A(V)1)"
+        "fingerprint": "AN/SPS-49(V)"
       },
       {
         "mode": "ACTIVE",
@@ -12405,7 +12405,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "navRadar": true,
-        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+        "fingerprint": "AN/SPS-67(V)"
       },
       {
         "mode": "PASSIVE",
@@ -12523,7 +12523,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPS-49(V) (US SERVICE VARIANTS (V)5, (V)8, A(V)1)"
+        "fingerprint": "AN/SPS-49(V)"
       },
       {
         "mode": "ACTIVE",
@@ -12542,7 +12542,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPY-1A AND AN/SPY-1B / SPY-1B(V)"
+        "fingerprint": "AN/SPY-1A"
       },
       {
         "mode": "ACTIVE",
@@ -12577,7 +12577,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "navRadar": true,
-        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+        "fingerprint": "AN/SPS-67(V)"
       },
       {
         "mode": "PASSIVE",
@@ -12748,7 +12748,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPY-1D AND AN/SPY-1D(V)"
+        "fingerprint": "AN/SPY-1D"
       },
       {
         "mode": "ACTIVE",
@@ -12783,7 +12783,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "navRadar": true,
-        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+        "fingerprint": "AN/SPS-67(V)"
       },
       {
         "mode": "PASSIVE",
@@ -12949,7 +12949,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPY-1D AND AN/SPY-1D(V)"
+        "fingerprint": "AN/SPY-1D"
       },
       {
         "mode": "ACTIVE",
@@ -12967,7 +12967,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "navRadar": true,
-        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+        "fingerprint": "AN/SPS-67(V)"
       },
       {
         "mode": "PASSIVE",
@@ -13114,7 +13114,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPY-6(V)1 AIR AND MISSILE DEFENSE RADAR (AMDR)"
+        "fingerprint": "AN/SPY-6(V)1 AIR AND MISSILE DEFENSE RADAR"
       },
       {
         "mode": "ACTIVE",
@@ -13298,7 +13298,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPY-3 MULTI-FUNCTION RADAR (MFR)"
+        "fingerprint": "AN/SPY-3 MULTI-FUNCTION RADAR"
       },
       {
         "mode": "PASSIVE",
@@ -13424,7 +13424,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPY-6(V)2 AND AN/SPY-6(V)3 ENTERPRISE AIR SURVEILLANCE RADAR (EASR)"
+        "fingerprint": "AN/SPY-6(V)2"
       },
       {
         "mode": "ACTIVE",
@@ -13442,7 +13442,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "navRadar": true,
-        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+        "fingerprint": "AN/SPS-67(V)"
       },
       {
         "mode": "PASSIVE",
@@ -13600,7 +13600,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "HENSOLDT TRS-4D ROTATOR (AN/SPS-80) ON FREEDOM-VARIANT LCS; SAAB SEA GIRAFFE AMB (AN/SPS-77(V)) ON INDEPENDENCE-VARIANT LCS"
+        "fingerprint": "HENSOLDT TRS-4D ROTATOR ON FREEDOM-VARIANT LCS"
       },
       {
         "mode": "PASSIVE",
@@ -13713,7 +13713,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "HENSOLDT TRS-4D ROTATOR (AN/SPS-80) ON FREEDOM-VARIANT LCS; SAAB SEA GIRAFFE AMB (AN/SPS-77(V)) ON INDEPENDENCE-VARIANT LCS"
+        "fingerprint": "HENSOLDT TRS-4D ROTATOR ON FREEDOM-VARIANT LCS"
       },
       {
         "mode": "PASSIVE",
@@ -13816,7 +13816,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPS-48E AND AN/SPS-48G"
+        "fingerprint": "AN/SPS-48E"
       },
       {
         "mode": "ACTIVE",
@@ -13835,7 +13835,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPS-49(V) (US SERVICE VARIANTS (V)5, (V)8, A(V)1)"
+        "fingerprint": "AN/SPS-49(V)"
       },
       {
         "mode": "ACTIVE",
@@ -13951,7 +13951,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPS-48E AND AN/SPS-48G"
+        "fingerprint": "AN/SPS-48E"
       },
       {
         "mode": "ACTIVE",
@@ -13970,7 +13970,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPS-49(V) (US SERVICE VARIANTS (V)5, (V)8, A(V)1)"
+        "fingerprint": "AN/SPS-49(V)"
       },
       {
         "mode": "ACTIVE",
@@ -13988,7 +13988,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "navRadar": true,
-        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+        "fingerprint": "AN/SPS-67(V)"
       },
       {
         "mode": "PASSIVE",
@@ -14087,7 +14087,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPS-48E AND AN/SPS-48G"
+        "fingerprint": "AN/SPS-48E"
       },
       {
         "mode": "ACTIVE",
@@ -14106,7 +14106,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPY-6(V)2 AND AN/SPY-6(V)3 ENTERPRISE AIR SURVEILLANCE RADAR (EASR)"
+        "fingerprint": "AN/SPY-6(V)2"
       },
       {
         "mode": "ACTIVE",
@@ -14141,7 +14141,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "navRadar": true,
-        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+        "fingerprint": "AN/SPS-67(V)"
       },
       {
         "mode": "PASSIVE",
@@ -14235,7 +14235,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/SPS-49(V) (US SERVICE VARIANTS (V)5, (V)8, A(V)1)"
+        "fingerprint": "AN/SPS-49(V)"
       },
       {
         "mode": "ACTIVE",
@@ -14253,7 +14253,7 @@ export const GEN_PLATFORMS = {
           "MISSILE"
         ],
         "navRadar": true,
-        "fingerprint": "AN/SPS-67(V) (WITH AN/SPS-73(V) NAVIGATION / SURFACE SEARCH RADAR)"
+        "fingerprint": "AN/SPS-67(V)"
       },
       {
         "mode": "PASSIVE",
@@ -14996,7 +14996,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/APG-79 (AND AN/APG-79(V)4)",
+        "fingerprint": "AN/APG-79",
         "isar": true
       },
       {
@@ -15013,6 +15013,20 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "ATFLIR",
+        "name": "AN/ASQ-228 ATFLIR",
+        "height": 0,
+        "refRange": 32000,
+        "domains": [
+          "SURFACE"
+        ],
+        "identifies": true
       }
     ],
     "weapons": [],
@@ -15130,7 +15144,7 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ],
-        "fingerprint": "AN/APY-10 (WITH AN/APS-154 ADVANCED AIRBORNE SENSOR ON SOME AIRCRAFT)",
+        "fingerprint": "AN/APY-10",
         "isar": true
       },
       {
@@ -15147,6 +15161,20 @@ export const GEN_PLATFORMS = {
           "AIR",
           "MISSILE"
         ]
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "MX20",
+        "name": "MX-20HD electro-optical turret",
+        "height": 0,
+        "refRange": 40000,
+        "domains": [
+          "SURFACE"
+        ],
+        "identifies": true
       }
     ],
     "weapons": [
@@ -15245,6 +15273,20 @@ export const GEN_PLATFORMS = {
         "activeRange": 16000,
         "emitPower": 1,
         "dipping": true
+      },
+      {
+        "mode": "PASSIVE",
+        "type": "VISUAL",
+        "emits": false,
+        "scan": 2,
+        "id": "FLIR",
+        "name": "AN/AAS-44 FLIR",
+        "height": 0,
+        "refRange": 22000,
+        "domains": [
+          "SURFACE"
+        ],
+        "identifies": true
       }
     ],
     "weapons": [

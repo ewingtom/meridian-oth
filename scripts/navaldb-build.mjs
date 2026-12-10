@@ -287,7 +287,24 @@ function deriveSensor(platId, s, rep, idx) {
   const name = s.name || e.display_name;
   const tag = `sensor[${idx}] ${name}`;
   const base = { id: s.id || s.ref.replace(/^[A-Z]{2}_[A-Z]+_/, ''), name, ref: s.ref };
-  const fp = e.nato_name ? `${e.designation ? e.designation.split(/[\s(]/)[0] + ' ' : ''}${e.nato_name}`.toUpperCase() : (e.designation || name).toUpperCase();
+  // What the intercept operator calls the emitter: a name, not the database's notes on it. Remarks
+  // in brackets and alternatives after a semicolon are dropped, and an entry whose designation is
+  // itself a remark ("not published") is called by its display name.
+  const plain = (x) => {
+    const str = String(x || '');
+    let out = '', depth = 0;
+    for (let i = 0; i < str.length; i++) {
+      const ch = str[i];
+      if (depth) { if (ch === '(') depth++; else if (ch === ')') depth--; continue; }
+      // A bracket after a space opens a remark. One joined to the word before it is part of the
+      // designation, as in AN/SPY-6(V)1.
+      if (ch === '(' && (i === 0 || /\s/.test(str[i - 1]))) { depth = 1; continue; }
+      out += ch;
+    }
+    return out.split(/;|:| - | AND (?=AN\/)/i)[0].replace(/\s+/g, ' ').trim();
+  };
+  const des = /^(designation )?not (officially )?(public|published)/i.test(plain(e.designation)) ? '' : plain(e.designation);
+  const fp = (plain(e.nato_name) ? `${des ? des.split(/\s/)[0] + ' ' : ''}${plain(e.nato_name)}` : (des || plain(name) || name)).toUpperCase();
 
   if (c.startsWith('RADAR')) {
     const instr = val(e.instrumented_range_km);
@@ -483,6 +500,7 @@ function derivePlatform(id, m, weaponsOut) {
     const frac = { RADAR_AIR_SEARCH: 0.95, RADAR_AEW: 0, RADAR_MULTIFUNCTION: 0.82, RADAR_SURFACE_SEARCH: 0.72,
       RADAR_OTH_TARGETING: 0.7, RADAR_FIRE_CONTROL: 0.76, RADAR_AIRBORNE: 0, ESM: 0.88, ECM: 0.88, EO_IR: 0.7 };
     let haveEsm = false, haveEo = false;
+    const standIns = [];
     const seen = new Set();
     for (const ln of e.sensors || []) {
       const sid = ln.sensor_id;
@@ -491,6 +509,8 @@ function derivePlatform(id, m, weaponsOut) {
       const o = { ...(sensorOpts[sid] || {}), ...((m.sensors || {})[sid] || {}) };
       const se = db.sensors.get(sid);
       if (o.skip) { rep.set(`not fitted: ${se?.display_name || sid}`, '—', o.skip === true ? 'not modelled' : o.skip); continue; }
+      // A set the database cannot describe is fitted only where the mapping states a stand-in for it.
+      if (!se && o.standIn) { standIns.push({ ...o.standIn }); continue; }
       if (!se) { rep.gap(`not fitted: ${sid}`, '—', 'the class entry lists this set but the database has no entry for it yet'); continue; }
       const c = se.category || '';
       if (/^(DATALINK|SATELLITE|OTH_SKYWAVE|SONOBUOY|SOSUS)/.test(c)) continue;
@@ -527,6 +547,8 @@ function derivePlatform(id, m, weaponsOut) {
         refRange: 40000, emitPower: 0.15, domains: ['SURFACE'], navRadar: true, fingerprint: 'COMMERCIAL NAV RADAR' },
         why: 'the class entry names no radar the database describes; a commercial-pattern navigation set is assumed (40 km, the legacy figure for auxiliaries)' });
     }
+    // After the automatic lines, so the generic sets keep the ids they had.
+    lines.push(...standIns);
     for (const x of m.addSensors || []) lines.push(x);
   }
   lines.forEach((ln, i) => { const out = deriveSensor(id, ln, rep, i); if (out) p.sensors.push(out); });
