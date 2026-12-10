@@ -296,7 +296,7 @@ export const MISSIONS = [
       return `The submarine was first held by ${first.by} at ${nmText(first.range)}, ${minText(first.t - m.startedAt)} in.${m.done('KILL') ? ' She was sunk.' : m.done('HOLD') ? ' She was tracked but not sunk.' : ' Contact was not developed into a track that could be attacked.'}`;
     },
     spec: (seed, rng, R) => {
-      const brg = rng.range(-2.2, 2.2), rge = rng.range(55000, 130000);
+      const brg = rng.range(-2.2, 2.2), rge = rng.range(45000, 95000);
       return {
         posture: 'COLD',
         blue: blue(-20000, -120000, 12, [
@@ -307,6 +307,11 @@ export const MISSIONS = [
           sag: redSag(240000, 250000, 200, []),
           subs: 1, mpa: 0, bombers: 0,
           subAnchor: { x: -20000 + Math.sin(brg) * rge, z: -30000 + Math.cos(brg) * rge },
+          // The transit the briefing describes: from where he is now, through the barrier centre,
+          // and on out the far side towards the lane.
+          subBarrier: { ax: -20000 + Math.sin(brg) * rge, az: -30000 + Math.cos(brg) * rge,
+            bx: -20000 - Math.sin(brg) * 90000, bz: -30000 - Math.cos(brg) * 90000,
+            speed: 5.5 },   // a transit, at about eleven knots: faster than a patrol, and louder
         },
         neutral: { merchants: 6, trawlers: 4 },
       };

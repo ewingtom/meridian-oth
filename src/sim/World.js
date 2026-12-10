@@ -7,7 +7,7 @@ import { OrdnanceSystem, resetOrdnanceIds } from './Ordnance.js';
 import { DefenseSystem } from './Defense.js';
 import { RedCommander, BlueAutonomy } from './AI.js';
 import { weapon } from './weapons.db.js';
-import { FlightDeck } from './FlightDeck.js';
+import { FlightDeck, FRAME, loadout } from './FlightDeck.js';
 import { Sonobuoy } from './Sonobuoy.js';
 import { SignalSystem, reloadableAtSea, missileFraction, resetSignalIds } from './Signals.js';
 import { WeatherSystem } from './Weather.js';
@@ -450,7 +450,12 @@ export class World {
       }
     } else if (e.kind === 'ASW_LAUNCH') {
       this.emit({ type: 'LAUNCH', ord: e.ord, unit: e.unit });
-      this.comms.push({ t: now, from: e.unit.name, priority: 'PRIORITY', text: `ASROC away on ${e.track.id}.` });
+      // Named for what went: every launch used to be "ASROC away", a helicopter's dropped
+      // torpedo included, and an enemy escort's launches were read out on our own circuit.
+      if (e.unit.side === SIDE.BLUE) {
+        const what = e.ord.def?.rocketThrown ? 'ASROC away' : e.unit.isAir ? 'Torpedo dropped' : 'Torpedo away';
+        this.comms.push({ t: now, from: e.unit.name, priority: 'PRIORITY', text: `${what} on ${e.track.id}.` });
+      }
     }
   }
 
@@ -803,6 +808,32 @@ export class World {
    * airframe's own class carries no weapons, so this is where a Super Hornet
    * finds out whether it is an interceptor or an anti-ship strike.
    */
+  /**
+   * Put an aircraft that is armed and on deck in the air now, for an order that cannot wait in
+   * the catapult queue (a signal answered with "launch the helo"). It goes through the deck, so
+   * the frame is marked airborne and its weapons have already come out of the magazine. Signals
+   * used to call launchAircraft directly, which made a helicopter out of nothing, armed it for
+   * free, and left the ready one on the pad besides; losing it cost the ship nothing.
+   * Returns null if nothing is ready.
+   */
+  launchReady(parent, type) {
+    const d = parent?.deck;
+    const f = d?.frames.find(x => x.state === FRAME.READY && x.type === type);
+    if (!f) return null;
+    const u = this.launchAircraft(parent, type, loadout(f.type, f.loadout));
+    if (!u) return null;
+    f.state = FRAME.AIRBORNE; f.unit = u; u.deckFrame = f;
+    this.emit({ type: 'CATSHOT', unit: parent, aircraft: u, t: this.time });
+    return u;
+  }
+
+  /** Nearest ship to (x, z) with that type armed and on deck. */
+  nearestReady(side, type, x, z) {
+    return this.units.filter(u => u.alive && u.side === side && !u.isAir && u.deck
+        && u.deck.frames.some(f => f.state === FRAME.READY && f.type === type))
+      .sort((a, b) => Math.hypot(a.x - x, a.z - z) - Math.hypot(b.x - x, b.z - z))[0] || null;
+  }
+
   launchAircraft(parent, type, ld = null) {
     const slot = (parent.cls.aircraft || []).find(a => a.type === type);
     if (!slot) return null;

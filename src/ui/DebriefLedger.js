@@ -113,8 +113,11 @@ function roundsSection(world, L) {
         + (stoppers.length ? `<br>Stopped by: ${stoppers.join('; ')}` : '')
         + `<br>${fc}`;
       const colour = res.hit ? 'var(--good)' : 'var(--danger)';
-      const what = [...new Set(rounds.map(r => r.w))].join(' + ');
-      html += row(`${clock(first.t0)} · ${rounds.length} × ${what} on ${first.tgt || 'an aim point'} <span style="color:var(--dimmer)">· ${tq}</span>`,
+      // Count each weapon in a mixed salvo: "20 × Tomahawk + LRASM" read as twenty of each.
+      const kinds = [...new Set(rounds.map(r => r.w))];
+      const what = kinds.length === 1 ? `${rounds.length} × ${kinds[0]}`
+        : kinds.map(k => `${rounds.filter(r => r.w === k).length} × ${k}`).join(' + ');
+      html += row(`${clock(first.t0)} · ${what} on ${first.tgt || 'an aim point'} <span style="color:var(--dimmer)">· ${tq}</span>`,
         sub, `${res.hit}/${rounds.length}`, colour);
     }
   }

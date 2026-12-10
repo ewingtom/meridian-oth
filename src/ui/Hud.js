@@ -1575,7 +1575,20 @@ ${this.world.scenario.assist === 'PURIST' ? `<div class="row"><span class="k">Fo
     const d = weapon(e.weaponId);
     const t = e.track;
     const now = this.world.time;
-    const rng = Math.min(...e.shooters.map(s => Math.hypot(t.x - s.x, t.z - s.z)));
+    // From the ships that will actually fire this weapon, shared out as fireSalvo shares it, and
+    // timed by the farthest of them, as the salvo's time on top is. It used to be the nearest unit
+    // holding any anti-ship weapon: a patrol aircraft fifteen miles off, so a Tomahawk launched
+    // from a hundred and fifty miles away showed a flight of under two minutes.
+    const firing = e.shooters.filter(s => s.ammo(e.weaponId) > 0 && Math.hypot(t.x - s.x, t.z - s.z) < d.range * 0.95)
+      .sort((a, b) => b.ammo(e.weaponId) - a.ammo(e.weaponId));
+    const share = firing.map(() => 0);
+    for (let left = e.salvo, i = 0; left > 0 && firing.length && i < 500; i++) {
+      const k = i % firing.length;
+      if (firing[k].ammo(e.weaponId) > share[k]) { share[k]++; left--; }
+      if (firing.every((s, j) => s.ammo(e.weaponId) <= share[j])) break;
+    }
+    const ranges = firing.filter((s, j) => share[j] > 0).map(s => Math.hypot(t.x - s.x, t.z - s.z));
+    const rng = ranges.length ? Math.max(...ranges) : Math.min(...e.shooters.map(s => Math.hypot(t.x - s.x, t.z - s.z)));
     const tof = rng / d.speed;
     const seekerRange = (d.seekerRange || 25000) * e.seekerPct;
     if (this._seekerOut) this._seekerOut.textContent = `${(seekerRange / NM).toFixed(0)} nm`;
@@ -1622,7 +1635,9 @@ ${purist ? `<div class="row"><span class="k">Forecast</span><span class="v">off 
     `;
 
     this.game.overlay.engagePreview = { track: t, tof, def: d, shooters: e.shooters };
-    $('eng-fire').textContent = `Batteries release — ${e.salvo} × ${d.name.split(' ').pop()}`;
+    // The weapon's name without the bracketed variant: "Maritime Strike Tomahawk (Block Va)" used
+    // to come out as "Va)".
+    $('eng-fire').textContent = `Batteries release — ${e.salvo} × ${d.name.replace(/\s*\(.*$/, '')}`;
   }
 
   /**

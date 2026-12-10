@@ -354,14 +354,18 @@ export class SignalSystem {
         ? `No answer given: ${sig.subject || sig.from}.`
         : `${sig.subject || sig.from} — ordered "${c.label}".`);
     }
+    // Every reply is the task force's answer, so it comes from our own unit the signal is about, or
+    // else from the flag. It used to come from whoever raised the signal or whatever unit it named:
+    // a merchant answered for the task force, and CTF-40 replied "Wilco" to its own order.
+    const replyFrom = sig.unit && sig.unit.side === SIDE.BLUE ? sig.unit.name : 'TF-44 TAO';
     if (expired) {
       this.world.comms.push({
-        t: this.world.time, from: sig.unit ? sig.unit.name : sig.from, priority: 'ROUTINE',
+        t: this.world.time, from: replyFrom, priority: 'ROUTINE',
         text: c && c.onExpire ? c.onExpire : 'No answer from the flag. Proceeding on standing orders.',
       });
     } else if (c && c.reply) {
       this.world.comms.push({
-        t: this.world.time, from: sig.unit ? sig.unit.name : sig.from,
+        t: this.world.time, from: replyFrom,
         priority: 'ROUTINE', text: c.reply,
       });
     }
@@ -608,7 +612,10 @@ export const GENERATORS = [
     kind: 'PROSECUTE', cooldown: 24 * MIN,
     check(sys, w, now) {
       const table = w.picture(SIDE.BLUE);
-      const sub = table.list.find(t => !t.faded && t.domain === DOMAIN.SUBSURFACE
+      // Not our own boat. The plot carries friendly submarines too, and the escort used to ask for
+      // intentions on USS RAVENNA, classification "ambiguous", while the plot showed her as a friend.
+      const sub = table.list.find(t => !t.faded && t.domain === DOMAIN.SUBSURFACE && !t.own
+        && t.identity !== IDENT.FRIEND && t.identity !== IDENT.NEUTRAL
         && t.tq >= 2 && now - t.lastUpdate < 200);
       if (!sub) return null;
       const holder = blueCombatants(w)
@@ -624,7 +631,8 @@ export const GENERATORS = [
         // away is a report, not an emergency.
         urgency: 2.6 * (1 - (now - sub.lastUpdate) / 260) * (1 - holder.d / 90000) + 0.4,
         subject: 'SUBSURFACE CONTACT — REQUEST INTENTIONS',
-        text: `${u.name} holds a subsurface contact, ${nm} miles, track quality ${sub.tq}. Classification is ambiguous. Request intentions.`,
+        text: `${u.name} holds a subsurface contact, ${nm} miles, track quality ${sub.tq}. ${sub.identity === IDENT.HOSTILE
+          ? 'You have designated it hostile.' : 'Classification is ambiguous.'} Request intentions.`,
         detail: 'A torpedo run from a boat you have not localised is the fastest way to lose a high value unit. Prosecuting costs you a hull off the screen and announces that you know he is there.',
         window: 220,
         pin: { x: sub.x, z: sub.z },
@@ -649,7 +657,10 @@ export const GENERATORS = [
             credit: 1,
             apply(world, sig) {
               const u = sig.unit; if (!u) return;
-              const h = world.launchAircraft(u, 'MH60R');
+              const base = u.deck?.frames.some(f => f.state === 'READY' && f.type === 'MH60R') ? u
+                : world.nearestReady(SIDE.BLUE, 'MH60R', sig.track.x, sig.track.z);
+              const h = base && world.launchReady(base, 'MH60R');
+              if (!h) world.comms.push({ t: world.time, from: 'TF-44 TAO', priority: 'PRIORITY', text: 'No helicopter armed on any deck. Holding custody until one is ready.' });
               if (h) { h.setDip?.(sig.track.x, sig.track.z); h.ordered.emcon = EMCON.RESTRICTED; }
             },
           },
@@ -745,7 +756,7 @@ export const GENERATORS = [
       return new Signal({
         kind: 'DISTRESS', from: 'MAYDAY RELAY', unit: n, priority: 'FLASH', opened: now,
         subject: 'MAYDAY — CIVILIAN VESSEL',
-        text: `Mayday relay on 2182. A civilian vessel ${what}, ${(Math.hypot(n.x - w.blueGuide.x, n.z - w.blueGuide.z) / NM).toFixed(0)} miles from us. We are the closest hull in the Kestrel Sea.`,
+        text: `Mayday relay on 2182. A civilian vessel ${what}, ${(Math.hypot(n.x - w.blueGuide.x, n.z - w.blueGuide.z) / NM).toFixed(0)} miles from us. We are the closest hull in the ${w.scenario.lex?.SEA || 'area'}.`,
         detail: 'You are under no operational obligation. You are under every other kind.',
         window: 300,
         pin: { x: n.x, z: n.z },
@@ -771,9 +782,14 @@ export const GENERATORS = [
             reply: 'Alert helo launching for the SAR.',
             credit: 2,
             apply(world, sig) {
-              const base = blueCombatants(world).find(u => (u.cls.aircraft || []).length);
-              const h = base && world.launchAircraft(base, 'MH60R');
-              if (h) h.setOrbit(sig.unit.x, sig.unit.z, 3000);
+              // The nearest deck with a helicopter ready, not the first ship in the list: the first
+              // could be a hundred miles further.
+              const base = world.nearestReady(SIDE.BLUE, 'MH60R', sig.unit.x, sig.unit.z);
+              const h = base && world.launchReady(base, 'MH60R');
+              if (!h) world.comms.push({ t: world.time, from: 'TF-44 TAO', priority: 'PRIORITY', text: 'No helicopter armed on any deck. Relaying the mayday instead.' });
+              // Half an hour on scene and then home. Without an end the helicopter orbited the
+              // vessel until bingo and was then too far from her deck to get back.
+              if (h) { h.setOrbit(sig.unit.x, sig.unit.z, 3000); h._sarUntil = world.time + 30 * MIN; }
             },
           },
           {
@@ -944,7 +960,9 @@ export const GENERATORS = [
     kind: 'BINGO', cooldown: 16 * MIN,
     check(sys, w, now) {
       const a = w.units.find(u => u.alive && u.isAir && u.side === SIDE.BLUE
-        && u.maxFuel > 0 && u.fuel / u.maxFuel < 0.22 && !u._bingoAsked);
+        && u.maxFuel > 0 && u.fuel / u.maxFuel < 0.22 && !u._bingoAsked
+        // Already heading home: asking whether to stretch it is a question about a decision taken.
+        && !u.rtb);
       if (!a) return null;
       return new Signal({
         kind: 'BINGO', from: a.name, unit: a, priority: 'PRIORITY', opened: now,

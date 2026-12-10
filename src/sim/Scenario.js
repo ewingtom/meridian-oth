@@ -151,7 +151,10 @@ export function buildScenario(specOrSeed, scenarioId, nation) {
       ax: redX - 140000, az: redZ - 25000,
       bx: redX + 140000, bz: redZ + 25000,
     },
-    redSubBarrier: { ax: -120000, az: 60000, bx: 120000, bz: 20000 },
+    // Where a submarine with no target patrols. A mission may give its own: this line belongs to
+    // NORTH ANCHOR's geography, and in COLD IRON the boat used to start beside the barrier and then
+    // sail eighty kilometres north to patrol it, so the barrier never had anything to catch.
+    redSubBarrier: spec.red.subBarrier || { ax: -120000, az: 60000, bx: 120000, bz: 20000 },
   };
 
   const world = new World(scenario);
@@ -736,14 +739,18 @@ export class Mission {
     const elapsed = now - this.startedAt;
     const guide = w.blueGuide;
 
-    // Formation recognition.
+    // Formation recognition. Three or more unidentified hulls close together and making way may be
+    // a warship group, or a shipping lane: at these ranges the plot's courses and spacings are too
+    // noisy to tell, and in CLEAN HANDS four merchants crossing on opposite courses matched. The
+    // advice used to say "designate the group hostile", which sank neutrals for anyone who did as
+    // they were told. It now says what the plot can support and what would settle it.
     const pend = table.list.filter(t => !t.own && !t.faded && t.domain === 'SURFACE'
       && (t.identity === 'PENDING' || t.identity === 'UNKNOWN') && t.tq >= 2 && t.speedEst > 6.5);
     for (const t of pend) {
       const company = pend.filter(o => o !== t && Math.hypot(o.x - t.x, o.z - t.z) < 45000).length;
       if (company >= 2) {
         this.hint('FORMATION',
-          `${company + 1} large contacts in company, holding station on each other at better than fifteen knots. Merchants do not steam like that. Designate the group hostile and we can start building a firing solution.`,
+          `${company + 1} large contacts close together and all making way. That may be a warship group keeping station, or it may be a shipping lane; the plot cannot tell which from here. Before you designate them, settle it: a military emitter, or a camera on one of them.`,
           { priority: 'PRIORITY', topic: 'identification' });
         break;
       }
@@ -764,9 +771,12 @@ export class Mission {
         'Weapons quality on the SAG. Your missiles will take ten minutes or more to get there — whatever is holding that track has to keep holding it the whole way, or the missiles arrive at a memory.',
         { priority: 'FLASH', topic: 'custody' });
     }
-    if (w.stats.asmFired >= 4 && w.stats.asmHit === 0 && now - this._firstStrikeAt > 900 && this._firstStrikeAt) {
+    // Only once nothing of ours is still flying. A fixed fifteen minutes called a Tomahawk salvo a
+    // failure while every round was still five minutes out.
+    if (w.stats.asmFired >= 4 && w.stats.asmHit === 0 && now - this._firstStrikeAt > 900 && this._firstStrikeAt
+      && !w.weapons.some(o => o.alive && o.side === 'BLUE' && o.category === 'ASM')) {
       this.hint('SATURATE',
-        'That salvo achieved nothing. Their cruiser can service about twenty rounds inside the two minutes we are visible to her — anything smaller she kills one at a time. Close to Naval Strike Missile range and commit EVERYTHING on one time-on-top, or do not shoot at all.',
+        'That salvo achieved nothing. Their air defence can service about twenty rounds inside the two minutes we are visible to it — anything smaller it kills one at a time. Close to Naval Strike Missile range and commit EVERYTHING on one time-on-top, or do not shoot at all.',
         { priority: 'FLASH', topic: 'saturation', from: 'TF-44 CO' });
     }
     if (w.stats.asmFired > 0 && !this._firstStrikeAt) this._firstStrikeAt = now;

@@ -234,7 +234,7 @@ export class RedCommander {
       if (!prize) {
         if (!u.patrol && !u.waypoints.length) {
           const b = this.world.scenario.redSubBarrier;
-          u.setBarrier(b.ax, b.az, b.bx, b.bz, 4.0);
+          u.setBarrier(b.ax, b.az, b.bx, b.bz, b.speed || 4.0);
           u.depthOrdered = -140;
         }
         continue;
@@ -402,12 +402,30 @@ export class BlueAutonomy {
     for (const u of this.world.units) {
       if (!u.alive || u.side !== SIDE.BLUE || !u.isAir) continue;
       this._flyMission(u, now);
-      const bingo = u.maxFuel * (u.cls.helo ? 0.30 : 0.20);
+      // Bingo is the fuel to get home plus a reserve, not a fixed share of the tank: a fixed
+      // thirty per cent sent a helicopter home from two hundred kilometres out with eighty minutes
+      // of fuel and a hundred and ten minutes of flying, and she went into the sea.
+      // Fuel is counted in seconds at cruise, so the trip home costs distance over cruise speed.
+      const home = this._homeFor(u);
+      const trip = home && u.cls.cruiseSpeed ? Math.hypot(home.x - u.x, home.z - u.z) / u.cls.cruiseSpeed : 0;
+      const bingo = Math.max(u.maxFuel * (u.cls.helo ? 0.30 : 0.20), trip * 1.15 + u.maxFuel * 0.08);
       if (u.fuel < bingo && !u.rtb) {
         this._sendHome(u, now, 'BINGO fuel. Returning to base. Time on station expired.');
+      } else if (u._sarUntil && now > u._sarUntil && !u.rtb) {
+        u._sarUntil = null;
+        this._sendHome(u, now, 'Rescue complete. Survivors aboard, returning to base.');
       }
       if (u.rtb) {
         const home = this._homeFor(u);
+        // A deck moves. Steer for where she is now, not where she was when we turned for home:
+        // after an hour's flight the old position can be thirty kilometres astern of her, and a
+        // helicopter used to hover there until the tank ran dry.
+        if (home && !home.isAir && home.speed > 0.5) {
+          const wp = u.waypoints[u.waypoints.length - 1];
+          if (!wp || Math.hypot(wp.x - home.x, wp.z - home.z) > 1000) {
+            u.orderWaypoint(home.x, home.z, { speed: u.cls.cruiseSpeed, alt: wp?.alt ?? u.cls.cruiseAlt });
+          }
+        }
         if (home && Math.hypot(home.x - u.x, home.z - u.z) < (u.cls.helo ? 1200 : 30000)) {
           u.alive = false; u.despawned = true; u.recovered = true;
           // Into the groove. The deck takes the airframe back, holds the
