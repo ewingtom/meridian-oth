@@ -24,7 +24,7 @@ Status marks: `[ ]` not started, `[~]` in progress, `[x]` done, `[!]` blocked (s
 | 3 | Repeatable sorties and what they unlock | 5 | about 2 weeks | 5 done |
 | 4 | Only show what is known | 4 | about 2 weeks | 3 done, 1 blocked |
 | 5 | The course | 6 | about 4 weeks | 6 done |
-| 6 | Depth: opponent, links and jamming, replay, campaign | 5 | 3 months or more | 6.3 done; 6.1a, 6.2a blocked; paused |
+| 6 | Depth: opponent, links and jamming, replay, campaign | 5 | 3 months or more | 6.3, 6.4 done; 6.1a, 6.2a blocked |
 
 ---
 
@@ -218,11 +218,21 @@ Notes on phase 5 as built (2026-12-09):
 
 Notes (2026-12-09): a recorder in the interface (`src/ui/Recorder.js`) takes a frame every 20 game seconds (units, weapons, both pictures); the debrief's chart review has a slider, Play/Pause and a clock, draws earlier moments from the recording and the last position from the live end state. About 700 KB for a 90-minute sortie. The recorder is not saved: a restored sortie is recorded from the restore.
 
-Not started, and why: **6.1a** (the opponent reads only his own picture) is the code audit's item 6 and **6.2a** (silent units share nothing until they transmit) is its item 1; both were stopped by the model safety filter and are not attempted. The rest of 6.1 and 6.2 is built on them. **6.1g** (a scripted player for a whole sortie) is close to a piece of work that was stopped twice and was left alone. **6.4** (campaign) is next if work resumes.
+Not started, and why: **6.1a** (the opponent reads only his own picture) is the code audit's item 6 and **6.2a** (silent units share nothing until they transmit) is its item 1; both were stopped by the model safety filter and are not attempted. The rest of 6.1 and 6.2 is built on them. **6.1g** (a scripted player for a whole sortie) is close to a piece of work that was stopped twice and was left alone. **6.4** (campaign) was built next.
 
 ### 6.4 Campaign with carried-over consequences (A2)
 
-- [ ] Three to five missions chained, with magazines, aircraft and damage carried between them and one port call. Needs 2.4 and 3.1. (2 to 3 weeks)
+- [x] Three to five missions chained, with magazines, aircraft and damage carried between them and one port call. Needs 2.4 and 3.1. (2 to 3 weeks)
+
+Notes (2026-12-09): one campaign, THE NORTHERN PASSAGE (`src/sim/campaign.db.js`): CLEAN HANDS, COLD IRON, HAMMERFALL, IRON RAIN, NORTH ANCHOR, fought by the same task force, started from a card under the missions.
+
+- **What carries.** Each hull is known by its name and carries its hull strength, its system damage, every magazine and the aircraft it still has. A hull that is lost does not sail again, and its name is not given to another ship. A hull a mission brings for the first time is fresh. Shore-based aircraft are not carried.
+- **The port call.** Once, between any two missions: every surviving hull is repaired, rearmed and given its aircraft back. The price is one more frigate in the first opposing surface group met afterwards (the submarine barrier has none, so the price waits for the mission after it).
+- **The charge.** The campaign is the passage of the landing ship, USS GRANITE BAY. If she is lost the campaign ends at that debrief, because the last mission exists to deliver her. Losing any other hull does not end it. A mission none of whose hulls survive is recorded as not sailed and the campaign moves on.
+- **No do-overs.** A campaign debrief has no Run It Again, Change One Thing or replay-from-decision. The mission is recorded once, when it ends. Known gap: leaving a mission before it ends and pressing the campaign card again starts that mission over from the same seed.
+- **Where it shows.** The briefing opens with the force as it sails (hull, magazines, aircraft, who is lost); the debrief shows what it carries on and offers the next mission as it is or after a port call; the end shows each mission's outcome and the points in all. The state is in `localStorage` (`oth.campaign`); finished campaigns are kept in `oth.campaignResults`.
+- **Checked by** `node scripts/campaign-check.mjs` (new): plays the campaign with nobody at the controls against both navies, with and without the port call, and checks that nothing sails in a better state than it was carried, that a lost hull stays lost, and that the port call's price is paid exactly once.
+- Not done: only one campaign; mission texts still name a ship that was lost earlier (the briefing says to read them without her); points are a plain sum with no campaign rank.
 
 ### 6.5 Playing the other side (A3)
 
@@ -246,3 +256,4 @@ Newest at the bottom. One line per item landed: date, item, commit.
 - 2026-12-08 · 4.1, 4.2, 4.4 (4.3 blocked) · see the commit "Phase 4" on `real-fleets-database`
 - 2026-12-09 · 5.1 to 5.6 · one commit per item on `real-fleets-database`, each titled with its number
 - 2026-12-09 · 6.3 · commit "6.3 Chart review with a time slider"; paused at the owner's request
+- 2026-12-09 · 6.4 · commit "6.4 Campaign: five missions, one task force, what is lost stays lost"

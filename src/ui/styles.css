@@ -1149,6 +1149,24 @@ body.cheap-ui #topbar {
 .enc-how .pr-t th, .enc-how .pr-t td { text-align: left; vertical-align: top; padding: 4px 8px; border-bottom: 1px solid var(--line); }
 .enc-how .pr-d { color: var(--dim); font-size: 10px; }
 .enc-how .pr-rule { font-family: var(--mono); font-size: 10px; color: var(--dimmer); margin-top: 18px; }
+/* Buttons inside a briefing or debrief text: the manual link, the campaign's next step. */
+.brief button.how-link, #db-body button.how-link {
+  font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase;
+  background: transparent; color: var(--dim); border: 1px solid var(--line); padding: 8px 18px; cursor: pointer;
+}
+.brief button.how-link:hover, #db-body button.how-link:hover { color: var(--txt-hi); border-color: var(--line-hi); }
+.menu-btns.camp-btns { margin: 4px 0 22px; }
+.menu-btns.camp-btns button { font-size: 11px; letter-spacing: .14em; padding: 10px 20px; }
+/* The campaign: a full-width card under the missions, and its table in the debrief. */
+.mcard.campaign { grid-column: 1 / -1; border-color: rgba(120, 220, 160, 0.35); }
+.mcard.campaign .mg { color: var(--good); }
+.mcard.campaign .mt span { color: var(--dim); font-size: 10px; letter-spacing: .06em; margin-left: 8px; }
+.camp-abandon { margin-left: 14px; color: var(--danger); text-decoration: underline dotted; cursor: pointer; }
+.camp-t { border-collapse: collapse; width: 100%; font-family: var(--mono); font-size: 11px; margin: 6px 0 12px; }
+.camp-t th, .camp-t td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--line); }
+.camp-t tr.lost td { color: var(--danger); }
+.camp-t tr.away td { color: var(--dim); }
+.camp-t .camp-away { font-size: 9px; letter-spacing: .08em; text-transform: uppercase; color: var(--dimmer); margin-left: 6px; }
 /* The drills: five small cards in one row above the missions. */
 .drill-row { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 4px; }
 .drill-row .drill-h { grid-column: 1 / -1; font-family: var(--mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--good); }

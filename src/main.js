@@ -1,3 +1,4 @@
+import { CAMPAIGNS, campaignById, campaignSpec, campaignOver, forceState, mergeCarry, portCall } from './sim/campaign.db.js';
 import { Recorder } from './ui/Recorder.js';
 import * as THREE from 'three';
 import './ui/styles.css';
@@ -1361,6 +1362,7 @@ class Game {
       host.appendChild(b);
     }
     host.appendChild(this._dailyCard());
+    host.appendChild(this._campaignCard());
     this._buildOpforPicker();
     this._buildAssistPicker();
   }
@@ -1384,6 +1386,224 @@ class Game {
     const seed = (h & 0x7fffffff) || 1;
     return { date, mission, navy, seed,
       url: `${location.pathname}?mission=${mission.id}&opfor=${navy.id}&seed=${seed}&daily=${date}` };
+  }
+
+  // ── campaign (6.4) ─────────────────────────────────────────────────────────
+  _campaignState() {
+    try { return JSON.parse(localStorage.getItem('oth.campaign') || 'null'); } catch (e) { return null; }
+  }
+
+  _campaignSave(st) {
+    try {
+      if (st) localStorage.setItem('oth.campaign', JSON.stringify(st));
+      else localStorage.removeItem('oth.campaign');
+    } catch (e) { /* private mode: the campaign lasts as long as the page */ }
+  }
+
+  /** Launch the campaign's current mission. */
+  _campaignLaunch(st) {
+    const c = campaignById(st.id);
+    // Every hull a mission needs may already be gone. Then there is nobody to send: the mission
+    // is recorded as not sailed and the campaign moves to the next one that can be.
+    const skipped = [];
+    let spec = null;
+    while (st.step < c.missions.length) {
+      spec = campaignSpec(st);
+      let sails = true;
+      try { sails = !!buildScenario(JSON.parse(JSON.stringify(spec)), spec.scenario).blueGuide; } catch (e) { sails = true; }
+      if (sails) break;
+      skipped.push(scenarioById(c.missions[st.step]).name);
+      st.results = [...(st.results || []), { mission: c.missions[st.step], status: 'NOT SAILED', rank: '—', total: 0 }];
+      st.step += 1;
+      spec = null;
+    }
+    if (skipped.length) alert(`${skipped.join(' and ')} could not be sailed: every ship ${skipped.length > 1 ? 'they' : 'it'} needed has been lost.${spec ? '' : ' That was the last of the campaign.'}`);
+    if (!spec) {
+      this._campaignArchive(st, 'No ship left to send.');
+      this._campaignSave(null);
+      this._buildMissionPicker();
+      return;
+    }
+    this._campaignSave(st);
+    spec.assist = this.assist;
+    this._launchMission(spec);
+  }
+
+  /** The menu card: start the campaign, or carry on with the one in progress. */
+  _campaignCard() {
+    const c = CAMPAIGNS[0];
+    const st = this._campaignState();
+    const b = document.createElement('button');
+    b.className = 'mcard campaign';
+    const names = c.missions.map(id => scenarioById(id).name.replace(/^OPERATION /, ''));
+    if (st && st.id === c.id && st.step < c.missions.length && !campaignOver(st)) {
+      const lost = Object.values(st.carry || {}).filter(x => x.lost).length;
+      b.innerHTML = `<div class="mg">Campaign · in progress</div>`
+        + `<div class="mt">${c.name} <span>mission ${st.step + 1} of ${c.missions.length}: ${names[st.step]}</span></div>`
+        + `<div class="mb">${lost ? `${lost} hull${lost > 1 ? 's' : ''} lost so far` : 'No hull lost so far'} · port call ${st.portLeft ? 'still available' : 'used'} · against the ${opfor(st.nation).label}.</div>`
+        + `<div class="mr">Press to sail. <span class="camp-abandon" role="button" tabindex="0">Abandon the campaign</span></div>`;
+      b.onclick = (e) => {
+        if (e.target.closest('.camp-abandon')) {
+          e.stopPropagation();
+          this._campaignSave(null);
+          this._buildMissionPicker();
+          return;
+        }
+        this.audio.ui('click');
+        this._campaignLaunch(st);
+      };
+    } else {
+      b.innerHTML = `<div class="mg">Campaign</div>`
+        + `<div class="mt">${c.name} <span>${names.join(' · ')}</span></div>`
+        + `<div class="mb">${c.blurb}</div>`
+        + `<div class="mr">Against the navy chosen below. No Run It Again inside a campaign.${this._campaignLast(c)}</div>`;
+      b.onclick = () => {
+        this.audio.ui('click');
+        const st0 = {
+          id: c.id, seed: (Math.random() * 0x7fffffff) | 0, nation: this.nation,
+          step: 0, carry: {}, portLeft: c.portCalls, reinforceNext: false, results: [],
+        };
+        this._campaignSave(st0);
+        this._campaignLaunch(st0);
+      };
+    }
+    return b;
+  }
+
+  /** The force table: one row a hull, from what the campaign carries (see forceState). */
+  _campaignRows(carry, w) {
+    return Object.entries(carry).map(([name, x]) => {
+      if (x.lost) return `<tr class="lost"><td>${name}</td><td colspan="3">LOST</td></tr>`;
+      const u = w.units.find(v => v.name === name);
+      // Anti-ship and air-defence rounds: what decides the next fight. (Sonobuoys and torpedoes
+      // are drawn down by the helicopter arming at the start of every sortie, so a total of all
+      // stocks reads as spent when nothing was fired.)
+      // A hull that sat this mission out is not in this world; what it carries is in the record.
+      const max = u ? u.magsMax : (x.magsMax || x.mags || {});
+      const count = (cat) => Object.keys(max).filter(k => max[k] > 0 && weapon(k)?.category === cat)
+        .reduce((a, k) => [a[0] + (x.port ? max[k] : (x.mags?.[k] ?? max[k])), a[1] + max[k]], [0, 0]);
+      const asm = count('ASM'), sam = count('SAM');
+      const mags = x.port ? 'full' : [asm[1] ? `anti-ship ${asm[0]}/${asm[1]}` : '', sam[1] ? `air defence ${sam[0]}/${sam[1]}` : ''].filter(Boolean).join(' · ');
+      // After a port call the record holds only that she was made good; her aircraft are her
+      // class's full complement.
+      const air = x.port ? (PLATFORMS[x.cls]?.aircraft || []).reduce((a, slot) => a + (slot.count || 0), 0)
+        : Object.values(x.air || {}).reduce((a, n) => a + n, 0);
+      return `<tr${u ? '' : ' class="away"'}><td>${name}${u ? '' : ' <span class="camp-away">not in this mission</span>'}</td><td>${x.port ? 'repaired' : `hull ${Math.round((x.hp ?? 1) * 100)}%`}</td>`
+        + `<td>${mags || '—'}</td><td>${air ? `${air} aircraft` : ''}</td></tr>`;
+    }).join('');
+  }
+
+  /**
+   * The campaign's part of the briefing: which mission this is, and the force as it sails. Before
+   * the first mission there is nothing carried and the table is the force as built.
+   */
+  _campaignBrief() {
+    const w = this.world, sc = w.scenario.campaign;
+    if (!sc) return '';
+    const c = campaignById(sc.id);
+    const st = this._campaignState();
+    if (!c) return '';
+    // Hulls in this mission are shown as they are now, which is what was carried in (or made
+    // good in port); hulls that are lost or elsewhere come from the record.
+    const carry = mergeCarry(st && st.id === sc.id ? st.carry : {}, forceState(w));
+    const lost = Object.values(carry).filter(x => x.lost).length;
+    return `<h3>CAMPAIGN · ${c.name} · MISSION ${sc.step + 1} OF ${sc.of}</h3>`
+      + `<p>${sc.step === 0
+        ? `This task force fights all ${sc.of} missions. What it loses stays lost, what it fires stays fired, and it may put into port once.`
+        : `${sc.fromPort ? 'The force sails from port, repaired and rearmed' : 'The force sails as the last mission left it'}${lost ? `, ${lost} hull${lost > 1 ? 's' : ''} short` : ''}.`}`
+      + `${sc.reinforced ? ' The days in port were days for them too: their surface group has one more frigate than it would have had.' : ''}`
+      + `${c.charge ? ` If ${c.charge.name} is lost the campaign ends.` : ''}`
+      + `${lost ? ' Where the orders below name a ship that is lost, read them without her.' : ''}</p>`
+      + `<table class="camp-t"><tr><th>Hull</th><th>Hull state</th><th>Magazines</th><th>Air</th></tr>${this._campaignRows(carry, w)}</table>`;
+  }
+
+  /**
+   * The campaign's part of the debrief: record this mission once, show what the force carries
+   * on, and offer the next mission with or without the port call.
+   */
+  _campaignDebrief(ev, g) {
+    const w = this.world, sc = w.scenario.campaign;
+    if (!sc) return '';
+    const c = campaignById(sc.id);
+    if (!c) return '';
+    // Recorded once, at the end of the sortie: there is no Run It Again inside a campaign. The
+    // debrief may be drawn again (after the chart review), so what it shows is kept from the
+    // first time.
+    if (!this._campaignView) {
+      const st = this._campaignState();
+      if (!st || st.id !== sc.id || st.step !== sc.step) {
+        this._campaignView = { stale: true };
+      } else {
+        st.carry = mergeCarry(st.carry, forceState(w));
+        st.results = [...(st.results || []), { mission: w.scenario.id, status: ev.status, rank: g.rank, total: g.total }];
+        st.step += 1;
+        st.fromPort = false;
+        // The port call's price is paid once, by the first mission with a surface group.
+        if (sc.reinforced) st.reinforceNext = false;
+        const over = campaignOver(st);
+        const ended = !!over || st.step >= c.missions.length;
+        if (ended) { this._campaignArchive(st, over); this._campaignSave(null); }
+        else this._campaignSave(st);
+        this._campaignView = { st, over, ended };
+      }
+    }
+    const v = this._campaignView;
+    // A sortie fought again from a save or a reload after it was recorded changes nothing.
+    if (v.stale) return '<p class="db-lead">This sortie is not the campaign\'s current mission, so it changes nothing in the campaign.</p>';
+    const st = v.st;
+    const head = `<h3>CAMPAIGN · ${c.name} · MISSION ${sc.step + 1} OF ${c.missions.length}</h3>`
+      + `<table class="camp-t"><tr><th>Hull</th><th>Hull state</th><th>Magazines</th><th>Air</th></tr>${this._campaignRows(st.carry, w)}</table>`;
+    if (v.ended) {
+      const total = st.results.reduce((a, r) => a + (r.total || 0), 0);
+      const won = st.results.filter(r => r.status === 'SUCCESS').length;
+      const fought = st.results.length;
+      const tally = `${won} of ${fought} mission${fought > 1 ? 's' : ''} accomplished, ${total > 0 ? '+' : ''}${total} points in all`;
+      const list = `<table class="camp-t"><tr><th>Mission</th><th>Outcome</th><th>Points</th></tr>${st.results.map(r =>
+        `<tr${r.status === 'SUCCESS' ? '' : ' class="away"'}><td>${scenarioById(r.mission).name}</td><td>${r.status === 'SUCCESS' ? 'Accomplished' : r.status === 'NOT SAILED' ? 'Not sailed' : 'Failed'}</td><td>${r.total > 0 ? '+' : ''}${r.total}</td></tr>`).join('')}</table>`;
+      return `${head}${list}<p class="db-lead">${v.over
+        ? `The campaign ends here. ${v.over} ${fought} of ${c.missions.length} missions fought: ${tally}.`
+        : `The campaign is complete: ${tally}.`}</p>`;
+    }
+    const nextName = scenarioById(c.missions[st.step]).name.replace(/^OPERATION /, '');
+    return `${head}<div class="menu-btns camp-btns">`
+      + `<button class="camp-next">Sail for ${nextName} as you are</button>`
+      + (st.portLeft ? `<button class="ghost camp-port" title="Repair, rearm and replace aircraft. Lost hulls stay lost. The days in port are days for them too: the next surface group you meet has one more frigate.">Put into port first (${st.portLeft} left)</button>` : '')
+      + `</div>`
+      + (st.portLeft ? `<p class="led-note" style="text-align:center">A port call repairs, rearms and replaces aircraft; lost hulls stay lost. The next surface group you meet will have one more frigate.</p>` : '');
+  }
+
+  /** One line for the menu card: how the last finished campaign went. */
+  _campaignLast(c) {
+    try {
+      const all = JSON.parse(localStorage.getItem('oth.campaignResults') || '[]').filter(r => r.id === c.id);
+      const r = all[all.length - 1];
+      if (!r) return '';
+      const won = r.results.filter(x => x.status === 'SUCCESS').length;
+      const total = r.results.reduce((a, x) => a + (x.total || 0), 0);
+      return ` Last time: ${won} of ${c.missions.length} accomplished, ${total > 0 ? '+' : ''}${total} points${r.endedEarly ? ', ended early' : ''}.`;
+    } catch (e) { return ''; }
+  }
+
+  /** Keep a finished campaign's results (the last twenty). */
+  _campaignArchive(st, over) {
+    try {
+      const all = JSON.parse(localStorage.getItem('oth.campaignResults') || '[]');
+      all.push({ id: st.id, nation: st.nation, results: st.results || [], endedEarly: over || null, at: Date.now() });
+      localStorage.setItem('oth.campaignResults', JSON.stringify(all.slice(-20)));
+    } catch (e) { /* private mode */ }
+  }
+
+  _wireCampaignDebrief() {
+    const body = $('db-body');
+    const go = (port) => {
+      const st = this._campaignState();
+      if (!st) return;
+      if (port && st.portLeft) { st.carry = portCall(st.carry); st.portLeft -= 1; st.reinforceNext = true; st.fromPort = true; }
+      this._campaignSave(st);
+      this._campaignLaunch(st);
+    };
+    body.querySelector('.camp-next')?.addEventListener('click', () => go(false));
+    body.querySelector('.camp-port')?.addEventListener('click', () => go(true));
   }
 
   _dailyCard() {
@@ -1716,10 +1936,12 @@ class Game {
      * NORTH ANCHOR briefing, and reasonably concluded the picker was broken.
      */
     const def = scenarioById(s.id);
+    const w0 = this.world;
     $('brief-body').innerHTML = `
       <div class="stamp">SECRET // ${s.name} // ${fmt.clock(this.world.time)}Z</div>
       ${def.drill ? `<p class="drill-idea">${def.drill.idea}</p>` : ''}
-      <h3>SITUATION</h3>
+      ${this._campaignBrief()}
+      <h3${w0.scenario.campaign ? ' style="margin-top:22px"' : ''}>SITUATION</h3>
       ${s.briefing.map(p => `<p>${p}</p>`).join('')}
       <h3 style="margin-top:22px">OBJECTIVES</h3>
       ${objectivesHtml(this.mission.objectives, { timeLimit: s.timeLimit })}
@@ -1940,12 +2162,13 @@ class Game {
     let lead = '';
     try { lead = defD.debriefLine ? defD.debriefLine(w, this.mission, missionContext(w, this.mission)) : ''; } catch (e) { lead = ''; }
     $('db-body').innerHTML = `
+      ${this._campaignDebrief(ev, g)}
       ${defD.drill ? `<p class="drill-idea">${defD.drill.idea}</p>` : ''}
       ${lead ? `<p class="db-lead">${lead}</p>` : ''}
       ${defD.drill && principle(defD.drill.topic) ? `<p style="text-align:center"><button class="ghost how-link" data-topic="${defD.drill.topic}">How it works: ${principle(defD.drill.topic).title}</button></p>` : ''}
       <div class="rank ${ev.status === 'SUCCESS' ? 'good' : 'bad'}">${g.rank}</div>
       <div class="rank-pts">${g.total > 0 ? '+' : ''}${g.total} POINTS</div>
-      <p class="led-note" style="text-align:center">SORTIE ${w.scenario.seed} · ${this._restored?._fromDecision ? `replayed from the decision “${this._restored._fromDecision}”` : this._stock ? 'stock setup' : 'setup edited before sailing'} · help: ${(ASSIST[w.scenario.assist] || ASSIST.REGULAR).label.toLowerCase()} · Run It Again fights exactly this sortie from the start</p>
+      <p class="led-note" style="text-align:center">SORTIE ${w.scenario.seed} · ${this._restored?._fromDecision ? `replayed from the decision “${this._restored._fromDecision}”` : w.scenario.campaign ? 'campaign mission' : this._stock ? 'stock setup' : 'setup edited before sailing'} · help: ${(ASSIST[w.scenario.assist] || ASSIST.REGULAR).label.toLowerCase()}${w.scenario.campaign ? '' : ' · Run It Again fights exactly this sortie from the start'}</p>
       ${rows}
       ${moments ? `<h3 style="margin-top:22px">THE WATCH</h3>${moments}` : ''}
       ${decisionRows ? `<h3 style="margin-top:22px">DECISIONS THAT MATTERED</h3>${decisionRows}` : ''}
@@ -1956,6 +2179,11 @@ class Game {
     `;
     for (const b of $('db-body').querySelectorAll('.replay-here')) b.onclick = () => this.replayFromDecision(b.dataset.sig);
     for (const b of $('db-body').querySelectorAll('.how-link')) b.onclick = () => this.openDoctrine(b.dataset.topic);
+    this._wireCampaignDebrief();
+    // Inside a campaign what happened stays happened: no do-overs from the debrief.
+    const inCampaign = !!w.scenario.campaign;
+    for (const id of ['btn-db-again', 'btn-db-change', 'btn-db-next', 'btn-db-link']) { const e = $(id); if (e && inCampaign) e.style.display = 'none'; }
+    if (inCampaign) for (const b of $('db-body').querySelectorAll('.replay-here')) b.remove();
     // Stop the world FIRST. The debrief used to fade in over a HUD that had
     // already reset itself to 04:10:00 with an empty roster, so two application
     // states were on screen at once for about a second.

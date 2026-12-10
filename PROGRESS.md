@@ -289,3 +289,13 @@ Checked after each item: `game-data-check` 0 errors; all 40 headless runs ok (no
 - **Not started:** 6.1a and 6.2a are code-audit items 1 and 6 (stopped by the safety filter); the rest of 6.1 and 6.2 depend on them; 6.1g was left alone for the same reason. 6.4 (campaign) is next.
 - Paused here at the owner's request.
 
+### 2026-12-09 — 6.4: the campaign
+
+- **THE NORTHERN PASSAGE.** Five missions (CLEAN HANDS, COLD IRON, HAMMERFALL, IRON RAIN, NORTH ANCHOR) fought by one task force, started from a card under the missions. Each hull carries its damage, magazines and aircraft into the next mission it sails in; a hull that is lost stays lost.
+- **One port call** between any two missions: repair, rearm, aircraft replaced. Its price is one more frigate in the next opposing surface group.
+- **The landing ship is the charge.** If USS GRANITE BAY is lost the campaign ends there. Any other loss is carried and the campaign goes on.
+- **No do-overs** from a campaign debrief. Known gap: quitting a mission before it ends and sailing again restarts it from the same seed.
+- **New check:** `node scripts/campaign-check.mjs` plays the campaign headless against both navies, with and without the port call.
+- Also: the manual link button in briefings and debriefs was unstyled; it now matches the rest.
+
+Checked: the campaign check passes (20 and 45 minutes a mission); `game-data-check` 0 errors; all 40 headless runs ok; the repeatability test passes for all 20; the game builds. In the browser, with missions ended by hand: the menu card before, during and after a campaign; the briefing table; damage, a lost frigate, halved magazines and a lost helicopter carried into the next mission; the port call and its extra frigate arriving in HAMMERFALL (not in COLD IRON, which has no surface group); five lost aircraft and a drawn-down magazine on the carrier carried from HAMMERFALL to NORTH ANCHOR; the campaign completing; the campaign ending when GRANITE BAY is lost. Not seen: a campaign played by hand at normal speed from start to finish.

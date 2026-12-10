@@ -122,6 +122,8 @@ export function buildScenario(specOrSeed, scenarioId, nation) {
     // A drill narrows the game to one idea (see drills.db.js). Plain data only: what the world and
     // the interface need to know. The drill's own advice and debrief line stay on the definition.
     drill: def.drill ? { ...def.drill } : null,
+    // A campaign mission: which campaign, which step (see campaign.db.js).
+    campaign: spec.campaign || null,
     windDir: 210 * D2R,
     datum: KESTREL.datum,
     islands: KESTREL.islands,
@@ -240,6 +242,29 @@ function callsign(cls, i) {
   return `${word} ${i + 1}`;
 }
 
+/** Put a hull into the state it ended its last campaign mission in. */
+function applyCarry(u, c) {
+  if (typeof c.hp === 'number') u.hp = Math.max(1, c.hp * u.maxHp);
+  if (c.damage) u.damage = { ...u.damage, ...c.damage };
+  if (c.mags) {
+    for (const [k, v] of Object.entries(c.mags)) {
+      if (u.magsMax[k] !== undefined) u.mags[k] = Math.max(0, Math.min(v, u.magsMax[k]));
+    }
+  }
+  if (c.air && u.deck) {
+    // Aircraft lost in earlier missions are not in the hangar.
+    for (const [type, have] of Object.entries(c.air)) {
+      let extra = u.deck.frames.filter(f => f.type === type).length - have;
+      for (let i = u.deck.frames.length - 1; i >= 0 && extra > 0; i--) {
+        if (u.deck.frames[i].type === type) { u.deck.frames.splice(i, 1); extra--; }
+      }
+    }
+    for (const type of new Set(u.deck.frames.map(f => f.type))) {
+      if (c.air[type] === undefined) u.deck.frames = u.deck.frames.filter(f => f.type !== type);
+    }
+  }
+}
+
 function spawnBlue(world, spec, scenario) {
   const b = spec.blue;
   const course = b.course;
@@ -264,6 +289,10 @@ function spawnBlue(world, spec, scenario) {
     const meta = BLUE_CATALOGUE.find(c => c.cls === h.cls);
     if (!meta) continue;
     const nm = nameFor(h.cls, used);
+    // In a campaign, what this hull carried out of the last mission (see campaign.db.js). A hull
+    // lost earlier does not sail; the name it held is not given to another ship.
+    const carried = b.carry ? b.carry[nm.name] : null;
+    if (carried && carried.lost) continue;
     const isSub = meta.role === 'SUB';
     const u = world.spawn({
       className: h.cls, side: SIDE.BLUE, id: nm.hullNo || `BLUE-${created.length}`,
@@ -289,6 +318,7 @@ function spawnBlue(world, spec, scenario) {
       const load = { LRASM: 24, HARPOON: 16, AMRAAM: 96, SIDEWINDER: 48, MK54: 18, SONOBUOY: 400 };
       for (const [k, v] of Object.entries(load)) { u.mags[k] = v; u.magsMax[k] = v; }
     }
+    if (carried && !carried.port) applyCarry(u, carried);
     created.push(u);
   }
   if (!guide) return;
