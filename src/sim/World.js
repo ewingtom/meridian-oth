@@ -651,7 +651,10 @@ export class World {
     // shared arrival time in; only fall back to this ship's own flight time when
     // nobody has coordinated it.
     const arrival = opts.timeOnTop || (now + tot + 45);
-    const salvoId = `BLUE-${Math.floor(now)}`;
+    // Unique per call: two salvos ordered in the same second, at different targets, used to share an
+    // id and were reported as one ("32 x NSM on T027" for sixteen at each of two ships).
+    this._salvoSeq = (this._salvoSeq || 0) + 1;
+    const salvoId = `BLUE-${Math.floor(now)}-${this._salvoSeq}`;
     for (const s of shooters) {
       if (!s.alive) continue;
       const d = Math.hypot(track.x - s.x, track.z - s.z);
@@ -757,6 +760,11 @@ export class World {
         u.ordered.emcon = EMCON.PASSIVE;
         this.rejoinScreen?.(u);
         this.comms.push({ t: now, from: u.name, priority: 'ROUTINE', text: 'Datum is cold. Breaking off and rejoining the screen.' });
+      }
+      if (u._shoulderUntil && now > u._shoulderUntil) {
+        u._shoulderUntil = null;
+        this.rejoinScreen?.(u);
+        this.comms.push({ t: now, from: u.name, priority: 'ROUTINE', text: 'He has altered clear. Rejoining the screen.' });
       }
       if (u._sarUntil && now > u._sarUntil) {
         u._sarUntil = null;

@@ -153,7 +153,16 @@ export class SignalSystem {
       this._judgeEmconWindow();
       st.emconWindow = null;
     }
-    if (st.coverConvoy && now > st.coverConvoy.until) st.coverConvoy = null;
+    if (st.coverConvoy && now > st.coverConvoy.until) {
+      // The picket comes back when the thirty minutes are up; she used to stay on the barrier.
+      for (const id of st.coverConvoy.unitIds || []) {
+        const u = w.units.find(x => x.id === id && x.alive);
+        if (!u || u.station) continue;
+        w.rejoinScreen?.(u);
+        w.comms.push({ t: now, from: u.name, priority: 'ROUTINE', text: 'Convoy is clear of the area. Rejoining the screen.' });
+      }
+      st.coverConvoy = null;
+    }
     if (st.intelBox && now > st.intelBox.until) {
       st.intelBox = null;
       this.push({
@@ -417,6 +426,10 @@ export class SignalSystem {
 
 const blueCombatants = (w) => w.units.filter(u =>
   u.alive && u.side === SIDE.BLUE && !u.isAir && !u.isSub && !u.hvu && !u.cls.softHvu);
+// The escorts that can be sent away. Never the guide: the formation keeps station on her and her
+// waypoints are the force's course, so detaching her to shoulder a trawler took the landing force
+// off to the south-west with her and nobody put it back on track.
+const detachable = (w) => blueCombatants(w).filter(u => u !== w.blueGuide);
 
 function magFraction(u, pick = () => true) {
   let worst = 1;
@@ -466,6 +479,15 @@ export const GENERATORS = [
     check(sys, w, now) {
       const cv = flattop(w);
       if (!cv) return null;
+      // Only if nobody has set one. It used to arrive at minute nine describing "two fighters on
+      // alert and a cold deck" after the player had launched the alert pair and was arming ten.
+      // Once it has, the beat is spent: waiting instead let it fire three hours in, after every
+      // aircraft had landed, with the same "cold deck" text.
+      if (cv.deck && cv.deck.frames.some(f => f.state !== 'STOWED' && !(f.state === 'READY' && f.loadout === 'CAP'))) {
+        sys.fired.add('sched:AIRPLAN');
+        sys.cooldown.set('AIRPLAN', now + 1e9);
+        return null;
+      }
       return new Signal({
         kind: 'AIRPLAN', from: 'CTF-40', unit: cv, priority: 'PRIORITY', opened: now,
         subject: 'AIR PLAN FOR THE FORENOON WATCH',
@@ -571,7 +593,7 @@ export const GENERATORS = [
       const oiler = w.units.find(u => u.alive && u.side === SIDE.BLUE && u.cls.softHvu);
       if (!oiler) return null;
       // Asked for when the stores a supply ship CAN refill run low. Missiles are not among them.
-      const cand = blueCombatants(w).find(u => storesFraction(u) < 0.34 && !u._rasUntil);
+      const cand = detachable(w).find(u => storesFraction(u) < 0.34 && !u._rasUntil);
       if (!cand) return null;
       const missiles = Math.round(missileFraction(cand) * 100);
       return new Signal({
@@ -618,7 +640,7 @@ export const GENERATORS = [
         && t.identity !== IDENT.FRIEND && t.identity !== IDENT.NEUTRAL
         && t.tq >= 2 && now - t.lastUpdate < 200);
       if (!sub) return null;
-      const holder = blueCombatants(w)
+      const holder = detachable(w)
         .map(u => ({ u, d: Math.hypot(u.x - sub.x, u.z - sub.z) }))
         .sort((a, b) => a.d - b.d)[0];
       if (!holder || holder.d > 60000) return null;
@@ -719,8 +741,10 @@ export const GENERATORS = [
             apply(world, sig) {
               const n2 = sig.unit; if (!n2) return;
               n2._warned = true;
-              const esc = blueCombatants(world)[0];
-              if (esc) { esc.station = null; esc.orderWaypoint(n2.x, n2.z, { speed: esc.cls.maxSpeed * 0.7 }); }
+              const esc = detachable(world).sort((a, b) =>
+                Math.hypot(a.x - n2.x, a.z - n2.z) - Math.hypot(b.x - n2.x, b.z - n2.z))[0];
+              // Ten minutes off the screen, as the choice says, then back on station.
+              if (esc) { esc.station = null; esc.patrol = null; esc.orderWaypoint(n2.x, n2.z, { speed: esc.cls.maxSpeed * 0.7 }); esc._shoulderUntil = world.time + 10 * MIN; }
             },
           },
           {
@@ -767,7 +791,7 @@ export const GENERATORS = [
             reply: 'Detaching to render assistance. We will have her alongside in the hour.',
             credit: 3,
             apply(world, sig) {
-              const esc = blueCombatants(world).sort((a, b) =>
+              const esc = detachable(world).sort((a, b) =>
                 Math.hypot(a.x - sig.unit.x, a.z - sig.unit.z) - Math.hypot(b.x - sig.unit.x, b.z - sig.unit.z))[0];
               if (!esc) return;
               esc.station = null; esc.patrol = null;
@@ -789,7 +813,7 @@ export const GENERATORS = [
               if (!h) world.comms.push({ t: world.time, from: 'TF-44 TAO', priority: 'PRIORITY', text: 'No helicopter armed on any deck. Relaying the mayday instead.' });
               // Half an hour on scene and then home. Without an end the helicopter orbited the
               // vessel until bingo and was then too far from her deck to get back.
-              if (h) { h.setOrbit(sig.unit.x, sig.unit.z, 3000); h._sarUntil = world.time + 30 * MIN; }
+              if (h) { h.setOrbit(sig.unit.x, sig.unit.z, 3000); h._sarHomeAt = world.time + 30 * MIN; }
             },
           },
           {
@@ -938,8 +962,8 @@ export const GENERATORS = [
             reply: 'Wilco. Detaching a picket to cover the convoy track.',
             credit: 2,
             apply(world, sig, sys2) {
-              sys2.standing.coverConvoy = { until: world.time + 30 * MIN, point: sig.pin };
-              const esc = blueCombatants(world).slice(-1)[0];
+              const esc = detachable(world).slice(-1)[0];
+              sys2.standing.coverConvoy = { until: world.time + 30 * MIN, point: sig.pin, unitIds: esc ? [esc.id] : [] };
               if (esc) { esc.station = null; esc.setBarrier?.(sig.pin.x - 30000, sig.pin.z, sig.pin.x + 30000, sig.pin.z, 9); }
             },
           },
