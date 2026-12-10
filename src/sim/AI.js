@@ -411,8 +411,8 @@ export class BlueAutonomy {
       const bingo = Math.max(u.maxFuel * (u.cls.helo ? 0.30 : 0.20), trip * 1.15 + u.maxFuel * 0.08);
       if (u.fuel < bingo && !u.rtb) {
         this._sendHome(u, now, 'BINGO fuel. Returning to base. Time on station expired.');
-      } else if (u._sarUntil && now > u._sarUntil && !u.rtb) {
-        u._sarUntil = null;
+      } else if (u._sarHomeAt && now > u._sarHomeAt && !u.rtb) {
+        u._sarHomeAt = null;
         this._sendHome(u, now, 'Rescue complete. Survivors aboard, returning to base.');
       }
       if (u.rtb) {
@@ -549,14 +549,67 @@ export class BlueAutonomy {
       });
     }
 
-    if (range < releaseAt) {
+    // A holding aircraft keeps a tenth in hand: the release range moves a little with every
+    // update to the track, and without the margin one tick outside it re-steered the aircraft at
+    // the target and the hold was never set again.
+    if (range < releaseAt * (u._holding ? 1.1 : 1)) {
+      /*
+       * The package releases together. Each aircraft used to fire the moment it reached its own
+       * release range, and a package comes off the deck thirty seconds apart, so ten Hornets
+       * delivered two missiles every half minute for five minutes and a Slava shot down all
+       * twenty. An aircraft in position now holds until the rest of the package tasked on this
+       * track is in position too, or for six minutes at most, and every round is given one time
+       * on top so the defence meets them at once.
+       */
+      const pkg = this.world.units.filter(x => x !== u && x.alive && x.side === u.side && x.isAir
+        && !x.rtb && x.strikeTrack === trk && asmsOf(x).length);
+      /*
+       * A package can mix weapons: LRASM Hornets release at a hundred and seventy miles, Harpoon
+       * Hornets at sixty. Waiting for everyone to reach release range, with a six-minute limit, sent
+       * the long-range rounds off alone. What matters is when the rounds arrive, so each member's
+       * earliest arrival is worked out (fly to its release range, then the weapon's flight), and an
+       * aircraft in position holds until a round fired now would arrive no sooner than the
+       * slowest member's. Fifteen minutes at most: past that, fuel says go.
+       */
+      const speedOf = (x) => Math.max(60, x.cls.cruiseSpeed || x.cls.maxSpeed || 200);
+      const arrivalOf = (x) => {
+        const def = asmsOf(x)[0];
+        const d = Math.hypot(trk.x - x.x, trk.z - x.z);
+        const rel = Math.min(d, x.releaseAt || d);
+        return (d - rel) / speedOf(x) + rel / Math.max(60, def.speed);
+      };
+      const mine = arrivalOf(u);
+      const latest = pkg.reduce((m, x) => Math.max(m, arrivalOf(x)), 0);
+      const waiting = pkg.filter(x => !(x.releaseAt && Math.hypot(trk.x - x.x, trk.z - x.z) < x.releaseAt));
+      if (u._holdSince == null) u._holdSince = now;
+      if (waiting.length && mine < latest - 30 && now - u._holdSince < 900) {
+        if (!u._holding || u.patrol?.type !== 'ORBIT') {
+          const first = !u._holding;
+          u._holding = true;
+          u.waypoints.length = 0;
+          u.setOrbit(u.x, u.z, 5000);
+          if (first && !pkg.some(x => x !== u && x._holding)) {
+            this.world.comms.push({ t: now, from: u.name, priority: 'ROUTINE',
+              text: `In position. Holding for the rest of the package: ${waiting.length} still to come.` });
+          }
+        }
+        return;
+      }
+      // One time on top per target, kept while it can still be met, so members that release
+      // minutes apart still arrive together.
+      const tots = this.world._packageTot || (this.world._packageTot = new Map());
+      let tot = tots.get(trk.id);
+      if (!tot || tot.at < now + mine) {
+        tot = { set: now, at: now + Math.max(mine, latest) + 20 };
+        tots.set(trk.id, tot);
+      }
       let fired = 0;
       const salvo = this.world.ordnance.nextSalvoId ? this.world.ordnance.nextSalvoId() : now;
       for (const w of u.cls.weapons.slice()) {
         const def = weapon(w.id);
         if (!def || def.category !== 'ASM') continue;
         while (u.ammo(w.id) > 0) {
-          const o = this.world.ordnance.fire(u, w.id, trk, { aim, salvoId: salvo });
+          const o = this.world.ordnance.fire(u, w.id, trk, { aim, salvoId: salvo, timeOnTop: tot.at });
           if (!o) break;
           fired++;
         }
