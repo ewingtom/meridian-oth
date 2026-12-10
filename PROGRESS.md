@@ -299,3 +299,8 @@ Checked after each item: `game-data-check` 0 errors; all 40 headless runs ok (no
 - Also: the manual link button in briefings and debriefs was unstyled; it now matches the rest.
 
 Checked: the campaign check passes (20 and 45 minutes a mission); `game-data-check` 0 errors; all 40 headless runs ok; the repeatability test passes for all 20; the game builds. In the browser, with missions ended by hand: the menu card before, during and after a campaign; the briefing table; damage, a lost frigate, halved magazines and a lost helicopter carried into the next mission; the port call and its extra frigate arriving in HAMMERFALL (not in COLD IRON, which has no surface group); five lost aircraft and a drawn-down magazine on the carrier carried from HAMMERFALL to NORTH ANCHOR; the campaign completing; the campaign ending when GRANITE BAY is lost. Not seen: a campaign played by hand at normal speed from start to finish.
+
+### 2026-12-09 — saves keep the random streams
+
+- A save now records where each random stream has got to, and a restore puts them back. Older saves still load.
+- **Still a limit:** a restored watch is not an identical continuation. Tested on four missions against both navies: the world is identical at the moment of restore, but ten minutes later the opposing ships are a few hundred metres from where the original run has them, because the opposing commander's plan state and the systems' timers are not in the save. Closing that means saving those too; not done.

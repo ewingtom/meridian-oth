@@ -179,6 +179,13 @@ export function serialise(game) {
     })),
     buoys: (w.buoys || []).map(b => ({ ...b })),
     weather: { ...w.weather },
+    // Where each random stream has got to, so a restored watch draws the numbers the original
+    // would have drawn next. (An older save without this still loads; its streams start again.)
+    rng: {
+      world: w.rng.s, damage: w._damageRng ? w._damageRng.s : null,
+      defence: w.defense.rng.s, ordnance: w.ordnance.rng.s,
+      sensors: w.sensors.rng.s, signals: w.signals.rng.s,
+    },
     stats: JSON.parse(JSON.stringify(w.stats)),
     comms: w.comms.slice(-60),
     signals: {
@@ -368,6 +375,15 @@ export function deserialise(save) {
   const doneIds = new Set(ms.done);
   for (const o of mission.objectives) o.done = doneIds.has(o.id);
   w.mission = mission;
+
+  // Last, after everything above that may have drawn a number while rebuilding.
+  if (save.rng) {
+    const put = (rng, v) => { if (rng && typeof v === 'number' && v > 0) rng.s = v >>> 0; };
+    put(w.rng, save.rng.world);
+    if (save.rng.damage) { if (!w._damageRng) w._damageRng = w.stream('damage'); put(w._damageRng, save.rng.damage); }
+    put(w.defense.rng, save.rng.defence); put(w.ordnance.rng, save.rng.ordnance);
+    put(w.sensors.rng, save.rng.sensors); put(w.signals.rng, save.rng.signals);
+  }
 
   return { world: w, mission };
 }
