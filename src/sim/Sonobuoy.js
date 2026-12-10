@@ -45,5 +45,12 @@ export class Sonobuoy {
   }
 
   sensorHeight() { return 0; }
+  /**
+   * Hydrophone depth. The sonar model asks every listener how deep its ear is (the layer decides
+   * what it hears), and a buoy had no answer, so the first buoy dropped stopped the simulation.
+   * A DIFAR's cable is set before the drop; it is set below the layer, where a transiting boat
+   * runs, and never shallower than ninety metres.
+   */
+  sonarDepth(sensor, layerDepth = 85) { return Math.max(90, layerDepth + 20); }
   get lifeFrac() { return 1; }
 }

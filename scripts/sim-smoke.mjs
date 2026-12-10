@@ -29,6 +29,11 @@ for (const nation of nations) {
         const world = buildScenario(spec, def.id);
         const mission = new Mission(world);
         const t0 = world.time;
+        // Lay a few sonobuoys, so the buoy's path through the sensors runs every time. It had no
+        // test, and from the thermal-layer change until the campaign playthrough the first buoy
+        // dropped stopped the simulation.
+        const layer = world.units.find(u => u.side === SIDE.BLUE && u.isAir && (u.mags.SONOBUOY || 0) > 0);
+        if (layer) for (let k = 0; k < 3; k++) world.dropSonobuoy(layer);
         const fired = { BLUE: 0, RED: 0 };
         const seen = new Set();
         while (world.time - t0 < minutes * 60) {
