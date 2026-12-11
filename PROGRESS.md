@@ -418,3 +418,36 @@ Ships: the Constellation has her tall enclosed mast with three array faces; the 
 - Real sun shadows: ships already cast and receive shadow-map shadows and the sea draws an analytic hull shadow; nothing was changed.
 - Jacks; wake texture inside the lane.
 - Backlog items left because they touch the stopped areas or need the owner: a restored watch that continues identically (needs the opposing commander's plan state saved), mission texts that name a lost ship, quitting a campaign mission and sailing it again from the same seed, the 207 database cross-reference warnings.
+
+### 2026-12-10, midnight — aesthetics round 20: wake, clouds near the sun, neutral shade, more hulls
+
+Round 19 went to main as pull request 2 and the live site was checked serving that build. This is what came after, still working down the second judge's list.
+
+**Sea**
+- Wake. The stern lane's white now lasts about one ship length and leaves pale green, bubble-filled water with foam breaking up on it; before it was a white sheet for 350 m. The foam threshold is capped by how fresh the water is, so the old wake has holes.
+- The row of evenly spaced white blobs along a carrier's side was the hull-side collar, modulated by two sines along the ship. It is one noise lookup now. (The first attempt removed a different periodic term and changed nothing; found by looking at the carrier again.)
+- Tried and backed out: stronger diverging arms. As foam they are isolated pale patches, lily pads beside the wake. The arms remain a hint.
+
+**Sky**
+- Horizontal comb lines across any cloud near a low sun. The cloud march's sub-step offset was interleaved gradient noise, whose rows repeat every 3.2 texels; the 3-tap blit let a tenth of that through and the silver lining multiplied it. The offset is now a 3x3 tile of nine evenly spread values, matched to the 3x3 blit, so the pattern cancels and the screen gets the mean of nine marches.
+- Heap clouds take a fifth of the layer's height shear (1.3 km of lean on cells 1.5 km wide drew them as diagonal streaks).
+- The sun's disc near the horizon is a small warm disc, not a clipped white one.
+- Tried and backed out: denser heap clouds (no visible change by day).
+
+**Shade**
+- The shaded superstructure was still cobalt above a neutral hull. Cause: since three r163 a material's `envMapIntensity` is ignored when the environment comes from `scene.environment`, so every per-paint value in `_polish` has been doing nothing, including round 19's. The blue was the sky probe, mostly its specular sheen at a grazing angle. The hull shader now takes the probe's brightness and a quarter of its colour, for both diffuse and specular. Found by switching the lights off one at a time in the running game.
+
+**Hulls**
+- Udaloy: shorter, stouter lattice masts.
+- New: Krivak (also standing in for the Neustrashimy), Borei (also Delta IV), Sierra (also Victor III).
+- New: Zumwalt (tumblehome hull, reverse bow, one pyramid deckhouse), Freedom, Independence (a trimaran built from one lofted hull plus block outriggers). All six new hulls were put on ships in the running game and looked at.
+- Still on stand-in hulls: Nanuchka, Tarantul, Grisha, Type 022, Ropucha, Ivan Gren, Type 071, the Russian and Chinese replenishment ships, Lada, Type 091, Type 094, Type 051C and 052B.
+
+**Clouds, a small step.** The march blurs the cloud field to its own step length, so a heap cloud reaches the screen as a ramp of opacity hundreds of metres wide. That ramp is now steepened for heap cloud, which gives the same shape a body and a rim. It adds no detail; lit tops, grey bases and cauliflower edges still need a different renderer.
+
+**Not done**
+- Diverging wake arms (see above); a visible reflection of the hull on the water; aircraft on carriers are one type in a row.
+- The second judge's note that the Slava's funnel should be a pair was checked: the model has two side by side, which overlap from abeam as the real ones do. The America's flight deck is 25 m wide at the bow in the model; left alone.
+- No third judge pass was run on this round.
+
+**Checked:** `game-data-check` 0 errors, 0 warnings; 60 headless runs ok; repeatable; campaign check all ok against both navies; the game builds; `validateShaders` empty after every shader change. Looked at in the browser by day (lit and shaded sides, from above, from astern), into a low sun, at dawn, in a heavy sea, and under broken and overcast skies.
