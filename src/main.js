@@ -162,6 +162,17 @@ class Game {
     this.cam.bridgeEyeFor = (u) => this.view.views.get(u)?.bridgeEye || null;
     // The wheelhouse, once SceneView has built one for this ship.
     this.cam.bridgeRoomFor = (u) => (this.view._bridgeUnit === u ? this.view._bridge : null);
+    // Zooming the plot in over one of our own submerged submarines takes the
+    // chase camera, which follows her under — see CameraDirector.zoom.
+    this.cam.subNear = (x, z) => {
+      let best = null, bestD = 400;
+      for (const u of this.world.units) {
+        if (!u.alive || !u.isSub || u.side !== SIDE.BLUE || u.alt > -9) continue;
+        const d = Math.hypot(u.x - x, u.z - z);
+        if (d < bestD) { best = u; bestD = d; }
+      }
+      return best;
+    };
     this.pipeline.setup(this.view.scene, this.camera);
     // The inset. It borrows the scene, so it has to be told which parts of it
     // are laid out for the main camera and therefore need re-framing — see
@@ -169,6 +180,7 @@ class Game {
     this.pipeline.pip.bindWorld({
       scene: this.view.scene, sky: this.view.sky, ocean: this.view.ocean,
       clouds: this.view.clouds, camDirector: this.cam,
+      underwater: this.view.underwater,
     });
     this.pipDir = new PipDirector(this.pipeline.pip, this.cam, this.world);
     this._buildPipChrome();
