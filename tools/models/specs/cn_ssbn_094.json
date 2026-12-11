@@ -1,0 +1,31 @@
+{
+  "name": "CN_SSBN_094",
+  "class": "Type 094 (Jin class) ballistic-missile submarine, later-boat sail",
+  "basis": "Length and beam (135 m x 13 m) from the CN_SSBN_094 database entry, which gives no draught; the layout from the database's visual note (a tall slab-sided sail with its leading edge at roughly 22-25 % of the length from the bow, sail planes about 11 m in span at mid-height, a raised flat-topped turtleback directly behind the sail running to roughly 45-50 % of the length and standing 1.5-2 m above the casing, twelve large round hatches read as two rows of six, a cruciform tail with a tall upper rudder, a short lower one and stubby planes, one seven-bladed propeller, a fillet at the foot of the sail's leading edge on the later boats). Hull depth, freeboard, sail size and every station along the hull are estimates from memory of published photographs and side drawings, not measured. Approximations: the hump is a flat-sided box let into the round hull, as on the Borei spec, and the rows of limber holes along its foot are one dark strip a side.",
+  "kind": "submarine",
+  "sub": {
+    "L": 135.0,
+    "D": 12.0,
+    "W": 13.0,
+    "freeboard": 2.9,
+    "profile": [[0, 0.04], [0.04, 0.2], [0.1, 0.44], [0.18, 0.7], [0.26, 0.88], [0.33, 0.97], [0.38, 1.0], [0.9, 1.0], [0.935, 0.95], [0.962, 0.84], [0.98, 0.68], [0.991, 0.5], [0.997, 0.3], [1.0, 0.06]],
+    "casing": [0.18, 0.93, 2.4, 0.4],
+    "stations": 56,
+    "sail": {"t": [0.69, 0.768], "h": 7.4, "w": 4.2, "rake_f": 1.0, "rake_a": 1.6, "nose": 0.4, "tail": 0.5, "taper": 0.85, "masts": [[0.62, 2.8], [0.5, 2.0], [0.4, 1.4], [0.28, 2.4]], "planes": [0.6, 11.0, 2.8, 0.5]},
+    "tail": {"t": 0.05, "span": 11.0, "chord": 5.0, "upper": 7.4, "lower": 5.2},
+    "prop": {"r": 2.9, "blades": 7}
+  },
+  "fittings": [
+    {"type": "box", "t": 0.585, "lift": -2.5, "l": 31.5, "w": 10.8, "w_top": 7.8, "h": 4.5, "rake_a": 9.5, "rake_f": 1.5, "mat": "SubHull"},
+    {"type": "box", "t": 0.772, "lift": 0.3, "l": 4.4, "w": 3.0, "w_top": 1.0, "h": 1.6, "rake_f": 3.4, "mat": "SubHull"},
+    {"type": "box", "t": 0.59, "y": 5.24, "mirror": true, "lift": -1.9, "roll": 18.4, "l": 25.0, "w": 0.08, "h": 0.4, "mat": "FunnelBlack"},
+    {"type": "cyl", "t": 0.532, "y": 1.95, "mirror": true, "lift": 2.0, "p0": [0, 0, 0], "p1": [0, 0, 0.07], "r": 1.3, "mat": "VLS_Hatch"},
+    {"type": "cyl", "t": 0.5582, "y": 1.95, "mirror": true, "lift": 2.0, "p0": [0, 0, 0], "p1": [0, 0, 0.07], "r": 1.3, "mat": "VLS_Hatch"},
+    {"type": "cyl", "t": 0.5844, "y": 1.95, "mirror": true, "lift": 2.0, "p0": [0, 0, 0], "p1": [0, 0, 0.07], "r": 1.3, "mat": "VLS_Hatch"},
+    {"type": "cyl", "t": 0.6106, "y": 1.95, "mirror": true, "lift": 2.0, "p0": [0, 0, 0], "p1": [0, 0, 0.07], "r": 1.3, "mat": "VLS_Hatch"},
+    {"type": "cyl", "t": 0.6368, "y": 1.95, "mirror": true, "lift": 2.0, "p0": [0, 0, 0], "p1": [0, 0, 0.07], "r": 1.3, "mat": "VLS_Hatch"},
+    {"type": "cyl", "t": 0.663, "y": 1.95, "mirror": true, "lift": 2.0, "p0": [0, 0, 0], "p1": [0, 0, 0.07], "r": 1.3, "mat": "VLS_Hatch"},
+    {"type": "cyl", "t": 0.86, "lift": 0.4, "p0": [0, 0, 0], "p1": [0, 0, 0.06], "r": 0.7, "mat": "DarkMetal"},
+    {"type": "cyl", "t": 0.36, "lift": 0.4, "p0": [0, 0, 0], "p1": [0, 0, 0.06], "r": 0.7, "mat": "DarkMetal"}
+  ]
+}

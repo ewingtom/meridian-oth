@@ -1,0 +1,44 @@
+{
+  "name": "RU_PCG_TARANTUL",
+  "class": "Project 1241.1M Molniya-M (Tarantul III class) missile boat",
+  "basis": "Length, beam and draught (56.1 m x 10.2 m x 2.5 m), the mast height (12 m) and the fit (four P-270 Moskit in two twin launchers, one AK-176M in the bow, two AK-630M aft) from the RU_PCG_TARANTUL database entry; the bow-to-stern order from the database's visual note (76 mm gun on the forecastle, compact bridge, narrow straight lattice mast with the Band Stand radome, four large canisters on the upper deck either side angled to the centreline with blast deflectors behind, two AK-630 on the after deckhouse). Stations along the hull, deck heights, block sizes and mast proportions are from memory of published profile drawings and photographs of the class, not measured from a drawing; no page was opened for this spec. Signature features: a fast-attack-craft hull with a high flared bow, hard chine and wide transom; the 76 mm gun forward; the radome on the wheelhouse roof with a thin upright lattice mast behind it; two very large Moskit tubes a side, one above the other, fixed at a shallow angle beside the bridge; no funnel (transom exhausts); two AK-630 side by side on the after house. Whether the two AK-630 stand side by side or in echelon was not checked.",
+  "hull": {
+    "L": 56.1,
+    "B": 10.2,
+    "T": 2.5,
+    "deck": [[0, 2.5], [0.6, 2.5], [0.602, 3.2], [0.72, 3.6], [0.86, 4.7], [1.0, 6.2]],
+    "beam": {"transom": 0.9, "max_from": 0.25, "max_to": 0.5, "stern_pow": 2.0, "bow_pow": 1.9},
+    "flare": 0.5,
+    "rake_bow": 7.5,
+    "rake_stern": 0.3,
+    "boot": 0.45,
+    "knuckle": [1.5, 0.8],
+    "deck_mat": "DeckRed"
+  },
+  "blocks": [
+    {"id": "main", "t": [0.24, 0.58], "z0": 2.5, "w": 4.6, "w_top": 4.4, "h": 2.4, "top_mat": "DeckRed"},
+    {"id": "bridge_base", "t": [0.56, 0.715], "z0": 2.5, "w": 6.8, "w_top": 6.4, "h": 3.0, "rake_f": 0.5, "top_mat": "DeckRed"},
+    {"id": "bridge", "t": [0.59, 0.702], "on": "bridge_base", "w": 6.6, "w_top": 6.0, "h": 2.2, "rake_f": 0.7, "rake_a": 0.2, "windows": {"at": 0.62, "h": 0.8, "len": 3.0}},
+    {"id": "aft_house", "t": [0.2, 0.34], "z0": 2.5, "w": 6.4, "w_top": 6.0, "h": 2.6, "rake_a": 0.4, "top_mat": "DeckRed"}
+  ],
+  "fittings": [
+    {"type": "pole", "t": 0.99, "h": 1.8, "r": 0.06},
+    {"type": "bulwark", "t": [0.78, 1.0], "h": 0.8, "h_aft": 0.2, "flare": 0.1},
+    {"type": "gun", "t": 0.8, "round": true, "w": 2.7, "l": 2.7, "h": 1.9, "cal": 0.076, "barrel": 3.7, "elev": 6},
+    {"type": "dome", "t": 0.648, "on": "bridge", "r": 1.7, "ped": 0.5},
+    {"type": "lattice", "t": 0.572, "on": "bridge_base", "h": 7.0, "w": 2.2, "l": 2.2, "taper": 0.75, "bays": 4, "platforms": [[0.5, 0.4], [1.0, 0.3]], "yards": [[0.8, 4.4]]},
+    {"type": "ball", "t": 0.572, "on": "bridge_base", "lift": 7.0, "r": 0.5, "ped": 0.4},
+    {"type": "radar_bar", "t": 0.585, "on": "bridge_base", "lift": 3.7, "w": 1.8, "ped": 0.3},
+    {"type": "ball", "t": 0.575, "on": "bridge_base", "y": 1.9, "mirror": true, "r": 0.45, "ped": 0.7},
+    {"type": "director", "t": 0.5, "on": "main", "r": 0.72, "ped": 2.6, "yaw": 180},
+    {"type": "whips", "t": 0.53, "on": "main", "y": 1.6, "mirror": true, "n": 1, "h": 6},
+    {"type": "tubes", "t": 0.44, "y": 4.2, "mirror": true, "n": 1, "rows": 2, "r": 0.7, "gap": 1.48, "len": 9.6, "elev": 9, "yaw": 3, "lift0": 0.95},
+    {"type": "box", "t": 0.43, "y": 4.2, "mirror": true, "l": 0.25, "w": 1.7, "h": 2.5, "rake_a": -0.8},
+    {"type": "rafts", "t": 0.4, "on": "main", "y": 1.5, "mirror": true, "n": 2},
+    {"type": "ciws", "t": 0.235, "on": "aft_house", "y": 1.6, "mirror": true, "style": "ak630", "yaw": 180},
+    {"type": "pole", "t": 0.3, "on": "aft_house", "h": 3.0, "r": 0.1},
+    {"type": "box", "t": 0.0, "z": 0.5, "y": 2.4, "mirror": true, "l": 0.5, "w": 1.6, "h": 1.0, "mat": "DarkMetal"},
+    {"type": "net", "t": 0.004, "y": 4.4, "mirror": true, "l": 10.0, "h": 0.5, "yaw": 2},
+    {"type": "pole", "t": 0.006, "h": 2.4, "r": 0.06}
+  ]
+}
