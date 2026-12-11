@@ -842,9 +842,11 @@ export class UnitView {
     if (!digits) return;
     const nat = u.cls.nation;
     const L = ax.length || u.cls.length || 100;
-    const style = nat === 'RU' ? { at: 0.12, h: THREE.MathUtils.clamp(ax.deck * 0.42, 1.5, 3.0), y: 0.52, shadow: false }
-      : nat === 'CN' ? { at: 0.33, h: THREE.MathUtils.clamp(ax.deck * 0.40, 1.5, 2.8), y: 0.62, shadow: true }
-        : { at: 0.37, h: THREE.MathUtils.clamp(ax.deck * 0.30, 1.2, 2.2), y: 0.66, shadow: true };
+    // Sizes from photographs: Russian numerals stand about half the freeboard
+    // high, Chinese ones a little less, American bow numbers about eight feet.
+    const style = nat === 'RU' ? { at: 0.12, h: THREE.MathUtils.clamp(ax.deck * 0.52, 2.2, 3.6), y: 0.52, shadow: false }
+      : nat === 'CN' ? { at: 0.33, h: THREE.MathUtils.clamp(ax.deck * 0.46, 2.0, 3.2), y: 0.60, shadow: true }
+        : { at: 0.37, h: THREE.MathUtils.clamp(ax.deck * 0.36, 1.7, 2.6), y: 0.64, shadow: true };
     const cv = document.createElement('canvas');
     cv.width = 64 * digits.length + 32; cv.height = 128;
     const g = cv.getContext('2d');
@@ -1283,7 +1285,7 @@ float shSeam(float x, float period, float width) {
   float rust = colProf * runOut * mottle * sideness * 0.72;
   // On flat untextured plating a weep at full strength reads as orange confetti; thin them out
   // (one column in three) and let them be stains rather than marks.
-  rust *= mix(1.0, 0.62 * step(0.72, shHash(vec2(col, 5.0))) * 1.6, step(0.5, uSurfDeck));
+  rust *= mix(1.0, 0.60 * step(0.72, shHash(vec2(col, 5.0))), step(0.5, uSurfDeck));
   // Heavier aft, where the uptake acid and the boat davits are.
   rust *= mix(0.80, 1.25, aft);
 
