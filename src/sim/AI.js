@@ -406,9 +406,7 @@ export class BlueAutonomy {
       // thirty per cent sent a helicopter home from two hundred kilometres out with eighty minutes
       // of fuel and a hundred and ten minutes of flying, and she went into the sea.
       // Fuel is counted in seconds at cruise, so the trip home costs distance over cruise speed.
-      const home = this._homeFor(u);
-      const trip = home && u.cls.cruiseSpeed ? Math.hypot(home.x - u.x, home.z - u.z) / u.cls.cruiseSpeed : 0;
-      const bingo = Math.max(u.maxFuel * (u.cls.helo ? 0.30 : 0.20), trip * 1.15 + u.maxFuel * 0.08);
+      const bingo = this.bingoFor(u);
       if (u.fuel < bingo && !u.rtb) {
         this._sendHome(u, now, 'BINGO fuel. Returning to base. Time on station expired.');
       } else if (u._sarHomeAt && now > u._sarHomeAt && !u.rtb) {
@@ -656,6 +654,17 @@ export class BlueAutonomy {
     if (why) {
       this.world.comms.push({ t: now, from: u.name, priority: 'ROUTINE', text: why });
     }
+  }
+
+  /**
+   * The fuel, in seconds at cruise, below which this aircraft turns for home.
+   * One place, because the fuel readout shows the player the same figure the
+   * autonomy acts on.
+   */
+  bingoFor(u) {
+    const home = this._homeFor(u);
+    const trip = home && u.cls.cruiseSpeed ? Math.hypot(home.x - u.x, home.z - u.z) / u.cls.cruiseSpeed : 0;
+    return Math.max(u.maxFuel * (u.cls.helo ? 0.30 : 0.20), trip * 1.15 + u.maxFuel * 0.08);
   }
 
   _homeFor(u) {

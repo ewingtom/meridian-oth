@@ -509,3 +509,20 @@ Asked for by the owner: zooming in on a submarine showed nothing. The sea surfac
 - Surface ships seen from below get the haze but not the caustics; wakes and foam are not drawn on the underside of the surface.
 - The moment of crossing the surface is a cut between the two looks, a few frames long. There is no splash or waterline.
 - At night the view is very dark: a silhouette and little else.
+
+### 2026-12-11, afternoon — aircraft fuel: it burns, the readout hid it
+
+The owner reported that fuel did not seem to go down for aircraft.
+
+**It does go down.** In a headless NORTH ANCHOR run a Poseidon went from 21,167 s to 13,961 s of fuel in two hours, and in the running game 17 s of fuel in 17.4 s of game time. `Unit.step` burns one second of fuel a second at cruise speed or below and more above it. Every one of the 37 aircraft classes has an endurance figure.
+
+**What made it look stuck**
+- The roster gave fuel as hours and minutes ("5h52 fuel"), which at 1x does not change for a minute.
+- The panel for a selected aircraft did not show fuel at all.
+
+**Changed**
+- The roster shows fuel to the second ("5:52:37 fuel").
+- A selected aircraft has a Fuel block in the order bar: a bar, the time left at her present speed, the percentage, whether she is burning above the cruise rate, and about how long until she turns for home. It refreshes every tick; the rest of that bar is only rebuilt when an order changes. The bar goes amber near bingo and red below it.
+- The bingo figure is now one method, `BlueAutonomy.bingoFor`, used by the autonomy and the readout, so the player is shown the number that is acted on. No behaviour change: `sim-determinism` is repeatable.
+
+**Found, not changed:** an engine order on an aircraft that is on a patrol or an orbit does nothing. `Unit` sets the ordered speed back to cruise every step while a patrol is running (the patrol and orbit branches near lines 478 to 496), so FLANK on the Poseidon in the test left her at 226 m/s. The above-cruise burn is therefore only reached on a waypoint leg or a strike, and was not seen in the game.
