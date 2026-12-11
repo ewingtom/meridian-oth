@@ -520,6 +520,18 @@ void main() {
   float dSwell2 = smoothstep(1500.0, 400.0, dist) * uDetailLevel;
   float dChop  = smoothstep(1600.0, 220.0, dist) * uDetailLevel;
   float dCap   = smoothstep(340.0, 45.0, dist) * uDetailLevel;
+  // ...and by how much sea one pixel covers. Distance alone is the wrong test
+  // from a low camera: at bridge height a pixel two hundred metres out spans
+  // three metres of water in depth, so a 1.6 m chop is far below it and beats
+  // against the pixel grid as a cross-hatched moire. Each octave fades as its
+  // cell approaches the pixel footprint, whatever the range.
+  vec2 fpx = dFdx(vWorldPos.xz), fpy = dFdy(vWorldPos.xz);
+  float footprint = max(length(fpx), length(fpy));
+  dSwell  *= 1.0 - smoothstep(3.6, 9.0, footprint);
+  dSwell2 *= 1.0 - smoothstep(1.3, 3.2, footprint);
+  dChop   *= 1.0 - smoothstep(0.45, 1.10, footprint);
+  float dChop2 = dChop * dChop * (1.0 - smoothstep(0.22, 0.52, footprint));
+  dCap    *= 1.0 - smoothstep(0.20, 0.46, footprint);
   float nearDetail = max(dSwell, max(dChop, dCap));
 
   vec3 N = normalize(vNormal);
@@ -546,7 +558,7 @@ void main() {
       // within a ship's length of the camera reflected the sky as long smooth
       // smears: silk, not water.
       vec2 rpChop2 = vWorldPos.xz * 1.37 - uTime * 0.21 + 17.0;
-      grad += fbmd(rpChop2).yz * (-0.24) * dChop * dChop;
+      grad += fbmd(rpChop2).yz * (-0.24) * dChop2;
     }
     if (dCap > 0.01) {
       vec2 rpCap = vWorldPos.xz * 2.9 + uTime * 0.42;

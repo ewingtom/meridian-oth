@@ -168,8 +168,13 @@ export class SkySystem {
     // out of the fill, so the fill goes up and the key comes down to hold the
     // same tonal response. Pinned beam-on to the sun: p50 150 lit / 49 shadowed,
     // ratio 3.08, lit red-minus-blue -1, shadowed -31.
-    this.keyScale = 1.25;
-    this.fillScale = 0.54;
+    // Fill raised again (0.54 to 0.72). A three-to-one ratio put the shaded
+    // side of every hull at near-black against a sunlit sea, and a task force
+    // seen down-sun was a row of silhouettes. Photographs of ships under a
+    // clear sky sit nearer two to one: the sea and the whole sky are lighting
+    // that side.
+    this.keyScale = 1.2;
+    this.fillScale = 0.72;
     this._followTarget = new THREE.Vector3();
     this.setSunAngle(this._elevation, this._azimuth);
     this.updateEnvMap();
