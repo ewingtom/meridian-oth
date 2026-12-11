@@ -625,7 +625,7 @@ void main() {
     ? smoothstep(0.86, 1.0, noise(vWorldPos.xz * 9.0 + uTime * 1.9))
       * smoothstep(0.55, 0.95, noise(vWorldPos.xz * 1.7 - uTime * 0.4))
     : 0.0;
-  float glitter = pow(NdotH, 130.0) * sparkle * 0.9;
+  float glitter = pow(NdotH, 130.0) * sparkle * 1.7;
   // Cloud shadows. A broken deck lays great slow-moving patches of shade across
   // the sea, and their absence is one of the reasons an otherwise good CG ocean
   // still reads as a shader rather than as water.
@@ -1148,7 +1148,7 @@ void main() {
 
   float edgeFade = smoothstep(uFieldR * 0.94, uFieldR * 0.999, vEdge);
 
-  float broadSpec = pow(NdotH, 48.0) * 0.075;
+  float broadSpec = pow(NdotH, 48.0) * 0.12;
   sunSpec += uSunColor * broadSpec * (0.25 + 0.5 * nearDetail);
 
   float horizonBoost = pow(1.0 - clamp(N.y, 0.0, 1.0), 2.2);
