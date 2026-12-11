@@ -1,0 +1,51 @@
+{
+  "name": "RU_LST_ROPUCHA",
+  "class": "Project 775M (Ropucha II class) large landing ship",
+  "basis": "Length, beam and draught (112.6 m x 15 m x 4.1 m), the mast height (25 m) and the fit (one AK-176M, two AK-630M: the Project 775/III fit) from the RU_LST_ROPUCHA database entry; the layout from the database's visual note (high bluff bow with bow doors, a long level forward deck with a sliding hatch cover, one large superstructure from roughly 55 % to 90 % of the length from the bow with a single lattice mast, two Grad-M rocket launchers forward of it, a stern door). Stations along the hull, deck heights, block sizes and mast proportions are from memory of published profile drawings and photographs of the class, not measured from a drawing; no page was opened for this spec. Where the Grad-M launchers, the gun and the two AK-630 stand, and the single broad funnel, are from memory. Signature features: a full, high-sided hull with a blunt overhanging bow, a high bulwark round the forecastle (the seam of the bow doors is not drawn); half the ship a flat deck with the long hatch; a big stepped superstructure aft of amidships with the bridge at its forward end, a lattice mast, one wide funnel and a short lattice mainmast; two boxy rocket launchers and the 76 mm gun in front of the bridge; two AK-630 at the after end; a door in the transom.",
+  "hull": {
+    "L": 112.6,
+    "B": 15.0,
+    "T": 4.1,
+    "deck": [[0, 5.6], [0.56, 5.6], [0.75, 6.4], [0.9, 8.1], [1.0, 9.6]],
+    "beam": {"transom": 0.86, "max_from": 0.22, "max_to": 0.72, "stern_pow": 2.0, "bow_pow": 3.3},
+    "flare": 0.36,
+    "rake_bow": 6.5,
+    "rake_stern": 0.8,
+    "boot": 0.8,
+    "knuckle": [3.6, 0.8],
+    "forefoot": 0.7,
+    "deck_mat": "DeckRed"
+  },
+  "blocks": [
+    {"id": "hatch", "t": [0.56, 0.8], "z0": 5.9, "w": 5.6, "w_top": 5.2, "h": 1.0, "top_mat": "VLS_Hatch"},
+    {"id": "gun_deck", "t": [0.5, 0.548], "z0": 5.6, "w": 7.6, "w_top": 7.2, "h": 2.7, "rake_f": 0.5, "top_mat": "DeckRed"},
+    {"id": "house1", "t": [0.12, 0.5], "z0": 5.6, "w": 14.4, "w_top": 14.0, "h": 2.9, "rake_a": 0.4, "top_mat": "DeckRed"},
+    {"id": "house2", "t": [0.17, 0.487], "on": "house1", "w": 12.2, "w_top": 11.8, "h": 2.8, "rake_a": 0.4, "top_mat": "DeckRed"},
+    {"id": "bridge", "t": [0.37, 0.478], "on": "house2", "w": 13.2, "w_top": 12.4, "h": 2.6, "rake_f": 0.6, "rake_a": 0.3, "windows": {"at": 0.62, "h": 1.0, "len": 5.0}},
+    {"id": "bridge_top", "t": [0.385, 0.45], "on": "bridge", "w": 6.2, "w_top": 5.8, "h": 1.7, "rake_f": 0.4}
+  ],
+  "fittings": [
+    {"type": "pole", "t": 0.992, "h": 2.6, "r": 0.07},
+    {"type": "bulwark", "t": [0.78, 1.0], "h": 1.7, "h_aft": 0.6, "flare": 0.12},
+    {"type": "box", "t": 0.93, "y": 1.6, "mirror": true, "l": 2.0, "w": 1.4, "h": 0.9, "mat": "DarkMetal"},
+    {"type": "cyl", "t": 0.578, "y": 4.9, "mirror": true, "p0": [0, 0, 0], "p1": [0, 0, 1.3], "r": 0.7, "n": 10},
+    {"type": "box", "t": 0.578, "y": 4.9, "mirror": true, "lift": 1.3, "l": 3.0, "w": 2.0, "h": 1.2, "pitch": 18},
+    {"type": "box", "t": 0.5905, "y": 4.9, "mirror": true, "lift": 1.72, "l": 0.12, "w": 1.8, "h": 1.0, "pitch": 18, "mat": "DarkMetal"},
+    {"type": "gun", "t": 0.522, "on": "gun_deck", "round": true, "w": 2.7, "l": 2.7, "h": 1.9, "cal": 0.076, "barrel": 3.7, "elev": 6},
+    {"type": "director", "t": 0.467, "on": "bridge", "y": -3.2, "r": 0.75, "ped": 0.9},
+    {"type": "lattice", "t": 0.405, "on": "bridge_top", "h": 8.6, "w": 3.4, "l": 3.4, "taper": 0.42, "bays": 4, "platforms": [[0.5, 0.6], [1.0, 0.5]], "yards": [[0.72, 7.0]]},
+    {"type": "dome", "t": 0.405, "on": "bridge_top", "lift": 8.6, "r": 0.95, "ped": 0.5, "squash": 0.7},
+    {"type": "radar_bar", "t": 0.422, "on": "bridge_top", "lift": 4.5, "w": 2.6, "ped": 0.4},
+    {"type": "radar_bar", "t": 0.44, "on": "bridge_top", "w": 2.2, "ped": 0.6},
+    {"type": "whips", "t": 0.375, "on": "bridge", "y": 5.4, "mirror": true, "n": 1, "h": 8},
+    {"type": "funnel", "t": 0.285, "on": "house2", "l": 10.0, "w": 8.4, "h": 5.4, "rake": 0.7, "taper": 0.82, "cap": 0.9, "chamfer": 1.6, "uptakes": [-2.0, 2.0]},
+    {"type": "boat", "t": 0.34, "on": "house1", "y": 6.1, "mirror": true, "l": 7.5, "w": 2.4, "lift": 0.6},
+    {"type": "lattice", "t": 0.2, "on": "house2", "h": 5.5, "w": 1.8, "l": 1.8, "taper": 0.35, "bays": 3, "leg": 0.12, "yards": [[0.8, 4.0]]},
+    {"type": "rafts", "t": 0.24, "on": "house2", "y": 4.4, "mirror": true, "n": 3},
+    {"type": "ciws", "t": 0.145, "on": "house1", "y": 4.4, "mirror": true, "style": "ak630", "yaw": 180},
+    {"type": "director", "t": 0.182, "on": "house2", "r": 0.72, "ped": 1.2, "yaw": 180},
+    {"type": "box", "t": 0.0, "z": 0.7, "l": 0.5, "w": 6.4, "h": 4.4, "mat": "DarkMetal"},
+    {"type": "net", "t": 0.004, "y": 6.2, "mirror": true, "l": 13.0, "h": 0.5, "yaw": 2},
+    {"type": "pole", "t": 0.006, "h": 2.8, "r": 0.07}
+  ]
+}
