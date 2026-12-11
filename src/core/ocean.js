@@ -429,6 +429,44 @@ vec3 fbmd(vec2 p) {
 }
 
 /*
+ * Wind ripples: twelve sharp-crested wave trains, returned as a slope.
+ *
+ * Every short-wave normal above is the gradient of VALUE NOISE, and value noise
+ * has no crests: it is round dimples, so the sea within a ship's length of the
+ * camera reflected the sky as soft smears and an art judge scored it three out
+ * of ten, "as if motion-blurred". Wind water is trains of waves, each with a
+ * peaked crest and a long flat trough. exp(sin x - 1) is that profile, and
+ * dragging the sample point along each train's slope before the next makes
+ * the short waves ride the long ones. Wavelengths run from nine metres to half
+ * a metre; each train fades out as it nears the size of a pixel's footprint
+ * measured along its own direction of travel.
+ */
+vec2 rippleSlope(vec2 p, float t, vec2 fpx, vec2 fpy) {
+  vec2 g = vec2(0.0);
+  float freq = 0.7, w = 1.0, seed = 0.0;
+  // Bend the whole field by a slow noise first. Twelve straight trains are
+  // twelve rulers: at range, where only two or three survive the fade, they
+  // showed as evenly spaced rows.
+  p += fbmd(p * 0.011 + 5.0).yz * 5.0;      // gentle: a strong warp folds the field into marbling
+  for (int i = 0; i < 12; i++) {
+    float lam = 6.2832 / freq;
+    float a = 1.81 + sin(seed) * 1.15;           // spread about the wind's heading
+    vec2 d = vec2(cos(a), sin(a));
+    // The footprint that matters is the pixel's extent ALONG this train. From
+    // a low camera a pixel is ten times deeper than it is wide, so a train
+    // running across the view stays sharp long after one running away is gone.
+    float fp = max(abs(dot(fpx, d)), abs(dot(fpy, d)));
+    float fade = clamp((lam * 0.5 - fp) / (lam * 0.25), 0.0, 1.0);
+    float x = dot(d, p) * freq + t * sqrt(9.81 * freq) + seed;
+    float dx = exp(sin(x) - 1.0) * cos(x);
+    g += d * dx * w * fade;
+    p -= d * dx * w * 0.22;
+    seed += 1232.399963; w *= 0.90; freq *= 1.30;
+  }
+  return g;
+}
+
+/*
  * Aerial perspective, integrated through a two-component atmosphere.
  *
  * Treating the air as uniform is fine at sea level and completely wrong from
@@ -532,7 +570,7 @@ void main() {
   dChop   *= 1.0 - smoothstep(0.45, 1.10, footprint);
   float dChop2 = dChop * dChop * (1.0 - smoothstep(0.22, 0.52, footprint));
   dCap    *= 1.0 - smoothstep(0.20, 0.46, footprint);
-  float nearDetail = max(dSwell, max(dChop, dCap));
+  float nearDetail = max(max(dSwell, smoothstep(2600.0, 500.0, dist) * uDetailLevel), max(dChop, dCap));
 
   vec3 N = normalize(vNormal);
   if (nearDetail > 0.01) {
@@ -552,13 +590,19 @@ void main() {
     }
     if (dChop > 0.01) {
       vec2 rpChop = vWorldPos.xz * 0.62 + uTime * 0.13;
-      grad += fbmd(rpChop).yz * (-0.30) * dChop;
+      grad += fbmd(rpChop).yz * (-0.17) * dChop;
       // A second chop octave between the wind chop and the capillaries. Without
       // it there was nothing between 1.6 m and 0.35 m wavelengths, and the sea
       // within a ship's length of the camera reflected the sky as long smooth
       // smears: silk, not water.
       vec2 rpChop2 = vWorldPos.xz * 1.37 - uTime * 0.21 + 17.0;
-      grad += fbmd(rpChop2).yz * (-0.24) * dChop2;
+      grad += fbmd(rpChop2).yz * (-0.10) * dChop2;
+    }
+    float dRip = smoothstep(2600.0, 500.0, dist) * uDetailLevel;
+    if (dRip > 0.01) {
+      // Cat's paws: the wind does not ruffle the sea evenly.
+      float gust = 0.55 + 0.9 * noise(vWorldPos.xz * 0.021 + uTime * 0.05);
+      grad -= rippleSlope(vWorldPos.xz, uTime, fpx, fpy) * 0.62 * gust * dRip;
     }
     if (dCap > 0.01) {
       vec2 rpCap = vWorldPos.xz * 2.9 + uTime * 0.42;
