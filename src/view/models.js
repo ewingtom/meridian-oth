@@ -1,4 +1,6 @@
 import * as THREE from 'three';
+import { buildMissile } from './missiles.js';
+import { weapon } from '../sim/weapons.db.js';
 import { getSharedMicroDetailMaps } from '../utils/ProceduralTextures.js';
 
 /**
@@ -738,7 +740,7 @@ export function buildBackfire() {
 
   // Two Kh-32 under the gloves — the whole reason this aircraft is a problem.
   for (const sgn of [1, -1]) {
-    const m = buildMissileMesh({ length: 11, radius: 0.45, tone: 'dark' });
+    const m = buildMissile(weapon('RU_ASM_KH32'));
     m.position.set(sgn * 3.4, -1.7, 0.5);
     g.add(m);
   }
@@ -825,7 +827,8 @@ export function buildFlanker({ k = 1, canards = false, cant = 0 } = {}) {
   g.add(bubbleCanopy(0.55 * k, 0.55 * k, 1.7 * k, 0.6 * k, 6.9 * k));
   // A missile under each wing, where the station is.
   for (const sgn of [1, -1]) {
-    const m = buildMissileMesh({ length: 4.0 * k, radius: 0.12 * k, tone: 'light' });
+    // An R-77, its lattice tail fins the Flanker family's signature store.
+    const m = buildMissile(weapon('RU_AAM_R77'));
     m.position.set(sgn * 4.6 * k, -0.55 * k, -3.0 * k);
     g.add(m);
   }
@@ -875,133 +878,7 @@ export function buildStealthFighter({ k = 1, canards = false } = {}) {
 }
 
 // ── ordnance ────────────────────────────────────────────────────────────────
-
-/** Generic missile airframe: ogive nose, body, cruciform fins, booster skirt. */
-/**
- * A tapered, swept control surface. Built as an eight-vertex solid rather than a
- * scaled box so the fin has a real planform (leading-edge sweep, tip chord
- * shorter than root chord) and a real, thin section. Ships' missiles are mostly
- * body; the surfaces are small. Fins the size of the ones on a firework are the
- * single quickest way to make an airframe read as a toy.
- *
- * Local frame: +Z is nose-forward, +Y is span, root at y = 0.
- */
-function finPlate(span, rootChord, tipChord, sweep, thick) {
-  const h = thick * 0.5;
-  const r0 = rootChord * 0.5, r1 = -rootChord * 0.5;
-  const t0 = r0 - sweep, t1 = t0 - tipChord;
-  const v = [
-    // root quad
-    [-h, 0, r0], [h, 0, r0], [h, 0, r1], [-h, 0, r1],
-    // tip quad
-    [-h * 0.45, span, t0], [h * 0.45, span, t0], [h * 0.45, span, t1], [-h * 0.45, span, t1],
-  ];
-  const idx = [
-    0, 1, 2, 0, 2, 3,        // root
-    4, 6, 5, 4, 7, 6,        // tip
-    0, 4, 5, 0, 5, 1,        // leading edge
-    3, 2, 6, 3, 6, 7,        // trailing edge
-    1, 5, 6, 1, 6, 2,        // starboard face
-    0, 3, 7, 0, 7, 4,        // port face
-  ];
-  const pos = new Float32Array(idx.length * 3);
-  for (let i = 0; i < idx.length; i++) {
-    const p = v[idx[i]];
-    pos[i * 3] = p[0]; pos[i * 3 + 1] = p[1]; pos[i * 3 + 2] = p[2];
-  }
-  const geo = new THREE.BufferGeometry();
-  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-  geo.computeVertexNormals();
-  return geo;
-}
-
-/**
- * An anti-ship missile airframe.
- *
- * The proportions are the whole job. A real cruise missile is a long, almost
- * featureless tube — the LRASM is four and a quarter metres of body on half a
- * metre of diameter — with wings that span about four body diameters and tail
- * fins you have to look for. The earlier build gave it wings spanning eight
- * diameters and fins standing three radii off the skin, which from the chase
- * camera read as a dart with a firework's tail rather than a weapon.
- */
-export function buildMissileMesh({ length = 5, radius = 0.18, wings = true, tone = 'light', booster = false } = {}) {
-  const g = new THREE.Group();
-  const body = MATS[tone === 'dark' ? 'missileDark' : 'missileBody'];
-
-  // Faceted body. Eight sides, not sixteen: subsonic ASMs are shaped for radar
-  // return, and the flats catch the light in a way a smooth tube does not.
-  const bodyLen = length * 0.66;
-  const hull = new THREE.Mesh(new THREE.CylinderGeometry(radius, radius * 0.97, bodyLen, 8, 1), body);
-  hull.rotation.x = Math.PI / 2;
-  hull.rotation.z = Math.PI / 8;
-  hull.position.z = -length * 0.03;
-  g.add(hull);
-
-  // Ogive nose, lathed so the profile curves like a real radome.
-  const nosePts = [];
-  const nl = length * 0.24;
-  for (let i = 0; i <= 10; i++) {
-    const t = i / 10;
-    nosePts.push(new THREE.Vector2(radius * Math.sqrt(Math.max(0, 1 - t * t)) + 0.004, t * nl));
-  }
-  const nose = new THREE.Mesh(new THREE.LatheGeometry(nosePts, 12), MATS.radome);
-  nose.rotation.x = -Math.PI / 2;
-  nose.position.z = length * 0.30;
-  g.add(nose);
-
-  // Boattail into the nozzle.
-  const tail = new THREE.Mesh(new THREE.CylinderGeometry(radius * 0.72, radius * 0.9, length * 0.09, 8), MATS.exhaust);
-  tail.rotation.x = Math.PI / 2;
-  tail.rotation.z = Math.PI / 8;
-  tail.position.z = -length * 0.40;
-  g.add(tail);
-
-  // A dark band aft of the seeker sells the scale: without one reference the eye
-  // has nothing to measure the body against and reads the whole thing as small.
-  const band = new THREE.Mesh(new THREE.CylinderGeometry(radius * 1.015, radius * 1.015, length * 0.035, 8), MATS.missileDark);
-  band.rotation.x = Math.PI / 2;
-  band.rotation.z = Math.PI / 8;
-  band.position.z = length * 0.235;
-  g.add(band);
-
-  if (wings) {
-    // Mid-body lifting surfaces: span about two body diameters each side.
-    const wGeo = finPlate(radius * 3.6, length * 0.20, length * 0.115, length * 0.075, radius * 0.10);
-    for (let i = 0; i < 2; i++) {
-      const w = new THREE.Mesh(wGeo, body);
-      const arm = new THREE.Group();
-      // Port and starboard, in the horizontal plane — a lifting surface lifts.
-      arm.rotation.z = i === 0 ? -Math.PI / 2 : Math.PI / 2;
-      arm.add(w);
-      arm.position.z = -length * 0.04;
-      g.add(arm);
-    }
-    // Tail control fins: four, small, standing barely a radius off the skin.
-    const fGeo = finPlate(radius * 1.35, length * 0.105, length * 0.06, length * 0.045, radius * 0.09);
-    for (let i = 0; i < 4; i++) {
-      const f = new THREE.Mesh(fGeo, body);
-      const arm = new THREE.Group();
-      arm.rotation.z = (i / 4) * Math.PI * 2 + Math.PI / 4;
-      arm.add(f);
-      arm.position.z = -length * 0.35;
-      g.add(arm);
-    }
-    // Ventral inlet fairing — the giveaway that this is an air-breather.
-    const inlet = new THREE.Mesh(
-      new THREE.BoxGeometry(radius * 1.05, radius * 0.62, length * 0.24), MATS.missileDark,
-    );
-    inlet.position.set(0, -radius * 1.05, -length * 0.10);
-    g.add(inlet);
-  }
-  if (booster) {
-    const b = new THREE.Mesh(new THREE.CylinderGeometry(radius * 1.15, radius * 1.05, length * 0.3, 10), MATS.darkGrey);
-    b.rotation.x = Math.PI / 2;
-    b.position.z = -length * 0.62;
-    g.add(b);
-  }
-  return g;
-}
+// Missiles are built in missiles.js, one airframe per family.
 
 export function buildTorpedoMesh({ length = 6, radius = 0.27 } = {}) {
   const g = new THREE.Group();
