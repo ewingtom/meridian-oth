@@ -5,6 +5,7 @@ import { CloudLayer } from '../core/CloudLayer.js';
 import { bakeCloudField, bakeSeaField } from '../core/CloudField.js';
 import { RainField } from '../core/Rain.js';
 import { SKY_LAYER } from '../core/SkyLayerPass.js';
+import { UnderwaterView } from '../core/Underwater.js';
 import { BridgeInterior } from './BridgeInterior.js';
 
 const _rainVp = new THREE.Vector2();
@@ -181,6 +182,11 @@ export class SceneView {
 
     this.rain = new RainField(this.ocean.uniforms);
     this.scene.add(this.rain.mesh);
+
+    // The view from below the surface, for following a submarine down.
+    this.underwater = new UnderwaterView(this.scene, {
+      sky: this.sky, ocean: this.ocean, clouds: this.clouds, rain: this.rain,
+    });
 
     // Start the anti-ship airframe loading NOW, not on the first round fired.
     // _makeOrdView only uses the modelled airframe if the template has already
@@ -864,6 +870,15 @@ export class SceneView {
     // recomputing it from the fallback that no longer runs.
     const vis = Math.max(1200, this.ocean.uniforms.uVisibility.value);
     this.ocean.uniforms.uFogDensity.value = clamp(3.912 / vis, 0.000004, 0.0008);
+
+    // Last, once the sky and sea have settled for this frame: is the camera
+    // under water, and if so what does it see.
+    this.underwater.update(camera, this.elapsed,
+      camera.position.y < 12 ? this.ocean.getHeightAt(camera.position.x, camera.position.z, this.elapsed) : 0);
+    // Land has its own shader and no water haze; from below it would stand
+    // clear at any range. Nothing down here is close enough to it to matter.
+    const dry = !this.underwater.active;
+    for (const it of this.islands) if (it.mesh && it.mesh.visible !== dry) it.mesh.visible = dry;
   }
 
   _updateOrdnance(dt, world, cam) {

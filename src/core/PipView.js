@@ -136,8 +136,8 @@ export class PipView {
    *
    * Restored immediately afterwards, before the main frame is drawn.
    */
-  bindWorld({ scene, sky, ocean, clouds, camDirector }) {
-    this.world = { scene, sky, ocean, clouds, camDirector };
+  bindWorld({ scene, sky, ocean, clouds, camDirector, underwater }) {
+    this.world = { scene, sky, ocean, clouds, camDirector, underwater };
   }
 
   /** Render-space point the shot is built around; sets this frame's lift. */
@@ -158,6 +158,8 @@ export class PipView {
       waveR: w.ocean.skirtMat.uniforms.uWaveFieldR.value,
       shadowAuto: this.renderer.shadowMap.autoUpdate,
     };
+    // The inset's camera is in air even when the main one is under water.
+    w.underwater?.suspend();
     const lift = this._lift;
     w.scene.position.y = lift;
     for (let i = 0; i < followers.length; i++) {
@@ -185,6 +187,7 @@ export class PipView {
     w.ocean.mesh.visible = st.saved.oceanVis;
     w.ocean.skirtMat.uniforms.uWaveFieldR.value = st.saved.waveR;
     this.renderer.shadowMap.autoUpdate = st.saved.shadowAuto;
+    w.underwater?.resume();
     w.scene.updateMatrixWorld(true);
   }
 

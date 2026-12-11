@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { UW_WATER_GLSL, UW_SHAFT_GLSL } from './Underwater.js';
 import { CLOUD_FIELD_GLSL } from './skyShader.js';
 
 /**
@@ -335,6 +336,11 @@ uniform vec4 uWakePos[NUM_WAKES];
 uniform vec4 uWakeDim[NUM_WAKES];
 uniform vec4 uWakeCol[NUM_WAKES];   // rgb topside colour, a = half-length
 uniform float uRain;
+uniform float uUnder;
+uniform vec3 uUwBase;
+uniform float uUwDensity;
+${UW_WATER_GLSL}
+${UW_SHAFT_GLSL}
 
 varying vec3 vWorldPos;
 varying vec3 vNormal;
@@ -620,6 +626,39 @@ void main() {
     // draws continuous bright filaments instead of sparkle.
     vec3 detailNormal = normalize(vec3(grad.x * 1.15, 1.0, grad.y * 1.15));
     N = normalize(mix(vNormal, normalize(vNormal + detailNormal * 0.7), 0.92));
+  }
+
+  // ── the surface from below ────────────────────────────────────────────────
+  // Looking up, the whole sky is squeezed into a cone 97 degrees across —
+  // Snell's window — and outside it the surface is a mirror showing the dark
+  // water below. The waves tilt the surface, so the window's edge is never a
+  // clean circle: it breaks into the rippling bright-and-dark pattern that is
+  // what the underside of the sea looks like. Linear radiance throughout, to
+  // match the fog on everything else down here (see Underwater.js).
+  if (uUnder > 0.5) {
+    vec3 I = -viewDir;                          // from the eye up to the surface
+    vec3 Nd = -N;                               // the surface normal on our side
+    if (dot(I, Nd) > -0.02) Nd = normalize(Nd - I * (dot(I, Nd) + 0.02));
+    vec3 T = refract(I, Nd, 1.333);
+    float through = step(1e-5, dot(T, T));
+    float cosT = clamp(dot(T, -Nd), 0.0, 1.0);
+    float fres = mix(1.0, 0.02 + 0.98 * pow(1.0 - cosT, 5.0), through);
+    vec3 Tn = normalize(T + vec3(0.0, 0.04, 0.0));
+    vec3 sky = acesInverse(textureCube(uEnvMap, Tn).rgb) / uGradeExposure;
+    float sd = max(dot(Tn, normalize(uSunDirection)), 0.0);
+    float sunUp = smoothstep(0.02, 0.25, uSunDirection.y);
+    vec3 sun = uSunColor * (pow(sd, 900.0) * 26.0 + pow(sd, 60.0) * 0.9 + pow(sd, 8.0) * 0.20)
+      * uLightScale * sunUp;
+    // What comes down through the surface has already lost its red.
+    vec3 above = (sky * 2.1 + sun) * vec3(0.72, 0.95, 1.0);
+    vec3 below = uwWater(uUwBase, reflect(I, Nd).y) * 0.9;
+    vec3 surf = mix(above, below, fres);
+    float fogF = 1.0 - exp(-uUwDensity * dist);
+    vec3 water = uwWater(uUwBase, I.y) + uUwBase * uwShafts(I);
+    vec3 outc = mix(surf, water, fogF);
+    outc += (hash(gl_FragCoord.xy * 0.15 + uTime) - 0.5) * (1.2 / 255.0);
+    gl_FragColor = vec4(max(outc, 0.0), 1.0);
+    return;
   }
 
   float NdotV = clamp(dot(N, viewDir), 0.0, 1.0);
@@ -1727,6 +1766,13 @@ export class OceanField {
       uWakePos: { value: Array.from({ length: NUM_WAKES }, () => new THREE.Vector4()) },
       uWakeCol: { value: Array.from({ length: NUM_WAKES }, () => new THREE.Vector4(0.42, 0.45, 0.48, 0)) },
       uWakeDim: { value: Array.from({ length: NUM_WAKES }, () => new THREE.Vector4()) },
+      // The surface seen from below; driven by UnderwaterView.
+      uUnder: { value: 0 },
+      uUwBase: { value: new THREE.Color(0x06323f) },
+      uUwDensity: { value: 0.0036 },
+      uUwAxis: { value: new THREE.Vector3(0, 1, 0) },
+      uUwShaft: { value: 0 },
+      uUwTime: { value: 0 },
     };
 
     this.material = new THREE.ShaderMaterial({
