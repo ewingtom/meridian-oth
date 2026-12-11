@@ -663,7 +663,7 @@ class WeaponFx {
         size0: 1.1 + I * 0.9,
         size1: 3.4 + I * 3.0,
         color: 0xf4f9fc, color1: 0xd6e5ee,
-        opacity: 0.022 + I * 0.032,
+        opacity: 0.016 + I * 0.022,
         drag: 2.8, gravity: 7.5, turb: 1.6,
       });
     }

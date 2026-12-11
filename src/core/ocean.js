@@ -1094,7 +1094,7 @@ void main() {
   // coverage is about one percent at twenty knots of wind and under ten in a
   // full gale. Above the moderate range the limit now climbs with amplitude, so
   // only the steepest crests break and coverage grows slowly.
-  breakLimit = max(breakLimit, clamp(0.30 + 0.22 * uWaveAmp, 0.35, 0.80));
+  breakLimit = max(breakLimit, clamp(0.30 + 0.17 * uWaveAmp, 0.35, 0.80));
   float crest = smoothstep(breakLimit, breakLimit + 0.18, vFoamFactor);
 
   // DETAIL BY DISTANCE.
@@ -1179,19 +1179,23 @@ void main() {
    * fleck is smaller than a pixel it falls back to the soft product.
    */
   float laceN = 0.5, laceLod = 1.0;
-  if (hullFoam + bowFoam + collarFoam > 0.001) {
+  if (hullFoam + bowFoam + collarFoam + capMask > 0.001) {
     wakeBreak = (0.35 + 0.65 * fbm(vWorldPos.xz * 0.055 + uTime * 0.07))
       * (0.55 + 0.45 * fbm(vWorldPos.xz * 0.9 + uTime * 0.4));
     bowBreak = 0.55 + 0.45 * fbm(vWorldPos.xz * 0.6 + uTime * 0.55);
-    laceLod = smoothstep(0.25, 1.1, footprint);
+    laceLod = smoothstep(0.7, 2.4, footprint);
     if (laceLod < 0.99) {
-      laceN = fbm(vWorldPos.xz * 0.9 + uTime * vec2(0.31, -0.22)) * 0.75
-            + noise(vWorldPos.xz * 3.7 - uTime * 0.5) * 0.35;
+      // The fine octave drops out first, to its mean, as it nears a pixel.
+      float fine = mix(noise(vWorldPos.xz * 3.7 - uTime * 0.5), 0.5, smoothstep(0.12, 0.40, footprint));
+      laceN = fbm(vWorldPos.xz * 0.9 + uTime * vec2(0.31, -0.22)) * 0.75 + fine * 0.35;
     }
   }
   // The boil behind the screws is not dissolved by the coarse breakup: it is a
   // continuous sheet of white water, cut only by fine cells of darker upwelling.
   float churnCells = 0.62 + 0.38 * smoothstep(0.30, 0.62, nChurn);
+  // The same for a breaking crest: bright and solid at its heart, torn into
+  // flecks toward the rim, instead of a pale smudge lying on the water.
+  capMask = mix(smoothstep(0.0, 0.42, capMask * 2.3 + laceN - 1.0) * (0.55 + 0.45 * capMask), capMask, laceLod);
   float wakeSoft = clamp(hullFoam * mix(wakeBreak, churnCells, wakeFresh), 0.0, 1.0);
   float wakeLace = smoothstep(0.0, 0.20, hullFoam * 1.25 + laceN - 1.0) * (0.72 + 0.28 * churnCells);
   float wakeMask = mix(wakeLace, wakeSoft, laceLod);
