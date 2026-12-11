@@ -1403,12 +1403,12 @@ float shSeam(float x, float period, float width) {
           // probe's brightness and a quarter of its colour.
           .replace('#include <lights_fragment_maps>', `#include <lights_fragment_maps>
 #if defined( RE_IndirectDiffuse )
-  iblIrradiance = mix(iblIrradiance, vec3(dot(iblIrradiance, vec3(0.2126, 0.7152, 0.0722))) * vec3(0.97, 1.0, 1.03), 0.75 * uSurfHull);
+  iblIrradiance = mix(iblIrradiance, vec3(dot(iblIrradiance, vec3(0.2126, 0.7152, 0.0722))) * vec3(0.97, 1.0, 1.03), 0.75);
 #endif
 #if defined( RE_IndirectSpecular )
   // The same for the sheen: matte paint at a grazing angle mirrors the zenith,
   // and that was most of the blue.
-  radiance = mix(radiance, vec3(dot(radiance, vec3(0.2126, 0.7152, 0.0722))) * vec3(0.97, 1.0, 1.03), 0.75 * uSurfHull);
+  radiance = mix(radiance, vec3(dot(radiance, vec3(0.2126, 0.7152, 0.0722))) * vec3(0.97, 1.0, 1.03), 0.75);
 #endif`)
           .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
 {
