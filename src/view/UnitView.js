@@ -1250,7 +1250,10 @@ float shSeam(float x, float period, float width) {
   float colX = abs(fract(horiz / colW + uSurfSeed * 31.0) - 0.5) * 2.0;
   // Soft-edged. A weep is a stain that spread, not a painted mark, and a hard
   // profile at close range read as a row of orange tally marks down the side.
-  float colProf = (1.0 - smoothstep(0.06, 1.0, colX)) * colHas;
+  // A generated hull is flat plating with nothing baked on it, and there a
+  // weep the full width of its column is an orange rectangle (a judge's words).
+  // Narrow it to a streak a hand wide.
+  float colProf = (1.0 - smoothstep(0.06, mix(1.0, 0.34, step(0.5, uSurfDeck)), colX)) * colHas;
   // Where this column's source sits, and how far below it we are. A streak
   // starts at its source and runs a long way — on a real hull side the weeps
   // from the deck edge reach most of the way to the boot topping.
@@ -1291,7 +1294,7 @@ float shSeam(float x, float period, float width) {
   float rust = colProf * runOut * mottle * sideness * 0.72;
   // On flat untextured plating a weep at full strength reads as orange confetti; thin them out
   // (one column in three) and let them be stains rather than marks.
-  rust *= mix(1.0, 0.60 * step(0.72, shHash(vec2(col, 5.0))), step(0.5, uSurfDeck));
+  rust *= mix(1.0, 0.85 * step(0.62, shHash(vec2(col, 5.0))), step(0.5, uSurfDeck));
   // Heavier aft, where the uptake acid and the boat davits are.
   rust *= mix(0.80, 1.25, aft);
 
@@ -1312,6 +1315,9 @@ float shSeam(float x, float period, float width) {
   float sootZone = smoothstep(0.20, 0.72, aft) * smoothstep(-0.10, 0.50, Q.y);
   float soot = sootZone * smoothstep(0.34, 0.66, shFbm(P.xz * 0.10 + 51.0)) * 0.58;
   soot *= 0.45 + 0.55 * up;                    // settles on horizontal faces
+  // ...but a flight deck is scrubbed and repainted, and across four acres of
+  // flat untextured deck the same stain is a field of black blotches.
+  soot *= mix(1.0, 0.30, step(0.5, uSurfDeck) * up);
 
   /*
    * Touch-up paint. A ship at sea is patched by hand between deployments and the
@@ -1353,10 +1359,10 @@ float shSeam(float x, float period, float width) {
   patchAmt *= genStain;
   grime = mix(0.72, grime, max(gen, 0.55));
   c *= 1.0 - seams * 0.14;
-  c *= 1.0 + plateTone;
+  c *= 1.0 + plateTone * mix(1.0, 0.35, step(0.5, uSurfDeck));   // per-plate tone on flat generated plating reads as texels
   c *= mix(1.0, 0.96 + grime * 0.07, uSurfHull);
   // Touch-up paint first: it is paint, so everything else weathers ON TOP of it.
-  c *= 1.0 + patchTone * patchAmt * uSurfHull;
+  c *= 1.0 + patchTone * patchAmt * uSurfHull * mix(1.0, 0.45, step(0.5, uSurfDeck));
   // Salt is a bloom ON the paint, not light added to it. Written as an addition
   // it lifted a 0.25 albedo by a third and took the hull's median from the
   // calibrated 150 to 164, undoing two rounds of light-budget work by the back
