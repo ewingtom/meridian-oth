@@ -36,9 +36,26 @@ void main() {
 
 const BLIT_FRAG = /* glsl */`
 uniform sampler2D uSky;
+uniform vec2 uTexel;
 varying vec2 vUv;
 void main() {
-  gl_FragColor = texture2D(uSky, vUv);
+  /*
+   * A 3x3 box over the half-size target, not one bilinear tap.
+   *
+   * The cloud march offsets each ray by a fraction of a step, from
+   * interleaved-gradient noise. That noise is built so that any 3x3 block of
+   * pixels holds an even spread of offsets: it is meant to be averaged over
+   * exactly that window. Stretched up bilinearly with no average it showed as
+   * what it is, a comb of short bright dashes across every cloud near the sun.
+   * Sky and cloud carry nothing a three-texel average can lose.
+   */
+  vec3 acc = vec3(0.0);
+  for (int j = -1; j <= 1; j++) {
+    for (int i = -1; i <= 1; i++) {
+      acc += texture2D(uSky, vUv + vec2(float(i), float(j)) * uTexel).rgb;
+    }
+  }
+  gl_FragColor = vec4(acc / 9.0, 1.0);
   // Background: never occlude, never write depth.
   gl_FragColor.a = 1.0;
 }
@@ -64,7 +81,7 @@ export class SkyLayerPass {
     this.material = new THREE.ShaderMaterial({
       vertexShader: BLIT_VERT,
       fragmentShader: BLIT_FRAG,
-      uniforms: { uSky: { value: this.target.texture } },
+      uniforms: { uSky: { value: this.target.texture }, uTexel: { value: new THREE.Vector2(0.5, 0.5) } },
       depthTest: false,
       depthWrite: false,
       toneMapped: false,
@@ -87,6 +104,7 @@ export class SkyLayerPass {
     if (this.target.width !== tw || this.target.height !== th) {
       this.target.setSize(tw, th);
     }
+    this.material.uniforms.uTexel.value.set(1 / tw, 1 / th);
   }
 
   /**
