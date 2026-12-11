@@ -526,3 +526,13 @@ The owner reported that fuel did not seem to go down for aircraft.
 - The bingo figure is now one method, `BlueAutonomy.bingoFor`, used by the autonomy and the readout, so the player is shown the number that is acted on. No behaviour change: `sim-determinism` is repeatable.
 
 **Found, not changed:** an engine order on an aircraft that is on a patrol or an orbit does nothing. `Unit` sets the ordered speed back to cruise every step while a patrol is running (the patrol and orbit branches near lines 478 to 496), so FLANK on the Poseidon in the test left her at 226 m/s. The above-cruise burn is therefore only reached on a waypoint leg or a strike, and was not seen in the game.
+
+### 2026-12-11, afternoon — engine orders on a patrolling aircraft
+
+The fuel entry above found that an engine order did nothing on anything flying a patrol or an orbit. The owner asked for it fixed.
+
+- **Cause:** `Unit._patrolNav` set the ordered speed to cruise on every step, so the player's order lasted one step.
+- **Fix:** the engine order is remembered on the unit (`speedOrder`), and the orbit, ladder and barrier branches fly at it when it is set. It is saved with the unit. Sending an aircraft home on bingo clears it, because bingo is reckoned at cruise.
+- **Unchanged:** a fixed-wing aircraft still cannot go below 55% of cruise, so STOP and SLOW on one settle there. Ships keeping station on the guide still take their speed from the formation.
+
+**Checked:** headless, a Poseidon on an orbit: cruise 226 m/s and 602 s of fuel in ten minutes; FLANK 252 m/s and 713 s; STOP 124 m/s and 603 s; released, back to 226 m/s. In the game through the order bar's buttons: FLANK took her from 226 to 252 m/s on the orbit and the fuel block read "burning 1.2× cruise rate" with the time left down from 5:52 to 4:57; SLOW brought her back down and the burn back to cruise.
