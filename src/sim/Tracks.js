@@ -53,6 +53,7 @@ function matAdd(a, b, out = new Float64Array(16)) {
 let _tid = 1;
 /** Start track numbering again. Called when a world is built. */
 export function resetTrackIds() { _tid = 1; }
+export const trackIds = { get: () => _tid, set: (n) => { _tid = Math.max(_tid, n | 0); } };
 
 export class Track {
   constructor(side, truth, now) {

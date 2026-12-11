@@ -7,6 +7,8 @@ import { weapon } from './weapons.db.js';
 let _uid = 1;
 /** Start unit numbering again. Called when a world is built. */
 export function resetUnitIds() { _uid = 1; }
+/** The next serial, and setting it, so a loaded watch does not hand out an id already in use. */
+export const unitIds = { get: () => _uid, set: (n) => { _uid = Math.max(_uid, n | 0); } };
 // Damage dice come from the world the unit belongs to (set when it is added). The fallback is a
 // fixed stream, never Math.random, so nothing in the simulation depends on an unseeded source.
 const _looseRng = new Rng(1);
