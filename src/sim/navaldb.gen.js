@@ -7531,7 +7531,7 @@ export const GEN_PLATFORMS = {
     "hp": 8,
     "accelTime": 20,
     "turnRate": 0.28,
-    "model": "aircraft_mh60",
+    "model": "aircraft_ka27",
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -7637,7 +7637,7 @@ export const GEN_PLATFORMS = {
     "hp": 8,
     "accelTime": 20,
     "turnRate": 0.28,
-    "model": "aircraft_mh60",
+    "model": "aircraft_ka31",
     "relay": true,
     "sensors": [
       {

@@ -530,6 +530,98 @@ export function buildSeahawk() {
   return g;
 }
 
+/**
+ * Ka-27 HELIX — Kamov's coaxial shipboard helicopter, and the Ka-31 radar picket built on it.
+ *
+ * Two three-blade rotors one above the other turning opposite ways, which is why there is no
+ * tail rotor and the tail is a short boom with twin fins: the whole aircraft fits a destroyer's
+ * hangar. Drawing it as a Seahawk lost the one thing anybody recognises it by. The Ka-31 carries
+ * a six-metre radar antenna folded flat under the belly.
+ */
+export function buildHelix({ aew = false } = {}) {
+  const g = new THREE.Group();
+  const body = fuselage([
+    [4.6, 0.20], [4.2, 0.95], [3.4, 1.30], [1.6, 1.42], [-0.6, 1.45],
+    [-2.6, 1.15], [-3.8, 0.55], [-6.8, 0.36], [-7.3, 0.12],
+  ], 20, MATS.navyGrey);
+  body.scale.set(1.08, 1.0, 1);
+  g.add(body);
+  const cabin = new THREE.Mesh(new THREE.BoxGeometry(2.9, 2.4, 5.6), MATS.navyGrey);
+  cabin.position.set(0, 0.25, 0.6);
+  g.add(cabin);
+  // A flat, steeply raked windscreen across the front of the cabin and a window down each side.
+  const screen = new THREE.Mesh(new THREE.BoxGeometry(2.6, 1.2, 0.1), MATS.canopy);
+  screen.position.set(0, 0.85, 3.65);
+  screen.rotation.x = -0.55;
+  g.add(screen);
+  for (const sgn of [1, -1]) {
+    const side = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.8, 1.4), MATS.canopy);
+    side.position.set(sgn * 1.47, 0.75, 2.6);
+    g.add(side);
+  }
+  // Engine fairing and the tall mast the two hubs stack on.
+  const cowl = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.9, 3.6), MATS.navyGrey);
+  cowl.position.set(0, 1.85, 0.3);
+  g.add(cowl);
+  const mast = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.30, 2.2, 12), MATS.bareMetal);
+  mast.position.set(0, 3.0, 0.2);
+  g.add(mast);
+  const rotorAt = (y) => {
+    const r = new THREE.Group();
+    for (let i = 0; i < 3; i++) {
+      const blade = new THREE.Mesh(new THREE.BoxGeometry(0.44, 0.09, 7.6), MATS.darkGrey);
+      blade.position.z = 3.9;
+      const arm = new THREE.Group();
+      arm.rotation.y = (i / 3) * Math.PI * 2;
+      arm.add(blade);
+      r.add(arm);
+    }
+    const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.32, 12), MATS.bareMetal);
+    r.add(hub);
+    const disc = new THREE.Mesh(new THREE.CircleGeometry(7.9, 34),
+      new THREE.MeshBasicMaterial({ color: 0x8a9298, transparent: true, opacity: 0.07, side: THREE.DoubleSide, depthWrite: false }));
+    disc.rotation.x = -Math.PI / 2;
+    r.add(disc);
+    r.position.set(0, y, 0.2);
+    g.add(r);
+    return r;
+  };
+  g.userData.rotor = rotorAt(4.0);
+  g.userData.rotor2 = rotorAt(2.6);   // turned the other way by UnitView
+
+  // Short boom, a stabiliser and a fin at each end of it.
+  const stab = wingPanel({ root: 1.1, tip: 0.9, span: 1.9, sweep: 0, dihedral: 0, thickness: 0.10, material: MATS.navyGrey });
+  stab.position.set(0, 0.55, -6.4);
+  g.add(stab);
+  g.add(mirror(stab));
+  for (const sgn of [1, -1]) {
+    const fin = finPanel({ root: 1.3, tip: 0.9, span: 1.7, sweep: 0.3, dihedral: 0, thickness: 0.09, material: MATS.navyGrey });
+    fin.position.set(sgn * 1.9, 0.0, -6.3);
+    g.add(fin);
+    // Four-wheel undercarriage, the nose pair well forward.
+    for (const z of [3.2, -1.6]) {
+      const wheel = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.36, 0.26, 12), MATS.rubber);
+      wheel.rotation.z = Math.PI / 2;
+      wheel.position.set(sgn * (z > 0 ? 0.8 : 1.7), -1.45, z);
+      g.add(wheel);
+    }
+  }
+  if (aew) {
+    // The Oko antenna, stowed flat along the belly in flight between sweeps.
+    const ant = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.25, 5.8), MATS.radome);
+    ant.position.set(0, -1.35, 0.4);
+    g.add(ant);
+  } else {
+    const dome = new THREE.Mesh(new THREE.SphereGeometry(0.75, 14, 10), MATS.radome);
+    dome.scale.set(1.3, 0.55, 1.1);
+    dome.position.set(0, -1.15, 3.3);
+    g.add(dome);
+  }
+  g.userData.wingSpan = 16;
+  g.userData.helo = true;
+  return g;
+}
+
 /** Tu-142 MEDVED — four contra-rotating turboprops and a very long reach. */
 export function buildBear() {
   const g = new THREE.Group();
@@ -810,4 +902,9 @@ export const AIRCRAFT_BUILDERS = {
   aircraft_mh60: buildSeahawk,
   aircraft_bear: buildBear,
   aircraft_backfire: buildBackfire,
+  aircraft_ka27: () => buildHelix(),
+  aircraft_ka31: () => buildHelix({ aew: true }),
 };
+
+/** Airframes that are drawn procedurally and have no glTF, so the view does not ask for one. */
+export const PROCEDURAL_ONLY = new Set(['aircraft_ka27', 'aircraft_ka31']);
