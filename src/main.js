@@ -917,7 +917,12 @@ class Game {
   }
 
   orderSpeed(frac) {
-    for (const u of this.selection) u.ordered.speed = u.cls.maxSpeed * frac;
+    for (const u of this.selection) {
+      u.ordered.speed = u.cls.maxSpeed * frac;
+      // Remembered, so a patrol or an orbit flies at the speed ordered instead
+      // of putting it back to cruise on the next step — see Unit.speedOrder.
+      u.speedOrder = u.ordered.speed;
+    }
     this.audio.ui('click');
   }
 

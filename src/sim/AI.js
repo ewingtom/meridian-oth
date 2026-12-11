@@ -649,6 +649,9 @@ export class BlueAutonomy {
     u.strikeTrack = null;
     u.waypoints.length = 0;
     u.patrol = null;
+    // Home at cruise, whatever speed she was ordered to patrol at: bingo is
+    // reckoned at cruise.
+    u.speedOrder = null;
     const home = this._homeFor(u);
     if (home) u.orderWaypoint(home.x, home.z, { speed: u.cls.cruiseSpeed, alt: u.cls.cruiseAlt });
     if (why) {

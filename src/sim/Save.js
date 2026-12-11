@@ -50,7 +50,7 @@ function saveUnit(u) {
     waypoints: (u.waypoints || []).map(w => ({ ...w })),
     patrol: u.patrol ? { ...u.patrol } : null,
     station: u.station ? { guide: u.station.guide.id, relBearing: u.station.relBearing, range: u.station.range } : null,
-    fuel: u.fuel, depthOrdered: u.depthOrdered,
+    fuel: u.fuel, depthOrdered: u.depthOrdered, speedOrder: u.speedOrder ?? null,
     homeBase: u.homeBase ? u.homeBase.id : null,
     airRole: u.airRole, loadoutId: u.loadoutId,
     rtb: !!u.rtb, flagship: !!u.flagship, hvu: !!u.hvu, neutral: !!u.neutral,
@@ -88,7 +88,7 @@ function applyUnit(u, s, byId, trackById) {
     const g = byId.get(s.station.guide);
     if (g) u.station = { guide: g, relBearing: s.station.relBearing, range: s.station.range };
   }
-  u.fuel = s.fuel; u.depthOrdered = s.depthOrdered;
+  u.fuel = s.fuel; u.depthOrdered = s.depthOrdered; u.speedOrder = s.speedOrder ?? null;
   u.homeBase = s.homeBase ? byId.get(s.homeBase) || null : null;
   u.airRole = s.airRole; u.loadoutId = s.loadoutId;
   u.rtb = s.rtb; u.flagship = s.flagship; u.lane = s.lane;
