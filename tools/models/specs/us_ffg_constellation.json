@@ -1,0 +1,65 @@
+{
+  "name": "FFG_CONSTELLATION",
+  "class": "Constellation class (FFG-62)",
+  "basis": "Dimensions and fit from the database entry US_FFG_CONSTELLATION (151.2 x 19.8 m; draught not published, 5.5 m hull draught assumed from the FREMM parent; Mk 110 57 mm forward, 32-cell Mk 41 VLS, 16 NSM amidships, 21-cell Mk 49 RAM on the hangar, three fixed SPY-6(V)3 faces, SPS-73, CAPTAS-4 through the transom). No ship has been launched, so the bow-to-stern layout is from memory of the published Navy / Fincantieri design renderings and the station estimates in the database's visual notes (gun about 12% from the bow, VLS 18-22%, bridge front 28%, mast 35%, funnel 50-55%, hangar 65-82%, flight deck the last 18%); nothing was measured from a drawing, and heights are estimates. Recognition features: FREMM hull with a raked stem, sheered forecastle inside a solid bulwark, a knuckle with the topsides canted inward above it and carried on up by a full-beam slab-sided superstructure; small faceted 57 mm house; VLS on a raised step directly ahead of the bridge; full-width bridge with SEWIP sponsons on its sides; faceted pyramid array house over the bridge with one SPY-6 face forward and one on each after quarter, and a slim enclosed topmast with yards and a pole above it; NSM canisters firing athwartships in the gap between mast and funnel, over the boat bays in the side; one big faceted funnel amidships; short after mast and satcom domes; long hangar with RAM on the after end of its roof and two doors; flight deck and a flat transom with the sonar door.",
+  "hull": {
+    "L": 151.2, "B": 19.8, "T": 5.5,
+    "deck": [[0, 6.8], [0.55, 6.8], [0.72, 7.4], [0.86, 8.6], [1.0, 11.4]],
+    "beam": { "transom": 0.86, "max_from": 0.2, "max_to": 0.58, "stern_pow": 2.0, "bow_pow": 2.0 },
+    "flare": 0.34, "tumblehome": 0.03, "knuckle": [3.8, 0.75],
+    "rake_bow": 10.5, "rake_stern": 1.0, "boot": 0.8
+  },
+  "blocks": [
+    { "id": "vls_step", "t": [0.725, 0.812], "w": 16.4, "w_f": 12.4, "w_top": 15.4, "h": 2.6, "rake_f": 1.2, "walk": true },
+    { "id": "main", "t": [0.185, 0.58], "w": 19.2, "w_top": 18.1, "h": 5.8, "rake_a": 0.3, "walk": true,
+      "doors": [{ "face": "aft", "w": 5.6, "h": 5.0, "y": -3.4, "z": 0 }, { "face": "aft", "w": 5.6, "h": 5.0, "y": 3.4, "z": 0 }] },
+    { "id": "fwd", "t": [0.58, 0.725], "w": 19.2, "w_f": 16.9, "w_top": 18.1, "h": 5.8, "rake_f": 1.4, "walk": true },
+    { "id": "bridge", "t": [0.622, 0.715], "on": "fwd", "w": 17.4, "w_f": 15.8, "w_top": 16.4, "h": 3.0, "rake_f": 0.8, "rake_a": 0.3,
+      "windows": { "at": 0.6, "h": 1.1, "len": 6.0 } },
+    { "id": "mast", "t": [0.628, 0.700], "on": "bridge", "w": 11.5, "w_top": 7.6, "h": 7.0, "rake_f": 2.4, "rake_a": 1.95, "chamfer": 2.2 },
+    { "id": "funnel_base", "t": [0.405, 0.495], "on": "main", "w": 13.0, "w_top": 12.0, "h": 2.8, "rake_f": 0.5, "rake_a": 0.3 },
+    { "id": "aft_house", "t": [0.348, 0.405], "on": "main", "w": 11.0, "w_top": 10.0, "h": 2.4, "rake_a": 0.5 }
+  ],
+  "fittings": [
+    { "type": "bulwark", "t": [0.825, 1.0], "h": 1.2, "h_aft": 0.3 },
+    { "type": "gun", "t": 0.875, "w": 3.0, "l": 4.2, "h": 2.2, "taper": 0.5, "cal": 0.08, "barrel": 4.0, "elev": 5 },
+    { "type": "vls", "t": 0.772, "on": "vls_step", "rows": 4, "cols": 8, "cell": 0.8, "gap": 0.14, "group": 4, "group_gap": 0.6, "raise": 0.15 },
+
+    { "type": "box", "t": 0.646, "on": "fwd", "lift": -1.0, "y": 8.3, "mirror": true, "l": 3.4, "w": 1.5, "h": 3.6, "w_top": 0.9, "rake_f": 0.6, "rake_a": 0.6 },
+    { "type": "array_face", "t": 0.646, "on": "fwd", "lift": 0.6, "y": 8.86, "mirror": true, "yaw": 90, "w": 1.5, "h": 1.4, "tilt": 4.8 },
+    { "type": "ball", "t": 0.708, "on": "bridge", "r": 0.45, "ped": 0.9 },
+    { "type": "radar_bar", "t": 0.705, "on": "bridge", "y": 4.5, "mirror": true, "w": 1.8, "ped": 0.9 },
+
+    { "type": "array_face", "t": 0.69079, "on": "bridge", "lift": 2.66, "w": 2.8, "h": 2.8, "tilt": 18.9, "cut": 0.4 },
+    { "type": "array_face", "t": 0.64276, "on": "bridge", "lift": 2.66, "y": 3.519, "mirror": true, "yaw": 135, "w": 2.8, "h": 2.8, "tilt": 21.5, "cut": 0.4 },
+
+    { "type": "tower", "t": 0.6625, "on": "mast", "h": 6.5, "w": 2.2, "l": 2.8, "taper": 0.5, "platforms": [[0.3, 0.7], [0.72, 0.4]], "yards": [[0.5, 8.0], [0.85, 5.0]], "pole": 4.0 },
+    { "type": "radar_bar", "t": 0.673, "on": "mast", "lift": 2.2, "w": 2.2, "ped": 0.5 },
+    { "type": "ball", "t": 0.652, "on": "mast", "y": 2.4, "mirror": true, "r": 0.5, "ped": 0.6 },
+
+    { "type": "tubes", "t": 0.573, "on": "main", "y": -1.75, "n": 4, "rows": 2, "r": 0.4, "len": 3.95, "elev": 25, "yaw": 90, "boxed": true, "lift0": 0.9 },
+    { "type": "tubes", "t": 0.533, "on": "main", "y": 1.75, "n": 4, "rows": 2, "r": 0.4, "len": 3.95, "elev": 25, "yaw": -90, "boxed": true, "lift0": 0.9 },
+    { "type": "rafts", "t": 0.553, "on": "main", "y": 7.6, "mirror": true, "n": 4 },
+
+    { "type": "box", "t": 0.535, "z": 7.3, "y": 9.56, "mirror": true, "roll": 5.4, "l": 9.0, "w": 0.12, "h": 2.7, "mat": "DarkMetal" },
+    { "type": "box", "t": 0.44, "z": 7.3, "y": 9.56, "mirror": true, "roll": 5.4, "l": 7.0, "w": 0.12, "h": 2.7, "mat": "DarkMetal" },
+
+    { "type": "funnel", "t": 0.45, "on": "funnel_base", "l": 10.5, "w": 7.6, "h": 5.6, "rake": 0.6, "taper": 0.72, "cap": 0.4, "uptakes": [-1.6, 1.6] },
+
+    { "type": "tower", "t": 0.378, "on": "aft_house", "h": 5.0, "w": 3.0, "l": 3.0, "taper": 0.55, "platforms": [[0.6, 0.4]], "yards": [[0.8, 5.0]], "pole": 4.5 },
+    { "type": "ball", "t": 0.372, "on": "main", "y": 7.0, "mirror": true, "r": 1.1, "ped": 1.2 },
+    { "type": "whips", "t": 0.30, "on": "main", "y": 8.0, "mirror": true, "n": 2, "h": 8, "gap": 4.0 },
+    { "type": "tubes", "t": 0.262, "on": "main", "y": 7.4, "mirror": true, "n": 6, "rows": 1, "r": 0.1, "len": 1.3, "elev": 45, "yaw": 90, "cradle": false, "lift0": 0.5 },
+    { "type": "box", "t": 0.262, "on": "main", "y": 7.2, "mirror": true, "l": 1.6, "w": 1.0, "h": 0.5 },
+    { "type": "ciws", "style": "ram", "cells": 21, "t": 0.215, "on": "main", "yaw": 180 },
+
+    { "type": "helipad", "t": 0.095, "r": 6.0 },
+    { "type": "net", "t": -0.0066, "y": 8.14, "z": 6.80, "mirror": true, "l": 7.07, "h": 0.35, "yaw": 4.4 },
+    { "type": "net", "t": 0.0400, "y": 8.68, "z": 6.80, "mirror": true, "l": 7.28, "h": 0.35, "yaw": 3.2 },
+    { "type": "net", "t": 0.0881, "y": 9.08, "z": 6.80, "mirror": true, "l": 7.10, "h": 0.35, "yaw": 2.1 },
+    { "type": "net", "t": 0.1350, "y": 9.34, "z": 6.80, "mirror": true, "l": 7.26, "h": 0.35, "yaw": 1.0 },
+    { "type": "box", "t": -0.0023, "z": 2.4, "pitch": 8.4, "l": 0.16, "w": 5.0, "h": 2.6, "mat": "DarkMetal" },
+    { "type": "pole", "t": 0.992, "h": 3.0, "r": 0.08 },
+    { "type": "pole", "t": 0.004, "h": 3.0, "r": 0.08 }
+  ]
+}
