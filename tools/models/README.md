@@ -100,6 +100,8 @@ shutters: `[{ "face": "aft", "w": 6, "h": 5, "y": -3.3, "z": 0 }]`.
 | `box`, `cyl` | plain shapes for anything else | `l w h` / `p0 p1 r`; `mat` |
 | `boat`, `rafts`, `crane` | boats under davits, life-raft canisters, crane | |
 | `helipad`, `stripe`, `net` | deck markings, deck-edge rail | `r` / `l w` |
+| `aircraft` | one parked aircraft | `style`: `jet`, `jet_folded`, `helo`, `e2`; `yaw` |
+| `airwing` | a deck load of parked aircraft | `on`, `spots`: `[[t, y, yaw, style], ...]` |
 
 ## Submarines
 

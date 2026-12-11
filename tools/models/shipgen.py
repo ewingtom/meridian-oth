@@ -474,6 +474,13 @@ class Ship:
             fn = getattr(self, 'fit_' + kind, None)
             if kind == 'bulwark':
                 self.fit_bulwark(f); continue
+            if kind == 'airwing':
+                # Parked aircraft: "spots": [[t, y, yaw, style?], ...] on the deck named by "on".
+                for sp in f.get('spots', []):
+                    g = dict(f); g['t'] = sp[0]; g['style'] = sp[3] if len(sp) > 3 else f.get('style', 'jet')
+                    fr = self.frame(sp[0], sp[1], self.base_z(g), yaw=sp[2] if len(sp) > 2 else 0.0)
+                    self.fit_aircraft(fr, g, 1)
+                continue
             if not fn:
                 print('shipgen: unknown fitting', kind); continue
             ys = [f.get('y', 0.0)]
@@ -897,6 +904,60 @@ class Ship:
         ln = f.get('len', r * 2.6)
         self.box(fr, -ln / 2, ln / 2, -0.14, 0.14, 0.03, 0.045, 'Mark_White')
         self.box(fr, -0.14, 0.14, -r * 1.05, r * 1.05, 0.03, 0.045, 'Mark_White')
+
+    def _slab(self, fr, pts, c0, c1, mat):
+        """Extrude a plan polygon [(a, b), ...] between heights c0 and c1 (each point may carry its own lift)."""
+        lo = [self.bm.verts.new(fr(p[0], p[1], c0 + (p[2] if len(p) > 2 else 0))) for p in pts]
+        hi = [self.bm.verts.new(fr(p[0], p[1], c1 + (p[2] if len(p) > 2 else 0))) for p in pts]
+        n = len(pts)
+        for i in range(n):
+            j = (i + 1) % n
+            self.face((lo[i], lo[j], hi[j], hi[i]), mat)
+        self.face(hi, mat)
+        self.face(list(reversed(lo)), mat)
+
+    def fit_aircraft(self, fr, f, side):
+        """A parked aircraft, low-poly: enough to read as a strike fighter or a helicopter from the masthead.
+        style 'jet' (wings spread), 'jet_folded' (outer panels up), 'helo' (blades folded aft), 'e2' (rotodome)."""
+        style = f.get('style', 'jet')
+        skin = f.get('mat', 'Radome')
+        if style == 'helo':
+            self._slab(fr, [(-2.6, -1.05), (3.6, -1.05), (5.2, -0.45), (5.2, 0.45), (3.6, 1.05), (-2.6, 1.05)], 0.7, 2.7, skin)
+            self._slab(fr, [(-9.6, -0.22), (-2.6, -0.5), (-2.6, 0.5), (-9.6, 0.22)], 1.7, 2.5, skin)
+            self.box(fr, -10.2, -9.2, -0.12, 0.12, 2.3, 4.4, skin)                     # tail pylon
+            self.box(fr, 3.4, 5.0, -0.8, 0.8, 1.9, 2.5, 'Glass')
+            self.box(fr, -0.6, 1.4, -0.6, 0.6, 2.7, 3.4, 'DarkMetal')                   # rotor head
+            for b in (-0.75, -0.25, 0.25, 0.75):                                        # four blades folded aft
+                self.box(fr, -8.6, 0.4, b - 0.14, b + 0.14, 3.35, 3.45, 'DarkMetal')
+            return
+        if style == 'e2':
+            self._slab(fr, [(-8.2, -0.5), (-6.5, -1.0), (5.0, -1.0), (8.4, -0.35), (8.4, 0.35), (5.0, 1.0), (-6.5, 1.0), (-8.2, 0.5)], 1.3, 3.3, skin)
+            self.box(fr, -0.2, 2.6, -12.2, 12.2, 3.3, 3.6, skin)                        # straight wing
+            for b in (-3.6, 3.6):
+                self.box(fr, -0.6, 4.6, b - 0.7, b + 0.7, 2.6, 3.6, skin)               # nacelles
+            self.cyl(fr, (-2.2, 0, 3.4), (-2.2, 0, 4.7), 0.5, n=6, mat=skin)
+            self.cyl(fr, (-2.2, 0, 4.7), (-2.2, 0, 5.3), 3.7, n=18, mat='DarkMetal')    # rotodome
+            self.box(fr, -8.6, -7.0, -4.0, 4.0, 3.0, 3.2, skin)
+            for b in (-4.0, -1.4, 1.4, 4.0):
+                self.box(fr, -8.6, -7.2, b - 0.08, b + 0.08, 3.2, 4.9, skin)
+            return
+        # a twin-tailed strike fighter, about 17 m by 12 m
+        self._slab(fr, [(-8.3, -1.25), (4.4, -1.25), (5.6, -0.8), (5.6, 0.8), (4.4, 1.25), (-8.3, 1.25)], 1.1, 2.5, skin)
+        self._slab(fr, [(5.6, -0.8), (9.0, -0.18), (9.0, 0.18), (5.6, 0.8)], 1.35, 2.3, skin)             # nose
+        self.box(fr, 3.0, 5.9, -0.5, 0.5, 2.5, 3.05, 'Glass')                                           # canopy
+        self.box(fr, -9.0, -8.3, -1.1, 1.1, 1.3, 2.3, 'DarkMetal')                                      # nozzles
+        folded = style == 'jet_folded'
+        for sg in (-1, 1):
+            # leading-edge extension and inner wing
+            self._slab(fr, [(5.0, sg * 0.9), (1.2, sg * 2.0), (-3.4, sg * 2.0), (-3.4, sg * 0.9)], 2.05, 2.25, skin)
+            self._slab(fr, [(1.2, sg * 2.0), (-0.4, sg * 4.3), (-3.6, sg * 4.3), (-3.4, sg * 2.0)], 2.05, 2.25, skin)
+            if folded:
+                self._slab(fr, [(-0.4, sg * 4.3, 0), (-1.3, sg * 4.5, 2.2), (-3.5, sg * 4.5, 2.2), (-3.6, sg * 4.3, 0)], 2.05, 2.25, skin)
+            else:
+                self._slab(fr, [(-0.4, sg * 4.3), (-1.5, sg * 6.1), (-3.5, sg * 6.1), (-3.6, sg * 4.3)], 2.05, 2.25, skin)
+            # stabilator, and a fin canted outboard
+            self._slab(fr, [(-5.6, sg * 1.2), (-7.4, sg * 3.6), (-9.0, sg * 3.6), (-8.4, sg * 1.2)], 1.9, 2.05, skin)
+            self._slab(fr, [(-4.2, sg * 0.95, 0), (-6.6, sg * 1.75, 2.9), (-8.0, sg * 1.75, 2.9), (-7.8, sg * 0.95, 0)], 2.4, 2.52, skin)
 
     def fit_stripe(self, fr, f, side):
         self.box(fr, 0, f.get('l', 10.0), -f.get('w', 0.3) / 2, f.get('w', 0.3) / 2, 0.03, 0.05, f.get('mat', 'Mark_White'))
