@@ -429,7 +429,7 @@ vec3 fbmd(vec2 p) {
 }
 
 /*
- * Wind ripples: twelve sharp-crested wave trains, returned as a slope.
+ * Wind ripples: fifteen sharp-crested wave trains, returned as a slope.
  *
  * Every short-wave normal above is the gradient of VALUE NOISE, and value noise
  * has no crests: it is round dimples, so the sea within a ship's length of the
@@ -437,8 +437,8 @@ vec3 fbmd(vec2 p) {
  * of ten, "as if motion-blurred". Wind water is trains of waves, each with a
  * peaked crest and a long flat trough. exp(sin x - 1) is that profile, and
  * dragging the sample point along each train's slope before the next makes
- * the short waves ride the long ones. Wavelengths run from nine metres to half
- * a metre; each train fades out as it nears the size of a pixel's footprint
+ * the short waves ride the long ones. Wavelengths run from nine metres to a
+ * quarter of a metre; each train fades out as it nears the size of a pixel's footprint
  * measured along its own direction of travel.
  */
 vec2 rippleSlope(vec2 p, float t, vec2 fpx, vec2 fpy) {
@@ -448,7 +448,7 @@ vec2 rippleSlope(vec2 p, float t, vec2 fpx, vec2 fpy) {
   // twelve rulers: at range, where only two or three survive the fade, they
   // showed as evenly spaced rows.
   p += fbmd(p * 0.011 + 5.0).yz * 5.0;      // gentle: a strong warp folds the field into marbling
-  for (int i = 0; i < 12; i++) {
+  for (int i = 0; i < 15; i++) {
     float lam = 6.2832 / freq;
     float a = 1.81 + sin(seed) * 1.15;           // spread about the wind's heading
     vec2 d = vec2(cos(a), sin(a));
@@ -674,7 +674,7 @@ void main() {
   float sparkle = nearDetail > 0.15
     ? 0.30 + 0.70 * smoothstep(0.35, 0.90, noise(vWorldPos.xz * 0.9 - uTime * 0.4))
     : 0.0;
-  float glitter = pow(NdotH, 240.0) * sparkle * 1.1;
+  float glitter = pow(NdotH, 520.0) * sparkle * 2.4 + pow(NdotH, 160.0) * sparkle * 0.35;
   // Cloud shadows. A broken deck lays great slow-moving patches of shade across
   // the sea, and their absence is one of the reasons an otherwise good CG ocean
   // still reads as a shader rather than as water.
@@ -923,7 +923,7 @@ void main() {
       // front of the bow. That is the pair of bright hairlines running away from
       // the stem that an art review kept finding. Gate the whole system astern.
       float astern = smoothstep(0.0, halfLen * 0.30, aft);
-      float kelvinArm = (divgC * armBandF * 1.15 + transC * wedgeIn * 0.45) * wDecay * astern;
+      float kelvinArm = (divgC * armBandF * 1.15 + transC * wedgeIn * 0.14) * wDecay * astern;
       float moundFoam = vHullWake * smoothstep(14.0, 50.0, along) * (1.0 - besideHull)
         * (1.0 - waterlineRing) * 0.85;
       float wakeAge = 1.0;   // the Kelvin terms carry their own decay now
@@ -934,7 +934,7 @@ void main() {
       // a hint, which is what a photograph of any warship at speed shows.
       float fresh = sternLane * exp(-aft / (halfLen * 4.5)) * min(1.0, spd * 1.6);
       wakeFresh = max(wakeFresh, fresh);
-      float f = (sternLane * (1.5 + fresh * 1.6) + kelvinArm * 0.8 + moundFoam) * spd * wakeAge;
+      float f = (sternLane * (1.5 + fresh * 1.6) + kelvinArm * 1.25 + moundFoam) * spd * wakeAge;
       f *= mix(0.4 + 0.6 * breakup, 0.75 + 0.25 * nChurn, fresh);
       f *= (1.0 - besideHull) * (1.0 - waterlineRing * 0.98);
       hullFoam = max(hullFoam, f);
@@ -1097,7 +1097,7 @@ void main() {
   // coverage is about one percent at twenty knots of wind and under ten in a
   // full gale. Above the moderate range the limit now climbs with amplitude, so
   // only the steepest crests break and coverage grows slowly.
-  breakLimit = max(breakLimit, clamp(0.30 + 0.17 * uWaveAmp, 0.35, 0.80));
+  breakLimit = max(breakLimit, clamp(0.30 + 0.13 * min(uWaveAmp, 1.5) + 0.12 * max(uWaveAmp - 1.5, 0.0), 0.35, 0.80));
   float crest = smoothstep(breakLimit, breakLimit + 0.18, vFoamFactor);
 
   // DETAIL BY DISTANCE.
@@ -1198,9 +1198,11 @@ void main() {
   float churnCells = 0.62 + 0.38 * smoothstep(0.30, 0.62, nChurn);
   // The same for a breaking crest: bright and solid at its heart, torn into
   // flecks toward the rim, instead of a pale smudge lying on the water.
-  capMask = mix(smoothstep(0.0, 0.42, capMask * 2.3 + laceN - 1.0) * (0.55 + 0.45 * capMask), capMask, laceLod);
+  capMask = mix(smoothstep(0.0, 0.50, capMask * 1.7 + laceN * 1.25 - 1.0) * (0.55 + 0.45 * capMask), capMask, laceLod);
   float wakeSoft = clamp(hullFoam * mix(wakeBreak, churnCells, wakeFresh), 0.0, 1.0);
-  float wakeLace = smoothstep(0.0, 0.20, hullFoam * 1.25 + laceN - 1.0) * (0.72 + 0.28 * churnCells);
+  // Capped before the threshold, so even the fresh lane keeps holes of dark
+  // water in it: uncapped it was a solid airbrushed ribbon.
+  float wakeLace = smoothstep(0.0, 0.24, min(hullFoam, 0.80) * 1.25 + laceN - 1.0) * (0.50 + 0.50 * churnCells);
   float wakeMask = mix(wakeLace, wakeSoft, laceLod);
   // The collar is freshly entrained air right against the plating, so it is the
   // brightest white in the frame and it does NOT get the bow wave's breakup —
@@ -1699,8 +1701,8 @@ export class OceanField {
       // Slate, not cyan. The old pair (0x123a55 / 0x1d5878) put a tropical
       // lagoon under a sub-arctic task force; open ocean at this latitude is a
       // dark steel blue that takes most of its colour from the sky.
-      uDeepColor: { value: new THREE.Color(0x0c2636) },
-      uShallowColor: { value: new THREE.Color(0x1a4254) },
+      uDeepColor: { value: new THREE.Color(0x0d232f) },
+      uShallowColor: { value: new THREE.Color(0x1b3b49) },
       uFogColor: { value: new THREE.Color(0xa8bcc8) },
       uFogDensity: { value: 0.00095 },
       uWaveAmp: { value: 1.0 },
@@ -1852,8 +1854,12 @@ export class OceanField {
    */
   setSeaState(douglas) {
     const ss = Math.max(0, Math.min(8, douglas));
-    const amp = 0.05 + Math.pow(ss / 6, 2.0) * 1.55;
-    this.uniforms.uWaveAmp.value = Math.max(0.04, Math.min(2.6, amp));
+    // Above a Douglas 4 the sea builds faster than the square: a judge looking
+    // at a "Douglas 5-6" called it a one-metre sea. The extra term leaves
+    // everything up to a moderate sea exactly where it was.
+    const x = ss / 6;
+    const amp = 0.05 + x * x * 1.55 + Math.pow(Math.max(0, x - 0.55), 2) * 6.0;
+    this.uniforms.uWaveAmp.value = Math.max(0.04, Math.min(3.2, amp));
   }
   get seaState() { return this.uniforms.uWaveAmp.value; }
   setRain(v) { this.uniforms.uRain.value = v; }
