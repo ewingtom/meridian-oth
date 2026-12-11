@@ -4,6 +4,7 @@ import { weapon } from './weapons.db.js';
 let _oid = 1;
 /** Start weapon numbering again. Called when a world is built, so the same sortie numbers alike. */
 export function resetOrdnanceIds() { _oid = 1; }
+export const ordnanceIds = { get: () => _oid, set: (n) => { _oid = Math.max(_oid, n | 0); } };
 
 /*
  * In-flight ordnance.

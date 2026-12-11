@@ -408,8 +408,8 @@ plat('RU_FTR_MIG29K', 'FIGHTER', 'aircraft_fa18', { strike: true, loadout: 'ASUW
     trimWhy: 'four is the stated maximum; the entry itself says a deck-launched load is more likely two missiles plus tanks' }] });
 plat('RU_FTR_MIG31', 'FIGHTER', 'aircraft_fa18', { loadout: 'INTERCEPT_BM' });
 plat('RU_AEW_A50U', 'AEW', 'aircraft_e2d', { relay: true });
-plat('RU_HELO_KA27', 'HELO', 'aircraft_mh60', { helo: true, deckLoads: [{ load: 'ASW_DIP_TORPEDO' }] });
-plat('RU_HELO_KA31', 'HELO', 'aircraft_mh60', { helo: true, relay: true,
+plat('RU_HELO_KA27', 'HELO', 'aircraft_ka27', { helo: true, deckLoads: [{ load: 'ASW_DIP_TORPEDO' }] });
+plat('RU_HELO_KA31', 'HELO', 'aircraft_ka31', { helo: true, relay: true,
   deckLoads: [{ load: 'AEW', role: 'AEW', name: 'Radar picket', bare: 'a radar picket carries no stores; the entry lists no load-outs' }] });
 
 // China — surface

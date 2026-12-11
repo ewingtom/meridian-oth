@@ -7,6 +7,8 @@ import { weapon } from './weapons.db.js';
 let _uid = 1;
 /** Start unit numbering again. Called when a world is built. */
 export function resetUnitIds() { _uid = 1; }
+/** The next serial, and setting it, so a loaded watch does not hand out an id already in use. */
+export const unitIds = { get: () => _uid, set: (n) => { _uid = Math.max(_uid, n | 0); } };
 // Damage dice come from the world the unit belongs to (set when it is added). The fallback is a
 // fixed stream, never Math.random, so nothing in the simulation depends on an unseeded source.
 const _looseRng = new Rng(1);
@@ -420,7 +422,11 @@ export class Unit {
       const dx = this.dip.x - this.x, dz = this.dip.z - this.z;
       const r = Math.hypot(dx, dz);
       if (r > 60) this.ordered.heading = Math.atan2(dx, dz);
-      this.ordered.alt = r < 900 ? 20 : (this.cls.cruiseAlt || 600);
+      // Low between dips: a hop of a few miles flown at cruise height spent most of the time on the
+      // way down (eight metres a second from 3,500 m is seven minutes), so the sonar was in the
+      // water for a third of the sortie. Only a long transit climbs.
+      const cruise = this.cls.cruiseAlt || 600;
+      this.ordered.alt = r < 900 ? 20 : r < 30000 ? Math.min(150, cruise) : cruise;
       this.ordered.speed = r < 200 ? 0 : Math.min(this.maxSpeedNow, r / 10);
       return;
     }

@@ -26,6 +26,7 @@ import { weapon } from './weapons.db.js';
 let _sigN = 0;
 /** Start signal numbering again. Called when a world is built. */
 export function resetSignalIds() { _sigN = 0; }
+export const signalIds = { get: () => _sigN, set: (n) => { _sigN = Math.max(_sigN, n | 0); } };
 
 export class Signal {
   constructor(o) {

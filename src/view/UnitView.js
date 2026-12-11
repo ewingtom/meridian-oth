@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { applySubWater } from '../core/Underwater.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { AIRCRAFT_BUILDERS, MATS } from './models.js';
+import { AIRCRAFT_BUILDERS, MATS, PROCEDURAL_ONLY } from './models.js';
 import { PLATFORMS } from '../sim/platforms.db.js';
 import { getSharedMicroDetailMaps, getSharedHullTextures, getSharedWakeFoamTexture } from '../utils/ProceduralTextures.js';
 import { TrailRibbon } from '../utils/TrailRibbon.js';
@@ -43,7 +43,7 @@ const _prepared = new Map();
  * generated database and a hand-written P-8 go through the same path. A class
  * with no modelled airframe falls back to the procedural build.
  */
-const airModel = (cls) => (cls && cls.air && cls.model) ? cls.model : null;
+const airModel = (cls) => (cls && cls.air && cls.model && !PROCEDURAL_ONLY.has(cls.model)) ? cls.model : null;
 /**
  * Warm the model cache for everything a scenario actually contains.
  *
@@ -722,6 +722,7 @@ export class UnitView {
     this.group.add(g);
     this.spin = g.userData.props || [];
     this.rotor = g.userData.rotor || null;
+    this.rotor2 = g.userData.rotor2 || null;
     this.tailRotor = g.userData.tailRotor || null;
     this.rotodome = g.userData.rotodome || null;
     this.ready = true;
@@ -1501,6 +1502,7 @@ float shSeam(float x, float period, float width) {
       const spin = dt * 44;
       for (const p of this.spin) p.rotation.z += p.userData.reverse ? -spin : spin;
       if (this.rotor) this.rotor.rotation.y += dt * 34;
+      if (this.rotor2) this.rotor2.rotation.y -= dt * 34;   // a coaxial pair turns opposite ways
       if (this.tailRotor) this.tailRotor.rotation.x += dt * 52;
       if (this.rotodome) this.rotodome.rotation.y += dt * 0.63;
       // Gear comes up once she is off the deck and goes down on the way back in.

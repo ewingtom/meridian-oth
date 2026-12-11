@@ -1,6 +1,9 @@
 import { buildScenario, Mission } from './Scenario.js';
-import { Track } from './Tracks.js';
-import { GENERATORS, Signal } from './Signals.js';
+import { Track, trackIds } from './Tracks.js';
+import { GENERATORS, Signal, signalIds } from './Signals.js';
+import { unitIds } from './Unit.js';
+import { REGIMES } from './Weather.js';
+import { ordnanceIds } from './Ordnance.js';
 
 /**
  * Saving and loading a watch.
@@ -49,11 +52,24 @@ function saveUnit(u) {
     ordered: { ...u.ordered },
     waypoints: (u.waypoints || []).map(w => ({ ...w })),
     patrol: u.patrol ? { ...u.patrol } : null,
+    // A helicopter's dipping datum. Not saved before, so a helicopter hovering with its sonar down
+    // flew off its datum on load, the player's as much as the opposing commander's.
+    dip: u.dip ? { ...u.dip } : null, dipN: u._dipN || 0, dwellSince: u._dwellSince ?? null,
     station: u.station ? { guide: u.station.guide.id, relBearing: u.station.relBearing, range: u.station.range } : null,
     fuel: u.fuel, depthOrdered: u.depthOrdered, speedOrder: u.speedOrder ?? null,
     homeBase: u.homeBase ? u.homeBase.id : null,
     airRole: u.airRole, loadoutId: u.loadoutId,
-    rtb: !!u.rtb, redRtb: !!u._rtb, committed: !!u._committed, flagship: !!u.flagship, hvu: !!u.hvu, neutral: !!u.neutral,
+    rtb: !!u.rtb, redRtb: !!u._rtb, committed: !!u._committed, flagship: !!u.flagship,
+    // Timers the commanders and the air defence keep on a unit. Without them a loaded watch let a
+    // submarine shoot again at once, a ship re-engage a target its rounds were already flying at,
+    // and an aircraft's decisions fall a review later than they would have.
+    timers: {
+      wasRadiating: !!u._wasRadiating, dippingUntil: u.dippingUntil || 0,
+      lastShot: u._lastShot ?? null, lastTorp: u._lastTorp ?? null, sprint: !!u._sprint,
+      ingressAt: u._ingressAt ?? null, lastAsw: u._lastAsw ?? null, lastDecoy: u._lastDecoy ?? null,
+      samCooldown: u._samCooldown ? { ...u._samCooldown } : null,
+      samAssign: u._samAssign ? [...u._samAssign.entries()].map(([k, v]) => [k, { ...v }]) : null,
+    }, hvu: !!u.hvu, neutral: !!u.neutral,
     lane: u.lane, radiating: !!u.radiating,
     strikeTrack: u.strikeTrack ? u.strikeTrack.id : null,
     // A strike aircraft holding for its package, and a rescue helicopter's time on scene.
@@ -83,6 +99,9 @@ function applyUnit(u, s, byId, trackById) {
   u.waypoints.length = 0;
   for (const w of s.waypoints) u.waypoints.push({ ...w });
   u.patrol = s.patrol ? { ...s.patrol } : null;
+  u.dip = s.dip ? { ...s.dip } : null;
+  if (s.dipN) u._dipN = s.dipN;
+  if (s.dwellSince != null) u._dwellSince = s.dwellSince;
   u.station = null;
   if (s.station) {
     const g = byId.get(s.station.guide);
@@ -94,6 +113,14 @@ function applyUnit(u, s, byId, trackById) {
   u.rtb = s.rtb; u.flagship = s.flagship; u.lane = s.lane;
   // The opposing commander's aircraft: going home, and already sent at a target.
   u._rtb = !!s.redRtb; u._committed = !!s.committed;
+  const tm = s.timers || {};
+  u._wasRadiating = !!tm.wasRadiating; u.dippingUntil = tm.dippingUntil || 0;
+  for (const [k, f] of [['lastShot', '_lastShot'], ['lastTorp', '_lastTorp'], ['ingressAt', '_ingressAt'], ['lastAsw', '_lastAsw'], ['lastDecoy', '_lastDecoy']]) {
+    if (tm[k] != null) u[f] = tm[k];
+  }
+  if (tm.sprint) u._sprint = true;
+  if (tm.samCooldown) u._samCooldown = { ...tm.samCooldown };
+  if (tm.samAssign) u._samAssign = new Map(tm.samAssign.map(([k, v]) => [k, { ...v }]));
   u.strikeTrack = s.strikeTrack ? trackById.get(s.strikeTrack) || null : null;
   u._holdSince = s.holdSince ?? null; u._holding = !!s.holding; u._sarHomeAt = s.sarHomeAt ?? null;
   u._shoulderUntil = s.shoulderUntil ?? null; u._sarUntil = s.sarUntil ?? null; u._prosecuting = s.prosecuting ?? null; u._rasUntil = s.rasUntil ?? null;
@@ -117,6 +144,11 @@ const TRACK_SCALARS = [
   'identityLocked', 'fingerprint', 'linked', 'linkAge', 'threat', 'lostAt',
   'faded', 'strength', 'newFlag', 'speedEst', 'courseEst', 'everWeaponsQuality',
   'assigned', 'silentSince',
+  // The sustained-speed average the opposing commander classifies a formation by.
+  '_spdHist',
+  // Own-force reports and the one-off identification marks: when a silent consort last reported
+  // (its ellipse grows from then), and whether a profile or a visual has already been taken.
+  'own', 'lastReport', 'isarProfile', 'visualId',
   // Without this a restored track has measured === undefined, _refresh()
   // forces tq to 0, and any round in flight on a coasting track silently
   // loses its midcourse updates at the TQ3 gate in Ordnance.js.
@@ -130,7 +162,7 @@ function saveTrack(t) {
   o.label = t.label;
   o.emitters = [...t.emitters];
   o.engagedBy = [...t.engagedBy];
-  o.contributors = [...t.contributors.entries()].map(([id, v]) => [id, { t: v.t, kind: v.kind }]);
+  o.contributors = [...t.contributors.entries()].map(([id, v]) => [id, { t: v.t, kind: v.kind, link: !!v.link }]);   // link: whether it reached the track over the data link
   o.bearingCuts = t.bearingCuts.map(c => ({ ...c }));
   return o;
 }
@@ -159,6 +191,11 @@ export function serialise(game) {
       truth: o.truth ? o.truth.id : null,
       track: o.track ? o.track.id : null,
       vlt: o.vlt, vSpd: o.vSpd, vPitch: o.vPitch,
+      // The coordinated time on top a salvo throttles to, the midcourse-update clock, and what the
+      // seeker expects to find. Without them a loaded salvo flew at full speed and arrived ragged,
+      // and a discriminating seeker had nothing to compare a return against.
+      timeOnTop: o.timeOnTop ?? null, lastMidcourse: o.lastMidcourse || 0, midcourseUpdates: o.midcourseUpdates || 0,
+      launchTime: o.launchTime || 0, tqAtLaunch: o.tqAtLaunch ?? 0, expectRcs: o.expectRcs ?? null,
     })),
     /*
      * Tracks, minus the ghosts.
@@ -187,6 +224,40 @@ export function serialise(game) {
     })),
     buoys: (w.buoys || []).map(b => ({ ...b })),
     weather: { ...w.weather },
+    // The weather's own clock: which regime it is in, which it is blending toward and how far, when
+    // the next front is due, and the squall cells on the plot. Without it a loaded watch had no
+    // squalls and drew a new front at once, so the sky, the sea and every sensor range changed.
+    weatherSys: (() => {
+      const ws = w.weatherSys;
+      return {
+        regime: ws.regime.id, next: ws.next.id, blend: ws.blend, blendRate: ws.blendRate,
+        state: { ...ws.state }, squalls: ws.squalls.map(q => ({ ...q })),
+        nextFront: ws._nextFront, squallT: ws._squallT, frontEta: ws.frontEta,
+      };
+    })(),
+    /*
+     * The two commanders. The opposing one was not saved at all, so a loaded watch had forgotten
+     * when he last fired (and could fire the next wave at once), how many strikes he had flown,
+     * whether his group was radiating, and the rhythm of his five-second reviews, which put every
+     * decision after the load a review out of step with the watch that was saved.
+     */
+    red: {
+      phase: w.red.phase, lastStrike: w.red.lastStrike, lastReview: w.red.lastReview,
+      strikesLaunched: w.red.strikesLaunched, bombersScrambled: w.red.bombersScrambled,
+      datumAge: w.red.datumAge, emconPolicy: w.red.emconPolicy, searchStarted: w.red.searchStarted,
+      saidClassify: !!w.red._saidClassify, log: w.red.log.slice(),
+    },
+    blueAuto: { lastReview: w.blueAuto.lastReview },
+    packageTot: w._packageTot ? [...w._packageTot.entries()].map(([k, v]) => [k, { ...v }]) : null,
+    redAir: w._redAir ? { ...w._redAir } : null,
+    // Where each id serial had got to. Units, rounds, tracks and signals are restored under the ids
+    // they were saved with, but the serials restart with the fresh world, lower than they were
+    // (aircraft that have landed and rounds that have hit are not rebuilt); without this the next
+    // aircraft launched could be given the id of one still flying, and a track finds its unit by id.
+    // The surface duct's slow cycle and the sensor sweep's two-second rhythm. Restarting either
+    // changed every detection range and every sweep time after a load.
+    sensorClock: { ductPhase: w.sensors._ductPhase, duct: w.sensors.duct, accum: w._sensorAccum },
+    ids: { unit: unitIds.get(), track: trackIds.get(), ordnance: ordnanceIds.get(), signal: signalIds.get() },
     // Where each random stream has got to, so a restored watch draws the numbers the original
     // would have drawn next. (An older save without this still loads; its streams start again.)
     rng: {
@@ -255,6 +326,15 @@ export function deserialise(save) {
   w.time = save.time;
   w.startedAt = save.startedAt;
   w.weather = { ...w.weather, ...save.weather };
+  if (save.weatherSys) {
+    const ws = w.weatherSys, sw = save.weatherSys;
+    const byId = (id) => REGIMES.find(r => r.id === id);
+    if (byId(sw.regime)) ws.regime = byId(sw.regime);
+    if (byId(sw.next)) ws.next = byId(sw.next);
+    Object.assign(ws, { blend: sw.blend, blendRate: sw.blendRate, _nextFront: sw.nextFront, _squallT: sw.squallT, frontEta: sw.frontEta });
+    ws.state = { ...ws.state, ...sw.state };
+    ws.squalls = (sw.squalls || []).map(q => ({ ...q }));
+  }
   w.stats = JSON.parse(JSON.stringify(save.stats));
   w.comms = save.comms.slice();
   w.buoys = (save.buoys || []).map(b => ({ ...b }));
@@ -296,6 +376,10 @@ export function deserialise(save) {
       phase: s.phase, age: s.age, distance: s.distance, alive: s.alive,
       seekerActive: s.seekerActive, acquired: s.acquired, lofted: s.lofted,
       cruiseAlt: s.cruiseAlt, vlt: s.vlt, vSpd: s.vSpd, vPitch: s.vPitch,
+      ...(s.launchTime != null ? {
+        timeOnTop: s.timeOnTop, lastMidcourse: s.lastMidcourse, midcourseUpdates: s.midcourseUpdates,
+        launchTime: s.launchTime, tqAtLaunch: s.tqAtLaunch, expectRcs: s.expectRcs,
+      } : {}),
       truth: s.truth ? byId.get(s.truth) || null : null,
     });
     byId.set(o.id, o);
@@ -383,6 +467,28 @@ export function deserialise(save) {
   const doneIds = new Set(ms.done);
   for (const o of mission.objectives) o.done = doneIds.has(o.id);
   w.mission = mission;
+
+  if (save.red) {
+    const r = save.red;
+    Object.assign(w.red, {
+      phase: r.phase, lastStrike: r.lastStrike, lastReview: r.lastReview,
+      strikesLaunched: r.strikesLaunched, bombersScrambled: r.bombersScrambled,
+      datumAge: r.datumAge, emconPolicy: r.emconPolicy, searchStarted: r.searchStarted,
+      log: (r.log || []).slice(),
+    });
+    if (r.saidClassify) w.red._saidClassify = true;
+  }
+  if (save.blueAuto) w.blueAuto.lastReview = save.blueAuto.lastReview;
+  if (save.packageTot) w._packageTot = new Map(save.packageTot.map(([k, v]) => [k, { ...v }]));
+  if (save.redAir) w._redAir = { ...save.redAir };
+  if (save.sensorClock) {
+    w.sensors._ductPhase = save.sensorClock.ductPhase; w.sensors.duct = save.sensorClock.duct;
+    w._sensorAccum = save.sensorClock.accum;
+  }
+  if (save.ids) {
+    unitIds.set(save.ids.unit); trackIds.set(save.ids.track);
+    ordnanceIds.set(save.ids.ordnance); signalIds.set(save.ids.signal);
+  }
 
   // Last, after everything above that may have drawn a number while rebuilding.
   if (save.rng) {

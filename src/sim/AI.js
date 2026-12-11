@@ -436,6 +436,7 @@ export class RedCommander {
       keep(jobs.AEW, 1, 1);
       keep(jobs.ASW, 1, 1);
       for (const u of mine) if (u.airRole === 'AEW') u.setEmcon(this.emconPolicy);
+      for (const u of mine) if (u.airRole === 'ASW' && u.cls.helo && u.sensors.some(s => s.dipping)) this._runDip(u, cv, now);
 
       const s = jobs.STRIKE;
       if (!s || !best || best.tq < 3 || this.world.scenario.drill?.redHoldFire) continue;
@@ -456,6 +457,36 @@ export class RedCommander {
     }
   }
 
+  /**
+   * An anti-submarine helicopter off his deck works its dipping sonar the way a screen helicopter
+   * does: down at a datum ahead of the group for five minutes, up, and on to the next, so the water
+   * the carrier is about to sail into has been listened to. A submarine his side holds near the
+   * group takes priority: the helicopter dips on it and keeps re-dipping as the fix moves, and the
+   * torpedo is the same air-dropped reflex every helicopter has. It used to fly an orbit, which
+   * hears nothing: the sonar is only in the water in the hover.
+   */
+  _runDip(u, cv, now) {
+    let sub = null, near = 40000;
+    for (const t of this.world.picture(SIDE.RED).list) {
+      if (t.faded || t.own || t.domain !== DOMAIN.SUBSURFACE) continue;
+      if (t.identity === IDENT.FRIEND || t.identity === IDENT.NEUTRAL) continue;
+      if (now - t.lastUpdate > 600) continue;
+      const r = Math.hypot(t.x - cv.x, t.z - cv.z);
+      if (r < near) { near = r; sub = t; }
+    }
+    if (sub) {
+      if (!u.dip || Math.hypot(u.dip.x - sub.x, u.dip.z - sub.z) > 1500) { u.setDip(sub.x, sub.z); u._dwellSince = null; }
+      return;
+    }
+    if (u.dippingUntil > now && u._dwellSince == null) u._dwellSince = now;
+    if (u.dip && !(u._dwellSince != null && now - u._dwellSince > 300)) return;
+    // Five stations across the group's course, worked in turn: the beams first, then further out ahead.
+    const SCREEN = [[-0.6, 14000], [0, 18000], [0.6, 14000], [0.3, 24000], [-0.3, 24000]];
+    const [b, r] = SCREEN[(u._dipN = (u._dipN || 0) + 1) % SCREEN.length];
+    u.setDip(cv.x + Math.sin(cv.heading + b) * r, cv.z + Math.cos(cv.heading + b) * r);
+    u._dwellSince = null;
+  }
+
   /** Where an aircraft off a deck goes home to: its ship, or the shore if the ship is gone. */
   _homeOf(u) {
     if (u.homeBase && u.homeBase.alive) return u.homeBase;
@@ -465,7 +496,7 @@ export class RedCommander {
   _turnHome(u) {
     if (u._rtb) return;
     u._rtb = true;
-    u.waypoints.length = 0; u.patrol = null; u.speedOrder = null;
+    u.waypoints.length = 0; u.patrol = null; u.speedOrder = null; u.dip = null;
     const home = this._homeOf(u);
     u.orderWaypoint(home.x, home.z, { speed: u.cls.cruiseSpeed, alt: u.cls.cruiseAlt });
     if (u.airRole !== 'AEW') u.setEmcon(EMCON.PASSIVE);

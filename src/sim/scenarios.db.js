@@ -182,6 +182,7 @@ export const MISSIONS = [
       'This is not a search problem. You know where he is. What you do not have is time: the window closes in three and a half hours, and an anti-ship fit is thirty minutes of ordnance work per aircraft before anything leaves the deck.',
       'Twelve spots. Nothing catapults while an aircraft is landing. Decide what you are building before you know you need it, because you will not get to change your mind quickly.',
       'And keep custody. The missiles fly at the track, not at the ship — if the fix goes stale while they are in the air, they will search the water where he used to be.',
+      '{CV_LINE}',
     ],
     objectivePoint: { x: 30000, z: 20000, name: 'POINT OSCAR', radius: 30000 },
     intent: [
@@ -199,6 +200,8 @@ export const MISSIONS = [
         check: (w) => flagshipSunk(w) },
       { id: 'ESCORTS', text: 'Break the escort — three or more hostile hulls',
         check: (w, m, c) => c.redSurface.filter(u => !u.alive).length >= 3 },
+      { id: 'REDCV', text: 'Sink his carrier', detail: 'Not needed to win, and the hardest ship in the group to reach',
+        check: (w) => { const cv = w.units.find(u => u.side === SIDE.RED && u.cls.flightDeck?.spots > 1); return !!cv && !cv.alive; } },
       { id: 'CVN', text: 'The carrier survives', negative: true,
         check: (w) => { const cv = w.units.find(u => u.className === 'CVN_FORD'); return !cv || cv.alive; } },
     ],
@@ -232,10 +235,12 @@ export const MISSIONS = [
           { cls: 'CVN_FORD', n: 1 }, { cls: 'AOE', n: 1 },
         ]),
         red: {
+          // Carrier against carrier. His deck is now the strike threat, so the shore-based
+          // regiment is halved: the Backfires or H-6s that are left come from the other direction.
           sag: redSag(rx, rz, (Math.atan2(-rx, -rz) + rng.range(-0.3, 0.3)) / D2R, [
-            { cls: R.LEAD, n: 1 }, { cls: R.DDG, n: 2 }, { cls: R.FFG, n: 2 },
+            { cls: R.LEAD, n: 1 }, { cls: R.CV, n: 1 }, { cls: R.DDG, n: 2 }, { cls: R.FFG, n: 2 },
           ]),
-          subs: 0, mpa: 1, bombers: 4,
+          subs: 0, mpa: 1, bombers: 2,
         },
         neutral: { merchants: 7, trawlers: 2 },
       };

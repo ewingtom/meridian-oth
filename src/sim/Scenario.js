@@ -108,7 +108,8 @@ export function buildScenario(specOrSeed, scenarioId, nation) {
     id: def.id,
     name: def.name,
     subtitle: `${fmt(def.subtitle, lex)} · ${def.name.replace(/^OPERATION /, '')}`,
-    briefing: def.briefing.map(p => fmt(p, lex)),
+    // A paragraph whose tokens came out empty (the carrier line, when no carrier sails) is dropped.
+    briefing: def.briefing.map(p => fmt(p, lex)).filter(p => p.trim()),
     nation: of.id,
     lex,
     startTime: def.startTime,
