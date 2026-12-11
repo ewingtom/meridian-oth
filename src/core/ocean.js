@@ -456,7 +456,10 @@ vec2 rippleSlope(vec2 p, float t, vec2 fpx, vec2 fpy) {
     // a low camera a pixel is ten times deeper than it is wide, so a train
     // running across the view stays sharp long after one running away is gone.
     float fp = max(abs(dot(fpx, d)), abs(dot(fpy, d)));
-    float fade = clamp((lam * 0.5 - fp) / (lam * 0.25), 0.0, 1.0);
+    // Gone by three pixels a wavelength, not two: near the limit a train is a
+    // clean sinusoid on the pixel grid, and from a few hundred metres up the
+    // last two or three survivors wove the sea into a regular cloth.
+    float fade = clamp((lam * 0.33 - fp) / (lam * 0.21), 0.0, 1.0);
     float x = dot(d, p) * freq + t * sqrt(9.81 * freq) + seed;
     float dx = exp(sin(x) - 1.0) * cos(x);
     g += d * dx * w * fade;
@@ -570,7 +573,7 @@ void main() {
   dChop   *= 1.0 - smoothstep(0.45, 1.10, footprint);
   float dChop2 = dChop * dChop * (1.0 - smoothstep(0.22, 0.52, footprint));
   dCap    *= 1.0 - smoothstep(0.20, 0.46, footprint);
-  float nearDetail = max(max(dSwell, smoothstep(2600.0, 500.0, dist) * uDetailLevel), max(dChop, dCap));
+  float nearDetail = max(max(dSwell, smoothstep(1700.0, 350.0, dist) * uDetailLevel), max(dChop, dCap));
 
   vec3 N = normalize(vNormal);
   if (nearDetail > 0.01) {
@@ -598,7 +601,7 @@ void main() {
       vec2 rpChop2 = vWorldPos.xz * 1.37 - uTime * 0.21 + 17.0;
       grad += fbmd(rpChop2).yz * (-0.10) * dChop2;
     }
-    float dRip = smoothstep(2600.0, 500.0, dist) * uDetailLevel;
+    float dRip = smoothstep(1700.0, 350.0, dist) * uDetailLevel;
     if (dRip > 0.01) {
       // Cat's paws: the wind does not ruffle the sea evenly.
       float gust = 0.55 + 0.9 * noise(vWorldPos.xz * 0.021 + uTime * 0.05);
