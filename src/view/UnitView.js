@@ -1294,7 +1294,7 @@ float shSeam(float x, float period, float width) {
   float rust = colProf * runOut * mottle * sideness * 0.72;
   // On flat untextured plating a weep at full strength reads as orange confetti; thin them out
   // (one column in three) and let them be stains rather than marks.
-  rust *= mix(1.0, 0.85 * step(0.62, shHash(vec2(col, 5.0))), step(0.5, uSurfDeck));
+  rust *= mix(1.0, 0.48 * step(0.62, shHash(vec2(col, 5.0))), step(0.5, uSurfDeck));
   // Heavier aft, where the uptake acid and the boat davits are.
   rust *= mix(0.80, 1.25, aft);
 
