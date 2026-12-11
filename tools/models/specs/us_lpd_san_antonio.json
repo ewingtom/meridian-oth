@@ -1,0 +1,91 @@
+{
+  "name": "LPD",
+  "also": ["US_LSD_WHIDBEY"],
+  "class": "San Antonio class (LPD-17) amphibious transport dock, Flight I",
+  "basis": "Dimensions from data/navaldb/us/platforms.surface.2.json, entry US_LPD_SANANTONIO (208.5 m overall, 31.9 m beam, 7 m draught). Layout stations from the key_proportions note in data/navaldb/us/visual.1.json (forward mast about 30 percent of the length from the bow, after mast about 55 percent, hangar face about 65 percent, flight deck the last third; AEM/S masts about 28 m high and 10.7 m across) and its prose (forecastle with RAM and an empty VLS position, forward block with bridge and forward mast, boat valley amidships with boats and a crane, after block with uptakes, after mast and hangar, RAM on the hangar roof, two Mk 46 30 mm mounts, stern gate to the well deck). Everything else is from memory of published photographs of San Antonio, New York and Mesa Verde; no drawing was measured, and deck heights are estimates (flight deck about 10.5 m, forecastle about 13.6 m, bridge roof about 26 m, mast tops about 49 m above the waterline). Not verified: which of the two staggered uptakes is to port (modelled forward to port, after to starboard), the exact positions of the two 30 mm mounts and of the after RAM, the hangar door's offset, and which side carries the crane. Recognition features: high slab-sided hull with a low knuckle at flight-deck level and everything above it canted inward, the superstructure sides flush with the hull so the forward two thirds read as one angular block; two big enclosed eight-sided AEM/S masts, widest at a waist a third of the way up and tapering to a flat top, one over the bridge and one over the after block; boat-valley notch amidships between the two blocks; a faceted uptake trunk worked into the side at the after end of the forward block and another at the forward end of the after block, on opposite sides; small faceted 30 mm mount and RAM stepped up ahead of the bridge; tall full-width hangar face and a long full-beam flight deck over the well deck; broad flat transom filled by the stern gate; bulbous bow. Because the hull is also used for US_LSD_WHIDBEY, that class is shown with the LPD's enclosed masts and hangar, which the real LSD-41 does not have.",
+  "hull": {
+    "L": 208.5, "B": 31.9, "T": 7.0,
+    "deck": [[0, 10.5], [0.335, 10.5], [0.337, 13.6], [0.84, 13.6], [1.0, 15.6]],
+    "beam": { "transom": 1.0, "max_from": 0.18, "max_to": 0.70, "stern_pow": 2.0, "bow_pow": 2.6 },
+    "flare": 0.42,
+    "knuckle": [9.5, 1.0],
+    "tumblehome": 0.055,
+    "rake_bow": 12.0, "rake_stern": 0.0, "boot": 1.0, "forefoot": 0.3
+  },
+  "blocks": [
+    { "id": "fd", "t": [-0.0012, 0.3385], "z0": 9.45, "w": 31.9, "h": 1.1, "mat": "Hull", "walk": true },
+
+    { "id": "hangar", "t": [0.322, 0.3372], "z0": 10.55, "w": 31.45, "w_top": 26.14, "h": 12.45, "rake_a": 0.6,
+      "doors": [{ "face": "aft", "w": 13.0, "h": 8.6, "y": -3.5, "z": 0 }] },
+    { "id": "aft_main", "t": [0.337, 0.52], "z0": 13.6, "w": 30.15, "w_top": 27.59, "h": 6.0, "walk": true },
+    { "id": "aft_up", "t": [0.337, 0.515], "on": "aft_main", "w": 27.59, "w_top": 26.14, "h": 3.4, "rake_f": 0.8, "walk": true },
+
+    { "id": "mid", "t": [0.52, 0.60], "z0": 13.6, "w": 17.0, "w_top": 16.0, "h": 6.0, "walk": true },
+
+    { "id": "fwd_main_a", "t": [0.60, 0.70], "z0": 13.6, "w": 30.15, "w_top": 27.59, "h": 6.0, "walk": true },
+    { "id": "fwd_main_b", "t": [0.70, 0.785], "z0": 13.6, "w": 30.15, "w_f": 29.01, "w_top": 27.59, "w_top_f": 26.5, "h": 6.0, "rake_f": 1.6, "walk": true },
+    { "id": "bridge_a", "t": [0.612, 0.70], "on": "fwd_main_a", "w": 27.59, "w_top": 24.86, "h": 6.4, "rake_a": 0.6, "walk": true },
+    { "id": "bridge_b", "t": [0.70, 0.752], "on": "fwd_main_b", "w": 27.59, "w_f": 26.8, "w_top": 24.86, "w_top_f": 24.1, "h": 6.4, "rake_f": 2.6, "walk": true,
+      "windows": { "at": 0.74, "h": 1.4, "len": 8.0 } },
+    { "id": "gun_house", "t": [0.78, 0.812], "z0": 13.6, "w": 13.0, "w_top": 11.5, "h": 3.0, "rake_f": 1.2, "walk": true },
+
+    { "id": "fmast_lo", "t": [0.6825, 0.7275], "on": "bridge_a", "w": 9.4, "w_top": 10.7, "h": 8.0, "rake_f": -0.65, "rake_a": -0.65, "chamfer": 2.4 },
+    { "id": "fmast_hi", "t": [0.6793, 0.7307], "on": "fmast_lo", "w": 10.7, "w_top": 6.4, "h": 15.0, "rake_f": 2.15, "rake_a": 2.15, "chamfer": 2.4 },
+    { "id": "amast_lo", "t": [0.4225, 0.4675], "on": "aft_up", "w": 9.4, "w_top": 10.7, "h": 9.5, "rake_f": -0.65, "rake_a": -0.65, "chamfer": 2.4 },
+    { "id": "amast_hi", "t": [0.4193, 0.4707], "on": "amast_lo", "w": 10.7, "w_top": 6.6, "h": 17.5, "rake_f": 2.05, "rake_a": 2.05, "chamfer": 2.4 },
+
+    { "id": "ffun", "t": [0.616, 0.658], "on": "bridge_a", "y": -9.1, "w": 6.4, "w_top": 5.0, "h": 4.6, "rake_f": 0.4, "rake_a": 0.8 },
+    { "id": "ffun_cap", "t": [0.6199, 0.6561], "on": "ffun", "y": -9.1, "w": 5.0, "w_top": 4.6, "h": 0.8, "mat": "FunnelBlack" },
+    { "id": "afun", "t": [0.470, 0.512], "on": "aft_up", "y": 9.7, "w": 6.4, "w_top": 5.0, "h": 4.6, "rake_f": 0.8, "rake_a": 0.4 },
+    { "id": "afun_cap", "t": [0.4719, 0.5082], "on": "afun", "y": 9.7, "w": 5.0, "w_top": 4.6, "h": 0.8, "mat": "FunnelBlack" }
+  ],
+  "fittings": [
+    { "type": "cyl", "t": 0.90, "z": -3.5, "p0": [0, 0, 0], "p1": [10.5, 0, 0], "r": 2.5, "r1": 2.3, "n": 12, "mat": "Keel_Antifoul" },
+    { "type": "ball", "t": 0.9504, "z": -5.8, "r": 2.3, "ped": 0, "mat": "Keel_Antifoul" },
+
+    { "type": "bulwark", "t": [0.812, 1.0], "h": 1.3, "h_aft": 1.3, "flare": -0.2 },
+    { "type": "pole", "t": 0.992, "h": 3.0, "r": 0.08 },
+    { "type": "box", "t": 0.865, "l": 7.5, "w": 5.5, "h": 0.06, "mat": "VLS_Hatch" },
+
+    { "type": "gun", "t": 0.797, "on": "gun_house", "w": 2.4, "l": 3.0, "h": 1.7, "taper": 0.6, "cal": 0.07, "barrel": 2.8, "elev": 4 },
+    { "type": "ciws", "style": "ram", "cells": 21, "t": 0.768, "on": "fwd_main_b" },
+    { "type": "radar_bar", "t": 0.742, "on": "bridge_b", "w": 2.6, "ped": 1.0 },
+
+    { "type": "cyl", "t": 0.705, "on": "fmast_hi", "p0": [0, 0, 0], "p1": [0, 0, 1.0], "r": 1.5, "r1": 1.3, "n": 8 },
+    { "type": "pole", "t": 0.705, "on": "fmast_hi", "lift": 1.0, "h": 4.0, "r": 0.16 },
+    { "type": "cyl", "t": 0.445, "on": "amast_hi", "p0": [0, 0, 0], "p1": [0, 0, 1.0], "r": 1.6, "r1": 1.4, "n": 8 },
+    { "type": "pole", "t": 0.445, "on": "amast_hi", "lift": 1.0, "h": 3.5, "r": 0.16 },
+
+    { "type": "cyl", "t": 0.638, "on": "ffun_cap", "y": -9.1, "p0": [-1.6, 0, 0], "p1": [-1.6, 0, 0.9], "r": 0.8, "n": 10, "mat": "FunnelBlack" },
+    { "type": "cyl", "t": 0.638, "on": "ffun_cap", "y": -9.1, "p0": [1.6, 0, 0], "p1": [1.6, 0, 0.9], "r": 0.8, "n": 10, "mat": "FunnelBlack" },
+    { "type": "cyl", "t": 0.490, "on": "afun_cap", "y": 9.7, "p0": [-1.6, 0, 0], "p1": [-1.6, 0, 0.9], "r": 0.8, "n": 10, "mat": "FunnelBlack" },
+    { "type": "cyl", "t": 0.490, "on": "afun_cap", "y": 9.7, "p0": [1.6, 0, 0], "p1": [1.6, 0, 0.9], "r": 0.8, "n": 10, "mat": "FunnelBlack" },
+
+    { "type": "box", "t": 0.491, "z": 20.0, "y": 13.75, "roll": 12.05, "l": 7.0, "w": 0.12, "h": 2.4, "mat": "DarkMetal" },
+    { "type": "box", "t": 0.637, "z": 21.5, "y": -13.43, "roll": -12.05, "l": 7.0, "w": 0.12, "h": 3.0, "mat": "DarkMetal" },
+
+    { "type": "ball", "t": 0.636, "on": "bridge_a", "y": 9.0, "r": 1.3, "ped": 1.4 },
+    { "type": "gun", "t": 0.495, "on": "aft_up", "y": -9.5, "yaw": -90, "w": 2.4, "l": 3.0, "h": 1.7, "taper": 0.6, "cal": 0.07, "barrel": 2.8, "elev": 4 },
+    { "type": "ball", "t": 0.395, "on": "aft_up", "y": 9.0, "mirror": true, "r": 1.2, "ped": 1.2 },
+    { "type": "whips", "t": 0.669, "on": "bridge_a", "y": 10.5, "mirror": true, "n": 2, "h": 8, "gap": 2.5 },
+    { "type": "whips", "t": 0.365, "on": "aft_up", "y": 11.0, "mirror": true, "n": 2, "h": 8, "gap": 2.5 },
+
+    { "type": "boat", "t": 0.548, "y": 11.6, "mirror": true, "l": 9.5, "w": 3.0 },
+    { "type": "crane", "t": 0.59, "y": 11.2, "mirror": true, "yaw": 180, "h": 7.0, "jib": 13.0, "elev": 12 },
+    { "type": "rafts", "t": 0.575, "on": "mid", "y": 6.5, "mirror": true, "n": 4 },
+
+    { "type": "box", "t": 0.334, "on": "hangar", "y": 5.5, "l": 3.0, "w": 3.0, "h": 1.0 },
+    { "type": "ciws", "style": "ram", "cells": 21, "t": 0.334, "on": "hangar", "lift": 1.0, "y": 5.5, "yaw": 180 },
+    { "type": "box", "t": 0.3215, "z": 18.6, "y": 8.5, "l": 1.6, "w": 5.0, "h": 2.2 },
+    { "type": "box", "t": 0.3185, "z": 19.2, "y": 8.5, "l": 0.5, "w": 4.4, "h": 1.1, "mat": "Glass" },
+
+    { "type": "helipad", "t": 0.085, "on": "fd", "r": 8.5, "len": 20 },
+    { "type": "helipad", "t": 0.225, "on": "fd", "r": 8.5, "len": 20 },
+    { "type": "stripe", "t": 0.012, "on": "fd", "y": 14.8, "l": 63, "w": 0.4 },
+    { "type": "stripe", "t": 0.012, "on": "fd", "y": -14.8, "l": 63, "w": 0.4 },
+
+    { "type": "box", "t": 0.0, "z": 0.5, "l": 0.5, "w": 18.4, "h": 8.8, "mat": "DarkMetal" },
+    { "type": "box", "t": 0.0, "z": 0.8, "l": 0.8, "w": 17.6, "h": 4.0, "mat": "Hull" },
+    { "type": "box", "t": 0.0, "z": 5.0, "l": 0.8, "w": 17.6, "h": 4.0, "mat": "Hull" }
+  ]
+}
