@@ -568,3 +568,40 @@ The owner asked for the opposing carriers' air wings to be modelled. Before this
 - After a load, aircraft launched later sit a few hundred metres from where an uninterrupted run puts them. The ships match exactly, and so do the aircraft that were already flying. The cause was not found.
 - The opposing ASW helicopter does not dip its sonar. It orbits and drops on contacts the force already holds.
 - The opposing deck's aircraft could not be photographed: the browser pane was hidden, and the view does not draw a hostile aircraft the player does not hold.
+
+### 2026-12-11, late — Hammerfall gets a carrier; the three gaps above closed
+
+Asked: "put a carrier in one of the missions, try to solve the errors you've highlighted here".
+
+**Operation Hammerfall is a carrier battle**
+- The opposing group sails with its carrier: the Kuznetsov against the Northern Fleet, the Shandong (home-ported at Sanya) against the Southern Theater. Each navy's lexicon has a new `CV` role.
+- The briefing gets a paragraph naming her and her wing (`{CV_LINE}`). A briefing paragraph whose tokens come out empty is now dropped, so removing her on the setup screen removes the line.
+- A new optional objective, "Sink his carrier". The shore-based bomber regiment is halved (4 to 2) because his deck is now the strike threat.
+
+**Save and load: the drift is gone**
+- Method: a saved world and its loaded copy were stepped side by side, and each was diffed field by field (units, tracks, rounds, random-draw call stacks) at the first step they parted. Scratch harnesses: `lockstep.mjs`, `trackdiff.mjs`.
+- Things the save was dropping:
+  - **Opposing commander:** the whole commander (last strike, strike count, radiating policy, log, review rhythm) and the autonomy review clock.
+  - **Weather:** the weather system (regime, blend, next front, squalls; a load started a new front at once), the surface duct's cycle and the sensor sweep's two-second phase.
+  - **Units:** timers on units (submarine shot and torpedo, ingress, SAM assignments and cooldowns, decoy, anti-submarine release) and helicopters' dipping datums.
+  - **Rounds:** each round's time on top, midcourse clock and seeker expectation.
+  - **Tracks:** contributors' link flags, own-force report times, profile and visual identification marks.
+  - **Ids:** the four id serials.
+- Result:
+  - North Anchor plus the Fujian, saved at 40 minutes, matches an uninterrupted run unit for unit for four game hours.
+  - Hammerfall from a hot start, with 41 rounds in flight, matches for two.
+
+**The opposing ASW helicopter dips**
+- **Search:** five minutes down at each of five stations across the group's course, 14–24 km ahead of the carrier, then the next. In the water 45% of airborne time (Ka-27) and 53% (Z-18F).
+- **On a contact:** a submarine his side holds within 40 km of the carrier takes priority, and the helicopter dips on the fix as it moves.
+- **Low hops:** hops between dips under 30 km are flown at 150 m, for the player's helicopters too. Before, a 3,500 m cruise height cost seven minutes of descent per hop.
+
+**Pictures, and the Kamov model**
+- Hostile units can be photographed. The camera's distance was being reset between the setup and the grab: set it, step, and grab in the same script. Shots are in `.review/shots/`: `redcv_kuz2`, `redhelo_ka27`, `redhelo_ka31`.
+- The shots showed the Ka-27 drawn as a Seahawk. It now has a procedural Kamov airframe: coaxial counter-rotating rotors, twin fins, no tail rotor; the Ka-31 has a belly antenna.
+
+**Found, not changed**
+- Opposing fighters (Su-33, MiG-29K, J-15, J-35) are all drawn with the F/A-18 model.
+- In a 90-minute test the Ka-27 held a Virginia at track quality 6 for an hour but never dropped: the track stayed UNKNOWN, and the torpedo reflex needs HOSTILE. Identification was left alone.
+- The follow camera does not climb to a fighter at 12,000 m, so CAP fighters could not be photographed.
+- The save still drops faded tracks of rounds that have already died. They draw no random numbers and change nothing.
