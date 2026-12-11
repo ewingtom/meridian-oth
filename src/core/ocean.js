@@ -876,10 +876,12 @@ void main() {
       // Along-the-hull variation, from a cheap wave rather than a second fbm:
       // it only has to make the collar thin and thicken, and nobody can tell the
       // difference between an octave stack and two sines doing that job.
-      float churnCoarse = 0.42 + 0.30 * sin(along * 0.055 - uTime * 0.9)
-                               + 0.28 * sin(along * 0.131 + uTime * 0.6 + float(i));
+      // (It was two sines, and along a 330 m carrier two sines are a row of
+      // evenly spaced white blobs. One value-noise lookup in ship coordinates
+      // has no period to count.)
+      float churnCoarse = 0.22 + 0.95 * noise(vec2(along * 0.047 - uTime * 0.42, float(i) * 13.7 + side * 0.02));
       float churn = churnFine * churnCoarse * 1.35;
-      float surge = 0.55 + 0.45 * sin(along * 0.22 - uTime * 2.3 + vWorldPos.y * 1.4);
+      float surge = 0.72 + 0.28 * sin(along * 0.22 - uTime * 2.3 + vWorldPos.y * 1.4);
       // Even stopped, a hull in a seaway works foam along its side; underway it
       // is continuous white water.
       float amount = (0.28 + 1.25 * spd) * (0.45 + 0.55 * uWaveAmp);
@@ -927,12 +929,12 @@ void main() {
       float moundFoam = vHullWake * smoothstep(14.0, 50.0, along) * (1.0 - besideHull)
         * (1.0 - waterlineRing) * 0.85;
       float wakeAge = 1.0;   // the Kelvin terms carry their own decay now
-      float breakup = lace * streak * (0.45 + 0.55 * sin(along * 0.12 + uTime * 1.1 + side * 0.08));
+      float breakup = lace * streak * 0.8;   // (a sine along the track here was a row of evenly spaced patches)
       // The arms are thin lines of breaking crests; the lane astern is the wake.
       // They were drawn at the same weight and width, so a ship trailed a milky
       // V of two equal smears. The lane now carries the white and the arms are
       // a hint, which is what a photograph of any warship at speed shows.
-      float fresh = sternLane * exp(-aft / (halfLen * 4.5)) * min(1.0, spd * 1.6);
+      float fresh = sternLane * exp(-aft / (halfLen * 2.2)) * min(1.0, spd * 1.6);
       wakeFresh = max(wakeFresh, fresh);
       float f = (sternLane * (1.5 + fresh * 1.6) + kelvinArm * 1.25 + moundFoam) * spd * wakeAge;
       f *= mix(0.4 + 0.6 * breakup, 0.75 + 0.25 * nChurn, fresh);
@@ -1202,7 +1204,7 @@ void main() {
   float wakeSoft = clamp(hullFoam * mix(wakeBreak, churnCells, wakeFresh), 0.0, 1.0);
   // Capped before the threshold, so even the fresh lane keeps holes of dark
   // water in it: uncapped it was a solid airbrushed ribbon.
-  float wakeLace = smoothstep(0.0, 0.24, min(hullFoam, 0.80) * 1.25 + laceN - 1.0) * (0.50 + 0.50 * churnCells);
+  float wakeLace = smoothstep(0.0, 0.24, min(hullFoam, mix(0.47, 0.85, wakeFresh)) * 1.25 + laceN - 1.0) * (0.50 + 0.50 * churnCells);
   float wakeMask = mix(wakeLace, wakeSoft, laceLod);
   // The collar is freshly entrained air right against the plating, so it is the
   // brightest white in the frame and it does NOT get the bow wave's breakup —
@@ -1320,6 +1322,10 @@ void main() {
   // gone and what is left is a pale green-blue lane of fine aerated water that
   // lingers for minutes. One flat grey-white for the whole length is what made
   // it a painted stripe.
+  // Under the foam, the water itself: full of fine bubbles it is a pale
+  // green, smooth, and it outlasts the white. Without it the holes in the
+  // foam showed plain dark sea and the wake was a white sheet lying on top.
+  base = mix(base, vec3(0.30, 0.50, 0.52), clamp(hullFoam * 0.9, 0.0, 1.0) * 0.40 * hullGate);
   vec3 wakeCol = mix(vec3(0.44, 0.60, 0.63), vec3(0.90, 0.94, 0.95), smoothstep(0.0, 0.55, wakeFresh));
   base = mix(base, wakeCol, clamp(wakeMask, 0.0, 1.0) * mix(0.50, 0.92, wakeFresh) * hullGate);
   // Shoaling water: less of the deep body colour, more scattered green, and it

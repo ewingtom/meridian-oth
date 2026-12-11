@@ -266,9 +266,9 @@ void main() {
       // orange ball you can look at, not a white hole. At full strength the disc
       // and corona clipped to white at every elevation and bloomed into a hard
       // white disc four degrees across over a pink dawn.
-      float sunLow = 1.0 - smoothstep(0.0, 0.24, normalize(uSunDirection).y);
+      float sunLow = 1.0 - smoothstep(0.05, 0.30, normalize(uSunDirection).y);
       vec3 discTint = mix(vec3(1.0), vec3(1.0, 0.50, 0.22), sunLow);
-      vec3 sunContribution = uSunColor * ((sunDisc * mix(34.0, 2.4, sunLow) + corona * mix(4.0, 0.5, sunLow)) * discTint
+      vec3 sunContribution = uSunColor * ((sunDisc * mix(34.0, 4.6, sunLow) + corona * mix(4.0, 0.5, sunLow)) * discTint
         + glare * mix(1.0, 0.55, sunLow) + halo + aureole);
 
       // ---- Cloud layer -----------------------------------------------------

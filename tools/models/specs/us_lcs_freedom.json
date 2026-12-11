@@ -1,0 +1,52 @@
+{
+  "name": "US_LCS_FREEDOM",
+  "class": "Freedom class littoral combat ship (LCS-1 variant)",
+  "basis": "Length (115.3 m), beam (17.5 m), draught (3.9 m) and the fit from the database entry US_LCS_FREEDOM (Mk 110 57 mm, eight NSM in two quad launchers, 21-cell Mk 49 RAM above the hangar, one rotating search radar on a single mast); the bow-to-stern order from the visual notes for the class in data/navaldb/us/visual.1.json (gun about 20 % of the length from the bow, bridge front about 33 %, mast about 42 %, hangar face about 65 %, flight deck the last third), which are themselves photo estimates. Deck heights, the shape and height of the superstructure, mast and funnel casing, and the NSM and 30 mm positions are from memory of published photographs; nothing was measured from a drawing and no page was opened for this spec. Recognition features: steel semi-planing monohull, shallow and wide aft, with a sharply raked stem, a high flared bow and a hard knuckle along the whole side a deck below the deck edge, with the topsides leaning in above it; a small faceted 57 mm gun house alone on the foredeck with the NSM canisters behind it; a tall, boxy, slab-sided aluminium superstructure set forward of amidships, its sides leaning in from the deck edge and its front sloping back to a full-width pilothouse with a window band; a short, stout, enclosed pyramidal mast on the pilothouse with one rotating radar and a pole; a single wide, low, flat-topped funnel casing with a black top behind it; two small 30 mm gun modules and the RAM box launcher on the roof of a big hangar; a flight deck a third of the ship long and the full width of the hull; a wide flat transom with the stern door and four waterjet outlets at the waterline; the boat door low in the starboard side. LCS-17 onward carry SeaRAM in place of the 21-cell launcher, which this shared hull does not show.",
+  "hull": {
+    "L": 115.3,
+    "B": 17.5,
+    "T": 3.9,
+    "deck": [[0, 6.6], [0.6, 6.6], [0.8, 7.6], [1.0, 10.2]],
+    "beam": {"transom": 0.94, "max_from": 0.25, "max_to": 0.5, "stern_pow": 2.0, "bow_pow": 1.9},
+    "flare": 0.5,
+    "tumblehome": 0.07,
+    "knuckle": [4.4, 0.8],
+    "stern_tuck": 0.02,
+    "rake_bow": 10.5,
+    "rake_stern": 0.3,
+    "keel_rise_aft": 0.35,
+    "boot": 0.7
+  },
+  "blocks": [
+    {"id": "hangar", "t": [0.352, 0.56], "w": 16.1, "w_top": 13.2, "h": 6.2, "rake_a": 0.3, "walk": true,
+     "doors": [{"face": "aft", "w": 9.0, "h": 5.2, "y": 0, "z": 0}]},
+    {"id": "fwd", "t": [0.56, 0.705], "w": 16.1, "w_f": 13.1, "w_top": 13.2, "h": 6.2, "rake_f": 3.2, "walk": true},
+    {"id": "bridge", "t": [0.612, 0.6772], "on": "fwd", "w": 12.1, "w_f": 10.7, "w_top": 10.8, "h": 3.2, "rake_f": 1.5, "rake_a": 0.4,
+     "windows": {"at": 0.58, "h": 1.2, "len": 6.5}}
+  ],
+  "fittings": [
+    {"type": "bulwark", "t": [0.9, 1.0], "h": 0.6, "h_aft": 0.1},
+    {"type": "pole", "t": 0.992, "h": 2.6, "r": 0.07},
+    {"type": "gun", "t": 0.795, "w": 3.0, "l": 4.2, "h": 2.2, "taper": 0.5, "cal": 0.08, "barrel": 4.0, "elev": 5},
+    {"type": "tubes", "t": 0.728, "y": 2.2, "mirror": true, "n": 2, "rows": 2, "r": 0.4, "len": 3.95, "elev": 30, "yaw": 20, "boxed": true, "lift0": 0.9},
+
+    {"type": "tower", "t": 0.584, "on": "fwd", "h": 9.6, "w": 4.6, "l": 5.2, "taper": 0.4, "lean": -0.3, "platforms": [[0.62, 0.5]], "yards": [[0.84, 6.0]], "pole": 2.6},
+    {"type": "radar_planar", "t": 0.5814, "on": "fwd", "lift": 9.6, "w": 2.6, "h": 1.2, "ped": 0.7, "tilt": 10, "double": false},
+    {"type": "radar_bar", "t": 0.664, "on": "bridge", "w": 2.0, "ped": 0.8},
+    {"type": "ball", "t": 0.598, "on": "fwd", "y": 5.4, "mirror": true, "r": 0.8, "ped": 0.9},
+    {"type": "whips", "t": 0.566, "on": "fwd", "y": 5.9, "mirror": true, "n": 1, "h": 7},
+
+    {"type": "funnel", "t": 0.506, "on": "hangar", "l": 9.0, "w": 9.2, "h": 4.2, "rake": 0.5, "taper": 0.84, "cap": 0.5, "chamfer": 1.1},
+
+    {"type": "gun", "t": 0.44, "on": "hangar", "y": 4.3, "mirror": true, "w": 2.2, "l": 2.8, "h": 1.6, "taper": 0.5, "cal": 0.05, "barrel": 2.2, "elev": 5},
+    {"type": "ciws", "style": "ram", "cells": 21, "t": 0.384, "on": "hangar", "yaw": 180},
+
+    {"type": "box", "t": 0.365, "y": 8.76, "z": 1.2, "l": 7.0, "w": 0.1, "h": 2.8, "mat": "DarkMetal"},
+
+    {"type": "helipad", "t": 0.172, "r": 6.6},
+    {"type": "box", "t": -0.0022, "z": 0.9, "l": 0.14, "w": 6.4, "h": 3.6, "mat": "DarkMetal"},
+    {"type": "cyl", "t": 0.0, "z": 0.35, "y": 1.7, "mirror": true, "p0": [-0.8, 0, 0], "p1": [0.3, 0, 0], "r": 0.6, "mat": "DarkMetal"},
+    {"type": "cyl", "t": 0.0, "z": 0.35, "y": 5.0, "mirror": true, "p0": [-0.8, 0, 0], "p1": [0.3, 0, 0], "r": 0.6, "mat": "DarkMetal"},
+    {"type": "pole", "t": 0.004, "h": 2.6, "r": 0.07}
+  ]
+}

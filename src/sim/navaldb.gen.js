@@ -3870,7 +3870,17 @@ export const GEN_PLATFORMS = {
     "hp": 64,
     "accelTime": 81,
     "turnRate": 0.066,
-    "model": "escort_hull",
+    "model": "ru_ffg_krivak",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 123,
+      "deck": 4.7
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -4044,7 +4054,17 @@ export const GEN_PLATFORMS = {
     "hp": 53,
     "accelTime": 77,
     "turnRate": 0.07,
-    "model": "escort_hull",
+    "model": "ru_ffg_krivak",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 123,
+      "deck": 4.7
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -5762,7 +5782,16 @@ export const GEN_PLATFORMS = {
     "hp": 57,
     "accelTime": 121,
     "turnRate": 0.051,
-    "model": "enemy_submarine",
+    "model": "ru_ssn_sierra",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 110.6
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -5850,7 +5879,16 @@ export const GEN_PLATFORMS = {
     "hp": 52,
     "accelTime": 118,
     "turnRate": 0.052,
-    "model": "enemy_submarine",
+    "model": "ru_ssn_sierra",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 110.6
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -5928,7 +5966,16 @@ export const GEN_PLATFORMS = {
     "hp": 107,
     "accelTime": 142,
     "turnRate": 0.033,
-    "model": "enemy_submarine",
+    "model": "ru_ssbn_borei",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 170
+    },
     "hvu": true,
     "sensors": [
       {
@@ -6012,7 +6059,16 @@ export const GEN_PLATFORMS = {
     "hp": 91,
     "accelTime": 136,
     "turnRate": 0.033,
-    "model": "enemy_submarine",
+    "model": "ru_ssbn_borei",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 170
+    },
     "hvu": true,
     "sensors": [
       {
@@ -13325,7 +13381,17 @@ export const GEN_PLATFORMS = {
     "hp": 139,
     "accelTime": 99,
     "turnRate": 0.046,
-    "model": "player_ship",
+    "model": "us_ddg_zumwalt",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 186,
+      "deck": 6.9
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -13637,7 +13703,17 @@ export const GEN_PLATFORMS = {
     "hp": 56,
     "accelTime": 78,
     "turnRate": 0.075,
-    "model": "escort_hull",
+    "model": "us_lcs_freedom",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 115.3,
+      "deck": 6.6
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -13750,7 +13826,17 @@ export const GEN_PLATFORMS = {
     "hp": 52,
     "accelTime": 77,
     "turnRate": 0.068,
-    "model": "escort_hull",
+    "model": "us_lcs_independence",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 127.4,
+      "deck": 8.8
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
