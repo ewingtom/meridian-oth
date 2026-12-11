@@ -32,6 +32,8 @@ export const GEN_WEAPONS = {
     "datalink": true,
     "discriminates": false,
     "cyclesToFire": 3,
+    "length": 10,
+    "diameter": 0.85,
     "blurb": "The Soviet carrier-killer: a 7-tonne supersonic missile designed to be fired in large coordinated salvos (24 from an Oscar II, 20 from a Kirov) at a carrier group, with a warhead big enough that a single conventional hit is likely a mission kill on anything short of a carrier. Limitations a simulation should model: (1) it is entirely dependent on external over-the-horizon targeting at anything like maximum range, and the satellite system it was designed around is reported defunct; (2) the high-altitude cruise leg makes it visible to airborne early warning at long range; (3) production ended in 1992, so every round is more than thirty years old; (4) the launch platforms are disappearing."
   },
   "RU_ASM_P1000": {
@@ -81,6 +83,8 @@ export const GEN_WEAPONS = {
     "discriminates": true,
     "cyclesToFire": 2,
     "vls": true,
+    "length": 8.6,
+    "diameter": 0.67,
     "blurb": "The standard heavy supersonic anti-ship missile of the modern Russian fleet and the round of the Bastion-P coastal batteries. For a simulation the key trade is profile: hi-lo gives range but exposes the missile to long-range air defence during the 14 km cruise; lo-lo keeps it under the horizon but at about 120 km."
   },
   "RU_ASM_P270": {
@@ -105,6 +109,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": false,
     "cyclesToFire": 3,
+    "length": 9.39,
+    "diameter": 0.8,
     "blurb": "The classic supersonic sea-skimmer: the short warning time (well under a minute from radar-horizon detection) and violent terminal weave, not range, are what make it dangerous. Its weaknesses are short reach by modern standards, 1980s seeker technology, and the need for off-board or over-the-horizon targeting to use even its 120 km."
   },
   "RU_ASM_3M54": {
@@ -130,6 +136,8 @@ export const GEN_WEAPONS = {
     "discriminates": false,
     "cyclesToFire": 2,
     "vls": true,
+    "length": 8.22,
+    "diameter": 0.533,
     "blurb": "The anti-ship member of the Kalibr family, far less used and less documented than the land-attack 3M14. Its distinguishing feature is the terminal sprint: the missile approaches as a subsonic sea-skimmer, then sheds its cruise stage about 20 km out and covers the remainder at roughly Mach 3 at 5-10 m, compressing the defender's engagement window to a few tens of seconds while keeping the size and range of a subsonic missile."
   },
   "RU_ASM_3M22": {
@@ -155,6 +163,8 @@ export const GEN_WEAPONS = {
     "discriminates": true,
     "cyclesToFire": 3,
     "vls": true,
+    "length": 7.9,
+    "diameter": 0.67,
     "blurb": "Russia's flagship naval strike weapon and the most uncertain entry in this file. What is reasonably established: it exists, it fits the standard 3S14 cell, it has flown 450 km in four and a half minutes peaking at 28 km altitude, it was declared operational on Admiral Gorshkov in January 2023, and it has been fired at Ukraine from the ground since February 2024 (first claimed use 7 February 2024 against Kyiv, identified from wreckage marked 3M22; two fired at Kyiv on 25 March 2024, which Ukraine says were intercepted and Russia says hit their targets; further launches from Crimea reported in January 2026)."
   },
   "RU_ASM_KH35": {
@@ -179,6 +189,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": true,
     "cyclesToFire": 2,
+    "length": 4.4,
+    "diameter": 0.42,
     "blurb": "The Russian Harpoon: small, cheap (about US$500,000 in 2010 per the manufacturer's annual report cited by Wikipedia), subsonic and sea-skimming, intended to arm corvettes, missile boats, helicopters, tactical aircraft and coastal batteries. The Kh-35U doubled the range to 260 km and added satellite navigation and a longer-ranged active/passive seeker."
   },
   "RU_ASM_P120": {
@@ -203,6 +215,8 @@ export const GEN_WEAPONS = {
     "datalink": true,
     "discriminates": false,
     "cyclesToFire": 3,
+    "length": 8.84,
+    "diameter": 0.8,
     "blurb": "1 Nanuchka III small missile ships (Wikipedia lists about five active, and the Pacific Fleet's Smerch has already swapped her six P-120 for sixteen Kh-35). Its merits are a very heavy warhead for a small ship and dual-mode terminal homing; its faults are age (a 1972 weapon), a 60 m cruise height, modest speed, and dependence on the ship's over-the-horizon targeting radar (see RU_RADAR_MONOLIT) or off-board cueing to reach beyond its own radar horizon."
   },
   "RU_ASM_P15": {
@@ -227,6 +241,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": false,
     "cyclesToFire": 3,
+    "length": 6.5,
+    "diameter": 0.78,
     "blurb": "Roster note: the P-15M is obsolete and all but gone from the Russian Navy - it is kept here mainly for legacy hulls, the Rubezh coastal launcher, and the many export operators a scenario may include. Historically it is the most combat-proven Soviet anti-ship missile: Egyptian Komar boats sank the Israeli destroyer Eilat in 1967 (the first ship sunk by anti-ship missiles), Indian Osa boats struck targets at Karachi in 1971 including the destroyer Khaibar, and it was fired by both sides in the Iran-Iraq war; but every round fired at Israeli ships in 1973 missed and an Iraqi Silkworm derivative was shot down by HMS Gloucester in 1991."
   },
   "RU_ASM_KH22": {
@@ -251,6 +267,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": false,
     "cyclesToFire": 3,
+    "length": 11.65,
+    "diameter": 0.92,
     "blurb": "The classic Soviet \"carrier killer\": a six-tonne liquid-fuel missile built for regimental salvoes by Backfires against US carrier groups, with a warhead claimed to blow a hole 5 m across and 12 m deep in a large warship (Soviet test figure repeated by Kopp and Wikipedia). For a simulation its strengths are speed, a steep dive that defeats low-elevation point defences, and a very large warhead; its weaknesses are an obsolete fixed-frequency seeker that is easy to jam or decoy and sees only large radar targets, a large radar and infra-red signature in the high cruise, the need for the bomber or an off-board source to fix the target accurately before release (with its own radar the Tu-22M3 must close to within detection range of the ship, inside the reach of naval fighters, unless third-party targeting is available), and toxic hypergolic propellants that make ground handling slow and hazardous."
   },
   "RU_ASM_KH32": {
@@ -274,6 +292,8 @@ export const GEN_WEAPONS = {
     "datalink": true,
     "discriminates": true,
     "cyclesToFire": 3,
+    "length": 11.65,
+    "diameter": 0.92,
     "blurb": "The Kh-32 is what the Kh-22 should have become: the same six-tonne liquid-fuel airframe with half the warhead, roughly double the range, a 40 km cruise altitude and a frequency-agile seeker intended to survive the jamming that would blind the original. Russian sources present it as immune to interception (RBTH quoted an industry source claiming that neither S-400 nor Patriot could detect it on approach), which is marketing rather than evidence: Ukraine reported shooting down two Kh-22/32 on 19 April 2024, and wreckage photographed afterwards was identified as a Kh-32 built in the third quarter of 2023 with fragment damage from a SAM."
   },
   "RU_ASM_KH31": {
@@ -298,6 +318,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": false,
     "cyclesToFire": 2,
+    "length": 5.34,
+    "diameter": 0.36,
     "blurb": "The standard supersonic tactical missile of Russian fighter-bombers, and the roster entry covers two different weapons that share an airframe. info), so it is a frigate-and-below weapon that needs several hits on anything larger."
   },
   "RU_ASM_KH59MK": {
@@ -322,6 +344,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": true,
     "cyclesToFire": 3,
+    "length": 5.7,
+    "diameter": 0.38,
     "blurb": "A heavyweight subsonic anti-ship missile for the Su-30 family: a 320 kg penetrating warhead, twice that of the Kh-35 and three times the Kh-31, on a 285 km sea-skimming profile. It was developed to arm Chinese naval Su-30MK2s, and China received about 200 Kh-59MK/MK2 between 2008 and 2015."
   },
   "RU_ARM_KH58": {
@@ -347,6 +371,8 @@ export const GEN_WEAPONS = {
     "discriminates": true,
     "cyclesToFire": 2,
     "passive": true,
+    "length": 4.8,
+    "diameter": 0.38,
     "blurb": "The heavy Soviet anti-radiation missile: a 650 kg solid-rocket weapon with a 149 kg warhead, built to kill Hawk, Nike Hercules and Patriot radars from outside their engagement range. For naval scenarios it is the weapon a Su-24M or Su-30SM would use against a ship's air-search and fire-control radars, forcing emission control or drawing down the SAM magazine; Wikipedia mentions an unverified \"Kh-58A\" naval/active-seeker variant that should not be modelled."
   },
   "RU_ALBM_KINZHAL": {
@@ -371,6 +397,8 @@ export const GEN_WEAPONS = {
     "datalink": true,
     "discriminates": true,
     "cyclesToFire": 3,
+    "length": 8,
+    "diameter": 1,
     "blurb": "Marketed by Russia as an unstoppable hypersonic carrier-killer; the evidence supports a fast, hard-to-intercept air-launched Iskander with an unproven anti-ship capability. What is solid: it is operational, dual-capable, carried one at a time by a dedicated MiG-31K/I that gives up its air-to-air role and therefore needs fighter escort (Nuclear Notebook), and it has been used in combat since 18 March 2022 (Deliatyn depot)."
   },
   "RU_SAM_S300F": {
@@ -392,6 +420,8 @@ export const GEN_WEAPONS = {
     "guidance": "TVM",
     "cyclesToFire": 1,
     "vls": true,
+    "length": 7.25,
+    "diameter": 0.51,
     "blurb": "Fleet area-defence SAM of the 1980s and still the only long-range SAM on the Slava class. For a simulation the missile matters less than the fire control: one 3R41 Volna director handles six targets with two missiles each, and only within its own sector, so a Slava has a single six-target channel group and no all-round engagement capability - a raid from two widely separated bearings, or a seventh simultaneous target, saturates it."
   },
   "RU_SAM_S300FM": {
@@ -413,6 +443,8 @@ export const GEN_WEAPONS = {
     "guidance": "TVM",
     "cyclesToFire": 1,
     "vls": true,
+    "length": 7.5,
+    "diameter": 0.51,
     "blurb": "The best long-range naval SAM Russia has fielded, but on very few hulls. The engagement arithmetic is the same as S-300F - six targets and twelve missiles per director - with a longer reach, a 10 m floor that at least nominally covers sea-skimmers, and a limited anti-ballistic capability (ONI lists ballistic missiles among its targets; Wikipedia credits it against short-range ballistic missiles)."
   },
   "RU_SAM_REDUT_9M96": {
@@ -434,6 +466,8 @@ export const GEN_WEAPONS = {
     "guidance": "ARH",
     "cyclesToFire": 1,
     "vls": true,
+    "length": 5.65,
+    "diameter": 0.24,
     "blurb": "The modern Russian medium/area SAM and the only one with active-radar terminal homing, which removes the illuminator bottleneck of every earlier Russian naval SAM: several targets on different bearings can be engaged at once, limited by radar tracks and uplinks. It is a navalised relative of the land S-350 (the two share missiles)."
   },
   "RU_SAM_REDUT_9M100": {
@@ -454,6 +488,8 @@ export const GEN_WEAPONS = {
     "cyclesToFire": 0.5,
     "quadPacked": true,
     "vls": true,
+    "length": 2.5,
+    "diameter": 0.125,
     "blurb": "Intended inner layer of the Redut system: an IR-homing, thrust-vectoring short-range missile roughly comparable in role to quad-packed ESSM or CAMM, letting a 12-32 cell ship carry a much deeper self-defence magazine. Because it homes passively it does not load the ship fire-control radar in the end-game and suits salvo defence against a multi-axis raid, but an IR seeker is affected by weather and sea-surface clutter (general characteristic, not a sourced test result)."
   },
   "RU_SAM_SHTIL1": {
@@ -475,6 +511,8 @@ export const GEN_WEAPONS = {
     "guidance": "SARH",
     "cyclesToFire": 1,
     "vls": true,
+    "length": 5.18,
+    "diameter": 0.36,
     "blurb": "Medium-range area/self-defence SAM, the navalised Buk-M2/M3 missile in a vertical launcher. The vertical launcher fixed the old Uragan bottleneck (one round per 12 s from a single arm) - a round can now leave every 1-2 s - but guidance is still semi-active, so the ship can only engage as many targets at once as it has Orekh illuminators bearing, and each illuminator is tied up until intercept."
   },
   "RU_SAM_URAGAN": {
@@ -495,6 +533,8 @@ export const GEN_WEAPONS = {
     "needsIllum": true,
     "guidance": "SARH",
     "cyclesToFire": 0.5,
+    "length": 5.5,
+    "diameter": 0.4,
     "blurb": "First-generation naval Buk. Semi-active homing with one target per Front Dome illuminator; the Russian reference credits the system with six targets engaged in practice (the platform entry records six illuminators on Project 956), but the two single-arm launchers throttle the battery to roughly one round every 12 s per launcher (by arithmetic, ten rounds a minute at the very best), which is the real saturation limit against a dense raid."
   },
   "RU_SAM_KINZHAL": {
@@ -516,6 +556,8 @@ export const GEN_WEAPONS = {
     "guidance": "CMD",
     "cyclesToFire": 0.5,
     "vls": true,
+    "length": 2.9,
+    "diameter": 0.235,
     "blurb": "5-12 km. Strengths for a simulation: vertical cold launch with instant all-round turnover, a fast 3 s launch cycle, four targets and eight missiles per director, an autonomous search radar on each director (45 km), and a 10 m floor."
   },
   "RU_SAM_OSAMA": {
@@ -536,6 +578,8 @@ export const GEN_WEAPONS = {
     "needsIllum": true,
     "guidance": "CMD",
     "cyclesToFire": 0.5,
+    "length": 3.16,
+    "diameter": 0.206,
     "blurb": "A 1960s-design, single-channel, command-guided point-defence missile. For a simulation its limits are severe: one target per launcher; a slow pop-up twin-arm launcher that fires two rounds then needs 16-21 s to reload (about two launches a minute); a subsonic-class missile (about 500 m/s) with a stated maximum target speed of 420 m/s; and a minimum target altitude of 25 m for the Osa-MA, so a modern sea-skimmer at 5-10 m is below the envelope unless the ship has the later MA2 standard."
   },
   "RU_SAM_IGLA_GIBKA": {
@@ -556,6 +600,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "IR",
     "cyclesToFire": 0.5,
+    "length": 1.57,
+    "diameter": 0.072,
     "blurb": "What it is: a small remotely operated, stabilised turret that fires ordinary army MANPADS rounds, designed by MNIIRE Altair with RATEP and KBM Kolomna. It is the only \"SAM\" on the Buyan-M missile corvettes and gives them nothing more than a last-ditch infrared point defence."
   },
   "RU_AAM_R77": {
@@ -576,6 +622,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "ARH",
     "cyclesToFire": 1,
+    "length": 3.71,
+    "diameter": 0.2,
     "blurb": "info) and the key to the fighter threat against a naval force: active-radar terminal homing means every carrying fighter can engage several targets at once and turn away after launch. Employment as documented by RUSI in Ukraine: Su-35S and Su-30SM fly high and fast, lock at long range and launch R-77-1 from beyond 100 km; hit probability at that range is low but the shots force the target defensive, and a few connected."
   },
   "RU_AAM_R27": {
@@ -596,6 +644,8 @@ export const GEN_WEAPONS = {
     "needsIllum": true,
     "guidance": "SARH",
     "cyclesToFire": 1,
+    "length": 4.78,
+    "diameter": 0.23,
     "blurb": "The Soviet-era medium/long-range missile and the only radar-guided AAM that the sources used here associate with the Su-33, which makes it the missile that defines Russian carrier fighter defence. Kinematically impressive in the ER/ET long-burn versions, but its semi-active guidance is a generation behind: one target per fighter, the shooter must keep its nose on the target until impact, and the shot is announced by the illumination."
   },
   "RU_AAM_R73": {
@@ -616,6 +666,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "IR",
     "cyclesToFire": 1,
+    "length": 2.9,
+    "diameter": 0.17,
     "blurb": "The standard Russian dogfight missile: thrust-vectoring, high off-boresight, helmet-cued. The newest R-74M2 is described as designed to match AIM-9X, IRIS-T and ASRAAM (Wikipedia)."
   },
   "RU_AAM_R37M": {
@@ -636,6 +688,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "ARH",
     "cyclesToFire": 1,
+    "length": 4.06,
+    "diameter": 0.38,
     "blurb": "A \"very long-range\" missile (RUSI) and the Russian air weapon that most threatens the maritime patrol aircraft, tankers and AEW aircraft supporting a naval force - Kopp describes the R-37 lineage as intended to kill large ISR and electronic-warfare aircraft at long range. Half-tonne, very fast, active-radar terminal homing, 60 kg warhead."
   },
   "RU_AAM_R33": {
@@ -656,6 +710,8 @@ export const GEN_WEAPONS = {
     "needsIllum": true,
     "guidance": "SARH",
     "cyclesToFire": 1,
+    "length": 4.25,
+    "diameter": 0.38,
     "blurb": "The original long-range weapon of the MiG-31, designed against large high-speed aircraft such as the SR-71, B-1 and B-52 (Wikipedia) and able to reach targets down to 25-50 m. Still in service (Wikipedia) but on the upgraded MiG-31BM it has largely given way to the active-radar R-37M, which outranges it by a factor of two or more and does not tie the launch aircraft to terminal illumination."
   },
   "RU_SAM_PANTSIRM": {
@@ -1006,6 +1062,8 @@ export const GEN_WEAPONS = {
     "discriminates": true,
     "cyclesToFire": 3,
     "vls": true,
+    "length": 8.2,
+    "diameter": 0.514,
     "blurb": "The PLAN's standard long-range anti-ship missile and the main anti-surface weapon of the Type 052D and Type 055 (the DoD 2023 report lists the YJ-18A, 290 nm, for the Luyang III and Renhai classes). It shares the universal VLS with HHQ-9, CJ-10 and ASW missiles, so the number embarked is a load-out choice and is not public; any mix is an analyst assumption."
   },
   "CN_ASM_YJ12": {
@@ -1029,6 +1087,8 @@ export const GEN_WEAPONS = {
     "datalink": true,
     "discriminates": true,
     "cyclesToFire": 3,
+    "length": 7,
+    "diameter": 0.6,
     "blurb": "China's heavy supersonic \"carrier-killer\" cruise missile. Air: DoD states the H-6J (the naval H-6K) \"carries six YJ-12 ASCMs, enabling anti-ship targeting out to the Second Island Chain\"; the H-6K is credited with up to six, the older H-6G could carry only two (Wikipedia); the DoD 2025 report lists \"H-6 with YJ-12, YJ-83\" with a combined bomber-plus-missile reach of 3,100-4,000 km."
   },
   "CN_ASM_YJ83": {
@@ -1053,6 +1113,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": true,
     "cyclesToFire": 2,
+    "length": 6.38,
+    "diameter": 0.36,
     "blurb": "The most numerous anti-ship missile in Chinese service - Carlson calls it the dominant PLAN anti-ship missile, and the DoD reports list the YJ-83 / YJ-83J as the weapon of the PLAN's frigates, corvettes and older modernised combatants. Typical fits are two quadruple canister groups (eight rounds) on frigates such as the Type 054A (Wikipedia: 2 x 4), four rounds on the Type 056 corvette and eight on the Type 022 catamaran (launcher counts for classes other than the 054A are from the sibling platform files, not re-verified here)."
   },
   "CN_ASM_YJ62": {
@@ -1076,6 +1138,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": true,
     "cyclesToFire": 3,
+    "length": 7,
+    "diameter": 0.54,
     "blurb": "China's first long-range subsonic anti-ship missile, analogous to the anti-ship Tomahawk: a large warhead on a slow, low-flying, turbofan-powered airframe (Janes names the WS500 turbofan and a solid booster). Afloat it is carried only by the Type 052C (Luyang II) destroyers, in two quadruple canister launchers (eight rounds); the DoD 2023 report lists \"YJ-62 (270 nm): Luyang II\"."
   },
   "CN_ASM_YJ82": {
@@ -1100,6 +1164,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": true,
     "cyclesToFire": 2,
+    "length": 4.57,
+    "diameter": 0.36,
     "blurb": "A short-range, Sub-Harpoon-style weapon that gave Chinese-built submarines their first submerged-launch anti-ship missile. USCC (2015) records that the Song, Yuan, Shang and Han classes \"previously\" all carried it, and DoD now states the Song, Yuan and Shang classes field the YJ-18 instead, so by 2026 the YJ-82 is a legacy round - plausibly still in magazines of older Song-class boats and any remaining Han, but superseded as the primary weapon (hence \"limited service\"; exact inventory status is not public)."
   },
   "CN_ASM_YJ91": {
@@ -1125,6 +1191,8 @@ export const GEN_WEAPONS = {
     "discriminates": true,
     "cyclesToFire": 2,
     "passive": true,
+    "length": 4.7,
+    "diameter": 0.36,
     "blurb": "5 ramjet weapon whose purpose in a naval scenario is to force surface-to-air missile radars - afloat or ashore - to shut down or be hit, opening the way for subsonic YJ-83K and bomber-launched missiles. Confirmed carriers in the sources opened are the Su-30MKK/MK2 (a photographed pair on a PLAAF Su-30MKK; the type is not in the roster, hence the coined id CN_FTR_SU30MKK) and the J-15 (a Janes report of PLANAF J-15s armed with KD-88 and YJ-91, and the Wikipedia J-15 armament list)."
   },
   "CN_ASM_YJ20": {
@@ -1173,6 +1241,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": true,
     "cyclesToFire": 3,
+    "length": 9.39,
+    "diameter": 0.8,
     "blurb": "STATUS IN CHINA: being withdrawn. The mid-life modernisation of the four Sovremenny-class destroyers removes the Moskit and puts eight Chinese YJ-12 supersonic missiles in the same two quadruple launcher positions: Hangzhou completed in late 2019, Fuzhou was back in service by March 2022 (Global Times: eight YJ-12 replaced the original eight P-270), and the 956EM Taizhou was unveiled after refit on 24 April 2026 with YJ-12 in place of Moskit (Army Recognition)."
   },
   "CN_ASM_3M54E": {
@@ -1197,6 +1267,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": false,
     "cyclesToFire": 2,
+    "length": 8.2,
+    "diameter": 0.534,
     "blurb": "WHO HAS IT: DoD CMPR 2023 - eight of the PLAN's twelve Kilo-class submarines are equipped with the Russian-built SS-N-27b ASCM (120 nm); the first two Kilos (non-ASCM-capable) have been retired. By elimination this means the eight Project 636M boats: of the ten remaining hulls only eight are ASCM-capable, which leaves the two older Project 636 boats without the missile (an inference from DoD's count, consistent with CN_SSK_KILO)."
   },
   "CN_ASM_KD88": {
@@ -1220,6 +1292,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": true,
     "cyclesToFire": 2,
+    "length": 4.7,
+    "diameter": 0.36,
     "blurb": "ROLE: the PLA's standard medium stand-off precision air-to-surface missile for tactical aircraft, used by both the Air Force and Naval Aviation; roughly the Chinese counterpart of SLAM / AGM-84E in concept (a turbojet anti-ship airframe given an electro-optical seeker). CARRIERS: Wikipedia lists JH-7A, J-10C, J-16 and J-15, with the J-11 family also named; Janes published CCTV imagery in November 2019 of carrier-capable J-15s at Huangdicun armed with KD-88 (one aircraft) and YJ-91 (another), the first such release."
   },
   "CN_SAM_HHQ9": {
@@ -1239,6 +1313,8 @@ export const GEN_WEAPONS = {
     "guidance": "TVM",
     "cyclesToFire": 1,
     "vls": true,
+    "length": 6.8,
+    "diameter": 0.7,
     "blurb": "ROLE: the PLAN's first indigenous area-defence missile; with the Type 346 'Dragon Eye' phased array it made the Type 052C the first Chinese surface combatant with real fleet air defence (Wertheim). Six ships (Wikipedia; Naval Technology's older page still says two), 48 rounds each (Naval Technology; Wikipedia)."
   },
   "CN_SAM_HHQ9B": {
@@ -1278,6 +1354,8 @@ export const GEN_WEAPONS = {
     "guidance": "SARH",
     "cyclesToFire": 1,
     "vls": true,
+    "length": 5.01,
+    "diameter": 0.34,
     "blurb": "ROLE: the PLAN's standard medium-range SAM, 'the operational analogue of ESSM' (Naval News), arming the 40-plus Type 054A frigates, the Type 054B, and - by retrofit - the Type 051B, Type 052B and all four Sovremenny-class destroyers, where it replaced Russian Shtil arm launchers. It is also in Pakistani service on the Type 054A/P as LY-80N."
   },
   "CN_SAM_HHQ10": {
@@ -1297,6 +1375,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "RF_IR",
     "cyclesToFire": 0.5,
+    "length": 2,
+    "diameter": 0.12,
     "blurb": "ROLE: inner-layer hard-kill defence against anti-ship missiles, the Chinese counterpart of RIM-116 RAM in concept, launcher and guidance (Naval News; GlobalSecurity). The most widely fitted missile in the PLAN, from corvettes to carriers."
   },
   "CN_SAM_HHQ7": {
@@ -1317,6 +1397,8 @@ export const GEN_WEAPONS = {
     "needsIllum": true,
     "guidance": "CMD",
     "cyclesToFire": 0.5,
+    "length": 3,
+    "diameter": 0.156,
     "blurb": "STATUS (corrects the roster): by December 2026 the HHQ-7 is a residual system, absent from every platform in this database's roster. It was removed from the Type 051B Shenzhen (replaced by a 32-cell HHQ-16 VLS in the 2014-2016 refit), from the two Type 054 frigates (replaced by a 24-round HQ-10 launcher before 2020) and, per Wikipedia, from PLAN Type 053H3 Jiangwei II frigates in a mid-life upgrade seen from 2015 (HQ-10 in its place; that passage is tagged 'citation needed')."
   },
   "CN_SAM_RIF": {
@@ -1338,6 +1420,8 @@ export const GEN_WEAPONS = {
     "guidance": "TVM",
     "cyclesToFire": 1,
     "vls": true,
+    "length": 7.5,
+    "diameter": 0.519,
     "blurb": "ROLE: stop-gap area defence bought from Russia while the HHQ-9 / Type 346 combination matured; it gave the PLAN its longest-ranged naval SAM of the 2000s. Bussert (2007) judged the Type 051C's air defence less advanced than the Type 052C's but said it filled the need for large fleet air-defence ships."
   },
   "CN_SAM_SHTIL": {
@@ -1358,6 +1442,8 @@ export const GEN_WEAPONS = {
     "needsIllum": true,
     "guidance": "SARH",
     "cyclesToFire": 1,
+    "length": 5.55,
+    "diameter": 0.4,
     "blurb": "STATUS (corrects the roster): the Shtil family has been progressively removed from the PLAN and should be treated as out of service at the reference date. Naval News (September 2025) lists the HQ-16 in the H/AKJ-16 VLS as present on the modernised Type 051B, Type 052B and Sovremenny-class ships; Wikipedia's Type 052B article says the HQ-16 VLS was installed during modernisation; the Project 956E pair were having their 3S90 launchers replaced by VLS when photographed in refit by April 2016 (Navy Recognition) and now carry a 32-cell VLS; and the Project 956EM Taizhou was shown on 24 April 2026 with all Russian weapons replaced (48-cell VLS, HQ-10, two H/PJ-11), with Army Recognition describing all four ships as upgraded and active."
   },
   "CN_AAM_PL15": {
@@ -1377,6 +1463,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "ARH",
     "cyclesToFire": 1,
+    "length": 4,
+    "diameter": 0.203,
     "blurb": "The standard Chinese beyond-visual-range missile and the weapon that most worries Western air forces: RUSI assesses that it out-ranges the AIM-120C/D and gives an \"absolute range advantage\" over them, with an AESA seeker that is hard to jam. It needs no illumination; the launching fighter can turn away once the seeker is active, and Wikipedia states that midcourse updates can be supplied by AEW&C aircraft."
   },
   "CN_AAM_PL12": {
@@ -1396,6 +1484,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "ARH",
     "cyclesToFire": 1,
+    "length": 3.85,
+    "diameter": 0.203,
     "blurb": "China's first indigenous active-radar missile, broadly an AIM-120A/B-to-C-5 class weapon. It remains the main BVR armament of the baseline J-15 on Liaoning and Shandong and of the land-based J-11BH, and RUSI places its range between the AIM-120B and AIM-120C-5, so those aircraft are out-ranged by opponents carrying the latest AMRAAM versions (inference); it is being replaced across the force by the PL-15."
   },
   "CN_AAM_PL10": {
@@ -1415,6 +1505,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "IR",
     "cyclesToFire": 0.5,
+    "length": 3,
+    "diameter": 0.16,
     "blurb": "China's current within-visual-range missile, in the AIM-9X / ASRAAM / IRIS-T class. RUSI rates it comparable to ASRAAM and IRIS-T with kinematic performance superior to the AIM-9X, and a seeker highly resistant to flares; it is fired off-boresight with a helmet sight, so in a close fight any Chinese fighter carrying it can shoot without pointing its nose."
   },
   "CN_AAM_PL8": {
@@ -1434,6 +1526,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "IR",
     "cyclesToFire": 0.5,
+    "length": 2.95,
+    "diameter": 0.16,
     "blurb": "Legacy short-range dogfight missile, a licence-built Israeli Python 3 (the \"Number 8 Project\" began in September 1983). The PL-8B version is still the wingtip weapon of the ski-jump J-15 on Liaoning and Shandong and of older land-based naval fighters, so it matters for any scenario involving those air wings."
   },
   "CN_CIWS_1130": {
@@ -1678,6 +1772,8 @@ export const GEN_WEAPONS = {
     "datalink": true,
     "discriminates": true,
     "cyclesToFire": 3,
+    "length": 4.26,
+    "diameter": 0.635,
     "blurb": "Stealthy, autonomous, long legs, and it flies low. Low observability plus a sea-skimming profile means the defender is fighting both the radar equation and the horizon at once. Air-launched: it comes off a Super Hornet, a P-8 or a bomber, not out of a ship."
   },
   "NSM": {
@@ -1702,6 +1798,7 @@ export const GEN_WEAPONS = {
     "discriminates": true,
     "cyclesToFire": 2,
     "passive": true,
+    "length": 3.96,
     "blurb": "Passive imaging-infrared seeker: it never radiates, so the target gets no warning from ESM. Sea-skimming the whole way."
   },
   "HARPOON": {
@@ -1725,6 +1822,8 @@ export const GEN_WEAPONS = {
     "datalink": false,
     "discriminates": false,
     "cyclesToFire": 2,
+    "length": 4.63,
+    "diameter": 0.343,
     "blurb": "The workhorse. Active radar seeker turns on at a set range from the aim point: early turn-on finds a stale track, but announces the shot."
   },
   "US_ASM_MST": {
@@ -1749,6 +1848,8 @@ export const GEN_WEAPONS = {
     "discriminates": true,
     "cyclesToFire": 3,
     "vls": true,
+    "length": 6.25,
+    "diameter": 0.52,
     "blurb": "A Tomahawk with a seeker. It outranges every sensor in the task force many times over, flies for the better part of two hours to get there, and arrives subsonic. Whether there is still a ship where it was sent is the whole question."
   },
   "US_ASM_JSM": {
@@ -1773,6 +1874,7 @@ export const GEN_WEAPONS = {
     "discriminates": true,
     "cyclesToFire": 3,
     "passive": true,
+    "length": 4,
     "blurb": "ROSTER NOTE: JSM is not a US Navy weapon. 7 billion in June 2026 with delivery by end-2029."
   },
   "US_ARM_AARGMER": {
@@ -1797,6 +1899,8 @@ export const GEN_WEAPONS = {
     "discriminates": true,
     "cyclesToFire": 2,
     "passive": true,
+    "length": 4.17,
+    "diameter": 0.254,
     "blurb": "The Navy's suppression/destruction-of-enemy-air-defence missile, and a useful quick-reaction supersonic weapon against a ship's radars: an anti-radiation hit will not sink a warship but can blind its fire-control and search radars (the 68 kg fragmentation warhead is designed to shred antennas). In a naval scenario it is typically fired by Growlers and Super Hornets ahead of or alongside a subsonic LRASM/Harpoon raid to force the defender to choose between radiating and being hit or shutting down."
   },
   "SM2": {
@@ -1816,6 +1920,8 @@ export const GEN_WEAPONS = {
     "guidance": "SARH",
     "cyclesToFire": 1,
     "vls": true,
+    "length": 4.72,
+    "diameter": 0.343,
     "blurb": "Area air defence. Reaches far, but only as far as the ship can see, and it needs an illuminator for its last seconds. A sea-skimmer stays under the horizon until about 30 km."
   },
   "US_SAM_SM6": {
@@ -1835,6 +1941,8 @@ export const GEN_WEAPONS = {
     "guidance": "ARH",
     "cyclesToFire": 1,
     "vls": true,
+    "length": 6.55,
+    "diameter": 0.343,
     "blurb": "The long arm. Its own active seeker means no illuminator, and with another unit's track it can be fired at something the ship itself cannot see."
   },
   "ESSM": {
@@ -1855,6 +1963,8 @@ export const GEN_WEAPONS = {
     "cyclesToFire": 1,
     "quadPacked": true,
     "vls": true,
+    "length": 3.66,
+    "diameter": 0.254,
     "blurb": "Quad-packed point defence. Four to a VLS cell, which is how a destroyer survives a saturation raid instead of running dry."
   },
   "RAM": {
@@ -1873,6 +1983,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "RF_IR",
     "cyclesToFire": 0.5,
+    "length": 2.88,
+    "diameter": 0.159,
     "blurb": "Last-ditch, fire-and-forget. Passive RF/IR homing: no illuminator needed, so it works when the fire-control channels are saturated."
   },
   "AMRAAM": {
@@ -1891,6 +2003,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "ARH",
     "cyclesToFire": 1,
+    "length": 3.65,
+    "diameter": 0.178,
     "blurb": "The reason a fighter on station is worth more than another cell of SM-2: it carries its own launcher three hundred miles from the ship and shoots the archer instead of the arrow."
   },
   "SIDEWINDER": {
@@ -1909,6 +2023,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "IR",
     "cyclesToFire": 1,
+    "length": 3.02,
+    "diameter": 0.127,
     "blurb": "Short-range infrared. No radar warning for the target until it is far too late to matter."
   },
   "US_AAM_AIM174": {
@@ -1927,6 +2043,8 @@ export const GEN_WEAPONS = {
     "fireAndForget": true,
     "guidance": "ARH",
     "cyclesToFire": 1,
+    "length": 5,
+    "diameter": 0.34,
     "blurb": "The longest-ranged air-to-air missile the US has fielded and the first dedicated long-range Navy AAM since the AIM-54 Phoenix retired in 2004. Only the F/A-18E/F is confirmed to carry it."
   },
   "CIWS": {
