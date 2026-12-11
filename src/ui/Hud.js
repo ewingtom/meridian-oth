@@ -325,6 +325,11 @@ export class Hud {
     const names = { TACTICAL: 'TACTICAL PLOT', FOLLOW: 'UNIT CAMERA', BRIDGE: 'BRIDGE', MISSILE: 'WEAPON CAMERA' };
     let sub = alt > 1000 ? `${(alt / 1000).toFixed(alt > 10000 ? 0 : 1)} km` : `${Math.round(alt)} m`;
     if (c.mode === 'FOLLOW' && c.followUnit) sub = c.followUnit.name;
+    // Under water with a submarine: say how deep she is, since nothing else on
+    // screen can.
+    if (c.mode === 'FOLLOW' && c.followUnit?.isSub && c.diveT > 0.5) {
+      sub = `${c.followUnit.name} · ${Math.round(Math.max(0, -c.followUnit.alt))} m`;
+    }
     if (c.mode === 'BRIDGE' && c.bridgeUnit) sub = c.bridgeUnit.name;
     // The weapon camera draws its own, richer header; two overlapping labels in
     // the same corner is just noise.

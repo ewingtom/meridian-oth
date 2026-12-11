@@ -285,6 +285,17 @@ export class SkySystem {
   // a quarter of the clear-sky value — the diffuse FRACTION goes up, the diffuse
   // TOTAL still goes down. Hence a hard cut on the sun and a softer one on the
   // two diffuse terms, which multiply out to about 0.25 at full overcast.
+  /**
+   * Scale the light on everything in the scene for a camera under water: the
+   * sun and the sky both lose most of their strength in the first hundred
+   * metres. (1, 1) is air. See UnderwaterView.
+   */
+  setWaterLight(key, fill) {
+    if (this.waterKey === key && this.waterFill === fill) return;
+    this.waterKey = key; this.waterFill = fill;
+    this._applyLightBudget();
+  }
+
   _applyLightBudget() {
     const oc = this._overcast ?? 0;
     const rain = this._rainFall ?? 0;
@@ -301,7 +312,8 @@ export class SkySystem {
     // sky's split, this lands at 0.28 under full overcast, against the ~0.25 the
     // real numbers give. Night is handled by the palette, not here.
     this.weatherLight = 0.85 * beam + 0.15 * diffuse;
-    this.sunLight.intensity = (this._sunBase ?? 1) * beam * this.keyScale;
+    const wKey = this.waterKey ?? 1, wFill = this.waterFill ?? 1;
+    this.sunLight.intensity = (this._sunBase ?? 1) * beam * this.keyScale * wKey;
 
     /*
      * Moon key, strongest when the sun is furthest down.
@@ -321,10 +333,10 @@ export class SkySystem {
         Math.sin(el) * 400,
         Math.cos(az) * Math.cos(el) * 400,
       );
-      this.moonLight.intensity = 0.16 * night * beam * this.keyScale;
+      this.moonLight.intensity = 0.16 * night * beam * this.keyScale * wKey;
     }
-    this.hemiLight.intensity = (this._hemiBase ?? 0.5) * diffuse * this.fillScale;
-    this.scene.environmentIntensity = (this._envBase ?? 1) * diffuse * this.fillScale;
+    this.hemiLight.intensity = (this._hemiBase ?? 0.5) * diffuse * this.fillScale * wFill;
+    this.scene.environmentIntensity = (this._envBase ?? 1) * diffuse * this.fillScale * wFill;
     // The sky shader uses uSunColor for the sun's glow AND for the light on the
     // cloud deck. With no direct beam there is no bright disc and no lit cloud
     // top, so this has to follow the beam down or a storm keeps a hot spot in it.
