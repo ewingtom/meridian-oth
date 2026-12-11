@@ -221,7 +221,7 @@ void main() {
   // through, and the sun's silver lining multiplied the remainder into
   // horizontal comb lines across every cloud near a low sun.
   vec2 jc = mod(floor(gl_FragCoord.xy), 3.0);
-  float jitter = (mod((jc.x + jc.y * 3.0) * 4.0, 9.0) + 0.5) / 9.0;
+  float jitter = (mod((jc.x + jc.y * 3.0) * 4.0, 9.0) + 0.5) / 9.0 * 0.5;   // half a step: what does not cancel grows with the square
 
   // How many steps this pixel actually needs.
   //
@@ -557,6 +557,14 @@ void main() {
   }
 
   float alpha = (1.0 - trans) * uCloudiness;
+  // The march blurs the field to its step length, so a heap cloud arrives here
+  // as a soft ramp of opacity several hundred metres wide: a smear. A cumulus
+  // has an edge. Steepening the ramp gives the same cloud a body and a rim
+  // without adding any detail the march could not resolve.
+  {
+    float heap = smoothstep(0.30, 0.62, uCloudCoverage);
+    alpha = mix(alpha, smoothstep(0.10, 0.62, alpha), heap * 0.85);
+  }
   if (alpha < 0.004) discard;
   vec2 uv = uvMid;
   float dens = 1.0 - trans;
