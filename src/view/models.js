@@ -248,10 +248,15 @@ function finPanel(opts) {
   return m;
 }
 
-/** Mirror a panel to the other side. */
+/**
+ * Mirror a panel to the other side: its shape AND where it sits. Flipping only the scale left a
+ * panel set outboard of the centreline (the Backfire's swing wing, a Flanker's wing) with its twin
+ * on the same side, buried in the fuselage, so the aircraft flew with one wing.
+ */
 function mirror(m) {
   const c = m.clone();
   c.scale.x = -1;
+  c.position.x = -m.position.x;
   return c;
 }
 
@@ -742,6 +747,133 @@ export function buildBackfire() {
   return g;
 }
 
+/**
+ * A pair of fins, one each side, each canted outward by `cant`. Built as a group and mirrored as a
+ * group: mirroring a fin directly flips its span axis, which (once it is stood on edge) points the
+ * copy at the sea.
+ */
+function finPair({ x, y, z, cant = 0, ...panel }) {
+  const g = new THREE.Group();
+  const one = new THREE.Group();
+  const fin = finPanel(panel);
+  fin.rotation.z = Math.PI / 2 - cant;
+  one.add(fin);
+  one.position.set(x, y, z);
+  const other = one.clone();
+  other.position.x = -x;
+  other.scale.x = -1;
+  g.add(one, other);
+  return g;
+}
+
+function bubbleCanopy(w, h, len, y, z) {
+  const cp = new THREE.Mesh(new THREE.SphereGeometry(1, 16, 10, 0, Math.PI * 2, 0, Math.PI * 0.5), MATS.canopy);
+  cp.scale.set(w, h, len);
+  cp.position.set(0, y, z);
+  return cp;
+}
+
+/**
+ * The Sukhoi and Mikoyan family: twin engines in widely spaced nacelles under a blended lifting
+ * body, a long tail sting between them, a fin on each nacelle and a big ogival root extension
+ * running forward to the cockpit. One builder at two sizes: the Flanker (Su-27/30/33/35, J-11,
+ * J-15, J-16) at 22 m with canards on the naval and multirole versions, the Fulcrum (MiG-29K) at
+ * 17 m with its fins canted a little outward. Drawn as Hornets until now, which is the one
+ * aircraft every reader of the plot would know they are not.
+ */
+export function buildFlanker({ k = 1, canards = false, cant = 0 } = {}) {
+  const g = new THREE.Group();
+  const P = (pts) => pts.map(([z, r]) => [z * k, r * k]);
+  const body = fuselage(P([
+    [10.9, 0.05], [10.2, 0.42], [9.0, 0.72], [7.4, 0.92], [5.4, 1.02], [3.0, 1.05],
+    [0.0, 0.95], [-4.0, 0.80], [-7.5, 0.55], [-10.0, 0.34], [-11.2, 0.12],
+  ]), 22, MATS.greySkin);
+  body.scale.set(1.2, 0.85, 1);
+  g.add(body);
+  // The blended centre section and its leading-edge root extension.
+  const lerx = wingPanel({ root: 10.5 * k, tip: 4.2 * k, span: 2.5 * k, sweep: 7.2 * k, dihedral: 0, thickness: 0.06, material: MATS.greySkin });
+  lerx.position.set(0, -0.15 * k, 1.6 * k);
+  g.add(lerx, mirror(lerx));
+  const wing = wingPanel({ root: 4.6 * k, tip: 1.3 * k, span: 5.4 * k, sweep: 3.7 * k, dihedral: -0.03, thickness: 0.06, material: MATS.greySkin });
+  wing.position.set(2.4 * k, -0.2 * k, -3.0 * k);
+  g.add(wing, mirror(wing));
+  for (const sgn of [1, -1]) {
+    const nac = new THREE.Mesh(new THREE.CylinderGeometry(0.62 * k, 0.66 * k, 10.8 * k, 16), MATS.greySkin);
+    nac.rotation.x = Math.PI / 2;
+    nac.position.set(sgn * 1.35 * k, -0.62 * k, -3.6 * k);
+    g.add(nac);
+    const intake = new THREE.Mesh(new THREE.BoxGeometry(1.15 * k, 0.95 * k, 2.6 * k), MATS.greySkin);
+    intake.position.set(sgn * 1.35 * k, -0.72 * k, 2.4 * k);
+    g.add(intake);
+    const mouth = new THREE.Mesh(new THREE.BoxGeometry(0.95 * k, 0.85 * k, 0.1 * k), MATS.darkGrey);
+    mouth.position.set(sgn * 1.35 * k, -0.78 * k, 3.72 * k);
+    g.add(mouth);
+    const nz = new THREE.Mesh(new THREE.CylinderGeometry(0.52 * k, 0.6 * k, 1.4 * k, 16, 1, true), MATS.exhaust);
+    nz.rotation.x = Math.PI / 2;
+    nz.position.set(sgn * 1.35 * k, -0.62 * k, -9.6 * k);
+    g.add(nz);
+  }
+  g.add(finPair({ x: 2.05 * k, y: 0.15 * k, z: -6.9 * k, cant, root: 3.7 * k, tip: 1.3 * k, span: 3.6 * k, sweep: 2.8 * k, dihedral: 0, thickness: 0.06, material: MATS.greySkin }));
+  const stab = wingPanel({ root: 3.0 * k, tip: 1.1 * k, span: 3.3 * k, sweep: 1.9 * k, dihedral: 0, thickness: 0.06, material: MATS.greySkin });
+  stab.position.set(2.0 * k, -0.6 * k, -8.6 * k);
+  g.add(stab, mirror(stab));
+  if (canards) {
+    const c = wingPanel({ root: 1.9 * k, tip: 0.7 * k, span: 1.7 * k, sweep: 1.1 * k, dihedral: 0, thickness: 0.05, material: MATS.greySkin });
+    c.position.set(1.0 * k, 0.05 * k, 4.9 * k);
+    g.add(c, mirror(c));
+  }
+  g.add(bubbleCanopy(0.55 * k, 0.55 * k, 1.7 * k, 0.6 * k, 6.9 * k));
+  // A missile under each wing, where the station is.
+  for (const sgn of [1, -1]) {
+    const m = buildMissileMesh({ length: 4.0 * k, radius: 0.12 * k, tone: 'light' });
+    m.position.set(sgn * 4.6 * k, -0.55 * k, -3.0 * k);
+    g.add(m);
+  }
+  g.userData.wingSpan = 14.7 * k;
+  return g;
+}
+
+/**
+ * A fifth-generation airframe: a wide chined body, caret intakes, a trapezoidal wing, twin fins
+ * canted well outward and nothing hung outside. The J-35 at 17 m; with canards and a longer body,
+ * the J-20.
+ */
+export function buildStealthFighter({ k = 1, canards = false } = {}) {
+  const g = new THREE.Group();
+  const P = (pts) => pts.map(([z, r]) => [z * k, r * k]);
+  const body = fuselage(P([
+    [8.8, 0.05], [8.1, 0.46], [6.6, 0.82], [4.2, 1.12], [0.0, 1.25],
+    [-4.0, 1.12], [-7.0, 0.85], [-8.6, 0.55],
+  ]), 6, MATS.navyGrey);    // six sides: the faceted, chined section
+  body.scale.set(1.55, 0.62, 1);
+  g.add(body);
+  for (const sgn of [1, -1]) {
+    const intake = new THREE.Mesh(new THREE.BoxGeometry(0.9 * k, 1.0 * k, 4.2 * k), MATS.navyGrey);
+    intake.position.set(sgn * 1.75 * k, -0.1 * k, 2.0 * k);
+    intake.rotation.z = sgn * 0.25;
+    g.add(intake);
+    const nz = new THREE.Mesh(new THREE.CylinderGeometry(0.5 * k, 0.56 * k, 1.2 * k, 14, 1, true), MATS.exhaust);
+    nz.rotation.x = Math.PI / 2;
+    nz.position.set(sgn * 0.72 * k, -0.05 * k, -8.6 * k);
+    g.add(nz);
+  }
+  const wing = wingPanel({ root: 6.4 * k, tip: 1.5 * k, span: 4.4 * k, sweep: 4.1 * k, dihedral: 0, thickness: 0.05, material: MATS.navyGrey });
+  wing.position.set(1.6 * k, -0.1 * k, -2.4 * k);
+  g.add(wing, mirror(wing));
+  g.add(finPair({ x: 1.5 * k, y: 0.35 * k, z: -6.4 * k, cant: 0.45, root: 3.1 * k, tip: 1.0 * k, span: 2.7 * k, sweep: 2.3 * k, dihedral: 0, thickness: 0.05, material: MATS.navyGrey }));
+  const stab = wingPanel({ root: 2.6 * k, tip: 1.0 * k, span: 2.6 * k, sweep: 1.7 * k, dihedral: 0, thickness: 0.05, material: MATS.navyGrey });
+  stab.position.set(1.4 * k, -0.15 * k, -7.9 * k);
+  g.add(stab, mirror(stab));
+  if (canards) {
+    const c = wingPanel({ root: 2.2 * k, tip: 0.8 * k, span: 2.2 * k, sweep: 1.4 * k, dihedral: 0.08, thickness: 0.05, material: MATS.navyGrey });
+    c.position.set(1.4 * k, 0.15 * k, 3.6 * k);
+    g.add(c, mirror(c));
+  }
+  g.add(bubbleCanopy(0.55 * k, 0.5 * k, 1.8 * k, 0.55 * k, 5.4 * k));
+  g.userData.wingSpan = 11.5 * k;
+  return g;
+}
+
 // ── ordnance ────────────────────────────────────────────────────────────────
 
 /** Generic missile airframe: ogive nose, body, cruciform fins, booster skirt. */
@@ -904,7 +1036,13 @@ export const AIRCRAFT_BUILDERS = {
   aircraft_backfire: buildBackfire,
   aircraft_ka27: () => buildHelix(),
   aircraft_ka31: () => buildHelix({ aew: true }),
+  aircraft_flanker: () => buildFlanker(),
+  aircraft_flanker_canard: () => buildFlanker({ canards: true }),
+  aircraft_fulcrum: () => buildFlanker({ k: 0.79, cant: 0.12 }),
+  aircraft_j35: () => buildStealthFighter(),
+  aircraft_j20: () => buildStealthFighter({ k: 1.18, canards: true }),
 };
 
 /** Airframes that are drawn procedurally and have no glTF, so the view does not ask for one. */
-export const PROCEDURAL_ONLY = new Set(['aircraft_ka27', 'aircraft_ka31']);
+export const PROCEDURAL_ONLY = new Set(['aircraft_ka27', 'aircraft_ka31', 'aircraft_flanker', 'aircraft_flanker_canard',
+  'aircraft_fulcrum', 'aircraft_j35', 'aircraft_j20']);

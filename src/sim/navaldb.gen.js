@@ -6978,7 +6978,7 @@ export const GEN_PLATFORMS = {
     "hp": 10,
     "accelTime": 14,
     "turnRate": 0.22,
-    "model": "aircraft_fa18",
+    "model": "aircraft_flanker_canard",
     "strike": true,
     "sensors": [
       {
@@ -7082,7 +7082,7 @@ export const GEN_PLATFORMS = {
     "hp": 10,
     "accelTime": 14,
     "turnRate": 0.22,
-    "model": "aircraft_fa18",
+    "model": "aircraft_flanker",
     "strike": true,
     "sensors": [
       {
@@ -7166,7 +7166,7 @@ export const GEN_PLATFORMS = {
     "hp": 10,
     "accelTime": 14,
     "turnRate": 0.22,
-    "model": "aircraft_fa18",
+    "model": "aircraft_flanker_canard",
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -7265,7 +7265,7 @@ export const GEN_PLATFORMS = {
     "hp": 10,
     "accelTime": 14,
     "turnRate": 0.22,
-    "model": "aircraft_fa18",
+    "model": "aircraft_fulcrum",
     "strike": true,
     "sensors": [
       {
@@ -11697,7 +11697,7 @@ export const GEN_PLATFORMS = {
     "hp": 10,
     "accelTime": 14,
     "turnRate": 0.22,
-    "model": "aircraft_fa18",
+    "model": "aircraft_flanker",
     "strike": true,
     "sensors": [
       {
@@ -11781,7 +11781,7 @@ export const GEN_PLATFORMS = {
     "hp": 10,
     "accelTime": 14,
     "turnRate": 0.22,
-    "model": "aircraft_fa18",
+    "model": "aircraft_flanker_canard",
     "strike": true,
     "sensors": [
       {
@@ -11912,7 +11912,7 @@ export const GEN_PLATFORMS = {
     "hp": 10,
     "accelTime": 14,
     "turnRate": 0.22,
-    "model": "aircraft_fa18",
+    "model": "aircraft_flanker_canard",
     "strike": true,
     "sensors": [
       {
@@ -12032,7 +12032,7 @@ export const GEN_PLATFORMS = {
     "hp": 10,
     "accelTime": 14,
     "turnRate": 0.22,
-    "model": "aircraft_fa18",
+    "model": "aircraft_j35",
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -12121,7 +12121,7 @@ export const GEN_PLATFORMS = {
     "hp": 10,
     "accelTime": 14,
     "turnRate": 0.22,
-    "model": "aircraft_fa18",
+    "model": "aircraft_j20",
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -12198,7 +12198,7 @@ export const GEN_PLATFORMS = {
     "hp": 10,
     "accelTime": 14,
     "turnRate": 0.22,
-    "model": "aircraft_fa18",
+    "model": "aircraft_flanker",
     "sensors": [
       {
         "mode": "ACTIVE",
