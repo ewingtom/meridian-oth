@@ -354,7 +354,8 @@ class Game {
           // An aircraft off the bow. Worth the inset: it is the one moment that
           // shows what a carrier actually is.
           if (!see(ev.unit)) break;
-          this.view.launchCloud(ev.unit.x, ev.unit.z, 22, ev.unit.heading, 1.1, false);
+          // Catapult steam; a ski-jump deck has none, only the jet's own wash off the bow.
+          if (ev.unit.deck?.catapults > 0) this.view.launchCloud(ev.unit.x, ev.unit.z, 22, ev.unit.heading, 1.1, false);
           this.audio.launch('ASM', dist(ev.unit.x, ev.unit.z));
           this.pipDir.offer('CATSHOT', {
             unit: ev.unit, ord: ev.aircraft, x: ev.unit.x, z: ev.unit.z, alt: 22,

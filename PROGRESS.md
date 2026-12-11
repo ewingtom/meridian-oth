@@ -536,3 +536,35 @@ The fuel entry above found that an engine order did nothing on anything flying a
 - **Unchanged:** a fixed-wing aircraft still cannot go below 55% of cruise, so STOP and SLOW on one settle there. Ships keeping station on the guide still take their speed from the formation.
 
 **Checked:** headless, a Poseidon on an orbit: cruise 226 m/s and 602 s of fuel in ten minutes; FLANK 252 m/s and 713 s; STOP 124 m/s and 603 s; released, back to 226 m/s. In the game through the order bar's buttons: FLANK took her from 226 to 252 m/s on the orbit and the fuel block read "burning 1.2× cruise rate" with the time left down from 5:52 to 4:57; SLOW brought her back down and the burn back to cruise.
+
+### 2026-12-11, evening — the Russian and Chinese carrier air wings
+
+The owner asked for the opposing carriers' air wings to be modelled. Before this the Kuznetsov, Liaoning, Shandong and Fujian were hulls with no aircraft, and none of them could be put in a fight.
+
+**Data (from the sourced database, through `scripts/navaldb-build.mjs`)**
+- Each carrier has the wing its class entry lists. Kuznetsov: 14 Su-33, 14 MiG-29K, 6 Ka-27, 2 Ka-31. Liaoning: 24 J-15, 6 Z-18F. Shandong: 32 J-15, 4 Z-18F. Fujian: 20 J-35, 20 J-15T, 4 KJ-600, 6 Z-20F. What is left out, and why, is in `data/navaldb/game/DERIVATION.md`. The ski-jump Chinese carriers have no airborne early warning, because the database has no entry for the Z-18J's radar.
+- The decks: the ski-jump ships launch one aircraft every 75 to 80 seconds and park 8 or 9 armed aircraft. The Fujian has three catapults, one launch every 42 seconds and 11 spots. A US carrier is one every 32 to 38 seconds with 12 spots. The catapult counts are sourced; the timings are scaled from the US deck and labelled as game figures.
+- Deck fits come from each aircraft's published load-outs. Examples: Su-33 four R-27 and two R-73; MiG-29K two Kh-35 for a strike (the entry says a deck launch is more likely two than four); J-35 six PL-15; J-15T four YJ-83. They use the same arming clock as the US air plan: 5 minutes for air defence, 30 for a strike.
+- Each carrier has an aviation magazine. Its size is not published and is labelled as a game figure.
+- The Kuznetsov is called ADMIRAL KUZNETSOV. Her full name was too long for the plot and the builder had dropped it.
+
+**The opposing commander flies the wing** (`RedCommander._runAirWing` in `src/sim/AI.js`)
+- He keeps two fighters on station with two more armed behind them. Where the wing has a choice, the fighters come from the type with no anti-ship fit: Su-33, J-35.
+- He keeps one radar aircraft up (Ka-31 or KJ-600). It radiates only when his ships do.
+- He keeps one anti-submarine helicopter over the screen.
+- Once he holds the task force, he arms a strike package of up to four. Thirty minutes later it launches, flies the same attack as his bombers, and comes home. One package is out at a time.
+- Aircraft turn for home on the same bingo rule as the player's. They steer for where the carrier is now, are recovered through the deck, and return unfired weapons to the magazine. If the carrier is lost they go to the shore base.
+- A carrier is never the guide of his group. She rides 7 km astern of it, inside the screen. The cruiser stays the flagship, so the briefings and "sink the flagship" objectives read as before.
+
+**Setup:** each navy's carriers are in the opposing surface-group list on the setup screen, one per fight. No mission includes one by default.
+
+**Checked**
+- Headless, four game hours each, with a carrier added to NORTH ANCHOR. Kuznetsov, Fujian and Liaoning each held two fighters, the radar aircraft and the helicopter on station throughout. Relief launched as each pair went home, and the deck recovered, turned round and re-armed them.
+- From a HOT start, the Kuznetsov flew three four-aircraft MiG-29K strikes in two hours, each two Kh-35, and every aircraft was recovered. Her 24 Kh-35 were gone at the end, and she was still afloat.
+- Saved and loaded with aircraft in the air: the deck, the names and every aircraft already flying match an uninterrupted run exactly.
+- In the game: the setup screen offers the carriers and stops at one. With the Fujian sailed, the task force held two of her aircraft as air contacts at track quality 4 after 40 minutes, before it held the carrier.
+
+**Found, not changed**
+- After a load, aircraft launched later sit a few hundred metres from where an uninterrupted run puts them. The ships match exactly, and so do the aircraft that were already flying. The cause was not found.
+- The opposing ASW helicopter does not dip its sonar. It orbits and drops on contacts the force already holds.
+- The opposing deck's aircraft could not be photographed: the browser pane was hidden, and the view does not draw a hostile aircraft the player does not hold.

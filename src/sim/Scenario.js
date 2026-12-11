@@ -420,8 +420,19 @@ function spawnRed(world, spec, scenario, rng) {
   // The flagship is the biggest hull in the group. Objectives that say "sink
   // the flagship" test this flag rather than a class name, so they stay true
   // whichever navy — and whichever cruiser — the player chose to fight.
-  const lead = [...sag].sort((a, b) => (b.cls.displacement || 0) - (a.cls.displacement || 0))[0];
+  // A carrier in the group is not it unless she sails alone: the briefing's flagship is the ship
+  // whose missiles set the stand-off range, and the missions were written around that ship.
+  const surface = sag.filter(u => !(u.cls.flightDeck?.spots > 1));
+  const lead = [...(surface.length ? surface : sag)].sort((a, b) => (b.cls.displacement || 0) - (a.cls.displacement || 0))[0];
   if (lead) lead.sagLead = true;
+  // A carrier puts to sea with two fighters armed on deck, as the player's does.
+  for (const cv of sag) {
+    const job = cv.deck && cv.deck.spots > 1 ? cv.deck.jobs().CAP : null;
+    if (!job) continue;
+    cv.deck.prep(job.type, job.ld, 2);
+    for (const f of cv.deck.frames) if (f.state === 'PREPPING') { f.state = 'READY'; f.timer = 0; }
+    cv.deck.log.length = 0;
+  }
 
   for (let i = 0; i < (r.subs || 0); i++) {
     // Its own bearing, independent of the surface group — a submarine that

@@ -673,6 +673,50 @@ function derivePlatform(id, m, weaponsOut) {
   });
   if (m.aircraft) p.aircraft = m.aircraft;
   if (m.flightDeck) p.flightDeck = m.flightDeck;
+  // A carrier's air wing, its deck and what her aviation magazines hold. The wing is the class
+  // entry's own listing; the deck figures and the stores are game abstractions, said to be so.
+  if (m.aircraft && m.wingWhy) rep.set('air wing', m.aircraft.map(a => `${a.count} x ${a.type}`).join(', '), m.wingWhy);
+  if (m.flightDeck && m.deckWhy) {
+    const fd = m.flightDeck;
+    rep.abs('flight deck', `${fd.catapults ? `${fd.catapults} catapults` : 'ski-jump'}, ${fd.spots} spots, one launch every ${fd.cycleTime} s, one landing every ${fd.recoverTime} s`, m.deckWhy);
+  }
+  if (m.airStores) {
+    p.airStores = {};
+    for (const [wid, n] of Object.entries(m.airStores)) {
+      if (!weaponsOut[wid]) { warn(`${id}: aviation store ${wid} unknown`); continue; }
+      p.airStores[wid] = n;
+    }
+    rep.abs('aviation magazine', Object.entries(p.airStores).map(([k, v]) => `${v} x ${k}`).join(', '), m.storesWhy || 'what the air wing arms from; the quantities carried are not published');
+  }
+  // Deck fits: which of an airframe's published load-outs a flight deck may build. The weapons
+  // and their numbers are the database's; the minutes on deck are the game's, by mission.
+  if (air && m.deckLoads) {
+    p.loadouts = [];
+    for (const d of m.deckLoads) {
+      const src = (e.loadouts || []).find(l => l.id === d.load) || null;
+      if (!src && !d.bare) { warn(`${id}: deck fit "${d.load}" is not in the database entry (has: ${(e.loadouts || []).map(l => l.id).join(', ') || 'none'})`); continue; }
+      const role = d.role || src.role;
+      const times = mapping.DECK_TIMES[role];
+      if (!times) { warn(`${id}: deck fit "${d.load}" has role ${role}, which the game has no deck times for`); continue; }
+      const weapons = [];
+      for (const wl of src?.weapons || []) {
+        const gid = gidOf(wl.weapon_id);
+        if (!weaponsOut[gid]) { rep.set(`deck fit ${d.load}: not carried ${gid}`, '—', 'in the load-out but not a weapon the game models'); continue; }
+        const full = typeof wl.count === 'number' ? wl.count : val(wl.count);
+        const n = d.trim?.[gid] ?? full;
+        if (n !== full) rep.set(`deck fit ${d.id || role}: ${gid}`, `x${n} of ${full}`, d.trimWhy);
+        weapons.push({ id: gid, count: n, launcher: 'pylon' });
+      }
+      p.loadouts.push({
+        id: d.id || role, name: d.name || String(src?.name || role).replace(/\s*\(.*\)\s*$/, ''), role,
+        prep: times.prep, cooldown: times.cooldown, weapons,
+        blurb: d.blurb || src?.basis || '',
+      });
+      rep.rows.push([`deck fit ${d.id || role}`, weapons.map(w => `${w.count} x ${w.id}`).join(', ') || 'no weapons',
+        src ? `**sourced** — load-out "${src.name}" (${src.basis || 'basis not stated'}); ${times.prep} s to arm and ${times.cooldown} s to turn round are the game's times for a ${role} sortie`
+          : `**design choice** — ${d.bare}; ${times.prep} s to arm and ${times.cooldown} s to turn round are the game's times for a ${role} sortie`]);
+    }
+  }
 
   // Fire-control channels: how many air targets the ship can have missiles in
   // the air against at once. Sourced where the entry gives it.
