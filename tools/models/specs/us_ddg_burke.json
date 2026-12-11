@@ -1,0 +1,81 @@
+{
+  "name": "DDG_FLIGHT_IIA",
+  "also": ["US_DDG_BURKE_I", "US_DDG_BURKE_III"],
+  "class": "Arleigh Burke class, Flight IIA (DDG-79 onward)",
+  "basis": "Length (155.3 m), beam (20.1 m at the deck edge, 18 m at the waterline) and the fit from the database entry US_DDG_BURKE_IIA; the bow-to-stern order and the station percentages from the visual notes for US_DDG_BURKE_I / _IIA in data/navaldb/us/visual.1.json (gun about 12-14 % of length from the bow, bridge front about 30 %, mast about 38 %, forward stack about 47 %, after stack about 60 %, hangar block about 68-85 %, flight deck the last 15 %), which are themselves photo estimates. Heights, deckhouse and stack shapes, mast rake and the hangar arrangement are from memory of published profile drawings and photographs, not measured from a drawing; no page was opened for this spec. Hull: B is entered as the 18.5 m waterline beam and the deck edge is flared out to 20.1 m with a negative 'tumblehome', because the generator otherwise draws vertical sides amidships and a Burke is flared along its whole length; T is the hull draught (about 6.7 m), the database's 9.4 m being the navigational draught over the sonar dome. Recognition features: beamy flared hull with marked sheer to a raked stem and a wide transom; forecastle deck carried aft as far as the hangar doors, where it drops one deck to the flight deck behind a triangular run of side plating; faceted 5-inch/62 gun, then a 32-cell VLS field flush in the forecastle; Phalanx on a tall pedestal directly ahead of the bridge (the DDG-79 to 84 and Flight I/II fit; later ships carry an empty pedestal or a laser there); one massive slope-sided forward deckhouse, eight-sided in plan, with the four fixed octagonal array faces on its 45-degree corners (after pair set higher, as on Flight IIA; drawn 3.9 m across, between the 3.7 m SPY-1D and the 4.3 m SPY-6 of Flight III, since the hull is shared) and the pilothouse window band above them; SPG-62 on the pilothouse roof; a single heavy pole mast raked sharply aft with two bracing legs, platforms and yardarms, black above; two large, widely separated slope-sided stacks with black caps and exhaust pipes, the forward one close behind the mast; boats and torpedo tubes in the gap between the stacks; after Phalanx on a raised house behind the after stack and two SPG-62 in tandem; 64-cell VLS field in the roof of the hangar block between the twin hangars, whose roofs stand a little above it and whose two doors face the flight deck. The mast's leg arrangement (main pole stepped forward and raked aft, two bracing legs abaft it) and the order Phalanx - illuminator - illuminator behind the after stack are from memory and should be checked against photographs. Shared with US_DDG_BURKE_I and US_DDG_BURKE_III through 'also': Flight I/II have no hangars (open low after end, Harpoon canisters) and Flight III has larger SPY-6 faces, neither of which this shared hull shows.",
+  "hull": {
+    "L": 155.3,
+    "B": 18.5,
+    "T": 6.7,
+    "deck": [[0, 4.0], [0.1568, 4.0], [0.157, 6.8], [0.58, 6.8], [0.72, 7.5], [0.86, 9.2], [1.0, 12.2]],
+    "beam": {"transom": 0.84, "max_from": 0.28, "max_to": 0.6, "stern_pow": 2.0, "bow_pow": 2.6},
+    "flare": 0.42,
+    "tumblehome": -0.085,
+    "knuckle": [2.0, 0.3],
+    "rake_bow": 10.5,
+    "rake_stern": 1.2,
+    "boot": 0.9,
+    "sonar_dome": {"t": 0.92, "r": 2.6, "len": 10.0}
+  },
+  "blocks": [
+    {"id": "base01", "t": [0.3235, 0.705], "z0": 6.8, "w": 18.6, "w_f": 17.6, "w_top": 17.6, "h": 2.8, "rake_f": 0.6, "walk": true},
+    {"id": "hangar", "t": [0.157, 0.325], "z0": 6.8, "w": 18.4, "w_top": 16.4, "h": 4.8, "walk": true},
+    {"id": "hgr_s", "t": [0.1575, 0.272], "z0": 6.8, "y": 6.07, "w": 6.2, "w_top": 3.78, "h": 5.8, "rake_f": 1.5},
+    {"id": "hgr_p", "t": [0.1575, 0.272], "z0": 6.8, "y": -6.07, "w": 6.2, "w_top": 3.78, "h": 5.8, "rake_f": 1.5},
+
+    {"id": "ciws_fwd", "t": [0.703, 0.737], "z0": 7.2, "w": 6.6, "w_top": 5.4, "h": 6.0, "rake_f": 1.2, "walk": true},
+    {"id": "dh", "t": [0.578, 0.703], "on": "base01", "w": 16.4, "w_top": 12.8, "h": 8.2, "rake_f": 1.8, "rake_a": 1.8, "chamfer": 4.0, "walk": true},
+    {"id": "bridge", "t": [0.59732, 0.69133], "on": "dh", "w": 12.6, "w_top": 12.6, "h": 2.8, "chamfer": 3.9},
+
+    {"id": "stk1_base", "t": [0.498, 0.5775], "on": "base01", "w": 13.0, "w_top": 11.6, "h": 2.8, "rake_a": 0.5, "walk": true},
+    {"id": "stk2_base", "t": [0.365, 0.442], "on": "base01", "w": 13.0, "w_top": 11.6, "h": 2.8, "rake_f": 0.5, "walk": true},
+    {"id": "aft_house", "t": [0.322, 0.366], "on": "base01", "w": 9.0, "w_top": 7.6, "h": 4.6, "walk": true}
+  ],
+  "fittings": [
+    {"type": "pole", "t": 0.992, "h": 3.2, "r": 0.08},
+    {"type": "bulwark", "t": [0.93, 1.0], "h": 0.7, "h_aft": 0.1},
+    {"type": "gun", "t": 0.862, "w": 3.8, "l": 5.6, "h": 2.9, "taper": 0.55, "cal": 0.127, "barrel": 7.9, "elev": 5},
+    {"type": "vls", "t": 0.782, "rows": 4, "cols": 8, "cell_l": 0.82, "cell_w": 0.66, "gap": 0.2, "group": 4, "group_gap": 0.25, "raise": 0.18},
+    {"type": "ciws", "style": "phalanx", "t": 0.718, "on": "ciws_fwd"},
+
+    {"type": "array_face", "t": 0.68489, "on": "base01", "lift": 1.75, "y": 5.388, "mirror": true, "yaw": 45, "w": 3.9, "h": 3.9, "tilt": 17.3, "cut": 1.13},
+    {"type": "array_face", "t": 0.59837, "on": "base01", "lift": 3.35, "y": 5.037, "mirror": true, "yaw": 135, "w": 3.9, "h": 3.9, "tilt": 17.3, "cut": 1.13},
+
+    {"type": "box", "t": 0.69146, "on": "dh", "lift": 1.3, "l": 0.12, "w": 4.6, "h": 1.0, "mat": "Glass"},
+    {"type": "box", "t": 0.6789, "on": "dh", "lift": 1.3, "y": 4.37, "mirror": true, "yaw": 45, "l": 0.12, "w": 5.2, "h": 1.0, "mat": "Glass"},
+    {"type": "box", "t": 0.65656, "on": "dh", "lift": 1.3, "y": 6.31, "mirror": true, "l": 3.0, "w": 0.12, "h": 1.0, "mat": "Glass"},
+
+    {"type": "box", "t": 0.65656, "on": "dh", "y": 7.3, "mirror": true, "l": 3.4, "w": 2.0, "h": 1.15},
+    {"type": "director", "t": 0.6746, "on": "bridge", "r": 1.15, "ped": 1.6},
+    {"type": "tower", "t": 0.64883, "on": "bridge", "h": 15.0, "w": 2.0, "l": 2.6, "taper": 0.45, "lean": -5.4, "platforms": [[0.28, 1.0], [0.55, 1.1], [0.8, 0.8]], "yards": [[0.58, 12.0], [0.83, 8.0]]},
+    {"type": "pole", "t": 0.61406, "on": "bridge", "lift": 15.0, "h": 4.6, "r": 0.4, "lean": -1.6, "mat": "FunnelBlack", "yards": [[0.4, 4.5]]},
+    {"type": "cyl", "t": 0.64883, "on": "bridge", "p0": [-6.6, 2.7, 0], "p1": [-3.5, 0.4, 9.6], "r": 0.32},
+    {"type": "cyl", "t": 0.64883, "on": "bridge", "p0": [-6.6, -2.7, 0], "p1": [-3.5, -0.4, 9.6], "r": 0.32},
+    {"type": "radar_bar", "t": 0.64947, "on": "bridge", "lift": 4.45, "w": 2.6, "ped": 0.5},
+    {"type": "dome", "t": 0.63917, "on": "bridge", "lift": 8.5, "r": 0.5, "ped": 0.3},
+    {"type": "cyl", "t": 0.60376, "on": "bridge", "lift": 19.6, "p0": [0, 0, 0], "p1": [0, 0, 0.9], "r": 0.55, "mat": "FunnelBlack"},
+
+    {"type": "box", "t": 0.625, "on": "dh", "lift": -2.6, "y": 7.2, "mirror": true, "l": 2.4, "w": 1.6, "h": 2.2, "mat": "DarkMetal"},
+    {"type": "whips", "t": 0.60, "on": "dh", "y": 4.6, "mirror": true, "n": 1, "h": 8},
+
+    {"type": "funnel", "t": 0.535, "on": "stk1_base", "l": 9.0, "w": 7.0, "h": 8.6, "rake": 0.4, "taper": 0.62, "cap": 1.3, "chamfer": 0.9, "uptakes": [-1.4, 1.4]},
+    {"type": "funnel", "t": 0.402, "on": "stk2_base", "l": 9.0, "w": 7.0, "h": 8.6, "rake": 0.4, "taper": 0.62, "cap": 1.3, "chamfer": 0.9, "uptakes": [-1.4, 1.4]},
+
+    {"type": "boat", "t": 0.47, "on": "base01", "y": 6.4, "mirror": true, "l": 7.0, "w": 2.5, "lift": 0.2, "mat": "DarkMetal"},
+    {"type": "torpedo_tubes", "t": 0.455, "on": "base01", "y": 2.6, "mirror": true, "n": 3, "r": 0.2, "len": 3.4, "yaw": 55},
+    {"type": "ball", "t": 0.49, "on": "stk1_base", "y": 5.0, "mirror": true, "r": 0.8, "ped": 0.9},
+
+    {"type": "ball", "t": 0.35, "on": "base01", "y": 6.6, "mirror": true, "r": 0.8, "ped": 1.6},
+    {"type": "ciws", "style": "phalanx", "t": 0.343, "on": "aft_house", "yaw": 180},
+    {"type": "director", "t": 0.305, "on": "hangar", "r": 1.15, "ped": 3.2, "yaw": 180},
+    {"type": "director", "t": 0.272, "on": "hangar", "r": 1.15, "ped": 1.4, "yaw": 180},
+    {"type": "vls", "t": 0.213, "on": "hangar", "rows": 8, "cols": 8, "cell_l": 0.82, "cell_w": 0.66, "gap": 0.2, "group": 4, "group_gap": 0.25, "raise": 0.18},
+
+    {"type": "box", "t": 0.15642, "z": 4.05, "y": 5.1, "mirror": true, "l": 0.12, "w": 5.8, "h": 6.2, "mat": "DarkMetal"},
+    {"type": "box", "t": 0.15642, "z": 9.6, "l": 0.12, "w": 2.6, "h": 1.0, "mat": "Glass"},
+    {"type": "bulwark", "t": [0.13, 0.1568], "h": 2.8, "h_aft": 0.0, "thick": 0.3},
+
+    {"type": "helipad", "t": 0.078, "r": 5.6},
+    {"type": "pole", "t": 0.004, "h": 3.0, "r": 0.08}
+  ]
+}
