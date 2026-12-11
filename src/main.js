@@ -10,7 +10,7 @@ import { preloadModels } from './view/UnitView.js';
 import { TacticalOverlay } from './ui/TacticalOverlay.js';
 import { Hud, fmt, objectivesHtml } from './ui/Hud.js';
 import { ledgerHtml } from './ui/DebriefLedger.js';
-import { recordResult, recordHtml, cardLine, dailyResult } from './ui/Results.js';
+import { recordResult, recordHtml, cardLine, dailyResult, campaignRank } from './ui/Results.js';
 import { principle } from './ui/principles.js';
 
 /** The three levels of help. One choice controls coaching, forecasts and (later) the opponent. */
@@ -1590,9 +1590,10 @@ class Game {
       const tally = `${won} of ${fought} mission${fought > 1 ? 's' : ''} accomplished, ${total > 0 ? '+' : ''}${total} points in all`;
       const list = `<table class="camp-t"><tr><th>Mission</th><th>Outcome</th><th>Points</th></tr>${st.results.map(r =>
         `<tr${r.status === 'SUCCESS' ? '' : ' class="away"'}><td>${scenarioById(r.mission).name}</td><td>${r.status === 'SUCCESS' ? 'Accomplished' : r.status === 'NOT SAILED' ? 'Not sailed' : 'Failed'}</td><td>${r.total > 0 ? '+' : ''}${r.total}</td></tr>`).join('')}</table>`;
+      const rank = campaignRank(st.results, c.missions.length, !!v.over);
       return `${head}${list}<p class="db-lead">${v.over
         ? `The campaign ends here. ${v.over} ${fought} of ${c.missions.length} missions fought: ${tally}.`
-        : `The campaign is complete: ${tally}.`}</p>`;
+        : `The campaign is complete: ${tally}.`} Campaign rank: <b>${rank}</b>.</p>`;
     }
     const nextName = scenarioById(c.missions[st.step]).name.replace(/^OPERATION /, '');
     return `${head}<div class="menu-btns camp-btns">`
@@ -1610,7 +1611,7 @@ class Game {
       if (!r) return '';
       const won = r.results.filter(x => x.status === 'SUCCESS').length;
       const total = r.results.reduce((a, x) => a + (x.total || 0), 0);
-      return ` Last time: ${won} of ${c.missions.length} accomplished, ${total > 0 ? '+' : ''}${total} points${r.endedEarly ? ', ended early' : ''}.`;
+      return ` Last time: ${campaignRank(r.results, c.missions.length, !!r.endedEarly)}, ${won} of ${c.missions.length} accomplished, ${total > 0 ? '+' : ''}${total} points${r.endedEarly ? ', ended early' : ''}.`;
     } catch (e) { return ''; }
   }
 

@@ -69,6 +69,105 @@ export function preloadModels(units) {
 }
 
 const _preparing = new Map();
+
+/*
+ * Ensigns.
+ *
+ * A warship at sea flies her colours, and it is the first thing the eye uses to
+ * tell whose ship it is looking at. One material per navy, drawn on a canvas and
+ * shared by every ship that wears it; the cloth is waved in the vertex stage off
+ * one shared clock, so a fleet costs nothing per flag.
+ */
+const _flagClock = { value: 0 };
+const _flagMats = new Map();
+const _mastTops = new Map();
+
+function drawEnsign(nat) {
+  const cv = document.createElement('canvas');
+  cv.width = 256; cv.height = 152;
+  const g = cv.getContext('2d');
+  const W = cv.width, H = cv.height;
+  const star = (cx, cy, r, fill) => {
+    g.fillStyle = fill; g.beginPath();
+    for (let i = 0; i < 10; i++) {
+      const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.4 : r;
+      g.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr);
+    }
+    g.closePath(); g.fill();
+  };
+  if (nat === 'RU') {
+    // St Andrew's ensign: a blue saltire on white.
+    g.fillStyle = '#eef0f0'; g.fillRect(0, 0, W, H);
+    g.strokeStyle = '#1f4fa0'; g.lineWidth = 22; g.beginPath();
+    g.moveTo(0, 0); g.lineTo(W, H); g.moveTo(W, 0); g.lineTo(0, H); g.stroke();
+  } else if (nat === 'CN') {
+    // The naval ensign: the army flag over blue and white stripes.
+    g.fillStyle = '#c8201c'; g.fillRect(0, 0, W, H);
+    const s0 = H * 0.6, sh = (H - s0) / 5;
+    for (let i = 0; i < 5; i++) { g.fillStyle = i % 2 ? '#eef0f0' : '#1b4a9a'; g.fillRect(0, s0 + i * sh, W, sh + 1); }
+    star(40, 34, 24, '#f4d21f');
+    g.strokeStyle = '#f4d21f'; g.lineWidth = 5; g.beginPath();
+    g.moveTo(74, 30); g.lineTo(66, 54); g.moveTo(82, 30); g.lineTo(92, 54); g.moveTo(66, 66); g.lineTo(94, 66); g.stroke();
+  } else {
+    // Thirteen stripes and a starred canton.
+    for (let i = 0; i < 13; i++) { g.fillStyle = i % 2 ? '#eef0f0' : '#b32535'; g.fillRect(0, i * H / 13, W, H / 13 + 1); }
+    g.fillStyle = '#28356b'; g.fillRect(0, 0, W * 0.42, H * 7 / 13);
+    g.fillStyle = '#eef0f0';
+    for (let r = 0; r < 9; r++) {
+      const n = r % 2 ? 5 : 6;
+      for (let c = 0; c < n; c++) {
+        g.beginPath();
+        g.arc(W * 0.42 * ((c + (r % 2 ? 1 : 0.5)) / 6), H * 7 / 13 * ((r + 0.7) / 9.4), 2.6, 0, 7);
+        g.fill();
+      }
+    }
+  }
+  return cv;
+}
+
+function ensignMaterial(nat) {
+  let m = _flagMats.get(nat);
+  if (m) return m;
+  const tex = new THREE.CanvasTexture(drawEnsign(nat));
+  tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+  m = new THREE.MeshStandardMaterial({ map: tex, side: THREE.DoubleSide, roughness: 0.9, metalness: 0, name: 'Mark_Ensign' });
+  m.onBeforeCompile = (sh) => {
+    sh.uniforms.uFlagClock = _flagClock;
+    sh.vertexShader = sh.vertexShader
+      .replace('#include <common>', '#include <common>\nuniform float uFlagClock;')
+      .replace('#include <begin_vertex>', `#include <begin_vertex>
+        // The fly streams aft of the hoist: uv.x is 0 at the hoist and 1 at the
+        // fly, so the ripple grows along the cloth and the hoist stays put.
+        float fl = uv.x;
+        float ph = uFlagClock * 7.0 - fl * 9.0;
+        transformed.x += sin(ph) * 0.42 * fl + sin(ph * 1.7 + uv.y * 4.0) * 0.14 * fl;
+        transformed.y += sin(ph * 0.6) * 0.10 * fl - fl * fl * 0.25;`);
+  };
+  _flagMats.set(nat, m);
+  return m;
+}
+
+/** The highest point of a prepared hull, in the hull's own frame. */
+function mastTopOf(model, key) {
+  let top = _mastTops.get(key);
+  if (top) return top;
+  model.updateMatrixWorld(true);
+  const inv = new THREE.Matrix4().copy(model.matrixWorld).invert();
+  const v = new THREE.Vector3(), m = new THREE.Matrix4();
+  top = new THREE.Vector3(0, -1e9, 0);
+  model.traverse((o) => {
+    const pos = o.isMesh && o.geometry?.attributes?.position;
+    if (!pos || /Mark_/.test(o.material?.name || '')) return;
+    m.multiplyMatrices(inv, o.matrixWorld);
+    const step = Math.max(1, Math.floor(pos.count / 6000));
+    for (let i = 0; i < pos.count; i += step) {
+      v.fromBufferAttribute(pos, i).applyMatrix4(m);
+      if (v.y > top.y) top.copy(v);
+    }
+  });
+  _mastTops.set(key, top);
+  return top;
+}
 const _missing = new Set();
 
 /**
@@ -693,9 +792,36 @@ export class UnitView {
 
     this.model = template.clone(true);
     this._paintHullNumber(this.model, u);
+    this._flyEnsign(this.model, u);
     this.group.add(this.model);
     this._measureBridgeEye(this.model);
     this.ready = true;
+  }
+
+  /**
+   * The ensign, at the masthead where a ship in action wears it. Found from the
+   * model, so it works for any hull: the highest point is by definition clear
+   * of the superstructure, and the cloth streams aft of it.
+   */
+  _flyEnsign(model, u) {
+    if (u.isSub || u.isAir || u.neutral || u.side === SIDE.NEUTRAL) return;
+    const nat = u.cls?.nation || (u.side === SIDE.BLUE ? 'US' : null);
+    if (!nat || !['US', 'RU', 'CN'].includes(nat)) return;
+    const top = mastTopOf(model, u.cls.model || 'escort_hull');
+    if (!(top.y > 4)) return;
+    const L = u.cls?.modelAxes?.length || u.cls?.length || 120;
+    const h = THREE.MathUtils.clamp(L * 0.014, 2.0, 3.6), w = h * 1.68;
+    // Built in the hull's fore-and-aft plane: +x of the plane (uv.x) runs aft.
+    const geo = new THREE.PlaneGeometry(w, h, 14, 4);
+    geo.translate(w / 2, -h / 2, 0);
+    const flag = new THREE.Mesh(geo, ensignMaterial(nat));
+    flag.rotation.y = Math.PI / 2;           // plane +x -> hull -z (aft)
+    // On a gaff a little below and abaft the masthead, clear of whatever
+    // aerial is the highest point (a Russian ensign sat inside the radar).
+    flag.position.set(top.x, top.y - Math.max(h * 0.55, top.y * 0.17), top.z - 2.2);
+    flag.castShadow = false; flag.receiveShadow = false;
+    flag.name = 'ensign';
+    model.add(flag);
   }
 
   /**
@@ -718,9 +844,13 @@ export class UnitView {
     if (!digits) return;
     const nat = u.cls.nation;
     const L = ax.length || u.cls.length || 100;
-    const style = nat === 'RU' ? { at: 0.12, h: THREE.MathUtils.clamp(ax.deck * 0.42, 1.5, 3.0), y: 0.52, shadow: false }
-      : nat === 'CN' ? { at: 0.33, h: THREE.MathUtils.clamp(ax.deck * 0.40, 1.5, 2.8), y: 0.62, shadow: true }
-        : { at: 0.37, h: THREE.MathUtils.clamp(ax.deck * 0.30, 1.2, 2.2), y: 0.66, shadow: true };
+    // Sizes from photographs: Russian numerals stand about half the freeboard
+    // high, Chinese ones a little less, American bow numbers about eight feet.
+    const style = nat === 'RU' ? { at: 0.12, h: THREE.MathUtils.clamp(ax.deck * 0.52, 2.2, 3.6), y: 0.52, shadow: false }
+      : nat === 'CN' ? { at: 0.33, h: THREE.MathUtils.clamp(ax.deck * 0.46, 2.0, 3.2), y: 0.60, shadow: true }
+        // The glyph fills 0.58 of the plane, so this is a numeral 1.9 to 2.6 m
+        // high: the last size was the PLANE's and drew figures a metre and a half tall.
+        : { at: 0.37, h: THREE.MathUtils.clamp(ax.deck * 0.62, 3.2, 4.5), y: 0.60, shadow: true };
     const cv = document.createElement('canvas');
     cv.width = 64 * digits.length + 32; cv.height = 128;
     const g = cv.getContext('2d');
@@ -852,10 +982,12 @@ export class UnitView {
             set(0x3c5546, 0.92, 0.03, 0.55);           // green deck coating
           } else if (/nonskid|deckred/.test(n)) {      // a Russian-built hull in another navy wears that navy's grey
             set(0x353d44, 0.94, 0.03, 0.55);           // weather-deck non-skid, dead matte
+          } else if (/aircraft/.test(n)) {
+            set(0x8d949a, 0.60, 0.08, 0.9);            // parked aircraft: tactical grey, not white plastic
           } else if (/radome|dome/.test(n)) {
             set(0xc4c9cd, 0.82, 0.0, 0.62);            // glass-reinforced plastic, not chrome
           } else if (/spy|arrayface|array/.test(n)) {
-            set(0x4c5155, 0.38, 0.18, 1.3);            // phased-array face
+            set(0x636b72, 0.50, 0.10, 1.0);            // phased-array face: a grey panel a shade under the paint, not a black hole
           } else if (/vls|cell|hatch/.test(n)) {
             set(0x2c3238, 0.5, 0.42, 1.1);
           } else if (/darkmetal|bareste|metal|gun|steel/.test(n)) {
@@ -891,7 +1023,7 @@ export class UnitView {
             // out to a plastic model under sky irradiance.
             if (u.neutral) c.color.setHex(hullHue);
             else { c.color.setHex(0x8b939a); c.color.lerp(tint, 0.72); }
-            set(null, 0.63, 0.055, 1.05);
+            set(null, 0.63, 0.055, 0.48);              // see sky.js: fill comes from the neutral hemisphere, not the blue probe
             if (micro?.normalMap && !c.normalMap) {
               c.normalMap = micro.normalMap;
               c.normalScale = new THREE.Vector2(0.5, 0.5);
@@ -1118,7 +1250,10 @@ float shSeam(float x, float period, float width) {
   float colX = abs(fract(horiz / colW + uSurfSeed * 31.0) - 0.5) * 2.0;
   // Soft-edged. A weep is a stain that spread, not a painted mark, and a hard
   // profile at close range read as a row of orange tally marks down the side.
-  float colProf = (1.0 - smoothstep(0.06, 1.0, colX)) * colHas;
+  // A generated hull is flat plating with nothing baked on it, and there a
+  // weep the full width of its column is an orange rectangle (a judge's words).
+  // Narrow it to a streak a hand wide.
+  float colProf = (1.0 - smoothstep(0.06, mix(1.0, 0.34, step(0.5, uSurfDeck)), colX)) * colHas;
   // Where this column's source sits, and how far below it we are. A streak
   // starts at its source and runs a long way — on a real hull side the weeps
   // from the deck edge reach most of the way to the boot topping.
@@ -1159,7 +1294,7 @@ float shSeam(float x, float period, float width) {
   float rust = colProf * runOut * mottle * sideness * 0.72;
   // On flat untextured plating a weep at full strength reads as orange confetti; thin them out
   // (one column in three) and let them be stains rather than marks.
-  rust *= mix(1.0, 0.62 * step(0.72, shHash(vec2(col, 5.0))) * 1.6, step(0.5, uSurfDeck));
+  rust *= mix(1.0, 0.48 * step(0.62, shHash(vec2(col, 5.0))), step(0.5, uSurfDeck));
   // Heavier aft, where the uptake acid and the boat davits are.
   rust *= mix(0.80, 1.25, aft);
 
@@ -1180,6 +1315,9 @@ float shSeam(float x, float period, float width) {
   float sootZone = smoothstep(0.20, 0.72, aft) * smoothstep(-0.10, 0.50, Q.y);
   float soot = sootZone * smoothstep(0.34, 0.66, shFbm(P.xz * 0.10 + 51.0)) * 0.58;
   soot *= 0.45 + 0.55 * up;                    // settles on horizontal faces
+  // ...but a flight deck is scrubbed and repainted, and across four acres of
+  // flat untextured deck the same stain is a field of black blotches.
+  soot *= mix(1.0, 0.30, step(0.5, uSurfDeck) * up);
 
   /*
    * Touch-up paint. A ship at sea is patched by hand between deployments and the
@@ -1220,11 +1358,11 @@ float shSeam(float x, float period, float width) {
   rust *= genStain; salt *= genStain; soot *= genStain;
   patchAmt *= genStain;
   grime = mix(0.72, grime, max(gen, 0.55));
-  c *= 1.0 - seams * 0.14;
-  c *= 1.0 + plateTone;
+  c *= 1.0 - seams * 0.14 * mix(1.0, 0.40, step(0.5, uSurfDeck));   // a ruled grid on flat generated plating is a brick wall
+  c *= 1.0 + plateTone * mix(1.0, 0.35, step(0.5, uSurfDeck));   // per-plate tone on flat generated plating reads as texels
   c *= mix(1.0, 0.96 + grime * 0.07, uSurfHull);
   // Touch-up paint first: it is paint, so everything else weathers ON TOP of it.
-  c *= 1.0 + patchTone * patchAmt * uSurfHull;
+  c *= 1.0 + patchTone * patchAmt * uSurfHull * mix(1.0, 0.45, step(0.5, uSurfDeck));
   // Salt is a bloom ON the paint, not light added to it. Written as an addition
   // it lifted a 0.25 albedo by a third and took the hull's median from the
   // calibrated 150 to 164, undoing two rounds of light-budget work by the back
@@ -1328,6 +1466,7 @@ float shSeam(float x, float period, float width) {
 
   update(dt, elapsed, cam, ocean) {
     const u = this.unit;
+    _flagClock.value = elapsed;
     const g = this.group;
     const x = cam.rx(u.x), z = cam.rz(u.z);
     this._t += dt;
@@ -1415,8 +1554,16 @@ float shSeam(float x, float period, float width) {
       // Flooding puts a permanent list on the hull, and it is the first thing a
       // player notices about a damaged ship without reading a single number.
       const listing = u.damage.flooding * 0.30;
-      g.position.set(x, wy * 0.92 - drop - u.damage.flooding * 1.8, z);
-      g.rotation.set(pitch, u.heading, roll + listing);
+      // Sit the hull 0.4 m deep: the black boot topping then straddles the
+      // water. Drawn exactly at the paint line, every trough along the side
+      // showed a strip of red bottom the whole length of the ship.
+      g.position.set(x, wy * 0.92 - 0.4 - drop - u.damage.flooding * 1.8, z);
+      // Heading first, then pitch about the ship's own beam axis, then roll
+      // about her keel line (YXZ). The default order pitched about the WORLD
+      // x axis, so a ship heading east did not pitch at all, and both angles
+      // had the wrong sign: the bow dipped into a rising sea and the hull
+      // leaned against the slope, which lifted the stern clear of the water.
+      g.rotation.set(-pitch, u.heading, -roll + listing, 'YXZ');
 
       // Fire and smoke. A hit burns where it landed, so each ship gets a fixed
       // set of fire seats the first time it catches — one column amidships that

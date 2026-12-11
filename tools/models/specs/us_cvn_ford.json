@@ -1,0 +1,1201 @@
+{
+ "name": "CVN_FORD",
+ "also": [
+  "US_CVN_NIMITZ"
+ ],
+ "class": "Gerald R. Ford-class nuclear aircraft carrier (CVN-78)",
+ "basis": "Dimensions from data/navaldb/us/platforms.surface.1.json and visual.1.json (US_CVN_FORD): 337 m overall, 78 m across the flight deck, 41 m waterline beam, 12 m draught, about 76 m keel to masthead; four EMALS catapults (two bow, two waist), three deck-edge lifts, Advanced Arresting Gear, Dual Band Radar as six fixed faces, 2 x Mk 29 ESSM, 2 x RAM, 3 x Phalanx; island small, tall, slab-sided and about 43 m further aft than a Nimitz island (centre put at 0.285 of the length from the stern, 20 m long, 44 m from flight deck to masthead). The database gives counts and proportions but no positions, so the plan is from memory of published overhead photographs of CVN-78 and of the Nimitz deck it derives from, good to ten metres or so: 9-degree landing area from the starboard side of the ramp to a port sponson reaching 41 m off the centreline at 0.60-0.64 of the length, sharp step back in to the bow deck forward of the angle, starboard overhang about 33.5 m from the forward lift to the quarter; two starboard lifts forward of the island (centres at 0.63 and 0.45) and one to port aft (0.17), each a 26 x 16.5 m platform hung outboard of the hangar side with a dark hangar opening under it; two bow catapults converging slightly toward the stem and two waist catapults on the angle, each with a jet-blast deflector panel behind it; three arresting wires. Deck markings are painted geometry: white landing centreline with a yellow core, white port edge line, white-and-red starboard foul line, ramp bars, white lift outlines, and the deck number 78 in white strokes between the bow catapults reading from astern; 78 again in raised white strokes on both faces of the island. The flare under the overhangs is built from wedge blocks running from the hull side at hangar-deck level to just inside the deck edge, leaving a narrow catwalk ledge. Bulbous forefoot assumed, as the database notes. Island: plain base, glazed bridge level, primary flight control box on the inboard after corner, upper block carrying one large S-band and one small X-band face on each of the forward, port and starboard sides (the real faces are spread at roughly 120 degrees; exact bearings not known here), a single tapering mast raked aft with two yards and a pole, satcom domes on the island top. Which quarter sponson carries which weapon is from memory and UNVERIFIED (ESSM + Phalanx starboard bow and port quarter, RAM + Phalanx port bow, RAM starboard quarter); ESSM launchers use the generator's 8-cell box. Air wing: a deck load spotted with the generator's airwing fitting (folded strike fighters along the starboard edge between the lifts, on the starboard bow and on the starboard quarter, a Hawkeye fore and aft of the island, three helicopters abeam it, one fighter spread on the port bow catapult), positions chosen for a believable recovery spot rather than copied from a photograph; landing area, waist catapults left clear; the starboard bow catapult is fouled by the bow row. Shared with the Nimitz class through 'also', for which the island is too far aft and too small, there are three lifts instead of four and the deck number reads 78.",
+ "colors": {
+  "Deck_NonSkid": [
+   0.085,
+   0.09,
+   0.1
+  ]
+ },
+ "hull": {
+  "L": 337,
+  "B": 41,
+  "T": 12,
+  "deck": [
+   [
+    0,
+    9.5
+   ],
+   [
+    0.035,
+    9.5
+   ],
+   [
+    0.037,
+    13.5
+   ],
+   [
+    0.9,
+    13.5
+   ],
+   [
+    1.0,
+    15.0
+   ]
+  ],
+  "beam": {
+   "transom": 0.8,
+   "max_from": 0.25,
+   "max_to": 0.64,
+   "stern_pow": 2.0,
+   "bow_pow": 1.9
+  },
+  "flare": 0.5,
+  "rake_bow": 19.0,
+  "rake_stern": 1.0,
+  "boot": 1.5,
+  "sonar_dome": {
+   "t": 0.93,
+   "r": 4.0,
+   "len": 20.0,
+   "proud": 0.3
+  }
+ },
+ "flight_deck": {
+  "z": 20.0,
+  "thick": 6.5,
+  "outline": [
+   [
+    0.0,
+    20.0,
+    26.0
+   ],
+   [
+    0.02,
+    22.5,
+    28.5
+   ],
+   [
+    0.085,
+    22.92,
+    29.5
+   ],
+   [
+    0.1,
+    23.01,
+    33.5
+   ],
+   [
+    0.1756,
+    23.5,
+    33.5
+   ],
+   [
+    0.1764,
+    20.88,
+    33.5
+   ],
+   [
+    0.2536,
+    20.9,
+    33.5
+   ],
+   [
+    0.2544,
+    24.0,
+    33.5
+   ],
+   [
+    0.3,
+    24.0,
+    33.5
+   ],
+   [
+    0.4106,
+    30.27,
+    33.5
+   ],
+   [
+    0.4114,
+    30.31,
+    21.19
+   ],
+   [
+    0.4886,
+    34.69,
+    21.19
+   ],
+   [
+    0.4894,
+    34.73,
+    33.5
+   ],
+   [
+    0.5906,
+    40.47,
+    33.5
+   ],
+   [
+    0.5914,
+    40.51,
+    21.19
+   ],
+   [
+    0.6,
+    41.0,
+    20.8
+   ],
+   [
+    0.642,
+    41.0,
+    20.8
+   ],
+   [
+    0.65,
+    31.0,
+    20.8
+   ],
+   [
+    0.6686,
+    25.93,
+    21.19
+   ],
+   [
+    0.6694,
+    25.71,
+    33.5
+   ],
+   [
+    0.672,
+    25.0,
+    33.42
+   ],
+   [
+    0.685,
+    23.61,
+    33.0
+   ],
+   [
+    0.7,
+    22.0,
+    29.85
+   ],
+   [
+    0.735,
+    21.74,
+    22.5
+   ],
+   [
+    0.9,
+    20.5,
+    20.5
+   ],
+   [
+    0.965,
+    18.0,
+    18.0
+   ],
+   [
+    0.99,
+    15.5,
+    15.5
+   ],
+   [
+    1.0,
+    12.0,
+    12.0
+   ]
+  ]
+ },
+ "blocks": [
+  {
+   "id": "fl_p1",
+   "t": [
+    0.2556,
+    0.3
+   ],
+   "y": -12.0,
+   "z0": 8.5,
+   "h": 10.9,
+   "w": 18.0,
+   "w_top": 22.4,
+   "mat": "Hull"
+  },
+  {
+   "id": "fl_p2",
+   "t": [
+    0.3,
+    0.6
+   ],
+   "y": -12.0,
+   "z0": 8.5,
+   "h": 10.9,
+   "w": 18.0,
+   "w_top": 22.4,
+   "mat": "Hull",
+   "w_f": 18.0,
+   "w_top_f": 56.4
+  },
+  {
+   "id": "fl_p3",
+   "t": [
+    0.6,
+    0.64
+   ],
+   "y": -12.0,
+   "z0": 8.5,
+   "h": 10.9,
+   "w": 18.0,
+   "w_top": 56.4,
+   "mat": "Hull"
+  },
+  {
+   "id": "fl_s1",
+   "t": [
+    0.115,
+    0.4094
+   ],
+   "y": 12.0,
+   "z0": 8.5,
+   "h": 10.9,
+   "w": 18.0,
+   "w_top": 41.4,
+   "mat": "Hull",
+   "rake_a": -5.0
+  },
+  {
+   "id": "fl_s2",
+   "t": [
+    0.4906,
+    0.5894
+   ],
+   "y": 12.0,
+   "z0": 8.5,
+   "h": 10.9,
+   "w": 18.0,
+   "w_top": 41.4,
+   "mat": "Hull"
+  },
+  {
+   "id": "fl_s3",
+   "t": [
+    0.6706,
+    0.715
+   ],
+   "y": 12.0,
+   "z0": 8.5,
+   "h": 10.9,
+   "w": 18.0,
+   "w_top": 41.2,
+   "mat": "Hull",
+   "w_f": 18.0,
+   "w_top_f": 27.8
+  },
+  {
+   "id": "sp_fs",
+   "t": [
+    0.716,
+    0.768
+   ],
+   "y": 22.0,
+   "w": 12,
+   "w_top": 18,
+   "z0": 11.0,
+   "h": 5.4,
+   "mat": "Hull",
+   "top_mat": "Deck_NonSkid"
+  },
+  {
+   "id": "sp_fp",
+   "t": [
+    0.676,
+    0.728
+   ],
+   "y": -22.0,
+   "w": 12,
+   "w_top": 18,
+   "z0": 11.0,
+   "h": 5.4,
+   "mat": "Hull",
+   "top_mat": "Deck_NonSkid"
+  },
+  {
+   "id": "sp_ap",
+   "t": [
+    0.03,
+    0.085
+   ],
+   "y": -22.0,
+   "w": 12,
+   "w_top": 18,
+   "z0": 11.0,
+   "h": 5.4,
+   "mat": "Hull",
+   "top_mat": "Deck_NonSkid"
+  },
+  {
+   "id": "sp_as",
+   "t": [
+    0.022,
+    0.08
+   ],
+   "y": 27.5,
+   "w": 12,
+   "w_top": 18,
+   "z0": 11.0,
+   "h": 5.4,
+   "mat": "Hull",
+   "top_mat": "Deck_NonSkid"
+  },
+  {
+   "id": "isl_base",
+   "t": [
+    0.256,
+    0.316
+   ],
+   "on": "flight_deck",
+   "y": 27.6,
+   "w": 9.6,
+   "h": 10.0,
+   "rake_f": 0.5,
+   "rake_a": 0.3
+  },
+  {
+   "id": "isl_bridge",
+   "t": [
+    0.2575,
+    0.3185
+   ],
+   "on": "isl_base",
+   "y": 27.6,
+   "w": 10.8,
+   "w_top": 10.4,
+   "h": 4.2,
+   "rake_f": 0.8,
+   "windows": {
+    "at": 0.55,
+    "h": 1.5,
+    "len": 9.0
+   }
+  },
+  {
+   "id": "isl_upper",
+   "t": [
+    0.259,
+    0.315
+   ],
+   "on": "isl_bridge",
+   "y": 27.6,
+   "w": 10.4,
+   "w_top": 9.4,
+   "h": 9.5,
+   "rake_f": 1.2,
+   "rake_a": 0.8
+  }
+ ],
+ "fittings": [
+  {
+   "type": "stripe",
+   "t": 0.7047,
+   "on": "flight_deck",
+   "y": 10.0,
+   "l": 93.53,
+   "w": 1.3,
+   "yaw": -1.53,
+   "mat": "DarkMetal"
+  },
+  {
+   "type": "box",
+   "t": 0.6914,
+   "on": "flight_deck",
+   "y": 10.0,
+   "l": 4.2,
+   "w": 10.5,
+   "h": 0.02,
+   "mat": "VLS_Hatch"
+  },
+  {
+   "type": "stripe",
+   "t": 0.7047,
+   "on": "flight_deck",
+   "y": -8.5,
+   "l": 93.53,
+   "w": 1.3,
+   "yaw": 1.53,
+   "mat": "DarkMetal"
+  },
+  {
+   "type": "box",
+   "t": 0.6914,
+   "on": "flight_deck",
+   "y": -8.5,
+   "l": 4.2,
+   "w": 10.5,
+   "h": 0.02,
+   "mat": "VLS_Hatch"
+  },
+  {
+   "type": "stripe",
+   "t": 0.3947,
+   "on": "flight_deck",
+   "y": -7.0,
+   "l": 91.0,
+   "w": 1.3,
+   "yaw": -6.0,
+   "mat": "DarkMetal"
+  },
+  {
+   "type": "box",
+   "t": 0.3814,
+   "on": "flight_deck",
+   "y": -6.53,
+   "yaw": -6.0,
+   "l": 4.2,
+   "w": 10.5,
+   "h": 0.02,
+   "mat": "VLS_Hatch"
+  },
+  {
+   "type": "stripe",
+   "t": 0.3605,
+   "on": "flight_deck",
+   "y": -21.5,
+   "l": 91.0,
+   "w": 1.3,
+   "yaw": -9.0,
+   "mat": "DarkMetal"
+  },
+  {
+   "type": "box",
+   "t": 0.3473,
+   "on": "flight_deck",
+   "y": -20.8,
+   "yaw": -9.0,
+   "l": 4.2,
+   "w": 10.5,
+   "h": 0.02,
+   "mat": "VLS_Hatch"
+  },
+  {
+   "type": "stripe",
+   "t": 0.0089,
+   "on": "flight_deck",
+   "y": 5.84,
+   "l": 213,
+   "w": 0.5,
+   "yaw": -9,
+   "lift": 0.03,
+   "mat": "Mark_Yellow"
+  },
+  {
+   "type": "stripe",
+   "t": 0.0086,
+   "on": "flight_deck",
+   "y": 5.35,
+   "l": 213,
+   "w": 0.5,
+   "yaw": -9,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.0091,
+   "on": "flight_deck",
+   "y": 6.34,
+   "l": 213,
+   "w": 0.5,
+   "yaw": -9,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.0035,
+   "on": "flight_deck",
+   "y": -5.51,
+   "l": 212,
+   "w": 0.6,
+   "yaw": -9,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.0142,
+   "on": "flight_deck",
+   "y": 17.2,
+   "l": 210,
+   "w": 0.6,
+   "yaw": -9,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.0146,
+   "on": "flight_deck",
+   "y": 18.09,
+   "l": 210,
+   "w": 0.6,
+   "yaw": -9,
+   "lift": 0.03,
+   "mat": "Mark_Red"
+  },
+  {
+   "type": "stripe",
+   "t": 0.0021,
+   "on": "flight_deck",
+   "y": -5.74,
+   "l": 24.5,
+   "w": 0.9,
+   "yaw": 81,
+   "lift": 0.03
+  },
+  {
+   "type": "cyl",
+   "t": 0.1583,
+   "on": "flight_deck",
+   "y": -2.13,
+   "yaw": -9,
+   "p0": [
+    0,
+    -11.5,
+    0.1
+   ],
+   "p1": [
+    0,
+    11.5,
+    0.1
+   ],
+   "r": 0.08,
+   "n": 5,
+   "mat": "DarkMetal"
+  },
+  {
+   "type": "cyl",
+   "t": 0.1935,
+   "on": "flight_deck",
+   "y": -4.01,
+   "yaw": -9,
+   "p0": [
+    0,
+    -11.5,
+    0.1
+   ],
+   "p1": [
+    0,
+    11.5,
+    0.1
+   ],
+   "r": 0.08,
+   "n": 5,
+   "mat": "DarkMetal"
+  },
+  {
+   "type": "cyl",
+   "t": 0.2287,
+   "on": "flight_deck",
+   "y": -5.89,
+   "yaw": -9,
+   "p0": [
+    0,
+    -11.5,
+    0.1
+   ],
+   "p1": [
+    0,
+    11.5,
+    0.1
+   ],
+   "r": 0.08,
+   "n": 5,
+   "mat": "DarkMetal"
+  },
+  {
+   "type": "box",
+   "t": 0.63,
+   "on": "flight_deck",
+   "lift": -1.5,
+   "y": 28.75,
+   "l": 26.0,
+   "w": 16.5,
+   "h": 1.53,
+   "mat": "Deck_NonSkid"
+  },
+  {
+   "type": "box",
+   "t": 0.63,
+   "z": 8.4,
+   "y": 20.7,
+   "l": 25.0,
+   "w": 0.5,
+   "h": 9.6,
+   "mat": "FunnelBlack"
+  },
+  {
+   "type": "stripe",
+   "t": 0.5923,
+   "on": "flight_deck",
+   "y": 21.3,
+   "l": 25.4,
+   "w": 0.5,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.5923,
+   "on": "flight_deck",
+   "y": 36.5,
+   "l": 25.4,
+   "w": 0.5,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.5931,
+   "on": "flight_deck",
+   "y": 21.55,
+   "l": 14.7,
+   "w": 0.5,
+   "yaw": 90,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.6669,
+   "on": "flight_deck",
+   "y": 21.55,
+   "l": 14.7,
+   "w": 0.5,
+   "yaw": 90,
+   "lift": 0.03
+  },
+  {
+   "type": "box",
+   "t": 0.45,
+   "on": "flight_deck",
+   "lift": -1.5,
+   "y": 28.75,
+   "l": 26.0,
+   "w": 16.5,
+   "h": 1.53,
+   "mat": "Deck_NonSkid"
+  },
+  {
+   "type": "box",
+   "t": 0.45,
+   "z": 8.4,
+   "y": 20.7,
+   "l": 25.0,
+   "w": 0.5,
+   "h": 9.6,
+   "mat": "FunnelBlack"
+  },
+  {
+   "type": "stripe",
+   "t": 0.4123,
+   "on": "flight_deck",
+   "y": 21.3,
+   "l": 25.4,
+   "w": 0.5,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.4123,
+   "on": "flight_deck",
+   "y": 36.5,
+   "l": 25.4,
+   "w": 0.5,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.4131,
+   "on": "flight_deck",
+   "y": 21.55,
+   "l": 14.7,
+   "w": 0.5,
+   "yaw": 90,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.4869,
+   "on": "flight_deck",
+   "y": 21.55,
+   "l": 14.7,
+   "w": 0.5,
+   "yaw": 90,
+   "lift": 0.03
+  },
+  {
+   "type": "box",
+   "t": 0.215,
+   "on": "flight_deck",
+   "lift": -1.5,
+   "y": -28.75,
+   "l": 26.0,
+   "w": 16.5,
+   "h": 1.53,
+   "mat": "Deck_NonSkid"
+  },
+  {
+   "type": "box",
+   "t": 0.215,
+   "z": 8.4,
+   "y": -20.7,
+   "l": 25.0,
+   "w": 0.5,
+   "h": 9.6,
+   "mat": "FunnelBlack"
+  },
+  {
+   "type": "stripe",
+   "t": 0.1773,
+   "on": "flight_deck",
+   "y": -21.3,
+   "l": 25.4,
+   "w": 0.5,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.1773,
+   "on": "flight_deck",
+   "y": -36.5,
+   "l": 25.4,
+   "w": 0.5,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.1781,
+   "on": "flight_deck",
+   "y": -36.25,
+   "l": 14.7,
+   "w": 0.5,
+   "yaw": 90,
+   "lift": 0.03
+  },
+  {
+   "type": "stripe",
+   "t": 0.2519,
+   "on": "flight_deck",
+   "y": -36.25,
+   "l": 14.7,
+   "w": 0.5,
+   "yaw": 90,
+   "lift": 0.03
+  },
+  {
+   "type": "array_face",
+   "t": 0.3134,
+   "on": "isl_bridge",
+   "lift": 2.2,
+   "y": 25.6,
+   "w": 4.4,
+   "h": 4.4,
+   "tilt": 7.2
+  },
+  {
+   "type": "array_face",
+   "t": 0.3125,
+   "on": "isl_bridge",
+   "lift": 5.6,
+   "y": 30.2,
+   "w": 2.3,
+   "h": 2.3,
+   "tilt": 7.2
+  },
+  {
+   "type": "array_face",
+   "t": 0.2744,
+   "on": "isl_bridge",
+   "lift": 2.2,
+   "y": 22.64,
+   "yaw": -90,
+   "w": 4.6,
+   "h": 4.6,
+   "tilt": 3.0
+  },
+  {
+   "type": "array_face",
+   "t": 0.2934,
+   "on": "isl_bridge",
+   "lift": 5.6,
+   "y": 22.76,
+   "yaw": -90,
+   "w": 2.4,
+   "h": 2.4,
+   "tilt": 3.0
+  },
+  {
+   "type": "array_face",
+   "t": 0.2744,
+   "on": "isl_bridge",
+   "lift": 2.2,
+   "y": 32.56,
+   "yaw": 90,
+   "w": 4.6,
+   "h": 4.6,
+   "tilt": 3.0
+  },
+  {
+   "type": "array_face",
+   "t": 0.2934,
+   "on": "isl_bridge",
+   "lift": 5.6,
+   "y": 32.44,
+   "yaw": 90,
+   "w": 2.4,
+   "h": 2.4,
+   "tilt": 3.0
+  },
+  {
+   "type": "box",
+   "t": 0.2708,
+   "on": "isl_base",
+   "lift": 1.2,
+   "y": 21.7,
+   "l": 7.0,
+   "w": 2.6,
+   "h": 3.0
+  },
+  {
+   "type": "box",
+   "t": 0.2708,
+   "on": "isl_base",
+   "lift": 2.3,
+   "y": 21.65,
+   "l": 7.1,
+   "w": 2.6,
+   "h": 1.2,
+   "mat": "Glass"
+  },
+  {
+   "type": "tower",
+   "t": 0.2827,
+   "on": "isl_upper",
+   "y": 27.6,
+   "h": 12.0,
+   "w": 3.4,
+   "l": 4.8,
+   "taper": 0.5,
+   "lean": -1.2,
+   "platforms": [
+    [
+     0.42,
+     1.3
+    ],
+    [
+     0.86,
+     0.7
+    ]
+   ],
+   "yards": [
+    [
+     0.62,
+     11.0
+    ],
+    [
+     0.92,
+     6.5
+    ]
+   ],
+   "pole": 8.0
+  },
+  {
+   "type": "radar_bar",
+   "t": 0.2872,
+   "on": "isl_upper",
+   "lift": 5.3,
+   "y": 27.6,
+   "w": 3.4
+  },
+  {
+   "type": "dome",
+   "t": 0.3031,
+   "on": "isl_upper",
+   "y": 30.0,
+   "r": 1.5,
+   "ped": 1.0
+  },
+  {
+   "type": "dome",
+   "t": 0.2667,
+   "on": "isl_upper",
+   "y": 25.2,
+   "r": 1.5,
+   "ped": 1.0
+  },
+  {
+   "type": "ball",
+   "t": 0.3025,
+   "on": "isl_upper",
+   "y": 25.0,
+   "r": 0.9,
+   "ped": 1.2
+  },
+  {
+   "type": "ball",
+   "t": 0.2667,
+   "on": "isl_upper",
+   "y": 30.2,
+   "r": 0.9,
+   "ped": 1.2
+  },
+  {
+   "type": "radar_bar",
+   "t": 0.3126,
+   "on": "isl_bridge",
+   "y": 27.6,
+   "w": 3.0
+  },
+  {
+   "type": "whips",
+   "t": 0.2382,
+   "on": "flight_deck",
+   "y": 33.0,
+   "n": 3,
+   "h": 9,
+   "gap": 4
+  },
+  {
+   "type": "airwing",
+   "on": "flight_deck",
+   "spots": [
+    [
+     0.2745,
+     17.6,
+     180,
+     "helo"
+    ],
+    [
+     0.2745,
+     13.6,
+     180,
+     "helo"
+    ],
+    [
+     0.2745,
+     9.6,
+     180,
+     "helo"
+    ],
+    [
+     0.3611,
+     24.25,
+     270,
+     "e2"
+    ],
+    [
+     0.2136,
+     24.25,
+     270,
+     "e2"
+    ],
+    [
+     0.1098,
+     23.25,
+     250,
+     "jet_folded"
+    ],
+    [
+     0.1402,
+     23.25,
+     250,
+     "jet_folded"
+    ],
+    [
+     0.4132,
+     23.75,
+     230,
+     "jet_folded"
+    ],
+    [
+     0.4473,
+     23.75,
+     230,
+     "jet_folded"
+    ],
+    [
+     0.4815,
+     23.75,
+     230,
+     "jet_folded"
+    ],
+    [
+     0.5156,
+     23.75,
+     230,
+     "jet_folded"
+    ],
+    [
+     0.5497,
+     23.75,
+     230,
+     "jet_folded"
+    ],
+    [
+     0.5838,
+     23.75,
+     230,
+     "jet_folded"
+    ],
+    [
+     0.618,
+     23.75,
+     230,
+     "jet_folded"
+    ],
+    [
+     0.6521,
+     23.75,
+     230,
+     "jet_folded"
+    ],
+    [
+     0.684,
+     21.5,
+     230,
+     "jet_folded"
+    ],
+    [
+     0.73,
+     13.5,
+     215,
+     "jet_folded"
+    ],
+    [
+     0.7708,
+     13.0,
+     215,
+     "jet_folded"
+    ],
+    [
+     0.8116,
+     12.5,
+     215,
+     "jet_folded"
+    ],
+    [
+     0.8524,
+     12.0,
+     215,
+     "jet_folded"
+    ],
+    [
+     0.7344,
+     -8.25,
+     1.53,
+     "jet"
+    ]
+   ]
+  },
+  {
+   "type": "ciws",
+   "style": "ram",
+   "t": 0.754,
+   "on": "sp_fs",
+   "y": 26.5,
+   "yaw": 60,
+   "cells": 8
+  },
+  {
+   "type": "ciws",
+   "style": "phalanx",
+   "t": 0.73,
+   "on": "sp_fs",
+   "y": 28.0,
+   "yaw": 90
+  },
+  {
+   "type": "ciws",
+   "style": "ram",
+   "t": 0.714,
+   "on": "sp_fp",
+   "y": -26.5,
+   "yaw": -60,
+   "cells": 21
+  },
+  {
+   "type": "ciws",
+   "style": "phalanx",
+   "t": 0.69,
+   "on": "sp_fp",
+   "y": -28.0,
+   "yaw": -90
+  },
+  {
+   "type": "ciws",
+   "style": "ram",
+   "t": 0.045,
+   "on": "sp_ap",
+   "y": -27.5,
+   "yaw": -120,
+   "cells": 8
+  },
+  {
+   "type": "ciws",
+   "style": "phalanx",
+   "t": 0.07,
+   "on": "sp_ap",
+   "y": -28.0,
+   "yaw": -90
+  },
+  {
+   "type": "ciws",
+   "style": "ram",
+   "t": 0.04,
+   "on": "sp_as",
+   "y": 33.5,
+   "yaw": 120,
+   "cells": 21
+  },
+  {
+   "type": "box",
+   "t": 0.0178,
+   "z": 9.4,
+   "y": 12.2,
+   "mirror": true,
+   "l": 12.0,
+   "w": 8.0,
+   "h": 4.2,
+   "mat": "Hull"
+  },
+  {
+   "type": "box",
+   "t": 0.0237,
+   "on": "flight_deck",
+   "lift": -1.2,
+   "y": -23.6,
+   "l": 6.0,
+   "w": 3.0,
+   "h": 0.4,
+   "mat": "Deck_NonSkid"
+  },
+  {
+   "type": "box",
+   "t": 0.37,
+   "on": "flight_deck",
+   "lift": -0.9,
+   "y": -29.57,
+   "l": 6.0,
+   "w": 3.6,
+   "h": 0.4,
+   "mat": "Deck_NonSkid"
+  },
+  {
+   "type": "box",
+   "t": 0.37,
+   "on": "flight_deck",
+   "lift": -0.5,
+   "y": -29.77,
+   "l": 3.6,
+   "w": 0.5,
+   "h": 1.6,
+   "mat": "DarkMetal"
+  },
+  {
+   "type": "pole",
+   "t": 0.004,
+   "on": "flight_deck",
+   "y": 0,
+   "h": 4.0,
+   "r": 0.1
+  }
+ ]
+}

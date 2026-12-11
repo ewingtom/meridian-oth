@@ -25,6 +25,22 @@ export const RANKS = [
  */
 export const PAR = { rank: 'EFFECTIVE', points: 850 };
 
+/**
+ * A campaign's rank: the mission rank table applied to the average over every mission in the
+ * campaign, with one not sailed counting nothing. A campaign that ended early cannot rank above
+ * MARGINAL, and DISTINGUISHED needs every mission accomplished.
+ */
+export function campaignRank(results, missionCount, endedEarly) {
+  const total = (results || []).reduce((a, r) => a + (r.total || 0), 0);
+  const avg = total / Math.max(1, missionCount);
+  let i = RANKS.length - 1;
+  while (i > 0 && !(avg > RANKS[i].above)) i--;
+  const won = (results || []).filter(r => r.status === 'SUCCESS').length;
+  if (won < missionCount) i = Math.min(i, RANKS.length - 2);
+  if (endedEarly) i = Math.min(i, 1);
+  return RANKS[i].id;
+}
+
 function load() {
   try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; }
 }

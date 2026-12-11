@@ -634,27 +634,36 @@ class WeaponFx {
     const w = this.wind || { x: 0, z: 0 };
     const r = () => Math.random() - 0.5;
     const side = { x: -fwd.z, z: fwd.x };
-    const n = 3 + Math.round(I * 6);
+    // Many small, thin puffs that read as mist, thrown from the stem itself.
+    // Fewer, larger and more opaque ones stood beside the bow as balls of
+    // cotton wool, and half a beam out there is no hull to throw them.
+    // Round three: small bright puffs read as popcorn at the stem. A bow wave
+    // throws a haze, so each puff is large and nearly transparent and it is
+    // the overlap of many that shows.
+    const n = 8 + Math.round(I * 14);
     for (let i = 0; i < n; i++) {
       const sgn = Math.random() < 0.5 ? -1 : 1;
-      const out = beam * (0.35 + Math.random() * 0.5) * sgn;
+      const out = beam * (0.04 + Math.random() * 0.24) * sgn;
+      // Spread down the first few metres of the bow wave and kept low: a knot
+      // of puffs at one point is a white ball in front of the hull number.
+      const aft = Math.random() * 9;
       _v2.set(
-        pos.x + side.x * out + r() * 3,
-        1.0 + Math.random() * 2.2,
-        pos.z + side.z * out + r() * 3,
+        pos.x + side.x * (out + sgn * aft * 0.22) - fwd.x * aft + r() * 2,
+        0.3 + Math.random() * 1.3,
+        pos.z + side.z * (out + sgn * aft * 0.22) - fwd.z * aft + r() * 2,
       );
       // Thrown out and up off the stem, then carried aft by the ship's own wind.
       _v.set(
         side.x * sgn * (3 + Math.random() * 6) * I - fwd.x * (5 + I * 12) + w.x * 0.25,
-        4 + Math.random() * 9 * I,
+        1 + Math.random() * 3 * I,
         side.z * sgn * (3 + Math.random() * 6) * I - fwd.z * (5 + I * 12) + w.z * 0.25,
       );
       this.smoke.spawn(_v2, _v, {
-        life: 0.55 + Math.random() * 0.75,
-        size0: 0.45 + I * 0.7,
-        size1: 2.6 + I * 3.4,
+        life: 0.5 + Math.random() * 0.6,
+        size0: 1.1 + I * 0.9,
+        size1: 3.4 + I * 3.0,
         color: 0xf4f9fc, color1: 0xd6e5ee,
-        opacity: 0.22 + I * 0.26,
+        opacity: 0.016 + I * 0.022,
         drag: 2.8, gravity: 7.5, turb: 1.6,
       });
     }

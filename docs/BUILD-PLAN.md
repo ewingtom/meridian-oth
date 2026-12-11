@@ -232,7 +232,7 @@ Notes (2026-12-09): one campaign, THE NORTHERN PASSAGE (`src/sim/campaign.db.js`
 - **No do-overs.** A campaign debrief has no Run It Again, Change One Thing or replay-from-decision. The mission is recorded once, when it ends. Known gap: leaving a mission before it ends and pressing the campaign card again starts that mission over from the same seed.
 - **Where it shows.** The briefing opens with the force as it sails (hull, magazines, aircraft, who is lost); the debrief shows what it carries on and offers the next mission as it is or after a port call; the end shows each mission's outcome and the points in all. The state is in `localStorage` (`oth.campaign`); finished campaigns are kept in `oth.campaignResults`.
 - **Checked by** `node scripts/campaign-check.mjs` (new): plays the campaign with nobody at the controls against both navies, with and without the port call, and checks that nothing sails in a better state than it was carried, that a lost hull stays lost, and that the port call's price is paid exactly once.
-- Not done: only one campaign; mission texts still name a ship that was lost earlier (the briefing says to read them without her); points are a plain sum with no campaign rank.
+- Not done: only one campaign; mission texts still name a ship that was lost earlier (the briefing says to read them without her); points are a plain sum (a campaign rank was added on 2026-12-10: the mission rank table on the average, capped at EFFECTIVE if any mission was not accomplished).
 - Played through by hand on 2026-12-10 (Russia, port call before NORTH ANCHOR): 4 of 5 accomplished. The fixes it led to and two balance questions (LRASM against a Slava; the Kh-32 raid on a thin screen) are in `PROGRESS.md`.
 
 ### 6.5 Playing the other side (A3)

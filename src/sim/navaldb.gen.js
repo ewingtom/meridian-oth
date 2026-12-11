@@ -4151,7 +4151,7 @@ export const GEN_PLATFORMS = {
       "lenSign": 1,
       "waterline": true,
       "length": 104.5,
-      "deck": 5.3
+      "deck": 7.9
     },
     "sensors": [
       {
@@ -4329,7 +4329,7 @@ export const GEN_PLATFORMS = {
       "lenSign": 1,
       "waterline": true,
       "length": 104.5,
-      "deck": 5.3
+      "deck": 7.9
     },
     "sensors": [
       {
@@ -12203,13 +12203,16 @@ export const GEN_PLATFORMS = {
     "hp": 424,
     "accelTime": 131,
     "turnRate": 0.026,
-    "model": "carrier_cvn",
+    "model": "us_cvn_ford",
     "modelAxes": {
       "len": "z",
       "up": "y",
       "beam": "x",
       "upSign": 1,
-      "lenSign": 1
+      "lenSign": 1,
+      "waterline": true,
+      "length": 337,
+      "deck": 13.5
     },
     "hvu": true,
     "sensors": [
@@ -12324,13 +12327,16 @@ export const GEN_PLATFORMS = {
     "hp": 424,
     "accelTime": 131,
     "turnRate": 0.026,
-    "model": "carrier_cvn",
+    "model": "us_cvn_ford",
     "modelAxes": {
       "len": "z",
       "up": "y",
       "beam": "x",
       "upSign": 1,
-      "lenSign": 1
+      "lenSign": 1,
+      "waterline": true,
+      "length": 337,
+      "deck": 13.5
     },
     "hvu": true,
     "sensors": [
@@ -12504,7 +12510,17 @@ export const GEN_PLATFORMS = {
     "hp": 104,
     "accelTime": 91,
     "turnRate": 0.05,
-    "model": "player_ship",
+    "model": "us_cg_ticonderoga",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 173,
+      "deck": 6.4
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -12729,7 +12745,17 @@ export const GEN_PLATFORMS = {
     "hp": 103,
     "accelTime": 91,
     "turnRate": 0.055,
-    "model": "player_ship",
+    "model": "us_ddg_burke",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 155.3,
+      "deck": 6.8
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -12930,7 +12956,17 @@ export const GEN_PLATFORMS = {
     "hp": 95,
     "accelTime": 89,
     "turnRate": 0.056,
-    "model": "player_ship",
+    "model": "us_ddg_burke",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 155.3,
+      "deck": 6.8
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -13095,7 +13131,17 @@ export const GEN_PLATFORMS = {
     "hp": 105,
     "accelTime": 92,
     "turnRate": 0.055,
-    "model": "player_ship",
+    "model": "us_ddg_burke",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 155.3,
+      "deck": 6.8
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -13405,7 +13451,17 @@ export const GEN_PLATFORMS = {
     "hp": 92,
     "accelTime": 89,
     "turnRate": 0.057,
-    "model": "escort_hull",
+    "model": "us_ffg_constellation",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 151.2,
+      "deck": 6.8
+    },
     "sensors": [
       {
         "mode": "ACTIVE",
@@ -13796,7 +13852,17 @@ export const GEN_PLATFORMS = {
     "hp": 263,
     "accelTime": 116,
     "turnRate": 0.033,
-    "model": "lpd",
+    "model": "us_lha_america",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 257.2,
+      "deck": 19.3
+    },
     "hvu": true,
     "sensors": [
       {
@@ -13931,7 +13997,17 @@ export const GEN_PLATFORMS = {
     "hp": 247,
     "accelTime": 114,
     "turnRate": 0.033,
-    "model": "lpd",
+    "model": "us_lha_america",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 257.2,
+      "deck": 19.3
+    },
     "hvu": true,
     "sensors": [
       {
@@ -14067,7 +14143,17 @@ export const GEN_PLATFORMS = {
     "hp": 184,
     "accelTime": 106,
     "turnRate": 0.041,
-    "model": "lpd",
+    "model": "us_lpd_san_antonio",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 208.5,
+      "deck": 13.6
+    },
     "hvu": true,
     "sensors": [
       {
@@ -14215,7 +14301,17 @@ export const GEN_PLATFORMS = {
     "hp": 142,
     "accelTime": 99,
     "turnRate": 0.046,
-    "model": "lpd",
+    "model": "us_lpd_san_antonio",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 208.5,
+      "deck": 13.6
+    },
     "hvu": true,
     "sensors": [
       {
@@ -14327,7 +14423,17 @@ export const GEN_PLATFORMS = {
     "hp": 184,
     "accelTime": 171,
     "turnRate": 0.041,
-    "model": "take",
+    "model": "us_take_lewis_clark",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 210,
+      "deck": 12.5
+    },
     "hvu": true,
     "softHvu": true,
     "sensors": [
@@ -14402,7 +14508,17 @@ export const GEN_PLATFORMS = {
     "hp": 207,
     "accelTime": 176,
     "turnRate": 0.038,
-    "model": "take",
+    "model": "us_take_lewis_clark",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 210,
+      "deck": 12.5
+    },
     "hvu": true,
     "softHvu": true,
     "sensors": [
@@ -14477,7 +14593,17 @@ export const GEN_PLATFORMS = {
     "hp": 207,
     "accelTime": 176,
     "turnRate": 0.037,
-    "model": "take",
+    "model": "us_take_lewis_clark",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 210,
+      "deck": 12.5
+    },
     "hvu": true,
     "softHvu": true,
     "sensors": [
@@ -14555,7 +14681,16 @@ export const GEN_PLATFORMS = {
     "hp": 55,
     "accelTime": 119,
     "turnRate": 0.049,
-    "model": "enemy_submarine",
+    "model": "us_ssn_virginia",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 114.9
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -14659,7 +14794,16 @@ export const GEN_PLATFORMS = {
     "hp": 64,
     "accelTime": 124,
     "turnRate": 0.04,
-    "model": "enemy_submarine",
+    "model": "us_ssn_virginia",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 114.9
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -14764,7 +14908,16 @@ export const GEN_PLATFORMS = {
     "hp": 51,
     "accelTime": 117,
     "turnRate": 0.051,
-    "model": "enemy_submarine",
+    "model": "us_ssn_virginia",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 114.9
+    },
     "sensors": [
       {
         "mode": "PASSIVE",
@@ -14880,7 +15033,16 @@ export const GEN_PLATFORMS = {
     "hp": 60,
     "accelTime": 122,
     "turnRate": 0.052,
-    "model": "enemy_submarine",
+    "model": "us_ssn_virginia",
+    "modelAxes": {
+      "len": "z",
+      "up": "y",
+      "beam": "x",
+      "upSign": 1,
+      "lenSign": 1,
+      "waterline": true,
+      "length": 114.9
+    },
     "sensors": [
       {
         "mode": "PASSIVE",

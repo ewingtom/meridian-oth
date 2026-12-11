@@ -429,6 +429,47 @@ vec3 fbmd(vec2 p) {
 }
 
 /*
+ * Wind ripples: fifteen sharp-crested wave trains, returned as a slope.
+ *
+ * Every short-wave normal above is the gradient of VALUE NOISE, and value noise
+ * has no crests: it is round dimples, so the sea within a ship's length of the
+ * camera reflected the sky as soft smears and an art judge scored it three out
+ * of ten, "as if motion-blurred". Wind water is trains of waves, each with a
+ * peaked crest and a long flat trough. exp(sin x - 1) is that profile, and
+ * dragging the sample point along each train's slope before the next makes
+ * the short waves ride the long ones. Wavelengths run from nine metres to a
+ * quarter of a metre; each train fades out as it nears the size of a pixel's footprint
+ * measured along its own direction of travel.
+ */
+vec2 rippleSlope(vec2 p, float t, vec2 fpx, vec2 fpy) {
+  vec2 g = vec2(0.0);
+  float freq = 0.7, w = 1.0, seed = 0.0;
+  // Bend the whole field by a slow noise first. Twelve straight trains are
+  // twelve rulers: at range, where only two or three survive the fade, they
+  // showed as evenly spaced rows.
+  p += fbmd(p * 0.011 + 5.0).yz * 5.0;      // gentle: a strong warp folds the field into marbling
+  for (int i = 0; i < 15; i++) {
+    float lam = 6.2832 / freq;
+    float a = 1.81 + sin(seed) * 1.15;           // spread about the wind's heading
+    vec2 d = vec2(cos(a), sin(a));
+    // The footprint that matters is the pixel's extent ALONG this train. From
+    // a low camera a pixel is ten times deeper than it is wide, so a train
+    // running across the view stays sharp long after one running away is gone.
+    float fp = max(abs(dot(fpx, d)), abs(dot(fpy, d)));
+    // Gone by three pixels a wavelength, not two: near the limit a train is a
+    // clean sinusoid on the pixel grid, and from a few hundred metres up the
+    // last two or three survivors wove the sea into a regular cloth.
+    float fade = clamp((lam * 0.33 - fp) / (lam * 0.21), 0.0, 1.0);
+    float x = dot(d, p) * freq + t * sqrt(9.81 * freq) + seed;
+    float dx = exp(sin(x) - 1.0) * cos(x);
+    g += d * dx * w * fade;
+    p -= d * dx * w * 0.22;
+    seed += 1232.399963; w *= 0.90; freq *= 1.30;
+  }
+  return g;
+}
+
+/*
  * Aerial perspective, integrated through a two-component atmosphere.
  *
  * Treating the air as uniform is fine at sea level and completely wrong from
@@ -520,7 +561,19 @@ void main() {
   float dSwell2 = smoothstep(1500.0, 400.0, dist) * uDetailLevel;
   float dChop  = smoothstep(1600.0, 220.0, dist) * uDetailLevel;
   float dCap   = smoothstep(340.0, 45.0, dist) * uDetailLevel;
-  float nearDetail = max(dSwell, max(dChop, dCap));
+  // ...and by how much sea one pixel covers. Distance alone is the wrong test
+  // from a low camera: at bridge height a pixel two hundred metres out spans
+  // three metres of water in depth, so a 1.6 m chop is far below it and beats
+  // against the pixel grid as a cross-hatched moire. Each octave fades as its
+  // cell approaches the pixel footprint, whatever the range.
+  vec2 fpx = dFdx(vWorldPos.xz), fpy = dFdy(vWorldPos.xz);
+  float footprint = max(length(fpx), length(fpy));
+  dSwell  *= 1.0 - smoothstep(3.6, 9.0, footprint);
+  dSwell2 *= 1.0 - smoothstep(1.3, 3.2, footprint);
+  dChop   *= 1.0 - smoothstep(0.45, 1.10, footprint);
+  float dChop2 = dChop * dChop * (1.0 - smoothstep(0.22, 0.52, footprint));
+  dCap    *= 1.0 - smoothstep(0.20, 0.46, footprint);
+  float nearDetail = max(max(dSwell, smoothstep(1700.0, 350.0, dist) * uDetailLevel), max(dChop, dCap));
 
   vec3 N = normalize(vNormal);
   if (nearDetail > 0.01) {
@@ -532,7 +585,7 @@ void main() {
     // computed properly instead of by difference.
     if (dSwell > 0.01) {
       vec2 rp = vWorldPos.xz * 0.055 + uTime * 0.030;
-      grad += fbmd(rp).yz * (-0.55) * dSwell;
+      grad += fbmd(rp).yz * (-0.46) * dSwell;
     }
     if (dSwell2 > 0.01) {
       vec2 rp2 = vWorldPos.xz * 0.155 - uTime * 0.055;
@@ -540,11 +593,23 @@ void main() {
     }
     if (dChop > 0.01) {
       vec2 rpChop = vWorldPos.xz * 0.62 + uTime * 0.13;
-      grad += fbmd(rpChop).yz * (-0.16) * 0.6 * dChop;
+      grad += fbmd(rpChop).yz * (-0.17) * dChop;
+      // A second chop octave between the wind chop and the capillaries. Without
+      // it there was nothing between 1.6 m and 0.35 m wavelengths, and the sea
+      // within a ship's length of the camera reflected the sky as long smooth
+      // smears: silk, not water.
+      vec2 rpChop2 = vWorldPos.xz * 1.37 - uTime * 0.21 + 17.0;
+      grad += fbmd(rpChop2).yz * (-0.10) * dChop2;
+    }
+    float dRip = smoothstep(1700.0, 350.0, dist) * uDetailLevel;
+    if (dRip > 0.01) {
+      // Cat's paws: the wind does not ruffle the sea evenly.
+      float gust = 0.55 + 0.9 * noise(vWorldPos.xz * 0.021 + uTime * 0.05);
+      grad -= rippleSlope(vWorldPos.xz, uTime, fpx, fpy) * 0.62 * gust * dRip;
     }
     if (dCap > 0.01) {
       vec2 rpCap = vWorldPos.xz * 2.9 + uTime * 0.42;
-      grad += noised(rpCap).yz * (-0.04) * 0.42 * dCap;
+      grad += noised(rpCap).yz * (-0.085) * dCap;
     }
     // Rain stipple — thousands of tiny impact rings when the weather closes in.
     if (uRain > 0.01 && dCap > 0.01) {
@@ -603,11 +668,13 @@ void main() {
   // Broad sun sheen, deliberately weak, plus a sparse high-frequency glitter
   // mask so the sun road is made of individual points of light.
   float spec = min(pow(NdotH, 900.0) * 0.20, 0.22);
+  // The points of light now come from the ripples' own facets. They used to be
+  // cut out of the sheen by a value-noise mask at nine cells a metre, whose
+  // lattice showed from above as a grid of bright squares.
   float sparkle = nearDetail > 0.15
-    ? smoothstep(0.86, 1.0, noise(vWorldPos.xz * 9.0 + uTime * 1.9))
-      * smoothstep(0.55, 0.95, noise(vWorldPos.xz * 1.7 - uTime * 0.4))
+    ? 0.30 + 0.70 * smoothstep(0.35, 0.90, noise(vWorldPos.xz * 0.9 - uTime * 0.4))
     : 0.0;
-  float glitter = pow(NdotH, 130.0) * sparkle * 0.9;
+  float glitter = pow(NdotH, 520.0) * sparkle * 2.4 + pow(NdotH, 160.0) * sparkle * 0.35;
   // Cloud shadows. A broken deck lays great slow-moving patches of shade across
   // the sea, and their absence is one of the reasons an otherwise good CG ocean
   // still reads as a shader rather than as water.
@@ -655,6 +722,9 @@ void main() {
     nRefl   = fbm(vWorldPos.xz * 0.09 + uTime * 0.13);
   }
   float wakeTrough = 0.0;
+  // How FRESH the wake under this fragment is: one in the boil right behind
+  // the screws, falling to zero a few ship lengths astern.
+  float wakeFresh = 0.0;
   float nearShipMax = 0.0;
   vec3 hullRefl = vec3(0.0);
   float hullReflW = 0.0;
@@ -835,7 +905,7 @@ void main() {
       // Crest masks: the tops of the transverse and divergent trains.
       float transC = smoothstep(0.25, 0.95, sin(kw * aft) * 0.5 + 0.5);
       float dph = kw * (aft * 0.88 + side * 0.52);
-      float armBandF = smoothstep(0.30, 0.0, abs(side / max(2.0, envelope) - 0.86));
+      float armBandF = smoothstep(0.19, 0.0, abs(side / max(2.0, envelope) - 0.86));
       float divgC = smoothstep(0.30, 0.95, sin(dph) * 0.5 + 0.5);
 
       // The prop-wash lane: a narrow, turbulent, persistent trench of aerated
@@ -853,13 +923,19 @@ void main() {
       // front of the bow. That is the pair of bright hairlines running away from
       // the stem that an art review kept finding. Gate the whole system astern.
       float astern = smoothstep(0.0, halfLen * 0.30, aft);
-      float kelvinArm = (divgC * armBandF * 1.15 + transC * wedgeIn * 0.45) * wDecay * astern;
+      float kelvinArm = (divgC * armBandF * 1.15 + transC * wedgeIn * 0.14) * wDecay * astern;
       float moundFoam = vHullWake * smoothstep(14.0, 50.0, along) * (1.0 - besideHull)
         * (1.0 - waterlineRing) * 0.85;
       float wakeAge = 1.0;   // the Kelvin terms carry their own decay now
       float breakup = lace * streak * (0.45 + 0.55 * sin(along * 0.12 + uTime * 1.1 + side * 0.08));
-      float f = (sternLane * 1.9 + kelvinArm * 1.35 + moundFoam) * spd * wakeAge;
-      f *= 0.4 + 0.6 * breakup;
+      // The arms are thin lines of breaking crests; the lane astern is the wake.
+      // They were drawn at the same weight and width, so a ship trailed a milky
+      // V of two equal smears. The lane now carries the white and the arms are
+      // a hint, which is what a photograph of any warship at speed shows.
+      float fresh = sternLane * exp(-aft / (halfLen * 4.5)) * min(1.0, spd * 1.6);
+      wakeFresh = max(wakeFresh, fresh);
+      float f = (sternLane * (1.5 + fresh * 1.6) + kelvinArm * 1.25 + moundFoam) * spd * wakeAge;
+      f *= mix(0.4 + 0.6 * breakup, 0.75 + 0.25 * nChurn, fresh);
       f *= (1.0 - besideHull) * (1.0 - waterlineRing * 0.98);
       hullFoam = max(hullFoam, f);
 
@@ -888,10 +964,12 @@ void main() {
        * aerated water filling the wedge close in, which closes up and dies well
        * before the arms have finished running aft.
        */
-      float armHalf = max(0.0, fromStem) * 0.36 + beam * 0.55;
+      // Narrower and shorter than it was: at sixteen knots the sheet reached forty
+      // metres either side of the hull and lay round the ship as a milky haze.
+      float armHalf = max(0.0, fromStem) * 0.22 + beam * 0.5;
       float bowSheet = (1.0 - smoothstep(armHalf * 0.35, armHalf, side))
         * smoothstep(-4.0, beam * 0.7, fromStem)
-        * exp(-max(0.0, fromStem) * 0.016);
+        * exp(-max(0.0, fromStem) * 0.026);
       // The mound of white water piled against the stem itself.
       float stemPile = smoothstep(beam * 1.7, beam * 0.1, side)
         * smoothstep(-10.0, 12.0, fromStem) * smoothstep(74.0, 8.0, fromStem);
@@ -903,7 +981,7 @@ void main() {
       float sideChurn = smoothstep(beam * 0.6, beam * 1.15, side)
         * smoothstep(beam * 2.1, beam * 0.95, side)
         * smoothstep(halfLen * 1.1, halfLen * 0.45, abs(along));
-      float near = bowV * 1.0 + bowSheet * 0.85 + stemPile * 0.9
+      float near = bowV * 1.0 + bowSheet * 0.7 + stemPile * 0.9
                  + boil * 1.1 + sideChurn * 0.5;
       near *= spd * (0.5 + 0.5 * (lace * 0.55 + streak * 0.55));
       bowFoam = max(bowFoam, near);
@@ -1009,8 +1087,18 @@ void main() {
   // function was put back, and a gale came out as hard blocky patches of blown
   // highlight. Pulled back, with softer thresholds so the value-noise lattice
   // underneath cannot draw its own grid at high contrast.
-  float breakLimit = mix(0.95, 0.32, clamp((uWaveAmp - 0.10) / 0.90, 0.0, 1.0));
-  float crest = smoothstep(breakLimit, breakLimit + 0.30, vFoamFactor);
+  // Fourth pass: a Douglas 3 (twelve knots of wind) measured clean, and a real
+  // one is already flecked with the odd white horse. Reaching the low limit a
+  // little sooner puts scattered caps on a moderate sea; a calm stays clean.
+  float breakLimit = mix(0.95, 0.32, clamp((uWaveAmp - 0.10) / 0.68, 0.0, 1.0));
+  // Fifth pass. That ramp bottoms out at 0.32 while steepness goes on rising
+  // with the sea, so above a Douglas 4 nearly every crest was over the limit
+  // and a near-gale was a third white: flat pale floes, not breaking seas. Real
+  // coverage is about one percent at twenty knots of wind and under ten in a
+  // full gale. Above the moderate range the limit now climbs with amplitude, so
+  // only the steepest crests break and coverage grows slowly.
+  breakLimit = max(breakLimit, clamp(0.30 + 0.13 * min(uWaveAmp, 1.5) + 0.12 * max(uWaveAmp - 1.5, 0.0), 0.35, 0.80));
+  float crest = smoothstep(breakLimit, breakLimit + 0.18, vFoamFactor);
 
   // DETAIL BY DISTANCE.
   //
@@ -1042,7 +1130,10 @@ void main() {
     // and full where all three coincide — which is what breaking looks like:
     // discrete patches, not a continuous ribbon along every crest.
     capPatch = smoothstep(0.38, 0.60, fbm(vWorldPos.xz * 0.055 + uTime * 0.035))
-      * smoothstep(0.36, 0.58, fbm(vWorldPos.xz * 0.42 - uTime * 0.13))
+      // Stretched four to one along the crest line (across the wind), so a break
+      // is a ragged streak lying on its crest and not a round patch.
+      * smoothstep(0.36, 0.56, fbm(vec2(dot(vWorldPos.xz, vec2(0.971, 0.240)) * 0.70,
+                                         dot(vWorldPos.xz, vec2(-0.240, 0.971)) * 0.17) - uTime * 0.13))
       // A third, very large scale: whole areas of sea that are simply breaking
       // more than the areas next to them.
       * (0.30 + 0.70 * smoothstep(0.36, 0.58, fbm(vWorldPos.xz * 0.0022 + 91.0)));
@@ -1061,7 +1152,10 @@ void main() {
     fizz = 0.85;
     streakFoam = 0.0;
   }
-  float whitecap = crest * capPatch * fizz;   // NB: 'patch' is a GLSL reserved word
+  // Three soft factors multiplied give a soft-edged smear. A breaking crest has
+  // an edge, so the product is thresholded once more: bright inside, ragged at
+  // the rim, and the fizz cuts lace into it.
+  float whitecap = smoothstep(0.14, 0.36, crest * capPatch) * fizz;   // NB: 'patch' is a GLSL reserved word
 
   // Whitecap foam and hull-wake foam are DIFFERENT MATERIALS and must not share
   // a colour. A breaking crest is a thin, brilliant, short-lived thing; a bow
@@ -1077,16 +1171,44 @@ void main() {
   // hull. Away from a ship they are multiplied by zero, so computing them is
   // pure waste — and away from a ship is almost the whole ocean.
   float wakeBreak = 1.0, bowBreak = 1.0;
-  if (hullFoam + bowFoam + collarFoam > 0.001) {
+  /*
+   * Foam is lace, not fog.
+   *
+   * Multiplying a soft mask by a soft noise gives a soft grey band, and that is
+   * what lay along every hull: "a 30 px fog band", in a judge's words. Foam has
+   * EDGES. Thresholding a noise by the mask gives them: where the mask is
+   * strong the foam is solid, and as it weakens it breaks into flecks with
+   * clean borders, which is how a foam sheet thins. Past the range where a
+   * fleck is smaller than a pixel it falls back to the soft product.
+   */
+  float laceN = 0.5, laceLod = 1.0;
+  if (hullFoam + bowFoam + collarFoam + capMask > 0.001) {
     wakeBreak = (0.35 + 0.65 * fbm(vWorldPos.xz * 0.055 + uTime * 0.07))
       * (0.55 + 0.45 * fbm(vWorldPos.xz * 0.9 + uTime * 0.4));
     bowBreak = 0.55 + 0.45 * fbm(vWorldPos.xz * 0.6 + uTime * 0.55);
+    laceLod = smoothstep(0.7, 2.4, footprint);
+    if (laceLod < 0.99) {
+      // The fine octave drops out first, to its mean, as it nears a pixel.
+      float fine = mix(noise(vWorldPos.xz * 3.7 - uTime * 0.5), 0.5, smoothstep(0.12, 0.40, footprint));
+      laceN = fbm(vWorldPos.xz * 0.9 + uTime * vec2(0.31, -0.22)) * 0.75 + fine * 0.35;
+    }
   }
-  float wakeMask = clamp(hullFoam * wakeBreak, 0.0, 1.0);
+  // The boil behind the screws is not dissolved by the coarse breakup: it is a
+  // continuous sheet of white water, cut only by fine cells of darker upwelling.
+  float churnCells = 0.62 + 0.38 * smoothstep(0.30, 0.62, nChurn);
+  // The same for a breaking crest: bright and solid at its heart, torn into
+  // flecks toward the rim, instead of a pale smudge lying on the water.
+  capMask = mix(smoothstep(0.0, 0.50, capMask * 1.7 + laceN * 1.25 - 1.0) * (0.55 + 0.45 * capMask), capMask, laceLod);
+  float wakeSoft = clamp(hullFoam * mix(wakeBreak, churnCells, wakeFresh), 0.0, 1.0);
+  // Capped before the threshold, so even the fresh lane keeps holes of dark
+  // water in it: uncapped it was a solid airbrushed ribbon.
+  float wakeLace = smoothstep(0.0, 0.24, min(hullFoam, 0.80) * 1.25 + laceN - 1.0) * (0.50 + 0.50 * churnCells);
+  float wakeMask = mix(wakeLace, wakeSoft, laceLod);
   // The collar is freshly entrained air right against the plating, so it is the
   // brightest white in the frame and it does NOT get the bow wave's breakup —
   // it is continuous by nature.
-  float bowMask = clamp(bowFoam * bowBreak + collarFoam * 1.35, 0.0, 1.0);
+  float bowLace = smoothstep(0.0, 0.16, bowFoam * 1.30 + laceN - 1.0);
+  float bowMask = clamp(mix(bowLace, bowFoam * bowBreak, laceLod) + collarFoam * 1.35, 0.0, 1.0);
 
   vec3 foamCrest = vec3(0.90, 0.94, 0.96);
   vec3 wakeTint = vec3(0.62, 0.70, 0.73);
@@ -1100,7 +1222,7 @@ void main() {
 
   float edgeFade = smoothstep(uFieldR * 0.94, uFieldR * 0.999, vEdge);
 
-  float broadSpec = pow(NdotH, 48.0) * 0.075;
+  float broadSpec = pow(NdotH, 48.0) * 0.12;
   sunSpec += uSunColor * broadSpec * (0.25 + 0.5 * nearDetail);
 
   float horizonBoost = pow(1.0 - clamp(N.y, 0.0, 1.0), 2.2);
@@ -1194,7 +1316,12 @@ void main() {
   base *= (1.0 - wetBand * 0.35);
   base = mix(base, uDeepColor * 0.72, clamp(wakeTrough * 0.7 + (1.0 - contactKill) * 0.18, 0.0, 0.5));
   float hullGate = (1.0 - besideHullMax * 0.5) * (1.0 - waterlineMax * 0.45);
-  base = mix(base, wakeTint, clamp(wakeMask, 0.0, 1.0) * 0.55 * hullGate);
+  // A wake ages. Fresh it is white; a few lengths astern the big bubbles have
+  // gone and what is left is a pale green-blue lane of fine aerated water that
+  // lingers for minutes. One flat grey-white for the whole length is what made
+  // it a painted stripe.
+  vec3 wakeCol = mix(vec3(0.44, 0.60, 0.63), vec3(0.90, 0.94, 0.95), smoothstep(0.0, 0.55, wakeFresh));
+  base = mix(base, wakeCol, clamp(wakeMask, 0.0, 1.0) * mix(0.50, 0.92, wakeFresh) * hullGate);
   // Shoaling water: less of the deep body colour, more scattered green, and it
   // gets brighter because the bottom is close enough to bounce light back.
   base = mix(base, mix(base, vec3(0.17, 0.42, 0.44), 0.66) * 1.14, shallow * 0.70);
@@ -1571,8 +1698,11 @@ export class OceanField {
       uSunColor: { value: new THREE.Color(0xfff0d8) },
       uLightScale: { value: 1.0 },
       uEnvMap: { value: null },
-      uDeepColor: { value: new THREE.Color(0x123a55) },
-      uShallowColor: { value: new THREE.Color(0x1d5878) },
+      // Slate, not cyan. The old pair (0x123a55 / 0x1d5878) put a tropical
+      // lagoon under a sub-arctic task force; open ocean at this latitude is a
+      // dark steel blue that takes most of its colour from the sky.
+      uDeepColor: { value: new THREE.Color(0x0d232f) },
+      uShallowColor: { value: new THREE.Color(0x1b3b49) },
       uFogColor: { value: new THREE.Color(0xa8bcc8) },
       uFogDensity: { value: 0.00095 },
       uWaveAmp: { value: 1.0 },
@@ -1724,8 +1854,12 @@ export class OceanField {
    */
   setSeaState(douglas) {
     const ss = Math.max(0, Math.min(8, douglas));
-    const amp = 0.05 + Math.pow(ss / 6, 2.0) * 1.55;
-    this.uniforms.uWaveAmp.value = Math.max(0.04, Math.min(2.6, amp));
+    // Above a Douglas 4 the sea builds faster than the square: a judge looking
+    // at a "Douglas 5-6" called it a one-metre sea. The extra term leaves
+    // everything up to a moderate sea exactly where it was.
+    const x = ss / 6;
+    const amp = 0.05 + x * x * 1.55 + Math.pow(Math.max(0, x - 0.55), 2) * 6.0;
+    this.uniforms.uWaveAmp.value = Math.max(0.04, Math.min(3.2, amp));
   }
   get seaState() { return this.uniforms.uWaveAmp.value; }
   setRain(v) { this.uniforms.uRain.value = v; }

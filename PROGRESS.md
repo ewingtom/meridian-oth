@@ -347,3 +347,74 @@ Each code fix reloads the page and restarts the mission in progress, so IRON RAI
 3. IRON RAIN still costs two escorts to the Kh-32 even with the dive fix. Letting a second interceptor go when the first cannot be assessed in time made no difference, so it was reverted.
 
 Checked after the last commit: `game-data-check` 0 errors, 0 warnings; 60 headless runs ok; repeatable; campaign check all ok against both navies with and without the port call (it now also sinks an enemy hull and checks the name is not reused); the game builds. The tree is at cfdccc2; the branch is not pushed since.
+
+### 2026-12-10, night — aesthetics round 19: US hulls, the sea, ensigns
+
+Worked through the round 18 list. The eight US hulls and the two Russian corrections were built in parallel by one model builder each, from the same JSON-spec generator the Russian and Chinese hulls use; the sea, light, flags and the rest were done alongside.
+
+**Hulls (list items 1 and 2).** Every US class now has its own generated hull instead of a borrowed stand-in:
+
+| Spec | Classes it serves | Notes |
+|---|---|---|
+| `us_ddg_burke` | Burke Flight I, IIA, III | SPY-1 faces on a canted deckhouse, raked mast, two funnels, hangars |
+| `us_cg_ticonderoga` | Ticonderoga | two tall houses, two lattice masts, SPY-1 faces fore and aft |
+| `us_ffg_constellation` | Constellation | FREMM hull, pyramid mast with three array faces, NSM amidships |
+| `us_cvn_ford` | Ford, Nimitz | angled deck, small island aft, "78", a deck load of aircraft |
+| `us_lha_america` | America, Wasp | straight deck, long island, deck-edge lifts, a deck load |
+| `us_lpd_san_antonio` | San Antonio, Whidbey Island | canted slab sides, two enclosed masts, stern gate |
+| `us_take_lewis_clark` | Lewis and Clark, John Lewis, Supply | kingposts, after house, blue and gold funnel bands |
+| `us_ssn_virginia` | Virginia, Los Angeles, Seawolf | small forward sail with a fillet, pump-jet, bow hatches |
+
+Each builder's own score for recognisability was 6.5 to 7.5 out of 10. Known compromises: one hull per family (a Whidbey Island wears the San Antonio's masts, a Los Angeles the Virginia's pump-jet); layouts are from the database's appearance notes and memory of photographs, not from measured drawings; the Zumwalt and the two littoral combat ships still borrow stand-ins.
+
+The generator gained parked aircraft (`aircraft`, `airwing`): a low-poly strike fighter with wings spread or folded, a helicopter and a Hawkeye. The Ford and the America carry a deck load.
+
+**Sea (list item 3).**
+- Colour: from a saturated cyan to a dark steel blue.
+- Near water read as silk. There was nothing between the 1.6 m chop and the capillaries, and short-wave slopes were a quarter the weight of the swell's. A second chop octave and stronger short waves fix it. Each octave now fades by how much sea a pixel covers, which removed a cross-hatched moire from a low camera.
+- Whitecaps: a Douglas 3 has the odd white horse. Above a Douglas 4 the sea had been a third white in flat pale patches; coverage now grows slowly with the sea, and a cap is a ragged streak lying along its crest.
+- Wake: the stern lane is white where it is fresh and ages to a pale green-blue; the Kelvin arms are thinner and fainter. The foam sheet beside the bow no longer reaches forty metres either side. Bow spray is a mist at the stem; it had been balls of cotton wool half a beam out.
+- A brighter, broader sun road.
+
+**Light and markings (items 4 to 6).**
+- Fill light raised from 0.54 to 0.72: the shaded side of a hull is grey, not a silhouette.
+- Ensigns: every surface warship flies her navy's ensign at the masthead (US, Russian St Andrew's, Chinese naval ensign), waved in the vertex stage. The masthead is found from the model, so it works for any hull.
+- Pennant numbers resized from photographs: Russian numerals about half the freeboard, Chinese a little less, American bow numbers about eight feet.
+- Rust weeps on generated hulls are lighter.
+- Navigation lights by day: only the old stand-in models had them, and those are gone from every US class that mattered.
+
+**Backlog.** A campaign now has a rank: the mission rank table applied to the average over every mission; one not accomplished caps it at EFFECTIVE, and a campaign that ended early cannot rank above MARGINAL. THE NORTHERN PASSAGE as played (4 of 5, +10,963) ranks EFFECTIVE.
+
+**Independent judge, first pass** (a fresh reviewer, in-game frames against photographs, told to be harsh). Ships 4 to 7 out of 10 (Udaloy 7, San Antonio, Slava, Ticonderoga, America 6.5, Burke, Lewis and Clark 6, Ford 5, Virginia 4.5, Constellation 4). Near sea 3, distant sea 5.5, wakes 2.5, whitecaps 2, sky 3.5, hull lighting 4, flags and numbers 3.5. Its ten ranked changes, and what was done about each:
+
+1. *Near water is smeared.* The short-wave normals were gradients of value noise, which has no crests. Twelve sharp-crested wave trains (wavelengths nine metres to half a metre) now carry the near sea. Each fades by the pixel's footprint measured along its own direction of travel, so trains running across the view stay sharp from a low camera.
+2. *Bow wave is popcorn and a fog band.* Foam masks are now thresholded against a noise, so foam is solid where it is strong and breaks into flecks with clean rims. The bow wave is a white ribbon along the hull. Bow spray is a low, nearly transparent haze.
+3. *Heavy sea is flat, whitecaps are paper.* Whitecaps use the same lace and are a little more numerous. The ship now pitches properly in it (see the next bullet).
+4. *Shaded sides are cobalt.* The sky fill colour is close to neutral.
+5. *Blocky hull texture, orange rectangles.* On generated hulls rust is thin faint streaks, per-plate tone and touch-up patches are much quieter.
+6. *Clouds comb and fringe.* The pink and green fringes were the inverse tone curve: display 0.95 to 0.9999 is linear 2.9 to 7.2, so a lit edge left the cloud shader as a saturated orange and the bloom spread it. Channels now converge from 0.78 and the ceiling is 0.97. The comb was the march's sub-step noise stretched up from the half-size sky target with one bilinear tap; it is now averaged over the 3 by 3 window that noise is built for.
+7. *Red bottom showing the whole length.* Two real bugs, found by the Burke builder: pitch was applied about the WORLD x axis (a ship heading east did not pitch at all) and both pitch and roll had the wrong sign, so a hull leaned against the wave slope. Fixed (heading, then pitch, then roll, signs corrected), and hulls sit 0.4 m deeper so the boot topping straddles the water.
+8. *Numbers and flags.* US bow numerals were a metre and a half tall because the size was the plane's, not the glyph's; now 1.9 to 2.6 m. The ensign is two-thirds the size and flies from a gaff below the masthead, clear of the aerials.
+9. *Carrier deck.* Parked aircraft are tactical grey, not white; deck soot is a third of what it was. Fujian, Liaoning/Shandong, Kuznetsov and the Type 075 have deck loads too.
+10. *Dawn.* A sun within about fourteen degrees of the horizon is a dull orange disc, not a white one. Sun glitter now comes from the ripples' own facets (the old sparkle mask showed from above as a grid of squares).
+
+Ships: the Constellation has her tall enclosed mast with three array faces; the Virginia has a blunt bow, flush hatches and sits lower; array faces are grey panels, not black holes.
+
+**Independent judge, second pass** (another fresh reviewer, new frames). Ships 4.5 to 7 (San Antonio and Slava 7, Burke, Lewis and Clark, Ticonderoga 6.5, Constellation, America, Virginia 6, Udaloy and Steregushchiy 5.5, Ford 4.5). Near sea 5 (was 3), distant sea 5.5, wakes 4 (2.5), whitecaps 3.5 (2), sky 4.5 (3.5), hull lighting 5 (4), flags and numbers 5.5 (3.5). Still harsh; what was done after it:
+
+- Heavy sea: wave amplitude above a Douglas 4 builds faster than the square (2.3 at Douglas 5.6, was 1.4). A destroyer now buries her bow and the seas hide her hull; whitecaps are ragged and run to the horizon.
+- Foreground: three more ripple trains (down to a quarter of a metre), harder sun glints, a sea a shade less teal.
+- Wake: the stern lane keeps holes of dark water instead of being an airbrushed ribbon; the evenly spaced foam blobs along a long hull are gone.
+- Shaded sides: fill light now comes from a neutral hemisphere and the paint takes less than half as much from the blue sky probe. A shaded deckhouse is slate, not cobalt.
+- Plating: seam contrast on generated hulls cut by 60 percent, rust fainter.
+- Ford: the baked "78" on deck and island is gone (the hull wears the number of the ship she is playing).
+- Ensign lower on the mast, clear of the aerials.
+
+**Checked:** `game-data-check` 0 errors, 0 warnings; 60 headless runs ok; repeatable; campaign check all ok against both navies; the game builds. Every sea and hull change was looked at in the browser at the bridge-height and overhead cameras, in a calm, a moderate and a heavy sea, by day, into a low sun and at dawn.
+
+**Not done.**
+- From the second judge and still open: the stern wake has no clear diverging arms from a low camera; ships cast no visible reflection on the water; the Udaloy's lattice masts are too tall and thin; the Slava's funnel should be a pair; the America's flight deck comes to a point at the bow; carrier aircraft are one type in a straight row; a mast in front of a low sun glows red from the bloom.
+- Clouds are still soft-edged smears with no lit tops or grey bases. The fringes and the comb are fixed; the cloud shapes were left alone.
+- Real sun shadows: ships already cast and receive shadow-map shadows and the sea draws an analytic hull shadow; nothing was changed.
+- Jacks; wake texture inside the lane.
+- Backlog items left because they touch the stopped areas or need the owner: a restored watch that continues identically (needs the opposing commander's plan state saved), mission texts that name a lost ship, quitting a campaign mission and sailing it again from the same seed, the 207 database cross-reference warnings.

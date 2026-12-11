@@ -1,0 +1,51 @@
+{
+  "name": "SSN_VIRGINIA",
+  "also": ["US_SSN_VIRGINIA_V", "US_SSN_LA", "US_SSN_SEAWOLF"],
+  "class": "Virginia class (SSN-774) nuclear attack submarine, Block I/II bow",
+  "basis": "Length from the database entry (114.9 m x 10.4 m); the hull is drawn 11.0 m in diameter, about 6 % over, so that the low back reads as a hull and not a plank at game distances. Layout from the database appearance notes and general knowledge of the class, not traced from a drawing: a body-of-revolution hull of constant diameter from 36 % to 94.5 % of the length, a blunt near-hemispherical bow dome (an ellipse 6.3 m long on a 5.5 m radius) and a long tapering stern cone; surfaced with 1.6 m of freeboard (about a seventh of the diameter), an estimate from memory of pier-side photographs, not a measured figure, so the bow reads round at the waterline; a small, upright, flat-topped sail about a hull diameter long and half a diameter high, set well forward (leading edge about a quarter of the length back from the bow), with a curved fillet sweeping from the foot of its leading edge out along the hull and no sail planes (the bow planes retract into the hull and are left out); twelve vertical-launch tube hatches in two rows of six on the upper bow ahead of the sail, lying flush with the casing (3 cm proud, in the darker tile material) (Blocks I/II and the Los Angeles 688I; Block III on has two large payload-tube hatches instead); thin photonics masts with box heads and a small radar bar, no periscope; three wide-aperture flank-array panels low on each side; a narrow non-skid walkway aft of the sail; cruciform stern fins, the upper rudder tip showing above the water when surfaced, ahead of a short shrouded pump-jet duct. The same hull stands in for the Los Angeles and Seawolf classes and the stretched Block V.",
+  "kind": "submarine",
+  "sub": {
+    "L": 114.9, "D": 11.0, "W": 11.0, "freeboard": 1.6, "stations": 72,
+    "profile": [[0.0, 0.1], [0.031, 0.2], [0.05, 0.27], [0.09, 0.4], [0.14, 0.56], [0.185, 0.7], [0.225, 0.815], [0.26, 0.9], [0.295, 0.96], [0.33, 0.992], [0.36, 1.0],
+                [0.945, 1.0], [0.95325, 0.9887], [0.9615, 0.9539], [0.96975, 0.893], [0.978, 0.8], [0.9835, 0.7141], [0.989, 0.6], [0.99285, 0.4931],
+                [0.99615, 0.3676], [0.99835, 0.2431], [0.99945, 0.1411], [1.0, 0.03]],
+    "sail": { "t": [0.655, 0.75], "h": 5.0, "w": 3.0, "rake_f": 0.4, "rake_a": 0.3, "nose": 0.3, "tail": 0.45, "taper": 0.9,
+              "masts": [[0.62, 2.6], [0.5, 2.2], [0.38, 1.5], [0.27, 2.9]] },
+    "tail": { "t": 0.062, "span": 1.6, "chord": 4.0, "upper": 0.9, "lower": 0.9 },
+    "prop": { "pumpjet": true, "r": 2.0, "len": 0.0 }
+  },
+  "fittings": [
+    { "type": "box", "t": 0.74913, "lift": -0.3, "l": 2.2, "w": 1.4, "w_top": 0.4, "h": 2.9, "rake_f": 1.9, "mat": "SubHull" },
+    { "type": "box", "t": 0.753916, "lift": -0.3, "l": 3.3, "w": 1.9, "w_top": 0.4, "h": 2.0, "rake_f": 3.0, "mat": "SubHull" },
+    { "type": "box", "t": 0.760009, "lift": -0.3, "l": 4.7, "w": 2.4, "w_top": 0.4, "h": 1.35, "rake_f": 4.4, "mat": "SubHull" },
+    { "type": "box", "t": 0.767842, "lift": -0.3, "l": 6.5, "w": 2.8, "w_top": 0.4, "h": 0.9, "rake_f": 6.2, "mat": "SubHull" },
+    { "type": "box", "t": 0.77785, "lift": -0.3, "l": 8.8, "w": 3.0, "w_top": 0.3, "h": 0.6, "rake_f": 8.5, "mat": "SubHull" },
+
+    { "type": "cyl", "t": 0.7139, "z": 9.1, "p0": [0, 0, 0], "p1": [0, 0, 0.7], "r": 0.26, "n": 8, "mat": "DarkMetal" },
+    { "type": "cyl", "t": 0.7025, "z": 8.7, "p0": [0, 0, 0], "p1": [0, 0, 0.7], "r": 0.26, "n": 8, "mat": "DarkMetal" },
+    { "type": "box", "t": 0.68065, "z": 9.5, "l": 0.3, "w": 1.1, "h": 0.25, "mat": "DarkMetal" },
+    { "type": "box", "t": 0.73005, "z": 6.6, "l": 1.7, "w": 1.0, "h": 0.04, "mat": "SubRubber" },
+
+    { "type": "cyl", "t": 0.855,  "y": 0.85, "mirror": true, "roll": -8.9, "lift": -0.095, "p0": [0, 0, 0], "p1": [0, 0, 0.06], "r": 0.43, "mat": "SubRubber" },
+    { "type": "cyl", "t": 0.8655, "y": 0.85, "mirror": true, "roll": -8.9, "lift": -0.095, "p0": [0, 0, 0], "p1": [0, 0, 0.06], "r": 0.43, "mat": "SubRubber" },
+    { "type": "cyl", "t": 0.876,  "y": 0.85, "mirror": true, "roll": -8.9, "lift": -0.095, "p0": [0, 0, 0], "p1": [0, 0, 0.06], "r": 0.43, "mat": "SubRubber" },
+    { "type": "cyl", "t": 0.8865, "y": 0.85, "mirror": true, "roll": -8.9, "lift": -0.095, "p0": [0, 0, 0], "p1": [0, 0, 0.06], "r": 0.43, "mat": "SubRubber" },
+    { "type": "cyl", "t": 0.897,  "y": 0.85, "mirror": true, "roll": -8.9, "lift": -0.095, "p0": [0, 0, 0], "p1": [0, 0, 0.06], "r": 0.43, "mat": "SubRubber" },
+    { "type": "cyl", "t": 0.9075, "y": 0.85, "mirror": true, "roll": -8.9, "lift": -0.095, "p0": [0, 0, 0], "p1": [0, 0, 0.06], "r": 0.43, "mat": "SubRubber" },
+
+    { "type": "box", "t": 0.48, "lift": -0.03, "l": 40.0, "w": 0.9, "h": 0.05, "mat": "SubRubber" },
+
+    { "type": "box", "t": 0.70, "y": 5.29, "mirror": true, "z": -5.5, "roll": -9.4, "l": 5.5, "w": 0.16, "h": 1.45, "mat": "SubRubber" },
+    { "type": "box", "t": 0.53, "y": 5.29, "mirror": true, "z": -5.5, "roll": -9.4, "l": 5.5, "w": 0.16, "h": 1.45, "mat": "SubRubber" },
+    { "type": "box", "t": 0.36, "y": 5.29, "mirror": true, "z": -5.5, "roll": -9.4, "l": 5.5, "w": 0.16, "h": 1.45, "mat": "SubRubber" },
+
+    { "type": "box", "t": 0.062, "z": -3.1, "l": 5.0, "w": 0.4, "w_top": 0.24, "h": 4.6, "rake_f": 2.4, "rake_a": 0.3, "mat": "SubHull" },
+    { "type": "box", "t": 0.062, "z": -4.7, "roll": 180, "l": 5.0, "w": 0.4, "w_top": 0.24, "h": 4.3, "rake_f": 2.4, "rake_a": 0.3, "mat": "SubHull" },
+    { "type": "box", "t": 0.062, "y": 0.8, "mirror": true, "z": -3.9, "roll": -90, "l": 5.0, "w": 0.4, "w_top": 0.24, "h": 4.6, "rake_f": 2.4, "rake_a": 0.3, "mat": "SubHull" },
+
+    { "type": "cyl", "t": 0.0, "z": -3.9, "p0": [0, 0, 0], "p1": [3.9, 0, 0], "r": 2.1, "r1": 2.7, "n": 20, "mat": "SubHull" },
+    { "type": "cyl", "t": 0.0, "z": -3.9, "p0": [-0.04, 0, 0], "p1": [0.0, 0, 0], "r": 1.75, "n": 20, "mat": "SubRubber" },
+    { "type": "cyl", "t": 0.0, "z": -3.9, "p0": [3.9, 0, 0], "p1": [3.94, 0, 0], "r": 2.4, "n": 20, "mat": "SubRubber" },
+    { "type": "cyl", "t": 0.0, "z": -3.9, "p0": [-0.9, 0, 0], "p1": [0.0, 0, 0], "r": 0.08, "r1": 0.55, "n": 10, "mat": "SubHull" }
+  ]
+}
