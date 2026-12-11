@@ -262,7 +262,14 @@ void main() {
       float glare = pow(sd, 190.0) * 0.34;
       float halo = pow(sd, 11.0) * 0.30;
       float aureole = pow(sd, 2.4) * 0.16 * (1.0 - smoothstep(0.0, 0.55, elevation) * 0.45);
-      vec3 sunContribution = uSunColor * (sunDisc * 34.0 + corona * 4.0 + glare + halo + aureole);
+      // A sun on the horizon is seen through forty times the air: it is a dull
+      // orange ball you can look at, not a white hole. At full strength the disc
+      // and corona clipped to white at every elevation and bloomed into a hard
+      // white disc four degrees across over a pink dawn.
+      float sunLow = 1.0 - smoothstep(0.0, 0.24, normalize(uSunDirection).y);
+      vec3 discTint = mix(vec3(1.0), vec3(1.0, 0.50, 0.22), sunLow);
+      vec3 sunContribution = uSunColor * ((sunDisc * mix(34.0, 2.4, sunLow) + corona * mix(4.0, 0.5, sunLow)) * discTint
+        + glare * mix(1.0, 0.55, sunLow) + halo + aureole);
 
       // ---- Cloud layer -----------------------------------------------------
       // Flat-plane projection (dir.xz / elevation), continuous in every direction

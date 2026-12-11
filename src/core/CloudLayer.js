@@ -120,11 +120,20 @@ vec3 acesInverse(vec3 y) {
   // pink. Pull the channel ratios together as the peak goes past one so they
   // arrive at the ceiling together, which is also what film does.
   float peak = max(max(y.r, y.g), y.b);
+  // ...and START pulling them together well before one. The inverse curve is
+  // steep at the top: display 0.95 is linear 2.9 and display 0.9999 is 7.2, so
+  // a lit cloud edge at (0.99, 0.93, 0.85) left here as a saturated orange two
+  // and a half times brighter in red than in green, and the bloom pass spread
+  // that round every bright cloud near the sun as pink and green fringes.
+  y = mix(y, vec3(peak), smoothstep(0.78, 1.0, peak) * 0.9);
   if (peak > 1.0) {
     float s = 1.0 / (1.0 + (peak - 1.0) * 1.2);
     y = mix(vec3(1.0), y / peak, s) * peak;
   }
-  y = clamp(y, 0.0, 0.9999);
+  // A ceiling of 0.97, not 0.9999: the last three hundredths of display range
+  // are half of the linear range, and they amplified the march's sub-step
+  // noise into a comb of bright dashes across the cloud in front of the sun.
+  y = clamp(y, 0.0, 0.97);
   vec3 A = y * ic - ia;
   vec3 B = y * id - ib;
   vec3 C = y * ie;
