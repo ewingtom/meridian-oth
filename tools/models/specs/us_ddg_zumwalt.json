@@ -1,0 +1,53 @@
+{
+  "name": "US_DDG_ZUMWALT",
+  "class": "Zumwalt class (DDG-1000)",
+  "basis": "Length (186 m), beam (24.6 m, which on this hull is the WATERLINE beam: the widest part of the ship), draught (8.4 m) and the fit from the database entry US_DDG_ZUMWALT; the bow-to-stern proportions from the visual notes for the class in data/navaldb/us/visual.1.json (foredeck about 40 % of the length, deckhouse the middle third, flight deck the after quarter, hull and deckhouse sides leaning in at about the same shallow angle), which are themselves photo estimates. Deck heights, the angle of the stem, the angle of the tumblehome (drawn about 14 degrees off vertical), the two-tier shape and height of the deckhouse (about 24.5 m above the deck, top about 32 m above the water), the shape of the gun housings and the placing of the array panels are from memory of published photographs and profile drawings; nothing was measured from a drawing and no page was opened for this spec. Recognition features: wave-piercing tumblehome hull, widest at the waterline, the sides leaning inward in one flat plane from just above the boot-topping to a hard deck edge with no flare, knuckle, sheer or bulwark; a long reverse (ram) stem that leans aft as it rises, about 9 m in 7.5; a long bare triangular foredeck with two large faceted gun housings one behind the other, each with the low faceted shroud the barrel stows in pointing forward (the 155 mm AGS as the class was built and as DDG-1001 still showed; DDG-1000 lost both in her 2023-24 refit for hypersonic missile tubes, which this shared hull does not show); rows of peripheral VLS hatches along both deck edges beside the guns and beside the flight deck instead of a central launcher field; ONE deckhouse amidships, a slab-sided truncated pyramid in two tiers whose sides carry the hull's inward slope on up: a full-width lower tier (the hangar level) and a taller upper tier set in by a narrow ledge, with a narrow bridge window band low on its raked front and flush rectangular array panels (SPY-3 and communications apertures) on its faces; no mast, no funnel, nothing on top but a low exhaust cap; the hangar is the after end of the lower tier, with one wide door and two small faceted 30 mm mounts on its roof; a long flat flight deck with two landing spots to a low transom that leans inboard like the sides and carries the boat-bay door. All haze grey. How the reverse bow is drawn: the generator rakes the stem by a shear proportional to height over the deck height it reads at t = 1, and with a plain negative rake_bow it pushes the waterline AHEAD of the nominal length, which would make the ship 9 m too long in the game (the game scales the model by hull.L). So the deck line ends with a second point [1.0, 0.1] straight after [0.9993, 7.6]: no hull station uses the 0.1 as a deck height, it only sets the shear, and with rake_bow -0.12 the foot of the stem stays at 186 m while the deck is drawn back about 9 m at the stem head. The foredeck therefore ends near t = 0.95, and a fitting placed forward of that would stand in the air.",
+  "hull": {
+    "L": 186,
+    "B": 24.6,
+    "T": 8.4,
+    "deck": [[0, 6.6], [0.3, 6.6], [0.9993, 7.6], [1.0, 0.1]],
+    "beam": {"transom": 0.88, "max_from": 0.22, "max_to": 0.6, "stern_pow": 2.0, "bow_pow": 1.2},
+    "flare": -0.3,
+    "tumblehome": 0.12,
+    "knuckle": [1.0, 0.0],
+    "stern_tuck": 0.0,
+    "rake_bow": -0.12,
+    "rake_stern": -2.5,
+    "keel_rise_aft": 0.5,
+    "forefoot": 0.45,
+    "forefoot_cut": 1.5,
+    "boot": 0.9,
+    "sonar_dome": {"t": 0.92, "r": 2.4, "len": 9.0}
+  },
+  "blocks": [
+    {"id": "lower", "t": [0.295, 0.595], "w": 21.5, "w_top": 17.5, "h": 8.0, "rake_f": 3.6, "rake_a": 1.2,
+     "doors": [{"face": "aft", "w": 10.0, "h": 6.2, "y": 0, "z": 0}]},
+    {"id": "upper", "t": [0.36, 0.5756], "on": "lower", "w": 16.5, "w_top": 9.0, "h": 16.5, "rake_f": 7.4, "rake_a": 6.0,
+     "windows": {"at": 0.14, "h": 1.2, "len": 9.0}},
+    {"id": "cap", "t": [0.425, 0.505], "on": "upper", "w": 5.6, "w_top": 4.6, "h": 1.0, "rake_f": 0.8, "rake_a": 0.8},
+
+    {"id": "ags1", "t": [0.752, 0.8], "w": 6.4, "w_top": 3.6, "h": 4.0, "rake_f": 2.6, "rake_a": 1.8, "chamfer": 1.6},
+    {"id": "ags2", "t": [0.652, 0.7], "w": 6.4, "w_top": 3.6, "h": 4.0, "rake_f": 2.6, "rake_a": 1.8, "chamfer": 1.6}
+  ],
+  "fittings": [
+    {"type": "box", "t": 0.8195, "l": 9.0, "w": 2.0, "w_top": 1.1, "h": 1.7, "rake_f": 3.0},
+    {"type": "box", "t": 0.7195, "l": 9.0, "w": 2.0, "w_top": 1.1, "h": 1.7, "rake_f": 3.0},
+
+    {"type": "vls", "t": 0.665, "y": 8.2, "mirror": true, "yaw": -7.3, "rows": 6, "cols": 1, "cell_l": 1.5, "cell_w": 0.8, "gap": 0.5, "raise": 0.1},
+    {"type": "vls", "t": 0.745, "y": 6.2, "mirror": true, "yaw": -9.0, "rows": 6, "cols": 1, "cell_l": 1.5, "cell_w": 0.8, "gap": 0.5, "raise": 0.1},
+    {"type": "vls", "t": 0.18, "y": 9.3, "mirror": true, "rows": 10, "cols": 1, "cell_l": 1.5, "cell_w": 0.8, "gap": 0.5, "raise": 0.1},
+
+    {"type": "array_face", "t": 0.5527, "on": "lower", "lift": 7.6, "w": 4.4, "h": 3.8, "tilt": 24.2},
+    {"type": "array_face", "t": 0.5648, "on": "lower", "lift": 4.2, "y": 3.6, "mirror": true, "w": 2.2, "h": 2.0, "tilt": 24.2},
+    {"type": "array_face", "t": 0.5, "on": "lower", "lift": 7.6, "y": 6.09, "mirror": true, "yaw": 90, "w": 4.4, "h": 3.8, "tilt": 12.8},
+    {"type": "array_face", "t": 0.43, "on": "lower", "lift": 5.0, "y": 6.86, "mirror": true, "yaw": 90, "w": 3.0, "h": 2.4, "tilt": 12.8},
+    {"type": "array_face", "t": 0.3767, "on": "lower", "lift": 7.3, "w": 3.6, "h": 3.0, "yaw": 180, "tilt": 20.0},
+
+    {"type": "gun", "t": 0.325, "on": "lower", "y": 5.0, "mirror": true, "yaw": 160, "w": 2.4, "l": 3.2, "h": 1.7, "taper": 0.5, "cal": 0.06, "barrel": 2.4, "elev": 5},
+
+    {"type": "helipad", "t": 0.215, "r": 5.6},
+    {"type": "helipad", "t": 0.1, "r": 5.6},
+    {"type": "box", "t": 0.0027, "z": 1.6, "pitch": -20.7, "l": 0.16, "w": 8.0, "h": 3.2, "mat": "DarkMetal"}
+  ]
+}

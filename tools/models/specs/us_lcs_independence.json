@@ -1,0 +1,51 @@
+{
+  "name": "US_LCS_INDEPENDENCE",
+  "class": "Independence class littoral combat ship (LCS-2 variant)",
+  "basis": "Length (127.4 m), overall beam (31.6 m), draught (4.3 m) and the fit from the database entry US_LCS_INDEPENDENCE (Mk 110 57 mm, eight NSM in two quad launchers on the foredeck, 11-cell SeaRAM on the hangar roof, one rotating search radar on a single mast); the bow-to-stern order from the visual notes for the class in data/navaldb/us/visual.1.json (gun about 22 % of the length from the bow, bridge front about 40 %, hangar face about 62 %, flight deck the last 35 % and nearly the full beam, outriggers under roughly the after half), which are themselves photo estimates. The width of the centre hull, every height, the plan of the bridging deck and the shape of the superstructure are from memory of published photographs; nothing was measured from a drawing and no page was opened for this spec. How the trimaran is drawn: the generator makes one hull, so hull.B (11 m) is the beam of the CENTRE hull only, a slender hull with a long, very fine bow, flared up to a chine 4.6 m above the water and leaning inward above it; the two side hulls, the flared underside of the bridging structure and the wide slab above the chine are blocks in the Hull material (the side hulls in three layers so they carry antifouling and boot-topping like the centre hull), the slab running the full 31.6 m beam over the after half and drawing in to the centre hull in a straight line forward, so the ship is an arrowhead from above. Recognition features: trimaran, a needle-like centre hull with two slim outriggers under a very wide box; knife-like narrow bow with a raked stem and a narrow forecastle carrying the 57 mm gun far forward and the NSM canisters behind it; one continuous chine from stem to stern with the slab sides leaning inward above it; a wide, low, angular superstructure whose long sloping front rises from the foredeck to a bridge with a wraparound window band; one short mast with a rotating radar; low exhaust housings on the superstructure's shoulders; SeaRAM (box launcher under a white radome) on the hangar roof; a hangar with two doors; the widest flight deck of any US surface combatant; three hulls and two tunnels showing under a flat transom; the mission-bay ramp door in the starboard side.",
+  "hull": {
+    "L": 127.4,
+    "B": 11.0,
+    "T": 4.3,
+    "deck": [[0, 8.8], [0.7, 8.8], [1.0, 9.8]],
+    "beam": {"transom": 0.8, "max_from": 0.15, "max_to": 0.3, "stern_pow": 2.0, "bow_pow": 2.4},
+    "flare": 0.45,
+    "tumblehome": 0.22,
+    "knuckle": [4.0, 1.0],
+    "stern_tuck": 0.15,
+    "rake_bow": 9.0,
+    "rake_stern": 0.0,
+    "keel_rise_aft": 0.6,
+    "boot": 0.8
+  },
+  "blocks": [
+    {"id": "ama_s_keel", "t": [0.02, 0.5], "z0": -3.4, "y": 13.2, "w": 0.8, "w_f": 0.096, "w_top": 1.9333, "h": 3.4, "rake_f": -2.8333, "mat": "Keel_Antifoul"},
+    {"id": "ama_s_boot", "t": [0.02, 0.52224], "z0": 0.0, "y": 13.2, "w": 1.9333, "w_f": 0.232, "w_top": 2.2, "h": 0.8, "rake_f": -0.6667, "mat": "BootTop"},
+    {"id": "ama_s_side", "t": [0.02, 0.52747], "z0": 0.8, "y": 13.2, "w": 2.2, "w_f": 0.264, "w_top": 2.8, "h": 1.8, "rake_f": -1.5, "mat": "Hull"},
+    {"id": "ama_p_keel", "t": [0.02, 0.5], "z0": -3.4, "y": -13.2, "w": 0.8, "w_f": 0.096, "w_top": 1.9333, "h": 3.4, "rake_f": -2.8333, "mat": "Keel_Antifoul"},
+    {"id": "ama_p_boot", "t": [0.02, 0.52224], "z0": 0.0, "y": -13.2, "w": 1.9333, "w_f": 0.232, "w_top": 2.2, "h": 0.8, "rake_f": -0.6667, "mat": "BootTop"},
+    {"id": "ama_p_side", "t": [0.02, 0.52747], "z0": 0.8, "y": -13.2, "w": 2.2, "w_f": 0.264, "w_top": 2.8, "h": 1.8, "rake_f": -1.5, "mat": "Hull"},
+    {"id": "belly_aft", "t": [-0.004, 0.5], "z0": 2.6, "w": 29.2, "w_top": 31.6, "h": 1.4, "mat": "Hull"},
+    {"id": "belly_fwd", "t": [0.5, 0.735], "z0": 2.6, "w": 29.2, "w_f": 5.0, "w_top": 31.6, "w_top_f": 7.0, "h": 1.4, "mat": "Hull"},
+    {"id": "slab_aft", "t": [-0.004, 0.5], "z0": 4.0, "w": 31.6, "w_top": 29.3, "h": 4.85, "mat": "Hull", "walk": true},
+    {"id": "slab_fwd", "t": [0.5, 0.745], "z0": 4.0, "w": 31.6, "w_f": 7.2, "w_top": 29.3, "w_top_f": 5.6, "h": 4.85, "mat": "Hull", "walk": true},
+    {"id": "hangar", "t": [0.38, 0.52], "on": "slab_aft", "w": 27.0, "w_top": 22.9, "h": 7.2, "rake_a": 0.4, "doors": [{"face": "aft", "w": 8.6, "h": 6.0, "y": -2.6, "z": 0}, {"face": "aft", "w": 4.6, "h": 6.0, "y": 6.2, "z": 0}]},
+    {"id": "house", "t": [0.52, 0.665], "on": "slab_aft", "w": 27.0, "w_f": 12.6, "w_top": 22.9, "h": 7.2, "rake_f": 6.6},
+    {"id": "bridge", "t": [0.562, 0.6132], "on": "house", "w": 17.0, "w_f": 10.6, "w_top": 15.0, "h": 3.0, "rake_f": 1.8, "rake_a": 0.5, "windows": {"at": 0.55, "h": 1.3, "len": 6.6}}
+  ],
+  "fittings": [
+    {"type": "pole", "t": 0.992, "h": 2.6, "r": 0.07},
+    {"type": "gun", "t": 0.785, "w": 2.8, "l": 4.0, "h": 2.2, "taper": 0.5, "cal": 0.08, "barrel": 4.0, "elev": 5},
+    {"type": "tubes", "t": 0.722, "y": 1.5, "mirror": true, "n": 2, "rows": 2, "r": 0.38, "len": 3.95, "elev": 30, "yaw": 12, "boxed": true, "lift0": 0.9},
+    {"type": "tower", "t": 0.576, "on": "bridge", "h": 5.6, "w": 2.8, "l": 3.4, "taper": 0.42, "lean": -0.3, "platforms": [[0.6, 0.5]], "yards": [[0.78, 5.0]], "pole": 1.8},
+    {"type": "radar_planar", "t": 0.5736, "on": "bridge", "lift": 5.6, "w": 2.2, "h": 1.1, "ped": 0.7, "tilt": 10, "double": false},
+    {"type": "radar_bar", "t": 0.6, "on": "bridge", "w": 2.0, "ped": 0.8},
+    {"type": "ball", "t": 0.54, "on": "house", "y": 4.5, "mirror": true, "r": 1.1, "ped": 1.0},
+    {"type": "funnel", "t": 0.47, "on": "hangar", "y": 9.2, "mirror": true, "l": 6.0, "w": 2.6, "h": 1.6, "rake": 0.5, "taper": 0.8, "cap": 0.4, "chamfer": 0.5},
+    {"type": "ciws", "style": "ram", "cells": 11, "t": 0.405, "on": "hangar", "yaw": 180},
+    {"type": "dome", "t": 0.405, "on": "hangar", "lift": 2.3, "r": 0.6, "ped": 1.0, "ped_mat": "Radome"},
+    {"type": "box", "t": 0.44, "y": 15.68, "z": 4.5, "roll": 13.3, "l": 8.0, "w": 0.1, "h": 3.6, "mat": "DarkMetal"},
+    {"type": "helipad", "t": 0.19, "on": "slab_aft", "r": 7.6},
+    {"type": "cyl", "t": 0.0, "z": 0.4, "y": 1.2, "mirror": true, "p0": [-0.8, 0, 0], "p1": [0.3, 0, 0], "r": 0.55, "mat": "DarkMetal"},
+    {"type": "cyl", "t": 0.0, "z": 0.4, "y": 3.2, "mirror": true, "p0": [-0.8, 0, 0], "p1": [0.3, 0, 0], "r": 0.55, "mat": "DarkMetal"}
+  ]
+}
