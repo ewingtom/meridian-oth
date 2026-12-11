@@ -422,7 +422,11 @@ export class Unit {
       const dx = this.dip.x - this.x, dz = this.dip.z - this.z;
       const r = Math.hypot(dx, dz);
       if (r > 60) this.ordered.heading = Math.atan2(dx, dz);
-      this.ordered.alt = r < 900 ? 20 : (this.cls.cruiseAlt || 600);
+      // Low between dips: a hop of a few miles flown at cruise height spent most of the time on the
+      // way down (eight metres a second from 3,500 m is seven minutes), so the sonar was in the
+      // water for a third of the sortie. Only a long transit climbs.
+      const cruise = this.cls.cruiseAlt || 600;
+      this.ordered.alt = r < 900 ? 20 : r < 30000 ? Math.min(150, cruise) : cruise;
       this.ordered.speed = r < 200 ? 0 : Math.min(this.maxSpeedNow, r / 10);
       return;
     }
