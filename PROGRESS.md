@@ -638,3 +638,46 @@ Asked: "double check on how missiles are rendered as well, I want to make sure y
 
   Both rise straight out of the cells and bend over at the top.
 - **Not a bug:** an enemy launch is not drawn until the player's picture holds the round (`shown()` in `main.js`). An enemy ship can fire unseen; that is fog of war.
+
+### 2026-12-11, missile designs
+
+Asked: "keep going with the aesthetic backlog, focus on the designs of the missiles at first".
+
+- `src/view/missiles.js` builds twenty families, each at the round's real length and diameter, nose to +Z. The airframe is built once per weapon and cloned for each round in a salvo, so clones share geometry and materials.
+  - **Anti-ship:**
+    - Harpoon-pattern skimmer;
+    - Tomahawk;
+    - faceted LRASM, and faceted NSM/JSM;
+    - Kalibr / YJ-18, with the narrower terminal dart;
+    - nose-ring ramjets: Oniks, and Granit/Vulkan;
+    - four-duct ramjets: Moskit, YJ-12, Kh-31;
+    - Termit / Malakhit;
+    - Zircon, with its ventral wedge inlet;
+    - the aeroballistic YJ-20 and Kinzhal;
+    - Kh-22 / Kh-32;
+    - anti-radiation rounds.
+  - **Interceptors:**
+    - Standard, with its long strakes;
+    - ESSM / 9M96;
+    - the bare S-300 / HHQ-9 tube;
+    - the Buk-pattern Shtil / HHQ-16;
+    - canard-steered short-range rounds;
+    - mid-wing air-to-air missiles;
+    - the R-77, with lattice tail fins.
+  - **Paint:**
+    - American rounds: white, with the yellow warhead and brown motor bands;
+    - Russian: grey-green, with a red band;
+    - Chinese: pale grey, with a dark radome.
+  - A shader adds section joints, seams and tonal drift to the skin.
+- **Boosters:** Tomahawk, Kalibr (with grid fins), Granit and SM-6 leave the launcher on their boosters. The view drops the booster when the motor burns out: at the end of the boost phase, or 5.5 s for an interceptor. The spent booster tumbles away under gravity, trailing a last wisp of smoke.
+- **Sizes not in the database, used for drawing only:**
+  - P-1000: the P-500 airframe;
+  - HHQ-9B: the HHQ-9's;
+  - NSM/JSM: an equivalent diameter for their faceted section;
+  - YJ-20: an estimate.
+- **The modelled glb** is kept for the skimmer family it was made for.
+- **Aircraft stores:** the Backfire carries Kh-32s and the Flanker family R-77s. The old generic `buildMissileMesh` is gone.
+- **Captures:**
+  - `.review/shots/gal_*`: all twenty families;
+  - `galN_*` and `galT_*`: nose and tail close-ups;
+  - `sm6b_*`: an SM-6 dropping its booster in flight.
