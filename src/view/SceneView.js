@@ -11,7 +11,8 @@ import { BridgeInterior } from './BridgeInterior.js';
 const _rainVp = new THREE.Vector2();
 import { buildIsland, makeIslandMaterial } from '../core/Islands.js';
 import { UnitView } from './UnitView.js';
-import { buildMissileMesh, buildTorpedoMesh, MATS } from './models.js';
+import { buildTorpedoMesh, MATS } from './models.js';
+import { buildMissile, missileDesign, missileDims } from './missiles.js';
 import { TrailRibbon } from '../utils/TrailRibbon.js';
 import { getSharedFoamTexture, getSharedDotTexture, getSharedWakeFoamTexture } from '../utils/ProceduralTextures.js';
 import { getWeaponFx } from './FxParticles.js';
@@ -34,11 +35,8 @@ let _asmLoading = false;
  * and they used to be the same object.
  */
 function ordSize(o) {
-  const big = (o.def.warhead || 200) > 400;
-  const sam = o.category === 'SAM';
-  const len = o.def.length || (sam ? 5.2 : big ? 11 : 5.5);
-  const rad = (o.def.diameter || (sam ? 0.34 : big ? 0.84 : 0.4)) / 2;
-  return { len, rad };
+  const { len, dia } = missileDims(o.def);
+  return { len, rad: dia / 2 };
 }
 
 /** The shared anti-ship airframe, stretched to this round's length and girth. */
@@ -956,6 +954,16 @@ export class SceneView {
       // The way the tail points, in three dimensions: the exhaust and the smoke leave along the
       // airframe's axis. Offset horizontally only, a round climbing out of its cell put its plume
       // beside it rather than under it.
+      // A launch booster rides the tail until its motor is out: through the vertical climb and the
+      // boost for an anti-ship round, the first seconds for an interceptor.
+      if (v.booster) {
+        const burning = o.category === 'SAM' ? o.age < 5.5 : (o.phase === 'VLAUNCH' || o.phase === 'BOOST');
+        if (v.flame && v._flameZ === undefined) {
+          v._flameZ = v.flame.position.z;
+          v.flame.position.z -= v.booster.userData.boosterLen || 0;
+        }
+        if (!burning) this._dropBooster(o, v);
+      }
       const pc = Math.cos(v._pitch || 0), ps = Math.sin(v._pitch || 0);
       const aft = new THREE.Vector3(-Math.sin(o.heading) * pc, -ps, -Math.cos(o.heading) * pc);
       if (v.trail) {
@@ -999,6 +1007,7 @@ export class SceneView {
         }
       }
     }
+    this._updateSpent(dt);
     for (const [o, v] of this.ordViews) {
       if (live.has(o)) continue;
       // Let the smoke trail hang in the air for a beat after the round is gone.
@@ -1016,13 +1025,9 @@ export class SceneView {
   _upgradeOrdnanceMeshes() {
     if (!_asmTemplate) return;
     for (const [o, v] of this.ordViews) {
-      if (o.category !== 'ASM' || !v.pitchNode || v.mesh?.userData?._asm) continue;
-      if (v.mesh) {
-        v.pitchNode.remove(v.mesh);
-        v.mesh.traverse?.((m) => {
-          if (m.isMesh && !m.userData._shared) { m.geometry?.dispose?.(); m.material?.dispose?.(); }
-        });
-      }
+      if (v.design !== 'skimmer' || !v.pitchNode || v.mesh?.userData?._asm) continue;
+      // The stand-in shares its geometry with every other round of its type: detach, never dispose.
+      if (v.mesh) v.pitchNode.remove(v.mesh);
       const m = asmFromTemplate(o);
       v.pitchNode.add(m);
       v.mesh = m;
@@ -1035,35 +1040,16 @@ export class SceneView {
     g.add(pitchNode);
     let mesh;
     const isTorp = o.category === 'TORPEDO';
-    if (!isTorp && o.category === 'ASM') {
-      // Modelled airframe if it has loaded; the procedural one until then, and
-      // permanently if the file is missing. A round in flight is on screen for
-      // minutes at a time in the weapon camera, so it is worth the swap.
-      if (_asmTemplate) {
-        mesh = asmFromTemplate(o);
-      } else {
-        _loadAsm(this);
-        mesh = buildMissileMesh({
-          length: ordSize(o).len,
-          radius: ordSize(o).rad,
-          tone: o.side === SIDE.RED ? 'dark' : 'light',
-          booster: false,
-        });
-      }
+    const design = isTorp ? null : missileDesign(o.def);
+    if (design === 'skimmer' && _asmTemplate) {
+      // The modelled Harpoon-pattern airframe, which carries panel detail the procedural one
+      // does not. Every other family is built to its own shape in missiles.js.
+      mesh = asmFromTemplate(o);
     } else if (isTorp) {
       mesh = buildTorpedoMesh({ length: 6, radius: 0.27 });
     } else {
-      mesh = buildMissileMesh({
-        length: ordSize(o).len,
-        radius: ordSize(o).rad,
-        tone: o.side === SIDE.RED ? 'dark' : 'light',
-        // Only surface-launched interceptors still have their booster attached
-        // where the player sees them. A cruise missile drops its booster in the
-        // first seconds of flight, and leaving it modelled in cruise put a dark
-        // stub on the tail that read, from the weapon camera, as half the round
-        // being a different object.
-        booster: o.category === 'SAM',
-      });
+      if (design === 'skimmer') _loadAsm(this);
+      mesh = buildMissile(o.def);
     }
     pitchNode.add(mesh);
     this.scene.add(g);
@@ -1211,7 +1197,45 @@ export class SceneView {
       g.userData.flameScale = 1;
     }
 
-    return { group: g, mesh, trail, glow, pitchNode, flame: g.userData.flame };
+    return { group: g, mesh, trail, glow, pitchNode, flame: g.userData.flame, design, booster: mesh.userData.booster || null };
+  }
+
+  /**
+   * Drop a burnt-out booster: it leaves the round where it was and tumbles away, trailing a last
+   * wisp, rather than vanishing from the tail.
+   */
+  _dropBooster(o, v) {
+    const b = v.booster;
+    v.booster = null;
+    if (!b?.parent) return;
+    b.updateMatrixWorld(true);
+    const wm = b.matrixWorld.clone();
+    b.parent.remove(b);
+    wm.decompose(b.position, b.quaternion, b.scale);
+    this.scene.add(b);
+    const pc = Math.cos(v._pitch || 0);
+    const vel = new THREE.Vector3(Math.sin(o.heading) * pc, Math.sin(v._pitch || 0), Math.cos(o.heading) * pc)
+      .multiplyScalar(Math.min(o.speed, 400) * 0.55);
+    const spin = new THREE.Vector3((Math.random() - 0.5) * 3, (Math.random() - 0.5) * 2, (Math.random() - 0.5) * 3);
+    (this._spent ||= []).push({ obj: b, vel, spin, life: 0 });
+    if (v.flame) v.flame.position.z = v._flameZ ?? v.flame.position.z;
+  }
+
+  _updateSpent(dt) {
+    if (!this._spent?.length) return;
+    for (let i = this._spent.length - 1; i >= 0; i--) {
+      const s = this._spent[i];
+      s.life += dt;
+      s.vel.y -= 9.8 * dt;
+      s.vel.multiplyScalar(1 - Math.min(1, dt * 0.25));
+      s.obj.position.addScaledVector(s.vel, dt);
+      s.obj.rotateX(s.spin.x * dt); s.obj.rotateY(s.spin.y * dt); s.obj.rotateZ(s.spin.z * dt);
+      if (s.life < 1.2 && Math.random() < 0.6) this.fx.motorPuff(s.obj.position.clone(), new THREE.Vector3(0, 0.2, 0), { hot: 0.3, size: 0.8 });
+      if (s.life > 14 || s.obj.position.y < -5) {
+        this.scene.remove(s.obj);
+        this._spent.splice(i, 1);
+      }
+    }
   }
 
   /** Put a scar on a hull that has just been hit. */
