@@ -934,7 +934,7 @@ class Ship:
             self._slab(fr, [(-8.2, -0.5), (-6.5, -1.0), (5.0, -1.0), (8.4, -0.35), (8.4, 0.35), (5.0, 1.0), (-6.5, 1.0), (-8.2, 0.5)], 1.3, 3.3, skin)
             self.box(fr, -0.2, 2.6, -12.2, 12.2, 3.3, 3.6, skin)                        # straight wing
             for b in (-3.6, 3.6):
-                self.box(fr, -0.6, 4.6, b - 0.7, b + 0.7, 2.6, 3.6, skin)               # nacelles
+                self.box(fr, -0.6, 4.6, b - 0.7, b + 0.7, 2.6, 3.78, skin)              # nacelles (proud of the wing: coplanar tops flicker)
             self.cyl(fr, (-2.2, 0, 3.4), (-2.2, 0, 4.7), 0.5, n=6, mat=skin)
             self.cyl(fr, (-2.2, 0, 4.7), (-2.2, 0, 5.3), 3.7, n=18, mat='DarkMetal')    # rotodome
             self.box(fr, -8.6, -7.0, -4.0, 4.0, 3.0, 3.2, skin)
