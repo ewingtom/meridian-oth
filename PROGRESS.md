@@ -451,3 +451,32 @@ Round 19 went to main as pull request 2 and the live site was checked serving th
 - No third judge pass was run on this round.
 
 **Checked:** `game-data-check` 0 errors, 0 warnings; 60 headless runs ok; repeatable; campaign check all ok against both navies; the game builds; `validateShaders` empty after every shader change. Looked at in the browser by day (lit and shaded sides, from above, from astern), into a low sun, at dawn, in a heavy sea, and under broken and overcast skies.
+
+### 2026-12-11, morning — hulls: the last fifteen stand-ins
+
+Round 20 went to main as pull request 3. Its log ended with fifteen classes "still on stand-in hulls". Each of them now has its own generated hull, so no class in either opposing navy wears `escort_hull`, `lpd`, `take`, `enemy_submarine` or `enemy_destroyer` any more.
+
+**New hulls** (triangles in brackets; the limit is about 9,000)
+- Small combatants: Nanuchka III (4,428), Tarantul III (4,518), Grisha V (4,086), Type 022 (2,060).
+- Amphibious: Ropucha (4,356), Ivan Gren (3,888), Type 071 (4,936).
+- Replenishment: Akademik Pashin for the roster id `RU_AOR_KALININGRADNEFT` (3,464), Type 901 (5,508), Type 903A (4,316).
+- Destroyers: Type 051C (6,994), Type 052B (5,214).
+- Submarines: Lada (2,194), Type 091 (2,150), Type 094 (3,146).
+
+**How they were made**
+- One spec per class in `tools/models/specs/`, named after the class id. Dimensions, mast height and fit come from the class entry in the database, the layout from the database's visual note. Station positions and heights along the hull are from memory; no page was opened and nothing was downloaded. Each spec's `basis` text says so.
+- `shipgen.py` was not changed. The Type 022 is a catamaran built the way the Independence was: the generator lofts a slim centre nacelle, and the two demi-hulls, the bridging deck and the deckhouse are blocks. Its splinter camouflage is flat patches in two mark colours, which the game keeps as authored.
+- Round one built all fifteen and every preview was looked at. Round two changed all fifteen: two bow-door plates floated clear of the Ropucha's and the Ivan Gren's bows; the Type 022's centre hull showed as a black needle; a boat sat inside the Grisha's funnel; elsewhere more freeboard, taller bridges, larger radomes, heavier masts. The third look was in the running game, with each of the fifteen put on a live ship and seen from the quarter and from above by day. It found things the previews cannot show, and six hulls were rebuilt: the Type 022's camouflage blue was far too bright in sunlight; large flat tops painted dark metal (the cargo hatches on both landing ships; the Pashin's manifold, deck lockers and stern house) glared white in the sun and are hatch grey now; the Type 094's limber-hole strip was light and is black; the Nanuchka's missile tubes moved forward to sit against the bridge wings. The six were looked at in the game again. The other nine had nothing to change after two builds and the look in the game, so they were built twice, not three times.
+
+**Departures from the database, and what is approximate**
+- Type 903A: the database's visual note says one superstructure aft and is marked "verify". The hull has two islands, bridge forward and funnel and hangar aft, which is how the class is remembered from photographs. The note should be checked against a source and corrected, or the hull changed.
+- Type 901 and 903A: the mast is as tall as the highest sensor in the entry (47 m and 34 m), not the derived mast height (53 m and 39 m).
+- The Type 052B and 051C reuse the Type 052C's hull lines. The Type 094's missile hump is a box with sloped ends, like the Borei's.
+- The roster id `RU_AOR_KALININGRADNEFT` carries the Akademik Pashin's figures (the database already notes the id is misnamed), so the hull is a Pashin: red deck, orange lifeboats, two gantries.
+
+**Checked:** `navaldb-build` regenerated the class table and the only lines that changed are the fifteen hull mappings; `game-data-check` 0 errors, 0 warnings; `sim-smoke 30 RU CN` 40 runs ok; the game builds.
+
+**Not done**
+- Nothing was compared with a photograph or a plan, so proportions are plausible, not measured.
+- Small dark-metal tops (windlasses, the submarines' hatch discs, the Grisha's torpedo tubes) still glint white from above in direct sun. That is how the renderer treats the material and was left alone.
+- The Type 022's camouflage is still a saturated blue on the sunlit side, though darker than it was.
