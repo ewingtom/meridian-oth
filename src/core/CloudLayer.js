@@ -211,8 +211,17 @@ void main() {
   // step boundaries into a gradient while keeping adjacent pixels correlated,
   // and with sixteen quadratically-spaced samples there is little banding left
   // to hide in the first place.
-  float ign = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(0.06711056, 0.00583715))));
-  float jitter = fract(ign + uTime * 0.61803399) * 0.25;
+  //
+  // The offset is a 3x3 tile of nine evenly spread values, because the blit
+  // that puts this half-resolution layer on screen averages 3x3 texels: every
+  // window of that filter then holds each offset exactly once, so what reaches
+  // the screen is the mean of nine marches a ninth of a step apart, and the
+  // pattern itself cancels. Interleaved gradient noise was used here before;
+  // its rows repeat every 3.2 texels, the 3-tap filter let a tenth of that
+  // through, and the sun's silver lining multiplied the remainder into
+  // horizontal comb lines across every cloud near a low sun.
+  vec2 jc = mod(floor(gl_FragCoord.xy), 3.0);
+  float jitter = (mod((jc.x + jc.y * 3.0) * 4.0, 9.0) + 0.5) / 9.0;
 
   // How many steps this pixel actually needs.
   //
@@ -407,7 +416,10 @@ void main() {
     // lookup with altitude breaks that: each level of the cloud is displaced
     // from the one below it, so a ray crosses different cloud at different
     // heights, which is also what a real cumulus does under wind shear.
-    vec2 shear = vec2(f * 1150.0, f * -680.0);
+    // A lean of 1.3 km across the slab on cells 1.5 km wide drew every heap
+    // cloud as a diagonal streak. Layer cloud keeps the long lean; cumulus
+    // gets a fifth of it.
+    vec2 shear = vec2(f * 1150.0, f * -680.0) * mix(1.0, 0.20, cumulus);
     /*
      * Heap clouds are SMALLER than layer clouds.
      *
