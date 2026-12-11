@@ -634,10 +634,13 @@ class WeaponFx {
     const w = this.wind || { x: 0, z: 0 };
     const r = () => Math.random() - 0.5;
     const side = { x: -fwd.z, z: fwd.x };
-    const n = 3 + Math.round(I * 6);
+    // Many small, thin puffs that read as mist, thrown from the stem itself.
+    // Fewer, larger and more opaque ones stood beside the bow as balls of
+    // cotton wool, and half a beam out there is no hull to throw them.
+    const n = 5 + Math.round(I * 9);
     for (let i = 0; i < n; i++) {
       const sgn = Math.random() < 0.5 ? -1 : 1;
-      const out = beam * (0.35 + Math.random() * 0.5) * sgn;
+      const out = beam * (0.04 + Math.random() * 0.24) * sgn;
       _v2.set(
         pos.x + side.x * out + r() * 3,
         1.0 + Math.random() * 2.2,
@@ -650,11 +653,11 @@ class WeaponFx {
         side.z * sgn * (3 + Math.random() * 6) * I - fwd.z * (5 + I * 12) + w.z * 0.25,
       );
       this.smoke.spawn(_v2, _v, {
-        life: 0.55 + Math.random() * 0.75,
-        size0: 0.45 + I * 0.7,
-        size1: 2.6 + I * 3.4,
+        life: 0.5 + Math.random() * 0.7,
+        size0: 0.35 + I * 0.5,
+        size1: 1.5 + I * 1.9,
         color: 0xf4f9fc, color1: 0xd6e5ee,
-        opacity: 0.22 + I * 0.26,
+        opacity: 0.10 + I * 0.13,
         drag: 2.8, gravity: 7.5, turb: 1.6,
       });
     }

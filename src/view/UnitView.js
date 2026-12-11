@@ -69,6 +69,105 @@ export function preloadModels(units) {
 }
 
 const _preparing = new Map();
+
+/*
+ * Ensigns.
+ *
+ * A warship at sea flies her colours, and it is the first thing the eye uses to
+ * tell whose ship it is looking at. One material per navy, drawn on a canvas and
+ * shared by every ship that wears it; the cloth is waved in the vertex stage off
+ * one shared clock, so a fleet costs nothing per flag.
+ */
+const _flagClock = { value: 0 };
+const _flagMats = new Map();
+const _mastTops = new Map();
+
+function drawEnsign(nat) {
+  const cv = document.createElement('canvas');
+  cv.width = 256; cv.height = 152;
+  const g = cv.getContext('2d');
+  const W = cv.width, H = cv.height;
+  const star = (cx, cy, r, fill) => {
+    g.fillStyle = fill; g.beginPath();
+    for (let i = 0; i < 10; i++) {
+      const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.4 : r;
+      g.lineTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr);
+    }
+    g.closePath(); g.fill();
+  };
+  if (nat === 'RU') {
+    // St Andrew's ensign: a blue saltire on white.
+    g.fillStyle = '#eef0f0'; g.fillRect(0, 0, W, H);
+    g.strokeStyle = '#1f4fa0'; g.lineWidth = 22; g.beginPath();
+    g.moveTo(0, 0); g.lineTo(W, H); g.moveTo(W, 0); g.lineTo(0, H); g.stroke();
+  } else if (nat === 'CN') {
+    // The naval ensign: the army flag over blue and white stripes.
+    g.fillStyle = '#c8201c'; g.fillRect(0, 0, W, H);
+    const s0 = H * 0.6, sh = (H - s0) / 5;
+    for (let i = 0; i < 5; i++) { g.fillStyle = i % 2 ? '#eef0f0' : '#1b4a9a'; g.fillRect(0, s0 + i * sh, W, sh + 1); }
+    star(40, 34, 24, '#f4d21f');
+    g.strokeStyle = '#f4d21f'; g.lineWidth = 5; g.beginPath();
+    g.moveTo(74, 30); g.lineTo(66, 54); g.moveTo(82, 30); g.lineTo(92, 54); g.moveTo(66, 66); g.lineTo(94, 66); g.stroke();
+  } else {
+    // Thirteen stripes and a starred canton.
+    for (let i = 0; i < 13; i++) { g.fillStyle = i % 2 ? '#eef0f0' : '#b32535'; g.fillRect(0, i * H / 13, W, H / 13 + 1); }
+    g.fillStyle = '#28356b'; g.fillRect(0, 0, W * 0.42, H * 7 / 13);
+    g.fillStyle = '#eef0f0';
+    for (let r = 0; r < 9; r++) {
+      const n = r % 2 ? 5 : 6;
+      for (let c = 0; c < n; c++) {
+        g.beginPath();
+        g.arc(W * 0.42 * ((c + (r % 2 ? 1 : 0.5)) / 6), H * 7 / 13 * ((r + 0.7) / 9.4), 2.6, 0, 7);
+        g.fill();
+      }
+    }
+  }
+  return cv;
+}
+
+function ensignMaterial(nat) {
+  let m = _flagMats.get(nat);
+  if (m) return m;
+  const tex = new THREE.CanvasTexture(drawEnsign(nat));
+  tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+  m = new THREE.MeshStandardMaterial({ map: tex, side: THREE.DoubleSide, roughness: 0.9, metalness: 0, name: 'Mark_Ensign' });
+  m.onBeforeCompile = (sh) => {
+    sh.uniforms.uFlagClock = _flagClock;
+    sh.vertexShader = sh.vertexShader
+      .replace('#include <common>', '#include <common>\nuniform float uFlagClock;')
+      .replace('#include <begin_vertex>', `#include <begin_vertex>
+        // The fly streams aft of the hoist: uv.x is 0 at the hoist and 1 at the
+        // fly, so the ripple grows along the cloth and the hoist stays put.
+        float fl = uv.x;
+        float ph = uFlagClock * 7.0 - fl * 9.0;
+        transformed.x += sin(ph) * 0.42 * fl + sin(ph * 1.7 + uv.y * 4.0) * 0.14 * fl;
+        transformed.y += sin(ph * 0.6) * 0.10 * fl - fl * fl * 0.25;`);
+  };
+  _flagMats.set(nat, m);
+  return m;
+}
+
+/** The highest point of a prepared hull, in the hull's own frame. */
+function mastTopOf(model, key) {
+  let top = _mastTops.get(key);
+  if (top) return top;
+  model.updateMatrixWorld(true);
+  const inv = new THREE.Matrix4().copy(model.matrixWorld).invert();
+  const v = new THREE.Vector3(), m = new THREE.Matrix4();
+  top = new THREE.Vector3(0, -1e9, 0);
+  model.traverse((o) => {
+    const pos = o.isMesh && o.geometry?.attributes?.position;
+    if (!pos || /Mark_/.test(o.material?.name || '')) return;
+    m.multiplyMatrices(inv, o.matrixWorld);
+    const step = Math.max(1, Math.floor(pos.count / 6000));
+    for (let i = 0; i < pos.count; i += step) {
+      v.fromBufferAttribute(pos, i).applyMatrix4(m);
+      if (v.y > top.y) top.copy(v);
+    }
+  });
+  _mastTops.set(key, top);
+  return top;
+}
 const _missing = new Set();
 
 /**
@@ -693,9 +792,34 @@ export class UnitView {
 
     this.model = template.clone(true);
     this._paintHullNumber(this.model, u);
+    this._flyEnsign(this.model, u);
     this.group.add(this.model);
     this._measureBridgeEye(this.model);
     this.ready = true;
+  }
+
+  /**
+   * The ensign, at the masthead where a ship in action wears it. Found from the
+   * model, so it works for any hull: the highest point is by definition clear
+   * of the superstructure, and the cloth streams aft of it.
+   */
+  _flyEnsign(model, u) {
+    if (u.isSub || u.isAir || u.neutral || u.side === SIDE.NEUTRAL) return;
+    const nat = u.cls?.nation || (u.side === SIDE.BLUE ? 'US' : null);
+    if (!nat || !['US', 'RU', 'CN'].includes(nat)) return;
+    const top = mastTopOf(model, u.cls.model || 'escort_hull');
+    if (!(top.y > 4)) return;
+    const L = u.cls?.modelAxes?.length || u.cls?.length || 120;
+    const h = THREE.MathUtils.clamp(L * 0.022, 2.6, 6.0), w = h * 1.68;
+    // Built in the hull's fore-and-aft plane: +x of the plane (uv.x) runs aft.
+    const geo = new THREE.PlaneGeometry(w, h, 14, 4);
+    geo.translate(w / 2, -h / 2, 0);
+    const flag = new THREE.Mesh(geo, ensignMaterial(nat));
+    flag.rotation.y = Math.PI / 2;           // plane +x -> hull -z (aft)
+    flag.position.set(top.x, top.y - 0.2, top.z - 0.25);
+    flag.castShadow = false; flag.receiveShadow = false;
+    flag.name = 'ensign';
+    model.add(flag);
   }
 
   /**
@@ -1328,6 +1452,7 @@ float shSeam(float x, float period, float width) {
 
   update(dt, elapsed, cam, ocean) {
     const u = this.unit;
+    _flagClock.value = elapsed;
     const g = this.group;
     const x = cam.rx(u.x), z = cam.rz(u.z);
     this._t += dt;
