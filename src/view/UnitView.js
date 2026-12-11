@@ -810,13 +810,15 @@ export class UnitView {
     const top = mastTopOf(model, u.cls.model || 'escort_hull');
     if (!(top.y > 4)) return;
     const L = u.cls?.modelAxes?.length || u.cls?.length || 120;
-    const h = THREE.MathUtils.clamp(L * 0.022, 2.6, 6.0), w = h * 1.68;
+    const h = THREE.MathUtils.clamp(L * 0.014, 2.0, 3.6), w = h * 1.68;
     // Built in the hull's fore-and-aft plane: +x of the plane (uv.x) runs aft.
     const geo = new THREE.PlaneGeometry(w, h, 14, 4);
     geo.translate(w / 2, -h / 2, 0);
     const flag = new THREE.Mesh(geo, ensignMaterial(nat));
     flag.rotation.y = Math.PI / 2;           // plane +x -> hull -z (aft)
-    flag.position.set(top.x, top.y - 0.2, top.z - 0.25);
+    // On a gaff a little below and abaft the masthead, clear of whatever
+    // aerial is the highest point (a Russian ensign sat inside the radar).
+    flag.position.set(top.x, top.y - h * 0.55, top.z - 1.4);
     flag.castShadow = false; flag.receiveShadow = false;
     flag.name = 'ensign';
     model.add(flag);
@@ -846,7 +848,9 @@ export class UnitView {
     // high, Chinese ones a little less, American bow numbers about eight feet.
     const style = nat === 'RU' ? { at: 0.12, h: THREE.MathUtils.clamp(ax.deck * 0.52, 2.2, 3.6), y: 0.52, shadow: false }
       : nat === 'CN' ? { at: 0.33, h: THREE.MathUtils.clamp(ax.deck * 0.46, 2.0, 3.2), y: 0.60, shadow: true }
-        : { at: 0.37, h: THREE.MathUtils.clamp(ax.deck * 0.36, 1.7, 2.6), y: 0.64, shadow: true };
+        // The glyph fills 0.58 of the plane, so this is a numeral 1.9 to 2.6 m
+        // high: the last size was the PLANE's and drew figures a metre and a half tall.
+        : { at: 0.37, h: THREE.MathUtils.clamp(ax.deck * 0.62, 3.2, 4.5), y: 0.60, shadow: true };
     const cv = document.createElement('canvas');
     cv.width = 64 * digits.length + 32; cv.height = 128;
     const g = cv.getContext('2d');
@@ -978,10 +982,12 @@ export class UnitView {
             set(0x3c5546, 0.92, 0.03, 0.55);           // green deck coating
           } else if (/nonskid|deckred/.test(n)) {      // a Russian-built hull in another navy wears that navy's grey
             set(0x353d44, 0.94, 0.03, 0.55);           // weather-deck non-skid, dead matte
+          } else if (/aircraft/.test(n)) {
+            set(0x8d949a, 0.60, 0.08, 0.9);            // parked aircraft: tactical grey, not white plastic
           } else if (/radome|dome/.test(n)) {
             set(0xc4c9cd, 0.82, 0.0, 0.62);            // glass-reinforced plastic, not chrome
           } else if (/spy|arrayface|array/.test(n)) {
-            set(0x4c5155, 0.38, 0.18, 1.3);            // phased-array face
+            set(0x636b72, 0.50, 0.10, 1.0);            // phased-array face: a grey panel a shade under the paint, not a black hole
           } else if (/vls|cell|hatch/.test(n)) {
             set(0x2c3238, 0.5, 0.42, 1.1);
           } else if (/darkmetal|bareste|metal|gun|steel/.test(n)) {
@@ -1542,8 +1548,16 @@ float shSeam(float x, float period, float width) {
       // Flooding puts a permanent list on the hull, and it is the first thing a
       // player notices about a damaged ship without reading a single number.
       const listing = u.damage.flooding * 0.30;
-      g.position.set(x, wy * 0.92 - drop - u.damage.flooding * 1.8, z);
-      g.rotation.set(pitch, u.heading, roll + listing);
+      // Sit the hull 0.4 m deep: the black boot topping then straddles the
+      // water. Drawn exactly at the paint line, every trough along the side
+      // showed a strip of red bottom the whole length of the ship.
+      g.position.set(x, wy * 0.92 - 0.4 - drop - u.damage.flooding * 1.8, z);
+      // Heading first, then pitch about the ship's own beam axis, then roll
+      // about her keel line (YXZ). The default order pitched about the WORLD
+      // x axis, so a ship heading east did not pitch at all, and both angles
+      // had the wrong sign: the bow dipped into a rising sea and the hull
+      // leaned against the slope, which lifted the stern clear of the water.
+      g.rotation.set(-pitch, u.heading, -roll + listing, 'YXZ');
 
       // Fire and smoke. A hit burns where it landed, so each ship gets a fixed
       // set of fire seats the first time it catches — one column amidships that
