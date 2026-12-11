@@ -1042,7 +1042,14 @@ void main() {
   // one is already flecked with the odd white horse. Reaching the low limit a
   // little sooner puts scattered caps on a moderate sea; a calm stays clean.
   float breakLimit = mix(0.95, 0.32, clamp((uWaveAmp - 0.10) / 0.68, 0.0, 1.0));
-  float crest = smoothstep(breakLimit, breakLimit + 0.30, vFoamFactor);
+  // Fifth pass. That ramp bottoms out at 0.32 while steepness goes on rising
+  // with the sea, so above a Douglas 4 nearly every crest was over the limit
+  // and a near-gale was a third white: flat pale floes, not breaking seas. Real
+  // coverage is about one percent at twenty knots of wind and under ten in a
+  // full gale. Above the moderate range the limit now climbs with amplitude, so
+  // only the steepest crests break and coverage grows slowly.
+  breakLimit = max(breakLimit, clamp(0.30 + 0.22 * uWaveAmp, 0.35, 0.80));
+  float crest = smoothstep(breakLimit, breakLimit + 0.18, vFoamFactor);
 
   // DETAIL BY DISTANCE.
   //
@@ -1074,7 +1081,10 @@ void main() {
     // and full where all three coincide — which is what breaking looks like:
     // discrete patches, not a continuous ribbon along every crest.
     capPatch = smoothstep(0.38, 0.60, fbm(vWorldPos.xz * 0.055 + uTime * 0.035))
-      * smoothstep(0.36, 0.58, fbm(vWorldPos.xz * 0.42 - uTime * 0.13))
+      // Stretched four to one along the crest line (across the wind), so a break
+      // is a ragged streak lying on its crest and not a round patch.
+      * smoothstep(0.36, 0.56, fbm(vec2(dot(vWorldPos.xz, vec2(0.971, 0.240)) * 0.70,
+                                         dot(vWorldPos.xz, vec2(-0.240, 0.971)) * 0.17) - uTime * 0.13))
       // A third, very large scale: whole areas of sea that are simply breaking
       // more than the areas next to them.
       * (0.30 + 0.70 * smoothstep(0.36, 0.58, fbm(vWorldPos.xz * 0.0022 + 91.0)));
@@ -1093,7 +1103,10 @@ void main() {
     fizz = 0.85;
     streakFoam = 0.0;
   }
-  float whitecap = crest * capPatch * fizz;   // NB: 'patch' is a GLSL reserved word
+  // Three soft factors multiplied give a soft-edged smear. A breaking crest has
+  // an edge, so the product is thresholded once more: bright inside, ragged at
+  // the rim, and the fizz cuts lace into it.
+  float whitecap = smoothstep(0.14, 0.36, crest * capPatch) * fizz;   // NB: 'patch' is a GLSL reserved word
 
   // Whitecap foam and hull-wake foam are DIFFERENT MATERIALS and must not share
   // a colour. A breaking crest is a thin, brilliant, short-lived thing; a bow
