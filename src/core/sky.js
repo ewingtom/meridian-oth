@@ -71,7 +71,7 @@ export class SkySystem {
     // nearly black. At 0x14202a an aircraft's underside got essentially no light
     // at all and a P-8 crossing overhead rendered as a black cut-out; the whole
     // point of the lower hemisphere term is the bounce off the water.
-    this.hemiLight = new THREE.HemisphereLight(0xa9b6c2, 0x24405c, 0.62);
+    this.hemiLight = new THREE.HemisphereLight(0xb2b9bf, 0x3d444a, 0.62);
     scene.add(this.hemiLight);
 
     /*
@@ -251,7 +251,12 @@ export class SkySystem {
     // fully lit under a night sky.
     // Night floors raised from 0.05/0.06. With no moon these were the ONLY light
     // in the scene after dark, and at those values a hull returned nothing.
-    this._hemiBase = THREE.MathUtils.lerp(0.16, 0.62, this.dayFactor);
+    // Half as much again as it was, with the paint's share of the environment map
+    // more than halved to pay for it (UnitView). A hull side in shadow is lit by
+    // the whole sky and the sea, which between them are a cool grey; taking that
+    // light from a blue sky probe and a blue ground colour turned every shaded
+    // face cobalt.
+    this._hemiBase = THREE.MathUtils.lerp(0.22, 0.93, this.dayFactor);
     this._envBase = THREE.MathUtils.lerp(0.20, 1.05, this.dayFactor);
     this._sunColorBase = u.uSunColor.value.clone();
     this._applyLightBudget();

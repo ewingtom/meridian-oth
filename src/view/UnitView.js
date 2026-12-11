@@ -1023,7 +1023,7 @@ export class UnitView {
             // out to a plastic model under sky irradiance.
             if (u.neutral) c.color.setHex(hullHue);
             else { c.color.setHex(0x8b939a); c.color.lerp(tint, 0.72); }
-            set(null, 0.63, 0.055, 1.05);
+            set(null, 0.63, 0.055, 0.48);              // see sky.js: fill comes from the neutral hemisphere, not the blue probe
             if (micro?.normalMap && !c.normalMap) {
               c.normalMap = micro.normalMap;
               c.normalScale = new THREE.Vector2(0.5, 0.5);
