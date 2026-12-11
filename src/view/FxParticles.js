@@ -655,11 +655,11 @@ class WeaponFx {
       // Thrown out and up off the stem, then carried aft by the ship's own wind.
       _v.set(
         side.x * sgn * (3 + Math.random() * 6) * I - fwd.x * (5 + I * 12) + w.x * 0.25,
-        2 + Math.random() * 6 * I,
+        1 + Math.random() * 3 * I,
         side.z * sgn * (3 + Math.random() * 6) * I - fwd.z * (5 + I * 12) + w.z * 0.25,
       );
       this.smoke.spawn(_v2, _v, {
-        life: 0.7 + Math.random() * 0.8,
+        life: 0.5 + Math.random() * 0.6,
         size0: 1.1 + I * 0.9,
         size1: 3.4 + I * 3.0,
         color: 0xf4f9fc, color1: 0xd6e5ee,

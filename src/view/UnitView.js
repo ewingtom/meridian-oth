@@ -818,7 +818,7 @@ export class UnitView {
     flag.rotation.y = Math.PI / 2;           // plane +x -> hull -z (aft)
     // On a gaff a little below and abaft the masthead, clear of whatever
     // aerial is the highest point (a Russian ensign sat inside the radar).
-    flag.position.set(top.x, top.y - h * 0.55, top.z - 1.4);
+    flag.position.set(top.x, top.y - Math.max(h * 0.55, top.y * 0.17), top.z - 2.2);
     flag.castShadow = false; flag.receiveShadow = false;
     flag.name = 'ensign';
     model.add(flag);
@@ -1358,7 +1358,7 @@ float shSeam(float x, float period, float width) {
   rust *= genStain; salt *= genStain; soot *= genStain;
   patchAmt *= genStain;
   grime = mix(0.72, grime, max(gen, 0.55));
-  c *= 1.0 - seams * 0.14;
+  c *= 1.0 - seams * 0.14 * mix(1.0, 0.40, step(0.5, uSurfDeck));   // a ruled grid on flat generated plating is a brick wall
   c *= 1.0 + plateTone * mix(1.0, 0.35, step(0.5, uSurfDeck));   // per-plate tone on flat generated plating reads as texels
   c *= mix(1.0, 0.96 + grime * 0.07, uSurfHull);
   // Touch-up paint first: it is paint, so everything else weathers ON TOP of it.
