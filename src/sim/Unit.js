@@ -51,6 +51,10 @@ export class Unit {
     };
     this.waypoints = [];
     this.patrol = null;      // { type:'LADDER'|'ORBIT'|'BARRIER', ... }
+    // The player's engine order, in m/s, or null for "as the patrol sees fit".
+    // A patrol sets the ordered speed every step, so without this an engine
+    // order given to anything on a patrol or an orbit lasted one step.
+    this.speedOrder = null;
     this.station = opts.station || null; // formation slot relative to guide
 
     this.alive = true;
@@ -475,7 +479,7 @@ export class Unit {
       const tangential = Math.atan2(dx, dz) + p.dir * Math.PI * 0.5;
       const radialCorr = clamp((d - p.radius) / (p.radius * 0.6), -1, 1);
       this.ordered.heading = tangential + p.dir * radialCorr * Math.PI * 0.5;
-      this.ordered.speed = this.cls.cruiseSpeed || this.cls.maxSpeed * 0.6;
+      this.ordered.speed = this.speedOrder ?? (this.cls.cruiseSpeed || this.cls.maxSpeed * 0.6);
     } else if (p.type === 'LADDER') {
       // Classic MPA expanding ladder: run a leg, turn, offset, run back.
       if (!p.legs) this._buildLadder(p);
@@ -484,7 +488,7 @@ export class Unit {
       const d = Math.hypot(dx, dz);
       if (d < 3000) { p.i++; if (p.i >= p.legs.length) { p.i = 0; p.laps = (p.laps || 0) + 1; } }
       this.ordered.heading = Math.atan2(dx, dz);
-      this.ordered.speed = this.cls.cruiseSpeed;
+      this.ordered.speed = this.speedOrder ?? this.cls.cruiseSpeed;
     } else if (p.type === 'BARRIER') {
       const t = (p.t = (p.t || 0) + dt);
       const phase = (t / p.period) % 1;
@@ -493,7 +497,7 @@ export class Unit {
       const tz = p.az + (p.bz - p.az) * s;
       const dx = tx - this.x, dz = tz - this.z;
       this.ordered.heading = Math.atan2(dx, dz);
-      this.ordered.speed = p.speed ?? (this.cls.cruiseSpeed || this.cls.maxSpeed * 0.5);
+      this.ordered.speed = this.speedOrder ?? p.speed ?? (this.cls.cruiseSpeed || this.cls.maxSpeed * 0.5);
     }
   }
 
