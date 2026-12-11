@@ -619,3 +619,22 @@ Asked: "ok fix the errors please". This is about the three items under "Found, n
 - **The follow camera "could not find a fighter at altitude".** Altitude was not the cause: the camera eased its aim toward the unit and trailed it by speed / 5, which is 64 m behind a fighter at cruise. It now locks onto the unit and eases out only the offset left from switching to it.
 - **Not changed:** the helicopter holding a submarine without dropping on it. The torpedo needs the contact identified HOSTILE, and identification is being left alone.
 - **Still on the Hornet model:** the land-based strike types (Su-34, Su-24M, JH-7A), the MiG-31 and the J-10.
+
+### 2026-12-11, missiles
+
+Asked: "double check on how missiles are rendered as well, I want to make sure you can see the right ones launching upward from the ship and then angling properly". Merged as PR #10.
+
+- **Wrong size.** Every anti-ship round was the same airframe at one of two scales, chosen by warhead weight. Each round is now sized from its published length and diameter, which 60 of the 63 rounds have; the P-1000, YJ-20 and HHQ-9B still use the old guess. Surface-to-air rounds are sized the same way.
+- **Attitude was a guess.** After launch the nose followed how far the round climbed between frames, capped at 46°. The flight model now records the angle actually flown each step (`o.fpa`, read by the view only), and the nose eases onto it.
+- **Sawtooth at the top of the climb.** A vertical launch tipped over to dead level, then the next phase pitched it straight back up:
+  - an SM-6: level at 1.5 s, then 55° when it started steering for a high target;
+  - a lofted YJ-20: level, then 68°.
+
+  The tip-over now ends on the angle the next phase flies, and the handover keeps the whole speed. Measured afterwards, the SM-6 goes 90 → 79 → 70 → 55 → 45° and the YJ-18 goes 90 → 54 → 32 → 20 → 10°, with no jumps.
+- **Exhaust and smoke** were offset horizontally only, so during a vertical launch the plume sat beside the round. They now leave along the airframe's axis.
+- **Captures:**
+  - `.review/shots/sm6_*` and `sm6c_*`: an SM-6 from USS Sentinel;
+  - `asm_*`: a YJ-18 from Kunming, filmed with show-all on.
+
+  Both rise straight out of the cells and bend over at the top.
+- **Not a bug:** an enemy launch is not drawn until the player's picture holds the round (`shown()` in `main.js`). An enemy ship can fire unseen; that is fog of war.
