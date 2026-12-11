@@ -35,6 +35,11 @@ export const CAM = {
 
 const REBASE_DIST = 12000;
 
+/** Chase distance, metres, inside which the camera goes under with a submarine, and the
+ *  larger one outside which it comes back up. */
+const DIVE_IN = 520;
+const DIVE_OUT = 640;
+
 export class CameraDirector {
   constructor(camera, domElement) {
     this.camera = camera;
@@ -59,6 +64,14 @@ export class CameraDirector {
     this.pitchTarget = 1.05;
 
     this.followUnit = null;
+    // Following a submerged submarine from close in takes the camera under the
+    // surface with her. `dive` is the decision, `diveT` the eased 0..1 the pose
+    // is blended by, `diveY` the depth being looked at.
+    this.dive = false;
+    this.diveT = 0;
+    this.diveY = -20;
+    /** Set by the game: a submerged own submarine near a sim point, or null. */
+    this.subNear = null;
     this.bridgeUnit = null;
     this.missile = null;
     this._missileHold = 0;
@@ -244,6 +257,18 @@ export class CameraDirector {
     // scroll around with the keys and hold the picture in your head.
     this.distTarget = clamp(this.distTarget * f, min, MAX_DIST);
     if (this.mode === CAM.FOLLOW && this.distTarget > 12000) { this.mode = CAM.TACTICAL; this.followUnit = null; }
+    // Zooming the plot in on a submerged submarine is asking to see her. From
+    // the plot there is only water there, so take the chase camera — which
+    // goes under with her — rather than stopping at an empty patch of sea.
+    // Only on a zoom IN, so panning away afterwards is not fought.
+    if (this.mode === CAM.TACTICAL && delta < 0 && this.distTarget < DIVE_IN) {
+      const sub = this.subNear?.(this.focusTarget.x, this.focusTarget.y);
+      if (sub) {
+        const d = this.distTarget;
+        this.follow(sub);
+        this.distTarget = clamp(d, 90, 3000);
+      }
+    }
   }
 
   orbit(dx, dy) {
@@ -254,7 +279,9 @@ export class CameraDirector {
       return;
     }
     this.yawTarget -= dx * 0.0032;
-    this.pitchTarget = clamp(this.pitchTarget + dy * 0.0026, 0.06, 1.5);
+    // Under water there is no sea to stay above: the camera may drop below the
+    // boat and look up at her against the surface.
+    this.pitchTarget = clamp(this.pitchTarget + dy * 0.0026, this.dive ? -1.1 : 0.06, 1.5);
   }
 
   pan(dx, dy) {
@@ -325,8 +352,10 @@ export class CameraDirector {
     if (this.mode === CAM.MISSILE && !this.missile) this.mode = CAM.TACTICAL;
 
     if (this.mode === CAM.MISSILE && this.missile) {
+      this.dive = false; this.diveT = 0;
       this._updateMissile(dt, k);
     } else if (this.mode === CAM.BRIDGE && this.bridgeUnit?.alive) {
+      this.dive = false; this.diveT = 0;
       this._updateBridge(dt, k, ocean, elapsed);
     } else {
       if (this.mode === CAM.FOLLOW) {
@@ -336,10 +365,24 @@ export class CameraDirector {
           const u = this.followUnit;
           this.focusYTarget = u.isAir ? Math.max(4, u.alt)
             : u.isSub ? Math.min(-2, u.alt * 0.35) : 6;
+          // Go under with a submerged boat once the player has zoomed close
+          // enough to be looking for her. Two thresholds each way so neither
+          // the zoom nor a boat hovering at periscope depth makes it flap.
+          const deepEnough = u.isSub && u.alt < (this.dive ? -6 : -9);
+          const closeEnough = this.distTarget < (this.dive ? DIVE_OUT : DIVE_IN);
+          const was = this.dive;
+          this.dive = deepEnough && closeEnough;
+          if (this.dive && !was && this.diveT < 0.01) this.diveY = Math.min(-4, u.alt);
+          if (this.dive) this.diveY += (Math.min(-4, u.alt) - this.diveY) * clamp(dt * 4, 0, 1);
         }
       } else {
         this.focusYTarget = 0;
       }
+      if (this.mode !== CAM.FOLLOW) this.dive = false;
+      if (!this.dive && this.pitchTarget < 0.06) this.pitchTarget = 0.06;
+      // About a second to go through the surface: long enough to read as a
+      // plunge, short enough that the waterline is on screen for a few frames.
+      this.diveT = clamp(this.diveT + (this.dive ? 1 : -1) * dt / 0.9, 0, 1);
       if (this.mode === CAM.BRIDGE) this.mode = CAM.TACTICAL;
       this._updateOrbit(dt, k, ocean, elapsed);
     }
@@ -413,12 +456,27 @@ export class CameraDirector {
     const cy = this.focusY;
     const h = Math.sin(this.pitch) * this.dist;
     const r = Math.cos(this.pitch) * this.dist;
-    this.camera.position.set(
-      cx - Math.sin(this.yaw) * r,
-      Math.max(3.5, cy + h),
-      cz - Math.cos(this.yaw) * r,
-    );
-    this.camera.lookAt(cx, cy, cz);
+    let px = cx - Math.sin(this.yaw) * r;
+    let py = Math.max(3.5, cy + h);
+    let pz = cz - Math.cos(this.yaw) * r;
+    let ty = cy;
+    if (this.diveT > 0) {
+      // The pose under water: the same orbit about the boat at her true depth,
+      // but with the sea as a CEILING. Rather than clamp the height, which
+      // would pull the camera in toward the boat, cap the pitch so the orbit
+      // radius is kept — a shallow boat is then seen from the side or below.
+      const dy = this.diveY;
+      const cap = Math.asin(clamp((-3 - dy) / Math.max(1, this.dist), -1, 1));
+      const p = Math.min(this.pitch, cap);
+      const hd = Math.sin(p) * this.dist, rd = Math.cos(p) * this.dist;
+      const e = this.diveT * this.diveT * (3 - 2 * this.diveT);
+      px += (cx - Math.sin(this.yaw) * rd - px) * e;
+      pz += (cz - Math.cos(this.yaw) * rd - pz) * e;
+      py += (Math.min(-3, dy + hd) - py) * e;
+      ty += (dy - ty) * e;
+    }
+    this.camera.position.set(px, py, pz);
+    this.camera.lookAt(cx, ty, cz);
     this._stationPos = this.camera.position.clone();
     this._stationQuat = this.camera.quaternion.clone();
     this._updateProjection();

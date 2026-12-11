@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { applySubWater } from '../core/Underwater.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { AIRCRAFT_BUILDERS, MATS } from './models.js';
 import { PLATFORMS } from '../sim/platforms.db.js';
@@ -766,6 +767,7 @@ export class UnitView {
           const holder = normalizeHull(inst, u.cls);
           this._polish(inst, u);
           if (!u.isSub) this._applyWetting(inst);
+          else inst.traverse((o) => { if (o.isMesh) applySubWater(o.material); });
           holder.traverse((o) => {
             if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; o.userData._shared = true; }
           });
@@ -1509,10 +1511,16 @@ float shSeam(float x, float period, float width) {
         if (this.gearNode.visible !== down) this.gearNode.visible = down;
       }
     } else if (u.isSub) {
-      const surfaced = u.alt > -12;
-      g.position.set(x, Math.min(-1.5, u.alt * 0.35) - drop, z);
-      g.rotation.set(0, u.heading, 0);
-      g.visible = u.alt > -55;
+      // From above she is drawn shallow and only when near the surface, since
+      // the sea hides her anyway. Once the camera follows her down (see
+      // CameraDirector's dive) she is at her true depth, whatever that is.
+      const below = cam.diveT > 0.01 || cam.camera.position.y < 0;
+      g.position.set(x, (below ? Math.min(-1.5, u.alt) : Math.min(-1.5, u.alt * 0.35)) - drop, z);
+      // Bow down going deeper, bow up coming shallow.
+      const trim = THREE.MathUtils.clamp(-((u.depthOrdered ?? u.alt) - u.alt) * 0.004, -0.16, 0.16);
+      this._trim = (this._trim || 0) + (trim - (this._trim || 0)) * Math.min(1, dt * 0.8);
+      g.rotation.set(below ? this._trim : 0, u.heading, 0);
+      g.visible = below || u.alt > -55;
       if (this.model) {
         this.model.traverse(o => {
           if (o.isMesh && o.material && !o.material._subTuned) {
