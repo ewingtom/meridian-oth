@@ -274,10 +274,42 @@ const LAND_ATTACK = 'the remaining cells hold land-attack missiles, which the ga
 const UKSK = (extra) => ({ why: `load-out mix is not public; an anti-ship load for a fleet action. ${extra || LAND_ATTACK}` });
 const TUBES = (n, cap) => [n, `torpedo-room mix is not published: ${n} of the ${cap} weapons carried`];
 
+/*
+ * FLIGHT DECKS.
+ *
+ * What a deck costs in time is the game's, not the database's, and it is the same for every navy:
+ * an air-defence fit is five minutes to build, an anti-ship fit half an hour, and so on. These are
+ * the figures the US air plan in src/sim/airwing.db.js already uses, so that a Flanker and a Hornet
+ * are armed by the same clock and the difference between two carriers is in their decks and wings.
+ */
+export const DECK_TIMES = {
+  CAP: { prep: 300, cooldown: 420 },
+  STRIKE: { prep: 1800, cooldown: 900 },
+  AEW: { prep: 157, cooldown: 600 },
+  ASW: { prep: 600, cooldown: 480 },
+};
+/*
+ * A ski-jump deck against a catapult deck. The US carriers launch one aircraft every 32 to 38
+ * seconds from four catapults and park twelve armed aircraft. A ski-jump ship has no catapults:
+ * each aircraft taxis to one of three launch positions behind a blast deflector and runs the bow,
+ * and only the aftmost position gives the run a loaded aircraft needs. So she launches less than
+ * half as fast, and her deck park is smaller because the take-off runs cross it. The numbers are
+ * game abstractions scaled from the US deck; what is sourced is the catapult count and, for the
+ * Kuznetsov, the three launch positions.
+ */
+const SKI_DECK = (spots, cycleTime) => ({ catapults: 0, skiJump: true, spots, cycleTime, recoverTime: 55 });
+const SKI_WHY = 'no catapults (sourced). Three launch positions feeding one ski-jump, against four catapults launching every 32 s on a US deck: one launch every 75 to 80 s. The deck park is two thirds of a US carrier\'s twelve because the take-off runs cross it. Scaled from the US deck, not published figures';
+const STORES_WHY = (cap, strike) => `what the air wing arms from. The quantities carried are not published; this is enough for about ${cap} air-defence sorties and ${strike} anti-ship sorties, the same scale as the US carrier's aviation magazine in the game`;
+
 // Russia — surface
 plat('RU_CV_KUZNETSOV', 'CV', CVM, {
   hvu: true, modelAxes: { len: 'z', up: 'y', beam: 'x', upSign: 1, lenSign: 1 },
   fc: 8, fcBasis: 'four Kinzhal directors, each credited with two simultaneous targets here; the class entry gives no figure',
+  aircraft: [{ type: 'RU_FTR_SU33', count: 14 }, { type: 'RU_FTR_MIG29K', count: 14 }, { type: 'RU_HELO_KA27', count: 6 }, { type: 'RU_HELO_KA31', count: 2 }],
+  wingWhy: 'the nominal wing the class entry lists: 14 Su-33, 14 MiG-29K and both Ka-31. Six of the fifteen Ka-27 are flown, as six Seahawks are from the US carrier. The wing actually embarked in 2016 was far smaller (6 to 8 Su-33 and 4 MiG-29K); the game gives her the wing she was built to carry',
+  flightDeck: SKI_DECK(8, 80), deckWhy: SKI_WHY,
+  airStores: { RU_AAM_R27: 64, RU_AAM_R77: 48, RU_AAM_R73: 80, RU_ASM_KH35: 24, RU_TORP_UMGT1: 12 },
+  storesWhy: STORES_WHY(28, 12),
 });
 plat('RU_CGN_KIROV', 'CGN', BIG);
 plat('RU_CGN_KIROV_MOD', 'CGN', BIG, {
@@ -367,18 +399,39 @@ plat('RU_STK_SU34', 'STRIKE', 'aircraft_fa18', { strike: true, loadout: 'ASUW_KH
 plat('RU_STK_SU24M', 'STRIKE', 'aircraft_fa18', { strike: true, loadout: 'ASUW_KH31' });
 plat('RU_FTR_SU30SM', 'FIGHTER', 'aircraft_fa18', { strike: true, loadout: 'ASUW' });
 plat('RU_FTR_SU35S', 'FIGHTER', 'aircraft_fa18', { strike: true, loadout: 'ASUW_KH35' });
-plat('RU_FTR_SU33', 'FIGHTER', 'aircraft_fa18', { loadout: 'CAP' });
-plat('RU_FTR_MIG29K', 'FIGHTER', 'aircraft_fa18', { strike: true, loadout: 'ASUW_KH35' });
+plat('RU_FTR_SU33', 'FIGHTER', 'aircraft_fa18', { loadout: 'CAP',
+  deckLoads: [{ load: 'CAP_LIGHT' }] });
+plat('RU_FTR_MIG29K', 'FIGHTER', 'aircraft_fa18', { strike: true, loadout: 'ASUW_KH35',
+  deckLoads: [{ load: 'CAP' }, { load: 'ASUW_KH35', trim: { RU_ASM_KH35: 2 },
+    trimWhy: 'four is the stated maximum; the entry itself says a deck-launched load is more likely two missiles plus tanks' }] });
 plat('RU_FTR_MIG31', 'FIGHTER', 'aircraft_fa18', { loadout: 'INTERCEPT_BM' });
 plat('RU_AEW_A50U', 'AEW', 'aircraft_e2d', { relay: true });
-plat('RU_HELO_KA27', 'HELO', 'aircraft_mh60', { helo: true });
-plat('RU_HELO_KA31', 'HELO', 'aircraft_mh60', { helo: true, relay: true });
+plat('RU_HELO_KA27', 'HELO', 'aircraft_mh60', { helo: true, deckLoads: [{ load: 'ASW_DIP_TORPEDO' }] });
+plat('RU_HELO_KA31', 'HELO', 'aircraft_mh60', { helo: true, relay: true,
+  deckLoads: [{ load: 'AEW', role: 'AEW', name: 'Radar picket', bare: 'a radar picket carries no stores; the entry lists no load-outs' }] });
 
 // China — surface
 const CVAXES = { len: 'z', up: 'y', beam: 'x', upSign: 1, lenSign: 1 };
-plat('CN_CV_LIAONING', 'CV', CVM, { hvu: true, modelAxes: CVAXES });
-plat('CN_CV_SHANDONG', 'CV', CVM, { hvu: true, modelAxes: CVAXES });
-plat('CN_CV_FUJIAN', 'CV', CVM, { hvu: true, modelAxes: CVAXES });
+const Z18J_GAP = 'The Z-18J radar pickets the entry lists are not flown: the database has no entry for their radar, so the ski-jump carriers have no airborne early warning of their own in the game';
+plat('CN_CV_LIAONING', 'CV', CVM, { hvu: true, modelAxes: CVAXES,
+  aircraft: [{ type: 'CN_FTR_J15', count: 24 }, { type: 'CN_HELO_Z18F', count: 6 }],
+  wingWhy: `the wing the class entry lists: 24 J-15 and six Z-18F anti-submarine helicopters. ${Z18J_GAP}. The two Z-9C plane guards are not flown`,
+  flightDeck: SKI_DECK(8, 80), deckWhy: SKI_WHY,
+  airStores: { CN_AAM_PL12: 72, CN_AAM_PL8: 72, CN_ASM_YJ83: 24, CN_TORP_YU7: 12 },
+  storesWhy: STORES_WHY(24, 12) });
+plat('CN_CV_SHANDONG', 'CV', CVM, { hvu: true, modelAxes: CVAXES,
+  aircraft: [{ type: 'CN_FTR_J15', count: 32 }, { type: 'CN_HELO_Z18F', count: 4 }],
+  wingWhy: `32 J-15, the top of the 24 to 32 the class entry gives as a realistic embarked number (36 is the capacity claim), and its four Z-18. ${Z18J_GAP}. The two Z-9C plane guards are not flown`,
+  flightDeck: SKI_DECK(9, 75), deckWhy: `${SKI_WHY}. One more spot and a slightly quicker cycle than Liaoning for the extended sponson park the class entry describes`,
+  airStores: { CN_AAM_PL12: 96, CN_AAM_PL8: 96, CN_ASM_YJ83: 32, CN_TORP_YU7: 12 },
+  storesWhy: STORES_WHY(32, 16) });
+plat('CN_CV_FUJIAN', 'CV', CVM, { hvu: true, modelAxes: CVAXES,
+  aircraft: [{ type: 'CN_FTR_J35', count: 20 }, { type: 'CN_FTR_J15T', count: 20 }, { type: 'CN_AEW_KJ600', count: 4 }, { type: 'CN_HELO_Z20F', count: 6 }],
+  wingWhy: 'the wing the class entry lists: 20 J-35, 20 J-15T, four KJ-600 and six Z-20F. The even fighter split is the entry\'s own analyst assumption. The four Z-18 are not flown: the Z-20F does their job here',
+  flightDeck: { catapults: 3, spots: 11, cycleTime: 42, recoverTime: 46 },
+  deckWhy: 'three electromagnetic catapults (sourced). Three catapults against a Ford\'s four launching every 32 s: one launch every 42 s. Eleven spots against twelve for a slightly smaller deck. Scaled from the US deck, not published figures',
+  airStores: { CN_AAM_PL15: 120, CN_AAM_PL10: 56, CN_ASM_YJ83: 48, CN_TORP_YU7: 12 },
+  storesWhy: STORES_WHY(22, 12) });
 const AESA_FC = (n, set) => ({ fc: n, fcBasis: `the class entry gives no channel count. ${set} is a four-face active array; ${n} simultaneous engagements is the figure the game credits to a ship of this generation, the same footing as an Aegis destroyer` });
 plat('CN_CG_055', 'CG', BIG, {
   vls: { CN_SAM_HHQ9B: 64, CN_ASM_YJ18: 24, CN_ASM_YJ20: 8, CN_ASW_YU8: 8, why: 'load-out mix is not public; an analyst-typical fleet-action load using 104 of the 112 cells. The other 8 hold land-attack missiles, which the game does not model' },
@@ -448,18 +501,19 @@ plat('CN_BMR_H6K', 'BOMBER', 'aircraft_backfire');
 plat('CN_BMR_H6N', 'BOMBER', 'aircraft_backfire');
 plat('CN_STK_JH7A', 'STRIKE', 'aircraft_fa18', { strike: true });
 plat('CN_FTR_J16', 'FIGHTER', 'aircraft_fa18', { strike: true });
-plat('CN_FTR_J15', 'FIGHTER', 'aircraft_fa18', { strike: true });
-plat('CN_FTR_J15T', 'FIGHTER', 'aircraft_fa18', { strike: true });
-plat('CN_FTR_J35', 'FIGHTER', 'aircraft_fa18');
+plat('CN_FTR_J15', 'FIGHTER', 'aircraft_fa18', { strike: true, deckLoads: [{ load: 'CAP' }, { load: 'ASUW' }] });
+plat('CN_FTR_J15T', 'FIGHTER', 'aircraft_fa18', { strike: true, deckLoads: [{ load: 'CAP' }, { load: 'ASUW_HEAVY' }] });
+plat('CN_FTR_J35', 'FIGHTER', 'aircraft_fa18', { deckLoads: [{ load: 'STEALTH_CAP' }] });
 plat('CN_FTR_J20', 'FIGHTER', 'aircraft_fa18');
 plat('CN_FTR_J11BH', 'FIGHTER', 'aircraft_fa18');
 plat('CN_FTR_J10', 'FIGHTER', 'aircraft_fa18');
 plat('CN_AEW_KJ500', 'AEW', 'aircraft_e2d', { relay: true });
-plat('CN_AEW_KJ600', 'AEW', 'aircraft_e2d', { relay: true });
+plat('CN_AEW_KJ600', 'AEW', 'aircraft_e2d', { relay: true,
+  deckLoads: [{ load: 'AEW', role: 'AEW', name: 'Early warning', bare: 'an early-warning aircraft carries no stores; the entry lists no load-outs' }] });
 plat('CN_AEW_KJ200', 'AEW', 'aircraft_e2d', { relay: true });
 plat('CN_HELO_Z9C', 'HELO', 'aircraft_mh60', { helo: true });
-plat('CN_HELO_Z20F', 'HELO', 'aircraft_mh60', { helo: true });
-plat('CN_HELO_Z18F', 'HELO', 'aircraft_mh60', { helo: true });
+plat('CN_HELO_Z20F', 'HELO', 'aircraft_mh60', { helo: true, deckLoads: [{ load: 'ASW' }] });
+plat('CN_HELO_Z18F', 'HELO', 'aircraft_mh60', { helo: true, deckLoads: [{ load: 'ASW' }] });
 
 // ───────────────────────────────────────────────────────── United States ──
 // The classes the game shipped with keep their ids (scenarios, the air plan and

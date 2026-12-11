@@ -2223,6 +2223,38 @@ export const GEN_PLATFORMS = {
         "launcher": "PK-2M"
       }
     ],
+    "aircraft": [
+      {
+        "type": "RU_FTR_SU33",
+        "count": 14
+      },
+      {
+        "type": "RU_FTR_MIG29K",
+        "count": 14
+      },
+      {
+        "type": "RU_HELO_KA27",
+        "count": 6
+      },
+      {
+        "type": "RU_HELO_KA31",
+        "count": 2
+      }
+    ],
+    "flightDeck": {
+      "catapults": 0,
+      "skiJump": true,
+      "spots": 8,
+      "cycleTime": 80,
+      "recoverTime": 55
+    },
+    "airStores": {
+      "RU_AAM_R27": 64,
+      "RU_AAM_R77": 48,
+      "RU_AAM_R73": 80,
+      "RU_ASM_KH35": 24,
+      "RU_TORP_UMGT1": 12
+    },
     "fireControlChannels": 8,
     "outOfService": true
   },
@@ -7183,6 +7215,28 @@ export const GEN_PLATFORMS = {
         "launcher": "pylon"
       }
     ],
+    "loadouts": [
+      {
+        "id": "CAP",
+        "name": "Deck-launched patrol (reduced load)",
+        "role": "CAP",
+        "prep": 300,
+        "cooldown": 420,
+        "weapons": [
+          {
+            "id": "RU_AAM_R27",
+            "count": 4,
+            "launcher": "pylon"
+          },
+          {
+            "id": "RU_AAM_R73",
+            "count": 2,
+            "launcher": "pylon"
+          }
+        ],
+        "blurb": "Analyst assumption for ski-jump launches from the forward positions; counts are not from a source."
+      }
+    ],
     "fireControlChannels": 2
   },
   "RU_FTR_MIG29K": {
@@ -7260,6 +7314,48 @@ export const GEN_PLATFORMS = {
         "id": "RU_AAM_R73",
         "count": 2,
         "launcher": "pylon"
+      }
+    ],
+    "loadouts": [
+      {
+        "id": "CAP",
+        "name": "Air defence",
+        "role": "CAP",
+        "prep": 300,
+        "cooldown": 420,
+        "weapons": [
+          {
+            "id": "RU_AAM_R77",
+            "count": 4,
+            "launcher": "pylon"
+          },
+          {
+            "id": "RU_AAM_R73",
+            "count": 2,
+            "launcher": "pylon"
+          }
+        ],
+        "blurb": "Analyst assumption within the stated maxima (6 RVV-AE / 8 R-73), leaving the centreline and inboard stations for drop tanks."
+      },
+      {
+        "id": "STRIKE",
+        "name": "Subsonic sea-skimmer anti-ship strike",
+        "role": "STRIKE",
+        "prep": 1800,
+        "cooldown": 900,
+        "weapons": [
+          {
+            "id": "RU_ASM_KH35",
+            "count": 2,
+            "launcher": "pylon"
+          },
+          {
+            "id": "RU_AAM_R73",
+            "count": 2,
+            "launcher": "pylon"
+          }
+        ],
+        "blurb": "Four Kh-35U/UE is the stated maximum; self-defence missiles are an analyst assumption. A deck-launched load is more likely two missiles plus tanks."
       }
     ],
     "fireControlChannels": 2
@@ -7495,6 +7591,23 @@ export const GEN_PLATFORMS = {
         "launcher": "pylon"
       }
     ],
+    "loadouts": [
+      {
+        "id": "ASW",
+        "name": "Dipping-sonar hunter with one torpedo",
+        "role": "ASW",
+        "prep": 600,
+        "cooldown": 480,
+        "weapons": [
+          {
+            "id": "RU_TORP_UMGT1",
+            "count": 1,
+            "launcher": "pylon"
+          }
+        ],
+        "blurb": "Stated by Wikipedia, Red Samovar and Airforce Technology (one homing torpedo)."
+      }
+    ],
     "fireControlChannels": 1
   },
   "RU_HELO_KA31": {
@@ -7564,6 +7677,17 @@ export const GEN_PLATFORMS = {
       }
     ],
     "weapons": [],
+    "loadouts": [
+      {
+        "id": "AEW",
+        "name": "Radar picket",
+        "role": "AEW",
+        "prep": 157,
+        "cooldown": 600,
+        "weapons": [],
+        "blurb": ""
+      }
+    ],
     "fireControlChannels": 0
   },
   "CN_CV_LIAONING": {
@@ -7687,6 +7811,29 @@ export const GEN_PLATFORMS = {
         "launcher": "24-tube decoy launchers"
       }
     ],
+    "aircraft": [
+      {
+        "type": "CN_FTR_J15",
+        "count": 24
+      },
+      {
+        "type": "CN_HELO_Z18F",
+        "count": 6
+      }
+    ],
+    "flightDeck": {
+      "catapults": 0,
+      "skiJump": true,
+      "spots": 8,
+      "cycleTime": 80,
+      "recoverTime": 55
+    },
+    "airStores": {
+      "CN_AAM_PL12": 72,
+      "CN_AAM_PL8": 72,
+      "CN_ASM_YJ83": 24,
+      "CN_TORP_YU7": 12
+    },
     "fireControlChannels": 2
   },
   "CN_CV_SHANDONG": {
@@ -7809,6 +7956,29 @@ export const GEN_PLATFORMS = {
         "launcher": "multi-tube decoy launchers"
       }
     ],
+    "aircraft": [
+      {
+        "type": "CN_FTR_J15",
+        "count": 32
+      },
+      {
+        "type": "CN_HELO_Z18F",
+        "count": 4
+      }
+    ],
+    "flightDeck": {
+      "catapults": 0,
+      "skiJump": true,
+      "spots": 9,
+      "cycleTime": 75,
+      "recoverTime": 55
+    },
+    "airStores": {
+      "CN_AAM_PL12": 96,
+      "CN_AAM_PL8": 96,
+      "CN_ASM_YJ83": 32,
+      "CN_TORP_YU7": 12
+    },
     "fireControlChannels": 2
   },
   "CN_CV_FUJIAN": {
@@ -7912,6 +8082,36 @@ export const GEN_PLATFORMS = {
         "launcher": "24/32-cell 122 mm multi-purpose rocket"
       }
     ],
+    "aircraft": [
+      {
+        "type": "CN_FTR_J35",
+        "count": 20
+      },
+      {
+        "type": "CN_FTR_J15T",
+        "count": 20
+      },
+      {
+        "type": "CN_AEW_KJ600",
+        "count": 4
+      },
+      {
+        "type": "CN_HELO_Z20F",
+        "count": 6
+      }
+    ],
+    "flightDeck": {
+      "catapults": 3,
+      "spots": 11,
+      "cycleTime": 42,
+      "recoverTime": 46
+    },
+    "airStores": {
+      "CN_AAM_PL15": 120,
+      "CN_AAM_PL10": 56,
+      "CN_ASM_YJ83": 48,
+      "CN_TORP_YU7": 12
+    },
     "fireControlChannels": 2
   },
   "CN_CG_055": {
@@ -11637,6 +11837,53 @@ export const GEN_PLATFORMS = {
         "launcher": "pylon"
       }
     ],
+    "loadouts": [
+      {
+        "id": "CAP",
+        "name": "Fleet air defence (ski-jump launch, as seen)",
+        "role": "CAP",
+        "prep": 300,
+        "cooldown": 420,
+        "weapons": [
+          {
+            "id": "CN_AAM_PL12",
+            "count": 2,
+            "launcher": "pylon"
+          },
+          {
+            "id": "CN_AAM_PL8",
+            "count": 2,
+            "launcher": "pylon"
+          }
+        ],
+        "blurb": "Observed in PLAN video of Liaoning flight operations (TWZ, July 2017): each J-15 carried a pair of PL-12 and a pair of PL-8. Heavier air-to-air loads are physically possible but are traded against fuel on a ski-jump launch."
+      },
+      {
+        "id": "STRIKE",
+        "name": "Anti-ship strike (ski-jump launch)",
+        "role": "STRIKE",
+        "prep": 1800,
+        "cooldown": 900,
+        "weapons": [
+          {
+            "id": "CN_ASM_YJ83",
+            "count": 2,
+            "launcher": "pylon"
+          },
+          {
+            "id": "CN_AAM_PL12",
+            "count": 2,
+            "launcher": "pylon"
+          },
+          {
+            "id": "CN_AAM_PL8",
+            "count": 2,
+            "launcher": "pylon"
+          }
+        ],
+        "blurb": "Observed in PLA imagery: some J-15s in the 2017 Liaoning video carried YJ-83K under the wings alongside the PL-12/PL-8 pairs (TWZ). Defence Security Asia notes STOBAR J-15s were typically seen with one or two anti-ship missiles. Two YJ-83K is therefore the modelled STOBAR load; the missile count per sortie is an inference from imagery, not a declared figure."
+      }
+    ],
     "fireControlChannels": 2
   },
   "CN_FTR_J15T": {
@@ -11716,6 +11963,48 @@ export const GEN_PLATFORMS = {
         "launcher": "pylon"
       }
     ],
+    "loadouts": [
+      {
+        "id": "CAP",
+        "name": "Fleet air defence",
+        "role": "CAP",
+        "prep": 300,
+        "cooldown": 420,
+        "weapons": [
+          {
+            "id": "CN_AAM_PL15",
+            "count": 4,
+            "launcher": "pylon"
+          },
+          {
+            "id": "CN_AAM_PL10",
+            "count": 2,
+            "launcher": "pylon"
+          }
+        ],
+        "blurb": "Missile types stated at the official unveiling (TWZ, The Aviationist). The 4 + 2 count is an analyst assumption; the airframe can physically carry more."
+      },
+      {
+        "id": "STRIKE",
+        "name": "Heavy anti-ship strike (catapult launch from Fujian)",
+        "role": "STRIKE",
+        "prep": 1800,
+        "cooldown": 900,
+        "weapons": [
+          {
+            "id": "CN_ASM_YJ83",
+            "count": 4,
+            "launcher": "pylon"
+          },
+          {
+            "id": "CN_AAM_PL10",
+            "count": 2,
+            "launcher": "pylon"
+          }
+        ],
+        "blurb": "Four YJ-83K observed in imagery of a J-15T flying from Fujian released in early July 2026 (reported by Defence Security Asia and cited on Wikipedia). The PL-10 pair is an assumption. Catapult launch only; from a ski-jump use the two-missile load of CN_FTR_J15."
+      }
+    ],
     "fireControlChannels": 2
   },
   "CN_FTR_J35": {
@@ -11785,6 +12074,23 @@ export const GEN_PLATFORMS = {
         "id": "CN_AAM_PL15",
         "count": 6,
         "launcher": "pylon"
+      }
+    ],
+    "loadouts": [
+      {
+        "id": "CAP",
+        "name": "Low-observable counter-air (internal only)",
+        "role": "CAP",
+        "prep": 300,
+        "cooldown": 420,
+        "weapons": [
+          {
+            "id": "CN_AAM_PL15",
+            "count": 6,
+            "launcher": "pylon"
+          }
+        ],
+        "blurb": "Stated by the designers (six missiles internally, per SCMP report cited on Wikipedia) and consistent with TWZ's assessment of a bay sized for six folding-fin PL-15E. Which missile and whether any short-range missile is carried internally is not confirmed."
       }
     ],
     "fireControlChannels": 2
@@ -12131,6 +12437,17 @@ export const GEN_PLATFORMS = {
       }
     ],
     "weapons": [],
+    "loadouts": [
+      {
+        "id": "AEW",
+        "name": "Early warning",
+        "role": "AEW",
+        "prep": 157,
+        "cooldown": 600,
+        "weapons": [],
+        "blurb": ""
+      }
+    ],
     "fireControlChannels": 0
   },
   "CN_AEW_KJ200": {
@@ -12315,6 +12632,23 @@ export const GEN_PLATFORMS = {
         "launcher": "pylon"
       }
     ],
+    "loadouts": [
+      {
+        "id": "ASW",
+        "name": "ASW search and attack",
+        "role": "ASW",
+        "prep": 600,
+        "cooldown": 480,
+        "weapons": [
+          {
+            "id": "CN_TORP_YU7",
+            "count": 2,
+            "launcher": "pylon"
+          }
+        ],
+        "blurb": "Sonobuoy launcher capacity per Huitong; torpedo type and count are analyst assumptions (sources say only \"light ASW torpedoes\")."
+      }
+    ],
     "fireControlChannels": 1
   },
   "CN_HELO_Z18F": {
@@ -12381,6 +12715,23 @@ export const GEN_PLATFORMS = {
         "id": "CN_TORP_YU7",
         "count": 2,
         "launcher": "pylon"
+      }
+    ],
+    "loadouts": [
+      {
+        "id": "ASW",
+        "name": "Carrier ASW screen",
+        "role": "ASW",
+        "prep": 600,
+        "cooldown": 480,
+        "weapons": [
+          {
+            "id": "CN_TORP_YU7",
+            "count": 2,
+            "launcher": "pylon"
+          }
+        ],
+        "blurb": "Weapon types and maxima (4 torpedoes, 32 buoys) are sourced; flying with two torpedoes to preserve endurance is an analyst assumption."
       }
     ],
     "fireControlChannels": 1
