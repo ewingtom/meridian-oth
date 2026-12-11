@@ -37,6 +37,8 @@ export const OPFOR = {
     roles: {
       LEAD: 'RU_CG_SLAVA', DDG: 'RU_DDG_UDALOY', FFG: 'RU_FSG_STEREGUSHCHIY',
       SUB: 'RU_SSN_AKULA', MPA: 'RU_MPA_TU142', BOMBER: 'RU_BMR_TU22M3',
+      // The Northern Fleet's carrier, for a mission that sails one.
+      CV: 'RU_CV_KUZNETSOV',
     },
     // What the pre-mission editor offers, in the order it offers it.
     surface: [
@@ -62,6 +64,8 @@ export const OPFOR = {
     roles: {
       LEAD: 'CN_CG_055', DDG: 'CN_DDG_052D', FFG: 'CN_FFG_054A',
       SUB: 'CN_SSN_093A', MPA: 'CN_MPA_KQ200', BOMBER: 'CN_BMR_H6J',
+      // Shandong is home-ported at Sanya: the Southern Theater's own carrier.
+      CV: 'CN_CV_SHANDONG',
     },
     surface: [
       'CN_CG_055', 'CN_CV_FUJIAN', 'CN_CV_SHANDONG', 'CN_CV_LIAONING', 'CN_DDG_052D', 'CN_DDG_052C', 'CN_DDG_SOVREMENNY',
@@ -132,6 +136,7 @@ export function lexicon(nation, red = null) {
   const sub = red?.subCls || o.roles.SUB;
   const mpa = red?.mpaCls || o.roles.MPA;
   const bomber = red?.bomberCls || o.roles.BOMBER;
+  const cv = pool.find(carrier) || null;
   const bat = mainBattery(lead);
   const reachNm = bat ? Math.round(bat.def.range / 1852 / 10) * 10 : 0;
   return {
@@ -145,7 +150,28 @@ export function lexicon(nation, red = null) {
     SUB: shortName(sub), SUB_CLS: sub,
     MPA: shortName(mpa), MPA_CLS: mpa,
     BOMBER: shortName(bomber), BOMBER_CLS: bomber,
+    // The carrier sailing with the group, if one is. A briefing paragraph that is only {CV_LINE}
+    // vanishes when there is none, so a player who takes her out on the setup screen is not
+    // briefed on a ship that is not there.
+    CV: cv ? shortName(cv) : '', CV_CLS: cv || '',
+    CV_LINE: cv ? cvLine(cv) : '',
   };
+}
+
+/** The briefing's paragraph on an opposing carrier: what her deck holds and what it will do. */
+function cvLine(cls) {
+  const p = PLATFORMS[cls];
+  const wing = (p.aircraft || []).map(a => {
+    const t = PLATFORMS[a.type];
+    // "Su-33 Flanker", "Ka-31 Helix-B": the reporting name keeps a variant letter only where two
+    // types in one wing would otherwise share it.
+    const nm = t ? (t.nato ? `${t.display.split(/\s/)[0]} ${/^Helix-B/.test(t.nato) ? 'Helix-B' : t.nato.split('-')[0]}` : t.display.split(/\s/)[0]) : a.type;
+    return `${spell(a.count)} ${nm}`;
+  });
+  const list = wing.length > 1 ? `${wing.slice(0, -1).join(', ')} and ${wing[wing.length - 1]}` : wing[0];
+  return `He has a carrier with him: the ${shortName(cls).replace(/\s+aircraft carrier$/i, '')}, inside his screen, with ${list}. `
+    + 'Her fighters sit between you and his cruiser and will be waiting for your strike. '
+    + 'Her own strike aircraft go on the clock the moment he holds you, and they take the same half hour to arm that yours do.';
 }
 
 /** Fill {TOKENS} in a string from a lexicon. Unknown tokens are left alone. */
