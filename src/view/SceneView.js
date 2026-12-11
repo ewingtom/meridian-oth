@@ -25,7 +25,31 @@ const _wxTmp = new THREE.Color();
 // a time in a salvo, so this must be a clone of a ready template rather than a
 // parse per round.
 let _asmTemplate = null;
+let _asmBodyDL = 0.08;
 let _asmLoading = false;
+
+/**
+ * How big a round is drawn: its published length and diameter where the database has them, and
+ * the old warhead-class guess where it does not. A Bazalt is twelve metres, a Harpoon under five,
+ * and they used to be the same object.
+ */
+function ordSize(o) {
+  const big = (o.def.warhead || 200) > 400;
+  const sam = o.category === 'SAM';
+  const len = o.def.length || (sam ? 5.2 : big ? 11 : 5.5);
+  const rad = (o.def.diameter || (sam ? 0.34 : big ? 0.84 : 0.4)) / 2;
+  return { len, rad };
+}
+
+/** The shared anti-ship airframe, stretched to this round's length and girth. */
+function asmFromTemplate(o) {
+  const m = _asmTemplate.clone(true);
+  const { len, rad } = ordSize(o);
+  const girth = clamp((2 * rad / len) / Math.max(0.01, _asmBodyDL), 0.6, 1.9);
+  m.scale.set(len * girth, len * girth, len);
+  m.userData._asm = true;
+  return m;
+}
 function _loadAsm(view) {
   if (_asmLoading || _asmTemplate) return;
   _asmLoading = true;
@@ -73,6 +97,19 @@ function _loadAsm(view) {
     // of dividing by a magic number that stops being true when the asset changes.
     const L = Math.max(0.001, size.z);
     inner.scale.setScalar(1 / L);
+    // The template's own body diameter as a fraction of its length, from the middle third where
+    // there are no wings or fins: rounds are stretched across from this to their real proportion.
+    const mids = [];
+    g.traverse((o) => {
+      if (!o.isMesh) return;
+      const pos = o.geometry.getAttribute('position');
+      for (let i = 0; i < pos.count; i += 2) {
+        v.fromBufferAttribute(pos, i).applyMatrix4(o.matrixWorld);
+        if (Math.abs(v.z - ctr.z) < size.z / 6) mids.push(Math.hypot(v.x - ctr.x, v.y - ctr.y));
+      }
+    });
+    mids.sort((a, b) => a - b);
+    _asmBodyDL = mids.length ? (2 * mids[Math.floor(mids.length * 0.5)]) / L : 0.08;
     _asmTemplate = holder;
     // Any round already in the air is still carrying the placeholder. Upgrade it
     // in place rather than leaving one salvo permanently wrong.
@@ -900,21 +937,27 @@ export class SceneView {
       v.group.position.set(x, y, z);
       v.group.rotation.set(0, o.heading, 0);
       if (v.pitchNode) {
-        const climb = (v._lastY === undefined) ? 0 : (y - v._lastY) / Math.max(1e-3, dt);
-        v._lastY = y;
-        if (o.phase === 'VLAUNCH') {
-          // Straight from the sim. Everywhere else the attitude is inferred from
-          // how much the round climbed since the last frame, which is fine for a
-          // shallow cruise but useless here: the frame-to-frame delta is a small
-          // difference of large numbers against a floating origin, and during a
-          // launch — the one time attitude really is the subject — it produced a
-          // round that flickered between vertical and level. The launcher knows
-          // the pitch exactly, so it says so.
-          v.pitchNode.rotation.x = -o.vPitch;
-        } else {
-          v.pitchNode.rotation.x = clamp(-Math.atan2(climb, Math.max(20, o.speed)), -0.8, 0.8);
-        }
+        /*
+         * Attitude from the flight model, not from the screen.
+         *
+         * Out of the cell the launcher knows the pitch exactly. After that this used to be inferred
+         * from how far the round had risen since the last frame, capped at 46 degrees: noisy against a
+         * floating origin, and wrong in exactly the moments that matter. A round that had tipped level
+         * at the top of its vertical climb snapped nose-up again when its booster started climbing, and
+         * an interceptor climbing at sixty degrees to a high target was drawn half as steep. The flight
+         * model now records the angle it actually flew each step, and the nose is eased onto it at a
+         * rate an airframe can turn.
+         */
+        const want = o.phase === 'VLAUNCH' ? o.vPitch : (o.fpa ?? 0);
+        if (v._pitch === undefined || o.phase === 'VLAUNCH') v._pitch = want;
+        else v._pitch += clamp(want - v._pitch, -2.5 * dt, 2.5 * dt);
+        v.pitchNode.rotation.x = -v._pitch;
       }
+      // The way the tail points, in three dimensions: the exhaust and the smoke leave along the
+      // airframe's axis. Offset horizontally only, a round climbing out of its cell put its plume
+      // beside it rather than under it.
+      const pc = Math.cos(v._pitch || 0), ps = Math.sin(v._pitch || 0);
+      const aft = new THREE.Vector3(-Math.sin(o.heading) * pc, -ps, -Math.cos(o.heading) * pc);
       if (v.trail) {
         v._tt = (v._tt || 0) + dt;
         if (v._tt > 0.045) {
@@ -923,10 +966,9 @@ export class SceneView {
           // ribbon whose newest sample is inside the missile draws a hairline
           // straight through the body — which from the weapon camera is exactly
           // what it looked like: an orange line stabbed through the airframe.
-          const back = (o.def.length || 9) * 0.6 + 3;
-          const sh = Math.sin(o.heading), ch = Math.cos(o.heading);
+          const back = ordSize(o).len * 0.6 + 3;
           v.trail.addSample(
-            new THREE.Vector3(x - sh * back, y, z - ch * back),
+            new THREE.Vector3(x + aft.x * back, y + aft.y * back, z + aft.z * back),
             this.elapsed, { spd: o.speed },
           );
         }
@@ -948,9 +990,10 @@ export class SceneView {
         v._puff = (v._puff || 0) + dt;
         if (v._puff > 0.06) {
           v._puff = 0;
+          const back = ordSize(o).len * 0.5 + 1;
           this.fx.motorPuff(
-            new THREE.Vector3(x - Math.sin(o.heading) * 4, y, z - Math.cos(o.heading) * 4),
-            new THREE.Vector3(-Math.sin(o.heading), 0, -Math.cos(o.heading)),
+            new THREE.Vector3(x + aft.x * back, y + aft.y * back, z + aft.z * back),
+            aft.clone(),
             { hot: o.phase === 'BOOST' ? 1.4 : 0.7, size: o.def.speed > 600 ? 1.5 : 1 },
           );
         }
@@ -980,9 +1023,7 @@ export class SceneView {
           if (m.isMesh && !m.userData._shared) { m.geometry?.dispose?.(); m.material?.dispose?.(); }
         });
       }
-      const m = _asmTemplate.clone(true);
-      m.scale.setScalar((o.def.warhead || 200) > 400 ? 11 : 5.5);
-      m.userData._asm = true;
+      const m = asmFromTemplate(o);
       v.pitchNode.add(m);
       v.mesh = m;
     }
@@ -999,14 +1040,12 @@ export class SceneView {
       // permanently if the file is missing. A round in flight is on screen for
       // minutes at a time in the weapon camera, so it is worth the swap.
       if (_asmTemplate) {
-        mesh = _asmTemplate.clone(true);
-        mesh.scale.setScalar((o.def.warhead || 200) > 400 ? 11 : 5.5);
-        mesh.userData._asm = true;
+        mesh = asmFromTemplate(o);
       } else {
         _loadAsm(this);
         mesh = buildMissileMesh({
-          length: (o.def.warhead || 200) > 400 ? 11 : 5.5,
-          radius: (o.def.warhead || 200) > 400 ? 0.42 : 0.2,
+          length: ordSize(o).len,
+          radius: ordSize(o).rad,
           tone: o.side === SIDE.RED ? 'dark' : 'light',
           booster: false,
         });
@@ -1014,10 +1053,9 @@ export class SceneView {
     } else if (isTorp) {
       mesh = buildTorpedoMesh({ length: 6, radius: 0.27 });
     } else {
-      const big = (o.def.warhead || 200) > 400;
       mesh = buildMissileMesh({
-        length: o.category === 'SAM' ? 5.2 : (big ? 11 : 5.5),
-        radius: o.category === 'SAM' ? 0.17 : (big ? 0.42 : 0.2),
+        length: ordSize(o).len,
+        radius: ordSize(o).rad,
         tone: o.side === SIDE.RED ? 'dark' : 'light',
         // Only surface-launched interceptors still have their booster attached
         // where the player sees them. A cruise missile drops its booster in the
@@ -1104,9 +1142,7 @@ export class SceneView {
     let glow = null;
     const isTorpedo = o.category === 'TORPEDO';
     if (!isTorpedo) {
-      const big = (o.def.warhead || 200) > 400;
-      const len = o.category === 'SAM' ? 5.2 : (big ? 11 : 5.5);
-      const rad = o.category === 'SAM' ? 0.17 : (big ? 0.42 : 0.2);
+      const { len, rad } = ordSize(o);
       // A subsonic cruise missile is an air-breather on a small turbofan: what
       // comes out of the tailpipe is a short shimmer, not the six-metre white
       // lance a rocket motor throws. Getting this wrong made every sea-skimmer
