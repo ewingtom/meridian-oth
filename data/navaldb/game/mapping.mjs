@@ -305,6 +305,8 @@ const STORES_WHY = (cap, strike) => `what the air wing arms from. The quantities
 plat('RU_CV_KUZNETSOV', 'CV', CVM, {
   hvu: true, modelAxes: { len: 'z', up: 'y', beam: 'x', upSign: 1, lenSign: 1 },
   fc: 8, fcBasis: 'four Kinzhal directors, each credited with two simultaneous targets here; the class entry gives no figure',
+  // Her full name, Admiral Flota Sovetskogo Soyuza Kuznetsov, is too long for the plot; the fleet calls her this.
+  names: [['ADMIRAL KUZNETSOV', '063']],
   aircraft: [{ type: 'RU_FTR_SU33', count: 14 }, { type: 'RU_FTR_MIG29K', count: 14 }, { type: 'RU_HELO_KA27', count: 6 }, { type: 'RU_HELO_KA31', count: 2 }],
   wingWhy: 'the nominal wing the class entry lists: 14 Su-33, 14 MiG-29K and both Ka-31. Six of the fifteen Ka-27 are flown, as six Seahawks are from the US carrier. The wing actually embarked in 2016 was far smaller (6 to 8 Su-33 and 4 MiG-29K); the game gives her the wing she was built to carry',
   flightDeck: SKI_DECK(8, 80), deckWhy: SKI_WHY,

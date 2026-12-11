@@ -708,7 +708,7 @@ function derivePlatform(id, m, weaponsOut) {
         weapons.push({ id: gid, count: n, launcher: 'pylon' });
       }
       p.loadouts.push({
-        id: d.id || role, name: d.name || src?.name || role, role,
+        id: d.id || role, name: d.name || String(src?.name || role).replace(/\s*\(.*\)\s*$/, ''), role,
         prep: times.prep, cooldown: times.cooldown, weapons,
         blurb: d.blurb || src?.basis || '',
       });

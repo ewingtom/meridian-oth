@@ -71,6 +71,7 @@ export class RedCommander {
     this._runSearch(red, now, best);
     this._runEmcon(red, now, best, targets);
     this._runSAG(red, now, best);
+    this._runAirWing(red, now, best);
     this._runSub(red, now, table);
     this._runBombers(red, now, best);
     this._runStrike(red, now, best, targets);
@@ -180,17 +181,20 @@ export class RedCommander {
   _runSAG(red, now, best) {
     const sag = red.filter(u => u.domain === DOMAIN.SURFACE);
     if (!sag.length) return;
-    const guide = sag.find(u => u.type === 'CG' || u.type === 'CGN') || sag[0];
+    // A carrier is not the guide: the guide closes to missile range, and a carrier does not.
+    const flattop = (u) => !!u.deck && u.deck.spots > 1;
+    const guide = sag.find(u => u.type === 'CG' || u.type === 'CGN') || sag.find(u => !flattop(u)) || sag[0];
     // Escorts screen the cruiser.
     let i = 0;
     for (const u of sag) {
       if (u === guide) continue;
       if (!u.station) {
         const slots = [[-0.9, 9000], [0.9, 9000], [0, 14000], [Math.PI, 11000]];
-        const s = slots[i % slots.length];
+        // A carrier rides inside the screen, astern of the guide, where the escorts are between
+        // her and the threat axis.
+        const s = flattop(u) ? [Math.PI, 7000] : slots[i++ % slots.length];
         u.station = { guide, relBearing: s[0], range: s[1] };
       }
-      i++;
     }
     // The cruiser advances on the best track but stops short of its own missile
     // range — it wants to shoot from outside the enemy's reach, not brawl.
@@ -282,17 +286,23 @@ export class RedCommander {
   _runBombers(red, now, best) {
     // Anything that flies and is there to deliver anti-ship missiles: a Backfire
     // or H-6 regiment, or a squadron of Su-34s or JH-7s doing the same job closer in.
-    const bombers = red.filter(u => u.isAir && (u.type === 'BOMBER' || u.cls.strike));
+    // An aircraft off a deck is one only when it was armed for a strike: a MiG-29K flying air
+    // defence is a fighter, whatever else the type can carry.
+    const bombers = red.filter(u => u.isAir && (u.type === 'BOMBER' || u.cls.strike)
+      && (!u.homeBase || u.airRole === 'STRIKE'));
     if (!bombers.length) return;
     for (const u of bombers) {
-      if (u._committed) continue;
+      if (u._committed || u._rtb) continue;
+      // Pylons already empty (a sortie that shot and was then saved and loaded): home, not back in.
+      if (u.homeBase && !asmsOf(u).length) { this._turnHome(u); continue; }
       if (!best || best.tq < 3) continue;
       if (this.world.scenario.drill?.redHoldFire) continue;
       u._committed = true;
       u.ordered.roe = ROE.FREE;
       u.setEmcon(EMCON.PASSIVE);
       u.orderWaypoint(best.x, best.z, { speed: u.cls.maxSpeed * 0.8, alt: Math.min(11000, u.cls.maxAlt || 11000) });
-      this.say('Bomber regiment has been vectored on your task force.', now);
+      // A deck's package is announced once, when it launches (see _runAirWing).
+      if (!u.homeBase) this.say('Bomber regiment has been vectored on your task force.', now);
     }
     for (const u of bombers) {
       if (!u._committed) continue;
@@ -306,6 +316,7 @@ export class RedCommander {
         for (let k = 0; k < n; k++) this.world.ordnance.fire(u, def.id, t, { timeOnTop: now + d / def.speed + 30 });
         this.world.notifyRedStrike(u, n, def.id, now);
         // Turn for home the moment the pylons are empty.
+        if (u.homeBase) { this._turnHome(u); continue; }
         const home = this.world.scenario.redAirbase;
         u.orderWaypoint(home.x, home.z, { speed: u.cls.maxSpeed * 0.7, alt: 10000 });
       } else if (d < def.range * 1.4 && !u.radiating && t.tq < WEAPONS_QUALITY_TQ) {
@@ -373,6 +384,7 @@ export class RedCommander {
   _runReturn(red, now) {
     for (const u of red) {
       if (!u.isAir) continue;
+      if (u.homeBase) { this._deckReturn(u); continue; }
       if (u.fuel < u.maxFuel * 0.22 && !u._rtb) {
         u._rtb = true;
         const home = this.world.scenario.redAirbase;
@@ -385,6 +397,104 @@ export class RedCommander {
         if (Math.hypot(home.x - u.x, home.z - u.z) < 25000) { u.alive = false; u.despawned = true; }
       }
       if (u.fuel <= 0) { u.alive = false; u.despawned = true; }
+    }
+  }
+
+  /*
+   * THE AIR WING.
+   *
+   * A carrier in his force flies the same deck the player's does: the same scheduler, the same
+   * arming times, aircraft drawn from her own magazine and recovered one at a time. What it does
+   * with the deck is doctrine, and deliberately readable from the outside:
+   *
+   *   Air defence  two fighters up from the start, two more armed behind them, relieved as they
+   *                go home. A ski-jump carrier exists to put fighters over her group.
+   *   Early warning one radar aircraft up where the wing has one (Ka-31, KJ-600). It radiates when
+   *                the group radiates and listens when it does not, so the player's ESM hears the
+   *                carrier's picket switch on at the same moment as the cruiser's radars.
+   *   Submarines   one helicopter up over the screen with a torpedo.
+   *   Strike       nothing until he holds the task force. Then a package goes on the clock, and
+   *                thirty minutes later it launches and flies the same attack as his bombers.
+   *                That half hour is the player's window, exactly as it is on their own deck.
+   */
+  _runAirWing(red, now, best) {
+    for (const cv of red) {
+      const d = cv.deck;
+      if (!d || cv.isAir || d.spots <= 1 || !d.frames.length) continue;
+      const jobs = d.jobs();
+      const mine = red.filter(u => u.isAir && u.homeBase === cv && !u._rtb);
+      // Keep `aloft` of a job in the air and `reserve` armed or arming behind them.
+      const keep = (job, aloft, reserve) => {
+        if (!job) return;
+        const { type, ld } = job;
+        const up = mine.filter(u => u.className === type && u.loadoutId === ld).length + d.count('LAUNCHING', type, ld);
+        if (up < aloft) d.launch(type, ld, aloft - up);
+        const behind = d.count('READY', type, ld) + d.count('PREPPING', type, ld);
+        if (behind < reserve) d.prep(type, ld, reserve - behind);
+      };
+      keep(jobs.CAP, 2, 2);
+      keep(jobs.AEW, 1, 1);
+      keep(jobs.ASW, 1, 1);
+      for (const u of mine) if (u.airRole === 'AEW') u.setEmcon(this.emconPolicy);
+
+      const s = jobs.STRIKE;
+      if (!s || !best || best.tq < 3 || this.world.scenario.drill?.redHoldFire) continue;
+      const out = mine.some(u => u.airRole === 'STRIKE') || d.count('LAUNCHING', s.type, s.ld) > 0;
+      if (out) continue;                               // one package at a time
+      const ready = d.count('READY', s.type, s.ld), arming = d.count('PREPPING', s.type, s.ld);
+      if (!ready && !arming) {
+        const n = d.prep(s.type, s.ld, Math.min(4, d.spotsFree));
+        if (n) this.say(`${cv.name} is arming ${n} aircraft for an anti-ship strike.`, now);
+      } else if (ready && !arming) {
+        // Only at a target the package can reach and come back from.
+        const cls = this.world.units.find(u => u.className === s.type)?.cls || null;
+        const reach = cls ? cls.cruiseSpeed * cls.endurance * 0.4 : Infinity;
+        if (Math.hypot(best.x - cv.x, best.z - cv.z) > reach) continue;
+        d.launch(s.type, s.ld, ready);
+        this.say(`${cv.name} has launched a strike of ${ready}.`, now);
+      }
+    }
+  }
+
+  /** Where an aircraft off a deck goes home to: its ship, or the shore if the ship is gone. */
+  _homeOf(u) {
+    if (u.homeBase && u.homeBase.alive) return u.homeBase;
+    return this.world.scenario.redAirbase;
+  }
+
+  _turnHome(u) {
+    if (u._rtb) return;
+    u._rtb = true;
+    u.waypoints.length = 0; u.patrol = null; u.speedOrder = null;
+    const home = this._homeOf(u);
+    u.orderWaypoint(home.x, home.z, { speed: u.cls.cruiseSpeed, alt: u.cls.cruiseAlt });
+    if (u.airRole !== 'AEW') u.setEmcon(EMCON.PASSIVE);
+  }
+
+  /**
+   * Fuel and recovery for an aircraft off a deck. Bingo is the same rule the player's aircraft
+   * use (the trip home at cruise plus a reserve), and a deck moves, so the aircraft steers for
+   * where the ship is now. Within reach of her she is in the groove and the deck takes her back.
+   */
+  _deckReturn(u) {
+    const home = this._homeOf(u);
+    const trip = u.cls.cruiseSpeed ? Math.hypot(home.x - u.x, home.z - u.z) / u.cls.cruiseSpeed : 0;
+    const bingo = Math.max(u.maxFuel * (u.cls.helo ? 0.30 : 0.20), trip * 1.15 + u.maxFuel * 0.08);
+    if (!u._rtb && u.fuel < bingo) this._turnHome(u);
+    if (u._rtb) {
+      const wp = u.waypoints[u.waypoints.length - 1];
+      if (!wp || Math.hypot(wp.x - home.x, wp.z - home.z) > 1000) {
+        u.orderWaypoint(home.x, home.z, { speed: u.cls.cruiseSpeed, alt: wp?.alt ?? u.cls.cruiseAlt });
+      }
+      if (Math.hypot(home.x - u.x, home.z - u.z) < (u.cls.helo ? 1200 : (home.deck ? 30000 : 25000))) {
+        u.alive = false; u.despawned = true; u.recovered = true;
+        if (u.deckFrame && home === u.homeBase && home.deck) home.deck.recover(u);
+        return;
+      }
+    }
+    if (u.fuel <= 0 && u.alive) {
+      u.alive = false; u.despawned = true;
+      if (u.deckFrame) u.homeBase?.deck?.lost(u);
     }
   }
 }

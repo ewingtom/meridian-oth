@@ -122,9 +122,10 @@ export function redCatalogue(nation) {
   return classesFor(nation, 'surface').map((cls) => {
     const p = PLATFORMS[cls];
     const big = cls === lead || p.type === 'CG' || p.type === 'CGN' || p.type === 'CV';
+    // A navy with one carrier at sea does not send three to one fight.
     return {
       cls, label: shortName(cls), role: big ? 'LEAD' : 'ESCORT',
-      max: big ? 3 : 4, hint: firstSentence(p.role),
+      max: p.type === 'CV' ? 1 : big ? 3 : 4, hint: firstSentence(p.role),
     };
   });
 }

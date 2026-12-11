@@ -7,6 +7,7 @@ import { OrdnanceSystem, resetOrdnanceIds } from './Ordnance.js';
 import { DefenseSystem } from './Defense.js';
 import { RedCommander, BlueAutonomy } from './AI.js';
 import { weapon } from './weapons.db.js';
+import { platform } from './platforms.db.js';
 import { FlightDeck, FRAME, loadout } from './FlightDeck.js';
 import { Sonobuoy } from './Sonobuoy.js';
 import { SignalSystem, reloadableAtSea, missileFraction, resetSignalIds } from './Signals.js';
@@ -142,6 +143,8 @@ export class World {
     const u = this.add(new Unit(opts));
     u.world = this;
     if ((u.cls.aircraft || []).length) u.deck = new FlightDeck(u);
+    // What an air wing arms from: the ship's aviation magazine, which no launcher of hers fires.
+    for (const [k, v] of Object.entries(u.cls.airStores || {})) { u.mags[k] = v; u.magsMax[k] = v; }
     return u;
   }
 
@@ -869,11 +872,15 @@ export class World {
       }
       u.cls = { ...u.cls, weapons: ld.weapons.slice() };
     }
+    if (parent.side !== SIDE.BLUE) u.ordered.roe = parent.ordered.roe;
     this._stationOnLaunch(u, parent, ld);
-    this.comms.push({
-      t: this.time, from: parent.name, priority: 'ROUTINE',
-      text: `${u.name} is airborne${ld ? ` — ${ld.name}` : ''}.`,
-    });
+    // The fleet net is the player's: an opposing deck does not announce its launches on it.
+    if (parent.side === SIDE.BLUE) {
+      this.comms.push({
+        t: this.time, from: parent.name, priority: 'ROUTINE',
+        text: `${u.name} is airborne${ld ? ` — ${ld.name}` : ''}.`,
+      });
+    }
     return u;
   }
 
@@ -910,7 +917,7 @@ export class World {
     // A strike released by the flag is tasked as it comes off the deck, so the
     // player does not have to re-designate the target for each aircraft in a
     // package that takes two minutes to launch.
-    if ((role === 'STRIKE' || role === 'RECON') && this.pendingStrikeTrack) {
+    if ((role === 'STRIKE' || role === 'RECON') && this.pendingStrikeTrack && parent.side === SIDE.BLUE) {
       const t = this.pendingStrikeTrack;
       if (!t.faded && this.time - t.lastUpdate < 900) {
         u.strikeTrack = t;
@@ -923,6 +930,11 @@ export class World {
     if (role === 'CAP') {
       const p = at(55000);
       u.setOrbit(p.x, p.z, 18000);
+    } else if (role === 'AEW' && u.cls.helo) {
+      // A radar helicopter (Ka-31, Z-18J) is a picket close over the force, not a Hawkeye: at a
+      // hundred and twenty knots a station ninety-five kilometres out is most of its fuel.
+      const p = at(35000);
+      u.setOrbit(p.x, p.z, 12000);
     } else if (role === 'AEW') {
       const p = at(95000);
       u.setOrbit(p.x, p.z, 26000);
@@ -942,6 +954,23 @@ export class World {
    * modex that increments.
    */
   _callsign(parent, type, ld) {
+    // The other side's aircraft are called what the plot would call them: FLANKER 3, HELIX 1.
+    if (parent.side !== SIDE.BLUE) {
+      const p = platform(type);
+      // A reporting name loses its suffix (Flanker-D is a FLANKER); a designation keeps its hyphen (J-35).
+      const word = (p?.nato ? p.nato.split(/[\s-]/)[0] : ((p && p.display) || type).split(/\s/)[0]).toUpperCase();
+      this._redAir = this._redAir || {};
+      // Counted from what is already in the world the first time, so a loaded watch carries on
+      // from FLANKER 7 rather than starting a second FLANKER 1.
+      if (this._redAir[word] === undefined) {
+        this._redAir[word] = this.units.reduce((m, x) => {
+          const k = x.side === parent.side && x.isAir && x.name?.startsWith(word + ' ') ? parseInt(x.name.slice(word.length + 1), 10) : 0;
+          return Math.max(m, k || 0);
+        }, 0);
+      }
+      const n = (this._redAir[word] = this._redAir[word] + 1);
+      return `${word} ${n}`;
+    }
     const stem = type === 'MH60R' ? 'SABRE'
       : type === 'AEW_E2D' ? 'WALLBANGER'
         : ld && ld.role === 'CAP' ? 'VICTORY'

@@ -1,4 +1,5 @@
 import { loadout, defaultLoadout, loadoutsFor, AIR_ROLE } from './airwing.db.js';
+import { PLATFORMS } from './platforms.db.js';
 
 /**
  * A flight deck.
@@ -121,6 +122,27 @@ export class FlightDeck {
 
   types() {
     return [...new Set(this.frames.map(f => f.type))];
+  }
+
+  /**
+   * Which airframe and which fit this deck flies for each job, from what is in the hangar:
+   * { CAP, STRIKE, AEW, ASW }, each { type, ld } or null. Air defence goes to a type that has no
+   * anti-ship fit where the wing has one (a Su-33 beside the MiG-29Ks, a J-35 beside the J-15Ts),
+   * so the strike airframes are not used up holding a patrol line.
+   */
+  jobs() {
+    const out = { CAP: null, STRIKE: null, AEW: null, ASW: null };
+    const types = this.types();
+    const fits = new Map(types.map(t => [t, loadoutsFor(t)]));
+    const pure = types.filter(t => !fits.get(t).some(l => l.role === 'STRIKE'));
+    for (const role of Object.keys(out)) {
+      const order = role === 'CAP' ? [...pure, ...types] : types;
+      for (const t of order) {
+        const l = fits.get(t).find(x => x.role === role);
+        if (l) { out[role] = { type: t, ld: l.id }; break; }
+      }
+    }
+    return out;
   }
 
   // ── orders ────────────────────────────────────────────────────────────────
@@ -299,7 +321,11 @@ export class FlightDeck {
   }
 
   _typeName(type) {
-    return ({ FA18E: 'Hornet', AEW_E2D: 'Hawkeye', MH60R: 'Seahawk' })[type] || type;
+    const known = ({ FA18E: 'Hornet', AEW_E2D: 'Hawkeye', MH60R: 'Seahawk' })[type];
+    if (known) return known;
+    // Anything else by the name the plot would give it: Flanker, Helix, KJ-600.
+    const p = PLATFORMS[type];
+    return p ? (p.nato ? p.nato.split(/[\s-]/)[0] : p.display.split(/\s/)[0]) : type;
   }
 
   _note(text) {

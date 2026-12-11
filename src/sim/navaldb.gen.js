@@ -7218,7 +7218,7 @@ export const GEN_PLATFORMS = {
     "loadouts": [
       {
         "id": "CAP",
-        "name": "Deck-launched patrol (reduced load)",
+        "name": "Deck-launched patrol",
         "role": "CAP",
         "prep": 300,
         "cooldown": 420,
@@ -11840,7 +11840,7 @@ export const GEN_PLATFORMS = {
     "loadouts": [
       {
         "id": "CAP",
-        "name": "Fleet air defence (ski-jump launch, as seen)",
+        "name": "Fleet air defence",
         "role": "CAP",
         "prep": 300,
         "cooldown": 420,
@@ -11860,7 +11860,7 @@ export const GEN_PLATFORMS = {
       },
       {
         "id": "STRIKE",
-        "name": "Anti-ship strike (ski-jump launch)",
+        "name": "Anti-ship strike",
         "role": "STRIKE",
         "prep": 1800,
         "cooldown": 900,
@@ -11986,7 +11986,7 @@ export const GEN_PLATFORMS = {
       },
       {
         "id": "STRIKE",
-        "name": "Heavy anti-ship strike (catapult launch from Fujian)",
+        "name": "Heavy anti-ship strike",
         "role": "STRIKE",
         "prep": 1800,
         "cooldown": 900,
@@ -12079,7 +12079,7 @@ export const GEN_PLATFORMS = {
     "loadouts": [
       {
         "id": "CAP",
-        "name": "Low-observable counter-air (internal only)",
+        "name": "Low-observable counter-air",
         "role": "CAP",
         "prep": 300,
         "cooldown": 420,
@@ -16052,6 +16052,12 @@ export const GEN_PLATFORMS = {
 };
 
 export const GEN_HULL_NAMES = {
+  "RU_CV_KUZNETSOV": [
+    [
+      "ADMIRAL KUZNETSOV",
+      "063"
+    ]
+  ],
   "RU_CGN_KIROV": [
     [
       "PYOTR VELIKIY",

@@ -24,6 +24,8 @@
  * and the ship is out of LRASM whatever the airframes are doing.
  */
 
+import { PLATFORMS } from './platforms.db.js';
+
 /** Mission a loadout is flown for. Drives the tasking the player is offered. */
 export const AIR_ROLE = {
   CAP: 'CAP',           // combat air patrol — hold a station, kill what comes
@@ -93,13 +95,25 @@ export const LOADOUTS = {
   },
 };
 
+/*
+ * The other navies' deck fits are not written here. They come from the sourced database with the
+ * airframe (`loadouts` on the class, built by scripts/navaldb-build.mjs from each aircraft's
+ * published load-outs), on the same clock as the fits above, so a Flanker and a Hornet are armed
+ * by the same rules and only the weapons differ.
+ */
+function fitsOf(type) {
+  if (LOADOUTS[type]) return LOADOUTS[type];
+  const list = PLATFORMS[type]?.loadouts;
+  return list ? Object.fromEntries(list.map(l => [l.id, l])) : {};
+}
+
 /** Every loadout defined for a type, as an array. */
 export function loadoutsFor(type) {
-  return Object.values(LOADOUTS[type] || {});
+  return Object.values(fitsOf(type));
 }
 
 export function loadout(type, id) {
-  return (LOADOUTS[type] || {})[id] || null;
+  return fitsOf(type)[id] || null;
 }
 
 /** The loadout a type is flown with when nobody has said otherwise. */

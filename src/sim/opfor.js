@@ -40,7 +40,7 @@ export const OPFOR = {
     },
     // What the pre-mission editor offers, in the order it offers it.
     surface: [
-      'RU_CGN_KIROV', 'RU_CG_SLAVA', 'RU_DDG_SOVREMENNY', 'RU_DDG_UDALOY', 'RU_DDG_UDALOY_MOD',
+      'RU_CGN_KIROV', 'RU_CG_SLAVA', 'RU_CV_KUZNETSOV', 'RU_DDG_SOVREMENNY', 'RU_DDG_UDALOY', 'RU_DDG_UDALOY_MOD',
       'RU_FFG_GORSHKOV', 'RU_FFG_GRIGOROVICH', 'RU_FSG_STEREGUSHCHIY', 'RU_FSG_GREMYASHCHIY',
       'RU_FSG_BUYANM', 'RU_FSG_KARAKURT',
     ],
@@ -64,7 +64,7 @@ export const OPFOR = {
       SUB: 'CN_SSN_093A', MPA: 'CN_MPA_KQ200', BOMBER: 'CN_BMR_H6J',
     },
     surface: [
-      'CN_CG_055', 'CN_DDG_052D', 'CN_DDG_052C', 'CN_DDG_SOVREMENNY',
+      'CN_CG_055', 'CN_CV_FUJIAN', 'CN_CV_SHANDONG', 'CN_CV_LIAONING', 'CN_DDG_052D', 'CN_DDG_052C', 'CN_DDG_SOVREMENNY',
       'CN_FFG_054B', 'CN_FFG_054A', 'CN_FSG_056A', 'CN_PCG_022',
     ],
     subs: ['CN_SSN_093A', 'CN_SSGN_093B', 'CN_SSP_039A', 'CN_SSK_KILO'],
@@ -125,7 +125,9 @@ export function lexicon(nation, red = null) {
   const o = opfor(nation);
   const sagUnits = red?.sag?.units || [];
   // The flagship is the biggest hull in the group; failing that, the role default.
-  const lead = sagUnits.map(u => u.cls).filter(has)
+  const carrier = (c) => PLATFORMS[c].flightDeck?.spots > 1;
+  const pool = sagUnits.map(u => u.cls).filter(has);
+  const lead = (pool.some(c => !carrier(c)) ? pool.filter(c => !carrier(c)) : pool)
     .sort((a, b) => (PLATFORMS[b].displacement || 0) - (PLATFORMS[a].displacement || 0))[0] || o.roles.LEAD;
   const sub = red?.subCls || o.roles.SUB;
   const mpa = red?.mpaCls || o.roles.MPA;

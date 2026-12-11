@@ -53,7 +53,7 @@ function saveUnit(u) {
     fuel: u.fuel, depthOrdered: u.depthOrdered, speedOrder: u.speedOrder ?? null,
     homeBase: u.homeBase ? u.homeBase.id : null,
     airRole: u.airRole, loadoutId: u.loadoutId,
-    rtb: !!u.rtb, flagship: !!u.flagship, hvu: !!u.hvu, neutral: !!u.neutral,
+    rtb: !!u.rtb, redRtb: !!u._rtb, committed: !!u._committed, flagship: !!u.flagship, hvu: !!u.hvu, neutral: !!u.neutral,
     lane: u.lane, radiating: !!u.radiating,
     strikeTrack: u.strikeTrack ? u.strikeTrack.id : null,
     // A strike aircraft holding for its package, and a rescue helicopter's time on scene.
@@ -92,6 +92,8 @@ function applyUnit(u, s, byId, trackById) {
   u.homeBase = s.homeBase ? byId.get(s.homeBase) || null : null;
   u.airRole = s.airRole; u.loadoutId = s.loadoutId;
   u.rtb = s.rtb; u.flagship = s.flagship; u.lane = s.lane;
+  // The opposing commander's aircraft: going home, and already sent at a target.
+  u._rtb = !!s.redRtb; u._committed = !!s.committed;
   u.strikeTrack = s.strikeTrack ? trackById.get(s.strikeTrack) || null : null;
   u._holdSince = s.holdSince ?? null; u._holding = !!s.holding; u._sarHomeAt = s.sarHomeAt ?? null;
   u._shoulderUntil = s.shoulderUntil ?? null; u._sarUntil = s.sarUntil ?? null; u._prosecuting = s.prosecuting ?? null; u._rasUntil = s.rasUntil ?? null;
