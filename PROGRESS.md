@@ -480,3 +480,32 @@ Round 20 went to main as pull request 3. Its log ended with fifteen classes "sti
 - Nothing was compared with a photograph or a plan, so proportions are plausible, not measured.
 - Small dark-metal tops (windlasses, the submarines' hatch discs, the Grisha's torpedo tubes) still glint white from above in direct sun. That is how the renderer treats the material and was left alone.
 - The Type 022's camouflage is still a saturated blue on the sunlit side, though darker than it was.
+
+### 2026-12-11, midday — the view under water
+
+Asked for by the owner: zooming in on a submarine showed nothing. The sea surface is opaque, the chase camera stopped 3.5 m above it, and a boat was drawn at a third of her depth and not at all below 55 m. The camera now goes under with her.
+
+**What the player does**
+- Follow one of your submarines (double-click, the roster, or F) and zoom in. Inside 520 m, if she is deeper than 9 m, the camera plunges through the surface in about a second and orbits her at her true depth. Zoom out past 640 m, or pan away, and it comes back up.
+- Zooming the plot in over one of your own submerged boats does the same: there is only water to look at from the plot, so the zoom takes the chase camera. Only a zoom in triggers it, so panning away is not fought.
+- Under water the drag can take the camera below the boat to look up at her against the surface. The sea is a ceiling: for a shallow boat the pitch is capped so the camera stays 3 m under, at the same distance.
+- The camera tag reads the boat's name and depth.
+
+**What is drawn** (`src/core/Underwater.js`)
+- Water is fog: everything fades into the water's colour, which is bright looking up and dark looking down, and dims and goes bluer with depth. Three things draw it and share one function so no seam shows: three.js's fog (its shader chunks are replaced once at import; the fog object is always on the scene with a density of zero in air, so no material is recompiled on a dive), the sea surface's own underside, and a backdrop sphere that stands in for the hidden sky and cloud.
+- The surface from below (`ocean.js`, the `uUnder` branch): refraction through the wave normals gives the bright window of sky overhead with the sun in it, and outside it a mirror of the dark water, broken up by the waves.
+- Sun shafts, strongest near the surface and gone by about 150 m or under cloud.
+- Drifting specks, so a boat under way is seen to move.
+- On the submarines' hulls only: water-coloured light from above and, near the surface, moving caustics. Without it a black hull is a hole in the frame. The sun and sky on everything else are dimmed with depth (`SkySystem.setWaterLight`).
+- She trims bow down going deeper and bow up coming shallow.
+- Land is hidden while under water. The inset view, which shares the scene but has its own camera in air, puts the scene back in air for its own render.
+
+**Not changed:** which submarines are drawn. An opposing boat deeper than 55 m is still never drawn, and the plot zoom only picks your own.
+
+**Checked:** in the browser on NORTH ANCHOR with the Virginia at 120 m, 60 m, 45 m, 32 m, 24 m and 20 m; from the side, from above, from below looking up into the sun; the plunge from the chase camera frame by frame; the wheel zoom from the plot at 4000 m down and back out; at night; the inset's stage and unstage (fog, backdrop, sky and sun intensity all restored); a surface ship from the usual angle, unchanged. `validateShaders` empty throughout.
+
+**Not done**
+- The overcast and heavy-sea looks from below were set but the weather eases too slowly to have been seen in the test.
+- Surface ships seen from below get the haze but not the caustics; wakes and foam are not drawn on the underside of the surface.
+- The moment of crossing the surface is a cut between the two looks, a few frames long. There is no splash or waterline.
+- At night the view is very dark: a silhouette and little else.
