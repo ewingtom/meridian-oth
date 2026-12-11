@@ -1023,7 +1023,7 @@ export class UnitView {
             // out to a plastic model under sky irradiance.
             if (u.neutral) c.color.setHex(hullHue);
             else { c.color.setHex(0x8b939a); c.color.lerp(tint, 0.72); }
-            set(null, 0.63, 0.055, 0.48);              // see sky.js: fill comes from the neutral hemisphere, not the blue probe
+            set(null, 0.63, 0.055, 1.0);
             if (micro?.normalMap && !c.normalMap) {
               c.normalMap = micro.normalMap;
               c.normalScale = new THREE.Vector2(0.5, 0.5);
@@ -1396,6 +1396,20 @@ float shSeam(float x, float period, float width) {
   gSalt = clamp(salt * 2.0, 0.0, 0.5);
   diffuseColor.rgb = c;
 }`)
+          // The sky probe's diffuse light is blue, and on grey paint in shade it
+          // is nearly the only light there is: a shaded deckhouse came out
+          // cobalt above a neutral hull. (envMapIntensity cannot fix it: since
+          // three r163 it is ignored for scene.environment.) Paint takes the
+          // probe's brightness and a quarter of its colour.
+          .replace('#include <lights_fragment_maps>', `#include <lights_fragment_maps>
+#if defined( RE_IndirectDiffuse )
+  iblIrradiance = mix(iblIrradiance, vec3(dot(iblIrradiance, vec3(0.2126, 0.7152, 0.0722))) * vec3(0.97, 1.0, 1.03), 0.75 * uSurfHull);
+#endif
+#if defined( RE_IndirectSpecular )
+  // The same for the sheen: matte paint at a grazing angle mirrors the zenith,
+  // and that was most of the blue.
+  radiance = mix(radiance, vec3(dot(radiance, vec3(0.2126, 0.7152, 0.0722))) * vec3(0.97, 1.0, 1.03), 0.75 * uSurfHull);
+#endif`)
           .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
 {
   vec3 P = vObjPos;
