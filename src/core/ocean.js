@@ -532,7 +532,7 @@ void main() {
     // computed properly instead of by difference.
     if (dSwell > 0.01) {
       vec2 rp = vWorldPos.xz * 0.055 + uTime * 0.030;
-      grad += fbmd(rp).yz * (-0.55) * dSwell;
+      grad += fbmd(rp).yz * (-0.46) * dSwell;
     }
     if (dSwell2 > 0.01) {
       vec2 rp2 = vWorldPos.xz * 0.155 - uTime * 0.055;
@@ -540,11 +540,17 @@ void main() {
     }
     if (dChop > 0.01) {
       vec2 rpChop = vWorldPos.xz * 0.62 + uTime * 0.13;
-      grad += fbmd(rpChop).yz * (-0.16) * 0.6 * dChop;
+      grad += fbmd(rpChop).yz * (-0.30) * dChop;
+      // A second chop octave between the wind chop and the capillaries. Without
+      // it there was nothing between 1.6 m and 0.35 m wavelengths, and the sea
+      // within a ship's length of the camera reflected the sky as long smooth
+      // smears: silk, not water.
+      vec2 rpChop2 = vWorldPos.xz * 1.37 - uTime * 0.21 + 17.0;
+      grad += fbmd(rpChop2).yz * (-0.24) * dChop * dChop;
     }
     if (dCap > 0.01) {
       vec2 rpCap = vWorldPos.xz * 2.9 + uTime * 0.42;
-      grad += noised(rpCap).yz * (-0.04) * 0.42 * dCap;
+      grad += noised(rpCap).yz * (-0.085) * dCap;
     }
     // Rain stipple — thousands of tiny impact rings when the weather closes in.
     if (uRain > 0.01 && dCap > 0.01) {
@@ -655,6 +661,9 @@ void main() {
     nRefl   = fbm(vWorldPos.xz * 0.09 + uTime * 0.13);
   }
   float wakeTrough = 0.0;
+  // How FRESH the wake under this fragment is: one in the boil right behind
+  // the screws, falling to zero a few ship lengths astern.
+  float wakeFresh = 0.0;
   float nearShipMax = 0.0;
   vec3 hullRefl = vec3(0.0);
   float hullReflW = 0.0;
@@ -835,7 +844,7 @@ void main() {
       // Crest masks: the tops of the transverse and divergent trains.
       float transC = smoothstep(0.25, 0.95, sin(kw * aft) * 0.5 + 0.5);
       float dph = kw * (aft * 0.88 + side * 0.52);
-      float armBandF = smoothstep(0.30, 0.0, abs(side / max(2.0, envelope) - 0.86));
+      float armBandF = smoothstep(0.19, 0.0, abs(side / max(2.0, envelope) - 0.86));
       float divgC = smoothstep(0.30, 0.95, sin(dph) * 0.5 + 0.5);
 
       // The prop-wash lane: a narrow, turbulent, persistent trench of aerated
@@ -858,8 +867,14 @@ void main() {
         * (1.0 - waterlineRing) * 0.85;
       float wakeAge = 1.0;   // the Kelvin terms carry their own decay now
       float breakup = lace * streak * (0.45 + 0.55 * sin(along * 0.12 + uTime * 1.1 + side * 0.08));
-      float f = (sternLane * 1.9 + kelvinArm * 1.35 + moundFoam) * spd * wakeAge;
-      f *= 0.4 + 0.6 * breakup;
+      // The arms are thin lines of breaking crests; the lane astern is the wake.
+      // They were drawn at the same weight and width, so a ship trailed a milky
+      // V of two equal smears. The lane now carries the white and the arms are
+      // a hint, which is what a photograph of any warship at speed shows.
+      float fresh = sternLane * exp(-aft / (halfLen * 4.5)) * min(1.0, spd * 1.6);
+      wakeFresh = max(wakeFresh, fresh);
+      float f = (sternLane * (1.5 + fresh * 1.6) + kelvinArm * 0.8 + moundFoam) * spd * wakeAge;
+      f *= mix(0.4 + 0.6 * breakup, 0.75 + 0.25 * nChurn, fresh);
       f *= (1.0 - besideHull) * (1.0 - waterlineRing * 0.98);
       hullFoam = max(hullFoam, f);
 
@@ -1009,7 +1024,10 @@ void main() {
   // function was put back, and a gale came out as hard blocky patches of blown
   // highlight. Pulled back, with softer thresholds so the value-noise lattice
   // underneath cannot draw its own grid at high contrast.
-  float breakLimit = mix(0.95, 0.32, clamp((uWaveAmp - 0.10) / 0.90, 0.0, 1.0));
+  // Fourth pass: a Douglas 3 (twelve knots of wind) measured clean, and a real
+  // one is already flecked with the odd white horse. Reaching the low limit a
+  // little sooner puts scattered caps on a moderate sea; a calm stays clean.
+  float breakLimit = mix(0.95, 0.32, clamp((uWaveAmp - 0.10) / 0.68, 0.0, 1.0));
   float crest = smoothstep(breakLimit, breakLimit + 0.30, vFoamFactor);
 
   // DETAIL BY DISTANCE.
@@ -1082,7 +1100,10 @@ void main() {
       * (0.55 + 0.45 * fbm(vWorldPos.xz * 0.9 + uTime * 0.4));
     bowBreak = 0.55 + 0.45 * fbm(vWorldPos.xz * 0.6 + uTime * 0.55);
   }
-  float wakeMask = clamp(hullFoam * wakeBreak, 0.0, 1.0);
+  // The boil behind the screws is not dissolved by the coarse breakup: it is a
+  // continuous sheet of white water, cut only by fine cells of darker upwelling.
+  float churnCells = 0.62 + 0.38 * smoothstep(0.30, 0.62, nChurn);
+  float wakeMask = clamp(hullFoam * mix(wakeBreak, churnCells, wakeFresh), 0.0, 1.0);
   // The collar is freshly entrained air right against the plating, so it is the
   // brightest white in the frame and it does NOT get the bow wave's breakup —
   // it is continuous by nature.
@@ -1194,7 +1215,12 @@ void main() {
   base *= (1.0 - wetBand * 0.35);
   base = mix(base, uDeepColor * 0.72, clamp(wakeTrough * 0.7 + (1.0 - contactKill) * 0.18, 0.0, 0.5));
   float hullGate = (1.0 - besideHullMax * 0.5) * (1.0 - waterlineMax * 0.45);
-  base = mix(base, wakeTint, clamp(wakeMask, 0.0, 1.0) * 0.55 * hullGate);
+  // A wake ages. Fresh it is white; a few lengths astern the big bubbles have
+  // gone and what is left is a pale green-blue lane of fine aerated water that
+  // lingers for minutes. One flat grey-white for the whole length is what made
+  // it a painted stripe.
+  vec3 wakeCol = mix(vec3(0.44, 0.60, 0.63), vec3(0.90, 0.94, 0.95), smoothstep(0.0, 0.55, wakeFresh));
+  base = mix(base, wakeCol, clamp(wakeMask, 0.0, 1.0) * mix(0.50, 0.92, wakeFresh) * hullGate);
   // Shoaling water: less of the deep body colour, more scattered green, and it
   // gets brighter because the bottom is close enough to bounce light back.
   base = mix(base, mix(base, vec3(0.17, 0.42, 0.44), 0.66) * 1.14, shallow * 0.70);
@@ -1571,8 +1597,11 @@ export class OceanField {
       uSunColor: { value: new THREE.Color(0xfff0d8) },
       uLightScale: { value: 1.0 },
       uEnvMap: { value: null },
-      uDeepColor: { value: new THREE.Color(0x123a55) },
-      uShallowColor: { value: new THREE.Color(0x1d5878) },
+      // Slate, not cyan. The old pair (0x123a55 / 0x1d5878) put a tropical
+      // lagoon under a sub-arctic task force; open ocean at this latitude is a
+      // dark steel blue that takes most of its colour from the sky.
+      uDeepColor: { value: new THREE.Color(0x0c2636) },
+      uShallowColor: { value: new THREE.Color(0x1a4254) },
       uFogColor: { value: new THREE.Color(0xa8bcc8) },
       uFogDensity: { value: 0.00095 },
       uWaveAmp: { value: 1.0 },
