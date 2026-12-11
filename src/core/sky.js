@@ -71,7 +71,7 @@ export class SkySystem {
     // nearly black. At 0x14202a an aircraft's underside got essentially no light
     // at all and a P-8 crossing overhead rendered as a black cut-out; the whole
     // point of the lower hemisphere term is the bounce off the water.
-    this.hemiLight = new THREE.HemisphereLight(0x8fb4d2, 0x24405c, 0.62);
+    this.hemiLight = new THREE.HemisphereLight(0xa9b6c2, 0x24405c, 0.62);
     scene.add(this.hemiLight);
 
     /*
