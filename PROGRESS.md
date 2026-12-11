@@ -605,3 +605,17 @@ Asked: "put a carrier in one of the missions, try to solve the errors you've hig
 - In a 90-minute test the Ka-27 held a Virginia at track quality 6 for an hour but never dropped: the track stayed UNKNOWN, and the torpedo reflex needs HOSTILE. Identification was left alone.
 - The follow camera does not climb to a fighter at 12,000 m, so CAP fighters could not be photographed.
 - The save still drops faded tracks of rounds that have already died. They draw no random numbers and change nothing.
+
+### 2026-12-11, night — the fighters, the follow camera, and what was left
+
+Asked: "ok fix the errors please". This is about the three items under "Found, not changed" in the entry above.
+
+- **Fighters were drawn as Hornets.** Now fixed with procedural airframes:
+  - Flanker family: Su-30SM, Su-33, Su-35S, J-11BH, J-15, J-15T, J-16. Canards on the naval and multirole versions.
+  - Fulcrum: MiG-29K.
+  - Stealth fighter: J-35, and the J-20 with canards.
+  - Captures are in `.review/shots/ftr_*`.
+  - Making them showed that `mirror()` flipped a panel's shape but not its position. Any panel set outboard of the centreline had its twin inside the fuselage, so the new fighters, and the Backfire's stand-in model, had one wing. Fixed.
+- **The follow camera "could not find a fighter at altitude".** Altitude was not the cause: the camera eased its aim toward the unit and trailed it by speed / 5, which is 64 m behind a fighter at cruise. It now locks onto the unit and eases out only the offset left from switching to it.
+- **Not changed:** the helicopter holding a submarine without dropping on it. The torpedo needs the contact identified HOSTILE, and identification is being left alone.
+- **Still on the Hornet model:** the land-based strike types (Su-34, Su-24M, JH-7A), the MiG-31 and the J-10.

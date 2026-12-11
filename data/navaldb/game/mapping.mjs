@@ -399,11 +399,11 @@ plat('RU_BMR_TU95MS', 'BOMBER', 'aircraft_bear');
 plat('RU_BMR_TU160', 'BOMBER', 'aircraft_backfire');
 plat('RU_STK_SU34', 'STRIKE', 'aircraft_fa18', { strike: true, loadout: 'ASUW_KH31' });
 plat('RU_STK_SU24M', 'STRIKE', 'aircraft_fa18', { strike: true, loadout: 'ASUW_KH31' });
-plat('RU_FTR_SU30SM', 'FIGHTER', 'aircraft_fa18', { strike: true, loadout: 'ASUW' });
-plat('RU_FTR_SU35S', 'FIGHTER', 'aircraft_fa18', { strike: true, loadout: 'ASUW_KH35' });
-plat('RU_FTR_SU33', 'FIGHTER', 'aircraft_fa18', { loadout: 'CAP',
+plat('RU_FTR_SU30SM', 'FIGHTER', 'aircraft_flanker_canard', { strike: true, loadout: 'ASUW' });
+plat('RU_FTR_SU35S', 'FIGHTER', 'aircraft_flanker', { strike: true, loadout: 'ASUW_KH35' });
+plat('RU_FTR_SU33', 'FIGHTER', 'aircraft_flanker_canard', { loadout: 'CAP',
   deckLoads: [{ load: 'CAP_LIGHT' }] });
-plat('RU_FTR_MIG29K', 'FIGHTER', 'aircraft_fa18', { strike: true, loadout: 'ASUW_KH35',
+plat('RU_FTR_MIG29K', 'FIGHTER', 'aircraft_fulcrum', { strike: true, loadout: 'ASUW_KH35',
   deckLoads: [{ load: 'CAP' }, { load: 'ASUW_KH35', trim: { RU_ASM_KH35: 2 },
     trimWhy: 'four is the stated maximum; the entry itself says a deck-launched load is more likely two missiles plus tanks' }] });
 plat('RU_FTR_MIG31', 'FIGHTER', 'aircraft_fa18', { loadout: 'INTERCEPT_BM' });
@@ -502,12 +502,12 @@ plat('CN_BMR_H6J', 'BOMBER', 'aircraft_backfire');
 plat('CN_BMR_H6K', 'BOMBER', 'aircraft_backfire');
 plat('CN_BMR_H6N', 'BOMBER', 'aircraft_backfire');
 plat('CN_STK_JH7A', 'STRIKE', 'aircraft_fa18', { strike: true });
-plat('CN_FTR_J16', 'FIGHTER', 'aircraft_fa18', { strike: true });
-plat('CN_FTR_J15', 'FIGHTER', 'aircraft_fa18', { strike: true, deckLoads: [{ load: 'CAP' }, { load: 'ASUW' }] });
-plat('CN_FTR_J15T', 'FIGHTER', 'aircraft_fa18', { strike: true, deckLoads: [{ load: 'CAP' }, { load: 'ASUW_HEAVY' }] });
-plat('CN_FTR_J35', 'FIGHTER', 'aircraft_fa18', { deckLoads: [{ load: 'STEALTH_CAP' }] });
-plat('CN_FTR_J20', 'FIGHTER', 'aircraft_fa18');
-plat('CN_FTR_J11BH', 'FIGHTER', 'aircraft_fa18');
+plat('CN_FTR_J16', 'FIGHTER', 'aircraft_flanker', { strike: true });
+plat('CN_FTR_J15', 'FIGHTER', 'aircraft_flanker_canard', { strike: true, deckLoads: [{ load: 'CAP' }, { load: 'ASUW' }] });
+plat('CN_FTR_J15T', 'FIGHTER', 'aircraft_flanker_canard', { strike: true, deckLoads: [{ load: 'CAP' }, { load: 'ASUW_HEAVY' }] });
+plat('CN_FTR_J35', 'FIGHTER', 'aircraft_j35', { deckLoads: [{ load: 'STEALTH_CAP' }] });
+plat('CN_FTR_J20', 'FIGHTER', 'aircraft_j20');
+plat('CN_FTR_J11BH', 'FIGHTER', 'aircraft_flanker');
 plat('CN_FTR_J10', 'FIGHTER', 'aircraft_fa18');
 plat('CN_AEW_KJ500', 'AEW', 'aircraft_e2d', { relay: true });
 plat('CN_AEW_KJ600', 'AEW', 'aircraft_e2d', { relay: true,

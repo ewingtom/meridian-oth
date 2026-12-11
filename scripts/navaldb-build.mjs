@@ -235,6 +235,13 @@ function deriveWeapon(id, m) {
   }
 
   if (m.vls) w.vls = true;
+  // Its size, for drawing it. Every anti-ship round used to be one airframe at one of two scales,
+  // so a 12-metre Bazalt and a 4.6-metre Harpoon looked like the same missile.
+  if (cat === 'ASM' || cat === 'SAM') {
+    const L = val(e?.length_m), D = val(e?.diameter_m);
+    if (L != null) w.length = rep.src('length', round(L, 2), 'length_m', e.length_m);
+    if (D != null) w.diameter = rep.src('diameter', round(D, 3), 'diameter_m', e.diameter_m);
+  }
   // Explicit design choices override whatever was derived, and say why.
   for (const [k, v] of Object.entries(set)) {
     if (k === 'range' && w.range === v) continue;

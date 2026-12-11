@@ -149,7 +149,11 @@ export class OrdnanceSystem {
     for (const o of w.weapons) {
       if (!o.alive) continue;
       o.age += dt;
+      // The flight-path angle it actually flew this step, for drawing its attitude (read by the view
+      // only; nothing in the simulation steers by it).
+      const x0 = o.x, z0 = o.z, a0 = o.alt;
       if (o.phase === 'VLAUNCH' && this._vlaunch(o, dt)) {
+        o.fpa = o.vPitch;
         o.trail.push({ x: o.x, z: o.z, y: o.alt, t: now });
         if (o.trail.length > 260) o.trail.shift();
         continue;
@@ -161,6 +165,8 @@ export class OrdnanceSystem {
         case 'DECOY': this._decoy(o, dt, now); break;
         default: this._asm(o, dt, now); break;
       }
+      const run = Math.hypot(o.x - x0, o.z - z0);
+      if (run + Math.abs(o.alt - a0) > 1e-6) o.fpa = Math.atan2(o.alt - a0, run);
       if (o.alive) {
         o.trail.push({ x: o.x, z: o.z, y: o.alt, t: now });
         if (o.trail.length > 260) o.trail.shift();
@@ -198,7 +204,26 @@ export class OrdnanceSystem {
     o.vSpd = Math.min(vMax, o.vSpd + accel * dt);
     const k = clamp((o.vlt - tipStart) / tipDur, 0, 1);
     const ease = k * k * (3 - 2 * k);
-    o.vPitch = (Math.PI / 2) * (1 - ease);
+    /*
+     * Tip over onto the angle the next phase will fly, not onto the horizontal.
+     *
+     * It used to end every launch dead level, and the next phase then started at whatever angle
+     * its own climb gave: an anti-ship round levelled out at the top of its cell climb and pitched
+     * back up as its booster took over (to 68 degrees, for a lofted one), and an interceptor levelled
+     * and then jumped to 55 degrees toward a high target. It read as a sawtooth. The angle is the
+     * booster's climb for an anti-ship round and the line to the target's height for an interceptor,
+     * each against the speed it will hand over.
+     */
+    let end;
+    if (sam) {
+      const t = o.truth;
+      const dy = t && t.alive ? (t.alt ?? 0) - o.alt : 0;
+      end = Math.atan2(clamp(dy, -700, 700), vMax);
+    } else {
+      end = Math.atan2(o.lofted ? 320 : 40, vMax);
+    }
+    end = clamp(end, -0.35, 1.35);
+    o.vPitch = Math.PI / 2 - (Math.PI / 2 - end) * ease;
 
     const hs = o.vSpd * Math.cos(o.vPitch);
     o.alt += o.vSpd * Math.sin(o.vPitch) * dt;
@@ -209,7 +234,8 @@ export class OrdnanceSystem {
 
     if (k >= 1) {
       o.phase = sam ? 'INTERCEPT' : 'BOOST';
-      o.speed = Math.max(hs, 60);
+      // The whole speed, not just its level part: the next phase flies its climb on top of it.
+      o.speed = Math.max(o.vSpd, 60);
       return false;
     }
     return true;
