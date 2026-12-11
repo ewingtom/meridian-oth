@@ -439,7 +439,26 @@ export class CameraDirector {
   }
 
   _updateOrbit(dt, k, ocean, elapsed) {
-    this.focus.lerp(this.focusTarget, this.mode === CAM.FOLLOW ? clamp(dt * 5, 0, 1) : k);
+    if (this.mode === CAM.FOLLOW) {
+      /*
+       * Lock onto the unit and ease out only the offset left over from switching to it.
+       *
+       * This used to lerp the focus toward the unit's position every frame, which trails a moving
+       * target by its speed / 5: nothing on a ship, but 64 m behind a fighter at cruise, so a jet
+       * followed from close range sat off the edge of the frame (it looked as if the follow camera
+       * could not find aircraft at altitude). The switch is still a smooth glide; the tracking is not.
+       */
+      if (this._followRef !== this.followUnit) {
+        this._followRef = this.followUnit;
+        this._followOff = { x: this.focus.x - this.focusTarget.x, y: this.focus.y - this.focusTarget.y };
+      }
+      const e = 1 - clamp(dt * 5, 0, 1);
+      this._followOff.x *= e; this._followOff.y *= e;
+      this.focus.set(this.focusTarget.x + this._followOff.x, this.focusTarget.y + this._followOff.y);
+    } else {
+      this._followRef = null;
+      this.focus.lerp(this.focusTarget, k);
+    }
     this.dist += (this.distTarget - this.dist) * clamp(dt * 6, 0, 1);
     this.yaw += angDiff(this.yaw, this.yawTarget) * k;
 
