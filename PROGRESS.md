@@ -619,3 +619,65 @@ Asked: "ok fix the errors please". This is about the three items under "Found, n
 - **The follow camera "could not find a fighter at altitude".** Altitude was not the cause: the camera eased its aim toward the unit and trailed it by speed / 5, which is 64 m behind a fighter at cruise. It now locks onto the unit and eases out only the offset left from switching to it.
 - **Not changed:** the helicopter holding a submarine without dropping on it. The torpedo needs the contact identified HOSTILE, and identification is being left alone.
 - **Still on the Hornet model:** the land-based strike types (Su-34, Su-24M, JH-7A), the MiG-31 and the J-10.
+
+### 2026-12-11, missiles
+
+Asked: "double check on how missiles are rendered as well, I want to make sure you can see the right ones launching upward from the ship and then angling properly". Merged as PR #10.
+
+- **Wrong size.** Every anti-ship round was the same airframe at one of two scales, chosen by warhead weight. Each round is now sized from its published length and diameter, which 60 of the 63 rounds have; the P-1000, YJ-20 and HHQ-9B still use the old guess. Surface-to-air rounds are sized the same way.
+- **Attitude was a guess.** After launch the nose followed how far the round climbed between frames, capped at 46°. The flight model now records the angle actually flown each step (`o.fpa`, read by the view only), and the nose eases onto it.
+- **Sawtooth at the top of the climb.** A vertical launch tipped over to dead level, then the next phase pitched it straight back up:
+  - an SM-6: level at 1.5 s, then 55° when it started steering for a high target;
+  - a lofted YJ-20: level, then 68°.
+
+  The tip-over now ends on the angle the next phase flies, and the handover keeps the whole speed. Measured afterwards, the SM-6 goes 90 → 79 → 70 → 55 → 45° and the YJ-18 goes 90 → 54 → 32 → 20 → 10°, with no jumps.
+- **Exhaust and smoke** were offset horizontally only, so during a vertical launch the plume sat beside the round. They now leave along the airframe's axis.
+- **Captures:**
+  - `.review/shots/sm6_*` and `sm6c_*`: an SM-6 from USS Sentinel;
+  - `asm_*`: a YJ-18 from Kunming, filmed with show-all on.
+
+  Both rise straight out of the cells and bend over at the top.
+- **Not a bug:** an enemy launch is not drawn until the player's picture holds the round (`shown()` in `main.js`). An enemy ship can fire unseen; that is fog of war.
+
+### 2026-12-11, missile designs
+
+Asked: "keep going with the aesthetic backlog, focus on the designs of the missiles at first".
+
+- `src/view/missiles.js` builds twenty families, each at the round's real length and diameter, nose to +Z. The airframe is built once per weapon and cloned for each round in a salvo, so clones share geometry and materials.
+  - **Anti-ship:**
+    - Harpoon-pattern skimmer;
+    - Tomahawk;
+    - faceted LRASM, and faceted NSM/JSM;
+    - Kalibr / YJ-18, with the narrower terminal dart;
+    - nose-ring ramjets: Oniks, and Granit/Vulkan;
+    - four-duct ramjets: Moskit, YJ-12, Kh-31;
+    - Termit / Malakhit;
+    - Zircon, with its ventral wedge inlet;
+    - the aeroballistic YJ-20 and Kinzhal;
+    - Kh-22 / Kh-32;
+    - anti-radiation rounds.
+  - **Interceptors:**
+    - Standard, with its long strakes;
+    - ESSM / 9M96;
+    - the bare S-300 / HHQ-9 tube;
+    - the Buk-pattern Shtil / HHQ-16;
+    - canard-steered short-range rounds;
+    - mid-wing air-to-air missiles;
+    - the R-77, with lattice tail fins.
+  - **Paint:**
+    - American rounds: white, with the yellow warhead and brown motor bands;
+    - Russian: grey-green, with a red band;
+    - Chinese: pale grey, with a dark radome.
+  - A shader adds section joints, seams and tonal drift to the skin.
+- **Boosters:** Tomahawk, Kalibr (with grid fins), Granit and SM-6 leave the launcher on their boosters. The view drops the booster when the motor burns out: at the end of the boost phase, or 5.5 s for an interceptor. The spent booster tumbles away under gravity, trailing a last wisp of smoke.
+- **Sizes not in the database, used for drawing only:**
+  - P-1000: the P-500 airframe;
+  - HHQ-9B: the HHQ-9's;
+  - NSM/JSM: an equivalent diameter for their faceted section;
+  - YJ-20: an estimate.
+- **The modelled glb** is kept for the skimmer family it was made for.
+- **Aircraft stores:** the Backfire carries Kh-32s and the Flanker family R-77s. The old generic `buildMissileMesh` is gone.
+- **Captures:**
+  - `.review/shots/gal_*`: all twenty families;
+  - `galN_*` and `galT_*`: nose and tail close-ups;
+  - `sm6b_*`: an SM-6 dropping its booster in flight.
