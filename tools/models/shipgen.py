@@ -36,7 +36,7 @@ MATS = {
     'Hull': (0.36, 0.39, 0.41), 'Super': (0.38, 0.41, 0.43),
     'Deck_NonSkid': (0.16, 0.18, 0.20), 'DeckRed': (0.33, 0.15, 0.11), 'DeckGreen': (0.17, 0.26, 0.20),
     'BootTop': (0.02, 0.02, 0.025), 'Keel_Antifoul': (0.34, 0.11, 0.08),
-    'Glass': (0.01, 0.015, 0.02), 'Radome': (0.74, 0.76, 0.78), 'ArrayFace': (0.2, 0.21, 0.22),
+    'Glass': (0.01, 0.015, 0.02), 'Radome': (0.74, 0.76, 0.78), 'Aircraft': (0.50, 0.53, 0.56), 'ArrayFace': (0.2, 0.21, 0.22),
     'VLS_Hatch': (0.13, 0.15, 0.17), 'DarkMetal': (0.2, 0.21, 0.22), 'FunnelBlack': (0.03, 0.03, 0.035),
     'Mark_White': (0.86, 0.86, 0.84), 'Mark_Red': (0.6, 0.08, 0.06), 'Mark_Yellow': (0.8, 0.62, 0.1),
     'SubHull': (0.035, 0.04, 0.045), 'SubRubber': (0.025, 0.028, 0.03),
@@ -920,7 +920,7 @@ class Ship:
         """A parked aircraft, low-poly: enough to read as a strike fighter or a helicopter from the masthead.
         style 'jet' (wings spread), 'jet_folded' (outer panels up), 'helo' (blades folded aft), 'e2' (rotodome)."""
         style = f.get('style', 'jet')
-        skin = f.get('mat', 'Radome')
+        skin = f.get('mat', 'Aircraft')
         if style == 'helo':
             self._slab(fr, [(-2.6, -1.05), (3.6, -1.05), (5.2, -0.45), (5.2, 0.45), (3.6, 1.05), (-2.6, 1.05)], 0.7, 2.7, skin)
             self._slab(fr, [(-9.6, -0.22), (-2.6, -0.5), (-2.6, 0.5), (-9.6, 0.22)], 1.7, 2.5, skin)
