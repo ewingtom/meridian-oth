@@ -338,6 +338,10 @@ button.act.danger:hover:not(:disabled) { background: rgba(255,95,86,0.26); color
 .ord-group:last-child { border-right: none; }
 .ord-group > .k { margin-bottom: 1px; }
 .ord-group .sel-sub { max-width: 260px; white-space: normal; line-height: 1.4; }
+/* The fuel block has no button row to give it a width, so it says so itself. */
+.ord-group.fuel { flex: 0 0 auto; min-width: 236px; }
+.ord-group.fuel .sel-sub { white-space: nowrap; max-width: none; }
+.ord-group.fuel .hbar { height: 3px; margin: 5px 0 4px; }
 .btn-row { display: flex; gap: 3px; }
 .btn-row button {
   font-family: var(--mono); font-size: 9.5px; letter-spacing: .05em;

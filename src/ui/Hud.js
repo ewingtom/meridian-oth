@@ -28,6 +28,12 @@ export const fmt = {
     if (m < 60) return `${m}:${String(s).padStart(2, '0')}`;
     return `${Math.floor(m / 60)}h${String(m % 60).padStart(2, '0')}`;
   },
+  /** Hours, minutes and seconds: for a figure the player should see counting down. */
+  hms(t) {
+    t = Math.max(0, Math.floor(t));
+    const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), sec = t % 60;
+    return `${h}:${String(m).padStart(2, '0')}:${String(sec).padStart(2, '0')}`;
+  },
   nm(m) { return `${(m / NM).toFixed(m < NM * 10 ? 1 : 0)} nm`; },
   kt(mps) { return `${Math.round(mps / KNOT)} kt`; },
   brg(rad) { return String(Math.round((((rad * 180) / Math.PI) + 360) % 360)).padStart(3, '0'); },
@@ -493,7 +499,7 @@ export class Hud {
       const nm = u.name;
       if (r.nm.textContent !== nm) r.nm.textContent = nm;
       const sub = `${u.hullNo || u.type} · ${u.alive ? `${Math.round(u.speedKts)}kt ${fmt.brg(u.heading)}°` : 'LOST'}`
-        + (u.isAir && u.alive ? ` · ${fmt.dur(u.fuel)} fuel` : '')
+        + (u.isAir && u.alive ? ` · ${fmt.hms(u.fuel)} fuel` : '')
         + (u.isSub && u.alive ? ` · ${Math.round(-u.alt)} m` : '')
         + (u.damage.fire > 0.15 ? ' · ⚠ FIRE' : '');
       if (r.sub.textContent !== sub) r.sub.textContent = sub;
@@ -785,6 +791,30 @@ export class Hud {
     }
   }
 
+  /** Refresh the selected aircraft's fuel block; see _orders. */
+  _fuelTick() {
+    const f = this._fuelLive;
+    if (!f) return;
+    const u = f.u;
+    if (!u.alive || !f.line.isConnected) { this._fuelLive = null; return; }
+    const frac = Math.max(0, Math.min(1, u.fuel / u.maxFuel));
+    // The same rule Unit.step burns by: one second of fuel a second at cruise
+    // or below, more above it.
+    const burn = 1 + Math.max(0, u.speed / u.cls.cruiseSpeed - 1) * 1.6;
+    const bingo = this.game.world.blueAuto?.bingoFor(u) ?? u.maxFuel * 0.2;
+    const w = `${(frac * 100).toFixed(1)}%`;
+    if (f.fill.style.width !== w) f.fill.style.width = w;
+    const cls = u.fuel < bingo ? 'crit' : u.fuel < bingo * 1.5 ? 'hurt' : '';
+    if (f.fill.className !== cls) f.fill.className = cls;
+    const line = `${fmt.hms(u.fuel / burn)} left · ${Math.round(frac * 100)}% · `
+      + (burn > 1.02 ? `burning ${burn.toFixed(1)}× cruise rate` : 'cruise burn');
+    if (f.line.textContent !== line) f.line.textContent = line;
+    const home = u.rtb ? 'Returning to base'
+      : u.fuel > bingo ? `Turns for home in about ${fmt.hms((u.fuel - bingo) / burn)} (bingo ${fmt.dur(bingo)})`
+        : 'At bingo fuel';
+    if (f.home.textContent !== home) f.home.textContent = home;
+  }
+
   // ── order bar ─────────────────────────────────────────────────────────────
   _orders() {
     const sel = this.game.selection.filter(u => u.alive);
@@ -801,6 +831,9 @@ export class Hud {
       return;
     }
     const u = sel[0];
+    // The fuel block counts down every tick; the rest of the panel is only
+    // rebuilt when an order or a state changes.
+    this._fuelTick();
     const sig = sel.map(x => `${x.id}${x.emcon}${x.ordered.roe}${Math.round(x.ordered.speed)}${Math.round(x.hp)}${JSON.stringify(Object.values(x.mags))}${x.dip ? 'D' : ''}`).join('|') + this.game.pendingOrder;
     $('orders-title').textContent = sel.length > 1 ? `${sel.length} UNITS SELECTED` : `${u.name} · ${u.cls.display}`;
     $('orders-sub').textContent = sel.length > 1 ? '' : `${u.hullNo || u.type} · ${Math.round((u.hp / u.maxHp) * 100)}% · ${u.crewLabel || ''}`;
@@ -841,6 +874,26 @@ export class Hud {
     gS.appendChild(rowS);
     gS.appendChild(el('div', 'sel-sub', `${Math.round(u.speedKts)} kt / ${Math.round(u.cls.maxSpeed / KNOT)} kt max`));
     body.appendChild(gS);
+
+    // Fuel. Aircraft burn it all the time, and it is why they leave: the roster
+    // gave it in hours and minutes, which at 1x does not change for a minute
+    // and read as a gauge that was stuck, and this panel did not show it at all.
+    this._fuelLive = null;
+    if (sel.length === 1 && u.isAir && u.maxFuel > 0) {
+      const gF = el('div', 'ord-group fuel');
+      gF.appendChild(el('div', 'k', 'Fuel'));
+      const bar = el('div', 'hbar');
+      const fill = el('i');
+      bar.appendChild(fill);
+      gF.appendChild(bar);
+      const line = el('div', 'sel-sub', '');
+      const home = el('div', 'sel-sub', '');
+      gF.appendChild(line);
+      gF.appendChild(home);
+      body.appendChild(gF);
+      this._fuelLive = { u, fill, line, home };
+      this._fuelTick();
+    }
 
     // Depth / altitude
     if (u.isSub || u.isAir) {
